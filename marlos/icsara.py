@@ -107,7 +107,7 @@ def oficios(hallazgos: list[dict]) -> dict[str, list[dict]]:
 
 def markdown(obs: list[dict], proyecto: dict) -> str:
     lineas = [f"# ICSARA simulado: {proyecto.get('nombre', '')}", "",
-              "Informe consolidado de solicitud de aclaraciones, rectificaciones y/o ampliaciones generado por Marlos a "
+              "Informe consolidado de solicitud de aclaraciones, rectificaciones y/o ampliaciones generado por Argos a "
               "partir de la revisión de agentes por organismo. Es una simulación: no reemplaza el pronunciamiento de "
               "los organismos.", ""]
     nombres = dict(CAPITULOS)
