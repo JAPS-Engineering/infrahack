@@ -1,0 +1,1217 @@
+           EIA CONTINUIDAD OPERACIONAL MINA ALCAPARROSA
+
+          3.9 - LÍNEA DE BASE CALIDAD DE AGUA SUBTERRÁNEA
+                                                                ÍNDICE
+
+        3.9           CALIDAD DE AGUA SUBTERRÁNEA ............................................................. 3
+        3.9.1         Introducción ................................................................................................... 3
+        3.9.2         Área de Influencia .......................................................................................... 3
+        3.9.3         Objetivos ........................................................................................................ 3
+        3.9.4         Metodología de Trabajo ................................................................................. 4
+        3.9.5         Resultados...................................................................................................... 5
+        3.9.5.1       Análisis temporal de química de las aguas subterráneas .......................... 9
+        3.9.5.2       Parámetros Físico Químicos ....................................................................... 11
+        3.9.5.3       Elementos Mayoritarios ............................................................................... 12
+        3.9.5.4       Elementos Minoritarios................................................................................ 16
+        3.9.5.5       Relación entre la temporalidad química y los hitos del proyecto............. 19
+        3.9.5.6       Caracterización Composicional .................................................................. 20
+        3.9.5.7       Comparación de Registros Usados como Referencias las Normas
+                      Chilenas ........................................................................................................ 31
+        3.9.6         Síntesis ......................................................................................................... 34
+        3.9.7         Referencias Bibliográficas .......................................................................... 35
+
+
+LISTADO DE ANEXOS
+
+Anexo 3.9-A Registro de datos
+
+LISTADO DE TABLAS
+
+Tabla 3.9-1: Características generales de los pozos de monitoreo hidroquímico. ................... 5
+Tabla 3.9-2: Características generales de los puntos de muestreo hidroquímico dentro de la
+Mina (*) ................................................................................................................................... 6
+Tabla 3.9-3: Resumen de análisis disponibles para los pozos de monitoreo hidroquímico y las
+muestras tomadas dentro de la mina. ..................................................................................... 9
+Tabla 3.9-4: Estadística básica para los análisis químicos de WB1. ..................................... 10
+Tabla 3.9-5: Estadística básica para los análisis químicos de WB2. ..................................... 10
+Tabla 3.9-6: Comparación con límites máximos establecidos por la NCh 409. ..................... 31
+Tabla 3.9-7: Comparación con límites máximos establecidos por la NCh 1333. ................... 33
+Tabla 3.9-8: Comparación con límites máximos de CE y TDS por la NCh 1333. .................. 34
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                                           Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea                                                                                Página 1 de 35
+LISTADO DE FIGURAS
+
+Figura 3.9-1: Ubicación de pozos y muestras de monitoreo hidroquímico de aguas
+subterráneas. .......................................................................................................................... 7
+Figura 3.9-2: Ubicación muestras de monitoreo hidroquímico de aguas subterráneas con altitud
+asociada. ................................................................................................................................ 8
+Figura 3.9-3: Gráfico de evolución de pH. ............................................................................. 11
+Figura 3.9-4: Gráfico de evolución de CE (µS/cm). ............................................................... 12
+Figura 3.9-5: Gráfico de evolución de TDS (mg/l). ................................................................ 12
+Figura 3.9-6: Gráfico de evolución de SO4. ........................................................................... 13
+Figura 3.9-7: Gráfico de evolución de Cl. .............................................................................. 13
+Figura 3.9-8: Gráfico de evolución de NO3. ........................................................................... 14
+Figura 3.9-9: Gráfico de evolución de Na. ............................................................................. 14
+Figura 3.9-10: Gráfico de evolución de Ca. ........................................................................... 15
+Figura 3.9-11: Gráfico de evolución de Mg. .......................................................................... 15
+Figura 3.9-12: Gráfico de evolución de K. ............................................................................. 16
+Figura 3.9-13: Gráfico de evolución de B. ............................................................................. 17
+Figura 3.9-14: Gráfico de evolución Cu. ................................................................................ 17
+Figura 3.9-15: Gráfico de evolución de Fe. ........................................................................... 18
+Figura 3.9-16: Gráfico de evolución de Mn. .......................................................................... 19
+Figura 3.9-17: Diagrama de Schoeller .................................................................................. 21
+Figura 3.9-18: Diagramas de Stiff Pozos WB1, WB2, Pozo14, A1, A2, A3 y A4.................... 22
+Figura 3.9-19: Diagramas de Stiff Muestras Agosto 2016 ..................................................... 23
+Figura 3.9-20: Diagramas de Piper ....................................................................................... 25
+Figura 3.9-21: Diagrama Piper Muestras Agosto 2016.......................................................... 26
+Figura 3.9-22: Grafico pH v/s TDS muestras octubre 2015 ................................................... 27
+Figura 3.9-23: Grafico pH v/s TDS muestras agosto 2016 .................................................... 27
+Figura 3.9-24: Razón SO4/Cl (meq/L) en función de la salinidad (TDS)................................ 28
+Figura 3.9-25: Relación δ18O y δ2H para aguas dentro de la mina y del pozo 14 del acuífero
+aluvial (A6)............................................................................................................................ 30
+Figura 3.9-26: Relación δ18O y δ2H para aguas dentro de la mina y del pozo 14 del acuífero
+aluvial (A6), en función de su carácter composicional. .......................................................... 30
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                                         Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea                                                                              Página 2 de 35
+3.9       CALIDAD DE AGUA SUBTERRÁNEA
+
+3.9.1      Introducción
+
+Como parte del EIA del proyecto Expansión Mina Alcaparrosa se construyó una línea base
+hidroquímica representativa del área de influencia para la calidad de aguas subterráneas
+correspondiente al proyecto.
+
+La hidroquímica se describe utilizando la información de muestras desde tres pozos
+disponibles en la zona del proyecto (WB1, WB2 y Pozo14), muestreadas en octubre de 2015,
+de una serie de 4 muestras (A1, A2, A3 y A4) que se tomaron dentro de la Mina durante el
+mismo periodo (Xterrae, 2016) y de una serie de 10 muestras (N40, N60, N120, S24, S25,
+S29, S30, S34, N250 y N290) que se tomaron dentro de la Mina durante el mes de agosto del
+2016. En base a esta información se puede inferir el comportamiento temporal y estadístico
+de los parámetros principales.
+
+Es importante mencionar que el pozo WB1, si bien se encuentra relativamente alejado del área
+de la expansión de la Mina (aproximadamente 4,5 Km al NW), se ha utilizado como punto de
+control de la calidad de aguas subterráneas, ya que a nivel de cuenca, el escurrimiento
+subterráneo ocurre de sur a norte siguiendo la forma del río Copiapó, a través de los depósitos
+no consolidados asociados a él (Xterrae, 2016).
+
+3.9.2      Área de Influencia
+
+El área de influencia para la calidad de aguas subterráneas corresponde al área donde se
+encuentran los recursos de aguas subterráneas que podrían verse afectados directamente por
+actividades asociadas a la expansión de Mina Alcaparrosa.
+
+El área de influencia delimitada se muestra en la Figura 3.9-1, la que incluye la zona donde
+están ubicadas las obras del proyecto (galerías) y aquellas que son alcanzadas por los
+sondajes de exploración.
+
+3.9.3      Objetivos
+
+Caracterizar la calidad química de las aguas subterráneas del área de influencia del Proyecto,
+en particular analizando los datos químicos de los pozos del sector WB1, WB2 y Pozo14, y de
+catorce (14) muestras dentro de la Mina, desde distintas galerías (A1, A2, A3, A4, N40, N60,
+N120, S24, S25, S29, S30, S34, N250 y N290). Dentro de este análisis se revisaron los
+siguientes aspectos:
+
+          Variación en el tiempo de parámetros físico-químicos (WB1 y WB2) y estadística básica
+           de parámetros principales (todas las muestras);
+          Caracterización hidroquímica;
+          Comparación con las normas de referencia de calidad de aguas para agua potable y
+           de riego.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                  Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea                                       Página 3 de 35
+3.9.4     Metodología de Trabajo
+
+En primer lugar, se revisaron los análisis químicos de los sectores WB1 y WB21 como
+referencia. En el caso de WB2, considera los pozos 8, 12 y 14 los cuales son muestreados
+según disponibilidad, en este caso la información corresponde al pozo 12 desde el año 1995
+hasta el año 2013 y desde enero de 2014 al año 2015 del pozo 14, identificando los parámetros
+considerados en cada muestra.
+
+Además, se incluyeron los análisis químicos de catorce (14) muestras tomadas dentro de la
+Mina desde distintos niveles y una del Pozo 14 (WB2). De las catorce (14) muestras
+analizadas, cuatro (4) de ellas fueron obtenidas en una campaña de terreno realizada en
+octubre de 2015 por Xterrae Geología (Xterrae, 2016) y diez (10) de ellas se tomaron durante
+el mes de agosto del 2016 en una campaña realizada por Arcadis
+
+Luego, los datos fueron ingresados al software AquaChem para revisar la estadística básica y
+evolución temporal de los parámetros más importantes y que contaban con mayor número de
+datos, como parámetros físico químicos (pH, conductividad eléctrica CE), elementos
+mayoritarios (SO4, Cl, NO3, Na, Mg, Ca y K) y elementos minoritarios (B, Cu, Fe y Mn).
+
+Cabe destacar que para una correcta caracterización composicional de las aguas y revisión
+de la calidad de los análisis a través del balance iónico se requiere del análisis de todos los
+elementos mayoritarios (SO4, Cl, HCO3, NO3, Na, Mg, Ca y K). En el caso de los pozos WB1 y
+WB2, los análisis químicos no cuentan en general con la concentración de HCO 3, por lo que
+este valor se infirió en base al principio de electroneutralidad de las aguas lo que se debe tener
+presente al momento del análisis e interpretación de la información.
+
+El principio de electroneutralidad del agua se utiliza normalmente para calcular el error de
+balance iónico, el que verifica que la suma de miliequivalentes de cationes sea igual a la suma
+de miliequivalentes de aniones (Custodio & Llamas, 1983). Esta relación se expresa como un
+error que en este caso se asumió como 0% para calcular la concentración de HCO3.
+
+                                      cationes meq / L   aniones meq / L
+                                   error (%)  100 
+                                                        cationes   aniones
+                                                        cationes   aniones
+Posteriormente, las aguas de los pozos WB1 y WB2 se caracterizaron composicionalmente en
+base al último análisis químico completo mediante los diagramas de Stiff, Schoeller y Piper.
+En este caso, la última fecha que cuenta con un análisis completo (excepto de HCO3)
+corresponde a marzo del 2013, ya que los análisis de 2014 y 2015 no tienen concentración de
+Ca, y en algunos casos tampoco de Na. Complementariamente, el agua del Pozo14 y las
+muestras tomadas de dentro de la Mina se definieron composicionalmente según el análisis
+realizado entre octubre de 2015 y agosto de 2016, a través de los diagramas Stiff, Schoeller y
+Piper.
+
+
+
+1
+ Pozos pertenecientes a la Compañía Contractual Minera Candelaria. Forman parte del Plan de Seguimiento de Recursos
+Hídricos del Proyecto Candelaria 2030 – Continuidad Operacional.
+
+4840-0000-MA-EIA-001_1                                                                                   Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea                                                        Página 4 de 35
+Por último se compararon los resultados de los análisis químicos con los límites establecidos
+por las normas chilenas de referencia de calidad para agua potable (NCh 409) y para agua de
+riego (NCh 1333).
+
+La presentación de la evolución de los parámetros en el tiempo se ha realizado incluyendo los
+principales hitos del Proyecto asociados a su puesta en marcha en 1996, su paralización en
+1998, el reinicio de las operaciones en 2004 y el aumento de tratamiento de mineral en 2006.
+
+3.9.5      Resultados
+
+En las cercanías del proyecto existen tres sectores de pozos de monitoreo hidroquímico cuyas
+características generales se presentan en la
+Tabla 3.9-1, donde se indica la frecuencia de análisis químicos y el período de registro. Como
+se muestra en la Figura 3.9-1, el pozo WB1 se ubica al oeste de Paipote y 4,5 km al norte y
+aguas abajo del área del proyecto, mientras que los pozo WB2 y Pozo14 están localizados al
+oeste de Tierra Amarilla, el primero dentro del área de influencia y el segundo al sur de esta.
+
+Ambos sectores y pozos (WB1 y WB2) cuentan con registros de análisis químicos entre los
+años 1995 y 2015, siendo de tipo semestral los análisis de Potencial Hidrógeno (pH), Oxígeno
+Disuelto (OD), Conductividad Eléctrica (CE), Sólidos Totales Disueltos (DS), Sulfatos (SO4),
+Boro (B), Cobre (Cu), Fierro (Fe) y Manganeso (Mn), y de tipo anual los análisis de los
+parámetros requeridos por la NCh 409 y NCh 1.333. No obstante, en algunos casos puntuales
+estos parámetros pueden no estar registrados con la periodicidad indicada.
+
+       Tabla 3.9-1: Características generales de los pozos de monitoreo hidroquímico.
+                               Coordenadas2                        Primer        Último
+        Pozo                                                                               Frecuencia     Prof. (m)
+                          Este (m)     Norte (m)                  registro      registro
+                                                                                           semestral y
+        WB1               372.953                 6.967.004                                                  176
+                                                                   abr-95       Mar|-15      anual
+                                                                                           semestral y
+        WB2               374.528                 6.961.289                                                  182
+                                                                   abr-95       may-15       anual
+      Pozo 14             374.630                 6.960.815       oct-2015      oct-2015       -             164
+                                                       Fuente: ARCADIS, 2016.
+
+
+Además, se cuenta con 4 muestras tomadas durante una primera campaña de terreno, en
+octubre de 2015 y con 10 muestras tomadas en una segunda campaña de terreno, en agosto
+de 2016, las cuales fueron recolectadas a diferentes profundidades, dentro de la Mina. Ver
+Tabla 3.9-2 y Figura 3.9-1.
+
+
+
+
+2
+    Coordenadas en WGS84 Huso 19J.
+
+4840-0000-MA-EIA-001_1                                                                                     Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea                                                          Página 5 de 35
+    Tabla 3.9-2: Características generales de los puntos de muestreo hidroquímico dentro
+                                         de la Mina (*)
+      Punto         Fecha                 Coordenadas3              Cota
+                                                                                                 Observación
+     muestreo      muestreo                                       (m.s.n.m.)
+                                   Este (m)        Norte (m)
+                                                                                Muestra tomada de un chorro de agua
+        A1         Oct-2015         374.243        6.961.891          208
+                                                                                que sale de un muro en el nivel 200
+                                                                                Muestra tomada por goteo desde el techo
+        A2         Oct-2015         374.055        6.962.265          122
+                                                                                del nivel 135
+                                                                                Muestra tomada de agua que escurre por
+        A3         Oct-2015         373.816        6.962.167           63
+                                                                                un muro y reja oxidada en el nivel 60
+                                                                                Muestra tomada de una pequeña saliente
+        A4         Oct-2015         373.751        6.962.079           37
+                                                                                de agua desde roca en el nivel 40
+                                                                                Desde perno de fortificación en pared de pozo
+       N40         Ago-2016         373.960        6.962.429           42
+                                                                                de drenaje.
+                                                                                Desde perforación de perno de
+       N60         Ago-2016         374.019        6.962.506           65
+                                                                                fortificación en pared de galería
+       N120        Ago-2016         374.265        6.962.566          123       Gotera desde techo
+                                                                                Sondaje en techo con orientación W.
+                                                                                Luego de despiche, presión baja a 0 psi y
+                                                                                se mantiene en 0 psi. Se abre
+                                                                                nuevamente para tomar muestra de agua
+        S24        Ago-2016         374.390        6.962.095         ~ 200
+                                                                                para análisis químico (10). Se realiza
+                                                                                aforo 10 min. después de apertura de
+                                                                                válvula con una presión de 45 psi (se cree
+                                                                                mala lectura del manómetro)
+                                                                                Afloramiento que escurre por pared W
+                                                                                desde sondaje abierto, caudal bajo, difícil
+        S25        Ago-2016         374.399        6.962.120         ~ 200      de estimar caudal porque agua escurre
+                                                                                por pared. Se toma muestra de agua (9)
+                                                                                para análisis químico
+                                                                                Agua de pera adosada a la pared (carpeta
+                                                                                plástica) donde se acumula agua de
+        S29        Ago-2016         374.438        6.962.220         ~ 200      distintos sondajes. Sondaje con válvula
+                                                                                rota, sale agua constantemente. Se toma
+                                                                                muestra de agua (8) para análisis químico
+                                                                                Ubicado al lado de pozo de drenaje, haca
+                                                                                el E. Luego de despiche presión baja a
+        S30        Ago-2016         374.449        6.962.245         ~ 200      135 psi y vuelve a subir a 160 psi. Se toma
+                                                                                muestra de agua (7) para análisis
+                                                                                químico. Se cierra válvula
+                                                                                Sondaje en techo sin packing. Sondaje
+                                                                                con válvula sin manómetro. Se sugiere
+        S34        Ago-2016         374.483        6.962.345         ~ 200      instrumentar. Se toma muestra de agua
+                                                                                (6) para análisis químico. Por tiempo no
+                                                                                se alcanzó a aforar.
+                                                                                Desde afloramiento en pared (por
+       N250        Ago-2016         374.550        6.962.295          263       fractura) cercana a piso (altura de < 1 m)
+                                                                                al lado de frente de galería.
+                                                                                Sondaje con válvula al fondo de GE.
+                                                                                Sondaje con inclinación positiva. Desde
+                                                                                sondaje con válvula sin manómetro (3ero
+       N290        Ago-2016         374.273        6.962.727         ~ 290
+                                                                                desde abajo hacia arriba). Alto caudal
+                                                                                inicial, luego baja a "hilo de agua" cuando
+                                                                                se toma muestra
+                                    Fuente: ARCADIS, (2016). (*) Información Xterrae Geología.
+
+
+3
+    Coordenadas en WGS84 Huso 19J.
+
+4840-0000-MA-EIA-001_1                                                                                             Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea                                                                  Página 6 de 35
+    Figura 3.9-1: Ubicación de pozos y muestras de monitoreo hidroquímico de aguas
+                                      subterráneas.
+
+
+
+
+                                                  Fuente: ARCADIS, 2017.
+
+
+4840-0000-MA-EIA-001_1                                                       Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea                            Página 7 de 35
+  Figura 3.9-2: Ubicación muestras de monitoreo hidroquímico de aguas subterráneas
+                                 con altitud asociada.
+
+
+
+
+                                                  Fuente: ARCADIS, 2017.
+
+
+Los análisis disponibles para cada pozo se detallan en la Tabla 3.9-3, donde se señala el nº
+de análisis para cada grupo de parámetros. Se cuentan sólo los análisis que cuentan con todos
+los analitos de cada tipo. Para el caso de los elementos mayores se consideran los análisis de
+Cl, SO4, Na, K, Ca, Mg, y no del HCO3 obtenido del balance iónico como se explicó
+anteriormente.
+
+
+4840-0000-MA-EIA-001_1                                                                Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea                                     Página 8 de 35
+En total se cuenta con 228 análisis químicos, 90 para el pozo WB1, 133 para el pozo WB2 y 1
+para Pozo 14 y otras muestras obtenidas dentro de la Mina. En el pozo WB1 se midió pH y CE
+en 89 ocasiones, 11 análisis cuentan con datos de los elementos mayoritarios (excepto el
+HCO3), mientras que 79 tienen datos de elementos menores como B, Cu, Fe y Mn. Se
+revisaron parámetros microbiológicos como CF y CT en 18 muestras.
+
+De las 133 muestras del pozo WB2, 129 tienen mediciones de pH y CE y 15 tienen
+concentraciones de los elementos mayores (excepto HCO3). Concentraciones de elementos
+menores como B, Cu, Fe y Mn fueron medidos en 128 análisis. Los parámetros microbiológicos
+de CF y CT se informaron en 30 muestras.
+
+Para la muestra del Pozo 14 y las catorce muestras tomadas dentro de la Mina, se analizaron
+los siguientes parámetros: pH, CE, elementos mayores y elementos menores.
+
+          Tabla 3.9-3: Resumen de análisis disponibles para los pozos de monitoreo
+                   hidroquímico y las muestras tomadas dentro de la mina.
+       Tipo de análisis                    WB1*    WB2         A1          A2          A3          A4       Pozo14
+      Nº total de análisis                  90     133          1           1           1           1         1
+   Físico químicos (pH, CE)                 89     129          1           1           1           1         1
+            Mayores                        11**    15**         1           1           1           1         1
+         B, Cu, Fe, Mn                      79     128          1           1           1           1         1
+    Microbiológicos CF, CT                  18      30
+       Tipo de análisis                    N40     N60       N120         S24         S25         S29          S30
+      Nº total de análisis                   1       1        1            1           1           1            1
+   Físico químicos (pH, CE)                  1       1        1            1           1           1            1
+            Mayores                          1       1        1            1           1           1            1
+         B, Cu, Fe, Mn                       1       1        1            1           1           1            1
+    Microbiológicos CF, CT
+       Tipo de análisis                      S34   N250      N290
+      Nº total de análisis                    1     1         1
+   Físico químicos (pH, CE)                   1     1         1
+            Mayores                           1     1         1
+         B, Cu, Fe, Mn                        1     1         1
+    Microbiológicos CF, CT
+  Fuente: ARCADIS, 2016 a partir de datos analizados y entregados por Compañía Minera Ojos del Salado CCMO) y Xterrae
+            2016. (*) Entre agosto 1996 y noviembre 1997 pozo seco (10 meses sin muestreo). (**)Excepto HCO3
+
+
+3.9.5.1 Análisis temporal de química de las aguas subterráneas
+
+Se presenta la estadística básica de los pozos WB1 y WB2 para los parámetros principales
+que cuentan con amplio registro temporal, donde se menciona el número de muestras con
+información disponible, número de muestras detectadas y el porcentaje que representan, los
+valores mínimo y máximo, la media aritmética o promedio y desviación estándar de cada
+elemento o compuesto. En la Tabla 3.9-4 se presentan los valores correspondientes a los
+análisis del pozo WB1 y en la Tabla 3.9-5 los del pozo WB2. En base a estas descripciones
+estadísticas y los gráficos de cada parámetro que se presentan más adelante, se describe la
+evolución de cada parámetro.
+
+
+
+4840-0000-MA-EIA-001_1                                                                                       Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea                                                            Página 9 de 35
+                                              Tabla 3.9-4: Estadística básica para los análisis químicos de WB1.
+                                            Nº de            Nº de             % de                                    Media      Desviación
+    Parámetro             Unidad                                                                 Mínimo    Máximo
+                                           muestras       detectados        detectados                               aritmética    estándar
+ pH (lab)                                    90               90                100               6,02       8,11        7,33       0,370
+ Ca                         mg/l             11               11                100                89       496,4       239,4       163,1
+ Mg                         mg/l             20               20                100                22        135         73,6        42,4
+ Na                         mg/l             16               16                100               16,6       948        166,7       224,8
+ K                          mg/l             11               11                100                2,5       8,98        5,02        1,89
+ Cl                         mg/l             18               18                100                48        543        219,1       146,5
+ El. Cond.                 uS/cm             89               89                100              1145       4.455       2.657       957,8
+ TDS                        mg/l             90               90                100               773       3.390       1.896       714,0
+ SO4                        mg/l             90               90                100               337      1.864,6      963,2       432,4
+ NO3                        mg/l             20                7                 65              <0,05       98,7       20,42       27,06
+ B                          mg/l             86               86                100               0,54       2,83       1,566       0,519
+ Cu_tot                     ug/L             89               52               59,5                <1       1180         75,4       169,1
+ Fe_tot                     mg/L             90               78               85,5              <0,03      2244         67,2       258,4
+ Mn_tot                     mg/L             90               49                 51              <0,01        55        1,653        6,06
+                                                                        Fuente: ARCADIS, 2016.
+
+
+                                              Tabla 3.9-5: Estadística básica para los análisis químicos de WB2.
+                                              Nº de                                                                    Media      Desviación
+     Parámetro             Unidad                        Nº de detectados   % de detectados       Mínimo   Máximo
+                                             muestras                                                                aritmética    estándar
+ pH (lab)                                      126             126                100              6,63      8,09        7,39       0,251
+ Ca                          mg/l               16             16                 100              110       272         196         43,8
+ Mg                          mg/l               29             29                 100               21       108         54,0        17,9
+ Na                          mg/l               20             20                 100             21,56      158          97         45,8
+ K                           mg/l               16             16                 100              3,27       7,7        4,57       1,262
+ Cl                          mg/l               25             25                  96             <0,01      543         158        108,8
+ El. Cond.                  uS/cm              125             125                100             1.306     3.560     1.854,7       347,2
+ TDS                         mg/l              126             126                100              860      2.280     1.299,9       261,5
+ SO4                         mg/l              127             127                100             262,2    1.463,1      599,9       156,5
+ NO3                         mg/l               26             17                  69             <0,01      67,2       10,23       15,35
+ B                           mg/l              125             125                100               0,4       2,1        1,14       0,3107
+ Cu_tot                      ug/L              125             40                  34               10       110         41,5         15
+ Fe_tot                      mg/L              124             97                  77             <0,01      280         2,67        24,7
+ Mn_tot                      mg/L              124             36                  27             <0,01      2,73      0,0698       0,2435
+                                                                        Fuente: ARCADIS, 2016.
+
+
+
+4840-0000-MA-EIA-001_1                                                                                                               Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea                                                                                     Página 10 de 35
+3.9.5.2 Parámetros Físico Químicos
+
+      pH
+
+Los valores de pH varían entre 6,02 y 8,11, con un promedio de 7,33 para WB1 y entre 6,63 y
+8,09 con un promedio de 7,39 para WB2 (Figura 3.9-3). El rango general de pH oscila
+principalmente entre 7 y 8, siendo aguas neutras a levemente alcalinas como es de esperar
+en aguas subterráneas. Se identifica un descenso brusco de pH (6,02) en WB1 el año 2014 y
+luego el año 2015 vuelve a subir el pH al rango normal.
+
+                                    Figura 3.9-3: Gráfico de evolución de pH.
+
+
+
+
+I) Inicio operación 2500 tpd (1996); II) Paralización operación (1998); III) Reinicio operación (2004); IV) Operación 4000 tpd (2005).
+                                                       Fuente: ARCADIS, 2017.
+
+
+      CE y TDS
+
+El rango de CE para WB1 varía entre 1.145 y 4.455 µS/cm (promedio 2.657 µS/cm), y los TDS
+entre 773 y 3.390 mg/l (promedio 1.896 mg/l) por lo que como se observa en la Figura 3.9-4 y
+en la Figura 3.9-5, una pequeña proporción de las muestras (entre los años 1998 al 2001)
+corresponde a aguas frescas (TDS <1.000 mg/l), mientras que la mayoría se clasifican como
+aguas salobres (TDS >1.000 mg/l) especialmente desde al año 2006 en adelante.
+
+Las mediciones del pozo WB2 indican que las aguas son ligeramente más frescas que las de
+WB1, variando entre 1.306 y 3.560 µS/cm, con 1.855 µS/cm de promedio (Tabla 3.9-4). Los
+TDS fluctúan entre 860 y 2.280 mg/l con 1.300 mg/l de promedio (Figura 3.9-5). Los valores
+más altos se encuentran en los años 1999 y 2013.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                                    Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea                                                                        Página 11 de 35
+                              Figura 3.9-4: Gráfico de evolución de CE (µS/cm).
+
+
+
+
+I) Inicio operación 2500 tpd (1996); II) Paralización operación (1998); III) Reinicio operación (2004); IV) Operación 4000 tpd (2005).
+                                                       Fuente: ARCADIS, 2017.
+
+
+                              Figura 3.9-5: Gráfico de evolución de TDS (mg/l).
+
+
+
+
+I) Inicio operación 2500 tpd (1996); II) Paralización operación (1998); III) Reinicio operación (2004); IV) Operación 4000 tpd (2005).
+                                                       Fuente: ARCADIS, 2017.
+
+
+3.9.5.3 Elementos Mayoritarios
+
+      SO4
+
+La concentración de SO4 se comporta de forma similar a la salinidad, con sus mayores
+concentraciones para WB1 a partir del año 2006, mientras que en WB2 no se observa una
+tendencia clara (Figura 3.9-6).
+
+En WB1 la concentración mínima de SO4 es de 337 mg/l y la máxima de 1.864,6 mg/l, con un
+valor promedio de 963,2 mg/l. La desviación estándar es bastante elevada (432,4). En WB2 el
+rango de SO4 se ubica entre 262 y 1.463 mg/l, con un promedio de 600 mg/l, y una desviación
+estándar más moderada (156,5).
+4840-0000-MA-EIA-001_1                                                                                                   Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea                                                                       Página 12 de 35
+                                   Figura 3.9-6: Gráfico de evolución de SO4.
+
+
+
+
+I) Inicio operación 2500 tpd (1996); II) Paralización operación (1998); III) Reinicio operación (2004); IV) Operación 4000 tpd (2005).
+                                                       Fuente: ARCADIS, 2017.
+
+
+      Cl
+
+Las concentraciones de Cl (Figura 3.9-7) son bastante similares en los pozos WB1 y WB2, con
+valores mínimos de 48 y <0,01 mg/l respectivamente y máximos de 543 mg/l en ambos casos.
+El promedio es de 219 mg/l para WB1 y 158 mg/l para WB2. El mínimo de WB2 (<0,01), en el
+año 2011, destaca por estar muy por debajo del rango general. La tendencia que se observa
+en ambos pozos es mantenerse estable alrededor de los 100 mg/l hasta el año 2004, y desde
+entonces se aprecia un aumento paulatino hasta el año 2009 (543 mg/l) en que comienza a
+descender para volver a concentraciones cercanas a 100 mg/l el 2015.
+
+                                     Figura 3.9-7: Gráfico de evolución de Cl.
+
+
+
+
+I) Inicio operación 2500 tpd (1996); II) Paralización operación (1998); III) Reinicio operación (2004); IV) Operación 4000 tpd (2005).
+                                                       Fuente: ARCADIS, 2017.
+
+
+
+4840-0000-MA-EIA-001_1                                                                                                    Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea                                                                        Página 13 de 35
+      NO3
+
+El NO3 (Figura 3.9-8) presenta una tendencia progresiva al ascenso en sus concentraciones a
+partir del año 1997. En ambos pozos se comporta de modo muy similar, en un rango de <0,05
+a 98,7 mg/l, con un promedio de 20 mg/l en WB1, mientras que en WB2 el rango varía entre
+<0,01 y 67,2 mg/l con un promedio de 10,23 mg/l.
+
+                                   Figura 3.9-8: Gráfico de evolución de NO3.
+
+
+
+
+I) Inicio operación 2500 tpd (1996); II) Paralización operación (1998); III) Reinicio operación (2004); IV) Operación 4000 tpd (2005).
+                                                       Fuente: ARCADIS, 2017.
+
+
+      Na
+
+Las concentraciones de Na (Figura 3.9-9) son similares a partir del año 2004, con
+concentraciones ampliamente variables entre un año y otro. En WB1 oscila entre 17 y 948 mg/l
+con un promedio de 167 mg/l, y en WB2 varía entre 22 y 158 mg/l con un promedio de 97 mg/l.
+
+                                    Figura 3.9-9: Gráfico de evolución de Na.
+
+
+
+
+I) Inicio operación 2500 tpd (1996); II) Paralización operación (1998); III) Reinicio operación (2004); IV) Operación 4000 tpd (2005).
+                                                       Fuente: ARCADIS, 2017.
+
+4840-0000-MA-EIA-001_1                                                                                                    Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea                                                                        Página 14 de 35
+      Ca
+
+El Ca (Figura 3.9-10) presenta un ascenso en sus concentraciones durante todo el período de
+registro (1998- 2013) y en ambos pozos los valores aumentan de forma paralela. El rango en
+WB1 es de 89 a 496 mg/l y en WB fluctúa entre 110 y 272 mg/l. El promedio es de 239 y 196
+mg/l para WB1 y WB2 respectivamente.
+
+                                   Figura 3.9-10: Gráfico de evolución de Ca.
+
+
+
+
+I) Inicio operación 2500 tpd (1996); II) Paralización operación (1998); III) Reinicio operación (2004); IV) Operación 4000 tpd (2005).
+                                                       Fuente: ARCADIS, 2017.
+
+
+      Mg
+
+El Mg (Figura 3.9-11) sigue una tendencia similar a la salinidad, con una curva de ascenso
+entre los años 2006 y 2014, tras lo cual tienen un leve descenso que se mantiene para WB2,
+sin embargo WB1 vuelve a la tendencia al ascenso en 2015. En WB1 el promedio es de 74
+mg/l (rango 22- 135 mg/l) y en WB2 es de 54 mg/l (rango 21- 108 mg/l).
+
+                                   Figura 3.9-11: Gráfico de evolución de Mg.
+
+
+
+
+I) Inicio operación 2500 tpd (1996); II) Paralización operación (1998); III) Reinicio operación (2004); IV) Operación 4000 tpd (2005).
+                                                       Fuente: ARCADIS, 2017.
+
+4840-0000-MA-EIA-001_1                                                                                                    Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea                                                                        Página 15 de 35
+      K
+
+La concentración de K (Figura 3.9-12) se comporta de forma similar en ambos pozos. Sin
+embargo, no se observa una tendencia clara. El promedio es de 5 mg/l en ambos pozos y los
+valores varían entre 2,5 y 9 para WB1 y entre 3,3 y 7,7 para WB2.
+
+                                    Figura 3.9-12: Gráfico de evolución de K.
+
+
+
+
+I) Inicio operación 2500 tpd (1996); II) Paralización operación (1998); III) Reinicio operación (2004); IV) Operación 4000 tpd (2005).
+                                                       Fuente: ARCADIS, 2017.
+
+
+3.9.5.4 Elementos Minoritarios
+
+      B
+
+Las concentraciones de B ( Figura 3.9-13) parecen ascender levemente desde el año 2006
+en WB1, donde los valores fluctúan entre 0,54 y 2,83 mg/l con un promedio de 1,5 mg/l. En
+WB2 no se observa una tendencia continua y los valores varían entre 0,4 y 2,1 con un promedio
+de 1,14 mg/l.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                                    Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea                                                                        Página 16 de 35
+                                    Figura 3.9-13: Gráfico de evolución de B.
+
+
+
+
+I) Inicio operación 2500 tpd (1996); II) Paralización operación (1998); III) Reinicio operación (2004); IV) Operación 4000 tpd (2005).
+                                                       Fuente: ARCADIS, 2017.
+
+
+      Cu
+
+Los valores de Cu (Figura 3.9-14) se sitúan principalmente entre 10 y 100 mg/l, siendo mayores
+en WB1 hasta el año 2012, periodo en el cual la mayoría de los valores de WB2 están por
+debajo del límite de detección. Desde el 2012 hasta el 2015 se observan mayores
+concentraciones de Cu en WB2. El rango de Cu en WB1 es desde <0,01 a 1,18 mg/l y en WB2
+desde <0,01 a 1,3 mg/l. El promedio es de 0,02 mg/l en WB1 y de 0,01 mg/l en WB2.
+
+                                      Figura 3.9-14: Gráfico de evolución Cu.
+
+
+
+
+I) Inicio operación 2500 tpd (1996); II) Paralización operación (1998); III) Reinicio operación (2004); IV) Operación 4000 tpd (2005).
+                                                       Fuente: ARCADIS, 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                                    Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea                                                                        Página 17 de 35
+      Fe
+
+Los valores de Fe (Figura 3.9-15) se comportan de manera similar a los de Cu. Se aprecia un
+descenso en WB1 entre 1995 y 2002, mientras que WB2 se mantiene relativamente constante
+en ese mismo periodo, y por debajo de los valores de WB1. A partir de 2006 en ambos pozos
+se observan concentraciones similares. En WB1 el rango de Fe varía entre <0,03 y 2.244 mg/l
+(promedio 67 mg/l) y en WB2 varía entre <0,01 y 280 mg/l (promedio 2,46 mg/l).
+
+                                    Figura 3.9-15: Gráfico de evolución de Fe.
+
+
+
+
+I) Inicio operación 2500 tpd (1996); II) Paralización operación (1998); III) Reinicio operación (2004); IV) Operación 4000 tpd (2005).
+                                                       Fuente: ARCADIS, 2017.
+
+
+      Mn
+
+El Mn (Figura 3.9-16) también se comporta de forma similar al Cu, con una tendencia de
+descenso entre 1995 y 2002 en el pozo WB1, por encima de los valores de WB2. En WB2 se
+mantiene estable, generalmente en torno al LD o bajo este mismo (0,01 mg/l). El rango de Mn
+medido en WB1 se encuentra entre el LD y 55 mg/l con un promedio de 1,6 mg/l, mientras que
+en WB2 varía entre el LD y 2,73 mg/l, con un promedio de 0,07 mg/l.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                                    Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea                                                                        Página 18 de 35
+                                   Figura 3.9-16: Gráfico de evolución de Mn.
+
+
+
+
+I) Inicio operación 2500 tpd (1996); II) Paralización operación (1998); III) Reinicio operación (2004); IV) Operación 4000 tpd (2005).
+                                                       Fuente: ARCADIS, 2017.
+
+
+3.9.5.5 Relación entre la temporalidad química y los hitos del proyecto
+
+El proyecto minero Alcaparrosa presenta 4 hitos importantes durante el periodo de
+funcionamiento de este, los cuales son:
+
+         1996: Inicio operación 2500 tpd.
+         1998: Paralización de operación.
+         2004: Reinicio operación.
+         2005: Operación 4000 tpd a la fecha.
+
+Al analizar la temporalidad de los elementos químicos en función de los hitos del proyecto en
+los pozos WB2 y WB1, el primero ubicado en la zona del proyecto y el segundo ubicado
+aproximadamente 5 km aguas abajo del proyecto, se observa que en general el
+comportamiento de los parámetros no presenta una relación directa.
+
+En particular, el pozo WB2 no muestra mayores variaciones durante el período de registros, a
+excepción de parámetros como el nitrato que podrían estar asociados a efectos de las
+actividades de riego existentes en el entorno, mientras que el pozo WB1 muestra un
+comportamiento similar al WB2 pero con mayor variación en algunos parámetros como Fe y
+Mn donde los datos observados muestran valores altos hasta el año 2003, coincidentes con
+los períodos de inicio de la operación y de paralización. En el pozo WB1 también se observa
+un aumento de la concentración de sulfato desde 2005 que va acompañado de aumentos de
+conductividad eléctrica y TDS, tendencia que no se observa en el pozo WB2 en la zona del
+proyecto.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                                   Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea                                                                       Página 19 de 35
+3.9.5.6 Caracterización Composicional
+
+La composición de las aguas se determinó mediante los diagramas Schoeller, Stiff, Piper, pH
+vs TDS, SO4/Cl vs TDS y de la relación isotópica δ2H vs δ18O.
+
+Para los pozos WB1 y WB2 se estimó un valor de HCO3 como se explicó al principio del
+apartado de calidad de aguas, y se caracterizó su composición en base a muestras de 2013,
+debido a que en esa fecha se encuentra el último registro completo de los elementos
+requeridos para la caracterización. Mientras que para el Pozo 14 y las muestras recolectadas
+de la Mina, se utilizó el registro de octubre de 2015 y de agosto de 2016, los cuales están
+completos respecto de los elementos mayoritarios.
+
+Como se observa en el diagrama de Schoeller (Figura 3.9-17) el anión mayoritario para los
+pozos WB1 y WB2 en meq/l es el SO4 y el catión mayoritario en meq/l es el Ca, por lo que se
+trataría de aguas sulfatadas cálcicas.
+
+Misma composición de las aguas de tres puntos muestreados en octubre de 2015 (A1, A3 y
+Pozo 14), mientras que para las demás muestras tomadas en esa campaña de terreno (A2 y
+A4) el anión mayoritario en meq/l es el Cl y el catión mayoritario en meq/l es el Ca (al igual que
+en las otras muestras), por lo tanto se trata de aguas cloruradas cálcicas.
+
+Esto es similar para los puntos muestreados en agosto del 2016, en donde las muestras N60,
+S24, S25, S29, S30, S34, N250 y N290 son de composición sulfatada cálcica, ya que contienen
+mayores concentraciones de SO4 y Ca en meq/l (las muestras N60, S24 y S25 presentan una
+mayor concentración de cloruros en comparación a las demás muestras (27,01, 14,39 y 14,45
+meq/l respectivamente)).
+
+En el caso de las muestras N40 y N120 son aguas cloruradas cálcicas. Como se puede
+observar en el Diagrama de Schoeller estas muestras presentan contenidos de Cl muy
+similares a los de SO4 (52,66 y 56,31 meq/l de Cl y 47,44 y 51,15 meq/l SO4 respectivamente).
+Las concentraciones de SO4 son hasta mayores que en las muestras sulfatadas cálcicas, pero
+dado el gran contenido de Cl son consideradas cloruradas cálcicas (esto ocurre también para
+las muestras A2 y A4).
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                    Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea                                        Página 20 de 35
+                                       Figura 3.9-17: Diagrama de Schoeller
+
+
+
+
+                                                  Fuente: ARCADIS, 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                           Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea                               Página 21 de 35
+En los diagramas de Stiff (Figura 3.9-18 y Figura 3.9-19) se observa al igual que en los de
+Schoeller, que la composición de WB1, WB2, Pozo14, A1, A3, N60, S24, S25, S29, S30, S34,
+N250 y N290, es sulfatada cálcica, sin embargo A3, N60, S24 y S25 presentan mayores
+concentraciones de SO4 (del orden de 40-50 meq/l) que las otras muestras (del orden de 20
+meq/l). Las muestras A2, A4, N40 y N120 son cloruradas cálcicas, con concentraciones de Cl
+del orden de 50 a 80 meq/l.
+
+Las muestras de octubre de 2015 fueron tomadas de menor a mayor profundidad según sigue:
+Pozo 14, A1, A2, A3 y A4. Se tiene que las muestras más someras tienen concentraciones
+predominantes de sulfatos, mientras que en las más profundas predomina la concentración de
+cloruros (con excepción de A3). También se infiere que a mayores profundidades aumentan
+las concentraciones de los elementos, teniéndose en el Pozo 14 y A1 concentraciones del
+orden de 20 meq/l, mientras que a partir de A2 aumentan de 50 a 80 meq/l.
+
+        Figura 3.9-18: Diagramas de Stiff Pozos WB1, WB2, Pozo14, A1, A2, A3 y A4.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                             Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea                                 Página 22 de 35
+                                                  Fuente: ARCADIS, 2016.
+
+
+Las muestras tomadas en agosto de 2016 siguen los mismos patrones vistos en las muestras
+de octubre 2015, en donde las aguas de los niveles más someros (≥N200) son principalmente
+sulfatadas cálcicas, mientras que las aguas de los niveles más profundos son
+predominantemente cloruradas cálcicas, con la excepción de la muestra N60 (mismo nivel que
+la muestra A3). También se aprecia que a mayor profundidad se exhiben mayores
+concentraciones de los iones, teniéndose en S24, S25, S29, S30, S34, N250 y N290
+concentraciones del orden de 10-40 meq/l, mientras que a partir de N120 aumentan de 40 a
+60 meq/l.
+
+                        Figura 3.9-19: Diagramas de Stiff Muestras Agosto 2016
+
+
+
+
+4840-0000-MA-EIA-001_1                                                              Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea                                  Página 23 de 35
+4840-0000-MA-EIA-001_1                               Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea   Página 24 de 35
+                                                  Fuente: ARCADIS, 2016.
+
+
+En los Diagramas de Piper de la Figura 3.9-20 y Figura 3.9-21, se muestran el porcentaje
+relativo de los elementos, para cada muestra, lo que corrobora lo observado en los diagramas
+de Stiff y Schoeller, en donde se diferencias dos tipos de muestras, unas cloruradas cálcicas
+y unas sulfatadas cálcicas.
+
+                                          Figura 3.9-20: Diagramas de Piper
+
+
+
+
+                                                  Fuente: ARCADIS, 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                               Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea                                   Página 25 de 35
+                           Figura 3.9-21: Diagrama Piper Muestras Agosto 2016
+
+
+
+
+                                                  Fuente: ARCADIS, 2017.
+
+
+Como se puede observar en la Figura 3.9-22 y Figura 3.9-23 las muestras de las aguas que
+afloran en la mina, son de acuerdo a su pH neutras a levemente básicas (principalmente las
+muestras del nivel 40), y en base a los TDS se clasifican como aguas salobres (>1.000 mg/l),
+llegando la muestra a A2 cerca del límite de las aguas saladas (>10.000 mg/l).
+
+
+
+
+4840-0000-MA-EIA-001_1                                                              Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea                                  Página 26 de 35
+                        Figura 3.9-22: Grafico pH v/s TDS muestras octubre 2015
+
+
+
+                       Aguas dulces               Aguas salobres               Aguas saladas
+
+
+
+
+                                                   Fuente: Xterrae, 2016.
+
+
+                        Figura 3.9-23: Grafico pH v/s TDS muestras agosto 2016
+
+                                       Aguas        Aguas            Aguas
+                                       Dulces       Salobres         Saladas
+
+
+
+
+                                                  Fuente: ARCADIS, 2017.
+
+
+Como se observa en los diagramas de Piper y Scheller, la composición del agua queda
+mayormente definida por las composiciones relativas de los aniones SO4 y Cl, ya que las
+razones entre los cationes son similares para todas las muestras. Debido a esto en la Figura
+3.9-24 se muestra la razón SO4/Cl (meq/L).
+
+La composición del agua del Pozo 14 (acuífero aluvial) es sulfatada cálcica, con una razón
+SO4/Cl de 4,2. Las muestras S34 y N290, presentan razones de SO4/Cl muy cercanas a la del
+Pozo 14, con valores de 4,25 y 5,04 respectivamente.
+
+
+4840-0000-MA-EIA-001_1                                                                            Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea                                                Página 27 de 35
+Las muestras A1 (nivel 200), A3 (nivel 60), N60 (nivel 60) y N250 (nivel 250), tienen una
+composición sulfatada cálcica con una razón SO4/Cl cercana a 2 (1,6-2,4), similar a lo
+mostrado por la muestra de agua excedente de la mina.
+
+Las muestras S24, S25, S29 y S30 del nivel 200 (composición sulfatada cálcica), presentan
+razones de SO4/Cl entre 2,84 y 3,34, valores intermedios entre la composición del agua del
+Pozo 14 y del agua del excedente de la mina.
+
+Por último las muestras A2, A4, N40 y N120 de los niveles 40 (A4 y N40) y 120 (A2 y N120),
+tienen una composición clorurada cálcica, con una razón de SO4/Cl aproximada entre 0,6 y
+0,9.
+
+Por lo tanto, basado en la razón SO4/Cl (Figura 3.9-24), se pueden diferenciar dos grupos de
+muestras principales: (1) Muestras con razones de SO4/Cl mayores a 1 (con TDS menores a
+5500 mg/l) y (2) Muestras con razones de SO4/Cl menores a 1 (con TDS mayores a 5500 mg/l).
+Posiblemente estos dos conjuntos de muestras se asocian a dos flujos de agua, uno
+proveniente del acuífero aluvial y uno proveniente de un flujo profundo (respectivamente), dada
+las profundidades donde se obtuvieron estas muestras.
+
+Debido a que el agua excedente de la mina corresponde a una mezcla de aguas de los distintos
+niveles evacuados, su razón SO4/Cl es intermedia entre los niveles superiores y los más
+profundos.
+                                                         TDS
+              Figura 3.9-24: Razón SO4/Cl (meq/L) en función de la salinidad (TDS).
+                                5
+                                                                                         Agua excedente
+                                                                                         Pozo 14
+
+                                4                                                        A4
+                                                                                         A3
+
+
+
+
+               SO4/Cl (meq/L)
+                                                                                         A2
+                                3                                                        A1
+
+
+
+                                2
+
+
+
+
+                                1
+
+
+
+
+                                0
+                                    1000 2000 3000 4000 5000 6000 7000 8000 9000 10000
+                                                      TDS (mg/l)
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                   Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea                                                       Página 28 de 35
+                                                  Fuente: ARCADIS, 2017.
+
+
+En la Figura 3.9-25 se muestra la composición isotópica de δ18O y δ2H para las muestras
+indicadas en la Tabla 3.9-1 y Tabla 3.9-2. De la figura se aprecia que las muestras A1, A2,
+N120, S24 y S25 tienen una composición muy similar a la del pozo 14 con valores de δ18O
+entre -11,14 ‰ y -10,02 ‰ y de δ2H entre -82,6 ‰ y -72,5 ‰. Por otra parte, las muestras A3,
+A4, N40 y N60 tienen valores de δ18O de -8,74 ‰ y -6,69‰, y de δ2H de -66,0 ‰ y -57,6‰.
+
+De estos antecedentes no se puede definir claramente el origen de las aguas, pero asociado
+a la composición química de las muestras (Figura 3.9-26) se observa que las aguas que afloran
+en niveles superiores presentan menores porcentajes de δ2H y de δ18O, y mayoritariamente
+son de composición sulfatada cálcica, por lo cual se podrían asociar su origen al acuífero
+aluvial.
+
+En el caso de las muestras obtenidas en las cotas inferiores, estas presentan mayores
+porcentajes de δ2H y de δ18O, pero composicionalmente son tanto sulfatadas cálcicas como
+cloruradas cálcicas, pero con un contenido mayor de cloruros en comparación a las demás
+muestras. El origen de estas aguas se podría relacionar a un flujo profundo, el cual estaría
+produciendo esa mayor concentración de cloruros.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                               Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea                                   Página 29 de 35
+    Figura 3.9-25: Relación δ18O y δ2H para aguas dentro de la mina y del pozo 14 del
+                                   acuífero aluvial (A6).
+
+
+
+
+                                                  Fuente: ARCADIS, 2017.
+
+
+    Figura 3.9-26: Relación δ18O y δ2H para aguas dentro de la mina y del pozo 14 del
+             acuífero aluvial (A6), en función de su carácter composicional.
+
+
+
+
+                                                  Fuente: ARCADIS, 2017.
+
+
+
+4840-0000-MA-EIA-001_1                                                           Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea                               Página 30 de 35
+3.9.5.7 Comparación de Registros Usados como Referencias las Normas Chilenas
+
+Los requisitos de calidad del agua para su uso como agua potable considera lo establecido en
+la Norma Chilena de Agua Potable NCh 409 Of.2005 (en adelante NCh 409) incluido en la
+Tabla 3.9-6 y para su uso como aguas de riego se basan en la Norma Chilena Oficial
+NCh1333.Of78 modificada en 1987 (en adelante NCh 1333) incluida en la Tabla 3.9-7 y Tabla
+3.9-8, los cuales serán utilizados como normativa de referencia para la comparación de la
+calidad de agua del sector donde se ubica el Proyecto.
+
+En el Anexo 3.9-A se incluye una Tabla con los valores de los parámetros de calidad de aguas
+registrados en los distintos puntos ya mencionados. Se destacan particularmente los valores
+que se exceden los valores de referencia definidos por cada norma utilizada, información que
+se resume en las siguientes tablas, donde se indica el parámetro, el valor establecido por la
+norma y si se cumple o no en las muestras.
+
+        Tabla 3.9-6: Comparación con límites máximos establecidos por la NCh 409.
+                                                                                      Supera el valor de
+  ID                Parámetro                     Expresión     Unidad    NCH 409
+                                                                                     referencia NCh 409
+ Iones positivos (cationes)
+   1           Amoniaco                              NH3         mg/l       0,25             No
+   2            Arsénico                             As          mg/l       0,01     Si (3 mediciones)
+   3             Cadmio                              Cd          mg/l       0,01             No
+   4              Cobre                              Cu          mg/l         2              No
+   5      Cromo Hexavalente                          Cr6+        mg/l       0,05             No
+   6              Hierro                             Fe          mg/l        0,3     Si (68 mediciones)
+   7            Magnesio                             Mg          mg/l       250              No
+   8           Manganeso                             Mn          mg/l        0,1             No
+   9            Mercurio                             Hg          mg/l      0,001             No
+  10             Plomo                               Pb          mg/l       0,05       Si (1 medición)
+  11             Selenio                             Se          mg/l       0,01             No
+  12               Zinc                              Zn          mg/l         3              No
+ Iones negativos (aniones)
+  13             Cianuro                             CN -        mg/l      0,05              No
+  14            Cloruros                             C l-        mg/l      400       Si (10 mediciones)
+  15            Fluoruro                              F-         mg/l       1,5              No
+  16      Razón Nitrato/Nitrito                                              1        Sin mediciones
+ Parámetros microbiológicos
+                                                                NMP/100
+  17             Coliformes totales               Coli/100 ml             negativo           Si
+                                                                  ml
+                                                                NMP/100
+  18            Coliformes fecales                Coli/100 ml             negativo           Si
+                                                                  ml
+ Parámetros físico-químicos
+  19                       pH                         pH                  6,5-8,5     Si (2 mediciones)
+  20      Sólidos disueltos tot.                     SDT         mg/l      1500      Si (83 mediciones)
+  21            Turbidez                                         UNT         4       Si (9 mediciones)
+  22      Residuos sólidos filt.                                           1000       Sin mediciones
+ Sustancias orgánicas
+
+4840-0000-MA-EIA-001_1                                                                               Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea                                                   Página 31 de 35
+                                                                                           Supera el valor de
+  ID                Parámetro                     Expresión       Unidad      NCH 409
+                                                                                          referencia NCh 409
+  23              Benceno                                           ug/l         10          Sin mediciones
+  24          Tetracloroeteno                                       ug/l         40          Sin mediciones
+  25               Tolueno                                          ug/l        700          Sin mediciones
+  26                Xileno                                          ug/l        500          Sin mediciones
+  27      Compuestos Fenólicos                                      mg/l       0,002         Sin mediciones
+ Plaguicidas
+  28       4, 4DDT +DDD+DDE                                         ug/l          2         Sin mediciones
+  29                2, 4-D                                          ug/l         30         Sin mediciones
+  30               lindano                                          ug/l          2         Sin mediciones
+  31             Metoxicloro                                        ug/l         20         Sin mediciones
+  32          Pentaclorofenol                                       ug/l          9         Sin mediciones
+ Productos secundarios de la desinfección
+  33          Monocloroamina                                        mg/l          3         Sin mediciones
+  34       Dibromoclorometano                                       mg/l         0,1        Sin mediciones
+  35       Bromodiclorometano                                       mg/l        0,06        Sin mediciones
+  36          Tribromometano                                        mg/l         0,1        Sin mediciones
+  37           Triclorometano                                       mg/l         0,2        Sin mediciones
+  38          Trihalometanos                                        mg/l          1         Sin mediciones
+ Características organolépticas
+                                                                 1 UC Pt-     20 UC Pt-
+  39              Color verdadero                                                          Si (2 mediciones)
+                                                                    Co            Co
+  40               Olor                                                        Inodora            No
+  41              Sabor                                                        Insípida           No
+ Parámetros de desinfección y detergentes
+  42         Cloro residual                                         mg/l        0.2-2       Sin mediciones
+ Elementos radioactivos
+  43           Estroncio 90                                         Bq/l        0,37        Sin mediciones
+  44           Radium 226                                           Bq/l        0,11        Sin mediciones
+  45       Actividad base total                                     Bq/l         37         Sin mediciones
+  46       Actividad Beta total                                     Bq/l         1,9        Sin mediciones
+  47       Actividad Alfa total                                     Bq/l        0,55        Sin mediciones
+ Detergentes
+  48           Detergente           SAAM                            mg/l         0,5              No
+                                                     Fuente: ARCADIS, 2016.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                    Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea                                                        Página 32 de 35
+       Tabla 3.9-7: Comparación con límites máximos establecidos por la NCh 1333.
+                                                                                           Supera el valor de
+  ID                Parámetro                     Expresión       Unidad      NCh 1333
+                                                                                          referencia NCh 1333
+ Iones positivos (cationes)
+   1             Aluminio                            Al           mg/l            5                No
+   2             Arsénico                            As           mg/l          0,1                No
+   3                Bario                            Ba           mg/l            4                No
+   4               Berilio                           Be           mg/l          0,1                No
+   5                Boro                             B            mg/l         0,75       Si (209 mediciones)
+   6              Cadmio                             Cd           mg/l         0,01                No
+   7              Cobalto                            Co           mg/l         0,05          Si (1 medición)
+   8               Cobre                             Cu           mg/l          0,2        Si (4 mediciones)
+   9               Cromo                             Cr           mg/l          0,1                No
+  10               Hierro                            Fe           mg/l            5       Si (40 mediciones)
+  11                Litio                            Li           mg/l          2,5                No
+  12           Litio Cítricos                        Li           mg/l         0,075
+  13           Manganeso                             Mn           mg/l          0,2        Si (38 mediciones)
+  14             Mercurio                            Hg           mg/l         0,001
+  15            Molibdeno                            Mo           mg/l         0,01        Si (17 mediciones)
+  16               Níquel                            Ni           mg/l          0,2                No
+  17                Plata                            Ag           mg/l          0,2                No
+  18               Plomo                             Pb           mg/l            5                No
+  19              Selenio                            Se           mg/l         0,02                 -
+  20         Sodio porcentual                        Na          % (mg/l)        35          Si (1 medición)
+  21              Vanadio                            V            mg/l          0,1        Si (2 mediciones)
+  22                Zinc                             Zn           mg/l            2                No
+ Iones negativos (aniones)
+  23              Cianuro                            CN -          mg/l         0,2
+  24                   Cloruros                      C l-          mg/l         200        Si (26 mediciones)
+  25                   Fluoruro                       F-           mg/l          1                No
+  26                   N-Nitrato                     NO3-          mg/l          50        Si (4 mediciones)
+  27                   N-Nitrito                     NO2-          mg/l          3                No
+  28           Sulfatos                             SO 4    2-     mg/l         250       Si (235 mediciones)
+ Parámetros microbiológicos
+                                                                 NMP/100      1000/100
+  29            Coliformes fecales                Coli/100 ml                                     No
+                                                                   mL            ml
+ Parámetros físico-químicos
+  30         Conductividad                          COND          uS/cm       ver tabla
+  31               pH                                 pH                      5,5 - 9,0           No
+  32      Sólidos disueltos tot.                     SDT           mg/l       ver tabla
+                                                     Fuente: ARCADIS, 2016.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                    Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea                                                        Página 33 de 35
+        Tabla 3.9-8: Comparación con límites máximos de CE y TDS por la NCh 1333.
+                                                   Conductividad específica, Sólidos disueltos totales,
+                  Clasificación
+                                                    c, (µmhos/cm) a 25 ºC        s, (mg/l) a 105 ºC
+ Agua con la cual generalmente no se
+                                                              c ≤ 750                  s ≤ 500
+ observarán efectos perjudiciales
+ Agua que puede tener efectos
+                                                          750 < c ≤ 1500           500 < s ≤ 1000
+ perjudiciales en cultivos sensibles
+ Agua que puede tener efectos adversos
+ en muchos cultivos y necesita de                         1500 < c ≤ 3000          1000 < s ≤ 2000
+ manejo cuidadoso
+ Agua que puede ser usada para plantas
+ tolerantes en suelos permeables con                      3000 < c ≤ 7500          2000 < s ≤ 5000
+ métodos de manejo cuidadosos
+                                                  Fuente: ARCADIS, 2016.
+
+
+3.9.6     Síntesis
+
+Se caracterizó la calidad química de las aguas subterráneas del área de influencia del
+proyecto, en función de los datos químicos de los pozos WB1, WB2 y Pozo14, y de 14
+muestras dentro de la Mina (A1, A2, A3, A4, N40, N60, N120, S24, S25, S29, S30, S34, N250
+y N290).
+
+Se diferenciaron dos tipos principales de aguas, una de composición sulfatada cálcica, que
+aflora en los niveles superiores de la mina y una de composición clorurada cálcica, que aflora
+en los niveles profundos de esta.
+
+De la composición isotópica en δ18O y δ2H, y de la composición química de las muestras, se
+desprende que el agua de los niveles superiores de la mina tendría potencialmente el mismo
+origen que el agua del acuífero aluvial del Río Copiapó, mientras que el agua de los niveles
+más profundos tendría un origen distinto.
+
+Las aguas subterráneas del sector, son aguas salobres (1.000 mg/l < TDS < 10.000 mg/l) en
+general con un pH neutro a ligeramente alcalino propio de las aguas subterráneas, con
+excepción de las muestras más profundas (nivel 40), cuyo pH es de composición levemente
+básica.
+
+El análisis temporal indica que hay un período previo al año 2004 aproximadamente en que
+parámetros como Cl, SO4, NO3, Ca, Mg y K presentan una composición relativamente estable,
+que luego asciende entre 2006 y 2009, para descender paulatinamente hasta el 2015 en que
+algunos elementos vuelven a sus concentraciones iniciales.
+
+Elementos menores como Cu, Fe y Mn muestran otra tendencia, ya que sus valores más
+elevados se reconocen en WB1 hasta entre 1995 y 2002.
+
+En cuanto a las Normas Chilenas de referencia analizadas (NCh 409 y NCh 1333), se
+determinó que ciertos parámetros se encuentran sobre los valores establecidos en las normas
+de referencia. Dentro de ellos se destaca el Arsénico y el Plomo, los cuales se encuentran en
+concentraciones mayores a los límites indicados en la NCh 409 (agua potable).
+
+
+4840-0000-MA-EIA-001_1                                                                              Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea                                                  Página 34 de 35
+3.9.7     Referencias Bibliográficas
+
+Custodio & llamas, 1983. Hidrología Subterránea. Omega.
+
+SERNAGEOMIN, 2012. Evaluación hidrogeológica de la cuenca del río Copíapó con énfasis
+en la cuantificación, dinámica y calidad química de los recursos hídricos superficiales y
+subterráneos. Región de Atacama, Santiago, Chile: Servicio Nacional de Geología y Minería.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                            Marzo, 2017
+3.9 - Línea de Base Calidad de Agua Subterránea                                Página 35 de 35
+

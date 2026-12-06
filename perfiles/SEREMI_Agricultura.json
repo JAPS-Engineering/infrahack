@@ -1,0 +1,1148 @@
+{
+ "entidad": "SEREMI Agricultura",
+ "estadisticas": {
+  "observaciones": 91,
+  "proyectos_con_observaciones": 8,
+  "proyectos_analizados": 11,
+  "obs_por_proyecto": 11.4,
+  "por_ronda": {
+   "1": 58,
+   "2": 18,
+   "3": 15
+  },
+  "gravedad": {
+   "media": 62,
+   "alta": 11,
+   "baja": 18
+  },
+  "pct_reiteracion": 5,
+  "componentes": [
+   [
+    "suelo",
+    17
+   ],
+   [
+    "flora_vegetacion",
+    16
+   ],
+   [
+    "general",
+    16
+   ],
+   [
+    "medio_humano",
+    13
+   ],
+   [
+    "calidad_aire",
+    10
+   ],
+   [
+    "fauna",
+    5
+   ],
+   [
+    "residuos_sustancias",
+    5
+   ],
+   [
+    "aguas_superficiales",
+    4
+   ]
+  ],
+  "capitulos": [
+   [
+    "descripcion_proyecto",
+    38
+   ],
+   [
+    "medidas",
+    16
+   ],
+   [
+    "linea_base",
+    13
+   ],
+   [
+    "art11",
+    7
+   ],
+   [
+    "compromisos_voluntarios",
+    6
+   ],
+   [
+    "prediccion_impactos",
+    3
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    31
+   ],
+   [
+    "Fabriles",
+    19
+   ],
+   [
+    "Hidraulica",
+    17
+   ],
+   [
+    "Energia",
+    16
+   ],
+   [
+    "Portuaria",
+    8
+   ]
+  ],
+  "normas": [
+   [
+    "Ley 19.300 art. 11",
+    4
+   ],
+   [
+    "DS 40/2012 art. 7 literal a)",
+    2
+   ],
+   [
+    "Guía de evaluación ambiental: Recurso natural suelo (SAG)",
+    1
+   ],
+   [
+    "Guía para la Compensación en el SEIA",
+    1
+   ],
+   [
+    "Resolución Exenta N° 242/2008",
+    1
+   ],
+   [
+    "Ordenanza Local para la Extracción, Procesamiento, Comercialización y Transporte de Áridos en o desde Pozos Lastreros en la Comuna de Punta Arenas art. 26",
+    1
+   ],
+   [
+    "Ley 20.920/2016",
+    1
+   ],
+   [
+    "Art. 7 literal a) RSEIA",
+    1
+   ],
+   [
+    "art. 18 literal e.10) RSEIA",
+    1
+   ],
+   [
+    "DS 4/1992 del Ministerio de Agricultura",
+    1
+   ]
+  ],
+  "obras": [
+   [
+    "proyecto general",
+    4
+   ],
+   [
+    "proyecto",
+    4
+   ],
+   [
+    "medida C-CN-FAUI-1",
+    3
+   ],
+   [
+    "mejoramiento de suelo",
+    3
+   ],
+   [
+    "línea de transmisión y caminos",
+    2
+   ],
+   [
+    "correas transportadoras",
+    2
+   ],
+   [
+    "obras del proyecto",
+    2
+   ],
+   [
+    "etapa de construcción",
+    2
+   ],
+   [
+    "fase de construcción",
+    2
+   ],
+   [
+    "área de influencia",
+    2
+   ],
+   [
+    "planta de e-Combustibles",
+    2
+   ],
+   [
+    "subproducto de cenizas",
+    2
+   ]
+  ],
+  "pas": [
+   [
+    "146",
+    3
+   ]
+  ]
+ },
+ "cobertura_pct": 99,
+ "checklist": [
+  {
+   "titulo": "Estimación de material particulado",
+   "componente": "calidad_aire",
+   "pregunta": "¿La estimación de material particulado considera obras en sitios prioritarios, sinergia con proyectos cercanos, tránsito por caminos no pavimentados, total de viajes/frecuencias y etapas, con tablas de emisiones con unidad y temporalidad?",
+   "que_revisar": "Estimación de MPS/MPS por etapa y frecuencia, puntos de máxima concentración e impacto, efecto sinérgico de proyectos cercanos, y tablas de emisiones con unidad y temporalidad.",
+   "senales_de_alerta": "Estimaciones sin considerar obras adicionales, sin puntos de máxima concentración, o tablas sin unidad/temporalidad.",
+   "normas": "D.S. 40/2012; guías de calidad del aire",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, portuaria, energía, hidráulica",
+   "observaciones": 9,
+   "proyectos": 5,
+   "sectores": [
+    "Energia",
+    "Hidraulica",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar estimación de MPS en el área del Sitio Prioritario Desierto Florido, puntos de máxima concentración e impacto.",
+     "cita": "presente la estimación de MPS en el área afecta al Sitio Prioritario, los puntos de máxima concentración y los puntos identificados de máximo impacto"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar estimación de MPS con sumatoria de proyectos operando, efecto sinérgico sobre recursos naturales y actividad agrícola.",
+     "cita": "presente la estimación de MPS con la sumatoria de proyectos operando en el área del proyecto, efecto sinérgico sobre Recursos naturales y actividad agrícola del sector"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Presentar estimación de emisiones con mayor representatividad para MPS en línea de base de proyectos cercanos",
+     "cita": "Se solicita presente estimación de emisiones con mayor representatividad para MPS, en cuanto a línea de base de proyectos cercanos, identificando los puntos de máxima concentración e impacto."
+    }
+   ]
+  },
+  {
+   "titulo": "Adendas: coherencia y respuesta a observaciones",
+   "componente": "general",
+   "pregunta": "¿Los antecedentes de la adenda son pertinentes, consideran la línea base de todas las componentes, resumen cambios e impactos de todas las obras y responden satisfactoriamente las observaciones de todos los organismos?",
+   "que_revisar": "Antecedentes pertinentes; línea base de todas las componentes; resumen de cambios/impactos; comparación con EIA y adenda anterior; subsanación de observaciones de todos los organismos.",
+   "senales_de_alerta": "Adenda sin línea base completa; observaciones sin respuesta; superficies/impactos incoherentes.",
+   "normas": "D.S. SEIA; normativa de adendas",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería",
+   "observaciones": 8,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Entregar antecedentes y comparación de red de canales, obras hidráulicas y reconfiguración del botadero para evaluar impactos art. 11",
+     "cita": "aumenta la red de canales de contorno, reemplazándolos por un nuevo sistema de obras hidráulicas... no quedando claro si considera la evaluación de la línea base de todas las componentes ambientales involucradas"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Clarificar, caracterizar y analizar todas las obras incorporadas y entregar resumen de cambios e impactos",
+     "cita": "El titular debe clarificar, caracterizar y analizar todas y cada una de las obras que incorpora, y sus impactos sobre en esta etapa del proceso de evaluación"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Dar respuesta satisfactoria a las observaciones de SAG y CONAF y de la SEREMI de Agricultura.",
+     "cita": "El titular debe dar respuesta satisfactoria a todas las observaciones generadas por SAG y CONAF, servicios dependientes del Ministerio de Agricultura y con competencia ambiental."
+    }
+   ]
+  },
+  {
+   "titulo": "Línea base y análisis del suelo",
+   "componente": "suelo",
+   "pregunta": "¿El análisis del recurso suelo incorpora la metodología sectorial aplicable y cuantifica impactos por pérdida o degradación, incluyendo su dimensión biológica y capacidad de sustentar biodiversidad?",
+   "que_revisar": "Línea base de suelo con metodología sectorial, cuantificación de pérdida/degradación, análisis biológico, erosión, compactación, contaminación, materia orgánica y área de influencia delimitada y caracterizada (incluidas obras de adenda).",
+   "senales_de_alerta": "Ausencia de metodología sectorial; línea base sin dimensión biológica; área de influencia del suelo sin delimitación ni cuantificación.",
+   "normas": "Guía sectorial de suelo; D.S. SEIA; normativa de suelos",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, energía, hidráulica",
+   "observaciones": 6,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Realizar actividad de terreno sobre condición biológica del suelo y capacidad de sustentar biodiversidad y servicios ecosistémicos.",
+     "cita": "se solicita una actividad de terreno desde la dimensión espacial del suelo determinando su condición biológica, su capacidad de sustentar biodiversidad y la entrega de servicios ecosistémicos."
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Nuevo estudio de suelo considerando erosión, compactación, contaminación, materia orgánica, biodiversidad y alteración",
+     "cita": "se solicita que en su análisis considere al menos la erosión, compactación, contaminación por sustancias químicas, pérdida de materia orgánica, capacidad de sustentar biodiversidad y alteración de las características biológicas, físicas y q"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar análisis de suelo basado en la Guía de evaluación ambiental del recurso natural suelo del SAG.",
+     "cita": "se solicita que incorpore el análisis basado en la \"Guía de evaluación ambiental: Recurso natural suelo\", elaborada por el Servicio Agrícola y Ganadero"
+    }
+   ]
+  },
+  {
+   "titulo": "Actividades agrícolas/ganaderas: caracterización y cartografía",
+   "componente": "medio_humano",
+   "pregunta": "¿El proyecto caracteriza y cartografía (KMZ/shape) las actividades agrícolas y ganaderas cercanas, incluyendo trayectos productivos y asentamientos?",
+   "que_revisar": "Caracterización y cartografía de actividades ganaderas/agrícolas, asentamientos y trayectos (agricultura familiar, trashumancia) en formato geoespacial.",
+   "senales_de_alerta": "Actividades productivas sin cartografía ni caracterización; ausencia de geolocalización.",
+   "normas": "D.S. SEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Fabriles, energía",
+   "observaciones": 4,
+   "proyectos": 2,
+   "sectores": [
+    "Energia",
+    "Fabriles"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Cartografía KMZ de partes/obras/acciones cercanas a fundo San Luis y actividades ganaderas/agrícolas",
+     "cita": "se solicita al titular, que mediante cartografía (indicar KMZ) señale las partes, obras y acciones del proyecto que se encuentren cercanas al fundo San Luis y a las actividades ganaderas y agrícolas"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Identificar, caracterizar y entregar KMZ de actividades ganaderas y agrícolas si no están caracterizadas",
+     "cita": "De no estar caracterizadas estas actividades ganaderas y agrícolas, se solicita al titular que las identifique, caracterice y entregue el KMZ"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Caracterizar actividad agrícola y ganadera en Pampa Alegre",
+     "cita": "se solita aclarar al titular que caracterice la actividad agrícola y ganadera señalada en el acápite 3.20 Medio Humano del EIA"
+    }
+   ]
+  },
+  {
+   "titulo": "Mitigación de MPS sobre flora y suelo",
+   "componente": "calidad_aire",
+   "pregunta": "¿Las medidas de mitigación de material particulado incluyen acciones que reduzcan efectivamente la dispersión (perimetrado, barreras) y consideran efectos sobre flora, vegetación y suelo, incluida la fase de cierre?",
+   "que_revisar": "Medidas de mitigación de MPS con acciones concretas (perimetrado, barreras, sedimentadores), considerando flora, vegetación y suelo, y actualizadas para obras adicionales del cierre.",
+   "senales_de_alerta": "Medidas genéricas sin acciones concretas; cierre sin MPS ni efectos sobre vegetación/suelo.",
+   "normas": "D.S. 40/2012",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, portuaria, hidráulica",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Presentar medida de mitigación efectiva de MPS sobre flora y vegetación (perimetrado/barreras de dispersión).",
+     "cita": "solicita que presente medida de mitigación que tenga una merma efectiva del material, tales como perimetrado de las actividades donde se realizan la mayor concentración y/o traspaso de material"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar y entregar antecedentes de acciones de cierre que generan MPS sobre formaciones vegetacionales y suelo",
+     "cita": "Se consulta si considera las acciones de cierre que pueden generar material particulado sedimentable (MPS) y puedan afectar las formaciones vegetacionales y suelo, se solicita aclarar y entregar los antecedentes complementarios de estas emi"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Incluir nuevo valor de MPS en fase de cierre (no reutilizar el valor del EIA)",
+     "cita": "en la fase de cierre no considera un nuevo valor del MPS, presentando el mismo valor del EIA, que corresponde a 14,53359 ton/año"
+    }
+   ]
+  },
+  {
+   "titulo": "Apicultura y pastoreo",
+   "componente": "medio_humano",
+   "pregunta": "¿El proyecto evalúa el impacto sobre producción apícola, apiarios cercanos y pérdida de área de pastoreo, con compensación suficiente?",
+   "que_revisar": "Justificación técnica de efectos sobre apicultura y apiarios; evaluación de pérdida de pastoreo y compensación suficiente.",
+   "senales_de_alerta": "Sin evaluación de apicultura/pastoreo; compensación insuficiente o no justificada.",
+   "normas": "D.S. SEIA; art. 11",
+   "gravedad_tipica": "media",
+   "aplica_a": "Energía",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Energia"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Realizar estudio de impacto a la producción apícola de productores en el área de influencia.",
+     "cita": "Se solicita al titular realizar un estudio de impacto a la producción apícola de los productores en su área de influencia tomando en cuenta la pérdida de vegetación de importancia para la recolección"
+    },
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "2",
+     "resumen": "Evaluación técnica y revisión bibliográfica sobre desorientación de abejas y efectos de parques eólicos en apiarios",
+     "cita": "se solicita al titular dar respuesta a la consulta incorporando una evaluación técnica específica sobre los posibles mecanismos de desorientación de abejas asociados a la presencia de aerogeneradores"
+    },
+    {
+     "proyecto": "Parque Fotovoltaico Cristaria Solar",
+     "sector": "Energia",
+     "ronda": "2",
+     "resumen": "Consultar si la medida MC-02 (compra de predio a comunidad indígena) es suficiente para compensar el área de pastoreo afectada.",
+     "cita": "Se consulta si esa medida es suficiente para compensar el área que se deja de utilizar para fines de pastoreo de las comunidades rurales del territorio afecto."
+    }
+   ]
+  },
+  {
+   "titulo": "Apoyos a comunidades y compromisos voluntarios",
+   "componente": "medio_humano",
+   "pregunta": "¿El proyecto especifica plazos y montos de apoyo a comunidades, mecanismos de cumplimiento y considera el tránsito de camiones de ganado y recolectores de leche?",
+   "que_revisar": "Plazos, montos y mecanismos de cumplimiento de apoyos; compromisos voluntarios que consideren tránsito de camiones de ganado y leche; mitigación/compensación para grupos afectados.",
+   "senales_de_alerta": "Compromisos sin plazos ni montos; omisión de tránsito de ganado/leche.",
+   "normas": "D.S. SEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Energía",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Energia"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Especificar tiempo y montos mínimos/máximos de apoyo a comunidades y asegurar cumplimiento.",
+     "cita": "no se menciona el tiempo mínimo y máximo en que se prestará el apoyo, ni montos mínimos ni máximos tentativos de inversión para – con las comunidades"
+    },
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Considerar tránsito de camiones de ganado y recolectores de leche en compromisos voluntarios.",
+     "cita": "el titular tome en cuenta el tránsito de camiones que trasladan ganado desde predios a otros predios o a ferias de comercialización ganadera"
+    },
+    {
+     "proyecto": "Parque Fotovoltaico Cristaria Solar",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Medidas de mitigación y compensación para grupos afectados en actividades productivas (AFC y crianceros)",
+     "cita": "Se solicita que presente medidas de mitigación y compensación para los grupos de personas afectadas en sus actividades productivas desempeñadas en los territorios afectados, tales como AFC y crianceros."
+    }
+   ]
+  },
+  {
+   "titulo": "Destino de excedente de excavación",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿El proyecto define el destino final del excedente de excavación, lugares de depósito, tiempo al aire libre y medidas de resguardo contra polución?",
+   "que_revisar": "Destino final del excedente, lugares de depósito, tiempo al aire libre y medidas de resguardo contra polución.",
+   "senales_de_alerta": "Excedente sin destino definido; depósito sin medidas de resguardo.",
+   "normas": "D.S. SEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Fabriles, hidráulica",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Fabriles",
+    "Hidraulica"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Aclarar disposición final de excedente de excavación y lugares de depósito, tiempo al aire libre y resguardos",
+     "cita": "De no ser posible su disposición por dicha Ordenanza será necesario establecer otro lugar de disposición final, se solicita su aclaración. Además, se solicita que indique los lugares de depósito dentro del proyecto, el tiempo que permanecer"
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Indicar si rocas y pisca serán removidas, cartografía de destino y medidas ambientales para fauna.",
+     "cita": "Respecto de la existencia de rocas y pisca en el área de instalación de faena se solicita indicar si estas serán removidas, en cuyo caso deberá presentar la cartografía del destino de estas, así como las medidas ambientales para la fauna ap"
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Presentar indicadores y medios de verificación de cuantificación de volúmenes de excavación del túnel y definir su destino.",
+     "cita": "Referente a la extracción de material de excavación del túnel se solicita presentar los indicadores y medios de verificación de cuantificación de los volúmenes que se generen y definir el destino de este."
+    }
+   ]
+  },
+  {
+   "titulo": "Escarpe, cubierta vegetal y vegetación protegida",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿Las superficies de escarpe son consistentes entre capítulos y el proyecto presenta plan de intervención de cubierta vegetal con seguimiento, e indica si se cortará vegetación protegida?",
+   "que_revisar": "Consistencia de superficies de escarpe; plan de intervención de cubierta vegetal con seguimiento de recuperación; identificación de vegetación protegida y medidas asociadas.",
+   "senales_de_alerta": "Superficies de escarpe inconsistentes; cubierta vegetal sin plan de intervención.",
+   "normas": "D.S. SEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Fabriles, hidráulica",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Fabriles",
+    "Hidraulica"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Presentar e implementar PICV conforme a parámetros regionales",
+     "cita": "se solicita al titular presentar e implementar un Plan de intervención de la cubierta vegetal (PICV), conforme a los parámetros establecidos a nivel regional"
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Indicar si habrá corte de Quilla en el área de instalación de faena y medidas asociadas.",
+     "cita": "Para el caso del área de instalación de faena, existe presencia de Quilla, se solicita indicar si existirá corte de esta y medidas asociadas en caso favorable."
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Aclarar superficie a escarpar (514.325 m2 vs 47,72 ha)",
+     "cita": "se establece que la superficie total a escarpar ... es de 514.325 m2, no obstante, en el Punto 1.12.9 ... se menciona una superficie total a escarpar de 47,72 há. A partir de lo anterior, se solicita al titular aclarar la superficie a explo"
+    }
+   ]
+  },
+  {
+   "titulo": "Compensación de biodiversidad y bosque nativo",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿Las medidas compensatorias definen balances de pérdidas de biodiversidad y ganancias esperadas, y la superficie de bosque nativo es coherente entre EIA, adendas y solicitudes de organismos?",
+   "que_revisar": "Balances de pérdida/ganancia de biodiversidad según guía SEIA y coherencia de superficie de bosque nativo entre documentos.",
+   "senales_de_alerta": "Compensaciones sin balance cuantitativo; superficies de bosque nativo inconsistentes entre documentos.",
+   "normas": "Guía SEIA de compensación; D.S. SEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería",
+   "observaciones": 2,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar Guía para la Compensación en el SEIA y establecer balances de pérdidas de biodiversidad y ganancias esperadas.",
+     "cita": "incorpore en su análisis y presentación de medidas compensatorias la Guía para la Compensación en el SEIA, donde establezca claramente cuál/es es/son los balances de las pérdidas de biodiversidad y ganancias esperadas"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Aclarar superficie de 8,53 ha (5,88 ha bosque nativo) y coherencia con lo solicitado por organismos",
+     "cita": "no queda claro si el titular en el EIA y en la Adenda anterior no había reconocido que ocuparía una superficie de 8,53 hectáreas, de las cuales 5,88 corresponden a bosque nativo"
+    }
+   ]
+  },
+  {
+   "titulo": "Residuos: disposición final y volúmenes",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El proyecto define la disposición final, características y volúmenes de cenizas y yeso, justifica uso de cenizas como fertilizante y detalla traslado con camiones acondicionados?",
+   "que_revisar": "Sitios de disposición final autorizados y volúmenes; análisis de metales pesados y nutrientes para cenizas como fertilizante; traslado con camiones acondicionados y medidas de aislamiento.",
+   "senales_de_alerta": "Disposición final sin autorización; cenizas sin análisis de metales; traslado sin medidas de aislamiento.",
+   "normas": "Normativa de residuos; D.S. 148/2004",
+   "gravedad_tipica": "media",
+   "aplica_a": "Fabriles",
+   "observaciones": 6,
+   "proyectos": 1,
+   "sectores": [
+    "Fabriles"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Indicar disposición final de cenizas y características/volúmenes según destino",
+     "cita": "se solicita al titular indicar cuál sería la disposición final de este producto de no ser posible llevar a cabo las alternativas que se plantean, ademas de las características y volúmenes a utilizar dependiendo de su destino"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Antecedentes de cenizas como fertilizante: metales pesados, nutrientes, origen, tratamientos, disposición final",
+     "cita": "se solicita al titular señalar mayores antecedentes al respecto, como el contenido de metales pesados, micro y macronutrientes, lugar de origen, tratamientos realizados, lugar de disposición final, conforme a la normativa vigente"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "2",
+     "resumen": "Precisar características de los camiones de traslado de cenizas y forma de aislamiento",
+     "cita": "se requiere precisar las características de estos camiones y forma de aislamiento para que productos como la ceniza no se disperse durante su traslado"
+    }
+   ]
+  },
+  {
+   "titulo": "Suelo: mitigación, acondicionamiento y agrológico",
+   "componente": "suelo",
+   "pregunta": "¿El proyecto contempla medidas de mitigación además de compensación, describe acondicionamiento del terreno y manejo de suelo removido, y presenta estudio agrológico, cartografía y parámetros de monitoreo?",
+   "que_revisar": "Mitigación además de compensación; procedimiento de acondicionamiento y manejo de suelo removido; cartografía del polígono de mejoramiento; parámetros agrológicos y umbrales de monitoreo; estudio agrológico que justifique reclasificación; trazados de caminos justificados y contabilizados.",
+   "senales_de_alerta": "Solo compensación; sin estudio agrológico; trazados de caminos sin justificación.",
+   "normas": "D.S. SEIA; guías agrológicas",
+   "gravedad_tipica": "media",
+   "aplica_a": "Energía",
+   "observaciones": 6,
+   "proyectos": 1,
+   "sectores": [
+    "Energia"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Elaborar estudio agrológico de reclasificación y aclarar plan de uso del suelo mejorado.",
+     "cita": "elaborar y presentar un detallado estudio agrológico que justifique que la medida propuesta permitirá la reclasificación del suelo"
+    },
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Incorporar medidas de mitigación además de compensación de suelos por vida útil indefinida.",
+     "cita": "las intenciones de permanecer indefinidamente implican una afectación de suelo significativa y permanente, por lo que se sugiere incorporar medidas de mitigación además de las medidas de compensación de suelos"
+    },
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Detallar procedimiento de acondicionamiento, manejo de suelo removido y restos vegetales.",
+     "cita": "no se detalla el procedimiento a realizar, no se señala lo que se hará con el suelo removido durante la fase de construcción ni luego en la fase de operación, tampoco lo que pasará con los restos vegetales talados"
+    }
+   ]
+  },
+  {
+   "titulo": "Medidas de flora: trasplante, exclusión e indicadores",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿Las medidas de trasplante, área de exclusión y regeneración/enriquecimiento ecológico justifican individuos afectados, usos de exclusión, especies involucradas e indicadores de éxito que respondan al objetivo?",
+   "que_revisar": "Justificación de individuos a trasplantar con alternativas ante éxito parcial; uso definido para toda la superficie de exclusión; indicadores de éxito específicos por medida.",
+   "senales_de_alerta": "Trasplantes sin justificación de individuos; exclusión sin uso; indicadores genéricos o sin especies.",
+   "normas": "Guía SEIA de flora",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería",
+   "observaciones": 4,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Clarificar por qué sólo 31 individuos serán afectados y definir medida alternativa si no se logra 100% de sobrevivencia",
+     "cita": "se solicita clarifique porque sólo estos serán afectados directamente y no lo restantes... indicar cual será la medida alternativa en caso de no lograr el 100% de éxito en el trasplante"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Revisar indicadores de éxito de la medida de regeneración natural de Porlieria chilensis",
+     "cita": "los indicadores de éxito no se relacionan con la optimización de la medida, por lo que se solicita revisar y proponer alguna que de respuesta al objetivo de la medida propuesta"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Clarificar qué se hará con el resto de la superficie de exclusión (5,88 ha, 24 m2 por guayacán)",
+     "cita": "el titular indica que será de 5,88 hectáreas, y la superficie promedio a utilizar por guayacán es de 24 m2, no queda claro que realizarán con el resto de la superficie"
+    }
+   ]
+  },
+  {
+   "titulo": "Aguas superficiales: bocatomas, canales y área influencia",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El proyecto presenta cartografía de bocatomas y canales paralelos, área de influencia del área de riego (incluyendo eventos sin agua) y evalúa factibilidad de desernadores de mayores dimensiones?",
+   "que_revisar": "Cartografía de bocatomas y canales paralelos (kmz/shp); área de influencia del riego incluyendo eventos sin agua; evaluación de desernadores de mayores dimensiones.",
+   "senales_de_alerta": "Bocatomas sin cartografía; área de influencia sin eventos sin agua; desernadores sin evaluación.",
+   "normas": "D.S. SEIA",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Hidráulica",
+   "observaciones": 4,
+   "proyectos": 1,
+   "sectores": [
+    "Hidraulica"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Señalar si es factible contar con desernadores de mayores dimensiones que cumplan el objetivo de llegar a la zona de captación con aguas de menor turbiedad.",
+     "cita": "En relación al objetivo del proyecto, esto es la turbiedad excesiva del agua del río Maipo, se solicita señalar si es factible contar con desernadores de mayores dimensiones que cumplan con el objetivo propuesto de llegar a la zona de capta"
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Presentar información cartográfica (kmz/shape) de bocatomas existentes en el área del proyecto y su área de influencia.",
+     "cita": "En relación con la infraestructura hídrica, se solicita presentar la información cartográfica (kmz/shape) que indique la ubicación de las bocatomas existentes en el área del proyecto y en el área de influencia de este."
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Presentar área de influencia referida al área de riego del canal La Sirena (kmz/shp) considerando eventos sin agua para riego.",
+     "cita": "Para el caso de Canal La Sirena, se solicita presentar el área de influencia del proyecto, referida al área riego de este, en formato kmz/shap, considerando los eventos en que el canal no contará con agua para el riego."
+    }
+   ]
+  },
+  {
+   "titulo": "Reubicación de sustrato y liberación de fauna",
+   "componente": "fauna",
+   "pregunta": "¿Las medidas de reubicación de sustrato y liberación de individuos indican destino, cartografía, período de reproducción y necesidad de marcaje?",
+   "que_revisar": "Lugar de destino y cartografía de sustrato; sitio de liberación, período de reproducción, mejoramiento/acondicionamiento del sitio y justificación de marcaje.",
+   "senales_de_alerta": "Sustrato/liberación sin destino ni cartografía; liberación sin considerar período reproductivo.",
+   "normas": "D.S. SEIA",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Hidráulica",
+   "observaciones": 4,
+   "proyectos": 1,
+   "sectores": [
+    "Hidraulica"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Identificar sitio de destino de liberación (kmz/shp) y comprometer que la medida se efectúe fuera del período de reproducción de la especie.",
+     "cita": "Referente a la propuesta de la medida C-CN-FAUI-1: Solicitud de PAS 146, se indica que los individuos serán liberados en un ambiente similar al cual sería capturado. Al respecto se solicita identificar el sitio de destino, incorporar la ubi"
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Indicar lugar de destino de la medida C-CV-LIQ-1 e incorporar cartografía kmz/shp.",
+     "cita": "El titular propone la medida C-CV-LIQ-1: Reubicación de los elementos que sean utilizados como sustrato para la especie Caloplaca tucumanensi. Al respecto se solicita indicar el lugar de destino de la realización de la medida e incorporar l"
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Indicar si se contempla mejoramiento, acondicionamiento u otra acción sobre el sitio de destino de la medida C-CN-FAUI-1.",
+     "cita": "Se solicita indicar si se contempla efectuar mejoramiento, acondicionamiento u otra acción sobre el sitio de destino de la medida C-CN-FAUI-1."
+    }
+   ]
+  },
+  {
+   "titulo": "Cierre: medidas y evaluación individual",
+   "componente": "general",
+   "pregunta": "¿La tabla de medidas de cierre distingue acciones mantenidas del plan aprobado y nuevas, y cada acción fue evaluada individualmente con su área de influencia por componente?",
+   "que_revisar": "Tabla de cierre diferenciando acciones mantenidas vs nuevas; evaluación individual de cada acción con área de influencia por componente.",
+   "senales_de_alerta": "Tabla de cierre sin distinción; acciones sin evaluación individual.",
+   "normas": "D.S. SEIA; plan de cierre aprobado",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Completar Tabla 1-17 con acciones de cierre mantenidas de lo aprobado en R.E. 242/2008 y lo complementario del presente proyecto",
+     "cita": "Se solicita al titular que complemente la Tabla 1-17. Medidas de Cierre Mina Cardenilla, puesto que no es claro cuales son las acciones que mantendrá de lo evaluado y aprobado por la Resolución Exenta N° 242/2008"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar si cada cierre (canteras, botaderos, campamento, almacenes, plataforma, piscina, caminos) fue evaluado con área de influencia",
+     "cita": "el titular describe varias acciones y actividades que son parte del presente proyecto, se consulta si se evaluaron en su merito cada una de ellas, vale decir indicando área de influencia para las distintas componentes ambientales"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar si canales de contorno, bodega de residuos y patio de riles están en el plan de cierre original o son nuevas",
+     "cita": "Implementación de los canales de contorno del open-pit y botaderos existentes; Construcción de Bodega de Residuos Domésticos y Peligrosos; y Patio de Rises, Se consulta al titular si estas actividades están consideradas en el Plan de Cierre"
+    }
+   ]
+  },
+  {
+   "titulo": "Biomasa: origen y medidas sanitarias",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿El proyecto identifica el origen de la biomasa y define medidas sanitarias (inspección previa, muestreo y criterios de detección de plagas) para evitar propagación al bosque nativo?",
+   "que_revisar": "Origen de biomasa; plan de manejo forestal con medidas sanitarias; inspección previa al desembarque con metodología de muestreo y criterios de detección de plagas.",
+   "senales_de_alerta": "Origen de biomasa no identificado; medidas sanitarias sin metodología.",
+   "normas": "Guías de manejo forestal",
+   "gravedad_tipica": "media",
+   "aplica_a": "Fabriles",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Fabriles"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Identificar lugar de adquisición de biomasa y medidas sanitarias contra plagas",
+     "cita": "se solicita al titular identificar el lugar de donde se adquiere el material y cuáles son las medidas de resguardo sanitarias que se contemplan para evitar la propagación de plagas"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "2",
+     "resumen": "Complementar cómo el plan de manejo forestal evitará propagación de plagas/enfermedades desde el origen de la biomasa",
+     "cita": "Se solicita al titular complementar como las medidas que se plantearán en el plan de manejo forestal, evitará la propagación de plagas y/o enfermedades desde el lugar de origen de la biomasa"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "2",
+     "resumen": "Detallar metodología y criterios de muestreo de inspección previa de biomasa en desembarque",
+     "cita": "se solicita detallar metodología a utilizar y explicar los criterios que utilizaría para realizar este muestreo"
+    }
+   ]
+  },
+  {
+   "titulo": "Efectos art. 11 sobre sistemas de vida",
+   "componente": "medio_humano",
+   "pregunta": "¿El proyecto descarta efectos del art. 11 sobre sistemas de vida de agricultores y ganaderos, incluyendo sinergias negativas del cambio climático?",
+   "que_revisar": "Análisis de efectos del art. 11 sobre sistemas de vida y descarte de impactos, considerando sinergias del cambio climático.",
+   "senales_de_alerta": "Ausencia de análisis de art. 11 o descarte sin sustento técnico.",
+   "normas": "Art. 11 D.S. SEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Fabriles, energía",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Fabriles"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Análisis art. 7 literal a) DS 40/2012 descartando efectos art. 11 sobre sistemas de vida de agricultores y ganaderos",
+     "cita": "se solicita al titular realice el análisis del artículo 7 literal a) del D.S 40/2012 del MMA, de tal forma descartar posibles efectos, características o circunstancias del artículo 11 de la Ley 19300 sobre los sistemas de vida y costumbres "
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Evaluar sinergias negativas (cambio climático) sobre sistemas de vida y análisis art. 7 literal a) DS 40/2012",
+     "cita": "Se solicita al titular evaluar las posibles sinergias negativas que puedan afectar a los sistemas de vida y costumbres de grupos humanos... considerando la situación sin proyecto y futura"
+    }
+   ]
+  },
+  {
+   "titulo": "Cambio climático y captación de CO2",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿El análisis de cambio climático cita fuentes que respaldan proyecciones de precipitación y efectos sobre biodiversidad, y define criterios para seleccionar opciones de captación/obtención de CO2?",
+   "que_revisar": "Fuentes respaldando proyecciones de precipitación y efectos sobre biodiversidad; criterios para selección de opciones de captación/obtención de CO2 y posibilidad de operación simultánea.",
+   "senales_de_alerta": "Proyecciones sin fuentes; criterios de captación de CO2 ausentes.",
+   "normas": "Guías de cambio climático SEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Fabriles",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Fabriles"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Indicar fuente para afirmar aumento de precipitaciones y riesgo muy bajo de pérdida de flora y fauna",
+     "cita": "se solicita al titular indicar cual es la fuente utilizada para indicar que existirá un aumento en las precipitaciones y por ende el riesgo es muy bajo"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Señalar parámetros para elegir entre opciones de obtención de CO2 y si pueden actuar en paralelo",
+     "cita": "se solicita al titular señalar bajo que parámetros se contempla utilizar una u otra opción, además de aclarar si pueden actuar en forma paralela para su almacenamiento"
+    }
+   ]
+  },
+  {
+   "titulo": "Cartografía de obras y predios",
+   "componente": "general",
+   "pregunta": "¿El proyecto indica dimensiones y temporalidad de frentes de trabajo, cartografía de predios afectados, uso actual del suelo y zonificación según plan regulador?",
+   "que_revisar": "Dimensiones y temporalidad de frentes de trabajo; cartografía de predios afectados, uso actual del suelo y zonificación.",
+   "senales_de_alerta": "Frentes de trabajo sin dimensiones/temporalidad; predios sin cartografía ni zonificación.",
+   "normas": "D.S. SEIA; planes reguladores",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Hidráulica",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Hidraulica"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Indicar dimensiones y temporalidad de frentes de trabajo y cartografía aproximada de ubicación y dimensiones.",
+     "cita": "Respecto del frente de trabajo, se solicita indicar las dimensiones y temporalidad de estas. Presentar una cartografía aproximada de la ubicación y dimensiones de cada una de estas."
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Presentar cartografía de roles prediales afectados, uso actual del suelo y zonificación según Plan Regulador Metropolitano.",
+     "cita": "Se solicita presentar la cartografía de los roles prediales que se verían afectados por la construcción del proyecto, indicando el uso actual del suelo, y la zonificación de acuerdo con la planificación establecida por el Plan Regulador Met"
+    }
+   ]
+  },
+  {
+   "titulo": "Solución excepcional: parámetros y duración",
+   "componente": "general",
+   "pregunta": "¿El proyecto define parámetros objetivos y verificables para activar la solución excepcional y justifica la duración del uso de la solución como proyecto?",
+   "que_revisar": "Parámetros objetivos y verificables (y verificación en línea) para activar la solución; justificación técnica de la duración del uso.",
+   "senales_de_alerta": "Parámetros vagos o no verificables; duración sin justificación.",
+   "normas": "D.S. SEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Hidráulica",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Hidraulica"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Presentar parámetros objetivos cuantificables y verificables para fiscalizar el inicio de operación y verificar si son verificables on-line.",
+     "cita": "En Relación con la excepcionalidad de uso de este proyecto como solución a eventos de extrema turbidez, se solicita presentar los parámetros objetivos cuantificables y verificables que permitan fiscalizar que el inicio de su operación está "
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Indicar antecedentes relativos a la justificación de la duración del uso de la captación en Lajas como proyecto.",
+     "cita": "De acuerdo con lo anterior, se solicita indicar y presentar los antecedentes relativos a la justificación de la duración del uso de esta solución (captación en las Lajas) como proyecto."
+    }
+   ]
+  },
+  {
+   "titulo": "Dinámica poblacional y hábitat de fauna",
+   "componente": "fauna",
+   "pregunta": "¿El proyecto cuenta con estudio de dinámica poblacional de especies de fauna relevantes para verificar si su hábitat es afectado?",
+   "que_revisar": "Estudio de dinámica poblacional de especies relevantes y evaluación de afectación de hábitat.",
+   "senales_de_alerta": "Sin estudio de dinámica poblacional; hábitat sin evaluación.",
+   "normas": "Guía SEIA de fauna",
+   "gravedad_tipica": "media",
+   "aplica_a": "Portuaria",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Presentar análisis o estudio de dinámica poblacional de Lama guanicoe para verificar afectación de su hábitat.",
+     "cita": "Se solicita que presente análisis o estudio de dinámica poblacional de la especie Lama guanicoe, para verificar si el proyecto afecta a su hábitat."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Presentar análisis o estudio de dinámica poblacional de Lama guanicoe para verificar afectación a su hábitat.",
+     "cita": "Se solicita que presente análisis o estudio de dinámica poblacional de la especie Lama guanicoe, para verificar si el proyecto afecta a su hábitat"
+    }
+   ]
+  },
+  {
+   "titulo": "Recursos naturales a intervenir",
+   "componente": "suelo",
+   "pregunta": "¿Las tablas de recursos naturales a intervenir incluyen suelo, flora/vegetación y fauna?",
+   "que_revisar": "Tabla de recursos naturales con suelo, flora/vegetación y fauna, con superficies y volúmenes.",
+   "senales_de_alerta": "Tablas que omiten suelo o fauna.",
+   "normas": "D.S. SEIA",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Minería",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Incluir suelo, flora/vegetación y fauna como recursos naturales a intervenir en Tablas 11 y 12",
+     "cita": "el titular debe considerar en las Tablas 11 y 12, como recurso natural a intervenir y/o explotar, el suelo, flora y vegetación, y fauna"
+    }
+   ]
+  },
+  {
+   "titulo": "Impactos sobre cultivos y agricultores",
+   "componente": "medio_humano",
+   "pregunta": "¿El análisis de área de influencia considera la dispersión de material particulado sobre cultivos agrícolas y los impactos sobre agricultores?",
+   "que_revisar": "Análisis de dispersión de MPS sobre cultivos y valoración de impactos sobre agricultores en el área de influencia.",
+   "senales_de_alerta": "Área de influencia sin considerar cultivos ni agricultores afectados.",
+   "normas": "D.S. SEIA; art. 11",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Analizar dispersión de MPS sobre cultivos agrícolas, formaciones vegetales y suelo; caracterizar área de influencia e impactos sobre agricultores",
+     "cita": "Se solicita al titular que analice la dispersión del material particulado sedimentable (MPS) sobre los cultivos agrícolas, formaciones vegetales y suelo, para poder caracterizar el área de influencia y por los posibles impactos sobre los ag"
+    }
+   ]
+  },
+  {
+   "titulo": "Reparación de suelo y descompactación",
+   "componente": "suelo",
+   "pregunta": "¿La medida de reparación de suelo justifica la profundidad de descompactación, la compactación generada y presenta indicadores de mejoramiento?",
+   "que_revisar": "Justificación de profundidad de descompactación y compactación generada; indicadores de mejoramiento.",
+   "senales_de_alerta": "Reparación sin justificación de profundidad ni indicadores.",
+   "normas": "D.S. SEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Hidráulica",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Hidraulica"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Justificar profundidad de descompactación con arado cincel, compactación generada y presentar indicadores de cambio/mejoramiento del suelo.",
+     "cita": "El titular propone una medida de reparación para el impacto significativo que el proyecto genera sobre 2,09 ha de suelo de clase de capacidad de uso III. Al respecto, se propone la reparación del suelo mediante la descompactación con arado "
+    }
+   ]
+  },
+  {
+   "titulo": "Corredor biológico",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿La medida de corredor biológico presenta alcance e indicadores de éxito por etapa del proyecto (construcción, operación y cierre)?",
+   "que_revisar": "Alcance y indicadores de éxito por etapa (construcción, operación, cierre).",
+   "senales_de_alerta": "Corredor sin indicadores por etapa.",
+   "normas": "Guía SEIA de flora",
+   "gravedad_tipica": "media",
+   "aplica_a": "Energía",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Energia"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Parque Fotovoltaico Cristaria Solar",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Mayor información sobre alcance e indicadores de éxito de la medida MM-02 Corredor Biológico en etapas de construcción, operación y cierre",
+     "cita": "Se solicita que presente mayor información en cuanto a la medida de MM-02 de \"Corredor Biológico\", en lo que respecta a su grado de alcance, indicadores éxito de ésta en el tiempo de duración del proyecto, contemplando etapas de Construcció"
+    }
+   ]
+  },
+  {
+   "titulo": "Capacidad del suelo sustentar biodiversidad",
+   "componente": "suelo",
+   "pregunta": "¿El análisis de capacidad del suelo de sustentar biodiversidad considera las diferencias ambientales entre los sectores donde se emplazarán las obras?",
+   "que_revisar": "Análisis de capacidad del suelo por sector, considerando diferencias ambientales.",
+   "senales_de_alerta": "Capacidad de biodiversidad sin diferenciación por sector.",
+   "normas": "Guía SEIA de suelo",
+   "gravedad_tipica": "media",
+   "aplica_a": "Portuaria",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Considerar diferencias entre zona costera y planicies desérticas al evaluar capacidad del suelo de sustentar biodiversidad",
+     "cita": "el análisis efectuado para evaluar su capacidad de sustentar biodiversidad, fue realizado en base a la caracterización física del suelo sin considerar en este análisis las diferencias existentes en los sectores en los cuales se emplazarán l"
+    }
+   ]
+  },
+  {
+   "titulo": "Correas transportadoras: mitigación flora/fauna",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿El plan de medidas incluye mitigación para los efectos de las correas transportadoras sobre flora, vegetación y fauna, incluidas especies en estado de conservación?",
+   "que_revisar": "Mitigación para efectos de correas sobre flora, vegetación y fauna, incluyendo especies en estado de conservación.",
+   "senales_de_alerta": "Correas sin mitigación de flora/fauna o sin considerar especies en conservación.",
+   "normas": "D.S. SEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Portuaria",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Incorporar medidas de mitigación para efectos de correas transportadoras de graneles limpios sobre flora y fauna",
+     "cita": "Se solicita que incorpore medidas de mitigación para los posibles efectos de las correas transportadoras de material de graneles limpios que pueda generar MPS sobre los recursos naturales, en lo que respecta flora y vegetación de Desierto F"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,863 @@
+{
+ "entidad": "SEREMI Salud",
+ "estadisticas": {
+  "observaciones": 580,
+  "proyectos_con_observaciones": 11,
+  "proyectos_analizados": 11,
+  "obs_por_proyecto": 52.7,
+  "por_ronda": {
+   "1": 398,
+   "2": 150,
+   "3": 32
+  },
+  "gravedad": {
+   "baja": 75,
+   "media": 409,
+   "alta": 96
+  },
+  "pct_reiteracion": 3,
+  "componentes": [
+   [
+    "residuos_sustancias",
+    339
+   ],
+   [
+    "calidad_aire",
+    91
+   ],
+   [
+    "general",
+    44
+   ],
+   [
+    "ruido_vibraciones",
+    31
+   ],
+   [
+    "aguas_superficiales",
+    24
+   ],
+   [
+    "riesgos_naturales",
+    22
+   ],
+   [
+    "medio_humano",
+    10
+   ],
+   [
+    "hidrogeologia",
+    8
+   ]
+  ],
+  "capitulos": [
+   [
+    "pas",
+    308
+   ],
+   [
+    "descripcion_proyecto",
+    100
+   ],
+   [
+    "normativa",
+    84
+   ],
+   [
+    "medidas",
+    26
+   ],
+   [
+    "art11",
+    24
+   ],
+   [
+    "prediccion_impactos",
+    14
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    156
+   ],
+   [
+    "Energia",
+    142
+   ],
+   [
+    "Fabriles",
+    139
+   ],
+   [
+    "Portuaria",
+    59
+   ],
+   [
+    "Hidraulica",
+    34
+   ],
+   [
+    "Saneamiento",
+    30
+   ],
+   [
+    "Inmobiliarios",
+    20
+   ]
+  ],
+  "normas": [
+   [
+    "DS 95 art. 5 letra a)",
+    20
+   ],
+   [
+    "art. 138 Reglamento SEIA",
+    14
+   ],
+   [
+    "art. 140 Reglamento SEIA",
+    12
+   ],
+   [
+    "RCA 311/2017",
+    10
+   ],
+   [
+    "art. 142 Reglamento SEIA",
+    10
+   ],
+   [
+    "DS 46/2002",
+    6
+   ],
+   [
+    "Guías de calidad del aire de la OMS 2005",
+    5
+   ],
+   [
+    "DS 43/2015",
+    5
+   ],
+   [
+    "DS N°4 Reglamento sobre el Manejo de Lodos Generados en Planta de Tratamiento de Aguas Servidas",
+    5
+   ],
+   [
+    "DS 144/1961 del MINSAL",
+    5
+   ],
+   [
+    "DS 40 art. 161",
+    4
+   ],
+   [
+    "Ley REP",
+    3
+   ]
+  ],
+  "obras": [
+   [
+    "planta desalinizadora",
+    26
+   ],
+   [
+    "PTAS",
+    25
+   ],
+   [
+    "sector mina",
+    23
+   ],
+   [
+    "lodos",
+    17
+   ],
+   [
+    "residuos peligrosos",
+    11
+   ],
+   [
+    "sistemas tratamiento aguas servidas",
+    11
+   ],
+   [
+    "plan de emergencia",
+    10
+   ],
+   [
+    "almacenamiento RESPEL",
+    8
+   ],
+   [
+    "bodegas residuos peligrosos",
+    8
+   ],
+   [
+    "planta de hormigón",
+    7
+   ],
+   [
+    "sistemas de tratamiento de aguas servidas",
+    7
+   ],
+   [
+    "planes de contingencia",
+    7
+   ]
+  ],
+  "pas": [
+   [
+    "138",
+    115
+   ],
+   [
+    "140",
+    92
+   ],
+   [
+    "142",
+    63
+   ],
+   [
+    "161",
+    26
+   ],
+   [
+    "139",
+    11
+   ],
+   [
+    "141",
+    4
+   ],
+   [
+    "126",
+    3
+   ],
+   [
+    "PRO 161",
+    1
+   ]
+  ]
+ },
+ "cobertura_pct": 100,
+ "checklist": [
+  {
+   "titulo": "Residuos peligrosos: clasificación, almacenamiento y bodegas",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El PAS identifica, cuantifica y clasifica cada residuo peligroso por instalación y fase, con planos, contención, ventilación, distanciamientos, frecuencia y destino de retiro, transporte autorizado, registro bajo Ley REP y bodegas con capacidad, autorización, resistencia al fuego y carga combustible?",
+   "que_revisar": "Clasificación por fase, planos y características constructivas, contención/ventilación, bodegas (capacidad, autorización, distanciamiento, resistencia al fuego), retiro diario o permisos transitorios, registros y salida",
+   "senales_de_alerta": "Sin clasificación por fase, bodegas sin autorización, sin registro de salida, retiro sin destino",
+   "normas": "Ley REP, DS 148/2004, DS 43/2015",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, Fabril, portuaria, inmobiliarios, hidráulica, energía",
+   "observaciones": 158,
+   "proyectos": 11,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Hidraulica",
+    "Inmobiliarios",
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Llevar RESPEL diariamente a patio o autorizar sitios de tránsito; revisar plan de manejo DS 148",
+     "cita": "los residuos peligrosos deben ser llevados diariamente a patio de almacenamiento de residuos peligrosos o deberá autorizar los sitios de transito para almacenamiento temporal este tipo de residuos, dado lo anterior debe revisar y actualizar"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Llevar RESPEL diariamente a patio o autorizar sitios de tránsito; revisar plan de manejo DS 148",
+     "cita": "los residuos peligrosos deben ser llevados diariamente a patio de almacenamiento de residuos peligrosos o deberá autorizar los sitios de transito para almacenamiento temporal este tipo de residuos, dado lo anterior debe revisar y actualizar"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Llevar RESPEL diariamente a patio o autorizar sitios de tránsito; revisar plan de manejo DS 148",
+     "cita": "los residuos peligrosos deben ser llevados diariamente a patio de almacenamiento de residuos peligrosos o deberá autorizar los sitios de transito para almacenamiento temporal este tipo de residuos, dado lo anterior debe revisar y actualizar"
+    }
+   ]
+  },
+  {
+   "titulo": "Calidad del aire: línea base, modelación y emisiones",
+   "componente": "calidad_aire",
+   "pregunta": "¿El EIA/DIA evalúa impactos de MP10/MP2.5 y emisiones de todas las líneas de proceso y fases, con línea base de al menos un año, modelación acorde a condiciones locales, medidas de control justificadas (regadío, humectación, pantallas, coberturas, lavado de ruedas, carga cubierta), RETC, verificación de efectividad y contingencias ante sobrepaso de límites?",
+   "que_revisar": "Línea base ≥1 año, modelación y tablas/anexos coherentes, medidas de control y eficiencia, alternativas (p. ej. remoción de relaves), emisiones de generadores, verificación y contingencias",
+   "senales_de_alerta": "Línea base insuficiente, modelación sin humedad/fino local, medidas sin eficiencia ni verificación, emisiones no declaradas",
+   "normas": "DS 95/2017, NCh 1333",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, Fabril, portuaria, obras con emisiones de MP",
+   "observaciones": 91,
+   "proyectos": 8,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Inmobiliarios",
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar efectos en salud y mitigar/compensar MP10 construcción",
+     "cita": "debe considerar los efectos que genera sobre la salud de población, de acuerdo al artículo 5 letra a) y mitigar y compensar el impacto generado en la calidad del aire"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar efectos en salud y mitigar/compensar MP10 anual construcción",
+     "cita": "debe considerar los efectos que genera sobre la salud de población, de acuerdo al artículo 5 letra a) y mitigar y compensar el impacto generado en la calidad del aire"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar efectos en salud y mitigar/compensar MP2.5 P98 construcción",
+     "cita": "debe considerar los efectos que genera sobre la salud de población, de acuerdo al artículo 5 letra a) y mitigar y compensar el impacto generado en la calidad del aire"
+    }
+   ]
+  },
+  {
+   "titulo": "Ruido y vibraciones",
+   "componente": "ruido_vibraciones",
+   "pregunta": "¿La evaluación de ruido y vibraciones considera todas las obras del cronograma, receptores, frentes de trabajo, niveles de fondo en peor escenario, cumplimiento nocturno, mitigación, seguimiento, alternativas a tronaduras y sombra parpadeante?",
+   "que_revisar": "Receptores y frentes de trabajo, norma aplicable y variables de entrada del modelo, mitigación y seguimiento con verificadores, aerogeneradores detenidos y receptores resguardados",
+   "senales_de_alerta": "Solo ruido de fondo, sin receptores sensibles nocturnos, sin seguimiento ni alternativas a tronaduras",
+   "normas": "DS 146/2018, NCh 1333",
+   "gravedad_tipica": "media",
+   "aplica_a": "Portuaria, minería, inmobiliarios, hidráulica, energía, saneamiento",
+   "observaciones": 32,
+   "proyectos": 8,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Hidraulica",
+    "Inmobiliarios",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Adjuntar antecedentes que validen ruido de fondo (condición menor ruido, al interior de propiedad, sin ruidos ocasionales).",
+     "cita": "el titular deberá adjuntar todos los antecedentes que permitan validar que los valores registrados representan la condición de menor ruido de fondo de cada receptor"
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "2",
+     "resumen": "Aclarar uso de explosivos en R4 y R6 y estimar ruido con alternativa",
+     "cita": "no se ha planteado una alternativa al no uso de tronaduras para la realización de las obras que lo requieran, lo que se necesita ampliar la información"
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "2",
+     "resumen": "Aclarar uso de explosivos en R4 y R6 y estimar vibraciones con alternativa",
+     "cita": "no se ha planteado una alternativa al no uso de tronaduras para la realización de las obras que lo requieran, lo que se necesita ampliar la información y complementar lo declarado, así como estimar el nivel de vibraciones"
+    }
+   ]
+  },
+  {
+   "titulo": "Aguas servidas, efluentes y reutilización",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El proyecto presenta balance de flujos, caracterización del efluente, permisos, capacidad y disposición final del sistema de tratamiento de aguas servidas, reutilización de aguas grises/efluentes y cumplimiento de NCH 1333 y DS 40/2022?",
+   "que_revisar": "Balance de flujos, caracterización y permisos de efluente, capacidad y fase de operación, reutilización de aguas grises/humectación, registros y punto de descarga",
+   "senales_de_alerta": "Sin balance, efluente sin caracterización, reutilización sin control de plazos, descarga sin acreditación",
+   "normas": "NCH 1333, DS 40/2022",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, Fabril, portuaria, hidráulica, energía",
+   "observaciones": 71,
+   "proyectos": 7,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Hidraulica",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "2",
+     "resumen": "Aguas servidas no autorizadas para transporte; disponer en lugar de generación",
+     "cita": "el transporte de aguas servidas no está autorizado por la legislación vigente, debiendo disponer de estas en el lugar de generación"
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Especificar alternativa de disposición final de aguas servidas en cada instalación de faena; limpia fosas no viable.",
+     "cita": "el titular deberá especificar cuál será la alternativa a implementar para la disposición final de aguas servidas en cada instalación de faenas"
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "2",
+     "resumen": "Tramitar PAS 138 y proponer sistema de tratamiento y disposición de aguas servidas en el terreno",
+     "cita": "se solicita tramitar el respetivo PAS 138 para los sistemas tratamiento de aguas servidas de cada instalación de faenas (1 y 2) proyectado"
+    }
+   ]
+  },
+  {
+   "titulo": "Residuos no peligrosos y asimilables",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El EIA/DIA cuantifica, segrega y describe el manejo de residuos no peligrosos y asimilables a domiciliarios, con sitios de almacenamiento (piso sólido, cierre perimetral), frecuencia de retiro y disposición final en relleno sanitario?",
+   "que_revisar": "Cuantificación y segregación, sitios de almacenamiento, retiro, disposición final, botaderos de construcción/demolición con autorizaciones sanitarias",
+   "senales_de_alerta": "Sin segregación, sitios sin piso sólido, retiro sin frecuencia, disposición final no acreditada",
+   "normas": "DS 148/2004, Ley REP",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, Fabril, proyectos con RSD/RSINP",
+   "observaciones": 65,
+   "proyectos": 6,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Presentar antecedentes técnicos y formales del PAS 141 solicitados en Oficios 0901/2023 y 0478/2024, Circular B32/014 y DS 189/08.",
+     "cita": "Se reitera nuevamente al titular que debe presentar todos los antecedentes técnicos y formales del presente PAS solicitados en el Oficio Nº 0901/2023 y 0478/2024, de pronunciamientos al EIA por parte de esta Autoridad Sanitaria y en concord"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Detallar almacenamiento, seguridad y manejo de biomasa forestal y solicitar permiso 140",
+     "cita": "la biomasa forestal constituye un residuo no peligroso y como tal, las operaciones de manejo contempladas en el proyecto (transporte, almacenamiento y eliminación mediante incineración), deben cumplir con lo establecido en la normativa sani"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Entregar desglose de información y planos para polígono en depósito Norte",
+     "cita": "se solicita el mismo desglose de información y planos para el polígono en el depósito de estériles Norte"
+    }
+   ]
+  },
+  {
+   "titulo": "Residuos líquidos, RILES, lodos y PTAS/fosas sépticas",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El proyecto detalla tratamiento, almacenamiento y eliminación de residuos líquidos, sales deshidratadas, lodos y lodos de PTAS, con caracterización, infraestructura, destino final y distanciamiento de fosas sépticas y PTAS?",
+   "que_revisar": "Caracterización (tipo A/B, calidad, cantidad), secado/tratamiento, infraestructura asociada, DS 4 para RISNP, profundidad de napa, destino final y contingencias de PTAS/fosas, transporte y disposición final de lodos/yeso/concentrado de sal",
+   "senales_de_alerta": "Sin caracterización, PTAS sin distanciamiento, lodos sin destino, fosas sin análisis de napa",
+   "normas": "DS 4/2001, DS 594/99",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, Fabril, energía, portuaria con PTAS",
+   "observaciones": 41,
+   "proyectos": 6,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Hidraulica",
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Detallar tratamiento, almacenamiento y eliminación de sales deshidratadas ZLD",
+     "cita": "estas sales deshidratadas corresponden a un residuo generado en el proceso, por lo tanto, todas las operaciones de manejo (tratamiento, almacenamiento, transporte, valorización o disposición final, deben cumplir con las disposiciones sanita"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Presentar memoria de cálculo de piscinas de evaporación y medidas de seguridad de ácido clorhídrico e hidróxido de sodio",
+     "cita": "el titular no presenta una memoria de cálculo con el detalle del dimensionamiento de las piscinas de evaporación"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Considerar lodos MBR como residuos peligrosos y monitorear líquidos",
+     "cita": "los lodos generados en este sistema deberán ser considerados residuos peligrosos, debiendo cumplir con las exigencias y requisitos establecidos en el DS148/2003"
+    }
+   ]
+  },
+  {
+   "titulo": "Riesgos naturales, emplazamiento y emergencias",
+   "componente": "riesgos_naturales",
+   "pregunta": "¿El proyecto cuenta con protocolos ante sismos de gran intensidad con maremoto, análisis de riesgo de instalaciones de sustancias peligrosas, distanciamientos adecuados y planes de emergencia con vías de comunicación y acciones para sitios de almacenamiento y transporte?",
+   "que_revisar": "Protocolos sismo/maremoto, DS 43/2015 para almacenamiento, distanciamiento a construcciones/deslindes/cursos de agua, líneas de conexión y puntos críticos, extinción y control de incendios",
+   "senales_de_alerta": "Sin protocolo de maremoto, almacenamiento sin análisis de riesgo, distanciamientos insuficientes",
+   "normas": "DS 43/2015, DS 594/99",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Portuaria, minería, Fabril, saneamiento",
+   "observaciones": 36,
+   "proyectos": 6,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Indicar protocolos de seguridad ante sismo de gran intensidad con maremoto, en construcción y operación.",
+     "cita": "se solicita al proponente indicar la existencia de protocolos de seguridad, en caso de producirse un sismo de gran intensidad con posterior generación de maremoto"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Procedimiento ante incidente con cargas peligrosas generando residuos peligrosos de afectación marina.",
+     "cita": "Procedimiento en caso de incidente con cargas peligrosas, que por consiguiente generasen residuos peligrosos los cuales tuviesen área de afectación marina"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Detallar plano de planta, distanciamientos, sustancias almacenadas y sistemas de control de riesgos",
+     "cita": "el titular presenta plano de planta de e-combustible figura 1-11, este no detalla información relevante para realizar evaluación de riesgo"
+    }
+   ]
+  },
+  {
+   "titulo": "Consistencia documental, PAS y planos",
+   "componente": "general",
+   "pregunta": "¿Los datos declarados son consistentes entre el EIA, el anexo PAS y los anexos de riesgo/modelación, y se presentan planos de emplazamiento y planta, superficies, memoria técnica de procesos, antecedentes para otorgamiento y diferencias RCA vs presentación aclaradas?",
+   "que_revisar": "Consistencia EIA/PAS/anexos, unidades de medida, planos legibles y completos, superficies, memoria técnica, diferencias RCA vs presentación",
+   "senales_de_alerta": "Datos inconsistentes, planos ilegibles, RCA sin aclarar",
+   "normas": "DS 594/99",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, Fabril, saneamiento, inmobiliarios",
+   "observaciones": 32,
+   "proyectos": 6,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Inmobiliarios",
+    "Mineria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Describir obras y partes de la entrega en inmueble del usuario e procesos intermedios, incl. remineralización, según literal o.3",
+     "cita": "no se han descrito las obras y partes que consideren la entrega en inmueble del usuario y sus procesos intermedios, incluido la re mineralización del agua generada en la PTOI"
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Pendientes PAS 139, 140, 142 y PRO 161 hasta presentar información faltante",
+     "cita": "quedan pendientes los P.A.S. Nº139, 140 y 142, así mismo, quedará pendiente el PRO Nº161"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar inconsistencia entre 1827 trabajadores (Capítulo 1) y 2959 (Tabla 2.11 Anexo PAS 138).",
+     "cita": "se solicita aclarar lo indicado en el punto 6.5 del “Capítulo 1 – Descripción del Proyecto”, en cuanto a la cantidad de trabajadores..."
+    }
+   ]
+  },
+  {
+   "titulo": "Energía, cambio climático y campos electromagnéticos",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿El proyecto evalúa refrigerantes con PCA elevado, alternativas con PCA=0, SF6 con procedimiento de cero emisiones, campos electromagnéticos y cambio climático conforme al art. 12 bis, y declara coordenadas de equipos auxiliares, potencia instalada y respaldo energético?",
+   "que_revisar": "Refrigerantes y PCA, SF6, campos electromagnéticos, cambio climático art. 12 bis, coordenadas, potencia instalada, respaldo y exclusión de normas sanitarias no ambientales",
+   "senales_de_alerta": "Refrigerantes sin alternativa PCA=0, SF6 sin procedimiento, sin coordenadas/potencia/respaldo",
+   "normas": "Ley 21.455, art. 12 bis",
+   "gravedad_tipica": "media",
+   "aplica_a": "Portuaria, minería, energía, saneamiento",
+   "observaciones": 8,
+   "proyectos": 5,
+   "sectores": [
+    "Energia",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Informar utilización de SF6; reevaluar o usar otro gas; presentar procedimiento de recuperación con cero emisiones.",
+     "cita": "se solicita al proponente informar la utilización del gas SF6... de ser efectiva su utilización, se solicita al proponente reevaluar la utilización de este gas y en su defecto la utilización de otro gas"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Ampliar área de influencia de campos electromagnéticos e incorporar emisiones en tablas 18-20.",
+     "cita": "ampliar el área de influencia propuesta (franja de seguridad), de forma tal que ésta incluya a todos los receptores humanos existentes"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Evaluar gases alternativos con PAO=0 y PCA=0 para cámaras de frío.",
+     "cita": "se solicita evaluar la utilización gases alternativos a los informados que reúnan las características de PAO = 0 y PCA = 0"
+    }
+   ]
+  },
+  {
+   "titulo": "Hidrogeología y consumo de agua",
+   "componente": "hidrogeologia",
+   "pregunta": "¿El proyecto justifica el consumo de agua continental considerando escasez hídrica regional y cambio climático, evalúa alternativas como agua desalada, acredita aptitud para infiltración, vulnerabilidad del acuífero y diseño de drenes/fosas con ensayos de infiltración y napa freática?",
+   "que_revisar": "Consumo vs escasez, alternativas de agua, aptitud para infiltración, vulnerabilidad del acuífero, ensayos de infiltración y análisis de napa",
+   "senales_de_alerta": "Consumo no justificado, sin análisis de napa, drenes sin ensayos",
+   "normas": "DS 594/99",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Portuaria, minería, Fabril, energía",
+   "observaciones": 13,
+   "proyectos": 4,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ensayo de Índice de infiltración (L/m²/día), superficie requerida, profundidad de napa, tiempo de ensayos, diseño de drenes/pozo y distanciamiento a fuentes de agua potable.",
+     "cita": "Ensayo para la obtención del Índice de infiltración (L/m²/dia), indicando: Superficie requerida para infiltrar y profundidad de la napa..."
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Terreno no apto para infiltración; presentar alternativa sanitaria",
+     "cita": "el citado terreno no se considera apto para un proyecto de infiltración de esta naturaleza"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Modificar punto de descarga o diseñar solución de ingeniería si coeficiente infiltración fosa séptica es bajo.",
+     "cita": "el coeficiente de infiltración utilizado para el diseño de los drenes de infiltración de la fosa séptica que se habilitará en la Subestación Seccionadora Nueva Lagunas, se encuentra por debajo de los valores recomendados"
+    }
+   ]
+  },
+  {
+   "titulo": "Instalaciones, desabilitación, cambios y contenidos técnicos",
+   "componente": "general",
+   "pregunta": "¿El proyecto describe instalaciones por etapa (construcción, operación, cierre), emisiones de desabilitación/habilitación, dragado permanente y disposición final del material dragado, cambios respecto a pronunciamientos previos (art. 94/161), modificaciones a la RCA, almacenamientos de sustancias con autorizaciones sectoriales, medidas contra vectores de interés sanitario, depósitos de estériles sin captación de infiltraciones de drenaje ácido y contenidos técnicos completos para PAS 138/140/142 con alternativas de insumos?",
+   "que_revisar": "Instalaciones por etapa, desabilitación/habilitación, dragado, cambios vs pronunciamientos previos, RCA, vectores sanitarios, estériles, PAS 138/140/142, alternativas de insumos",
+   "senales_de_alerta": "Sin descripción por etapa, cambios no presentados, sin alternativas de insumos, estériles sin captación",
+   "normas": "Art. 94/161, DS 594/99",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, portuaria, Fabril, obras de infraestructura",
+   "observaciones": 14,
+   "proyectos": 3,
+   "sectores": [
+    "Fabriles",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Complementar contenidos técnicos de PAS 138, 140 y 142",
+     "cita": "Los antecedentes técnicos presentados por el proponente no dan respuesta a los contenidos establecidos para el otorgamiento de los Permisos Ambientales Sectoriales (PAS)"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Canalizar modificaciones a RCA 133/15 con organismo competente",
+     "cita": "las modificaciones a RCA 133/15 deben ser canalizadas con el organismo competente"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar si el depósito de estériles se emplazará sobre sectores sin medidas de captación de infiltraciones de drenaje ácido",
+     "cita": "Se solicita al proponente indicar si el depósito de estériles se encontrara sobre algún sector el cual no contemple medidas de captación de infiltraciones de drenaje acido"
+    }
+   ]
+  },
+  {
+   "titulo": "Planes de contingencia, emergencia y verificación",
+   "componente": "general",
+   "pregunta": "¿Los planes de contingencia y emergencia incluyen responsables, aviso a SEREMI, tiempos de respuesta, vías de comunicación con organismos sectoriales y medios de verificación y registros para el cumplimiento de medidas de control?",
+   "que_revisar": "Responsables, aviso a SEREMI, tiempos de respuesta, vías de comunicación, medios de verificación y registros",
+   "senales_de_alerta": "Sin responsables ni tiempos, sin aviso a SEREMI, sin medios de verificación",
+   "normas": "DS 594/99",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, Fabril, proyectos con sistemas de tratamiento y transporte de lodos",
+   "observaciones": 11,
+   "proyectos": 3,
+   "sectores": [
+    "Energia",
+    "Fabriles"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Incluir responsables, aviso a SEREMI y tiempos de respuesta en planes de contingencia",
+     "cita": "Para los Planes de contingencias y de emergencia, deben ser procedimientos indicando los responsables en estos planes, además se debe incorporar el dar aviso a la SEREMI de Salud"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Indicar medidas de contingencia en mantención general",
+     "cita": "Indicar cuáles serán las medidas de contingencia de la planta de aguas servidas, cuando se realice mantención general de todo el sistema"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Incluir responsables y aviso a SEREMI en planes de contingencia",
+     "cita": "Para los Planes de contingencias y de emergencia, deben ser procedimientos indicando los responsables en estos planes, además se debe incorporar el dar aviso a la SEREMI de Salud"
+    }
+   ]
+  },
+  {
+   "titulo": "Medio humano y salud de la población",
+   "componente": "medio_humano",
+   "pregunta": "¿El proyecto evalúa trayectos de traslado con menor impacto, acceso restringido, condiciones laborales, socialización con juntas de vecinos, distancias desde el límite del predio y ponderación de impactos sobre la salud?",
+   "que_revisar": "Trayectos de traslado, acceso restringido, condiciones laborales, socialización vecinal, distancias a personas potencialmente afectadas y ponderación de impactos en salud",
+   "senales_de_alerta": "Sin socialización vecinal, sin distancias al límite, impactos en salud no ponderados",
+   "normas": "DS 594/99",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, portuaria, obras de transporte, saneamiento",
+   "observaciones": 6,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Ponderar impactos significativos sobre salud de la población según art. 11 letra a",
+     "cita": "impiden ponderar debidamente si el proyecto sometido a evaluación podría generar impactos significativos sobre el área de influencia, generando en consecuencia, riesgo para la salud de la población"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Informar trayecto a realizar, considerando el de menor impacto en la población",
+     "cita": "Informar del trayecto a realizar, específicamente debe considerarse el trayecto con menor impacto en la población (alejado de asentamientos humanos)"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Mantener acceso restringido al área de trabajo y frentes con riego, seguridad y condiciones laborales",
+     "cita": "Mantener acceso restringido al área de trabajo y mantener los frentes de trabajo con el riego requerido, medidas de seguridad, uso de equipos de protección personal y correctas condiciones laborales y ambientales"
+    }
+   ]
+  },
+  {
+   "titulo": "Agua potable y servicios sanitarios",
+   "componente": "general",
+   "pregunta": "¿Se indica la ubicación, tipo y volumen de estanques de agua potable, frecuencia de abastecimiento, cumplimiento de normativa sanitaria de camiones aljibe, y se calcula el número mínimo de artefactos sanitarios según D.S. 594/99, con baños químicos a menos de 75 m y duchas con conducción/recolección?",
+   "que_revisar": "Estanques (ubicación, tipo, volumen), abastecimiento, camiones aljibe, artefactos sanitarios, baños químicos <75 m, duchas",
+   "senales_de_alerta": "Estanques sin volumen, artefactos insuficientes, baños químicos >75 m",
+   "normas": "D.S. 594/99",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Hidráulica, faenas, proyectos con campamentos",
+   "observaciones": 9,
+   "proyectos": 1,
+   "sectores": [
+    "Hidraulica"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Proyecto debe contar en todo momento con abastecimiento de agua potable para trabajadores cumpliendo calidad D.S. 735/69 y condiciones D.S. 594/99.",
+     "cita": "el proyecto deberá, en todo momento, contar con abastecimiento de agua potable para sus trabajadores que cumpla en todo momento la calidad establecida en el D.S. 735/69"
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Número mínimo de artefactos según tabla artículo 23 D.S. 594/99.",
+     "cita": "El número mínimo de artefactos, se debe calcular en base a la tabla del artículo 23 del D.S. 594/99 del MINSAL"
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Duchas portátiles deben contar con sistema de conducción y recolección evitando escurrimiento por el terreno.",
+     "cita": "Las duchas portátiles deberán contar con un sistema de conducción y recolección, que evite el escurrimiento por el terreno"
+    }
+   ]
+  },
+  {
+   "titulo": "Incineración de biomasa y manejo de cenizas",
+   "componente": "calidad_aire",
+   "pregunta": "¿El proyecto presenta diagrama de flujo, balance de masa y emisiones del proceso de incineración de biomasa, y manejo de cenizas y subproductos?",
+   "que_revisar": "Diagrama de flujo, balance de masa, emisiones, caracterización y disposición de cenizas/subproductos",
+   "senales_de_alerta": "Sin balance de masa, cenizas sin destino definido, emisiones no modeladas",
+   "normas": "DS 95/2017",
+   "gravedad_tipica": "media",
+   "aplica_a": "Fabril",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Fabriles"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Presentar diagrama de flujo, balance de masa y plan de contingencia del proceso de incineración",
+     "cita": "el titular no presenta información sobre el proceso de incineración de biomasa, en particular de las emisiones (material particulado y gases)"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Especificar almacenamiento, características y si el yeso es residuo",
+     "cita": "el proponente deberá especificar dónde se almacenará, que características deberán cumplirse para su reutilización, y las medidas en caso de no ser utilizado"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Detallar plan de manejo de cenizas, captación y medidas ante fugas",
+     "cita": "el titular solo presenta alternativas, sin detallar un plan de manejo de cenizas, o una definición de en qué casos se utilizará un tipo de transporte u otro"
+    }
+   ]
+  }
+ ]
+}

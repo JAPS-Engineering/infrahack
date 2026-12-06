@@ -1,0 +1,785 @@
+{
+ "entidad": "SERNATUR",
+ "estadisticas": {
+  "observaciones": 131,
+  "proyectos_con_observaciones": 19,
+  "proyectos_analizados": 30,
+  "obs_por_proyecto": 6.9,
+  "por_ronda": {
+   "1": 109,
+   "2": 17,
+   "3": 5
+  },
+  "gravedad": {
+   "media": 95,
+   "alta": 14,
+   "baja": 22
+  },
+  "pct_reiteracion": 3,
+  "componentes": [
+   [
+    "paisaje",
+    76
+   ],
+   [
+    "medio_humano",
+    31
+   ],
+   [
+    "vialidad_transporte",
+    6
+   ],
+   [
+    "otro",
+    3
+   ],
+   [
+    "residuos_sustancias",
+    3
+   ],
+   [
+    "aguas_superficiales",
+    2
+   ],
+   [
+    "areas_protegidas",
+    2
+   ],
+   [
+    "energia_cambio_climatico",
+    2
+   ]
+  ],
+  "capitulos": [
+   [
+    "medidas",
+    44
+   ],
+   [
+    "prediccion_impactos",
+    31
+   ],
+   [
+    "linea_base",
+    23
+   ],
+   [
+    "compromisos_voluntarios",
+    19
+   ],
+   [
+    "descripcion_proyecto",
+    5
+   ],
+   [
+    "otro",
+    2
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    131
+   ]
+  ],
+  "normas": [
+   [
+    "Ley 20.423",
+    3
+   ],
+   [
+    "Guía Valor Paisajístico en el SEIA, 2013",
+    2
+   ],
+   [
+    "Guía de valor turístico SEIA",
+    1
+   ],
+   [
+    "Guía Valor Paisajístico en el SEIA (SERNATUR 2018)",
+    1
+   ],
+   [
+    "Valor Paisajístico en el SEIA, líneas de transmisión eléctrica (SERNATUR)",
+    1
+   ],
+   [
+    "Guía de Evaluación del Paisaje (SEA, 2013)",
+    1
+   ],
+   [
+    "DS 43/2012",
+    1
+   ],
+   [
+    "DS 1/2022",
+    1
+   ]
+  ],
+  "obras": [
+   [
+    "proyecto",
+    15
+   ],
+   [
+    "operación minera",
+    14
+   ],
+   [
+    "proyecto general",
+    9
+   ],
+   [
+    "desarrollo turístico",
+    9
+   ],
+   [
+    "obras del proyecto",
+    7
+   ],
+   [
+    "proyecto en general",
+    4
+   ],
+   [
+    "infraestructura turística",
+    3
+   ],
+   [
+    "operaciones mineras",
+    2
+   ],
+   [
+    "rutas públicas",
+    2
+   ],
+   [
+    "transporte de concentrado de cobre",
+    2
+   ],
+   [
+    "CAV 2 puesta en valor",
+    2
+   ],
+   [
+    "área de influencia",
+    2
+   ]
+  ],
+  "pas": []
+ },
+ "cobertura_pct": 100,
+ "checklist": [
+  {
+   "titulo": "Medidas de mitigación y compensación paisajística",
+   "componente": "paisaje",
+   "pregunta": "¿Cada impacto significativo en paisaje y turismo cuenta con medidas de mitigación, compensación o restitución asociadas y consensuadas?",
+   "que_revisar": "Plan de medidas que cubra impactos de construcción y operación, con compensaciones suficientes para obras permanentes, medidas de mimetización (color/Pantone, iluminación, polvo), señaléticas turísticas y reevaluación de medidas tras la línea base.",
+   "senales_de_alerta": "Impactos sin medida asociada; compensación insuficiente para obras permanentes; medidas no reevaluadas tras nueva línea base; depósitos sin alejamiento de tránsito turístico.",
+   "normas": "Guía SEA; D.S. N°40/2012",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos mineros y de infraestructura en áreas turísticas",
+   "observaciones": 20,
+   "proyectos": 10,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar propuesta integral de compensación por impacto en paisaje (centro de visitantes)",
+     "cita": "la medida presentada para compensar el impacto significativo que se tendrá sobre el componente ambiental paisaje es insuficiente... se propone se presente, por ejemplo, una propuesta integral, que considere los impactos en turismo, que pued"
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Entregar compromiso formal de mitigar impactos no previstos que afecten valor turístico y paisajístico",
+     "cita": "se reitera al Titular, entregar un compromiso formal para mitigar, eventuales impactos no previstos en este Estudio de Impacto Ambiental y que pudiesen afectar el valor turístico y paisajístico"
+    },
+    {
+     "proyecto": "Fenix Gold",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Reevaluar impacto en componente paisaje y analizarlo adicional a la justificación de ingreso como EIA, presentando medidas.",
+     "cita": "Se solicita al proponente reevaluar el impacto que se generará en el componente paisaje, y analizar este componente adicional a la justificación de ingreso como EIA"
+    }
+   ]
+  },
+  {
+   "titulo": "Fotomontajes y modelaciones 3D",
+   "componente": "paisaje",
+   "pregunta": "¿El EIA presenta fotomontajes o modelaciones 3D desde los puntos de observación relevantes, en distintas épocas del año y distancias, comparando con y sin proyecto?",
+   "que_revisar": "Fotomontajes/3D desde puntos de tránsito turístico y de mayor visibilidad, en estaciones con y sin nieve, cubriendo todas las obras (depósitos, botaderos, plantas, torres), con énfasis en zonas de interés turístico.",
+   "senales_de_alerta": "Fotomontajes ausentes o solo de algunas obras; puntos de observación limitados a la ruta principal; ausencia de escenarios post-cierre o de distintas épocas.",
+   "normas": "Guía SEA; D.S. N°40/2012",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos mineros, energéticos y de infraestructura",
+   "observaciones": 15,
+   "proyectos": 10,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Especificar en qué obras se refleja la ampliación de vida útil y proyectar el impacto con fotomontajes o modelaciones 3D.",
+     "cita": "se solicita especificar en qué obras se verá reflejado y como se proyecta el impacto, considerando la situación actual, en la etapa media, y al final de la vida útil del proyecto, presentando fotomontajes o modelaciones 3d"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar campañas de terreno y fotomontajes en condiciones de nieve y ausencia de ésta",
+     "cita": "se solicita al Titular incorporar nueva información fruto de campañas de terreno, principalmente en los meses de verano e invierno, con el fin de considerar en la evaluación del impacto en el paisaje, fotomontajes de las obras en condicione"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Entregar nueva serie de fotomontajes desde distintos puntos de observación y períodos del año",
+     "cita": "se solicita además entregar una nueva serie de fotomontajes que permitan visualizar los efectos que tendría el proyecto desde distintos ámbitos y puntos de observación algunos de los cuales deberán ser desde puntos o lugares de tránsito o a"
+    }
+   ]
+  },
+  {
+   "titulo": "Línea base de valor paisajístico y turístico",
+   "componente": "paisaje",
+   "pregunta": "¿La línea base describe y valora el paisaje y el turismo del área de influencia con atributos biofísicos, puntos de observación, oferta turística formal y cifras actualizadas?",
+   "que_revisar": "Levantamiento de atributos biofísicos (relieve, nieve, glaciares, agua, vegetación, fauna), valoración de calidad visual por unidad de paisaje, identificación de atractivos y oferta turística registrada, y cifras de demanda/visitantes actualizadas.",
+   "senales_de_alerta": "Línea base acotada a una sola zona; uso de cifras obsoletas o de cruces fronterizos en vez de registros de entrada; ausencia de antecedentes bibliográficos o de campo.",
+   "normas": "Guía SEA de evaluación de impacto ambiental; D.S. N°40/2012",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos mineros y de infraestructura en zonas de valor paisajístico/turístico",
+   "observaciones": 22,
+   "proyectos": 9,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Revisar atributos relieve, nieve y glaciares y reconocer valor paisajístico de la zona",
+     "cita": "se requiere que el titular revise la información presentada para los atributos \"nieve\" y \"relieve\" y \"glaciares\" y analizando también el sector de \"Rajo don Luis\""
+    },
+    {
+     "proyecto": "Proyecto Minero Tovaku",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Reevaluar la significancia del impacto paisajístico conforme a la Guía SEA 2013.",
+     "cita": "Se solicita reevaluar la significancia del impacto paisajístico conforme a la Guía de Evaluación del Paisaje (SEA, 2013)."
+    },
+    {
+     "proyecto": "Proyecto Minero Tovaku",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar riesgos de afectación al valor turístico patrimonial y de astroturismo.",
+     "cita": "Se identifican riesgos específicos en los segmentos de astroturismo (por contaminación lumínica), turismo patrimonial (pérdida de atmósfera histórica) y turismo de carretera (intrusión de torres y aumento de tráfico pesado)."
+    }
+   ]
+  },
+  {
+   "titulo": "Compromisos ambientales voluntarios",
+   "componente": "paisaje",
+   "pregunta": "¿El titular incluye compromisos ambientales voluntarios específicos, detallados y validados, para proteger y valorizar paisaje y turismo?",
+   "que_revisar": "Compromisos con objetivos, acciones, población objetivo, plazos, carta Gantt, coordinación con municipio/SERNATUR/autoridad de turismo, y difusión de sitios arqueológicos y patrimonio cultural inmaterial.",
+   "senales_de_alerta": "Compromisos genéricos o sin plazos; ausencia de validación por autoridad de turismo; falta de difusión de sitios protegidos.",
+   "normas": "D.S. N°40/2012; Guía SEA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos mineros y de infraestructura en zonas turísticas",
+   "observaciones": 13,
+   "proyectos": 8,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Entregar propuesta de nuevo compromiso ambiental voluntario por afectación de paisaje (Santuario Yerba Loca y áreas cercanas a cumbres).",
+     "cita": "se solicita considerar un nuevo Compromiso Ambiental Voluntario asociado en este caso a la afectación sobre el componente paisaje asumido en esta Adenda"
+    },
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Replantear medidas de mitigación turismo/paisaje y plan de fomento de turismo de montaña",
+     "cita": "se solicita replantear las medidas de mitigación, reparación y compensación... se podría incluir, entre otros, un plan integral para el fomento y difusión del turismo de media y alta montaña"
+    },
+    {
+     "proyecto": "Rajo Inca",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar un plan integral de señaléticas turísticas para cada atractivo identificado en el análisis de línea base paisaje y turismo.",
+     "cita": "De acuerdo con la evaluación turística elaborada por el proponente, este considera un impacto medio a la actividad turística, por lo que se solicita para mitigar la misma, considerar un plan integral de señaléticas turísticas, para cada uno"
+    }
+   ]
+  },
+  {
+   "titulo": "Vialidad, acceso y tránsito de visitantes",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El proyecto considera medidas para el tránsito de turistas y operadores turísticos en rutas públicas, incluyendo temporada alta y camiones?",
+   "que_revisar": "Análisis vial que incluya visitantes como usuarios, plan/protocolo de congestión y seguridad en temporada alta, señalización turística en rutas afectadas, y coordinación con municipio para difusión de cierres de acceso.",
+   "senales_de_alerta": "Rutas analizadas solo para camiones; ausencia de medidas para visitantes; cierres sin difusión pública.",
+   "normas": "Guía SEA; D.S. N°40/2012",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos mineros y de transporte",
+   "observaciones": 7,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Actualización Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar medidas para evitar impacto de rutas públicas en ATP y señalización de atractivos",
+     "cita": "se solicita presente medidas para evitar el impacto que la utilización de estas generaría a los visitantes del sector y de atractivos de importante jerarquía"
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar medidas para mitigar el impacto en el tránsito de tour operadores registrados en camino público a atractivos de jerarquía nacional, consensuadas con Sernatur.",
+     "cita": "se solicita presentar las medidas que adoptará para mitigar el impacto que se generará en el tránsito de los tour operadores registrados... todo lo cual debe ser consensuado con el Sernatur regional"
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Mantener coordinación permanente con Municipalidad de Barnechea para difusión de cierres de acceso al Santuario",
+     "cita": "mantener una coordinación permanente con la Municipalidad de Barnechea a fin de conocer y coordinar la difusión de información pública respecto de eventuales cierres de acceso al Santuario"
+    }
+   ]
+  },
+  {
+   "titulo": "Restauración paisajística y plan de cierre",
+   "componente": "paisaje",
+   "pregunta": "¿El plan de cierre garantiza retiro de infraestructura, restauración morfológica y compensaciones por pérdida residual de valor paisajístico?",
+   "que_revisar": "Plan de cierre con retiro de toda la infraestructura, revegetación con especies nativas, restitución morfológica y compensaciones off-site por pérdida residual de valor paisajístico o turístico.",
+   "senales_de_alerta": "Ausencia de retiro de infraestructura; restauración sin especies nativas; compensación residual no contemplada.",
+   "normas": "Guía SEA; D.S. N°40/2012",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros y de infraestructura",
+   "observaciones": 6,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Modificación Fase de Cierre Pascua Lama",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Retirar toda la infraestructura presente en el sitio, incluyendo botadero y rajos, para restituir el paisaje a sus condiciones basales.",
+     "cita": "Se solicita al proponente el retiro de toda la infraestructura presente en el sitio. Lo anterior, con el objetivo de restituir el paisaje lo más posible a sus condiciones basales, lo cual considera el botadero y rajos que existieran."
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Señalar medidas paisajísticas para restituir el paisaje a sus condiciones iniciales al finalizar la vida útil, por cada intervención.",
+     "cita": "Se solicita al proponente señalar las medidas que adoptará desde la perspectiva paisajística para restituir este a sus condiciones iniciales"
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Implementar planes de restauración paisajística con revegetación de especies nativas y minimizar alteraciones visuales.",
+     "cita": "es necesario que se implementen estrategias para minimizar estas alteraciones visuales, tales como el diseño y ejecución de planes de restauración paisajística que promuevan la revegetación con especies nativas"
+    }
+   ]
+  },
+  {
+   "titulo": "Cartografía KMZ",
+   "componente": "otro",
+   "pregunta": "¿El EIA entrega la cartografía de paisaje y turismo en formato KMZ además de PDF?",
+   "que_revisar": "Cartografía de análisis paisajístico y turístico georreferenciada en formato KMZ.",
+   "senales_de_alerta": "Solo PDF; ausencia de georreferenciación.",
+   "normas": "D.S. N°40/2012",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Proyectos mineros y de infraestructura",
+   "observaciones": 4,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Actualización Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Entregar cartografía en KMZ del análisis paisajístico y turístico",
+     "cita": "Se solicita al proponente entregar toda la cartografía tanto del análisis paisajístico como turístico en KMZ"
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar toda la cartografía en KMZ de los capítulos 3.7, 3.6 y 3.8.",
+     "cita": "Se solicita al proponente presentar toda la cartografía en KMZ de los capítulos 3.7;3.6;3.8"
+    },
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar antecedentes en formato KMZ para paisaje y turismo",
+     "cita": "Se solicita al proponente presentar los antecedentes del proyecto en formato KMZ, específicamente para los componentes paisaje y turismo"
+    }
+   ]
+  },
+  {
+   "titulo": "Planes y desarrollo turístico local",
+   "componente": "medio_humano",
+   "pregunta": "¿El proyecto contempla un diagnóstico y planes turísticos locales con estrategias, financiamiento y mecanismos de seguimiento?",
+   "que_revisar": "Diagnóstico del sistema turístico local, plan de turismo sustentable, cartera de proyectos con financiamiento, seguimiento y monitoreo, asistencia técnica, apoyo a planes seccionales y señalética/centro de atención al visitante.",
+   "senales_de_alerta": "Ausencia de diagnóstico turístico; planes sin financiamiento o seguimiento; ausencia de apoyo a planes locales.",
+   "normas": "D.S. N°40/2012; planes de turismo regionales",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos mineros y de infraestructura en zonas turísticas",
+   "observaciones": 17,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Realizar diagnóstico del sistema turístico para actualizar la base de información",
+     "cita": "Realizar un diagnóstico del sistema turístico, a fin de actualizar la base de información que sirva de insumo para la toma de decisiones."
+    },
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Elaborar plan de turismo con estrategias, políticas y acciones para desarrollo turístico sustentable",
+     "cita": "Elaboracion de un Plan de Turismo, que contemple las estrategias, políticas y acciones para el desarrollo turístico sustentable para los próximos años en las que comprenda el proyecto."
+    },
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Elaborar cartera de proyectos y programas de desarrollo turístico con fuentes de financiamiento",
+     "cita": "Elaborar una cartera de proyectos y programas de desarrollo turístico, identificando las posibles fuentes de financiamiento para su ejecución."
+    }
+   ]
+  },
+  {
+   "titulo": "Área de influencia y alcance del análisis",
+   "componente": "paisaje",
+   "pregunta": "¿El área de influencia de paisaje y turismo considera todas las comunas, rutas y atractivos turísticos por los que transita el proyecto?",
+   "que_revisar": "Definición técnica del área de influencia que cubra todas las comunas y rutas involucradas, atractivos turísticos vigentes y zonas de interés turístico superpuestas, con justificación si las obras no los afectan.",
+   "senales_de_alerta": "Área de influencia reducida a la zona inmediata; omisión de comunas o atractivos aledaños; ausencia de justificación técnica de no afectación.",
+   "normas": "Guía SEA; D.S. N°40/2012",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos lineales, mineros y de transporte",
+   "observaciones": 4,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir el área de proyecto en Región de Antofagasta en la línea de base de turismo y paisaje y evaluar efectos.",
+     "cita": "se solicita al Titular, que esta actividad del proyecto forme parte del área de influencia de los componentes paisaje y turismo... se incorpore en la línea base y se evalué sus posibles efectos"
+    },
+    {
+     "proyecto": "Fenix Gold",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar con antecedentes técnicos si las obras no afectan atractivos turísticos; reevaluar componente y presentar medidas consensuadas.",
+     "cita": "Se solicita al proponente justificar claramente, y con antecedentes técnicos, si las partes, obras y/o acciones del proyecto no afectarán a los atractivos turísticos identificados"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Reevaluar predicción y evaluación de impactos en turismo y paisaje y considerar medidas o compromisos si hay impactos significativos.",
+     "cita": "se deberá reevaluar lo relativo a predicción y evaluación de impactos ambientales... en función de estos nuevos resultados, se solicita al Titular considerar... medidas de mitigación, reparación y/o compensación, o compromisos voluntarios"
+    }
+   ]
+  },
+  {
+   "titulo": "Cambio climático y adaptación",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿El proyecto incluye acciones colaborativas de adaptación al cambio climático en el área de influencia y turismo de montaña?",
+   "que_revisar": "Participación en acuerdos territoriales de adaptación, acciones colaborativas en turismo de montaña y evaluación de efectos del cambio climático sobre el componente paisaje.",
+   "senales_de_alerta": "Ausencia de acuerdos territoriales; sin acciones de adaptación; paisaje no evaluado bajo escenarios climáticos.",
+   "normas": "D.S. N°40/2012; planes de adaptación regionales",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Proyectos mineros y de infraestructura",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Modificación Fase de Cierre Pascua Lama",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar antecedentes sobre consideraciones de cambio climático en el componente paisaje por obras, partes o acciones del proyecto.",
+     "cita": "Se solicita al proponente presentar antecedentes respecto a las consideraciones cambio climático en componente paisaje por obras partes u acciones de la presente iniciativa."
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Participar e involucrarse como actor relevante en el Acuerdo Territorial para la Adaptación al Cambio Climático en Zonas de Cordillera y Precordillera.",
+     "cita": "sería necesaria la participación e involucramiento del Titular del proyecto como un actor más relevante del territorio para este acuerdo y así participar y aportar en la generación de acciones..."
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Trabajar en conjunto con actores para acciones de adaptación al cambio climático en turismo de montaña",
+     "cita": "se sugiere igualmente con el fin de trabajar en conjunto y proponer acciones frente a la vulnerabilidad del territorio de montaña y de las comunidades frente al Cambio Climático"
+    }
+   ]
+  },
+  {
+   "titulo": "Aguas superficiales y disponibilidad hídrica",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El proyecto evalúa la disponibilidad hídrica y justifica que no alterará cuerpos de agua considerados atractivos turísticos?",
+   "que_revisar": "Justificación técnica de no alteración del nivel de aguas de cuerpos turísticos, considerando cambio climático y disponibilidad del recurso en el área de influencia.",
+   "senales_de_alerta": "Ausencia de justificación técnica; evaluación sin considerar cambio climático; impacto no evaluado sobre cuerpos turísticos.",
+   "normas": "D.S. N°40/2012; D.S. N°90/2008",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos mineros y de infraestructura",
+   "observaciones": 2,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Justificar técnicamente que la Laguna Santa Rosa no verá alterado su nivel de aguas.",
+     "cita": "se reitera al Titular justificar técnicamente la afirmación de que no se verá alterado el nivel de las aguas de la Laguna Santa Rosa..."
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar disponibilidad del recurso agua y escorrentía en el Santuario Yerba Loca en el tiempo, considerando efectos y tendencias del cambio climático.",
+     "cita": "se solicita al Titular evaluar su disponibilidad en el tiempo, considerando además los efectos y tendencias del Cambio Climático sobre dicho recurso hídrico."
+    }
+   ]
+  },
+  {
+   "titulo": "Compensaciones y participación comunitaria",
+   "componente": "medio_humano",
+   "pregunta": "¿El proyecto contempla compensaciones claras, empleo local e infraestructura básica, y participación activa de las comunidades?",
+   "que_revisar": "Compensaciones para poblaciones afectadas, empleo local, infraestructura básica, mecanismos de mitigación de salud y bienestar, y participación activa de comunidades y pueblos indígenas en la toma de decisiones.",
+   "senales_de_alerta": "Compensaciones vagas o inexistentes; comunidades excluidas; ausencia de empleo local o infraestructura básica.",
+   "normas": "D.S. N°40/2012",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos mineros y de infraestructura",
+   "observaciones": 7,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Implementar mecanismos para mitigar efectos sobre comunidades cercanas y preservar salud, bienestar y acceso a servicios básicos.",
+     "cita": "es crucial que el proyecto implemente mecanismos para mitigar estos efectos, priorizando la preservación de la salud y el bienestar de las comunidades, así como su acceso a servicios básicos"
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Implementar medidas de compensación, empleo local, infraestructura básica y participación activa de comunidades en toma de decisiones.",
+     "cita": "el proyecto debe ser acompañado de un enfoque integral que contemple medidas claras de compensación para las poblaciones afectadas, con énfasis en la creación de empleo local y la mejora de la infraestructura básica"
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Gestionar convivencia con comunidades; mitigar contaminación y preservar salud, bienestar y acceso a servicios.",
+     "cita": "se debe gestionar con especial atención la convivencia entre las actividades mineras y las necesidades de los habitantes... Es crucial que el proyecto implemente mecanismos para mitigar estos efectos, priorizando la preservación de la salud"
+    }
+   ]
+  },
+  {
+   "titulo": "Calidad de aire y ruido",
+   "componente": "calidad_aire",
+   "pregunta": "¿El proyecto garantiza que ruido y emisiones de partículas no excedan límites y no interfieran el acceso a sitios de interés turístico?",
+   "que_revisar": "Garantía de cumplimiento de límites de ruido y partículas, y no interferencia con acceso a sitios de interés turístico.",
+   "senales_de_alerta": "Ausencia de garantía de límites; interferencia con acceso a sitios turísticos.",
+   "normas": "D.S. N°40/2012; D.S. N°146/1997",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos mineros y de infraestructura",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Implementar medidas de control de ruido y emisiones de partículas dentro de límites establecidos.",
+     "cita": "es necesario implementar medidas de control de la contaminación acústica y atmosférica, garantizando que los niveles de ruido y emisión de partículas no excedan los límites establecidos"
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Implementar medidas de control de ruido y partículas y garantizar acceso a sitios turísticos.",
+     "cita": "es necesario implementar medidas de control de la contaminación acústica y atmosférica, garantizando que los niveles de ruido y emisión de partículas no excedan los límites establecidos, y que las actividades mineras no interfieran en el ac"
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Implementar medidas de control de ruido y partículas y garantizar acceso a sitios turísticos.",
+     "cita": "es necesario implementar medidas de control de la contaminación acústica y atmosférica, garantizando que los niveles de ruido y emisión de partículas no excedan los límites establecidos"
+    }
+   ]
+  },
+  {
+   "titulo": "Residuos y saneamiento",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El proyecto contempla saneamiento ambiental, regulación de desechos y sistema de aguas servidas?",
+   "que_revisar": "Plan de saneamiento y limpieza local, regulación de disposición y uso de materiales de desecho, y sistema aislado de recolección, tratamiento y disposición de aguas servidas.",
+   "senales_de_alerta": "Ausencia de plan de saneamiento; desechos sin regulación; aguas servidas sin sistema.",
+   "normas": "D.S. N°40/2012; normativa de residuos",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos mineros y de infraestructura",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Plan de saneamiento ambiental y mantención de limpieza local",
+     "cita": "Plan de Saneamiento Ambiental y Mantención de Limpieza Local."
+    },
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Regulación de disposición y uso de materiales de desecho en el territorio y entorno inmediato",
+     "cita": "Regulación Disposición y Uso de Materiales de Desecho en el Territorio donde se desarrollara el proyecto ademas de considerar Entorno Inmediato."
+    },
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Diseño de sistema aislado local de recolección, tratamiento y disposición de aguas servidas",
+     "cita": "Diseño Sistema Aislado (local) de Recolección, Tratamiento y Disposición de Aguas Servidas."
+    }
+   ]
+  },
+  {
+   "titulo": "Impactos por etapa y magnitud",
+   "componente": "paisaje",
+   "pregunta": "¿El análisis de impactos considera la construcción, operación y cierre, la duración y magnitud de las obras sobre atractivos y actividades turísticas?",
+   "que_revisar": "Evaluación de impactos en etapa de construcción de obras lineales y plantas, duración y magnitud de obras sobre atractivos turísticos y lagunas con avifauna relevante, y reevaluación del impacto en paisaje como componente adicional.",
+   "senales_de_alerta": "Solo evaluación de operación; omisión de etapa de construcción; magnitud/duración no evaluadas.",
+   "normas": "Guía SEA; D.S. N°40/2012",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros y de infraestructura",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Reconsiderar impactos significativos en paisaje en etapa de construcción (salmueroducto y planta de procesos)",
+     "cita": "se solicita reconsiderar dicha afirmación e incorporar la generación de impactos significativos en paisaje también para la etapa de construcción tanto del salmueroducto como de la planta de procesos"
+    },
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Reevaluar impactos sobre atractivos y actividades turísticas en construcción y operación",
+     "cita": "se solicita una reevaluación de impactos sobre el componente turismo y cómo se verían afectados tanto los atractivos y actividades turísticas que se realizan habitualmente en el área"
+    },
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Reconsiderar descarte de afectación a ZOIT Salar de Maricunga–Ojos del Salado; informar impactos en Laguna Santa Rosa",
+     "cita": "se solicita al Titular igualmente entregar mayor información respecto de eventuales impactos sobre el nivel de las aguas de esta Laguna, la cual es ampliamente visitada y donde existe un ecosistema relevante de avifauna"
+    }
+   ]
+  },
+  {
+   "titulo": "Hidrogeología y napa subterránea",
+   "componente": "hidrogeologia",
+   "pregunta": "¿El proyecto evalúa la cercanía y área de influencia de la napa subterránea frente a usuarios de agua de la zona, considerando la sequía?",
+   "que_revisar": "Evaluación de la napa subterránea, su área de influencia y usuarios de agua, considerando escenarios de sequía y cambio climático.",
+   "senales_de_alerta": "Ausencia de evaluación de napa; usuarios de agua no considerados; escenario de sequía omitido.",
+   "normas": "D.S. N°40/2012",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos mineros y de infraestructura",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Continuidad Operacional Distrito Pleito Fase 3",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar cercanía y área de influencia de la napa para evitar efectos negativos sobre la disponibilidad de agua de usuarios turísticos informales, considerando la sequía.",
+     "cita": "se solicita al Titular evaluar la cercanía y área de influencia de la napa con el fin de evitar que se pudieran generar efectos negativos respecto de la disponibilidad de aguas de usuarios prestadores de servicios turísticos informales"
+    }
+   ]
+  },
+  {
+   "titulo": "Luminosidad",
+   "componente": "luminosidad",
+   "pregunta": "¿El proyecto asegura el cumplimiento de normas de emisión de contaminación lumínica con monitoreo independiente en puntos sensibles?",
+   "que_revisar": "Cumplimiento de normas de contaminación lumínica, monitoreo independiente en puntos sensibles y medidas de control de iluminación.",
+   "senales_de_alerta": "Ausencia de monitoreo independiente; puntos sensibles no considerados.",
+   "normas": "D.S. N°40/2012; normativa de contaminación lumínica",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros y de infraestructura",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Tovaku",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Asegurar cumplimiento estricto de normas de contaminación lumínica con monitoreo independiente.",
+     "cita": "Se requiere asegurar cumplimiento estricto de la Norma de Emisión para la Regulación de la Contaminación Lumínica (DS 43/2012 y DS 1/2022), con monitoreo independiente en puntos sensibles (p. ej., María Elena y Pedro de Valdivia)."
+    }
+   ]
+  }
+ ]
+}

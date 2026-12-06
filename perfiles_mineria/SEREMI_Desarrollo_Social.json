@@ -1,0 +1,998 @@
+{
+ "entidad": "SEREMI Desarrollo Social",
+ "estadisticas": {
+  "observaciones": 338,
+  "proyectos_con_observaciones": 19,
+  "proyectos_analizados": 30,
+  "obs_por_proyecto": 17.8,
+  "por_ronda": {
+   "1": 181,
+   "2": 107,
+   "3": 50
+  },
+  "gravedad": {
+   "media": 216,
+   "baja": 78,
+   "alta": 44
+  },
+  "pct_reiteracion": 5,
+  "componentes": [
+   [
+    "medio_humano",
+    236
+   ],
+   [
+    "pueblos_indigenas",
+    39
+   ],
+   [
+    "vialidad_transporte",
+    21
+   ],
+   [
+    "ruido_vibraciones",
+    15
+   ],
+   [
+    "residuos_sustancias",
+    8
+   ],
+   [
+    "calidad_aire",
+    7
+   ],
+   [
+    "general",
+    7
+   ],
+   [
+    "aguas_superficiales",
+    2
+   ]
+  ],
+  "capitulos": [
+   [
+    "compromisos_voluntarios",
+    86
+   ],
+   [
+    "linea_base",
+    57
+   ],
+   [
+    "art11",
+    53
+   ],
+   [
+    "area_influencia",
+    43
+   ],
+   [
+    "medidas",
+    32
+   ],
+   [
+    "participacion_consulta",
+    19
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    338
+   ]
+  ],
+  "normas": [
+   [
+    "Guía Área de Influencia de los Sistemas de Vida y Costumbres de Grupos Humanos en el SEIA (SEA, 2020)",
+    10
+   ],
+   [
+    "D.S 40/2012 art. 7",
+    8
+   ],
+   [
+    "Decreto 40 art. 7",
+    6
+   ],
+   [
+    "Guía para la descripción del Área de Influencia de los Sistemas de Vida y Costumbres de Grupos Humanos en el SEIA (2020), Anexo 2",
+    5
+   ],
+   [
+    "Artículo 7 del D.S 40/2012",
+    4
+   ],
+   [
+    "Guía para la descripción del Área de Influencia de los Sistemas de Vida y Costumbres de Grupos Humanos en el SEIA (2020)",
+    3
+   ],
+   [
+    "Ley 19.300",
+    3
+   ],
+   [
+    "D.S. 40/2012",
+    3
+   ],
+   [
+    "Ley 19.300 art. 11",
+    3
+   ],
+   [
+    "Art. 7° D.S. 40/12 letras a), b), c) y d)",
+    2
+   ],
+   [
+    "Tabla 4-2 Capítulo 4 del EIA",
+    2
+   ],
+   [
+    "DS 40/2012 art. 7",
+    2
+   ]
+  ],
+  "obras": [
+   [
+    "mano de obra",
+    28
+   ],
+   [
+    "proyecto general",
+    26
+   ],
+   [
+    "área de influencia",
+    17
+   ],
+   [
+    "línea de base",
+    16
+   ],
+   [
+    "proyecto",
+    15
+   ],
+   [
+    "transporte de sustancias peligrosas",
+    14
+   ],
+   [
+    "obras del proyecto",
+    14
+   ],
+   [
+    "vehículos y equipos",
+    13
+   ],
+   [
+    "plataforma multiuso",
+    12
+   ],
+   [
+    "fase de cierre",
+    10
+   ],
+   [
+    "compromisos voluntarios",
+    7
+   ],
+   [
+    "emisiones acústicas",
+    7
+   ]
+  ],
+  "pas": []
+ },
+ "cobertura_pct": 98,
+ "checklist": [
+  {
+   "titulo": "Mano de obra local y empleo",
+   "componente": "medio_humano",
+   "pregunta": "¿El proyecto define porcentaje mínimo de mano de obra local por etapa, origen geográfico, cobertura de todas las etapas y medio de verificación?",
+   "que_revisar": "Porcentajes por etapa, metodología de contratación, paridad de género, planilla de personal y trazabilidad.",
+   "senales_de_alerta": "Porcentaje no definido, sin verificación, etapas sin cobertura o contratación sin paridad de género.",
+   "normas": "Ley 19.300; R.E./EIA; planes de inversión social; normativa laboral.",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con construcción/operación y mano de obra local",
+   "observaciones": 20,
+   "proyectos": 11,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Compromiso de contratación de mano de obra local en todas las etapas con paridad de género e informar metodología de contratación",
+     "cita": "Compromiso de contratación de mano de obra local en todas las etapas, adoptando las medidas con el fin de considerar paridad de género. Informar metodología de contratación."
+    },
+    {
+     "proyecto": "Actualización Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Especificar porcentaje mínimo de personal local y entregar planilla de personal contratado al inicio de cada etapa.",
+     "cita": "se solicita especificar cuál será el porcentaje mínimo del personal a contratar en la etapa construcción y operación... Además, entregar como medio de verificación la planilla con el personal contratado, al inicio de cada etapa..."
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Especificar porcentaje mínimo de personal local en construcción y operación y entregar planilla de contratados al inicio de cada etapa.",
+     "cita": "especificar cuál será el porcentaje mínimo del personal a contratar en la etapa construcción y operación del proyecto de las localidades cercanas a Diego de Almagro y Copiapó"
+    }
+   ]
+  },
+  {
+   "titulo": "Compromisos voluntarios, comunicación y participación",
+   "componente": "medio_humano",
+   "pregunta": "¿Existen compromisos voluntarios consensuados, plazos razonables de gestión de sugerencias/reclamos, reglamento interno de contratistas, plan de comunicación y registro de reclamos?",
+   "que_revisar": "Compromisos consensuados, plazos, registro de reclamos, plan de comunicación, participación ciudadana y externalidades de mano de obra.",
+   "senales_de_alerta": "Compromisos sin consenso, reclamos sin registro, sin plazos o sin plan de comunicación.",
+   "normas": "Ley 19.300; R.E./EIA; normativa de participación ciudadana.",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los proyectos",
+   "observaciones": 35,
+   "proyectos": 8,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Consensuar las medidas de mitigación con los involucrados y presentar su parecer.",
+     "cita": "es necesario que todas las medidas presentadas sean consensuadas por los involucrados quienes deben presentar su parecer de estas"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Si no se logra acuerdo, el titular debe proponer medidas alternativas que no intervengan el tejido social.",
+     "cita": "ante el escenario que no se logre dicho acuerdo con las organizaciones el titular debe proponer medidas alternativas que permitan su ejecución de estas, procurando que no intervengan el tejido social"
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Proponer compromisos ambientales voluntarios para impactos no significativos.",
+     "cita": "Proponer compromisos ambientales voluntarios, en consideración a los impactos no significativos del proyecto"
+    }
+   ]
+  },
+  {
+   "titulo": "Consulta previa y participación con pueblos indígenas",
+   "componente": "pueblos_indigenas",
+   "pregunta": "¿El proyecto sistematiza la consulta previa, observaciones/disensos de CONADI, subsanación de observaciones y acciones de relacionamiento con medios de verificación?",
+   "que_revisar": "Sistematización de consulta, observaciones CONADI, respuesta/subsanación, art. 11 Ley 19.300 y mecanismos de participación.",
+   "senales_de_alerta": "Consulta no sistematizada, observaciones sin respuesta, ausencia de verificación o art. 11 no acreditado.",
+   "normas": "Ley 19.300; Ley 19.253; Convenio 169 OIT; CONADI.",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos en áreas con pueblos indígenas",
+   "observaciones": 19,
+   "proyectos": 8,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Obtener la validación/visación de las comunidades indígenas respecto a la información del Anexo 3.5 y el Acta de la reunión del 27 de julio de 2021.",
+     "cita": "Obtener la validación/visación de las Comunidades Indígenas, respecto a la información pertinente del Anexo N° 3.5 Actualización Línea de Base Medio Humano, así como el Acta de la reunión sostenida el 27 de julio del 2021"
+    },
+    {
+     "proyecto": "Modernización Fundición HVL - Paipote",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Realizar acciones de relacionamiento con comunidades Runa Urka y Río Jorquera y adjuntar medios de verificación.",
+     "cita": "se solicita al Proponente realizar acciones de relacionamiento con las comunidades Runa Urka y Río Jorquera y sus afluentes"
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Subsanar observaciones emitidas por CONADI respecto a antecedentes que justifiquen inexistencia de efectos art. 11",
+     "cita": "solicita al titular subsanar las observaciones que sean emitidas por la Corporación Nacional de Desarrollo Indígena (CONADI)"
+    }
+   ]
+  },
+  {
+   "titulo": "Señalética de vehículos y equipos",
+   "componente": "general",
+   "pregunta": "¿Todos los vehículos y equipos del proyecto y sus contratistas identifican al titular, el proyecto y los servicios contratados?",
+   "que_revisar": "Señalética visible y permanente en flota propia y contratistas; cobertura de servicios; coherencia con el plan de transporte.",
+   "senales_de_alerta": "Vehículos sin identificación, flota contratada sin marca, señalética inconsistente o ausente en rutas.",
+   "normas": "Ley 19.300; R.E./EIA; normativa de transporte y seguridad.",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Todos los proyectos con transporte/circulación de vehículos",
+   "observaciones": 14,
+   "proyectos": 8,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Operacional Faena Minera Caserones",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Incorporar señalización de titular y proyecto en vehículos y equipos; disponer libro triplicado de comentarios de la comunidad.",
+     "cita": "se solicita que el Titular incorpore en todos sus vehículos, buses, camiones, camionetas y equipos en general, señalización que identifique al titular y al proyecto"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Todos los vehículos y equipos cuenten con señalética que identifique al titular y al proyecto, y a los servicios contratados",
+     "cita": "Todos los vehículos (buses, camionetas, camiones, etc.) y equipos en general, que participen en todas las etapas del proyecto, cuenten con señalética que identifique al titular y al proyecto..."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Señalizar todos los vehículos y equipos del proyecto y contratistas para que la población pueda identificarlos y reclamar.",
+     "cita": "Todos los vehículos (buses, camionetas, camiones, etc.) y equipos en general, que participen en todas las etapas del proyecto, cuenten con señalética que identifique al titular y al proyecto..."
+    }
+   ]
+  },
+  {
+   "titulo": "Área de influencia y cartografía",
+   "componente": "general",
+   "pregunta": "¿El área de influencia está delimitada, justificada por cada potencial impacto, representada cartográficamente y considera rutas tradicionales y transporte hasta descarga?",
+   "que_revisar": "Justificación geográfica/kmz, cartografía KMZ, factores generadores, potenciales impactos, interacciones y archivos actualizados.",
+   "senales_de_alerta": "Área sin justificación, cartografía desactualizada, rutas tradicionales omitidas o índice de archivos ausente.",
+   "normas": "Ley 19.300; R.E./EIA; normativa de cartografía ambiental.",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los proyectos",
+   "observaciones": 45,
+   "proyectos": 5,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Representar geográficamente el emplazamiento y extensión máxima de cada efecto ambiental (kmz).",
+     "cita": "Representar geográficamente el proyecto (emplazamiento) y la extensión máxima de cada uno de los efectos que se atribuyen a los factores generadores de impacto ambiental"
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Delimit[a] geográficamente el área de influencia resultante del proceso.",
+     "cita": "Delimit[a] geográficamente el área de influencia resultante del proceso"
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Tener en cuenta eventuales impactos por restricción a libre circulación y acceso a zonas tradicionales por superposición con rutas troperas de la Comunidad Indígena Diaguita Apus de Elki.",
+     "cita": "Tener en cuenta los eventuales impactos en cuanto a restricción a la libre circulación y acceso a zonas tradicionales, debido a eventual superposición del emplazamiento de obras"
+    }
+   ]
+  },
+  {
+   "titulo": "Vialidad, tránsito y desplazamiento",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El análisis de transitabilidad considera todos los medios de desplazamiento, flujo vehicular, gestión de tránsito, rutas alternativas y plan de contingencias?",
+   "que_revisar": "Medios de desplazamiento, flujo, interrupciones, rutas alternativas, tiempos/costos y eventos comunitarios.",
+   "senales_de_alerta": "Solo vehículos, sin rutas alternativas, sin contingencias o sin consideración de eventos comunitarios.",
+   "normas": "Ley 19.300; R.E./EIA; normativa de tránsito y vialidad.",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con rutas de transporte",
+   "observaciones": 19,
+   "proyectos": 5,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Tener en cuenta eventuales impactos por superposición del emplazamiento de obras con rutas de desplazamiento de grupos humanos (rutas troperas).",
+     "cita": "Tener en cuenta los eventuales impactos debido a la superposición del emplazamiento de obras con rutas de desplazamiento de grupos humanos."
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Plantear solución definitiva de infraestructura (paso sobre nivel) en el cruce rutas C-314 y C-354 con Obras Públicas y Municipalidad de Caldera.",
+     "cita": "se solicita al proponente un nuevo planteamiento con Obras Públicas y la I. Municipalidad de Caldera en exponer una solución robusta y definitiva de infraestructura, como la instalación de un paso sobre nivel en este cruce"
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Considerar potenciales impactos sobre transitabilidad no solo de vehículos motorizados, sino de cualquier otro medio de desplazamiento.",
+     "cita": "Los potenciales impactos considerados en materia de transitabilidad de grupos humanos, no sólo se deben restringir a los desplazamientos de vehículos motorizados, sino a cualquier otro medio de desplazamiento"
+    }
+   ]
+  },
+  {
+   "titulo": "Transporte de sustancias peligrosas",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El transporte de sustancias peligrosas por tramos poblados contempla escoltas, charlas a la comunidad, restricciones horarias/festivas y medidas de seguridad?",
+   "que_revisar": "Rutas, escoltas, charlas comunitarias, ventanas horarias, festividades, plan de emergencia y seguridad.",
+   "senales_de_alerta": "Rutas sin restricciones, sin escoltas, sin charlas o sin plan de emergencia.",
+   "normas": "Ley 19.300; R.E./EIA; normativa de transporte de sustancias peligrosas.",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con transporte de sustancias peligrosas por rutas públicas",
+   "observaciones": 13,
+   "proyectos": 5,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Transporte de sustancias peligrosas en tramos habitados por Pueblo Colla: escoltas, charlas a comunidad, restricción horaria nocturna y en festividades",
+     "cita": "Por el transporte de productos y sustancias peligrosas en los tramos identificados... Agua Dulce, El Jardín, Montandón y Cachiyuyo..."
+    },
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Transporte de sustancias peligrosas en tramos habitados por Pueblo Indígena Colla: escoltas, charlas a comunidades y restricción horaria nocturna y feriados.",
+     "cita": "Sigue pendiente el transporte de productos y sustancias peligrosas en los tramos identificados... Agua Dulce, El Jardín, Montandón y Cachiyuyo... a. No se informa de la utilización de escoltas... b. Se solicita realizar Charlas... c. Se req"
+    },
+    {
+     "proyecto": "Adecuación Operacional Faena Minera Caserones",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Informar la utilización de escoltas en el transporte de sustancias peligrosas por rutas con población (C-350 y C-535).",
+     "cita": "a. No se informa de la utilización de escoltas, cada vez que se ocupan estas rutas en el transporte."
+    }
+   ]
+  },
+  {
+   "titulo": "Servicios contratados locales",
+   "componente": "medio_humano",
+   "pregunta": "¿Los servicios contratados se priorizan localmente, están identificados y se indica el medio de verificación en todas las etapas?",
+   "que_revisar": "Identificación de servicios, priorización local, cobertura por etapa y verificación.",
+   "senales_de_alerta": "Servicios no identificados, sin priorización local o sin verificación.",
+   "normas": "Ley 19.300; R.E./EIA; normativa de contratación.",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con contratistas y servicios",
+   "observaciones": 5,
+   "proyectos": 5,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Contratar servicios de preferencia local e incluir medio de verificación",
+     "cita": "los servicios que se contraten sean de preferencia de manera local. Incluir medio de verificación que se utilizará."
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ampliar CAV-08 a fases de operación y cierre.",
+     "cita": "se sugiere su ampliación a las fases de operación y cierre"
+    },
+    {
+     "proyecto": "Proyecto Minero Tovaku",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar compromiso voluntario de contratación de servicios locales en el ciclo de vida del proyecto con medio de verificación.",
+     "cita": "Incorporar Compromiso Voluntario que aborde: Contratación de Servicios Locales en el ciclo de vida del proyecto sean de preferencia con empresas locales... Incluir medio de verificación que se utilizará."
+    }
+   ]
+  },
+  {
+   "titulo": "Predicción y evaluación de impactos",
+   "componente": "medio_humano",
+   "pregunta": "¿El EIA predice y evalúa cada potencial impacto y la tabla resumen incluye medidas para todos los impactos significativos?",
+   "que_revisar": "Matriz de impactos, valorización de variables, inexistencia justificada, medidas para impactos significativos.",
+   "senales_de_alerta": "Impactos sin predicción, tabla resumen incompleta o medidas ausentes para impactos significativos.",
+   "normas": "Ley 19.300; R.E./EIA.",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Todos los proyectos",
+   "observaciones": 22,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar nuevamente la inexistencia de impactos en grupos humanos considerando cada potencial impacto.",
+     "cita": "justificar nuevamente la inexistencia de impactos en grupos humanos, según lo dispuesto en el artículo 7 del D.S 40/2012"
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Realizar nuevamente la predicción y evaluación de impacto para cada potencial impacto no justificado como inexistente.",
+     "cita": "Realizar nuevamente la predicción y evaluación de impacto ambiental para para cada uno de los potenciales impactos que determinan el área de influencia"
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar la información solicitada para justificar la inexistencia de cada uno de los impactos que determinaron el área de influencia.",
+     "cita": "Se indica al titular que el objetivo de la observación, era que justifique la inexistencia de cada uno de los impactos que determinaron el área de influencia"
+    }
+   ]
+  },
+  {
+   "titulo": "Capacitaciones técnicas y convenios locales",
+   "componente": "medio_humano",
+   "pregunta": "¿El proyecto contempla capacitaciones técnicas a habitantes/estudiantes locales y convenios con instituciones locales de formación para manejo de pasivos y residuos?",
+   "que_revisar": "Programas de capacitación, convenios, instituciones receptoras, contenidos y evidencias de ejecución.",
+   "senales_de_alerta": "Capacitaciones sin institución local, sin contenidos técnicos o sin evidencia de ejecución.",
+   "normas": "Ley 19.300; R.E./EIA; convenios institucionales.",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con mano de obra local y contratistas",
+   "observaciones": 12,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Realizar capacitaciones técnicas e incluir habitantes y estudiantes; generar convenios con CFT, IP y universidades locales.",
+     "cita": "se requiere que el titular realice capacitaciones técnicas e incluya a los habitantes ... Se solicita al Proponente generar convenios con los Centros de Formación Técnica..."
+    },
+    {
+     "proyecto": "Fenix Gold",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Capacitaciones técnicas a habitantes y estudiantes de Copiapó, contacto regular con IP/CFT/universidades y convenios para productos y servicios de pasivos ambientales/residuos.",
+     "cita": "se requiere que el titular realice capacitaciones técnicas e incluya a los habitantes de la comuna de Copiapó... Se solicita al Proponente generar convenios con los Centros de Formación Técnica..."
+    },
+    {
+     "proyecto": "Adecuación Operacional Faena Minera Caserones",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Realizar capacitaciones técnicas a habitantes de localidades cercanas y estudiantes de la comuna de Tierra Amarilla.",
+     "cita": "se requiere que el titular realice capacitaciones técnicas e incluya a los habitantes de las localidades cercanas del AE y de la comuna de Tierra Amarilla y a los estudiantes"
+    }
+   ]
+  },
+  {
+   "titulo": "Calidad de aire y material particulado",
+   "componente": "calidad_aire",
+   "pregunta": "¿El plan de medidas incluye controles de material particulado fugitivo en construcción/operación, velocidad, restricciones de circulación y predios agrícolas cercanos?",
+   "que_revisar": "Controles de polvo, monitoreo sedimentable, velocidad, restricciones, grupos humanos y actividades productivas.",
+   "senales_de_alerta": "Sin controles de polvo, sin monitoreo, sin restricciones o sin consideración de predios agrícolas.",
+   "normas": "Ley 19.300; R.E./EIA; normativa de calidad del aire.",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con emisiones atmosféricas",
+   "observaciones": 9,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Analizar la potencial afectación de emisiones de material particulado sobre recursos naturales y actividades productivas de grupos humanos.",
+     "cita": "Dadas las obras, parte y acciones generadoras de material particulado sedimentable y la existencia de recursos naturales (vegetales, forraje, etc.) empleados para fines productivos"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Instalar cortinas de malla raschel para contener material particulado en etapas de construcción y operación.",
+     "cita": "se solicita al Titular que se instalen cortinas de malla rascheel, a modo de contención del material particulado en las etapas de Construcción y Operación del proyecto"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Indicar medidas para material particulado fugitivo y instalar cortinas de malla raschel en construcción y operación.",
+     "cita": "se requiere que el Titular indique la Medidas a desarrollar en relación al Material Particulado fugitivo ... Se solicita al Titular que se instalen cortinas de malla raschel..."
+    }
+   ]
+  },
+  {
+   "titulo": "Accesibilidad a recursos naturales y bienes/servicios",
+   "componente": "medio_humano",
+   "pregunta": "¿El EIA analiza efectos sobre accesibilidad a recursos naturales, bienes, servicios y equipamientos, y uso de recursos por los grupos humanos?",
+   "que_revisar": "Accesibilidad a recursos naturales, bienes/servicios/equipamientos y uso de recursos por grupos humanos.",
+   "senales_de_alerta": "Accesibilidad no analizada, recursos omitidos o uso por grupos humanos no considerado.",
+   "normas": "Ley 19.300; R.E./EIA.",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos en territorio habitado",
+   "observaciones": 9,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Presentar antecedentes (datos) que respalden la no afectación de la accesibilidad a servicios sanitarios rurales.",
+     "cita": "En relación con la respuesta 5.2 del capítulo II de la Adenda complementaria, respecto a la no afectación de la accesibilidad a servicios sanitarios rurales, faltan antecedentes (datos) que permitan respaldar lo informado por el titular."
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Exponer efectos sobre la accesibilidad a los recursos naturales por parte de la población",
+     "cita": "Exponer los efectos sobre la accesibilidad a los recursos naturales por parte de la población derivados de la ejecución del proyecto"
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Analizar eventual obstrucción o restricción a la libre circulación, conectividad o aumento significativo de tiempos de desplazamiento",
+     "cita": "Analizar la eventual obstrucción o restricción a la libre circulación, conectividad o el aumento significativo de los tiempos de desplazamiento como consecuencia del proyecto."
+    }
+   ]
+  },
+  {
+   "titulo": "Línea de base medio humano y estudio social",
+   "componente": "medio_humano",
+   "pregunta": "¿La línea de base y estudio social acreditan caracterización de grupos receptores, muestra representativa, saturación, ética y consentimiento informado?",
+   "que_revisar": "Factores generadores, grupos humanos, localidades, unidades socioespaciales, criterios éticos y representatividad de datos primarios.",
+   "senales_de_alerta": "Muestra no representativa, sin saturación, sin consentimiento o sin acreditación ética.",
+   "normas": "Ley 19.300; R.E./EIA; metodologías de línea de base.",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los proyectos con área de influencia",
+   "observaciones": 39,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Identificar y agrupar según efectos ambientales los factores generadores de impacto ambiental.",
+     "cita": "Identificar y agrupar según sus efectos ambientales cada uno de los factores generadores de impacto ambiental"
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Representar espacialmente los usos sociales del territorio (sistemas de vida y costumbres) dentro del área de efectos.",
+     "cita": "Representar espacialmente los usos sociales del territorio en cuanto a los sistemas de vida y costumbres de grupos humanos"
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Identificar los aspectos de sistemas de vida y costumbres que son receptores de impactos.",
+     "cita": "identificar los aspectos de sus sistemas de vida y costumbres de grupos humanos ... que son receptores de impactos"
+    }
+   ]
+  },
+  {
+   "titulo": "Ruido, vibraciones y tronaduras",
+   "componente": "ruido_vibraciones",
+   "pregunta": "¿La evaluación acústica y vibracional compara niveles basales vs proyecto, cuantifica incrementos en equipamientos/ceremonias/festividades y define acciones de control?",
+   "que_revisar": "Mediciones basales, modelación, incrementos, horarios, tronaduras y medidas de gestión.",
+   "senales_de_alerta": "Sin línea base, sin cuantificación, sin medidas o horarios incompatibles con ceremonias/festividades.",
+   "normas": "Ley 19.300; R.E./EIA; normativa de ruido y vibraciones.",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con construcción/operación y emisiones acústicas",
+   "observaciones": 18,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Evaluar impacto acústico/vibratorio sobre avícola y considerar medidas",
+     "cita": "Se solicita realizar la evaluación del impacto y considerar las medidas necesarias respectivas"
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Acreditar que fuentes fijas de emisiones acústicas no afectan SVCGH (productividad, servicios, quehaceres cotidianos, festividades), comparando niveles con y sin proyecto.",
+     "cita": "Acreditar que las fuentes fijas de emisiones acústicas no afectan los SVCGH (1. baja en la productividad... 2. alteración a la prestación de servicios... 3. quehaceres cotidianos... 4. desarrollo de festividades...). La respuesta deberá com"
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Evaluar de forma independiente las emisiones acústicas, vibraciones y atmosféricas asociadas al uso de maquinaria, tronaduras y tránsito vehicular.",
+     "cita": "Los factores generadores de impacto ambiental: emisiones acústicas, vibraciones y atmosféricas, asociadas al uso de maquinaria, tronaduras y tránsito vehicular del proyecto, de la fase de operación. Deben ser evaluados de forma independient"
+    }
+   ]
+  },
+  {
+   "titulo": "Capacitación del personal y respeto al entorno",
+   "componente": "medio_humano",
+   "pregunta": "¿El personal recibe capacitación sobre historia, dinámica social, expectativas locales, equidad de género, conductas inapropiadas, servicios básicos y respeto al entorno?",
+   "que_revisar": "Contenido y cronograma de capacitaciones, instructor local, registro de asistencia, ubicación de servicios/centros asistenciales.",
+   "senales_de_alerta": "Capacitación genérica, sin instructor local, sin registro, sin equidad/conductas inapropiadas o sin ubicación de servicios.",
+   "normas": "Ley 19.300; R.E./EIA; normativa laboral y de seguridad.",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con personal que circula por localidades",
+   "observaciones": 15,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Capacitación al personal sobre historia de la localidad, dinámica social y expectativas de la población local, dictada por habitante de la zona",
+     "cita": "Capacitación 1: Deberá realizar una capacitación al personal, que incluya la historia de la localidad, su dinámica social y uso de los espacios públicos... Se solicita considerar a un/a ciudadano/a que sea habitante de la zona..."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Capacitación en respeto al entorno y buenas prácticas sociales y culturales; indicar ubicación de servicios básicos, centros médicos y tiendas de las localidades por las rutas",
+     "cita": "Capacitación 2: Respeto con el entorno y el cuidado medio ambiental, considerando buenas prácticas sociales y culturales. Adicionalmente, indicar la ubicación de servicios básicos, centros médicos y/o asistenciales, tiendas de alimentos..."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Capacitación en Política de Equidad de Género sobre conductas de hombres en grupo y exclusión de acoso callejero, piropos y ocupación de espacios públicos para beber alcohol",
+     "cita": "Capacitación 3: Capacitación en temáticas vinculadas a la Política de Equidad de Género, respecto de las conductas de los hombres en grupo... tales como: acoso callejero y piropos, ocupación de espacios públicos para beber alcohol..."
+    }
+   ]
+  },
+  {
+   "titulo": "Línea de base indígena y GHPPI",
+   "componente": "pueblos_indigenas",
+   "pregunta": "¿La línea de base caracteriza representativamente a todos los GHPPI del área de influencia, con técnicas idóneas y validación/visación de las comunidades?",
+   "que_revisar": "Cobertura de GHPPI, fuentes primarias, representatividad, técnicas de investigación y visación comunitaria.",
+   "senales_de_alerta": "GHPPI omitidos, muestra no representativa, técnicas inadecuadas o sin validación comunitaria.",
+   "normas": "Ley 19.300; Ley 19.253; CONADI; metodologías de línea de base.",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con presencia de GHPPI en área de influencia",
+   "observaciones": 8,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Demostrar que la información sobre las comunidades indígenas Diaguita Apus Elki y Diaguita Vertiente del Chagual es representativa de la realidad social.",
+     "cita": "Demostrar que la información que caracteriza los SVCGH de la “Comunidad Indígena Diaguita Apus Elki” y “Comunidad Indígena Diaguita Vertiente del Chagual” es representativa de la realidad social."
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Efectuar análisis exhaustivo particular para cada comunidad indígena del área de influencia.",
+     "cita": "En relación a las comunidades Indígenas que son parte del área de influencia, y desarrollan sus SVCGH. Se requiere efectuar un análisis exhaustivo particular para cada una de estas comunidades"
+    },
+    {
+     "proyecto": "Modificación Fase de Cierre Pascua Lama",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Insistir en el levantamiento de información y caracterización de 7 GHPPI sin fuente primaria",
+     "cita": "se solicita al Proponente insistir con el levantamiento de información y caracterización de estos GHPPI"
+    }
+   ]
+  },
+  {
+   "titulo": "Población flotante y alojamiento",
+   "componente": "medio_humano",
+   "pregunta": "¿El proyecto cuantifica la población flotante más desfavorable, justifica origen y capacidad de alojamiento, y establece control/monitoreo de bienes, servicios y equipamientos?",
+   "que_revisar": "Cuantificación de población flotante, origen/alojamiento, sistema de control y monitoreo de equipamientos.",
+   "senales_de_alerta": "Población flotante no cuantificada, alojamiento insuficiente o sin monitoreo.",
+   "normas": "Ley 19.300; R.E./EIA; planes de inversión social.",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con llegada de población externa",
+   "observaciones": 4,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Precisar cantidad más desfavorable de población flotante en localidades y evaluar impacto en bienes, servicios, equipamientos y sistemas de vida tradicionales.",
+     "cita": "Falta precisar la cantidad más desfavorable de población flotante que podría llegar a las localidades Nueva Talcuna, Marquesa y sector Sur..."
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Describir forma de control y monitoreo sobre la población externa a las localidades asociada a las labores mineras.",
+     "cita": "Describir la forma de control y monitoreo sobre la población externa a las localidades ya mencionadas, asociadas a las labores mineras del titular."
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Efectuar monitoreo sobre bienes, servicios y equipamientos utilizados por la población externa, incluyendo el sistema de APR.",
+     "cita": "Efectuar un monitoreo sobre los bienes, servicios y equipamientos que puedan estar siendo utilizados por la población externa de las localidades, incluyendo el sistema de APR."
+    }
+   ]
+  },
+  {
+   "titulo": "Aguas y demandas ambientales preexistentes",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El proyecto demuestra si tiene relación adversa con el aprovechamiento hídrico de grupos humanos y considera demandas ambientales preexistentes?",
+   "que_revisar": "Relación con aprovechamientos hídricos, demandas ambientales preexistentes y compatibilidad con usos existentes.",
+   "senales_de_alerta": "Sin relación hídrica, sin consideración de demandas preexistentes o conflicto con aprovechamientos.",
+   "normas": "Ley 19.300; R.E./EIA; normativa de aguas.",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con extracción hídrica",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Tener presente demanda por daño ambiental Rol D-12-2022 y D-15-2022 por extracción de recursos hídricos y deterioro de Tilopozo",
+     "cita": "Existe Demanda por daño ambiental Rol D-12-2022 y D-15-2022... en contra de Minera Escondida Limitada, Compañía Minera Zaldívar y Albemarle..."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Informar estado de demandas por daño ambiental Rol D-12-2022 y D-15-2022 y medidas de mitigación a adoptar durante la transición hídrica.",
+     "cita": "se solicita al Titular, informar estado de estas demandas debido a que se seguirá extrayendo agua hasta el periodo de transición hídrica, junto con las medidas de mitigación a adoptar."
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Demostrar técnicamente si existe relación adversa de las obras con el aprovechamiento del recurso hídrico de grupos humanos.",
+     "cita": "Demostrar técnicamente si existe alguna relación adversa de las obras, partes y acciones del proyecto con el aprovechamiento del recurso hídrico de grupos humanos"
+    }
+   ]
+  },
+  {
+   "titulo": "Sitios de valor cultural y recursos tradicionales",
+   "componente": "pueblos_indigenas",
+   "pregunta": "¿El área de influencia justifica la no afectación de sitios de valor cultural/geográfico y recursos tradicionales, y contrasta actividades productivas, arraigo y tradiciones con las obras?",
+   "que_revisar": "Sitios de valor cultural/geográfico, recursos tradicionales, actividades productivas, arraigo y tradiciones.",
+   "senales_de_alerta": "Sitios de valor no justificados, recursos tradicionales omitidos o contraste ausente.",
+   "normas": "Ley 19.300; Ley 19.253; CONADI.",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos en zonas con comunidades indígenas",
+   "observaciones": 2,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Operacional Faena Minera Caserones",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Actualizar análisis de área de influencia y fundamentar concretamente la no afectación de los SVCGH.",
+     "cita": "se solicita al titular actualizar el análisis respecto al área de influencia y fundamentar concretamente la no afectación de los SVCGH"
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar plano de sitios de actividades productivas y arraigo",
+     "cita": "Complement presentado un plano con la ubicación de los sitios de desarrollo de actividades productivas, sitios de arraigo y/o tradiciones de los grupos humanos observantes"
+    }
+   ]
+  },
+  {
+   "titulo": "Medidas ambientales y restitución",
+   "componente": "medio_humano",
+   "pregunta": "¿Las medidas ambientales especifican objetivo, características técnicas, temporalidad, indicadores, restitución de accesos y seguimiento?",
+   "que_revisar": "Objetivo, técnica, temporalidad, indicadores, restitución de accesos y seguimiento.",
+   "senales_de_alerta": "Medidas sin objetivo/técnica/temporalidad, sin indicadores o sin restitución.",
+   "normas": "Ley 19.300; R.E./EIA.",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con afectación a accesos o plataformas peatonales",
+   "observaciones": 16,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Rectificar objetivo de la medida MM7",
+     "cita": "Objetivo: rectificar, este debe decir con el resultado esperado a generar producto de la ejecución de la medida ambiental en el grupo humano afectado"
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar características específicas de plataforma por grupo afectado",
+     "cita": "se solicita presentar las características específicas que deberá tener plataforma a implementar para cada grupo afectado"
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar si se restituye el acceso restringido y completar tabla",
+     "cita": "Aclarar si se considera restituir el acceso restringido. En caso efectivo, completar la siguiente tabla."
+    }
+   ]
+  },
+  {
+   "titulo": "Percepciones de afectación de la comunidad",
+   "componente": "medio_humano",
+   "pregunta": "¿El EIA responde fundamentadamente las percepciones de afectación de la comunidad y considera la percepción sobre calidad de agua en toda la cuenca?",
+   "que_revisar": "Percepciones comunitarias, respuesta fundamentada por componente y percepción sobre calidad de agua en cuenca.",
+   "senales_de_alerta": "Percepciones ignoradas, respuestas no fundamentadas o calidad de agua no considerada en cuenca.",
+   "normas": "Ley 19.300; R.E./EIA; participación ciudadana.",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con comunidad local y afectación ambiental relevante",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Modificación Fase de Cierre Pascua Lama",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar que percepción de afectación a calidad de agua no se limita a ríos Del Estrecho y Chollay, sino toda la cuenca del río Huasco",
+     "cita": "no se limita tan solo a estos ríos, si no que existe una preocupación por la afectación de toda la cuenca del río Huasco"
+    },
+    {
+     "proyecto": "Modificación Fase de Cierre Pascua Lama",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar fundamentadamente que las obras no generarán la afectación percibida por la comunidad en múltiples componentes",
+     "cita": "se solicita al Proponente aclarar fundamentamente que las obras, partes y/o actividades del proyecto no generarán la afectación percibida por la comunidad"
+    }
+   ]
+  },
+  {
+   "titulo": "Festividades y tradiciones locales",
+   "componente": "medio_humano",
+   "pregunta": "¿El proyecto contempla medidas de control para festividades y tradiciones locales ante el flujo vehicular del proyecto?",
+   "que_revisar": "Calendario de festividades/tradiciones, medidas de control y compatibilidad con flujo vehicular.",
+   "senales_de_alerta": "Festividades omitidas, sin medidas de control o flujo vehicular incompatible.",
+   "normas": "Ley 19.300; R.E./EIA.",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Proyectos con rutas en localidades con festividades",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Modernización Fundición HVL - Paipote",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Establecer medidas de control en compromiso voluntario para festividades, carnavales y fiestas religiosas ante flujo vehicular del proyecto.",
+     "cita": "se solicita al Proponente establecer medidas de control a través de un Compromiso Ambiental Voluntario respecto a la celebración de las festividades, carnavales y fiestas religiosas"
+    }
+   ]
+  }
+ ]
+}

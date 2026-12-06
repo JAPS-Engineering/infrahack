@@ -1,0 +1,1201 @@
+{
+ "entidad": "CMN",
+ "estadisticas": {
+  "observaciones": 915,
+  "proyectos_con_observaciones": 29,
+  "proyectos_analizados": 30,
+  "obs_por_proyecto": 31.6,
+  "por_ronda": {
+   "1": 550,
+   "2": 221,
+   "3": 117,
+   "4": 27
+  },
+  "gravedad": {
+   "media": 542,
+   "alta": 181,
+   "baja": 192
+  },
+  "pct_reiteracion": 12,
+  "componentes": [
+   [
+    "arqueologia_patrimonio",
+    626
+   ],
+   [
+    "paleontologia",
+    206
+   ],
+   [
+    "areas_protegidas",
+    34
+   ],
+   [
+    "fauna",
+    17
+   ],
+   [
+    "ruido_vibraciones",
+    10
+   ],
+   [
+    "general",
+    8
+   ],
+   [
+    "flora_vegetacion",
+    7
+   ],
+   [
+    "geologia_geomorfologia",
+    2
+   ]
+  ],
+  "capitulos": [
+   [
+    "medidas",
+    266
+   ],
+   [
+    "linea_base",
+    254
+   ],
+   [
+    "pas",
+    180
+   ],
+   [
+    "normativa",
+    88
+   ],
+   [
+    "descripcion_proyecto",
+    27
+   ],
+   [
+    "seguimiento",
+    26
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    915
+   ]
+  ],
+  "normas": [
+   [
+    "Ley 17.288 art. 26",
+    49
+   ],
+   [
+    "DS 40/2012 art. 132",
+    49
+   ],
+   [
+    "Ley 17.288",
+    36
+   ],
+   [
+    "Ley 17.288 arts. 26 y 27",
+    19
+   ],
+   [
+    "DS 484/1990 art. 23",
+    19
+   ],
+   [
+    "DS 484/1990 art. 7",
+    18
+   ],
+   [
+    "D.S. N° 40/2012 art. 132",
+    16
+   ],
+   [
+    "Ley 17.288 art. 26 y 27",
+    11
+   ],
+   [
+    "Guía de Monumentos Nacionales Pertenecientes al Patrimonio Cultural en el SEIA",
+    10
+   ],
+   [
+    "DS 484/1990",
+    9
+   ],
+   [
+    "Ley 17.288 art. 38",
+    7
+   ],
+   [
+    "Castro et al. 2004",
+    6
+   ]
+  ],
+  "obras": [
+   [
+    "sitios arqueológicos",
+    53
+   ],
+   [
+    "obras del proyecto",
+    47
+   ],
+   [
+    "sondeos arqueológicos",
+    46
+   ],
+   [
+    "explotación subterránea",
+    32
+   ],
+   [
+    "proyecto",
+    31
+   ],
+   [
+    "general",
+    30
+   ],
+   [
+    "rasgos lineales",
+    28
+   ],
+   [
+    "línea de base arqueológica",
+    27
+   ],
+   [
+    "monitoreo arqueológico",
+    25
+   ],
+   [
+    "obras de excavación",
+    23
+   ],
+   [
+    "PAS 132",
+    18
+   ],
+   [
+    "monitoreo paleontológico",
+    15
+   ]
+  ],
+  "pas": [
+   [
+    "132",
+    187
+   ],
+   [
+    "120",
+    6
+   ],
+   [
+    "148",
+    5
+   ],
+   [
+    "150",
+    5
+   ],
+   [
+    "149",
+    2
+   ],
+   [
+    "151",
+    1
+   ],
+   [
+    "160",
+    1
+   ]
+  ]
+ },
+ "cobertura_pct": 98,
+ "checklist": [
+  {
+   "titulo": "Protocolo de hallazgos arqueológicos",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿El EIA contempla un procedimiento claro ante hallazgos arqueológicos/paleontológicos no previstos: paralización, delimitación, aviso inmediato, señalización y notificación al CMN?",
+   "que_revisar": "Procedimiento de paralización, aviso, señalización, notificación al CMN y divulgación.",
+   "senales_de_alerta": "Sin protocolo, sin paralización, sin notificación al CMN.",
+   "normas": "DS 40/2012",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Todos los proyectos con remoción de superficie",
+   "observaciones": 52,
+   "proyectos": 27,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Procedimiento ante hallazgo: paralizar obra y avisar al CMN por escrito según arts. 26 y 27 Ley 17.288 y art. 23 DS 484.",
+     "cita": "se deberá proceder según lo establecido en los artículos N° 26 y 27 de la Ley N° 17.288... paralizando toda obra en el sector del hallazgo e informando de inmediato y por escrito..."
+    },
+    {
+     "proyecto": "Fenix Gold",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Procedimiento ante hallazgo arqueológico/paleontológico: paralizar obra e informar al CMN",
+     "cita": "En caso de efectuarse un hallazgo arqueológico o paleontológico durante las excavaciones del proyecto... paralizando toda obra en el sector del hallazgo e informando de inmediato y por escrito al Consejo de Monumentos Nacionales"
+    },
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Procedimiento ante hallazgo: parar obra y notificar CMN según Ley 17.288 y D.S. 484/1990.",
+     "cita": "se deberá proceder según lo establecido en los artículos N° 26 y 27 de la Ley N° 17.288... y el artículo N° 23 del Decreto Supremo N° 484 de 1990... paralizando toda obra en el sector del hallazgo e informando de inmediato y por escrito al "
+    }
+   ]
+  },
+  {
+   "titulo": "Monitoreo arqueológico permanente e informes",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿Existe monitoreo arqueológico permanente por frente de trabajo, con informes mensuales y final, y cobertura de actividades como tendido de cables?",
+   "que_revisar": "Monitoreo por frente de trabajo, reportes mensuales/final, cobertura de obras y remisión al CMN.",
+   "senales_de_alerta": "Monitoreo no permanente, ausencia de informes mensuales, cobertura incompleta.",
+   "normas": "DS 40/2012",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Construcción y operación de obras con remoción de superficie",
+   "observaciones": 107,
+   "proyectos": 24,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Proponer cercados perimetrales (1,20 m, buffer 10 m) para sitios a ≤50 m de las obras",
+     "cita": "se debieron proponer medidas de protección, como lo son los cercados... cerco visible simple (mallas y postes) de 1,20 m de altura como mínimo... dejando un buffer de 10 metros alrededor de los hallazgos... supervisada por un/a arqueólogo/a"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Proponer monitoreo arqueológico permanente por frente de trabajo durante obras",
+     "cita": "el titular debió proponer al menos la implementación monitoreo arqueológico permanente, realizado por arqueólogo/a(s) y/o licenciado/a(s) en arqueología, por cada frente de trabajo, durante las obras de escarpe del terreno y en todas las ac"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Remitir a la SMA informe mensual de monitoreo arqueológico con antecedentes a-i",
+     "cita": "Se deberá remitir a la Superintendencia del Medio Ambiente (SMA) el informe mensual de monitoreo... en un plazo máximo de 15 días hábiles luego de terminado el mes... descripción de actividades, matriz y materialidad, planos y fotos, charla"
+    }
+   ]
+  },
+  {
+   "titulo": "Línea de base arqueológica completa",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿La línea de base arqueológica documenta toda el área de influencia, con prospección profesional, tracks/transectas, fichas de registro, planos georreferenciados y sitios en radio de 5 km?",
+   "que_revisar": "Prospección sistemática, coordenadas, fotografías, fichas, cartografía de sitios y coherencia entre anexos, tablas y archivos KMZ.",
+   "senales_de_alerta": "Área de influencia no prospectada, sitios sin georreferenciar, inconsistencias entre anexos.",
+   "normas": "DS 40/2012 (art. 132)",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros/energéticos con área de influencia arqueológicamente sensible",
+   "observaciones": 110,
+   "proyectos": 21,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Prospectar sectores sin cobertura arqueológica y actualizar línea de base",
+     "cita": "hay un sector sin prospectar, correspondiente al área de Campamento Administrativo, Patio Rises, AT-5, AT-6, AT-7, AT-11, AT-12, Plataforma encarpado y polvorines. Ante esto, se solicita que se realice la prospección en mencionadas áreas"
+    },
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Completar caracterización subsuperficial de sitios y detallar labores de sondeo con tablas, planos y formato kmz.",
+     "cita": "no se realizó la caracterización subsuperficial correspondiente para establecer la presencia o ausencia de material..."
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Entregar planos de transectas ejecutadas y justificar metodología de transectos cada 70 m",
+     "cita": "No se entregan planos con las transectas ejecutadas durante las prospecciones... transectos cada 70 metros, lo que no es considerado como una metodología adecuada"
+    }
+   ]
+  },
+  {
+   "titulo": "PAS arqueológico conforme al art. 132",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿El Plan de Salvamento Arqueológico (PAS) está tramitado, completo y actualizado, con antecedentes del art. 132, carta de compromiso de la institución depositaria y todos los sitios intervenidos contemplados?",
+   "que_revisar": "Antecedentes técnicos, categorías de sitios, metodologías, porcentaje de rescate, institución depositaria y actualización con observaciones.",
+   "senales_de_alerta": "PAS no tramitado, sitios sin contemplar, institución depositaria sin carta de compromiso.",
+   "normas": "DS 40/2012, art. 132",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con sitios arqueológicos intervenidos",
+   "observaciones": 78,
+   "proyectos": 21,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar antecedentes actualizados del PAS arqueológico (art. 132 DS 40/2012) y carta de institución depositaria.",
+     "cita": "el titular deberá presentar los antecedentes actualizados del Permiso Ambiental Sectorial contenido en el Art. Nº 132 del Reglamento del Sistema de Evaluación de Impacto Ambiental"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Tramitar PAS 132 si el proyecto afecta hallazgos arqueológicos",
+     "cita": "En el caso de que el proyecto fuera afectar estos hallazgos, durante la presente evaluación, correspondía la tramitación del permiso ambiental sectorial (PAS 132), el cual no fue considerado."
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Remitir antecedentes para PAS 132 y carta de institución depositaria aceptando destinación de materiales",
+     "cita": "Se deberá remitir, durante la presente evaluación, todos los antecedentes que establece dicho artículo, junto con la carta del director de la institución depositaria"
+    }
+   ]
+  },
+  {
+   "titulo": "Monitoreo y inducción paleontológica",
+   "componente": "paleontologia",
+   "pregunta": "¿El plan contempla monitoreo paleontológico permanente/diario en fosilíferas y periódico en susceptibles, charlas de inducción, colección representativa, informes mensuales y paralización ante ausencia del profesional?",
+   "que_revisar": "Frecuencia de monitoreo, inducción, colección representativa, informes mensuales/anuales y paralización ante ausencia del profesional.",
+   "senales_de_alerta": "Monitoreo no permanente, sin inducción, sin informes, sin paralización.",
+   "normas": "DS 40/2012",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos en zonas fosilíferas/susceptibles",
+   "observaciones": 62,
+   "proyectos": 19,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Fenix Gold",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Elaborar protocolo de hallazgos paleontológicos no previstos (5 acciones) para construcción y operación",
+     "cita": "se solicita al titular la elaboración de un protocolo de hallazgos paleontológicos no previstos, teniendo en cuenta lo indicado en el artículo 26° de la Ley N°17.288"
+    },
+    {
+     "proyecto": "Adecuación Operacional Faena Minera Caserones",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Implementar monitoreo paleontológico semanal mínimo en obras de excavación, con informes semestrales al CMN",
+     "cita": "se solicita la implementación de un monitoreo paleontológico, como mínimo de frecuencia semanal, en las áreas donde existan obras que impliquen excavaciones y/o movimientos de tierra... Los informes de monitoreo deberán ser remitidos con fr"
+    },
+    {
+     "proyecto": "Extensión El Way Este",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Realizar monitoreo permanente en obras de excavación/movimiento de tierra por asesor en paleontología; informes semestrales al CMN.",
+     "cita": "este organismo solicita la realización de un monitoreo permanente en las obras que impliquen excavaciones y/o movimientos de tierra, realizado por un asesor en paleontología... Los informes de monitoreo deberán ser remitidos semestralmente"
+    }
+   ]
+  },
+  {
+   "titulo": "Paleontología: línea base, PAS y monitoreo",
+   "componente": "paleontologia",
+   "pregunta": "¿La línea de base paleontológica caracteriza toda el área de influencia y unidades fosilíferas, y el PAS paleontológico es coherente, con calicatas, columnas estratigráficas y depósito acreditado?",
+   "que_revisar": "Afloramientos fosilíferos, PAS paleontológico, calicatas, columnas estratigráficas, institución depositaria acreditada.",
+   "senales_de_alerta": "Línea base incompleta, PAS incoherente, depósito no acreditado.",
+   "normas": "DS 40/2012, art. 132",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros en zonas fosilíferas",
+   "observaciones": 53,
+   "proyectos": 16,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Remitir antecedentes del PAS paleontológico y carta de compromiso de depósito de materiales.",
+     "cita": "Se solicita remitir todos los antecedentes asociados al Permiso Ambiental Sectorial contenido en el Art. N° 132 del D.S. N° 40/2012"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Realizar inspección visual en terreno por paleontólogo con perfil aprobado por CMN sobre toda el área del proyecto.",
+     "cita": "se solicita que durante la presente evaluación ambiental un/a paleontólogo/a que cumpla el perfil profesional aprobado por el CMN... efectúe una inspección visual en terreno que permita revisar y definir las unidades geológicas presentes en"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Elaborar e presentar informe paleontológico para toda el área de influencia, con análisis de unidades geológicas aledañas.",
+     "cita": "deberá elaborar y presentar un informe paleontológico para toda el área de influencia del proyecto siguiendo los lineamientos explicitados en la Guía de Informes Paleontológicos... En dicho informe se deberá agregar un análisis de las unida"
+    }
+   ]
+  },
+  {
+   "titulo": "Medidas de mitigación y compensación",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿Las medidas de protección, rescate y compensación están clasificadas como obligaciones legales (no compromisos voluntarios) y son adecuadas a la magnitud del impacto por tipo de sitio?",
+   "que_revisar": "Clasificación mitigación/compensación, adecuación por tipo de sitio y cobertura de todo el tramo.",
+   "senales_de_alerta": "Medidas como compromisos voluntarios, medidas insuficientes por tipo de sitio.",
+   "normas": "DS 40/2012",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Todos los proyectos mineros",
+   "observaciones": 42,
+   "proyectos": 15,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Informar desde la evaluación del EIA la presencia de elementos patrimoniales y aclarar afectación y medidas",
+     "cita": "se indica que esta información se debió informar desde la evaluación del EIA y aclarar si este se vería afectado por alguna obra o acción del proyecto, además de proponer medidas para su protección."
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Proponer medidas para los hallazgos arqueológicos documentados en Anexos 2 y 3",
+     "cita": "En esta adenda no se proponen medidas relacionadas hallazgos arqueológicos, sin embargo, en los Anexos 2 y 3 del informe documentan evidencias arqueológicas. Tampoco queda clara su relación con las obras."
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "4",
+     "resumen": "Registro arquitectónico, levantamiento aerofotogramétrico, caracterización subsuperficial y excavación de rescate para estructuras.",
+     "cita": "Estructuras, conjunto de estructuras, asentamiento alero con estructura, corral: Debe realizar registro arquitectónico detallado con ficha ad hoc"
+    }
+   ]
+  },
+  {
+   "titulo": "Protocolo de hallazgos paleontológicos",
+   "componente": "paleontologia",
+   "pregunta": "¿Existe un protocolo de hallazgos paleontológicos no previstos con detención de obra, delimitación, señalización, aviso y notificación al CMN?",
+   "que_revisar": "Detención de obra, delimitación, señalización, aviso y notificación al CMN.",
+   "senales_de_alerta": "Sin protocolo, sin detención de obra, sin notificación al CMN.",
+   "normas": "DS 40/2012",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos en zonas fosilíferas/susceptibles",
+   "observaciones": 45,
+   "proyectos": 13,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Tovaku",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Especificar protocolo de hallazgo paleontológico no previsto (detención obras radio 2m, aviso profesional, delimitación, notificación CMN 5 días hábiles, incorporación en charlas).",
+     "cita": "se solicita especificar un protocolo de hallazgo paleontológico no previsto, el cual deberá cumplir con lo dispuesto en el artículo 26° de la Ley N° 17.288..."
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Elaborar protocolo de hallazgos paleontológicos no previstos para construcción y operación.",
+     "cita": "se solicita al titular la elaboración de un protocolo de hallazgos paleontológicos no previstos, teniendo en cuenta lo indicado en el artículo 26° de la Ley N°17.288"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Detener obras en al menos 2 metros alrededor del hallazgo (o más si es nivel con continuidad lateral).",
+     "cita": "Detener las obras en el lugar del hallazgo, en al menos 2 metros de distancia alrededor del punto donde se produjo."
+    }
+   ]
+  },
+  {
+   "titulo": "Caracterización subsuperficial y pozos",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿Los sitios y hallazgos fueron caracterizados subsuperficialmente mediante red de pozos suficiente, hasta estrato estéril, con control geológico y fichas/tablas consistentes?",
+   "que_revisar": "Red de pozos, profundidad justificada, fichas de registro, tablas de caracterización y recolección superficial completa.",
+   "senales_de_alerta": "Pozos insuficientes, fichas inconsistentes, estrato estéril no alcanzado.",
+   "normas": "DS 40/2012",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Sitios arqueológicos y hallazgos a intervenir",
+   "observaciones": 100,
+   "proyectos": 11,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Realizar pozos de sondeo de sitios arqueológicos intervenidos y entregar antecedentes y resultados.",
+     "cita": "se hace necesaria una caracterización sub-superficial mediante pozos de sondeo de todos los sitios arqueológicos que se van a ver intervenidos"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Caracterizar subsuperficialmente la totalidad del sitio Rio Blanco 2 con pozos a no más de 10m",
+     "cita": "se deberá llevar a cabo una caracterización subsuperficial de la totalidad del sitio, con una red de pozos separados a no más de 10m"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar solicitud al CMN art. 72 Reglamento Ley 17.288 con plan de trabajo, metodología y distribución de unidades de muestreo",
+     "cita": "un arqueólogo deberá presentar una solicitud a este Consejo, según los requerimientos del artículo 72 del Reglamento de la Ley Nº 17.288"
+    }
+   ]
+  },
+  {
+   "titulo": "Cercos y buffer de protección",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿Los sitios no intervenidos y rasgos lineales cuentan con cerco perimetral visible, buffer de 10 m y señalética, instalados antes de las obras, con informe fotográfico?",
+   "que_revisar": "Cercos, buffer, señalización, supervisión arqueológica e informe de implementación con fotografías.",
+   "senales_de_alerta": "Cercos sin buffer, sin señalética, instalados después de las obras.",
+   "normas": "DS 40/2012",
+   "gravedad_tipica": "media",
+   "aplica_a": "Sitios arqueológicos cercanos a obras",
+   "observaciones": 26,
+   "proyectos": 11,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Cercar hallazgos dejando buffer de 10 m; delimitación sub-superficial de ARQ-29/30.",
+     "cita": "los cercados deberán implementarse dejando un buffer de 10 metros alrededor de los hallazgos... faltó efectuar una delimitación sub-superficial mediante una red de pozos de sondeo"
+    },
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Proponer medidas de protección (cercado y señalización) para CB-29",
+     "cita": "Los antecedentes remitidos en la presente Adenda dan cuenta de la presencia de los sitios arqueológicos denominados CB-16 y CB-29, los que se encuentran en cercanías de las obras proyectadas para la construcción del proyecto. Sin embargo, e"
+    },
+    {
+     "proyecto": "Continuidad Operacional Distrito Pleito Fase 3",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Cercados perimetrales (buffer 10 m, 1,20 m) para sitios a ≤50 m + señalética + informe a SMA/CMN.",
+     "cita": "Los sitios arqueológicos detectados en la Línea de Base Arqueológica no podrán ser afectados por las obras... Se deberá dar cumplimiento a las medidas de protección"
+    }
+   ]
+  },
+  {
+   "titulo": "Charlas de inducción arqueológica",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿Todo el personal recibe charlas de inducción arqueológica antes de cada obra, dictadas por profesional calificado, con registro de asistencia?",
+   "que_revisar": "Inducción previa a cada obra, registro de asistencia y remisión al CMN.",
+   "senales_de_alerta": "Personal sin inducción, sin registro, inducción improvisada.",
+   "normas": "DS 40/2012",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los proyectos mineros",
+   "observaciones": 27,
+   "proyectos": 10,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Modificación Fase de Cierre Pascua Lama",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Implementar charlas de inducción arqueológica al personal del proyecto como medida obligatoria.",
+     "cita": "la implementación de Charlas de Inducción Arqueológica al personal del Proyecto"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Realizar charlas de inducción arqueológica a totalidad de trabajadores al ingreso a la obra.",
+     "cita": "Se solicita realizar charlas de inducción arqueológica dirigidas a la totalidad de trabajadores del proyecto, quienes deberán recibir la correspondiente capacitación al momento de ingresar a la obra"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Charlas de inducción arqueológica a trabajadores antes de cada obra",
+     "cita": "Se deberán realizar charlas de inducción -por un/a arqueólogo/a o licenciado/a en arqueología a cargo del monitoreo- a las/los trabajadores del proyecto sobre el componente arqueológico... antes del inicio de cada obra."
+    }
+   ]
+  },
+  {
+   "titulo": "Otros aspectos arqueológicos/paleontológicos",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿Se consideran otros aspectos: nomenclatura única de sitios, consistencia de cuadros, hallazgos aislados periféricos, inspección visual de reforestación, publicación científica, microruteo y vertebrados fósiles?",
+   "que_revisar": "Nomenclatura coherente, cuadros de sitios, hallazgos aislados, inspección visual, aspectos adicionales.",
+   "senales_de_alerta": "Nomenclatura inconsistente, hallazgos periféricos sin proteger, reforestación sin inspeccionar.",
+   "normas": "DS 40/2012",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Proyectos con componente patrimonial",
+   "observaciones": 21,
+   "proyectos": 10,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Operacional Faena Minera Caserones",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Realizar inspección en terreno de áreas ya caracterizadas y aprobadas ambientalmente (RCA N° 013/2010 y Nº057/2014)",
+     "cita": "se solicita realizar una inspección en terreno de las áreas ya caracterizadas y aprobadas ambientalmente en el contexto de la RCA N° 013/2010 y Nº057/2014"
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Efectuar inspección visual arqueológica del área de reforestación con informe profesional",
+     "cita": "se solicita efectuar la adecuada evaluación del componente arqueológico mediante una inspección visual de la superficie durante la presente evaluación ambiental"
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Realizar evaluación arqueológica en áreas destinadas a reforestación (PAS 148 y 150)",
+     "cita": "Se reitera lo solicitado en pronunciamientos anteriores... respecto a realizar la adecuada evaluación del componente arqueológico en las áreas destinadas a la reforestación"
+    }
+   ]
+  },
+  {
+   "titulo": "Rescate arqueológico",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿El plan de rescate contempla excavación de unidades, porcentajes justificados por densidad, dibujo de planta y fechados radiocarbónicos?",
+   "que_revisar": "Excavación completa, registro exhaustivo, porcentajes de rescate y análisis de sitios afectados.",
+   "senales_de_alerta": "Rescate sin porcentajes justificados, sin registro ni fechado.",
+   "normas": "DS 40/2012",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos que afectan sitios arqueológicos",
+   "observaciones": 22,
+   "proyectos": 8,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Rajo Inca",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Excavaciones arqueológicas fuera del AI deben ser evaluadas y autorizadas por el CMN según art. 7° DS 484/1990",
+     "cita": "estas deberán ser evaluadas y autorizadas por el Consejo de Monumentos Nacionales, para lo cual un arqueólogo deberá presentar una solicitud"
+    },
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Reemplazar recolección virtual 20% por registro exhaustivo, recolección de elementos diagnósticos históricos y todos los prehispánicos.",
+     "cita": "se deberá realizar el registro exhaustivo de todos los elementos; la recolección de todos los elementos diagnósticos de periodo histórico y la recolección de todos los elementos del periodo prehispánico."
+    },
+    {
+     "proyecto": "Adecuación Operacional Faena Minera Caserones",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir rescate arqueológico, permiso art. 7 del Reglamento de Excavación, destinación definitiva y gastos de conservación",
+     "cita": "para los rescates de hallazgos no previstos... se deberá solicitar el permiso de intervención arqueológica, según el Artículo 7° del Reglamento de Excavación... la propuesta de destinación definitiva de dichos bienes deberá ser indicada al "
+    }
+   ]
+  },
+  {
+   "titulo": "Destinación definitiva de materiales",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿Se designa la institución depositaria y se contempla la conservación y embalaje de materiales recuperados, con destinación aceptada por institución museográfica reconocida?",
+   "que_revisar": "Institución depositaria, embalaje, conservación y destinación definitiva aceptada.",
+   "senales_de_alerta": "Sin institución depositaria, sin embalaje, destinación no aceptada.",
+   "normas": "DS 40/2012",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con rescate arqueológico/paleontológico",
+   "observaciones": 9,
+   "proyectos": 8,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Incluir carta de compromiso de aceptación de depósito final de materiales paleontológicos firmada por director de institución museológica reconocida por el CMN.",
+     "cita": "se deberá incluir la carta de compromiso de aceptación de depósito final de los materiales paleontológicos, firmada por el director de una institución museológica y/o depósito reconocida por el CMN"
+    },
+    {
+     "proyecto": "Proyecto Minero Tovaku",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Remitir carta de aceptación de institución museográfica, acreditación profesional paleontólogo Res. 650/2022 y confección de colección representativa con criterios tafonómicos/taxonómicos/representatividad.",
+     "cita": "se observa la falta de antecedentes respecto a la carta de aceptación de una institución museográfica para el depósito de los restos paleontológicos..."
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Indicar destinación definitiva de materiales arqueológicos en informe final",
+     "cita": "De recuperarse materiales arqueológicos, la propuesta de destinación definitiva deberá ser indicada al momento de entregar el informe final del monitoreo, para lo cual, se remitirá un documento oficial de la institución museográfica aceptan"
+    }
+   ]
+  },
+  {
+   "titulo": "Rasgos lineales: registro y medidas",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿Los rasgos lineales se registran sistemáticamente antes de obras, con levantamiento aerofotogramétrico, estudio historiográfico y medidas que cubran todo el tramo intervenido?",
+   "que_revisar": "Registro sistemático, georreferenciación, aerofotografía, materiales asociados y medidas de mitigación.",
+   "senales_de_alerta": "Rasgos sin registrar, medidas parciales, sin estudio historiográfico.",
+   "normas": "DS 40/2012",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos lineales (ductos, líneas, caminos)",
+   "observaciones": 25,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Si rasgos lineales son intervenidos: registrar y recolectar materiales antes de obras, con Formulario Solicitud Arqueológica (art. 7 Reglamento Ley 17.288) y PAS 132.",
+     "cita": "Si los rasgos lineales son intervenidos por el proyecto, los materiales asociados se deberán registrar dentro del área de influencia y luego recolectar... Formulario Solicitud Arqueológica..."
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "4",
+     "resumen": "Registrar sistemáticamente rasgos lineales (línea férrea, huella carreta, etc.) antes de obras; levantamiento aerofotogramétrico y estudio historiográfico.",
+     "cita": "Rasgos lineales con nuevo registro (línea férrea, huella de carreta, huella múltiple, postes de telégrafo, sendero simple): Deben ser registrados sistemáticamente"
+    },
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Registrar sistemáticamente los rasgos lineales y realizar levantamiento aerofotogramétrico topográfico completo con 1 km extra en cada extremo.",
+     "cita": "éstos deberán ser registrados sistemáticamente una vez obtenida la RCA favorable... levantamiento aerofotogramétrico topográfico completo y detallado..."
+    }
+   ]
+  },
+  {
+   "titulo": "Difusión y puesta en valor del patrimonio",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿Se contempla un documento de puesta en valor y difusión comunitaria del patrimonio cultural, con equipo multidisciplinario y plan de ejecución?",
+   "que_revisar": "Documento de puesta en valor, difusión comunitaria, plan de ejecución.",
+   "senales_de_alerta": "Sin plan de puesta en valor, sin difusión comunitaria.",
+   "normas": "DS 40/2012",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Proyectos con impacto patrimonial",
+   "observaciones": 13,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Realizar publicaciones científicas y para público masivo y remitir plan de difusión (público, soporte, distribución) al CMN a más tardar un año después de iniciada la operación.",
+     "cita": "Se solicita igualmente la realización de publicaciones científicas y para público masivo sobre los hallazgos arqueológicos... La propuesta de difusión deberá ser presentada al CMN a más tardar un año después de empezada la operación del pro"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Elaborar documento de patrimonio cultural (prehispánico, histórico, paleontológico, minero) con plan de difusión y carta Gantt, presentado al CMN a más tardar un año después de informes finales de rescate.",
+     "cita": "el CMN solicita elaborar un documento (soporte a convenir) que exponga el patrimonio cultural estudiado en el proyecto y a nivel regional... incluyendo un plan de difusión... La propuesta de puesta en valor y difusión debe ser elaborada por"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Elaborar documento de patrimonio cultural regional y plan de difusión, con carta Gantt, a visarse por el CMN.",
+     "cita": "el titular debe contempla como medida de compensación la elaboración de un documento (soporte a convenir) que exponga el patrimonio cultural estudiado en el proyecto y a nivel regional... incluyendo un plan de difusión..."
+    }
+   ]
+  },
+  {
+   "titulo": "Fichas de registro arqueológico",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿Las fichas de registro son consistentes, completas y georreferenciadas (foto, norte, escala, polígonos, Anexo)?",
+   "que_revisar": "Consistencia, completitud, georreferenciación y anexo de fichas.",
+   "senales_de_alerta": "Fichas inconsistentes, sin georreferenciar, incompletas.",
+   "normas": "DS 40/2012",
+   "gravedad_tipica": "media",
+   "aplica_a": "Sitios arqueológicos registrados",
+   "observaciones": 29,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Proponer medidas de protección (cercado y señalización) para CB-16 y alinear medida con PAS N° 132",
+     "cita": "CB-16 y CB-29... el titular no propone medidas para la protección de estos, como es el caso de cercado y señalización. En el caso de CB-16 además, la medida propuesta en el informe ejecutivo no concuerda con la señalada en los documentos pa"
+    },
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Corregir SPN-483: aparece como hallazgo aislado pero es pozo calichero sin material cultural",
+     "cita": "SPN-483 aparece como hallazgo aislado... y corresponde a un pozo calichero"
+    },
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Corregir SPN-489: aparece como hallazgo aislado pero es acumulación cuadrangular de piedras",
+     "cita": "SPN-489 también aparece como hallazgo aislado y corresponde a una acumulación cuadrangular de piedras"
+    }
+   ]
+  },
+  {
+   "titulo": "Registro arquitectónico y 3D",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿Los rasgos arquitectónicos afectados cuentan con registro fichado, levantamiento 3D/aerofotogramétrico y muestras de sedimentos y materiales?",
+   "que_revisar": "Fichas de registro, levantamiento 3D, muestras de sedimentos y materiales.",
+   "senales_de_alerta": "Sin registro fichado, sin levantamiento 3D, sin muestras.",
+   "normas": "DS 40/2012",
+   "gravedad_tipica": "media",
+   "aplica_a": "Rasgos arquitectónicos y estructuras arqueológicas",
+   "observaciones": 6,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Incluir registro arquitectónico y levantamiento 3D para todos los sitios con estructuras afectadas.",
+     "cita": "Se debe efectuar registro arquitectónico y levantamiento 3D para todos los sitios con estructuras que serán afectados por las obras del proyecto."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Generar ficha especializada de registro arquitectónico con descripción general, georreferenciación, orientación, dimensiones, técnicas y materiales constructivos, estado de conservación e interpretación constructiva",
+     "cita": "REGISTRO ESCRITO: se debe generar y llenar una ficha especializada de registro arquitectónico... a) Descripción general del rasgo... i) Interpretación constructiva"
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Complementar registro con dibujo a escala, detalles/escantillones, fotografía convencional y aérea, fotometría 3D y levantamiento aerofotogramétrico con ortofoto geotiff y curvas de nivel",
+     "cita": "REGISTRO VISUAL: La ficha de registro se deberá complementar con el siguiente levantamiento arquitectónico... fotometría 3D, levantamiento aerofotogramétrico topográfico detallado"
+    }
+   ]
+  },
+  {
+   "titulo": "Áreas protegidas: justificación y PAS 120",
+   "componente": "areas_protegidas",
+   "pregunta": "¿Se fundamenta técnicamente que las obras no afectan los objetos de conservación de áreas protegidas cercanas, y se tramita el PAS 120 cuando las obras intervienen el subsuelo o el interior de los santuarios?",
+   "que_revisar": "Fundamentación de no afección, PAS 120, subsuelo y santuarios.",
+   "senales_de_alerta": "Sin fundamentación, sin PAS 120, intervención de subsuelo sin autorización.",
+   "normas": "DS 40/2012, art. 120",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros y obras en o cerca de Santuarios de la Naturaleza y otros sitios protegidos",
+   "observaciones": 39,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Describir cómo el Sublevel Stoping no afecta los objetos de conservación del Santuario de la Naturaleza Fundo Yerba Loca.",
+     "cita": "Se solicita al Titular describir cómo el método de explotación subterránea... no afecta los objetos de conservación del Santuario de la Naturaleza “Fundo Yerba Loca”"
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Fundamentar que la explotación subterránea genera nula afectación de los objetos de protección del Santuario de la Naturaleza Fundo Yerba Loca.",
+     "cita": "El Consejo de Monumentos nacionales (CMN) solicita fundamentar que la explotación subterránea genera nula afectación de los objetos de protección del Santuario de la Naturaleza “Fundo Yerba Loca”"
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar técnicamente por qué un pilar de techo de al menos 100 m no altera los objetos de protección del Santuario.",
+     "cita": "Se solicita justificar técnicamente por qué considera que conservar un pilar de techo de al menos 100 m... no alteraría los objetos de protección del Santuario"
+    }
+   ]
+  },
+  {
+   "titulo": "Fauna: justificación de no alteración",
+   "componente": "fauna",
+   "pregunta": "¿Se justifica que las obras subterráneas no alteran fauna, hábitats y áreas protegidas, con puntos de muestreo y evolución temporal?",
+   "que_revisar": "Puntos de muestreo, evolución temporal, hábitats y áreas protegidas.",
+   "senales_de_alerta": "Sin puntos de muestreo, sin evolución temporal, sin justificación de no alteración.",
+   "normas": "DS 40/2012",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos mineros y obras con obras subterráneas",
+   "observaciones": 14,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar que las obras subterráneas (AS-1) no alterarán la fauna del Santuario Fundo Yerba Loca.",
+     "cita": "se solicita justificar que las obras subterráneas del Criterio AS-1... no alterarán a la fauna que se encuentra en el Santuario"
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar técnicamente que las obras subterráneas (AS-4) no generan ruidos ni vibraciones que alteren la fauna del Santuario.",
+     "cita": "el CMN solicita justificar técnicamente que las obras subterráneas y relacionadas al Criterio AS-4... no generan ruidos ni vibraciones que alteren a la fauna"
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar técnicamente que las obras subterráneas (IN-1) no generan ruidos ni vibraciones que alteren la fauna del Santuario.",
+     "cita": "se solicita justificar técnicamente que las obras subterráneas y relacionadas al Criterio IN-1... no generan ruidos ni vibraciones que alteren a la fauna"
+    }
+   ]
+  },
+  {
+   "titulo": "Suelo y geología",
+   "componente": "suelo",
+   "pregunta": "¿Se determina el potencial impacto en suelo que sustenta biodiversidad, se confeccionan perfiles geológicos estructurales y se detallan caserones, pilares, rellenos y procesos morfodinámicos?",
+   "que_revisar": "Impacto en suelo, perfiles geológicos estructurales, caserones, pilares, rellenos, morfodinámica y superficie intervenida.",
+   "senales_de_alerta": "Sin perfiles estructurales, sin justificación de superficie no intervenida.",
+   "normas": "DS 40/2012",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos mineros y obras con movimiento de tierra",
+   "observaciones": 7,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar y graficar número total de caserones, distancia, altura, pilares, criterios de estabilidad y características del cemento.",
+     "cita": "Se solicita indicar y graficar en figuras el número total de caserones, la distancia entre ellos, la altura de cada uno... Señalar el número y volumen de los pilares y los criterios utilizados para asegurar la estabilidad."
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Fundamentar la frase según la cual las obras subterráneas no tienen manifestación topográfica y no son superficies a intervenir.",
+     "cita": "El CMN solicita fundamentar la frase “Dado la naturaleza subterránea de estas obras las cuales no tienen ninguna manifestación en la topografía del terreno no son consideradas como superficies a intervenir por el Proyecto”."
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Especificar el nivel y características de la potencial generación de procesos morfodinámicos por desplazamientos verticales (plantas).",
+     "cita": "Se solicita al Titular especificar el nivel y características de la potencial generación de procesos morfodinámicos por desplazamientos verticales."
+    }
+   ]
+  },
+  {
+   "titulo": "Información general del proyecto",
+   "componente": "general",
+   "pregunta": "¿El EIA/DIA indica extensión de obras, coordenadas, archivos geográficos, condiciones de plantas de tratamiento y temporalidad/secuencia de construcción?",
+   "que_revisar": "Extensión de obras, coordenadas, archivos geográficos, plantas de tratamiento, temporalidad y secuencia.",
+   "senales_de_alerta": "Información incompleta, coordenadas faltantes, sin temporalidad.",
+   "normas": "DS 40/2012",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Proyectos mineros de cualquier tipo",
+   "observaciones": 7,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar la extensión de la línea eléctrica de 23 kV para la estación de bombeo Romana Los Bronces Intermedia.",
+     "cita": "Se solicita indicar la extensión de la línea eléctrica de 23 kV para el suministro de energía de la estación de bombeo Romana Los Bronces Intermedia"
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar la extensión del sistema de transporte de aguas de descarte desde la mina subterránea a neutralización.",
+     "cita": "Se debe indicar la extensión del sistema de transporte de aguas de descarte provenientes de la mina subterránea a neutralización"
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Especificar a qué se refiere “manteniendo la forma de manejo actual” en la ampliación de plantas de tratamiento.",
+     "cita": "Se solicita al Titular especificar a qué se refiere con “manteniendo la forma de manejo actual”."
+    }
+   ]
+  },
+  {
+   "titulo": "Ruido y vibraciones",
+   "componente": "ruido_vibraciones",
+   "pregunta": "¿Se justifican los receptores de fauna en áreas protegidas y la ausencia de puntos de medición de ruido y vibraciones?",
+   "que_revisar": "Receptores de fauna, puntos de medición de ruido y vibraciones, justificación de ausencia.",
+   "senales_de_alerta": "Sin justificación de ausencia de medición, receptores no justificados.",
+   "normas": "DS 40/2012",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos mineros con tronaduras y obras de construcción",
+   "observaciones": 6,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar el no considerar receptores de fauna en el Área Los Bronces Subterráneo en la superficie del Santuario.",
+     "cita": "se solicita justificar el no considerar receptores de fauna en el Área Los Bronces Subterránea, en la superficie del Santuario"
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar por qué no se incluyen como receptores elementos de fauna, vegetación y los Santuarios.",
+     "cita": "El CMN solicita justificar por qué no son incluidos como receptores los elementos de fauna, vegetación y los Santuarios de la Naturaleza"
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar técnicamente por qué no se contempló al menos un punto de medición de ruido y vibraciones sobre el área de explotación subterránea en operación.",
+     "cita": "Se solicita justificar técnicamente por qué no se contempló al menos un punto de medición de ruido y vibraciones sobre el área de explotación subterránea en la fase de operación."
+    }
+   ]
+  },
+  {
+   "titulo": "Flora y vegetación",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿Se justifican las fechas de campaña de flora y vegetación y la variación en la composición vegetal por año?",
+   "que_revisar": "Fechas de campaña, variación interanual de composición vegetal.",
+   "senales_de_alerta": "Campaña sin justificar, sin variación interanual.",
+   "normas": "DS 40/2012",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos mineros y obras en áreas con cobertura vegetal",
+   "observaciones": 4,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Especificar por qué las formaciones zonales y azonales no debiesen variar y a qué se refiere con “estructura regular”.",
+     "cita": "se solicita especificar por qué el Titular estima que las formaciones zonales y azonales no debiesen variar en su estructura y composición"
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Desarrollar análisis de las variaciones en la composición registrada en cada año.",
+     "cita": "se solicita al Titular desarrollar un análisis de las variaciones en la composición registrada en cada año."
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar técnicamente por qué las tronaduras en operación no alteran las formaciones vegetacionales del Área Los Bronces Subterráneo.",
+     "cita": "Justificar técnicamente, por qué el Titular del proyecto considera que las tronaduras en la fase de operación no comprenden una posible alteración a las formaciones vegetacionales"
+    }
+   ]
+  },
+  {
+   "titulo": "Calicatas paleontológicas y embalaje",
+   "componente": "paleontologia",
+   "pregunta": "¿Las calicatas previas a obras cuentan con permiso y protocolo de análisis y embalaje?",
+   "que_revisar": "Permiso de calicatas, protocolo de análisis y embalaje.",
+   "senales_de_alerta": "Calicatas sin permiso, sin protocolo de embalaje.",
+   "normas": "DS 40/2012",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos en zonas fosilíferas",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Rajo Inca",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Solicitar permiso de excavación al CMN para calicatas en Montandón, con informe ejecutivo y análisis de lavado-tamizado",
+     "cita": "para la ejecución de las calicatas deberá solicitar ante el CMN el correspondiente permiso de excavación"
+    },
+    {
+     "proyecto": "Rajo Inca",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Establecer criterios de calicatas y presentar plan ejecutivo de excavación.",
+     "cita": "se solicita establecer dichos criterios durante la presente evaluación, para lo cual deberá presentar un plan ejecutivo de excavación de calicatas"
+    },
+    {
+     "proyecto": "Rajo Inca",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Usar materiales inertes de calidad de conservación para individualizar y embalar piezas paleontológicas, no papel de diario",
+     "cita": "se solicita el uso de materiales inertes con calidad de conservación (Tyvek, espuma de polietileno, papeles blancos libres de ácido)"
+    }
+   ]
+  },
+  {
+   "titulo": "Ecosistemas acuáticos",
+   "componente": "ecosistemas_acuaticos",
+   "pregunta": "¿Se fundamenta la no alteración de cursos de agua y calidad del agua y biota acuática?",
+   "que_revisar": "Cursos de agua, calidad del agua y biota acuática.",
+   "senales_de_alerta": "Sin fundamentación de no alteración, sin análisis de biota.",
+   "normas": "DS 40/2012",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros y obras en áreas con cursos de agua",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar técnicamente que las obras subterráneas (EAC-1) no alteran los cursos de agua asociados al Santuario.",
+     "cita": "se solicita justificar técnicamente que las obras subterráneas y relacionadas al Criterio EAC-1... no altera los cursos de agua asociados al Santuario"
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Fundamentar lo señalado respecto a la no alteración de la calidad del agua y biota acuática.",
+     "cita": "Se solicita al Titular fundamentar lo señalado respecto a los Ecosistemas Acuáticos continentales, respecto a la no alteración de la calidad del agua"
+    }
+   ]
+  }
+ ]
+}

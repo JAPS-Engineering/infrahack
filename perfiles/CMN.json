@@ -1,0 +1,822 @@
+{
+ "entidad": "CMN",
+ "estadisticas": {
+  "observaciones": 321,
+  "proyectos_con_observaciones": 10,
+  "proyectos_analizados": 11,
+  "obs_por_proyecto": 32.1,
+  "por_ronda": {
+   "1": 172,
+   "2": 113,
+   "3": 36
+  },
+  "gravedad": {
+   "media": 185,
+   "alta": 74,
+   "baja": 62
+  },
+  "pct_reiteracion": 12,
+  "componentes": [
+   [
+    "arqueologia_patrimonio",
+    258
+   ],
+   [
+    "paleontologia",
+    61
+   ],
+   [
+    "general",
+    1
+   ],
+   [
+    "aguas_superficiales",
+    1
+   ]
+  ],
+  "capitulos": [
+   [
+    "linea_base",
+    93
+   ],
+   [
+    "medidas",
+    76
+   ],
+   [
+    "pas",
+    70
+   ],
+   [
+    "normativa",
+    42
+   ],
+   [
+    "compromisos_voluntarios",
+    11
+   ],
+   [
+    "art11",
+    10
+   ]
+  ],
+  "sectores": [
+   [
+    "Portuaria",
+    97
+   ],
+   [
+    "Mineria",
+    79
+   ],
+   [
+    "Energia",
+    69
+   ],
+   [
+    "Hidraulica",
+    28
+   ],
+   [
+    "Fabriles",
+    27
+   ],
+   [
+    "Saneamiento",
+    21
+   ]
+  ],
+  "normas": [
+   [
+    "DS 40/2012 art. 132",
+    20
+   ],
+   [
+    "Ley 17.288 art. 26",
+    13
+   ],
+   [
+    "Ley 17.288",
+    9
+   ],
+   [
+    "DS 484/1990 art. 23",
+    7
+   ],
+   [
+    "DS 40/2012 PAS 132",
+    7
+   ],
+   [
+    "Ord. CMN N° 132",
+    7
+   ],
+   [
+    "Ley 17.288 arts. 26 y 27",
+    5
+   ],
+   [
+    "Ord. CMN N° 543",
+    4
+   ],
+   [
+    "Castro et al. 2004",
+    4
+   ],
+   [
+    "DS 484 art. 7",
+    4
+   ],
+   [
+    "DS 484 art. 23",
+    3
+   ],
+   [
+    "Art. 132 D.S. N° 40/2012",
+    3
+   ]
+  ],
+  "obras": [
+   [
+    "línea de transmisión",
+    31
+   ],
+   [
+    "sitios arqueológicos",
+    20
+   ],
+   [
+    "PAS 132",
+    19
+   ],
+   [
+    "proyecto en general",
+    16
+   ],
+   [
+    "monitoreo arqueológico",
+    9
+   ],
+   [
+    "línea de base arqueológica",
+    9
+   ],
+   [
+    "obras del proyecto",
+    7
+   ],
+   [
+    "hallazgos arqueológicos",
+    6
+   ],
+   [
+    "rasgos lineales",
+    6
+   ],
+   [
+    "sitio arqueológico SA-01",
+    6
+   ],
+   [
+    "proyecto",
+    5
+   ],
+   [
+    "Bahía Laredo 3",
+    5
+   ]
+  ],
+  "pas": [
+   [
+    "132",
+    71
+   ],
+   [
+    "148",
+    1
+   ],
+   [
+    "149",
+    1
+   ]
+  ]
+ },
+ "cobertura_pct": 97,
+ "checklist": [
+  {
+   "titulo": "Antecedentes PAS art. 132 y completitud del catastro",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿El PAS de intervenciones arqueológicas/paleontológicas (art. 132) incluye todos los antecedentes requeridos por la guía del CMN (plan de trabajo, metodología, coordenadas, carta de compromiso de la institución depositaria, currículos), refleja los resultados de la caracterización y el cuadro de sitios incluye todos los registrados en el área de influencia?",
+   "que_revisar": "Completitud de antecedentes del PAS, carta de institución depositaria, currículos, catastro de sitios y coherencia con la caracterización",
+   "senales_de_alerta": "Antecedentes faltantes, catastro incompleto o PAS desactualizado respecto de la caracterización",
+   "normas": "Ley 19.300; art. 132; guía CMN",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Todos los proyectos con sitios arqueológicos en área de influencia",
+   "observaciones": 38,
+   "proyectos": 10,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Hidraulica",
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar antecedentes actualizados del PAS arqueológico (art. 132 DS 40/2012) y carta de institución depositaria.",
+     "cita": "el titular deberá presentar los antecedentes actualizados del Permiso Ambiental Sectorial contenido en el Art. Nº 132 del Reglamento del Sistema de Evaluación de Impacto Ambiental"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Remitir antecedentes del PAS paleontológico y carta de compromiso de depósito de materiales.",
+     "cita": "Se solicita remitir todos los antecedentes asociados al Permiso Ambiental Sectorial contenido en el Art. N° 132 del D.S. N° 40/2012"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Completar antecedentes del PAS 132 (línea base e identificación arqueológica).",
+     "cita": "El CMN considera que el titular no presenta todos los antecedentes necesarios para la evaluación del PAS N° 132 del D.S. N° 40/2012..."
+    }
+   ]
+  },
+  {
+   "titulo": "Protocolo de hallazgos arqueológicos y PAS sectorial",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿El EIA contempla el procedimiento ante hallazgos arqueológicos/paleontológicos imprevistos (paralización de obras, delimitación/señalización, notificación al CMN, charlas de inducción) y se tramita el PAS sectorial cuando hay hallazgos afectados?",
+   "que_revisar": "Protocolo de hallazgos imprevistos, paralización de obras, aviso al CMN y trámite del PAS sectorial",
+   "senales_de_alerta": "Ausencia de protocolo, obras sin paralización ante hallazgo o PAS sectorial no tramitado",
+   "normas": "Ley 19.300; guía CMN",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Todos los sectores; minería y portuaria con hallazgos arqueológicos",
+   "observaciones": 26,
+   "proyectos": 10,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Hidraulica",
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Informar desde la evaluación del EIA la presencia de elementos patrimoniales y aclarar afectación y medidas",
+     "cita": "se indica que esta información se debió informar desde la evaluación del EIA y aclarar si este se vería afectado por alguna obra o acción del proyecto, además de proponer medidas para su protección."
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Proponer medidas para los hallazgos arqueológicos documentados en Anexos 2 y 3",
+     "cita": "En esta adenda no se proponen medidas relacionadas hallazgos arqueológicos, sin embargo, en los Anexos 2 y 3 del informe documentan evidencias arqueológicas. Tampoco queda clara su relación con las obras."
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Tramitar PAS 132 si el proyecto afecta hallazgos arqueológicos",
+     "cita": "En el caso de que el proyecto fuera afectar estos hallazgos, durante la presente evaluación, correspondía la tramitación del permiso ambiental sectorial (PAS 132), el cual no fue considerado."
+    }
+   ]
+  },
+  {
+   "titulo": "Protección de sitios arqueológicos (cercos, señalización y buffers)",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿Los sitios arqueológicos no intervenidos (a ≤50 m de las obras y dentro de sitios protegidos) cuentan con cercado perimetral visible de altura mínima, buffer ~10 m, señalética y supervisión arqueológica, instalados antes del inicio de obras y retirados informando al organismo? ¿Las intervenciones en sitios protegidos están circunscritas a las áreas directamente afectadas, con planos, vistas y medidas de protección del entorno?",
+   "que_revisar": "Cercos perimetrales, buffers, señalización, supervisión, retiro informado, incorporación al PMMRC con informe fotográfico y circunscripción de intervenciones en sitios protegidos",
+   "senales_de_alerta": "Sitios sin cercado/buffer, intervenciones fuera de lo directamente afectado o cercos sin supervisión",
+   "normas": "Ley 19.300; guía CMN",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, portuaria, saneamiento, energía y todos los sectores",
+   "observaciones": 29,
+   "proyectos": 9,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Hidraulica",
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Incluir cercado transitorio para sitios PC 012a, PC 106, PC 225 y PC 239.",
+     "cita": "No se consideran medidas de mitigación, como cercado transitorio, para los sitios PC 012 a, PC 106, PC 225 y PC 239 que también deben ser parte del rescate planteado como medida compensatoria."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Incluir cercado permanente para sitios a menos de 50 m del área de influencia.",
+     "cita": "No se consideran medidas de mitigación, como cercado permanente, para la totalidad de los sitios que se ubican a menos de 50 m del área de influencia del proyecto..."
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Proponer cercados perimetrales (1,20 m, buffer 10 m) para sitios a ≤50 m de las obras",
+     "cita": "se debieron proponer medidas de protección, como lo son los cercados... cerco visible simple (mallas y postes) de 1,20 m de altura como mínimo... dejando un buffer de 10 metros alrededor de los hallazgos... supervisada por un/a arqueólogo/a"
+    }
+   ]
+  },
+  {
+   "titulo": "Línea de base arqueológica e identificación de área de influencia",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿La línea de base arqueológica cubre todo el área de influencia (todas las obras proyectadas: caminos, polígonos de almacenamiento/carga, captación, descarga, desalinización, líneas de transmisión), con prospección documentada (pedestre, microruteo/transectas, tracks), bibliografía reciente, firma del profesional y responsables identificados?",
+   "que_revisar": "Cobertura del área de influencia, prospección pedestre/microruteo, registro de tracks, responsables y actualización con prospecciones pendientes",
+   "senales_de_alerta": "Área de influencia incompleta, sin prospección documentada, responsables no identificados o línea de base desactualizada",
+   "normas": "Ley 19.300; guía CMN; art. 132",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, portuaria, infraestructura lineal y proyectos con obras en superficie",
+   "observaciones": 27,
+   "proyectos": 8,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Adjuntar informe de Línea de Base y fichas de los 3 sitios nuevos identificados.",
+     "cita": "no adjuntaron dicho informe ni las fichas de los 3 sitios nuevos que fueron identificados, solo presentaron las de los sitios “PC-266” y “PC-267” dentro del PAS 132."
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Prospectar sectores sin cobertura arqueológica y actualizar línea de base",
+     "cita": "hay un sector sin prospectar, correspondiente al área de Campamento Administrativo, Patio Rises, AT-5, AT-6, AT-7, AT-11, AT-12, Plataforma encarpado y polvorines. Ante esto, se solicita que se realice la prospección en mencionadas áreas"
+    },
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Realizar microruteo arqueológico en todas las zonas donde se intervenga la superficie, con informe mínimo y aprobación previa.",
+     "cita": "se solicita que se realice un microruteo arqueológico en todas aquellas partes del proyecto donde se llevarán a cabo obras o acciones con intervención de la superficie."
+    }
+   ]
+  },
+  {
+   "titulo": "Protocolo de hallazgos y monitoreo paleontológico",
+   "componente": "paleontologia",
+   "pregunta": "¿El protocolo de hallazgos paleontológicos contempla detención de obras, delimitación/señalización, aviso inmediato al paleontólogo y CMN, inducción a trabajadores y monitoreo semanal en zonas susceptibles, con informes mensuales y plazos y responsables definidos?",
+   "que_revisar": "Detención de obras, delimitación, notificación al CMN, charlas de inducción, monitoreo semanal y entrega de informes",
+   "senales_de_alerta": "Protocolo ausente o incompleto, monitoreo no semanal o informes sin plazos/responsables",
+   "normas": "Ley 19.300; guía CMN",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, energías, saneamiento, industrias y obras civiles en zonas con potencial paleontológico",
+   "observaciones": 26,
+   "proyectos": 8,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Hidraulica",
+    "Mineria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Monitoreo permanente (diario) en excavaciones y zona de acopio, por asesor en paleontología acorde a Res. Exenta N° 650/2022; informes mensuales suscritos.",
+     "cita": "este organismo solicita la realización de un monitoreo permanente (diario) en las obras que impliquen excavaciones y/o movimientos de tierra y en zona de acopio de material"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Elaborar protocolo de hallazgos paleontológicos no previstos para construcción y operación.",
+     "cita": "se solicita al titular la elaboración de un protocolo de hallazgos paleontológicos no previstos, teniendo en cuenta lo indicado en el artículo 26° de la Ley N°17.288"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Detener obras en al menos 2 metros alrededor del hallazgo (o más si es nivel con continuidad lateral).",
+     "cita": "Detener las obras en el lugar del hallazgo, en al menos 2 metros de distancia alrededor del punto donde se produjo."
+    }
+   ]
+  },
+  {
+   "titulo": "Monitoreo arqueológico e inducción",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿El plan contempla monitoreo arqueológico permanente por frente de trabajo durante las obras, charlas de inducción a trabajadores antes de cada inicio de obra y reportes mensuales/finales al CMN?",
+   "que_revisar": "Monitoreo permanente por frente de trabajo, charlas de inducción, informes mensuales y finales con contenido mínimo",
+   "senales_de_alerta": "Monitoreo ausente o no permanente, inducción incompleta o reportes no entregados",
+   "normas": "Ley 19.300; guía CMN",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, portuaria y obras que intervienen terreno en zonas con sitios arqueológicos",
+   "observaciones": 24,
+   "proyectos": 8,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Hidraulica",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Implementar monitoreo arqueológico permanente por frente de trabajo y charlas de inducción.",
+     "cita": "El titular debió proponer la implementación de monitoreo arqueológico permanente, por arqueólogo/a(s) y/o licenciado/a(s) en arqueología, por cada frente de trabajo... Se deberán realizar charlas de inducción... antes del inicio de cada obr"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Remitir a la SMA informe mensual de monitoreo arqueológico con antecedentes a-i",
+     "cita": "Se deberá remitir a la Superintendencia del Medio Ambiente (SMA) el informe mensual de monitoreo... en un plazo máximo de 15 días hábiles luego de terminado el mes... descripción de actividades, matriz y materialidad, planos y fotos, charla"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Monitoreo arqueológico permanente por frente de trabajo, durante escarpe y cualquier remoción superficial/excavación subsuperficial.",
+     "cita": "El Consejo de Monumentos Nacionales acoge la medida propuesta de monitoreo arqueológico permanente, la cual deberá ser ejecutada, por un/a arqueólogo/a(s) y/o licenciado/a(s) en arqueología, por cada frente de trabajo"
+    }
+   ]
+  },
+  {
+   "titulo": "Rescate arqueológico y salvataje",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿El plan de rescate contempla recolección superficial del 100% del área de intervención, excavación completa de estructuras, análisis arqueométricos, unidades de excavación, distinción entre salvataje urgente y rescate con autorización previa, y medidas incorporadas al capítulo de PMMRC?",
+   "que_revisar": "Recolección superficial, excavación, análisis arqueométricos, distinción salvataje/rescate y incorporación al PMMRC",
+   "senales_de_alerta": "Rescate incompleto, ausencia de distinción salvataje/rescate o medidas no incorporadas al PMMRC",
+   "normas": "Ley 19.300; guía CMN; art. 132",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, portuaria y obras que intervienen sitios arqueológicos",
+   "observaciones": 23,
+   "proyectos": 7,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Propuesta de rescate por excavaciones masivas para 17 sitios prehispánicos",
+     "cita": "Para los 17 sitios prehispánicos, que están en proceso de caracterización subsuperficial, se deberán implementar medidas de rescate arqueológico mediante la realización de excavaciones masivas de un porcentaje adecuado..."
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Incluir recolección superficial del 100% del área de intervención más área de amortiguación, con unidades de 2x2 m",
+     "cita": "se debe incluir la recolección superficial de todos los elementos arqueológicos presentes en cada uno de los Monumentos Arqueológicos identificados... recolección del 100% del área de intervención, además de un área de amortiguación adicion"
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Ampliar excavación de rescate SA-01 con unidades estratigráficas en sector menos denso (al menos 5% de la superficie)",
+     "cita": "se debe ampliar esta medida para incluir excavaciones estratigráficas en el sector menos denso y de menor intensidad del sitio arqueológico... cubrir al menos un 5% de la superficie de intervención."
+    }
+   ]
+  },
+  {
+   "titulo": "Caracterización subsuperficial y adenda",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿La caracterización subsuperficial (pozos de sondeo, grilla ampliada hasta niveles estériles, pozos de control estratigráfico) se completa según el permiso autorizado, con fichas, tablas, fotos y profundidades coherentes entre sí y con el informe ejecutivo, y se entrega actualizada en la próxima adenda?",
+   "que_revisar": "Grilla de pozos, coherencia de fichas/tablas/fotos/profundidades, informes ejecutivos (mapas de densidad, perfiles, láminas) y entrega en adenda",
+   "senales_de_alerta": "Pozos incompletos, incoherencias entre fichas y tablas, informes sin contenidos mínimos o adenda sin resultados",
+   "normas": "Ley 19.300; guía CMN; art. 132",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, portuaria y proyectos con sitios arqueológicos a caracterizar",
+   "observaciones": 59,
+   "proyectos": 4,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Hidraulica",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Ampliar grilla de pozos si periferia presenta materiales, según ordinarios CMN 5016-19 y 543-20.",
+     "cita": "No se cumplió con las indicaciones para la caracterización sub-superficial, establecidas en los ordinarios CMN N°5016-19 y 543-20, donde se indicó que se debía ampliar la grilla de pozos en caso de que los pozos de la periferia de cada siti"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Volver a ingresar solicitud de caracterización de PC 01, PC 262 y PC 263 con antecedentes faltantes.",
+     "cita": "No se cumplió con la caracterización de los sitios PC 01, PC 262 y PC 263, ya que no se volvió a ingresar la solicitud de caracterización de estos, considerando las indicaciones realizadas en el ordinario CMN N°2894-20..."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Ampliar grilla en sitios con pozos positivos (Cachos 016, PC-102, PC-107, PC-110, PC-113, PC-121, PC-127, PC-135, PC-180, PC-204, PC-206, PC-262, PC-263)",
+     "cita": "Se reitera lo indicado previamente en Ord. N° 132, respecto a realizar la ampliación de la grilla en aquellos sitios con pozos de sondeo positivos... Cachos 016, PC-102, PC-107, PC-110, PC-113, PC-121, PC-127, PC-135, PC-180, PC-204, PC-206"
+    }
+   ]
+  },
+  {
+   "titulo": "Compensación, difusión y puesta en valor del patrimonio",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿El plan de compensación incluye difusión, catastro, puesta en valor y documento de patrimonio cultural regional con plan de difusión, visación del CMN, proporcional al impacto sobre monumentos arqueológicos?",
+   "que_revisar": "Medidas de compensación proporcionales al impacto, difusión masiva, puesta en valor, catastro y visación del CMN",
+   "senales_de_alerta": "Compensación ausente o desproporcionada, sin plan de difusión o sin visación del CMN",
+   "normas": "Ley 19.300; guía CMN",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, energía y obras con impacto sobre monumentos arqueológicos",
+   "observaciones": 13,
+   "proyectos": 4,
+   "sectores": [
+    "Energia",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Realizar publicaciones científicas y para público masivo y remitir plan de difusión (público, soporte, distribución) al CMN a más tardar un año después de iniciada la operación.",
+     "cita": "Se solicita igualmente la realización de publicaciones científicas y para público masivo sobre los hallazgos arqueológicos... La propuesta de difusión deberá ser presentada al CMN a más tardar un año después de empezada la operación del pro"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Elaborar cuadernillo de patrimonio cultural (prehispánico, histórico, paleontológico y social)",
+     "cita": "Producto 1: Cuadernillo. Elaboración de un documento que exponga el patrimonio cultural identificado en el proyecto y a nivel regional (prehispánico, histórico, paleontológico y social)..."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Elaborar cuadernillo de patrimonio cultural histórico de la línea férrea",
+     "cita": "Producto 2: Cuadernillo. Elaboración de un documento que exponga el patrimonio cultural histórico asociado a la línea férrea identificada en el proyecto..."
+    }
+   ]
+  },
+  {
+   "titulo": "Clasificación de medidas y estructura del PAS",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿El impacto arqueológico se clasifica correctamente (remoción de evidencias no reversible → compensación; monitoreo, charlas, cercados y rescate como mitigación) y las medidas se presentan como obligaciones (no compromisos voluntarios) en el apartado correspondiente del PAS, no duplicadas, incorporadas al PMMRC?",
+   "que_revisar": "Clasificación reversible/no reversible, distinción obligaciones vs compromisos voluntarios, estructura del PAS y incorporación al PMMRC sin duplicación",
+   "senales_de_alerta": "Clasificación errónea, medidas duplicadas o presentadas como compromisos voluntarios",
+   "normas": "Ley 19.300; guía CMN",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los proyectos con medidas arqueológicas",
+   "observaciones": 10,
+   "proyectos": 4,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "2",
+     "resumen": "Reevaluar el impacto Arq-01: en caso de afectación, el impacto sobre sitios y hallazgos arqueológicos no sería reversible",
+     "cita": "se reitera que en caso de ocurrir afectación, el impacto sobre los sitios y hallazgos arqueológicos no sería reversible"
+    },
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Recalificar impacto arqueológico como no no significativo y considerar medidas de prevención y protección.",
+     "cita": "el CMN estima importante señalar que el impacto ambiental del proyecto NO es de carácter no significativo, y solicita considerar la implementación de medidas orientadas a la prevención y protección de este patrimonio."
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Revaluar estimación de impacto reversible; impacto sobre sitios arqueológicos no es reversible y la recolección es compensación, no reversibilidad.",
+     "cita": "el impacto negativo sobre los sitios y hallazgos arqueológicos, de existir afectación, en ningún caso es reversible, y que la medida de rescate arqueológico a través de la recolección del material, propuesta por el titular, corresponde a un"
+    }
+   ]
+  },
+  {
+   "titulo": "Depósito de materiales arqueológicos y paleontológicos",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿El proyecto contempla depósito de piezas arqueológicas y paleontológicas con estándares de conservación preventiva, permiso previo de colección, metodología de selección de muestras, carta de aceptación/compromiso de la institución receptora?",
+   "que_revisar": "Lugar de depósito, conservación preventiva, permiso previo de colección, metodología de selección y carta de compromiso de la institución receptora",
+   "senales_de_alerta": "Sin lugar de depósito, sin carta de aceptación o sin permiso previo de colección",
+   "normas": "Ley 19.300; guía CMN",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los sectores",
+   "observaciones": 7,
+   "proyectos": 4,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Hidraulica"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "2",
+     "resumen": "El compromiso de generación de colección requiere tramitar permiso de prospección y/o excavación paleontológica; no corresponde proponerlo solo ante hallazgos no previstos.",
+     "cita": "se reitera que para su cumplimiento se debe tramitar el permiso de prospección y/o excavación paleontológica... no corresponde indicar que la colección se propondrá en caso de identificarse hallazgos no previstos."
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "2",
+     "resumen": "Proponer lugar de depósito de materiales arqueológicos recuperados y remitir carta de aceptación con el informe ejecutivo",
+     "cita": "se solicita proponer un lugar de depósito, debiendo remitir la carta de aceptación junto con el informe ejecutivo de la caracterización"
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Incorporar compromiso de entrega de materiales con estándares de la institución receptora o Estándares Mínimos CMN; profesional asesor debe cumplir Res. Ex. 650/2022",
+     "cita": "se deberán utilizar los recomendados por el CMN en los Estándares Mínimos de Registro y Conservación Preventiva... Cuando el permiso se tramite sectorialmente, el/la profesional asesor/a en Paleontología a cargo deberá cumplir con lo establ"
+    }
+   ]
+  },
+  {
+   "titulo": "Otros aspectos generales de compatibilidad",
+   "componente": "general",
+   "pregunta": "¿El proyecto es compatible con concesiones de uso oneroso y bienes nacionales de uso público, y distingue religiosidad popular de sitios protegidos?",
+   "que_revisar": "Compatibilidad con concesiones de uso oneroso, bienes nacionales de uso público y distinción religiosidad popular vs sitios protegidos",
+   "senales_de_alerta": "Conflicto con concesiones o bienes nacionales; religiosidad popular confundida con sitio protegido",
+   "normas": "Ley 19.300; legislación de bienes nacionales",
+   "gravedad_tipica": "media",
+   "aplica_a": "Energía y general",
+   "observaciones": 5,
+   "proyectos": 4,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Hidraulica",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "2",
+     "resumen": "Identificar riesgos potenciales sobre el componente arqueológico en fase de operación y medidas ante contingencias, especialmente en el área de la Planta Elevadora.",
+     "cita": "Se solicita identificar los riesgos potenciales que podrían afectar el componente arqueológico durante la fase de operación del proyecto, así como detallar las medidas que se implementarán en caso de detectarse contingencias, especialmente "
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Evaluar necesidad de modificar o viabilizar compatibilidad del trazado con Concesión de Uso Oneroso (unidad catastral 962173, Subestación Kimal).",
+     "cita": "El titular del proyecto deberá evaluar la necesidad de modificar o viabilizar la compatibilidad de sus trazados con la Concesión de Uso Oneroso señalada"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Asegurar compatibilidad del proyecto con DL 1.939/1977 art. 13 (acceso a bienes nacionales de uso público, ríos).",
+     "cita": "el proyecto deberá ser compatible con el artículo 13 del DL 1939/1977, en cuanto a garantizar el acceso a los Bienes Nacionales de Uso Público, no pudiéndose de este modo privar el acceso a playas de mar, ríos y lagos"
+    }
+   ]
+  },
+  {
+   "titulo": "Registro de estructuras y rasgos lineales",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿Las estructuras y rasgos lineales afectados son registrados exhaustivamente (ficha, dibujos, fotometría 3D, aerofotogramétrico, historiografía) antes del inicio de obras?",
+   "que_revisar": "Fichas de registro, dibujos, fotometría 3D/aerofotogramétrica e historiografía de estructuras y rasgos lineales",
+   "senales_de_alerta": "Registro incompleto o ausente antes del inicio de obras",
+   "normas": "Ley 19.300; guía CMN",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, energía, saneamiento",
+   "observaciones": 13,
+   "proyectos": 2,
+   "sectores": [
+    "Energia",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Registro exhaustivo de estructuras PHSP_003_HA y PHSP_006_HA: registro escrito (ficha arquitectónica a-i) y visual (dibujos, fotografía, fotometría 3D, aerofotogramétrico).",
+     "cita": "se propone su registro exhaustivo, el que comprende el levantamiento topográfico y fotográfico... REGISTRO ESCRITO: se debe generar y llenar una ficha especializada de registro arquitectónico... REGISTRO VISUAL: ... Dibujo a escala, de plan"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Registrar sistemáticamente los 61 rasgos lineales tras RCA favorable y antes de obras, con ficha estandarizada (Castro et al. 2004).",
+     "cita": "los rasgos lineales deberán ser registrados sistemáticamente una vez obtenida la RCA favorable y antes del inicio de las obras o acciones del proyecto... se recomienda utilizar la ficha estandarizada que se detalla en el artículo de Castro "
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Levantamiento aerofotogramétrico completo de los rasgos lineales incluyendo 1 km a cada extremo; informe de arqueólogo como requisito para conformidad.",
+     "cita": "se deberá realizar un levantamiento aerofotogramétrico topográfico completo y detallado de toda su extensión... incluyendo además el registro de 1 km hacia cada extremo... Este trabajo deberá ser supervisado por un/a arqueólogo/a... quien d"
+    }
+   ]
+  },
+  {
+   "titulo": "Línea de base paleontológica y potencial paleontológico",
+   "componente": "paleontologia",
+   "pregunta": "¿Existe inspección visual paleontológica en terreno por profesional con perfil aprobado por el CMN sobre toda el área del proyecto, con informe que incluya unidades geológicas aledañas, y se justifica el potencial paleontológico con antecedentes bibliográficos y mapa geológico a escala adecuada?",
+   "que_revisar": "Inspección visual en terreno, perfil del profesional, informe con unidades geológicas, antecedentes bibliográficos y mapa geológico",
+   "senales_de_alerta": "Sin inspección visual, profesional sin perfil aprobado o potencial no justificado",
+   "normas": "Ley 19.300; guía CMN",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, industrias, energía y proyectos con potencial paleontológico",
+   "observaciones": 6,
+   "proyectos": 2,
+   "sectores": [
+    "Fabriles",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Realizar inspección visual en terreno por paleontólogo con perfil aprobado por CMN sobre toda el área del proyecto.",
+     "cita": "se solicita que durante la presente evaluación ambiental un/a paleontólogo/a que cumpla el perfil profesional aprobado por el CMN... efectúe una inspección visual en terreno que permita revisar y definir las unidades geológicas presentes en"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Elaborar e presentar informe paleontológico para toda el área de influencia, con análisis de unidades geológicas aledañas.",
+     "cita": "deberá elaborar y presentar un informe paleontológico para toda el área de influencia del proyecto siguiendo los lineamientos explicitados en la Guía de Informes Paleontológicos... En dicho informe se deberá agregar un análisis de las unida"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Cambiar la clasificación de la unidad de Susceptible a Fosilífera por restos de moluscos fósiles a 6 km del área de influencia.",
+     "cita": "se reportan restos de moluscos fósiles a 6 km del área de influencia, por lo que se solicita el cambio de potencial de la unidad a Fosilífera, ya que existen antecedentes bibliográficos para esa unidad"
+    }
+   ]
+  },
+  {
+   "titulo": "Hallazgos aislados y sitios solapados",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿Los hallazgos aislados se caracterizan y delimitan horizontal y verticalmente, y los sitios adyacentes o solapados se integran en un solo informe?",
+   "que_revisar": "Caracterización y delimitación de hallazgos aislados y consolidación de sitios adyacentes/solapados en un solo informe",
+   "senales_de_alerta": "Hallazgos aislados sin delimitación o sitios solapados reportados por separado",
+   "normas": "Ley 19.300; guía CMN",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con sitios arqueológicos dispersos",
+   "observaciones": 4,
+   "proyectos": 1,
+   "sectores": [
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Caracterizar hallazgos aislados PC 119 y PC 261 horizontal y verticalmente.",
+     "cita": "Los hallazgos aislados PC 119 y PC 261 debieron haber sido caracterizados durante la ampliación de la Línea de Base, con la finalidad de confirmar su condición de hallazgos aislados y poder delimitarlos, tanto horizontal como verticalmente."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Corregir caracterización PC 01 y considerar PC 108 como parte de PC 01.",
+     "cita": "No cumplió con la caracterización del sitio PC 01, lo que generó iniciar una caracterización del sitio PC 108 que se emplaza adyacente al primero, correspondiendo así a parte de PC 01 y no a otro sitio."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Integrar PC-108 como parte de PC-01 en un solo informe de caracterización",
+     "cita": "Este sitio fue definido como parte del sitio PC-01, por lo que esta información debe ser integrada, es decir, se debe anexar lo realizado y considerar todo como parte de un solo sitio."
+    }
+   ]
+  }
+ ]
+}

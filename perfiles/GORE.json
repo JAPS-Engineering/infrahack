@@ -1,0 +1,1044 @@
+{
+ "entidad": "GORE",
+ "estadisticas": {
+  "observaciones": 160,
+  "proyectos_con_observaciones": 8,
+  "proyectos_analizados": 11,
+  "obs_por_proyecto": 20.0,
+  "por_ronda": {
+   "1": 127,
+   "2": 28,
+   "3": 5
+  },
+  "gravedad": {
+   "media": 92,
+   "baja": 43,
+   "alta": 25
+  },
+  "pct_reiteracion": 9,
+  "componentes": [
+   [
+    "medio_humano",
+    40
+   ],
+   [
+    "hidrogeologia",
+    16
+   ],
+   [
+    "general",
+    16
+   ],
+   [
+    "ordenamiento_territorial",
+    14
+   ],
+   [
+    "medio_marino",
+    9
+   ],
+   [
+    "residuos_sustancias",
+    8
+   ],
+   [
+    "flora_vegetacion",
+    7
+   ],
+   [
+    "riesgos_naturales",
+    7
+   ]
+  ],
+  "capitulos": [
+   [
+    "ppdr",
+    91
+   ],
+   [
+    "medidas",
+    20
+   ],
+   [
+    "compromisos_voluntarios",
+    15
+   ],
+   [
+    "descripcion_proyecto",
+    6
+   ],
+   [
+    "contingencias",
+    6
+   ],
+   [
+    "prediccion_impactos",
+    4
+   ]
+  ],
+  "sectores": [
+   [
+    "Energia",
+    51
+   ],
+   [
+    "Inmobiliarios",
+    35
+   ],
+   [
+    "Hidraulica",
+    30
+   ],
+   [
+    "Mineria",
+    29
+   ],
+   [
+    "Portuaria",
+    15
+   ]
+  ],
+  "normas": [
+   [
+    "Decreto 40/2013 art. 34",
+    3
+   ],
+   [
+    "Ley 20.417",
+    3
+   ],
+   [
+    "Estrategia Regional de Desarrollo Atacama 2007-2017, Lineamiento N°1",
+    2
+   ],
+   [
+    "Estrategia Regional de Desarrollo Atacama 2007-2017, Lineamiento N°5",
+    2
+   ],
+   [
+    "Política Regional de Turismo 2015-2025",
+    2
+   ],
+   [
+    "Acuerdo N°14796-18 CORE",
+    2
+   ],
+   [
+    "Ley N°20.417",
+    2
+   ],
+   [
+    "Ley 21.131",
+    2
+   ],
+   [
+    "D.S. N°59/1998",
+    1
+   ],
+   [
+    "Estrategia y Plan de acción para la Conservación y Uso Sustentable de la Biodiversidad de Atacama 2010-2017",
+    1
+   ],
+   [
+    "Estrategia Regional de Desarrollo Atacama 2007-2017 (ERDA), Lineamiento W1",
+    1
+   ],
+   [
+    "ERDA 2007-2017, Lineamiento W4",
+    1
+   ]
+  ],
+  "obras": [
+   [
+    "proyecto completo",
+    13
+   ],
+   [
+    "proyecto en general",
+    8
+   ],
+   [
+    "proyecto",
+    8
+   ],
+   [
+    "fase de construcción",
+    6
+   ],
+   [
+    "proyecto habitacional",
+    6
+   ],
+   [
+    "proyecto general",
+    4
+   ],
+   [
+    "terminales marítimos",
+    4
+   ],
+   [
+    "sifón",
+    4
+   ],
+   [
+    "contratación de mano de obra",
+    3
+   ],
+   [
+    "sistema de impulsión de agua de mar",
+    3
+   ],
+   [
+    "áreas verdes",
+    3
+   ],
+   [
+    "predio",
+    3
+   ]
+  ],
+  "pas": [
+   [
+    "160",
+    6
+   ]
+  ]
+ },
+ "cobertura_pct": 97,
+ "checklist": [
+  {
+   "titulo": "Mano de obra local y proveedores",
+   "componente": "medio_humano",
+   "pregunta": "¿El proyecto compromete contratación de mano de obra local/regional y proveedores, con mecanismos de coordinación y pago oportuno?",
+   "que_revisar": "Porcentaje de mano de obra residente en la comuna/región, coordinación con OMIL, contratos formalizados y mecanismos de pago oportuno a proveedores locales.",
+   "senales_de_alerta": "Ausencia de porcentaje de contratación local, sin coordinación con OMIL, sin contratos ni garantías de pago.",
+   "normas": "Ley de subcontratación; lineamientos de estrategia regional de desarrollo",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los sectores (minería, portuario, inmobiliario, hidráulica, energía)",
+   "observaciones": 17,
+   "proyectos": 7,
+   "sectores": [
+    "Energia",
+    "Hidraulica",
+    "Inmobiliarios",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Dejar las indicaciones y requerimientos realizados como compromisos ambientales voluntarios, enmarcados en cada lineamiento de la ERDA 2007-2017.",
+     "cita": "Se solicita al Titular dejar las indicaciones y requerimientos realizados, como compromisos ambientales voluntarios, enmarcados en cada uno de los lineamientos."
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Aclarar relación con el Lineamiento W1 (Capital Humano); coordinar con OMIL de Tierra Amarilla, Copiapó y Caldera y reportar porcentaje de mano de obra comunal en construcción y operación.",
+     "cita": "se recomienda al Titular que con el propósito de realizar, por una parte, una difusión oportuna y efectiva de las ofertas de trabajo... se coordine con las Oficinas Municipales de Intermediación Laboral (OMIL)..."
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Garantizar pago oportuno a proveedores locales/regionales y formalizar contratos con seguros o cauciones que aseguren el cumplimiento en caso de quiebra o falta de liquidez.",
+     "cita": "se solicita que en caso de requerir de la provisión de suministros... dar la seguridad a los proveedores locales y/o regionales respecto al pago oportuno... formalización... sobre los contratos entre la empresa y los proveedores locales/reg"
+    }
+   ]
+  },
+  {
+   "titulo": "Ordenamiento territorial y políticas regionales",
+   "componente": "ordenamiento_territorial",
+   "pregunta": "¿El proyecto se vincula con instrumentos regionales vigentes y justifica su compatibilidad territorial?",
+   "que_revisar": "Instrumentación vigente (Estrategia Regional, PROROT, PRLD, PRODESAL), certificados e informes previos, análisis de territorio y ámbito del Plan Regulador.",
+   "senales_de_alerta": "Instrumentación desactualizada; sin certificados; sin análisis de territorio o ámbito del PR; sin relación con políticas regionales.",
+   "normas": "Estrategia Regional de Desarrollo; PROROT; Política Regional de Desarrollo Productivo/Rural",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, energía, hidráulica",
+   "observaciones": 16,
+   "proyectos": 4,
+   "sectores": [
+    "Energia",
+    "Hidraulica",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Presentar Certificado de Información Previa, informe SEREMI MINVU, informe SAG y permiso de edificación.",
+     "cita": "se queda la espera de la presentación de los siguientes informes y pronunciamientos previos"
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Presentar análisis técnico de relaciones con objetivos estratégicos de la ERD (art. 13 DS 40/2012).",
+     "cita": "presentar un análisis técnico de acuerdo a lo exigido en el artículo 13 el DS N° 40/2012, del MMA (RSIEA)"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Actualizar el análisis con la ERD 2023-2033, vigente desde marzo de 2024.",
+     "cita": "el Instrumento de Planificación que está vigente es la ERD 2023 – 2033, recientemente aprobada por el Consejo Regional con fecha 22 de marzo de 2024."
+    }
+   ]
+  },
+  {
+   "titulo": "General: ubicación, cronograma y proyectos cercanos",
+   "componente": "general",
+   "pregunta": "¿El proyecto presenta ubicación, cronograma, proyectos cercanos y adenda justificada?",
+   "que_revisar": "Plano de ubicación con poblados/comunidades/vialidad/áreas protegidas, cronograma por etapas, identificación de obras colindantes, adenda justificada, compromiso voluntario de reposición de insumos, coordenadas de polígonos.",
+   "senales_de_alerta": "Sin plano de ubicación; sin cronograma claro; sin identificación de proyectos cercanos; adenda sin justificación.",
+   "normas": "Normativa de evaluación ambiental",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Todos los sectores",
+   "observaciones": 15,
+   "proyectos": 4,
+   "sectores": [
+    "Energia",
+    "Hidraulica",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Incorporar o regularizar actividades ya ejecutadas del proyecto sin previa evaluación ambiental.",
+     "cita": "incorpore o en su defecto genere una regularización de las actividades o las partes ya ejecutadas del Proyecto"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Incluir en mapa kmz proyectos cercanos con distancia y esta información en plan de contingencias y emergencias",
+     "cita": "Incorporar en un mapa (formato kmz), la identificación a los proyectos cercanos (construidos o en construcción), indicando su distancia"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "2",
+     "resumen": "Incluir en el plan de emergencias mapa con proyectos y localidad, con tabla tipo/nombre/vinculación.",
+     "cita": "Incluir en el plan de emergencias y contingencias el mapa con los proyectos y la localidad identificada, incluyendo una tabla que indique: 1) Tipo de proyecto (DIA/EIA); 2) Nombre del proyecto; 3) Posee vinculación con el proyecto en evalua"
+    }
+   ]
+  },
+  {
+   "titulo": "Gestión hídrica y derechos de agua",
+   "componente": "hidrogeologia",
+   "pregunta": "¿El proyecto acredita derechos de agua, presenta balance hídrico y gestiona el recurso en todas las fases?",
+   "que_revisar": "Derechos de aprovechamiento, registro de extracción, balance hídrico, medidas de mitigación/reparación/compensación, destino de caudales remanentes, monitoreo y escenarios de sequía.",
+   "senales_de_alerta": "Sin balance hídrico; sin registro de extracción; sin plan de gestión ante crisis climática; sin destino de derechos no utilizados.",
+   "normas": "Política hídrica regional; normativa de aguas",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Hidráulica, minería, inmobiliario",
+   "observaciones": 14,
+   "proyectos": 4,
+   "sectores": [
+    "Hidraulica",
+    "Inmobiliarios",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Aclarar derechos de aprovechamiento de agua subterránea y presentar registro completo SCEA de pozos.",
+     "cita": "aclarar los derechos de aprovechamiento de agua subterránea, y su variación e intervención con los túneles"
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Especificar consumo anual del sistema y presentar modelo de balance hídrico.",
+     "cita": "especificar el consumo anual que tendrá el sistema completo de abastecimiento... se requiere presentar un modelo de balance hídrico"
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Presentar Plan de Gestión Integral del Recurso Hídrico basado en estudios técnicos.",
+     "cita": "presentar un Plan de Gestión Integral del Recurso Hídrico, basado en estudios técnicos"
+    }
+   ]
+  },
+  {
+   "titulo": "Turismo y paisaje",
+   "componente": "paisaje",
+   "pregunta": "¿El proyecto analiza valor turístico y paisajístico con tratamiento de morfología y especies nativas?",
+   "que_revisar": "Análisis de principios de política turística, valor turístico del área, tratamiento paisajístico perimetral, restauración de morfología, impacto sobre áreas patrimoniales.",
+   "senales_de_alerta": "Sin análisis de turismo; sin tratamiento paisajístico; sin restauración de morfología.",
+   "normas": "Política regional de turismo",
+   "gravedad_tipica": "media",
+   "aplica_a": "Portuario, inmobiliario, hidráulica, energía",
+   "observaciones": 6,
+   "proyectos": 4,
+   "sectores": [
+    "Energia",
+    "Hidraulica",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Analizar alcances de los principios N°1 y N°2 de la Política Regional de Turismo y relación con el proyecto (ATP N°5 Totoral-Barranquilla)",
+     "cita": "se solicita analizar más profundamente los alcances de los diferentes principios de la Política Regional de Turismo y su relación con el proyecto"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Nueva revisión del Valor Turístico del Área del Proyecto considerando servicios turísticos existentes",
+     "cita": "se solicita que realice una nueva revisión en cuanto a la determinación del Valor Turístico del Área del Proyecto"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Entregar mayores antecedentes sobre etapa de cierre y restauración de morfología afectada",
+     "cita": "Se solicita al titular entregar mayores antecedentes sobre la etapa de cierre, con énfasis en la restauración de la morfología"
+    }
+   ]
+  },
+  {
+   "titulo": "Residuos y economía circular",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El proyecto contempla separación de origen, compostaje y economía circular en todas las fases?",
+   "que_revisar": "Separación de origen, puntos verdes, compostaje/lombricultura, protocolo de derrame de aguas de limpieza, ruta y resguardos de residuos peligrosos, porcentaje de revalorización.",
+   "senales_de_alerta": "Sin separación de origen; sin protocolo de derrame; sin ruta de residuos peligrosos; sin economía circular.",
+   "normas": "Normativa de residuos",
+   "gravedad_tipica": "media",
+   "aplica_a": "Inmobiliario, energía",
+   "observaciones": 8,
+   "proyectos": 3,
+   "sectores": [
+    "Energia",
+    "Inmobiliarios"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Inmobiliario Barrio Hacienda Norte Peñalolén",
+     "sector": "Inmobiliarios",
+     "ronda": "1",
+     "resumen": "Protocolo de uso y medidas de contingencia ante derrame de aguas de limpieza de hormigón.",
+     "cita": "presentar un Protocolo de uso y medidas de contingencia ante derrame de aguas utilizadas en el procedimiento de limpieza por Hormigón"
+    },
+    {
+     "proyecto": "Proyecto Inmobiliario Barrio Hacienda Norte Peñalolén",
+     "sector": "Inmobiliarios",
+     "ronda": "1",
+     "resumen": "Aclarar si durante la construcción se considera separación de origen de residuos para reciclaje y entrega a receptor final autorizado.",
+     "cita": "aclarar si durante la etapa de Construcción de considera la separación de origen de los residuos"
+    },
+    {
+     "proyecto": "Proyecto Inmobiliario Barrio Hacienda Norte Peñalolén",
+     "sector": "Inmobiliarios",
+     "ronda": "1",
+     "resumen": "Compromiso de separación en origen a nivel domiciliario y condominios, con puntos verdes y recipientes para residuos mixtos.",
+     "cita": "incorporar el Compromiso Ambiental Voluntario de contar con sistemas de separación en origen a nivel de domiciliario y de condominios"
+    }
+   ]
+  },
+  {
+   "titulo": "Flora y vegetación",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿El proyecto detalla superficie, especies y medidas de manejo de áreas verdes y vegetación nativa?",
+   "que_revisar": "Superficie y especies nativas/endémicas, plan de manejo a 3 y 10 años, corredores biológicos con ancho definido, compensación con capacidad de carga.",
+   "senales_de_alerta": "Sin detalle de especies/superficie; sin plan de manejo; sin fundamento técnico de corredores o compensación.",
+   "normas": "Normativa de vegetación nativa",
+   "gravedad_tipica": "media",
+   "aplica_a": "Inmobiliario, energía, portuario",
+   "observaciones": 7,
+   "proyectos": 3,
+   "sectores": [
+    "Energia",
+    "Inmobiliarios",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Parque Fotovoltaico Cristaria Solar",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "La medida MM-01 (zona sin escarpe) no es efectiva: incrementa fragmentación y efecto de borde; debe ser reevaluada.",
+     "cita": "la medida MM-01, referida a la \"Zona sin escarpe en área de paneles\", no puede considerarse una medida de mitigación efectiva, ya que incrementa la fragmentación del hábitat, potencia el efecto de borde"
+    },
+    {
+     "proyecto": "Parque Fotovoltaico Cristaria Solar",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Especificar ancho del corredor biológico MM-02 y fundamentar técnicamente su efectividad o considerar alternativas.",
+     "cita": "La medida MM-02 \"Corredor Biológico\", no se especifica el ancho del corredor ni se proporciona un fundamento técnico que respalde que dicha medida logrará los resultados esperados."
+    },
+    {
+     "proyecto": "Parque Fotovoltaico Cristaria Solar",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Justificar capacidad de carga de los sitios propuestos para MC-01 y evaluar pertinencia de otros lugares.",
+     "cita": "los sitios propuestos presentan características pedregosas y una densidad de vegetación significativamente menor... se solicita al titular que justifique detalladamente la capacidad de carga de los sitios propuestos y que evalúe la pertinen"
+    }
+   ]
+  },
+  {
+   "titulo": "Riesgos naturales y emergencias",
+   "componente": "riesgos_naturales",
+   "pregunta": "¿El proyecto evalúa riesgos de derrumbe, incendio y sismo con planes preventivos y coordinación institucional?",
+   "que_revisar": "Evaluación de derrumbe/remoción en masa, plan de incendios forestales con cortafuegos, protocolo de sismos, reuniones con bomberos, devolución de implementos, descartar efectos sinérgicos.",
+   "senales_de_alerta": "Sin evaluación de derrumbe; sin plan de incendios; sin protocolo de sismos; sin coordinación con bomberos.",
+   "normas": "Normativa de riesgos naturales",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Inmobiliario, hidráulica, energía",
+   "observaciones": 7,
+   "proyectos": 3,
+   "sectores": [
+    "Energia",
+    "Hidraulica",
+    "Inmobiliarios"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Presentar antecedentes de riesgo de derrumbe/remoción en masa y medidas de mitigación.",
+     "cita": "presentar los antecedentes relacionas al riesgo de derrumbe o remoción en masa provocados por las interveniones del proyecto"
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Establecer plan preventivo de incendios forestales con coordinación Bomberos, CONAF, Municipalidad y SENAPRED.",
+     "cita": "se establezca un plan preventivo de incendios forestales, el que contenga las medidas y acciones suficientes"
+    },
+    {
+     "proyecto": "Parque Fotovoltaico Cristaria Solar",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Evaluar efectos de la obra sobre la quebrada que se activa periódicamente y su dinámica natural.",
+     "cita": "el proyecto se sitúa dentro de una quebrada que se activa periódicamente. Se deben evaluar detalladamente los posibles efectos de la obra sobre esta quebrada, así como las consecuencias de una posible activación."
+    }
+   ]
+  },
+  {
+   "titulo": "Calidad del aire y material particulado",
+   "componente": "calidad_aire",
+   "pregunta": "¿El proyecto incorpora medidas para reducir material particulado bajo los límites de norma, considerando ubicación urbana y sitio prioritario?",
+   "que_revisar": "Medidas de abatimiento de MP10, control de polvo en caminos no pavimentados, medidas adicionales en zonas urbanas/prioritarias.",
+   "senales_de_alerta": "Sin medidas de reducción de MP10; sin control de polvo en caminos; sin análisis de ubicación cercana a sectores urbanos.",
+   "normas": "Norma de calidad del aire (MP10)",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, inmobiliario, hidráulica",
+   "observaciones": 6,
+   "proyectos": 3,
+   "sectores": [
+    "Hidraulica",
+    "Inmobiliarios",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Proponer acciones adicionales para calidad de aire y medio humano que reduzcan MP10 por debajo de la norma",
+     "cita": "se solicita al Titular proponer o incorporar acciones adicionales... para las componentes de Calidad de Aire y Medio Humano... es necesario que el Titular considere otras medidas que permitan disminuir estos altos niveles de MP10"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar situación de superación de norma MP10 en Área Mina, próxima a sectores urbanos y Sitio Prioritario Desierto Florido",
+     "cita": "se solicita al Titular tener en consideración esta situación durante el desarrollo de las actividades el Área Mina, pues además de estar muy próxima a los sectores urbanos de Tierra Amarilla y Paipote se encuentra dentro del Sitio Prioritar"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Introducir mayores medidas y prácticas productivas sustentables por superación de MP10 y Sitio Prioritario Desierto Florido",
+     "cita": "se solicita al Titular introducir mayores medidas y practicas productivas sustentables... dada la constatación de la superación de los niveles de MP10... la cual es parte del Sitio Prioritario \"Desierto Florido\""
+    }
+   ]
+  },
+  {
+   "titulo": "Salud laboral",
+   "componente": "medio_humano",
+   "pregunta": "¿El proyecto cuenta con un plan preventivo de enfermedades laborales en todas sus fases y acredita lugares de trabajo saludable?",
+   "que_revisar": "Plan preventivo de enfermedades laborales (incluidas respiratorias y cáncer), acreditación o justificación de impedimento de lugares de trabajo saludable.",
+   "senales_de_alerta": "Sin plan de salud laboral; sin mención a enfermedades laborales; sin acreditación de salud ocupacional.",
+   "normas": "Normativa de salud ocupacional",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Minería, energía, inmobiliario",
+   "observaciones": 4,
+   "proyectos": 3,
+   "sectores": [
+    "Energia",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Adoptar medidas para establecer un plan preventivo de enfermedades laborales en todas las fases del proyecto, incluyendo cáncer a piel y pulmón.",
+     "cita": "Adoptar las medidas necesarias para establecer un plan preventivo de enfermedades laborales, en todas las fases del proyecto, incluyendo el cáncer a la piel y pulmón."
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Establecer plan preventivo de enfermedades laborales en todas las fases, incluyendo cáncer de piel y pulmón",
+     "cita": "Adoptar las medidas necesarias para establecer un plan preventivo de enfermedades laborales, en todas las fases del proyecto, incluyendo el cáncer a la piel y pulmón"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "2",
+     "resumen": "Adoptar plan preventivo de enfermedades laborales en todas las fases, incluyendo cáncer de piel y pulmón y enfermedades respiratorias.",
+     "cita": "Adoptar las medidas necesarias para establecer un plan preventivo de enfermedades laborales, en todas las fases del proyecto, incluyendo el cáncer a la piel y pulmón"
+    }
+   ]
+  },
+  {
+   "titulo": "Medio humano: participación y acceso universal",
+   "componente": "medio_humano",
+   "pregunta": "¿El proyecto asegura participación ciudadana, acceso universal y comunicación comunitaria?",
+   "que_revisar": "Acceso universal (estacionamientos preferentes, baños adaptables, rampas), plan comunicacional, sede social, canal de denuncias, acceso universal para discapacidad, servidumbre eléctrica.",
+   "senales_de_alerta": "Sin acceso universal; sin plan comunicacional; sin canal de denuncias; sin sede social.",
+   "normas": "Normativa de accesibilidad",
+   "gravedad_tipica": "media",
+   "aplica_a": "Inmobiliario, hidráulica",
+   "observaciones": 10,
+   "proyectos": 2,
+   "sectores": [
+    "Hidraulica",
+    "Inmobiliarios"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Inmobiliario Barrio Hacienda Norte Peñalolén",
+     "sector": "Inmobiliarios",
+     "ronda": "1",
+     "resumen": "Indicar iluminación exterior, seguridad con enfoque de género y urbanismo táctico en cierres; comprometer medidas de seguridad e iluminación con participación vecinal.",
+     "cita": "indicar si el proyecto considera, iluminación exterior, medidas de seguridad con enfoque de género, incorporación de medidas de urbanismo táctico sobre el cierre"
+    },
+    {
+     "proyecto": "Proyecto Inmobiliario Barrio Hacienda Norte Peñalolén",
+     "sector": "Inmobiliarios",
+     "ronda": "1",
+     "resumen": "Indicar medidas y diseño para asegurar acceso universal del proyecto habitacional y espacios comunes.",
+     "cita": "indicar las medidas y diseño para asegurar el acceso universal del proyecto habitacional y espacios comunes"
+    },
+    {
+     "proyecto": "Proyecto Inmobiliario Barrio Hacienda Norte Peñalolén",
+     "sector": "Inmobiliarios",
+     "ronda": "1",
+     "resumen": "Plan comunicacional con letrero informativo, cartillas/folletos y entrega de información sobre ruidos en todas las fases.",
+     "cita": "realización de un “Plan Comunicacional”, el cual deberá mantener un letrero informativo donde se incluyan los datos del Proyecto"
+    }
+   ]
+  },
+  {
+   "titulo": "Vialidad y transporte",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El proyecto evalúa impactos viales y contempla mitigación de congestión y espacio público?",
+   "que_revisar": "Estacionamientos para personal, tránsito pesado en horarios punta, tiempo de traslado, rutas de ingreso/egreso, informe de mitigación vial aprobado.",
+   "senales_de_alerta": "Sin estacionamientos; sin evaluación de traslado; sin mitigación de congestión; sin informe vial aprobado.",
+   "normas": "Normativa vial",
+   "gravedad_tipica": "media",
+   "aplica_a": "Inmobiliario, hidráulica",
+   "observaciones": 6,
+   "proyectos": 2,
+   "sectores": [
+    "Hidraulica",
+    "Inmobiliarios"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Inmobiliario Barrio Hacienda Norte Peñalolén",
+     "sector": "Inmobiliarios",
+     "ronda": "1",
+     "resumen": "Disponer estacionamientos interiores o arrendar espacios para no usar calles cercanas con vehículos de obra.",
+     "cita": "Disponer de estacionamientos interiores o arrendar espacios a fin de no utilizar las calles cercanas con vehículos de personal de las obras"
+    },
+    {
+     "proyecto": "Proyecto Inmobiliario Barrio Hacienda Norte Peñalolén",
+     "sector": "Inmobiliarios",
+     "ronda": "1",
+     "resumen": "No realizar tránsito de vehículos pesados en horarios punta fuera del área de construcción.",
+     "cita": "No realizar actividades que involucren el tránsito, detención y circulación de vehículos pesados en horario punta mañana o punta tarde"
+    },
+    {
+     "proyecto": "Proyecto Inmobiliario Barrio Hacienda Norte Peñalolén",
+     "sector": "Inmobiliarios",
+     "ronda": "1",
+     "resumen": "Ampliar información sobre efectos del aumento de tiempo de traslado en punta, rutas de ingreso/egreso y correlación con flujos.",
+     "cita": "Se solicita al Titular ampliar información sobre los efectos relacionados con el aumento de tiempo de traslado especialmente en horarios de punta"
+    }
+   ]
+  },
+  {
+   "titulo": "Paridad de género y costumbres locales",
+   "componente": "medio_humano",
+   "pregunta": "¿El proyecto contempla paridad de género en la contratación y medidas para evitar alteraciones en las costumbres locales por mano de obra no local?",
+   "que_revisar": "Medidas y medios de verificación para paridad de género y para convivencia/costumbres locales.",
+   "senales_de_alerta": "Contratación sin metas de género ni medidas de verificación; sin plan para integración de trabajadores no locales.",
+   "normas": "Lineamientos de estrategia regional de desarrollo",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Minería, energía, inmobiliario",
+   "observaciones": 5,
+   "proyectos": 2,
+   "sectores": [
+    "Energia",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Adoptar medidas y medios de verificación para considerar paridad de género en la contratación de mano de obra local.",
+     "cita": "Adoptar las medidas y medio de verificación a fin de considerar paridad de género en la contratación de mano de obra local"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Adoptar medidas y medios de verificación para evitar alteraciones en las costumbres de los habitantes de la comuna por la inserción de mano de obra no local.",
+     "cita": "Adoptar las medidas y medios de verificación, a fin de evitar alteraciones en las costumbres de los habitantes de la comuna, con la inserción de mano de obra no local"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Adoptar medidas y medios de verificación para paridad de género en contratación de mano de obra local",
+     "cita": "Adoptar las medidas y medio de verificación a fin de considerar paridad de género en la contratación de mano de obra local"
+    }
+   ]
+  },
+  {
+   "titulo": "Energía y cambio climático",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿El proyecto incorpora medidas de eficiencia energética y sostenibilidad?",
+   "que_revisar": "Soterramiento de redes, puntos de carga eléctrica (≥1%), focos solares LED, techos verdes, recolección de aguas lluvias, energías sustentables.",
+   "senales_de_alerta": "Sin medidas de eficiencia; sin puntos de carga; sin soterramiento de redes.",
+   "normas": "Normativa de eficiencia energética",
+   "gravedad_tipica": "media",
+   "aplica_a": "Inmobiliario, hidráulica",
+   "observaciones": 5,
+   "proyectos": 2,
+   "sectores": [
+    "Hidraulica",
+    "Inmobiliarios"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Inmobiliario Barrio Hacienda Norte Peñalolén",
+     "sector": "Inmobiliarios",
+     "ronda": "1",
+     "resumen": "Compromiso de soterramiento de redes eléctricas del proyecto.",
+     "cita": "adquirir un Compromiso Ambiental Voluntario para el soterramiento de redes eléctricas del Proyecto"
+    },
+    {
+     "proyecto": "Proyecto Inmobiliario Barrio Hacienda Norte Peñalolén",
+     "sector": "Inmobiliarios",
+     "ronda": "1",
+     "resumen": "Evaluar incorporación de techos verdes con especies vegetales y/o paneles fotovoltaicos.",
+     "cita": "se solicita al titular evaluar la incorporación de este tipo de tratamiento, considerando los beneficios ambientales"
+    },
+    {
+     "proyecto": "Proyecto Inmobiliario Barrio Hacienda Norte Peñalolén",
+     "sector": "Inmobiliarios",
+     "ronda": "1",
+     "resumen": "Compromiso de puntos de carga eléctrica en estacionamientos, no inferior al 1%.",
+     "cita": "suscribir como Compromiso Ambiental Voluntario para la incorporación de puntos de carga eléctrica en los estacionamientos"
+    }
+   ]
+  },
+  {
+   "titulo": "Ruido y vibraciones",
+   "componente": "ruido_vibraciones",
+   "pregunta": "¿El proyecto cuenta con plan de seguimiento de ruidos y vibraciones con periodicidad y participación vecinal?",
+   "que_revisar": "Plan de seguimiento trimestral, receptores representativos, cumplimiento de norma primaria de emisión durante construcción.",
+   "senales_de_alerta": "Sin plan de seguimiento; sin periodicidad; sin receptores representativos; sin cumplimiento de norma primaria.",
+   "normas": "Norma de emisión de ruido",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Inmobiliario, energía",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Energia",
+    "Inmobiliarios"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Parque Fotovoltaico Cristaria Solar",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Modificar el proyecto o implementar medidas de mitigación de ruido en etapa de construcción, por exceso de 15 dB en receptor 12.",
+     "cita": "el titular excede la norma primaria de emisión de ruido en 15 decibelios en el receptor 12 (predio privado con SE). Por ello, se solicita al titular modificar el proyecto o implementar medidas de mitigación que reduzcan la emisión de ruido"
+    },
+    {
+     "proyecto": "Proyecto Inmobiliario Barrio Hacienda Norte Peñalolén",
+     "sector": "Inmobiliarios",
+     "ronda": "1",
+     "resumen": "Plan de seguimiento de ruidos y vibraciones trimestral con métodos participativos con vecinos.",
+     "cita": "Disponer de un plan de seguimiento de ruidos, vibraciones y otros posibles impactos con una temporalidad de análisis trimestral que considere métodos participativos con vecinos"
+    },
+    {
+     "proyecto": "Proyecto Inmobiliario Barrio Hacienda Norte Peñalolén",
+     "sector": "Inmobiliarios",
+     "ronda": "1",
+     "resumen": "Plan de seguimiento de material particulado y ruidos molestos en puntos estratégicos de receptores representativos.",
+     "cita": "contar con un Plan de Seguimiento de material particulado y ruidos molestos, mediante mediciones realizadas en puntos estratégicos de receptores representativos"
+    }
+   ]
+  },
+  {
+   "titulo": "Medio marino y ecosistemas marinos",
+   "componente": "medio_marino",
+   "pregunta": "¿El proyecto considera línea de base marina, especies protegidas y resguardos permanentes de ecosistemas marinos?",
+   "que_revisar": "Línea de base marina con área de manejo oficial y surgencia, estudios de especies en categoría, planes de protección de hábitat, resguardos permanentes y seguimiento anual.",
+   "senales_de_alerta": "Sin línea de base marina; sin estudios de especies protegidas; sin resguardos permanentes; sin seguimiento anual.",
+   "normas": "Normativa de medio marino; área de manejo oficial",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Portuario, minería",
+   "observaciones": 9,
+   "proyectos": 1,
+   "sectores": [
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Justificar tamaño del área de influencia del sector tronaduras y cómo se descartaron efectos significativos en medio marino",
+     "cita": "no queda claro por qué se determinó el tamaño del área de influencia del sector tronaduras"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Incluir estudios complementarios medio marino: área de manejo Subpesca mayor, surgencias locales Bahía Chascos y ampliar área considerada",
+     "cita": "el área de manejo es superior en tamaño al área indicada en el EIA... los estudios complementarios... no consideran otros estudios que indican la existencia de zonas de surgencia local"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Profundizar estudios de tortugas marinas, complementar monitoreo con planes de protección y hábitat, e incorporar acciones CAV en caso de disminución",
+     "cita": "se solicita al Titular la profundización de estudios más acabados sobre esta especie... complementarse con la implementación de planes que permitan la protección y manejo de las tortugas marinas"
+    }
+   ]
+  },
+  {
+   "titulo": "Captación de agua de mar",
+   "componente": "medio_marino",
+   "pregunta": "¿El proyecto define límites de concesión, rangos operativos y medidas de control en captación de agua de mar?",
+   "que_revisar": "Límites de concesión marítima, rangos operativos de velocidad de captación, medidas de control de ingreso de especies productivas, priorización de agua de mar vs. continental.",
+   "senales_de_alerta": "Sin límites de concesión; sin rangos operativos; sin medidas de control de especies; sin justificación de fuente hídrica.",
+   "normas": "Normativa de aguas y medio marino",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería",
+   "observaciones": 5,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Reiterar la posición de utilizar agua de mar en todas las actividades productivas mineras de la región.",
+     "cita": "Se reitera la posición en el Acuerdo N°14796-18 adoptado en la 614ª Sesión Ordinaria de fecha 27 de julio del año 2018... necesidad de utilizar agua de mar en todas las actividades productivas mineras de la región"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Definir e indicar los límites de concesión marítima para la instalación del SIAM.",
+     "cita": "Definir e indicar cuáles serán los límites de concesión marítima para la instalación del SIAM."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Establecer los rangos de operación sobre la velocidad de captación del SIAM.",
+     "cita": "Establecer los rangos de operación sobre la velocidad de captación, dado que sólo se indica el máximo recomendando por el EPA."
+    }
+   ]
+  },
+  {
+   "titulo": "Aguas superficiales y cuerpos de agua",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El proyecto caracteriza la línea de base de cuerpos de agua aledaños y cuantifica su afectación?",
+   "que_revisar": "Caracterización microbiológica de cuerpos de agua, cuantificación de afectación por sifón, medidas de monitoreo y gestión frente a eutrófica.",
+   "senales_de_alerta": "Sin línea de base de cuerpos de agua; sin cuantificación de afectación; sin medidas de monitoreo.",
+   "normas": "Normativa de aguas",
+   "gravedad_tipica": "media",
+   "aplica_a": "Hidráulica",
+   "observaciones": 4,
+   "proyectos": 1,
+   "sectores": [
+    "Hidraulica"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Caracterizar condiciones ambientales, principalmente microbianas, de las piscinas aledañas.",
+     "cita": "caracterizar las condiciones ambientales, principalmente del componente microbiano en las piscinas aledañas"
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Aclarar cantidad de agua presente en las piscinas y afectación por el sifón.",
+     "cita": "se requiere que el Titular aclaré la cantidad de agua ya presenté en las piscinas, a fin de determinar cuánto se verán afectadas estas por el sifón"
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Señalar medidas para reducir la evaporación en el sifón.",
+     "cita": "señalar las medidas que implementara para reducir el evento de la evaporación"
+    }
+   ]
+  },
+  {
+   "titulo": "Suelo y vocación productiva",
+   "componente": "suelo",
+   "pregunta": "¿El proyecto acredita capacidad de uso de suelo y vocación productiva del predio?",
+   "que_revisar": "Pronunciamiento SAG, descripción de vocación productiva, reevaluación de suelos agrícolas CCUS I-III con compensación PRODESAL.",
+   "senales_de_alerta": "Sin pronunciamiento SAG; sin descripción de vocación; sin compensación por suelos agrícolas.",
+   "normas": "CCUS; PRODESAL",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Hidráulica",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Hidraulica"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Esperar confirmación SAG de capacidad de uso de suelo y actualizar descripción del proyecto.",
+     "cita": "dependerá de la confirmación del Servicio Agrícola y Ganadero (SAG) respecto de la capacidad de uso de suelo del terreno de emplazamiento"
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Evaluar relación desfavorable con suelos CCUS I-III y comprometer compensación articulada con PRODESAL.",
+     "cita": "En caso que el Titular comprometa un Compromiso Ambiental Voluntario para la compensación de suelos, se solicita que sean articuladas de mejor manera con el Programa de Desarrollo Local (PRODESAL)"
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Aclarar vocación productiva del predio, uso actual, tradicional y limitaciones agrícolas.",
+     "cita": "aclarar vocación productiva del predio en que se emplaza la planta, señalando uso actual, uso tradicional"
+    }
+   ]
+  },
+  {
+   "titulo": "Fauna y biodiversidad",
+   "componente": "fauna",
+   "pregunta": "¿El proyecto evalúa impactos sobre fauna y biodiversidad con medidas de mitigación/compensación?",
+   "que_revisar": "Acciones de mitigación/compensación para fauna de baja movilidad, evaluación de ciclos de vida y hábitats en zonas de alta riqueza.",
+   "senales_de_alerta": "Sin evaluación de fauna; sin medidas de compensación; sin análisis de hábitats.",
+   "normas": "Normativa de biodiversidad",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Energía, portuario",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Energia"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Parque Fotovoltaico Cristaria Solar",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Incorporar medidas de mitigación/compensación para fauna vertebrada e invertebrada de baja movilidad, excluyendo reptiles.",
+     "cita": "la ausencia de medidas de mitigación o compensación para la fauna de baja movilidad, excluyendo los reptiles... se requiere que el titular incorpore medidas de mitigación y/o compensaciones dirigidas tanto a la fauna vertebrada como inverte"
+    },
+    {
+     "proyecto": "Parque Fotovoltaico Cristaria Solar",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Evaluar efectos de la gran extensión del proyecto sobre ciclos de vida, hábitats y patrones de migración, reproducción y alimentación.",
+     "cita": "El proyecto se localiza en una zona de alta riqueza en flora y fauna, y su gran extensión podría afectar seriamente los ciclos de vida de las especies presentes. La intervención en esta área podría perturbar los hábitats naturales y los pat"
+    }
+   ]
+  },
+  {
+   "titulo": "Arqueología y patrimonio",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿El proyecto incluye receptor de informes arqueológicos y difusión de material documental?",
+   "que_revisar": "Gobierno Regional como receptor de informes, georreferenciación de hallazgos, difusión de material documental y audiovisual a organismos del Estado.",
+   "senales_de_alerta": "Sin receptor de informes arqueológicos; sin georreferenciación; sin difusión a organismos.",
+   "normas": "Normativa de patrimonio arqueológico",
+   "gravedad_tipica": "media",
+   "aplica_a": "Energía",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Energia"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Parque Fotovoltaico Cristaria Solar",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Incluir al GORE entre instituciones que recibirán informes arqueológicos/paleontológicos, georreferenciar hallazgos por GPS y corregir enlace del CAV de monitoreo arqueológico.",
+     "cita": "se solicita al titular incluir al Gobierno Regional de Atacama entre las instituciones que recibirán los informes arqueológicos y paleontológicos. Además, se requiere que cada uno de los puntos de hallazgo sea georreferenciado mediante GPS"
+    },
+    {
+     "proyecto": "Parque Fotovoltaico Cristaria Solar",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Difundir todo material documental y audiovisual generado a los organismos del Estado, especialmente al Gobierno Regional.",
+     "cita": "se solicita que todo el material documental y audiovisual generado a partir del proyecto sea difundido a los organismos del Estado pertinentes, especialmente al Gobierno Regional de Atacama"
+    }
+   ]
+  },
+  {
+   "titulo": "Pueblos indígenas",
+   "componente": "pueblos_indigenas",
+   "pregunta": "¿El proyecto informa las indicaciones de la comunidad indígena en el marco del Convenio 169 de la OIT?",
+   "que_revisar": "Indicaciones de la comunidad indígena, entrega de derechos de agua no utilizados, vinculación con comunidades.",
+   "senales_de_alerta": "Sin indicaciones de comunidades indígenas; sin entrega de derechos de agua.",
+   "normas": "Convenio 169 OIT",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Informar sobre las indicaciones por parte de la comunidad en relación al proyecto en el marco del Convenio N°169 de la OIT.",
+     "cita": "se solicita informar sobre las indicaciones por parte de la comunidad en relación al proyecto propuesto en el marco del convenio N°169 de la OIT."
+    }
+   ]
+  }
+ ]
+}

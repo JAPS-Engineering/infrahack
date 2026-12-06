@@ -1,0 +1,843 @@
+{
+ "entidad": "SERNAPESCA",
+ "estadisticas": {
+  "observaciones": 60,
+  "proyectos_con_observaciones": 6,
+  "proyectos_analizados": 30,
+  "obs_por_proyecto": 10.0,
+  "por_ronda": {
+   "1": 60
+  },
+  "gravedad": {
+   "alta": 18,
+   "media": 31,
+   "baja": 11
+  },
+  "pct_reiteracion": 2,
+  "componentes": [
+   [
+    "ecosistemas_acuaticos",
+    16
+   ],
+   [
+    "medio_marino",
+    16
+   ],
+   [
+    "aguas_superficiales",
+    12
+   ],
+   [
+    "general",
+    6
+   ],
+   [
+    "fauna",
+    4
+   ],
+   [
+    "hidrogeologia",
+    2
+   ],
+   [
+    "geologia_geomorfologia",
+    2
+   ],
+   [
+    "riesgos_naturales",
+    1
+   ]
+  ],
+  "capitulos": [
+   [
+    "medidas",
+    11
+   ],
+   [
+    "normativa",
+    10
+   ],
+   [
+    "contingencias",
+    10
+   ],
+   [
+    "seguimiento",
+    10
+   ],
+   [
+    "prediccion_impactos",
+    6
+   ],
+   [
+    "descripcion_proyecto",
+    6
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    60
+   ]
+  ],
+  "normas": [
+   [
+    "Ley General de Pesca y Acuicultura art. 136",
+    4
+   ],
+   [
+    "Ley 19.300 art. 11",
+    2
+   ],
+   [
+    "Norma Chilena 1333",
+    2
+   ],
+   [
+    "D.S. 430",
+    1
+   ],
+   [
+    "Ley General de Pesca y Acuicultura arts. 1, 1A y 136",
+    1
+   ],
+   [
+    "Reglamento del SEIA art. 6 letra g",
+    1
+   ],
+   [
+    "Art. 136 Ley General de Pesca y Acuicultura",
+    1
+   ],
+   [
+    "Ley General de Pesca y Acuicultura art. 1, 1A y 136",
+    1
+   ],
+   [
+    "DS 23/2009 MINSEGPRES",
+    1
+   ],
+   [
+    "DS 13/2013 MMA",
+    1
+   ],
+   [
+    "Ley General de Pesca y Acuicultura art. 1, 1A, 1B y 136",
+    1
+   ],
+   [
+    "Ley 18.892 arts. 1, 1A y 136",
+    1
+   ]
+  ],
+  "obras": [
+   [
+    "proyecto",
+    13
+   ],
+   [
+    "botaderos",
+    7
+   ],
+   [
+    "puerto de embarque",
+    3
+   ],
+   [
+    "extracción de agua subterránea",
+    3
+   ],
+   [
+    "agua superficial",
+    3
+   ],
+   [
+    "PVA marino",
+    3
+   ],
+   [
+    "extracción de agua napa freática",
+    2
+   ],
+   [
+    "extracción de agua",
+    2
+   ],
+   [
+    "rutas de transporte",
+    2
+   ],
+   [
+    "puerto de carga",
+    2
+   ],
+   [
+    "estero",
+    2
+   ],
+   [
+    "extracción de agua de napa freática",
+    2
+   ]
+  ],
+  "pas": []
+ },
+ "cobertura_pct": 100,
+ "checklist": [
+  {
+   "titulo": "Plan de cumplimiento legislación sectorial",
+   "componente": "general",
+   "pregunta": "¿El plan de cumplimiento de la legislación ambiental acredita expresamente el cumplimiento de las normas sectoriales aplicables, incluyendo el artículo 136 de la Ley General de Pesca y Acuicultura y las disposiciones de pesca y acuicultura pertinentes al área de influencia?",
+   "que_revisar": "Plan de cumplimiento con matriz de normas sectoriales (pesca/acuicultura, protección de recursos hidrobiológicos), acreditación expresa del art. 136 LGPA y normas de calidad de agua aplicables.",
+   "senales_de_alerta": "Plan de cumplimiento genérico; omisión de normas sectoriales de pesca; ausencia de acreditación del art. 136 LGPA.",
+   "normas": "Ley General de Pesca y Acuicultura (art. 136); D.S. N° 90/2011",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los proyectos con influencia sobre recursos hidrobiológicos",
+   "observaciones": 6,
+   "proyectos": 5,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Actualización Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Explicitar el cumplimiento del artículo N° 136 de la Ley General de Pesca y Acuicultura (D.S. 430).",
+     "cita": "Explicitar el cumplimiento del artículo N° 136 de la Ley General de Pesca y Acuicultura, D.S. 430..."
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir como normativa ambiental aplicable los arts. 1, 1A y 136 de la Ley General de Pesca y Acuicultura.",
+     "cita": "el titular debe incluir como normativa ambiental aplicable al proyecto, el Art. N°1, 1A y 136 de la Ley General de Pesca y Acuicultura"
+    },
+    {
+     "proyecto": "Obras complementarias de decantación y otras acciones, Proyecto Mina Invierno",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir Art. 1, 1A y 136 de la Ley General de Pesca y Acuicultura",
+     "cita": "el titular debe incluir como normativa ambiental aplicable al proyecto, el Art. N°1, 1A y 136 de la Ley General de Pesca y Acuicultura"
+    }
+   ]
+  },
+  {
+   "titulo": "Mitigación y compensación para biota acuática",
+   "componente": "ecosistemas_acuaticos",
+   "pregunta": "¿El plan de medidas contempla medidas de mitigación y compensación para impactos negativos significativos sobre ecosistemas acuáticos y recursos hidrobiológicos, incluyendo biota dulceacuícola afectada por sólidos en suspensión?",
+   "que_revisar": "Plan de medidas con mitigación, compensación y seguimiento con indicadores biológicos para ecosistemas acuáticos afectados; compensaciones explícitas para impactos significativos sobre biota dulceacuícola (SST, etc.).",
+   "senales_de_alerta": "Medidas genéricas sin indicadores biológicos; compensaciones ausentes o no cuantificadas; ausencia de medidas para impactos significativos.",
+   "normas": "D.S. N° 90/2011 (EIA); Ley General de Pesca y Acuicultura",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con impactos sobre cursos/cuerpos de agua",
+   "observaciones": 6,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar medidas de mitigación y compensación para impacto negativo significativo a ecosistemas acuáticos y recursos hidrobiológicos.",
+     "cita": "Se solicita presentar medidas de mitigación y compensación pertinentes en caso de impacto negativo significativo a los ecosistemas acuáticos y a los recursos hidrobiológicos presentes."
+    },
+    {
+     "proyecto": "Obras complementarias de decantación y otras acciones, Proyecto Mina Invierno",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar medidas de compensación para impacto EA_01 (biota dulceacuícola, SST)",
+     "cita": "Presentar medidas de compensación para el impacto adverso significativo EA_01"
+    },
+    {
+     "proyecto": "Obras complementarias de decantación y otras acciones, Proyecto Mina Invierno",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar medidas de compensación para impacto EA_01",
+     "cita": "Presentar medidas de compensación para el impacto EA_01 “Modificación del hábitat para la biota dulceacuícola a causa del contenido de sólidos en suspensión (SST)”"
+    }
+   ]
+  },
+  {
+   "titulo": "Impactos por extracción/disminución de agua",
+   "componente": "hidrogeologia",
+   "pregunta": "¿El estudio evalúa los efectos de la extracción de agua (subterránea o superficial) sobre la disminución de volúmenes/superficies de cuerpos de agua y sus impactos sobre la biota acuática, la cadena trófica y el ecosistema, considerando la incertidumbre del modelo hidrológico?",
+   "que_revisar": "Análisis de efectos (art. 11) que incluya variación de volúmenes y superficies de cuerpos de agua, sinergia con otros usos del recurso, efectos a largo plazo del bombeo, errores de modelación y afectación del nivel básico de la cadena trófica.",
+   "senales_de_alerta": "Solo impactos puntuales; ausencia de análisis sinérgico; modelo hidrológico sin sensibilidad ni incertidumbre; impactos sobre biota sin cuantificación.",
+   "normas": "D.S. N° 90/2011 (EIA); Ley General de Pesca y Acuicultura",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, hidrocarburos, agricultura con extracción de agua",
+   "observaciones": 8,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar el efecto sinérgico del uso del recurso agua con enfoque ecosistémico con otras formas de vida.",
+     "cita": "Se solicita evaluar el efecto sinérgico del uso del recurso agua, con un enfoque ecológico ecosistémico, con otras formas de vida diversas que hagan también uso de este servicio ambiental vital."
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Agregar y evaluar impacto de fluctuación y disminución de niveles de agua sobre la cadena trófica (biota acuática).",
+     "cita": "Se solicita agregar y evaluar el impacto afectación del nivel básico de la cadena trófica (biota acuática presente) por fluctuación y disminución de los niveles de volumen y superficie de agua."
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Reevaluar impacto SSH-O-EA-3: isodescensos freáticos en lagunas borde oeste Salar Grande.",
+     "cita": "Reevaluar el impacto SSH-O-EA-3 Afectación de cuerpos de agua por disminución de los niveles freáticos en Salar Grande"
+    }
+   ]
+  },
+  {
+   "titulo": "Seguimiento de aguas superficiales y biota",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El plan de seguimiento incluye variables para verificar los niveles de aguas superficiales y la ausencia de impactos no previstos sobre la biodiversidad acuática, con revisión periódica por la autoridad?",
+   "que_revisar": "Plan de seguimiento con variables de niveles de agua y biodiversidad acuática, tablas/gráficos comparativos línea base vs monitoreos, periodicidad estacional y revisión periódica por la autoridad.",
+   "senales_de_alerta": "Seguimiento sin variables de agua/biodiversidad; sin comparativas; sin periodicidad ni revisión por autoridad.",
+   "normas": "D.S. N° 90/2011",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con influencia sobre aguas superficiales",
+   "observaciones": 6,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Proponer plan de seguimiento de niveles de aguas superficiales y biodiversidad acuática",
+     "cita": "El titular deberá proponer un plan de seguimiento para verificar que los niveles de los cuerpos de agua superficiales se mantienen según lo proyectado"
+    },
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Proponer plan de seguimiento de niveles de agua superficial y biodiversidad acuática, con revisión periódica por autoridad ambiental",
+     "cita": "El titular deberá proponer un plan de seguimiento para verificar que los niveles de los cuerpos de agua superficiales se mantienen según lo proyectado por el modelo propuesto..."
+    },
+    {
+     "proyecto": "Obras complementarias de decantación y otras acciones, Proyecto Mina Invierno",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Tablas comparativas de SST antes/después con periodicidad estacional",
+     "cita": "la información generada, sea presentada en tablas comparativas, relacionadas a las mediciones de SST antes de la implementación de estas medidas y que la información tenga una periodicidad suficiente"
+    }
+   ]
+  },
+  {
+   "titulo": "Fauna marina protegida: medidas y planes",
+   "componente": "fauna",
+   "pregunta": "¿El proyecto incluye programa de avistamiento de fauna marina protegida, acciones de disuasión, actualización de referencias normativas de veda y planes de prevención de contingencias y rescate?",
+   "que_revisar": "Programa de avistamiento y disuasión de fauna marina protegida, actualización de períodos de veda, plan de prevención de contingencias y plan de rescate.",
+   "senales_de_alerta": "Sin programa de avistamiento; veda desactualizada; sin plan de rescate.",
+   "normas": "Ley General de Pesca y Acuicultura; normativa de fauna marina protegida",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos costeros/marinos",
+   "observaciones": 4,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Elaborar plan de prevención de contingencias y plan de rescate para fauna marina protegida",
+     "cita": "Se solicita considerar la elaboración de un Plan de Prevención de Contingencias y Emergencias orientado a la aplicación oportuna de acciones..."
+    },
+    {
+     "proyecto": "Obras complementarias de decantación y otras acciones, Proyecto Mina Invierno",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar programa de avistamiento de fauna marina protegida",
+     "cita": "incorporar a la medida de “Manejo integrado de la cuenca” del proyecto Mina Invierno RCA 025/2011, un programa de avistamiento de fauna marina protegida"
+    },
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Informar detalladamente las acciones de disuación ante mamíferos marinos y pingüino de Humboldt en construcción y operación",
+     "cita": "Se solicita informar de manera detallada las acciones de disuación que el titular considera aplicar ante la presencia en el área de captación..."
+    }
+   ]
+  },
+  {
+   "titulo": "Contingencias por eventos climáticos y botaderos",
+   "componente": "riesgos_naturales",
+   "pregunta": "¿El plan de contingencias contempla eventos climáticos que puedan afectar botaderos y cursos/cuerpos de agua, con barreras de monitoreo, control, mantención, captación, protección y contención, y un plan de emergencia para colmatación o socavación de botaderos con arrastre hacia cursos de agua?",
+   "que_revisar": "Plan de contingencias con escenarios climáticos, barreras de monitoreo/control/contención, plan de emergencia para colmatación/socavación de botaderos y rescate/seguimiento.",
+   "senales_de_alerta": "Plan de contingencias ausente o genérico; sin escenarios climáticos; sin barreras de contención; sin plan de emergencia de botaderos.",
+   "normas": "D.S. N° 90/2011 (EIA); normativa de botaderos",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería (botaderos), obras con riesgo de colmatación",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Actualización Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar planes de contingencia y emergencia para avalanchas u otros eventos climáticos que rompan, socaven o colmaten botaderos, afectando cursos o cuerpos de agua.",
+     "cita": "Presentar planes de contingencia y emergencia para eventos climáticos como avalanchas u otros similares, que provoquen la ruptura, socavación o colmatación de los botaderos..."
+    },
+    {
+     "proyecto": "Obras complementarias de decantación y otras acciones, Proyecto Mina Invierno",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Plan de Emergencia y contingencia para colmatación/socavación de botaderos",
+     "cita": "Presentar Plan de Emergencia y contingencia para probable colmatación o socavación de los botaderos"
+    },
+    {
+     "proyecto": "Obras complementarias de decantación y otras acciones, Proyecto Mina Invierno",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Planes de Contingencias y emergencias con énfasis en barreras de protección",
+     "cita": "se solicita al titular Planes de Contingencias y emergencias pertinentes y que ellos pongan énfasis en la implementación del máximo de barreras"
+    }
+   ]
+  },
+  {
+   "titulo": "RCA y responsabilidad del titular",
+   "componente": "general",
+   "pregunta": "¿La RCA y la resolución de calificación ambiental establecen claramente la responsabilidad exclusiva del titular ante daños a recursos hidrobiológicos y usos asociados?",
+   "que_revisar": "RCA y resolución de calificación ambiental con responsabilidad exclusiva del titular ante daños a recursos hidrobiológicos y ecosistemas asociados.",
+   "senales_de_alerta": "Responsabilidad del titular no clara o ausente en RCA/resolución.",
+   "normas": "Ley General de Pesca y Acuicultura; D.S. N° 90/2011",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los proyectos con influencia sobre recursos hidrobiológicos",
+   "observaciones": 2,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Obras complementarias de decantación y otras acciones, Proyecto Mina Invierno",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Dejar en claro responsabilidad del titular en la RCA",
+     "cita": "se debe dejar en claro y establecido en la RCA, que la responsabilidad ante eventuales daños a las especies y recursos hidrobiológicos... es exclusivamente del Titular del proyecto"
+    },
+    {
+     "proyecto": "Rajo Inca",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Dejar en claro en la RCA la responsabilidad exclusiva del titular ante daños a recursos hidrobiológicos",
+     "cita": "Si el proyecto es aprobado, se debe dejar en claro y establecido en la RCA, que la responsabilidad ante eventuales daños a las especies y recursos hidrobiológicos... es exclusivamente del Titular del proyecto"
+    }
+   ]
+  },
+  {
+   "titulo": "Contingencias y carga/descarga en puerto",
+   "componente": "medio_marino",
+   "pregunta": "¿El EIA detalla los sistemas de carga y despacho en el puerto de embarque y el plan de contingencias incluye acciones de neutralización y reparación ante accidentes en esos sistemas que contaminen aguas marinas?",
+   "que_revisar": "Descripción de sistemas de carga/descarga en puerto, medidas para evitar contaminación de aguas marinas y plan de contingencias específico para accidentes en el puerto.",
+   "senales_de_alerta": "Puerto sin detalle de sistemas; medidas de contaminación ausentes; contingencias sin escenario de accidentes portuarios.",
+   "normas": "D.S. N° 90/2011; normativa portuaria y marina",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con embarque de mineral/recursos al mar",
+   "observaciones": 5,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Detallar acciones y medidas para evitar contaminación de aguas marinas con mineral",
+     "cita": "así como las acciones y medidas que se implementaran para evitar la potencial contaminación de aguas marinas con mineral"
+    },
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir plan específico de neutralización/mitigación/reparación ante accidentes en carga y despacho en puerto",
+     "cita": "un plan específico que detalle las acciones de neutralización, mitigación y/o reparación, en caso de accidentes en los sistemas de carga y despacho de mineral en puerto, que generen contaminación en aguas marinas"
+    },
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Detallar sistemas de carga y despacho en Puerto Angamos y medidas para evitar contaminación de aguas marinas con mineral",
+     "cita": "Se solicita al titular detallar los sistemas de carga y despacho en Puerto Angamos, así como las acciones y medidas que se implementaran para evitar la potencial contaminación de aguas marinas con mineral."
+    }
+   ]
+  },
+  {
+   "titulo": "Medidas de reparación por extracción de sedimentos",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿La medida de reparación por extracción de sedimentos se expone detalladamente, con planos de sectores de intervención, estudios de referencia que la sustentan y cómo no produce mayor impacto?",
+   "que_revisar": "Medida de reparación con planos de sectores, estudios de referencia, análisis de no mayor impacto y controles de medición con periodicidad de muestreo.",
+   "senales_de_alerta": "Medida de reparación vaga o sin planos; sin estudios de referencia; sin análisis de impacto residual.",
+   "normas": "D.S. N° 90/2011",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con extracción de sedimentos",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Obras complementarias de decantación y otras acciones, Proyecto Mina Invierno",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar y detallar medida Nº 5 de reparación (extracción de sedimentos)",
+     "cita": "Se solicita aclarar y detallar la medida Nº 5 de reparación, propuesta en el capítulo 6 del EIA (página 20)"
+    },
+    {
+     "proyecto": "Obras complementarias de decantación y otras acciones, Proyecto Mina Invierno",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar estudios de referencia para la medida de reparación",
+     "cita": "indicar los estudios de referencia utilizados, para considerar la propuesta de esta medida en particular"
+    },
+    {
+     "proyecto": "Obras complementarias de decantación y otras acciones, Proyecto Mina Invierno",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Adjuntar plano con ubicación de sectores y controles de medición para medidas 1 a 5",
+     "cita": "para las medidas 1 a 5 propuestas, adjuntar un plano con la posible ubicación de los sectores a intervenir y los controles de medición, que se realizarán, así como su periodicidad de muestreo"
+    }
+   ]
+  },
+  {
+   "titulo": "Sistema de captación de agua de mar",
+   "componente": "medio_marino",
+   "pregunta": "¿El proyecto describe las características de diseño y operación del sistema de captación de agua de mar, el tamaño de malla de las rejillas y justifica la velocidad de bombeo con datos de corriente de la zona de captación?",
+   "que_revisar": "Descripción de diseño/operación de captación, tamaño de malla de rejillas y justificación de velocidad de bombeo con datos de corriente.",
+   "senales_de_alerta": "Captación sin detalle de diseño; malla no especificada; bombeo sin justificación de corriente.",
+   "normas": "Ley General de Pesca y Acuicultura; normativa de captación de agua de mar",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Proyectos con captación de agua de mar",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar con criterio ambiental la velocidad de bombeo declarada en base a datos de corriente",
+     "cita": "Los datos de velocidad de la corriente en zona profunda (sector Patillos) muestran que las mayores frecuencias fueron registradas en rangos menores a los 0,15 m/s que declara la EIA será usada como velocidad de bombeo..."
+    },
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Informar características de diseño y operación del filtro del sistema de aducción de agua de mar",
+     "cita": "Se solicita al titular informar respecto de características de diseño y de operación de filtro, que como se menciona en el EIA, será parte del sistema de aducción de agua de mar."
+    },
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Informar el tamaño de malla de la rejilla del sistema de aducción de agua de mar",
+     "cita": "Se requiere informar respecto del tamaño de malla de la rejilla que forma parte del sistema de aducción de agua de mar."
+    }
+   ]
+  },
+  {
+   "titulo": "Contingencias por derrames en aguas superficiales",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El plan de contingencias incluye un plan específico para derrames de contaminantes en cuerpos de agua superficiales (incluidas rutas de transporte hasta el puerto), con acciones de neutralización y reparación?",
+   "que_revisar": "Plan de contingencias específico para derrames en aguas superficiales con rutas de transporte, acciones de neutralización, contención, reparación y limpieza.",
+   "senales_de_alerta": "Plan de contingencias sin escenario de derrames; ausencia de rutas de transporte; sin acciones de neutralización.",
+   "normas": "D.S. N° 90/2011; normativa de calidad de agua",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, transporte de sustancias",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir plan específico de neutralización/mitigación/reparación ante derrames en aguas superficiales (proyecto y rutas de transporte)",
+     "cita": "incluir dentro de sus planes de contingencias un plan específico que detalle las acciones de neutralización, mitigación y reparación frente a los potenciales impactos derivados de accidentes causados por derrames"
+    },
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir plan específico de neutralización/mitigación/reparación ante derrames de contaminantes en cuerpos de agua superficiales en rutas de transporte",
+     "cita": "Se solicita al titular incluir dentro de sus planes de contingencias un plan específico que detalle las acciones de neutralización, mitigación y reparación frente a los potenciales impactos derivados de accidentes causados por derrames..."
+    }
+   ]
+  },
+  {
+   "titulo": "Área de influencia hasta desembocadura",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El área de influencia del proyecto se extiende hasta la desembocadura del curso de agua receptor y la zona marina costera, considerando la probabilidad de superación de riesgos ecológicos?",
+   "que_revisar": "Definición de área de influencia que cubra curso receptor hasta su desembocadura y zona marina costera, con análisis de riesgos ecológicos aguas abajo.",
+   "senales_de_alerta": "Área de influencia restringida al sitio; omisión de tramo receptor; sin análisis de riesgos ecológicos aguas abajo.",
+   "normas": "D.S. N° 90/2011",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con cursos de agua receptores",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Obras complementarias de decantación y otras acciones, Proyecto Mina Invierno",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ampliar área de influencia hasta desembocadura Estero Chorrillo Invierno 2",
+     "cita": "Se solicita ampliar el área de influencia hasta la desembocadura Estero Chorrillo Invierno 2"
+    },
+    {
+     "proyecto": "Obras complementarias de decantación y otras acciones, Proyecto Mina Invierno",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ampliar área de influencia hasta zona marina costera de desembocadura",
+     "cita": "Ampliar el área de influencia hasta la zona marina costera donde desemboca el curso de agua que recepciona los SST"
+    }
+   ]
+  },
+  {
+   "titulo": "Seguimiento adaptativo de matriz biótica",
+   "componente": "ecosistemas_acuaticos",
+   "pregunta": "¿El seguimiento de la matriz biótica es adaptativo ecosistémico, ajustándose a nuevos datos y resultados de monitoreo?",
+   "que_revisar": "Seguimiento con diseño adaptativo que actualice indicadores biológicos según nuevos datos; implementación durante toda la etapa de operación.",
+   "senales_de_alerta": "Seguimiento estático sin mecanismos de ajuste; sin implementación en operación.",
+   "normas": "D.S. N° 90/2011",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con impactos sobre ecosistemas acuáticos",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Obras complementarias de decantación y otras acciones, Proyecto Mina Invierno",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Seguimiento durante toda la etapa de operación",
+     "cita": "Se requiere que el plan de seguimiento se implemente durante toda la etapa de operación del proyecto"
+    },
+    {
+     "proyecto": "Obras complementarias de decantación y otras acciones, Proyecto Mina Invierno",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Seguimiento adaptativo ecosistémico de matriz biótica",
+     "cita": "El plan de seguimiento y monitoreo de la matriz biótica deberá ser de tipo adaptativo ecosistémico"
+    }
+   ]
+  },
+  {
+   "titulo": "Autorización sectorial y toma de muestras",
+   "componente": "medio_marino",
+   "pregunta": "¿El proyecto considera el cumplimiento del artículo 136 de la Ley General de Pesca y Acuicultura en la ejecución de obras y la autorización expresa de la autoridad sectorial para la toma de muestras de especies hidrobiológicas?",
+   "que_revisar": "Cumplimiento del art. 136 LGPA en ejecución de obras y autorización expresa de la autoridad sectorial para toma de muestras de especies hidrobiológicas.",
+   "senales_de_alerta": "Sin acreditación del art. 136; toma de muestras sin autorización sectorial.",
+   "normas": "Ley General de Pesca y Acuicultura (art. 136)",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con influencia sobre recursos hidrobiológicos",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar el art. 136 de la Ley General de Pesca y Acuicultura en la ejecución de obras",
+     "cita": "Se solicita tener especial consideración con lo establecido en el artículo 136° de la Ley General de Pesca y Acuicultura..."
+    },
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Autorización expresa de SUBPESCA para toma de muestras de especies hidrobiológicas en PVA",
+     "cita": "La toma de muestras de especies hidrobiológicas, en el marco de la ejecución del PVA, debe contar de manera previa con la expresa autorización de la Subsecretaría de Pesca y Acuicultura..."
+    }
+   ]
+  },
+  {
+   "titulo": "Veda extractiva y relocalización recursos bentónicos",
+   "componente": "medio_marino",
+   "pregunta": "¿El proyecto considera los períodos de veda extractiva de recursos bentónicos aplicables y presenta el plan de relocalización de recursos bentónicos protegidos a la autoridad sectorial antes de la ejecución?",
+   "que_revisar": "Consideración de períodos de veda extractiva de recursos bentónicos y plan de relocalización presentado a la autoridad sectorial previo a ejecución.",
+   "senales_de_alerta": "Sin consideración de veda; sin plan de relocalización o sin presentación previa a la autoridad.",
+   "normas": "Ley General de Pesca y Acuicultura",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos en áreas bentónicas",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar plan de relocalización de L. trabeculata a SUBPESCA antes de ejecución",
+     "cita": "dicho Plan debe ser presentado, de manera previa a la ejecución, a la Subsecretaría de Pesca y Acuicultura a fin de ser evaluado y expresamente autorizado."
+    },
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar período de veda extractiva de algas pardas vigente hasta 21 de octubre de 2024",
+     "cita": "Las especies de algas pardas, entre éstas Lessonia trabeculata, se encuentran sometidas a un período de veda extractiva vigente hasta el 21 de octubre de 2024..."
+    }
+   ]
+  },
+  {
+   "titulo": "PVA: monitoreo zooplanctónico y plazos",
+   "componente": "medio_marino",
+   "pregunta": "¿El PVA incluye estaciones de monitoreo de comunidades zooplanctónicas en áreas de manejo de recursos bentónicos y establece plazos de entrega de informes de resultados de campañas de terreno?",
+   "que_revisar": "PVA con estaciones de monitoreo zooplanctónico en áreas de manejo bentónico y plazos de entrega de informes de campañas de terreno.",
+   "senales_de_alerta": "PVA sin estaciones zooplanctónicas; sin plazos de entrega de informes.",
+   "normas": "Ley General de Pesca y Acuicultura; normativa de manejo de recursos",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos en áreas de manejo de recursos bentónicos",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar estación de monitoreo de comunidades zooplanctónicas en zona sur de AMERB de Chanavayita",
+     "cita": "Se solicita considerar en el PVA la implementación de una estación de monitoreo de comunidades zooplanctónicas ubicada en la zona sur del Área de Manejo y Explotación de Recursos Bentónicos..."
+    },
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Informes de resultados de campañas de terreno en plazo menor al presentado en el EIA",
+     "cita": "Es de interés sectorial contar con los informes de resultados de las campañas de terreno, en el contexto del PVA marino, en un plazo menor al presentado por la titular en el EIA."
+    }
+   ]
+  },
+  {
+   "titulo": "Línea base matriz biótica acuática",
+   "componente": "ecosistemas_acuaticos",
+   "pregunta": "¿La línea base caracteriza la matriz biótica acuática de los cursos de agua y cuerpos de agua dentro del área de influencia, en todos los períodos críticos del año?",
+   "que_revisar": "EIA con caracterización espacial y temporal de la biota acuática (especies, comunidades, cobertura) en cursos y cuerpos de agua del área de influencia, incluyendo períodos de estiaje/crecida y otros períodos críticos.",
+   "senales_de_alerta": "Línea base ausente, superficial o sin cobertura temporal; ausencia de datos de campo o solo revisión bibliográfica.",
+   "normas": "Ley General de Pesca y Acuicultura; D.S. N° 90/2011 (EIA)",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros y otros con influencia sobre cursos/cuerpos de agua",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Actualización Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Levantamiento y caracterización de la matriz biótica acuática en cursos de agua del área de influencia para todos los períodos críticos del año.",
+     "cita": "Se solicita presentar levantamiento de información y caracterización de la matriz biótica (acuática) presente en los cursos de agua Vega Chimberos 1, Vega Chimberos 2..."
+    }
+   ]
+  },
+  {
+   "titulo": "Tratamiento de aguas ácidas de botaderos",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Se describe el tratamiento de las aguas ácidas generadas por botaderos existentes en el área del proyecto?",
+   "que_revisar": "Descripción de tratamiento de aguas ácidas de botaderos existentes con medidas de control y disposición.",
+   "senales_de_alerta": "Aguas ácidas sin tratamiento descrito; botaderos existentes ignorados.",
+   "normas": "Normativa de residuos y calidad de agua",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería con botaderos existentes",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Obras complementarias de decantación y otras acciones, Proyecto Mina Invierno",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Entregar información sobre tratamiento de aguas ácidas de botaderos en uso",
+     "cita": "Se solicita entregar información sobre el tratamiento de las aguas ácidas que generan los botaderos que ya están en uso."
+    }
+   ]
+  },
+  {
+   "titulo": "Norma de calidad de agua vida acuática",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El estudio usa la tabla de la norma de calidad de agua correspondiente a la protección de vida acuática y no la de riego?",
+   "que_revisar": "Aplicación de la norma de calidad de agua de protección de vida acuática, no la de riego, para evaluar impactos.",
+   "senales_de_alerta": "Uso de norma de riego; ausencia de aplicación de norma de vida acuática.",
+   "normas": "Norma de calidad de agua (D.S. N° 594/1999 o sectorial)",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Proyectos con influencia sobre aguas superficiales",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Obras complementarias de decantación y otras acciones, Proyecto Mina Invierno",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar uso de Tabla 4 de NCh 1333 para vida acuática",
+     "cita": "Se solicita al titular aclarar si en la Norma Chilena 1333 hace uso de la Tabla 4 la cual es la apta para proteger a las comunidades de vida acuática"
+    }
+   ]
+  },
+  {
+   "titulo": "Revisión periódica del plan de seguimiento",
+   "componente": "general",
+   "pregunta": "¿El titular acepta la revisión periódica del plan de seguimiento por la autoridad ambiental?",
+   "que_revisar": "Compromiso del titular de revisión periódica del plan de seguimiento por la autoridad ambiental.",
+   "senales_de_alerta": "Sin aceptación expresa de revisión periódica.",
+   "normas": "D.S. N° 90/2011",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Todos los proyectos",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aceptar revisión periódica del programa de seguimiento por la autoridad ambiental",
+     "cita": "se solicita al titular disponer y aceptar que el programa de seguimiento sea periódicamente revisado por la autoridad ambiental"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1117 @@
+{
+ "entidad": "PAC",
+ "estadisticas": {
+  "observaciones": 2546,
+  "proyectos_con_observaciones": 11,
+  "proyectos_analizados": 11,
+  "obs_por_proyecto": 231.5,
+  "por_ronda": {
+   "1": 1534,
+   "2": 275,
+   "3": 737
+  },
+  "gravedad": {
+   "media": 1414,
+   "alta": 829,
+   "baja": 303
+  },
+  "pct_reiteracion": 3,
+  "componentes": [
+   [
+    "hidrogeologia",
+    411
+   ],
+   [
+    "fauna",
+    325
+   ],
+   [
+    "medio_marino",
+    300
+   ],
+   [
+    "medio_humano",
+    219
+   ],
+   [
+    "flora_vegetacion",
+    207
+   ],
+   [
+    "general",
+    166
+   ],
+   [
+    "aguas_superficiales",
+    142
+   ],
+   [
+    "ruido_vibraciones",
+    109
+   ]
+  ],
+  "capitulos": [
+   [
+    "linea_base",
+    615
+   ],
+   [
+    "prediccion_impactos",
+    503
+   ],
+   [
+    "medidas",
+    379
+   ],
+   [
+    "descripcion_proyecto",
+    314
+   ],
+   [
+    "art11",
+    165
+   ],
+   [
+    "otro",
+    140
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    953
+   ],
+   [
+    "Portuaria",
+    507
+   ],
+   [
+    "Saneamiento",
+    312
+   ],
+   [
+    "Energia",
+    269
+   ],
+   [
+    "Fabriles",
+    256
+   ],
+   [
+    "Hidraulica",
+    242
+   ],
+   [
+    "Inmobiliarios",
+    7
+   ]
+  ],
+  "normas": [
+   [
+    "Ley 19.300 art. 11",
+    18
+   ],
+   [
+    "DS 40/12 art. 6",
+    17
+   ],
+   [
+    "Convenio 169 OIT",
+    16
+   ],
+   [
+    "art. 11 literal c) Ley 19.300",
+    13
+   ],
+   [
+    "Ley 19.300",
+    7
+   ],
+   [
+    "DS 40/2012",
+    6
+   ],
+   [
+    "GUÍA METODOLÓGICA PARA LA CONSIDERACIÓN DEL CAMBIO CLIMÁTICO EN EL SEIA (2023)",
+    5
+   ],
+   [
+    "ISO 1913",
+    5
+   ],
+   [
+    "Guía CONAF (2020)",
+    5
+   ],
+   [
+    "Resolución Externa (SUBPESCA) Nº 3411/06",
+    4
+   ],
+   [
+    "Guía para la Compensación de Biodiversidad en el SEIA",
+    4
+   ],
+   [
+    "Código de Aguas",
+    4
+   ]
+  ],
+  "obras": [
+   [
+    "planta desaladora",
+    142
+   ],
+   [
+    "proyecto",
+    124
+   ],
+   [
+    "proyecto general",
+    100
+   ],
+   [
+    "puerto",
+    81
+   ],
+   [
+    "planta de combustibles",
+    66
+   ],
+   [
+    "emisario de salmuera",
+    62
+   ],
+   [
+    "línea de transmisión",
+    62
+   ],
+   [
+    "ruido",
+    49
+   ],
+   [
+    "extracción de agua Negrillar",
+    47
+   ],
+   [
+    "planta desalinizadora",
+    46
+   ],
+   [
+    "modelo hidrogeológico",
+    45
+   ],
+   [
+    "reinyección de agua",
+    43
+   ]
+  ],
+  "pas": [
+   [
+    "150",
+    31
+   ],
+   [
+    "158",
+    4
+   ],
+   [
+    "156/157",
+    2
+   ],
+   [
+    "156",
+    2
+   ],
+   [
+    "148",
+    1
+   ],
+   [
+    "132",
+    1
+   ]
+  ]
+ },
+ "cobertura_pct": 98,
+ "checklist": [
+  {
+   "titulo": "Ruido y vibraciones",
+   "componente": "ruido_vibraciones",
+   "pregunta": "¿El estudio de ruido y vibraciones (terrestre y submarino) delimita área de influencia, justifica puntos de control y considera receptores, fauna y tronaduras?",
+   "que_revisar": "Línea base y receptores cercanos, modelación con variables topográficas/atmosféricas, ruido submarino con umbrales conservadores, tronaduras, tranquilidad nocturna y efectos en fauna.",
+   "senales_de_alerta": "Receptores omitidos; modelación sin datos de entrada/salida; umbrales no conservadores.",
+   "normas": "DS 38/2011; DS 95/98",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, obras, tronaduras y proyectos costeros",
+   "observaciones": 129,
+   "proyectos": 10,
+   "sectores": [
+    "Energia",
+    "Hidraulica",
+    "Inmobiliarios",
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Presentar modelo refinado de curvas de ruido y su impacto en el hábitat de Chelonia mydas.",
+     "cita": "se solicita al Titular presentar un modelo refinado que permita evaluar con precisión las curvas de ruido y su impacto asociado en el hábitat de relevancia para Chelonia mydas..."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Reevaluar impacto sobre comportamiento de tortugas; aplicar umbrales conductuales y fisiológicos más restrictivos.",
+     "cita": "se solicita al Titular reevaluar el impacto sobre el comportamiento de las tortugas de Bahía Chascos... aplicar los umbrales conductuales y fisiológicos más restrictivos reportados a la fecha."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Evaluar ruido y vibraciones por tronaduras (3.800 t de explosivos) y su efecto en fauna y personas.",
+     "cita": "Respecto de emisiones de ruido y vibraciones, tampoco se evalúan las tronaduras que se utilizaran para remover ese material, dice el titular que serán 3.800 toneladas de explosivos requeridas. No se sabe cómo puede afectar la fauna cercana "
+    }
+   ]
+  },
+  {
+   "titulo": "Vialidad y transporte",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El proyecto evalúa tránsito de camiones/carga, seguridad vial, accesos y deterioro de rutas?",
+   "que_revisar": "Flujos y frecuencias de transporte, carga sobredimensionada, seguridad vial, mantenimiento de caminos, accesos y restricciones de circulación.",
+   "senales_de_alerta": "Tránsito no evaluado; rutas no mantenidas; seguridad vial ignorada.",
+   "normas": "Ley 19.300; RSEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, obras y proyectos con transporte de materiales",
+   "observaciones": 67,
+   "proyectos": 10,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Hidraulica",
+    "Inmobiliarios",
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar tránsito de camiones por Caldera y que la península no es adecuada para industrias molestas.",
+     "cita": "Esta Península del Faro y sector Anfiteatro no es la adecuada para la instalación de industrias molestas"
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Restringir tránsito faenas, pistas de retorno, habilitación pista paralela, limpieza, incluir G-427 y El Peumo.",
+     "cita": "Restringir el tránsito de faenas de lunes a viernes entre 09:30 y 17:30 horas..."
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Más información y garantías de mitigación por camiones; o rechazo del proyecto.",
+     "cita": "No se han tomado las medidas necesarias para mitigar este efecto... solicito más información respecto a las medidas de mitigación..."
+    }
+   ]
+  },
+  {
+   "titulo": "Fauna",
+   "componente": "fauna",
+   "pregunta": "¿El proyecto identifica y protege la fauna (terrestre, marina, avifauna, tortugas, mamíferos), define protocolos de avistamiento/manejo y evalúa impactos reales durante toda la vida del proyecto?",
+   "que_revisar": "Línea base y monitoreo de fauna por estaciones, campañas reproductivas, hábitats y conectividad, especies en categoría de conservación, protocolos de avistamiento/manejo/translocación, reubicación y seguimiento ambiental.",
+   "senales_de_alerta": "Fauna no considerada; protocolos sin recursos; monitoreo incompleto o desactualizado.",
+   "normas": "Ley 19.300; RSEIA; guías SEA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos en zonas con fauna sensible",
+   "observaciones": 351,
+   "proyectos": 9,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Hidraulica",
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Opone el proyecto por arriesgar el ecosistema y a las tortugas.",
+     "cita": "Me parece un proyecto que arriesga el ecosistema y a una especie en particular; las Tortugas."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Solicita proteger la fauna marina importante para tortugas en Chile.",
+     "cita": "Hay mucha fauna marina que es muy importe para las tortugas que hay en chile, una de las 3 localidades donde hay, deberían protegerse"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Opone el proyecto por daño a flora/fauna costera y tronaduras; rechaza el proyecto.",
+     "cita": "Las tronaduras generarían un estrés tan grande al punto de muchas irse o morir... En contra de este proyecto asesino."
+    }
+   ]
+  },
+  {
+   "titulo": "Medio humano",
+   "componente": "medio_humano",
+   "pregunta": "¿El proyecto analiza impactos sobre salud, población, economía local, comunidades, mano de obra y derechos territoriales, con medidas de protección y compensación?",
+   "que_revisar": "Línea base y AI medio humano, salud, economía extractiva/pesca/turismo, participación comunitaria, mano de obra y empleo, campos electromagnéticos, compensaciones por días no trabajados y pérdida de borde costero.",
+   "senales_de_alerta": "Comunidades no consideradas; impactos económicos no cuantificados; compensaciones ausentes.",
+   "normas": "Ley 19.300; RSEIA; Convenio 169",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Todos los sectores con población cercana",
+   "observaciones": 232,
+   "proyectos": 9,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Hidraulica",
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Analizar artículo 7 RSEIA; medidas de control y protección de salud, plan de seguimiento.",
+     "cita": "se solicita analizar en profundidad el artículo 7 del RSEIA, en específico, lo relacionado a la alteración al acceso o a la calidad de equipamientos"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Tomar en consideración a habitantes y ecosistema; decir no a este proyecto.",
+     "cita": "Es importante que se tome en consideración a los habitantes de la zona... y se diga no a este proyecto."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Medidas propuestas unilaterales, sin caracterización de destinatarios ni línea base; ilegales.",
+     "cita": "Estas medidas han sido establecidas unilateralmente por COPIAPORT-E y carecen por ello de valor, ya que no cuentan con la información y caracterización de los destinatarios"
+    }
+   ]
+  },
+  {
+   "titulo": "Calidad del aire",
+   "componente": "calidad_aire",
+   "pregunta": "¿El proyecto cuantifica emisiones, modeliza dispersión de material particulado y evalúa receptores representativos cumpliendo normas MPS/MP10?",
+   "que_revisar": "Inventario de emisiones (Guía SEA, planilla xls y coberturas shp/kmz), evaluación de impacto con receptores representativos, compromisos voluntarios, polvo por tránsito vehicular y incineración de biomasa.",
+   "senales_de_alerta": "Emisiones no cuantificadas o no justificadas; modelo sin receptores representativos; datos inconsistentes con descripción del proyecto.",
+   "normas": "DS 95/98; Guía SEA de emisiones",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, transporte, obras y proyectos con emisiones",
+   "observaciones": 103,
+   "proyectos": 9,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Hidraulica",
+    "Inmobiliarios",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ahondar en efectos de la depositación de MPS sobre suelos agrícolas y paisaje en Nantoco.",
+     "cita": "se solicita al Proponente ahondar en los efectos que tendría la depositación de MPS, en los suelos agrícolas, plantados o no, del sector de Nantoco"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ahondar en efectos sobre la salud de la población por emisiones de MP10 y MP2,5.",
+     "cita": "se solicita al Proponente ahondar en los efectos sobre la salud de la población, atendiendo el evidente aumento en el aporte de contaminantes atmosféricos"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Demostrar que la estimación de emisiones no subestima los impactos de MPS.",
+     "cita": "se solicita al Proponente del Proyecto demostrar con antecedentes técnicos que la presente estimación de emisiones, así como su respectiva modelación, no incurre en una subestimación"
+    }
+   ]
+  },
+  {
+   "titulo": "Área de influencia, descripción y consistencia documental",
+   "componente": "general",
+   "pregunta": "¿El EIA delimita y caracteriza el área de influencia con representatividad espacio-temporal, describe el proyecto de forma consistente y entrega coberturas y datos actualizados?",
+   "que_revisar": "Definición del área de influencia, caracterización del entorno, descripción de proyecto y cierre, coberturas digitales (POA, caminos, cronograma, vida útil), consistencia entre anexos/figuras/informes, geoespacialidad, instalaciones y referencias bibliográficas disponibles.",
+   "senales_de_alerta": "Área de influencia incompleta o sin justificación; inconsistencias entre planos, tablas y texto; anexos desactualizados tras modificaciones; referencias no disponibles.",
+   "normas": "Ley 19.300 y RSEIA; DS 40/12",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los proyectos",
+   "observaciones": 105,
+   "proyectos": 8,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Hidraulica",
+    "Inmobiliarios",
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Opone el megapuerto por el bien de la naturaleza y sociedad.",
+     "cita": "En contra de este megapuerto por el bien de la naturaleza y sociedad."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Opone el proyecto; pide evaluar construcción en otra zona de menor impacto.",
+     "cita": "NO A LA CONSTRUCCIÓN DE ESE PROYECTO DESTRUCTIVO, POR FAVOR EVALUAR SU CONSTRUCCIÓN EN OTRA ZONA DONDE EL IMPACTO SEA MENOR"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Nueva delimitación de AI de todos los componentes incluyendo zonas de fondeo y tránsito",
+     "cita": "se reitera la necesidad de que el Titular del Proyecto realice una nueva delimitación de las áreas de influencia de todos los componentes ambientales que incluya las zonas señaladas, como también el tránsito entre estas y los puertos."
+    }
+   ]
+  },
+  {
+   "titulo": "Pueblos indígenas y patrimonio",
+   "componente": "pueblos_indigenas",
+   "pregunta": "¿El proyecto acredita consulta indígena, protege territorio ancestral, patrimonio arqueológico y prácticas tradicionales?",
+   "que_revisar": "Consulta indígena (Convenio 169), territorio y usos tradicionales, arqueología (prospección, sondeo, rescate), patrimonio cultural y nomenclatura territorial.",
+   "senales_de_alerta": "Consulta no acreditada; patrimonio no evaluado; territorio ancestral ignorado.",
+   "normas": "Convenio 169 OIT; Ley 19.300; DS 40/12",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos en territorios indígenas o con patrimonio",
+   "observaciones": 97,
+   "proyectos": 8,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Hidraulica",
+    "Mineria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "No se consideró ordinario CONADI; daño de patrimonio, fauna, flora a Comunidad Indígena Colla Serranía Poblete.",
+     "cita": "No se consideró lo señalado por CONADI Región Atacama en ordinario N°08.199.2010"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Calificar como significativo el impacto de patrimonio cultural en Área de Obras Lineales y adoptar medidas.",
+     "cita": "Se solicita al Titular calificar el impacto al componente de patrimonio cultural en el Área de Obras Lineales como significativo"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar por qué la prospección arqueológica cubrió solo 91,5% del área de influencia o realizarla en el área faltante.",
+     "cita": "Se solicita al Titular justificar debidamente por qué no se realizó la prospección arqueológica en el 100% del área de influencia"
+    }
+   ]
+  },
+  {
+   "titulo": "Paisaje",
+   "componente": "paisaje",
+   "pregunta": "¿El proyecto justifica el daño al paisaje y espacios abiertos, considerando valor patrimonial, etno-paisaje y turismo?",
+   "que_revisar": "Análisis de impacto paisajístico, cuenca visual, etno-paisaje, grupos afectados, turismo sustentable y contaminación visual.",
+   "senales_de_alerta": "Paisaje no justificado; grupos afectados omitidos; turismo no evaluado.",
+   "normas": "Ley 19.300; SEA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos en zonas de valor paisajístico/cultural",
+   "observaciones": 39,
+   "proyectos": 8,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar fauna y paisaje de Bahía de Caldera; proyecto no adecuado para la zona.",
+     "cita": "la fauna en esta zona y bahía es mucho más extensa y variada que la descrita en el estudio del Proyecto"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Opone el mega puerto por daño a paisaje, fauna marina y desértica; solicita investigaciones y consultas ciudadanas.",
+     "cita": "No puede ser posible que se ponga un mega puerto en este lugar... Se debiese llevar investigaciones también en relación con lo anterior h consultas ciudadanas constantes."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Re-evaluar impacto sobre paisaje y turismo, grupos afectados, consulta directa, área de influencia.",
+     "cita": "Se solicita re evaluar el impacto de este proyecto sobre el paisaje y el turismo, tomando en cuenta los grupos afectados, mediante una consulta directa"
+    }
+   ]
+  },
+  {
+   "titulo": "Aguas superficiales y ecosistemas acuáticos",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El proyecto resguarda caudal ecológico, evalúa calidad de agua, sedimentos, humedales, pasto marino y salmuera, y evalúa atraviesos de cauces?",
+   "que_revisar": "Caudal ecológico y operación, salmuera y desalinización, biocriterios y eutrofización, sedimentos y dinámica fluvial, humedales/Ramsar, pasto marino y macroalgas, atraviesos de cauces y drenaje.",
+   "senales_de_alerta": "Caudal ecológico no resguardado; salmuera sin volumen ni pluma; humedales no evaluados.",
+   "normas": "Ley 19.300; RSEIA; DS 40/12",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, desalinizadoras, obras hidráulicas y proyectos costeros",
+   "observaciones": 217,
+   "proyectos": 7,
+   "sectores": [
+    "Fabriles",
+    "Hidraulica",
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Resguardar cauce del río Copiapó y caudal ecológico; devolver aguas al cauce y a la agricultura.",
+     "cita": "se necesita el resguardo del cauce del río no afectando el caudal ecológico del Río Copiapó"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Solicita cuantificación del área de pasto marino en intervención directa y acreción.",
+     "cita": "El Titular debe entregar la cuantificación del área de ocupación de Pastos marino en el área de intervención directa..."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "¿El Titular considera el riesgo de eutroficación, bajas de oxígeno y crecimiento de algas nocivas?",
+     "cita": "¿El Titular considera el riesgo de eutroficación del ecosistema, las bajas de oxígeno que esto conlleva y posible crecimiento de algas nocivas?"
+    }
+   ]
+  },
+  {
+   "titulo": "Cambio climático y energía",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿El proyecto evalúa vulnerabilidad al cambio climático, cuantifica emisiones GEI, huella de carbono y respalda neutralidad de carbono y fuentes de energía?",
+   "que_revisar": "Escenarios IPCC/CMIP6, emisiones GEI y neutralidad de carbono, huella de carbono de cadena productiva, riesgo climático, energía renovable y respaldo ante intermitencia.",
+   "senales_de_alerta": "Escenarios desactualizados; emisiones no cuantificadas; neutralidad no respaldada.",
+   "normas": "Ley Marco de Cambio Climático; IPCC; CMIP6",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos energéticos, fabriles y de largo plazo",
+   "observaciones": 90,
+   "proyectos": 7,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Hidraulica",
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Solicita considerar sumatoria de impactos con otros proyectos y escenario de cambio climático en las modelaciones.",
+     "cita": "es necesario que el Titular considere la sumatoria de estos en los términos expresados por la normativa citada... y adopte medidas... considerando los efectos acumulativos"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar sumatoria de proyectos con RCA y efectos acumulativos/sinérgicos en AI con daño ambiental.",
+     "cita": "Observación N° 4: Considerando que el AI del Proyecto corresponde a un área con daño ambiental... es esencial que el titular cumpla con la obligación legal antes referida a fin de poder verificar la existencia de impactos sinérgicos"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Realizar evaluación de riesgo climático para sectores Mina y Negrillar y adjuntar modelos CMZ (2023).",
+     "cita": "se solicita realizar una evaluación del riesgo climático, siguiendo la Guía del SEA (2023), para los sectores Mina y Negrillar"
+    }
+   ]
+  },
+  {
+   "titulo": "Riesgos naturales y geología/geomorfología",
+   "componente": "riesgos_naturales",
+   "pregunta": "¿El proyecto evalúa remoción en masa, taludes, botaderos, fallas, hundimientos, dolinas, crecidas y flujos de fango, con plan de emergencia?",
+   "que_revisar": "Estabilidad de taludes (estática y sísmica), botaderos, fallas/hundimientos/dolinas, susceptibilidad de remociones en masa, seguridad ante deslizamientos y sustancias peligrosas.",
+   "senales_de_alerta": "Taludes sin estudio de estabilidad; riesgos no evaluados; emergencia sin plan.",
+   "normas": "Ley 19.300; RSEIA; DS 40/12",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos en zonas de riesgo geológico/hidrológico",
+   "observaciones": 66,
+   "proyectos": 7,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Hidraulica",
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "No presenta estudio de estabilidad de taludes ni mecánica de suelos.",
+     "cita": "El proyecto no certifica la estabilidad de los taludes, ya que no presenta estudio de estabilidad de taludes o proyecto de mecánica de suelos..."
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "No presenta estudio de suelo que evidencie estabilidad de taludes.",
+     "cita": "El proyecto en cuestión no presenta ningún estudio de suelo, donde se evidencien las dinámicas o que presenten la estabilidad necesaria..."
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Actualizar evaluación de estabilidad física de 3 botaderos",
+     "cita": "Se solicita actualizar la evaluación de estabilidad física de los 3 botaderos de estériles que van a quedar en el sector. El Zorro, Pit Lake y Cardenilla."
+    }
+   ]
+  },
+  {
+   "titulo": "Hidrogeología",
+   "componente": "hidrogeologia",
+   "pregunta": "¿El proyecto define área de influencia hidrogeológica, línea base actualizada, modelo conceptual/numérico validado, reinyección y derechos de aprovechamiento?",
+   "que_revisar": "Área de influencia, línea base y datos espacialmente distribuidos, recarga y balance hídrico, modelo hidrogeológico (conceptual y numérico), reinyección y mitigación, alerta temprana, PAT, calidad química, derechos de agua y unidad de cuenca.",
+   "senales_de_alerta": "Modelo no calibrado; línea base desactualizada; reinyección sin justificación; derechos de aprovechamiento no acreditados.",
+   "normas": "Ley 19.300; RSEIA; DS 40/12",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con extracción/reinyección de aguas subterráneas",
+   "observaciones": 390,
+   "proyectos": 6,
+   "sectores": [
+    "Energia",
+    "Hidraulica",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "No contempla estudio de suelo ni agua contaminadas por filtración de mineral/dióxido de azufre.",
+     "cita": "El Proyecto no contempla ningún estudio de suelo ni de agua contaminadas producto de la filtración de mineral particulado o de dióxido de azufre..."
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Falta informe de lixiviación y monitoreo de aguas subterráneas aguas arriba/abajo de la faena.",
+     "cita": "Con respecto a lixiviación del botadero, no hay informe detallado al respecto, ni el monitoreo de aguas subterráneas..."
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Análisis art. 6 letra b: disponibilidad de agua, lugar de abastecimiento, demanda y tiempo de recuperación ecosistémica.",
+     "cita": "Análisis de la letra b), del Art. 6 del Reglamento del SEIA... La disponibilidad del recurso hídrico... Lugar de abastecimiento... Demanda... Tiempo que demorará..."
+    }
+   ]
+  },
+  {
+   "titulo": "Flora y vegetación",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿El estudio de flora y vegetación es representativo espacial y temporalmente, descarta ECC (art. 6 DS 40/12), considera desierto florido y define medidas de rescate, compensación y monitoreo?",
+   "que_revisar": "Línea base de flora/vegetación y ECC, muestreo e inventario de especies en categoría, cartografía y consistencia de datos, buffers de alteración de hábitat, compensación igual o mayor al área afectada, reforestación y rescate de semillas.",
+   "senales_de_alerta": "Muestreo no representativo; descarte de ECC incompleto; compensación menor al área afectada; cartografía inconsistente.",
+   "normas": "DS 40/12 (art. 6); Ley 19.300",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos en zonas de vegetación nativa, árida o desierto florido",
+   "observaciones": 190,
+   "proyectos": 6,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Solicita actualización del estudio de geófitas por falta de representatividad espacial/temporal.",
+     "cita": "El estudio de la Adenda Complementaria no registró los géneros Sisyrinchium, Alstroemeria, Dioscorea..."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Señala que el muestreo de desierto florido no es representativo (0,0016% y 0,0029%).",
+     "cita": "La superficie de muestreo en el sector Obras portuarias representa el 0,0016% del área de intervención."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Solicita actualización de línea de base de flora y reevaluación de impactos con desierto florido.",
+     "cita": "El Titular deberá presentar una actualización de la línea de base de flora y vegetación (Plantas) tomando en consideración el fenómeno del desierto florido"
+    }
+   ]
+  },
+  {
+   "titulo": "Seguimiento, mitigación y respuesta a observaciones",
+   "componente": "general",
+   "pregunta": "¿El titular responde todas las observaciones adjuntas y el plan de seguimiento (art. 105 RSEIA) incluye eficacia/eficiencia de medidas, periodicidad, capacitación y plan de cierre?",
+   "que_revisar": "Respuesta a observaciones (anexas y adjuntas), plan de seguimiento con umbrales y acciones ante superación, MRC consolidado, efectividad técnica de mitigaciones, plan de cierre y recuperación, monitoreo y contingencia, notificación a comunidades afectadas.",
+   "senales_de_alerta": "Respuestas genéricas o no adjuntas; plan de seguimiento sin umbrales ni periodicidad; medidas de mitigación sin justificación técnica.",
+   "normas": "Art. 105 RSEIA; Ley 19.300",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Todos los sectores",
+   "observaciones": 87,
+   "proyectos": 6,
+   "sectores": [
+    "Fabriles",
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Entregar evaluación de impactos consolidado y actualizado en Adenda Excepcional",
+     "cita": "se solicita al Titular que en Adenda Excepcional se entregue la evaluación de impactos consolidado y actualizado en el mismo formato del capítulo 4 del EIA."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Reevaluar impacto sobre comportamiento de tortugas (área >10 ha, condición basal, irreversibilidad)",
+     "cita": "el titular debe reevaluar el impacto sobre el comportamiento, considerando que el área de verificación del impacto supera las 10 ha, la condición basal se ve significativamente modificada, existe superación de los umbrales de referencia, el"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Reconocer presencia de impactos significativos sobre Chelonia mydas",
+     "cita": "el Titular debe reconocer la presencia de impactos significativos sobre la especie Chelonia mydas."
+    }
+   ]
+  },
+  {
+   "titulo": "Suelo",
+   "componente": "suelo",
+   "pregunta": "¿El proyecto evalúa impactos al suelo (calidad, capacidad de carga, humedad, suelos salinos, suelo productivo) y remoción de material?",
+   "que_revisar": "Impactos de obras sobre suelo, capacidad de carga, decantación de polvo, suelos salinos y socavones, suelo productivo y fragmentación, agricultura y remediación.",
+   "senales_de_alerta": "Suelo no evaluado; capacidad de carga no justificada; suelos salinos ignorados.",
+   "normas": "Ley 19.300; DS 40/12",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, obras rurales y proyectos con remoción de material",
+   "observaciones": 24,
+   "proyectos": 6,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Suelos de arenas y gravas limosas salinas; riesgo de socavones (Tucapel 2014); PR no permite infraestructura.",
+     "cita": "suelos que son solubles al agua, y que han presentado un grave problema de socavones... en el año 2014, donde en la población Tucapel cerca de 31 casas fueron afectadas"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar cuantitativamente cómo la remoción de relaves mejorará la calidad del aire y involucrar a la comunidad.",
+     "cita": "Indicar cómo (cuantitativamente) esta remoción contribuirá a mejorar la calidad del aire. Explicar cómo se involucrará la comunidad"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Planes de mitigación en agricultura y biodiversidad; caminos rurales y riego.",
+     "cita": "Se solicita presentar planes de mitigación en la agricultura y el ecosistema de la biodiversidad ya que se deben mejorar los caminos rurales"
+    }
+   ]
+  },
+  {
+   "titulo": "Medio marino",
+   "componente": "medio_marino",
+   "pregunta": "¿El proyecto evalúa ecosistemas marinos, pasto marino, salmuera, tráfico marítimo, pesca artesanal y zonas de sacrificio?",
+   "que_revisar": "Protección de ecosistemas marinos, salmuera y desechos salinos, tráfico marítimo y extracción de agua de mar, pesca artesanal, zonas de sacrificio/contaminación existente, plan de contingencia y abandono.",
+   "senales_de_alerta": "Ecosistema marino no evaluado; salmuera sin destino; tráfico marítimo ignorado.",
+   "normas": "Ley 19.300; RSEIA; DS 40/12",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos costeros, portuarios y desalinizadoras",
+   "observaciones": 198,
+   "proyectos": 5,
+   "sectores": [
+    "Fabriles",
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar sumatoria de impactos de desaladoras existentes/aprobadas en Caldera; no justificar ampliación.",
+     "cita": "El titular debe considerar el efecto de la sumatoria de las desaladoras o desalinizadoras existentes o ya aprobadas en la Comuna de Caldera."
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar impacto de absorción de especies por extracción de agua de mar y largo plazo.",
+     "cita": "La extracción de tan grandes volúmenes de agua de mar absorbe distintas especies de bajo tamaño, de larvas, huevos, flora"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Opone el proyecto por alterar la biodiversidad marina en peligro de extinción.",
+     "cita": "Este proyecto altera la biodiversidad marina que ya está en peligro de extinción."
+    }
+   ]
+  },
+  {
+   "titulo": "Alternativas, fraccionamiento y efectos acumulativos/sinérgicos",
+   "componente": "general",
+   "pregunta": "¿El EIA evalúa alternativas de menor impacto, fraccionamiento, escenarios de no aprobación y sumatoria de impactos con proyectos aprobados/en evaluación?",
+   "que_revisar": "Alternativas de ubicación y menor impacto; evaluación como unidad integral; fraccionamiento y litigios pendientes; efectos acumulativos y sinérgicos con otras iniciativas industriales/mineras; línea base actualizada y localización.",
+   "senales_de_alerta": "Fraccionamiento de etapas; impactos acumulativos no considerados; alternativas no evaluadas.",
+   "normas": "Ley 19.300; RSEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Todos los proyectos",
+   "observaciones": 40,
+   "proyectos": 5,
+   "sectores": [
+    "Fabriles",
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Daño e impacto por 50 años en operación; línea base y medidas carecen de validez.",
+     "cita": "COPIAPORT-E tal como lo veníamos diciendo provocará un daño e impacto por 50 años en nuestro sector y no sólo en su fase de construcción"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Reevaluar área de influencia considerando singularidades (especies en categoría)",
+     "cita": "reevaluar el área de influencia, debido a las singularidades que se encuentran en caleta chascos (especies en categoría de conservación)"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "El proyecto atenta con toda la biodiversidad; impactos incalculables.",
+     "cita": "El proyecto que atenta con toda la biodiversidad de ese lugar y los impactos son incalculables"
+    }
+   ]
+  },
+  {
+   "titulo": "Áreas protegidas y ordenamiento territorial",
+   "componente": "areas_protegidas",
+   "pregunta": "¿El proyecto demuestra ausencia de impactos en áreas protegidas y se ajusta al ordenamiento territorial y suelo?",
+   "que_revisar": "Áreas protegidas y objeto de conservación, títulos habilitantes de uso de suelo, concordancia con políticas de gobernanza de cuenca, cercanía a zonas urbanas.",
+   "senales_de_alerta": "Áreas protegidas ignoradas; uso de suelo no acreditado; concordancia no verificada.",
+   "normas": "Ley 19.300; DS 40/12; ordenamiento territorial",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos cercanos a áreas protegidas o en zonas de ordenamiento",
+   "observaciones": 24,
+   "proyectos": 5,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Hidraulica",
+    "Mineria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Ampliar AI considerando sitios protegidos colindantes (Bahía Lomas, Ramsar), pingüinos y especies protegidas; evaluar impacto en Áreas Protegidas.",
+     "cita": "Se solicita al titular ampliar su Área de Influencia, midiendo su impacto en Áreas Protegidas y Sitios de conservación en base sus objetos de conservación."
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Aclarar cómo el proyecto y etapas siguientes (puertos, tránsito naviero) no afectarán sitios prioritarios y especies protegidas.",
+     "cita": "Se solicita al titular aclarar como el proyecto y las siguientes etapas, especialmente la construcción de puertos y el tránsito naviero relacionado con la exportación del productos final de esta industria, no tendrá efectos respecto de área"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Re-evaluar impactos sobre biodiversidad de forma integrada (suelo, biodiversidad, funcionalidad ecológica).",
+     "cita": "se solicita al titular re-evaluar los impactos sobre los componentes de la biodiversidad de forma integrada..."
+    }
+   ]
+  },
+  {
+   "titulo": "Luminosidad",
+   "componente": "luminosidad",
+   "pregunta": "¿El proyecto caracteriza fuentes lumínicas, define área de influencia de luminosidad y protege cielos nocturnos y fauna nocturna?",
+   "que_revisar": "Caracterización de luminarias, capacidad lumínica total (incl. temporal), área de influencia, directrices para embarcaciones y observatorios cercanos.",
+   "senales_de_alerta": "Luminosidad no cuantificada; cielos nocturnos no protegidos.",
+   "normas": "Ley 19.300; normativa de luminosidad",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Proyectos costeros, portuarios y energéticos",
+   "observaciones": 14,
+   "proyectos": 4,
+   "sectores": [
+    "Energia",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Presentar análisis cuantitativo de riesgos por carga lumínica, rutas de vuelo y áreas de fondeo",
+     "cita": "se solicita al Titular que presente un análisis cuantitativo de los riesgos en base a la carga lumínica del Proyecto, las rutas de vuelo, y que incluya las áreas de anclaje, fondeo, fondeo de giro, espera y las rutas desde estos hacia los t"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Solicita identificación y caracterización de fuentes lumínicas y análisis de área de influencia.",
+     "cita": "Se solicita al Titular la identificación y caracterización de todas las fuentes lumínicas consideradas por el Proyecto"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Delimitar área de influencia de avifauna considerando interacciones luminosidad/avifauna",
+     "cita": "se reitera la necesidad de delimitar el área de influencia de avifauna la que debe considerar los efectos/interacción negativa entre la luminosidad/avifauna identificadas en el acápite 3"
+    }
+   ]
+  },
+  {
+   "titulo": "Residuos y sustancias",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El plan de contingencia incluye convenios internacionales y normas nacionales actualizados, y el proyecto gestiona residuos, sal y sustancias peligrosas?",
+   "que_revisar": "Plan de contingencia y derrames, jerarquización REP, destino final de residuos/sal/cenizas, gestión de residuos peligrosos en cierre.",
+   "senales_de_alerta": "Plan de contingencia desactualizado; residuos sin destino final; sustancias peligrosas sin protocolo.",
+   "normas": "Ley 20.920 (REP); Ley 19.300; convenios internacionales",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Todos los sectores",
+   "observaciones": 33,
+   "proyectos": 3,
+   "sectores": [
+    "Fabriles",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "¿Qué sucedería si un contenedor con fertilizantes/plaguicidas cae al mar? Medidas mitigantes, estudio de consecuencias y alcance litoral.",
+     "cita": "¿Qué sucedería si uno de los contenedores que transporta fertilizantes y plaguicidas cae al mar en forma accidental?"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Indicar protocolos de acción ante accidente en el traslado de oxígeno líquido.",
+     "cita": "Si ocurre accidente en el traslado del oxígeno líquido producido, el cual puede ser peligro al ser una molécula explosiva y oxidante ¿cuáles serán los protocolos de acción?"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Incluir Macrocystis pyrifera en evaluación de riesgos de contaminantes.",
+     "cita": "Si bien el titular evaluó el tipo de riesgos asociados a contaminantes generados por el proyecto, solo se consideró para Zostera chilensis y para Lessonia berteroana, no se incluyó Macrocystis pyrifera. Se solicita al Titular incluir Macroc"
+    }
+   ]
+  },
+  {
+   "titulo": "Otros temas y efectos adversos",
+   "componente": "otro",
+   "pregunta": "¿El proyecto considera intereses de observantes, telecomunicaciones/señal y descarta efectos adversos sobre recursos naturales y ecosistemas frágiles?",
+   "que_revisar": "Intereses y preocupaciones de observantes, efectos sobre telecomunicaciones y señal, efectos adversos sobre recursos naturales renovables y pequeños ecosistemas.",
+   "senales_de_alerta": "Observantes no considerados; telecomunicaciones ignoradas; ecosistemas frágiles no descartados.",
+   "normas": "Ley 19.300; RSEIA",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Todos los proyectos",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Energia"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Parque Fotovoltaico Cristaria Solar",
+     "sector": "Energia",
+     "ronda": "2",
+     "resumen": "El proyecto puede provocar daños a la naturaleza y a los pequeños ecosistemas.",
+     "cita": "El proyecto puede provocar daños a la naturaleza y a los pequeños ecosistemas que los mantiene vivos."
+    },
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Responder dificultad de conexión a internet, telefonía y televisión digital.",
+     "cita": "Dificultad en la conexión de los hogares que se encuentran alrededor para conectarse a redes de comunicación como internet, telefonía y televisión digital…"
+    },
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Responder problema con señal de teléfonos y radios emisoras.",
+     "cita": "Por más estudios que digan que se han hecho es una realidad que habrá problema con la señal de teléfonos y radios emisoras"
+    }
+   ]
+  }
+ ]
+}

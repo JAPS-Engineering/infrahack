@@ -1,0 +1,1158 @@
+{
+ "entidad": "SEREMI MMA",
+ "estadisticas": {
+  "observaciones": 2141,
+  "proyectos_con_observaciones": 29,
+  "proyectos_analizados": 30,
+  "obs_por_proyecto": 73.8,
+  "por_ronda": {
+   "1": 1451,
+   "2": 529,
+   "3": 160,
+   "4": 1
+  },
+  "gravedad": {
+   "media": 1326,
+   "baja": 326,
+   "alta": 489
+  },
+  "pct_reiteracion": 5,
+  "componentes": [
+   [
+    "calidad_aire",
+    600
+   ],
+   [
+    "fauna",
+    269
+   ],
+   [
+    "aguas_superficiales",
+    194
+   ],
+   [
+    "ruido_vibraciones",
+    178
+   ],
+   [
+    "flora_vegetacion",
+    175
+   ],
+   [
+    "hidrogeologia",
+    156
+   ],
+   [
+    "residuos_sustancias",
+    138
+   ],
+   [
+    "general",
+    107
+   ]
+  ],
+  "capitulos": [
+   [
+    "prediccion_impactos",
+    525
+   ],
+   [
+    "descripcion_proyecto",
+    469
+   ],
+   [
+    "linea_base",
+    271
+   ],
+   [
+    "medidas",
+    181
+   ],
+   [
+    "normativa",
+    179
+   ],
+   [
+    "compromisos_voluntarios",
+    136
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    2141
+   ]
+  ],
+  "normas": [
+   [
+    "D.S. Nº 31/2016",
+    19
+   ],
+   [
+    "DS 31/2016",
+    18
+   ],
+   [
+    "Ley 19.300 art. 11",
+    13
+   ],
+   [
+    "AS 2187-2",
+    12
+   ],
+   [
+    "AS 2187",
+    10
+   ],
+   [
+    "RCA 564/2003",
+    9
+   ],
+   [
+    "PAS N°146",
+    7
+   ],
+   [
+    "RSEIA art. 11",
+    7
+   ],
+   [
+    "Ley 20.920",
+    6
+   ],
+   [
+    "FTA",
+    6
+   ],
+   [
+    "DS 38/11 MMA",
+    5
+   ],
+   [
+    "Guía para la compensación de biodiversidad en el SEIA (SEA, 2014)",
+    5
+   ]
+  ],
+  "obras": [
+   [
+    "tronaduras",
+    76
+   ],
+   [
+    "emisiones atmosféricas",
+    40
+   ],
+   [
+    "proyecto general",
+    31
+   ],
+   [
+    "fauna",
+    26
+   ],
+   [
+    "Anexo 4.1",
+    24
+   ],
+   [
+    "emisiones",
+    20
+   ],
+   [
+    "área de influencia",
+    20
+   ],
+   [
+    "proyecto",
+    20
+   ],
+   [
+    "modelación calidad del aire",
+    20
+   ],
+   [
+    "fase de cierre",
+    19
+   ],
+   [
+    "rescate y relocalización",
+    19
+   ],
+   [
+    "caminos",
+    19
+   ]
+  ],
+  "pas": [
+   [
+    "146",
+    7
+   ],
+   [
+    "156",
+    2
+   ],
+   [
+    "155",
+    1
+   ],
+   [
+    "157",
+    1
+   ]
+  ]
+ },
+ "cobertura_pct": 99,
+ "checklist": [
+  {
+   "titulo": "Hidrogeología: línea base, recarga y monitoreo",
+   "componente": "hidrogeologia",
+   "pregunta": "¿La evaluación hidrogeológica considera acuíferos, pozos, recarga, reinyección, interacción acuífero-superficial y balance hídrico, con monitoreo y umbrales de alerta?",
+   "que_revisar": "Cartografía kmz, curvas de descenso acumulado, pozos de extracción georreferenciados, SVAHT, vegas, humedales, agua de deshielo, depositación de MPS en glaciares, peor condición, pozos de monitoreo/remediación",
+   "senales_de_alerta": "Pozos omitidos, balance hídrico no justificado, monitoreo sin umbrales, sin interacción superficial-subterránea",
+   "normas": "D.S. 90/2008",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería y obras con captación de aguas subterráneas",
+   "observaciones": 160,
+   "proyectos": 22,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "No descartar conexión entre quebradas y acuífero del río Copiapó; reconsiderar IRHOPC1-02 e IRHOPC1-03",
+     "cita": "este servicio no está de acuerdo, al no descartar la conexión que pudiese haber entre las quebradas y que pudiese finalmente influenciar en el acuífero del río Copiapó"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Complementar Sector Tilopozo con datos actualizados y distribuidos espacialmente",
+     "cita": "se solicita complementar con datos más actualizados y distribuidos espacialmente, teniendo en consideración la utilización de pozos y punteras cuyo funcionamiento sea el adecuado"
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Generar programa de explotación sustentable con umbrales de extracción y seguimiento de variables vinculadas a SVAHT.",
+     "cita": "Al respecto se solicita generar un programa de explotación sustentable que contemple umbrales de extracción y seguimiento de variables vinculadas a SVAHT de Salar Grande..."
+    }
+   ]
+  },
+  {
+   "titulo": "Fauna: línea base y muestreo",
+   "componente": "fauna",
+   "pregunta": "¿La línea base de fauna cubre todos los ambientes y estaciones, especies en categoría, esfuerzo de muestreo suficiente y cartografía UTM?",
+   "que_revisar": "Diseño de muestreo, esfuerzo desglosado, abundancia por sección/FV, playback, microruteo, anfibios, artrópodos, íctica, macroinvertebrados, nidificación, fenología, datos de especies en categoría con acceso restringido",
+   "senales_de_alerta": "Muestreo insuficiente o no representativo, especies en categoría omitidas, cobertura temporal incompleta, datos sin acceso restringido",
+   "normas": "RSEIA, RSEIA art. 98",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería y obras en áreas de hábitat sensible",
+   "observaciones": 151,
+   "proyectos": 22,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Analizar cómo relocalización Ruta C-397 afecta área de relocalización especies baja movilidad; especies relocalizadas; nueva relocalización; estado actual de éxito Candelaria 2030",
+     "cita": "Se solicita analizar en específico como la relocalización Ruta C-397 puede afectar el Área de relocalización especies de baja movilidad y en categoría de conservación"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Entregar antecedentes si en etapa construcción pueden existir afectaciones a avifauna residente en lote Centinela; justificar efectos en época reproductiva",
+     "cita": "Se solicita entregar antecedentes referentes a si en etapa de construcción pueden existir afectaciones a avifauna residente en lo lote Centinela"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Reevaluar impactos considerando la línea base corregida y la pérdida/fragmentación de hábitat, incluyendo obras y acciones no autorizadas.",
+     "cita": "se requiere la reevaluación de impactos basado en los requerimientos planteados por esta SEREMI en la observación del capítulo Línea de Base, y considerando la pérdida y fragmentación de hábitat"
+    }
+   ]
+  },
+  {
+   "titulo": "Residuos y sustancias peligrosas",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿La generación de residuos y sustancias peligrosas se estima, caracteriza y gestiona por fase, con gestores autorizados, REP/RETC y contención de derrames?",
+   "que_revisar": "Caracterización cualitativa/cuantitativa (NCh382), HDS, inscripción ventanilla única, geomembranas, envases y embalajes, neumáticos, lodos, relaves, estéril, plataforma de acondicionamiento",
+   "senales_de_alerta": "Residuos sin caracterización, sin gestores autorizados, sin cumplimiento REP/RETC, sin contención de derrames",
+   "normas": "Ley 20.920, D.S. 8/2019, D.S. 12/2019, Res. 144/2020",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería y obras con sustancias peligrosas",
+   "observaciones": 130,
+   "proyectos": 21,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Fenix Gold",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Entregar procedimiento de manejo de soluciones de la pila de lixiviación con sistema de captación y remediación aguas abajo.",
+     "cita": "se solicita hacer entrega de un procedimiento de manejo de soluciones de la Pila de Lixiviación, manteniendo un sistema de captación y remediación aguas abajo..."
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Caracterizar residuos peligrosos, especialmente cianuro de sodio, y estimar su manejo.",
+     "cita": "no remitiéndose una estimación clara ni antecedentes relativos al manejo de los residuos de cianuro"
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Caracterizar cualitativa y cuantitativamente (ton/mes) relaves en pasta y material estéril considerando incremento de producción.",
+     "cita": "No se remite una caracterización cualitativa y cuantitativa (ton/mes) de los “relaves en pasta” y del “material estéril”"
+    }
+   ]
+  },
+  {
+   "titulo": "General: alcance, cartografía y consistencia",
+   "componente": "general",
+   "pregunta": "¿El EIA describe claramente el proyecto, RCA, área de influencia y entrega cartografía SIG y datos generales consistentes?",
+   "que_revisar": "Descripción del proyecto base y en evaluación, RCA vigente, vida útil, georreferenciación, archivos kmz/shape, superficies por etapa, geometría de piscinas, servicios ecosistémicos, fichas técnicas de maquinaria, consistencia entre capítulos y anexos, líneas de transmisión",
+   "senales_de_alerta": "Alcance incompleto, RCA no vigente, cartografía ausente, inconsistencias entre capítulos",
+   "normas": "Título VI RSEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los proyectos",
+   "observaciones": 96,
+   "proyectos": 21,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar por qué Tabla 1.3-1 señala 115.000 tpd; presentar detalle de modificaciones en Planta de Procesos (caso base vs proyectado) y confirmar que no modifica flotación, molienda, espesamiento e impulsión de relaves",
+     "cita": "se solicita indicar claramente por qué en Tabla 1.3-1... se señala que la tasa de procesamiento aumentará a un máximo de 115.000 tpd"
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar ausencia de línea base en Región de Valparaíso y ampliar antecedentes de área de influencia.",
+     "cita": "se solicita al proponente justificar la ausencia de información de línea base en la Región de Valparaíso"
+    },
+    {
+     "proyecto": "Fenix Gold",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Reanalizar efectos art. 11 cuando se cuente con correcciones de áreas de influencia.",
+     "cita": "Este servicio reanalizará los efectos, características o circunstancias que dan origen a la necesidad de elaborar un EIA..."
+    }
+   ]
+  },
+  {
+   "titulo": "Ruido y vibraciones: metodología, receptores y modelación",
+   "componente": "ruido_vibraciones",
+   "pregunta": "¿La evaluación de ruido y vibraciones usa metodologías validadas (AS 2187, DS 38/11, PPV), considera tronaduras, tránsito vehicular, fauna y receptores cercanos, y permite concluir sobre salud y fauna?",
+   "que_revisar": "Constantes de sitio (k, α), carga máxima, sitios de faenas, horario/frecuencia de tronaduras, isolíneas/polígonos georreferenciados, Lmín/Lmáx, bandas de tercio de octava, área de influencia, zonas de seguridad para tronaduras e hinca de pilotes, seguimiento",
+   "senales_de_alerta": "Metodología no justificada, constantes sin respaldo, receptores omitidos, fondo excluido, sin seguimiento, superposición con nidificación",
+   "normas": "DS 38/2011, AS 2187, NCh",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, obras con tronaduras y maquinaria pesada",
+   "observaciones": 184,
+   "proyectos": 19,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Rectificar estimación de ruido de tronaduras: variable salida P del estándar AS 2187 equivale a kPa, no Pa; subestima niveles de emisión (30 dB); evaluar impacto receptores humanos y fauna",
+     "cita": "se que la variable de salida 'P' del estándar AS 2187, equivale a la sobrepresión medida en la unidad kiloPascales (kPa), y no en Pascales (Pa)"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Rectificar cálculo de ruido de tronaduras: presión referencia 20 μPa no 20 mPa",
+     "cita": "la presión de referencia corresponde a la presión estandarizada de 20 μPa, y no a 20 mPa como se indica en la respuesta"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Rectificar AI asociada a ruido de tronaduras por cálculos subestimados",
+     "cita": "se solicita nuevamente rectificar el AI asociada a ruido de tronaduras y dado que los cálculos subestiman la emisión de ruido de esta fuente"
+    }
+   ]
+  },
+  {
+   "titulo": "Flora y vegetación: línea base y área de influencia",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿La línea base de flora cubre todas las estaciones, ecosistemas amenazados, especies en categoría y no vascular, con cartografía y análisis de vegetación zonal?",
+   "que_revisar": "Individuos por parcela, diversidad alfa, cartografía, origen fitogeográfico, buffers, geófitas, especies en categoría, hábitat único, formaciones azonales, área de influencia de todas las obras",
+   "senales_de_alerta": "Cobertura temporal incompleta, especies en categoría omitidas, cartografía ausente, formaciones azonales no evaluadas",
+   "normas": "RSEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería y obras con vegetación relevante",
+   "observaciones": 123,
+   "proyectos": 19,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Reanalizar y justificar ausencia de formaciones vegetacionales únicas, considerando flora en zonas de desierto florido como recurso único",
+     "cita": "dentro del Área de Influencia no hay presencia de formaciones vegetacionales únicas, escasa o de baja representatividad nacional"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ampliar análisis de impacto en Sitio Prioritario Zona Desierto Florido respecto a posible afectación de recurso único (múltiples especies anuales y geófitas en estado latente)",
+     "cita": "es de esperar que dicho sitio prioritario presenta un alto grado de singularidad no solo de especies clasificadas"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Complementar la línea base de flora, vegetación y fauna con análisis comparativo sin/con proyecto y proponer medidas de mitigación, reparación o compensación.",
+     "cita": "complementar la información del estado de la flora, vegetación y fauna en la situación “sin proyecto”, llevando a cabo un análisis comparativo respecto de su potencial afectación con la situación “con proyecto”"
+    }
+   ]
+  },
+  {
+   "titulo": "Calidad del aire: inventario de emisiones y factores",
+   "componente": "calidad_aire",
+   "pregunta": "¿El inventario de emisiones cubre todas las fuentes, actividades y fases (construcción, operación, cierre), con factores de emisión acreditados y cálculos coherentes y georreferenciados?",
+   "que_revisar": "Anexo de emisiones, niveles de actividad, volúmenes, rutas, flota, humedad, factores de emisión, desglose MP10/MP2.5 por fuente y camino, archivos de entrada/salida del modelo",
+   "senales_de_alerta": "Fuentes o fases omitidas, factores no acreditados, unidades inconsistentes, cálculos sin respaldo, inventario desactualizado",
+   "normas": "D.S. 29/2013, RCA vigentes",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, construcción, transporte de carga",
+   "observaciones": 332,
+   "proyectos": 16,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir fuentes de emisión faltantes (nivelación, escarpe, derrame, manejo y transferencia de mineral) y estimar emisiones de todas las actividades en todas las fases",
+     "cita": "faltan fuentes de emisión que debería considerar, de acuerdo a lo señalado en la descripción del proyecto, como lo son las actividades de nivelación, escarpe, derrame de material, manejo y transferencia de mineral"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar nuevo documento de inventario y modelación de emisiones atmosféricas con Excel adjunto",
+     "cita": "el titular debe presentar un nuevo documento de inventario y modelación de emisiones atmosféricas, y adjuntar en formato Excel la estimación de emisiones"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar detalle inventario de emisiones en Excel para áreas de extracción, transporte, chancado y depósitos",
+     "cita": "falta el detalle del inventario de emisiones en formato Excel, para las siguientes áreas"
+    }
+   ]
+  },
+  {
+   "titulo": "Aguas superficiales: referencia, escorrentía y monitoreo",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El EIA justifica valores de referencia de calidad natural, indicador CASP, escorrentía, arrastre de sedimentos y programas de monitoreo (PMASS, PSA, PMC, PAT) con frecuencia y alcance?",
+   "que_revisar": "Línea base y series de caudales/concentraciones, parcelas georreferenciadas, sistemas operacionales de manejo de aguas, nitrato y estabilidad química, manejo de salmuera, caudal ambiental mensual, acidificación",
+   "senales_de_alerta": "Referencias no justificadas, monitoreo sin frecuencia, series no consistentes, sin cobertura de todas las fases",
+   "normas": "D.S. 90/2008, DAR",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería y obras con uso de agua superficial",
+   "observaciones": 183,
+   "proyectos": 16,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Demostrar que geometrías y materialidad del canal mitigan el escenario de escorrentía más desfavorable; presentar constructibilidad en detalle.",
+     "cita": "El titular deberá demostrar que las geometrías y materialidad del canal de contorno mitigarán el escenario de escorrentía más desfavorable aguas abajo del cierre proyectado"
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ampliar área de influencia hidrológica: subsubcuenca río San Francisco y Río Mapocho (05722 DGA).",
+     "cita": "se solicita al proponente ampliar la información presentada en relación al área de influencia hidrológica"
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Complementar predicción/evaluación de impacto en aguas superficiales (Estero Arrayán, río San Francisco, Estero Yerba Loca) y DS 53/2013.",
+     "cita": "se solicita complementar la predicción y evaluación del impacto ambiental del Proyecto"
+    }
+   ]
+  },
+  {
+   "titulo": "Calidad del aire: modelación, impactos y cumplimiento",
+   "componente": "calidad_aire",
+   "pregunta": "¿La modelación de dispersión usa meteorología válida (≥3 años, >75% válidos), capa de mezcla/inversión térmica, receptores discretos y peor escenario, y evalúa impactos y cumplimiento normativo?",
+   "que_revisar": "Dominio, isoconcentraciones, isolíneas en zona urbana, receptores identificados, escenarios de peor condición, efecto sinérgico con proyectos con RCA, zonas saturadas y PDA, arsénico y contaminantes específicos",
+   "senales_de_alerta": "Datos meteorológicos inválidos, receptores omitidos, escenarios incompletos, impactos no evaluados, sin cumplimiento D.S. 29/2013 ni RCA",
+   "normas": "D.S. 29/2013, RCA, PDA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con emisiones significativas de polvo y gases",
+   "observaciones": 152,
+   "proyectos": 15,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "No restar el aporte actual del proyecto al evaluar plan minero nuevo completo; impacto en calidad del aire debe ser nulo",
+     "cita": "esta Seremi considera que, al evaluar el plan minero nuevo completo (desde el 2022 en adelante), no corresponde 'restar' el aporte del proyecto actual"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Nueva modelación de calidad del aire considerando glaciar La Paloma y criterios de la Guía SEIA 2012",
+     "cita": "se solicita realizar una nueva modelación en base a los criterios establecidos en la «Guía para el Uso de Modelos de Calidad del Aire en el SEIA – 2012»"
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar estimación y modelación de emisiones de la fase de cierre del proyecto.",
+     "cita": "Se solicita al titular presentar la estimación y modelación de emisiones de la fase de cierre del proyecto."
+    }
+   ]
+  },
+  {
+   "titulo": "Áreas protegidas y ordenamiento territorial",
+   "componente": "areas_protegidas",
+   "pregunta": "¿El área de influencia considera sitios prioritarios de conservación, áreas protegidas, Ramsar y PARCC, con figura jurídica justificada?",
+   "que_revisar": "Interacción con sitios prioritarios, cartografía, ruido, flora, fauna, vibraciones, MPS, cursos de agua, gobernanza de compensación, monitoreo de objetivos, Ley 21.600",
+   "senales_de_alerta": "Sitios prioritarios omitidos, área de influencia reducida arbitrariamente, sin figura jurídica",
+   "normas": "Ley 21.600, RSEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos cercanos o en áreas protegidas",
+   "observaciones": 41,
+   "proyectos": 15,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar Plan de Restauración Ecológica para las componentes más afectadas por obras y acciones no autorizadas, recuperando características ecosistémicas.",
+     "cita": "se solicita al titular la presentación de un Plan de Restauración Ecológica, que deberá considerar la restauración de características ecosistémicas similares a las que fueron afectadas por el proyecto"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Definir programa de seguimiento y monitoreo para restauración (variables abióticas y bióticas) y acciones de planes de manejo forestal.",
+     "cita": "se solicita al titular definir un programa de seguimiento y monitoreo que permita alertar sobre la necesidad de ejecutar acciones de mantenimiento y/o aplicar medidas correctivas"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar el sitio prioritario Vegas Andinas dentro del área de influencia y considerar sus singularidades ambientales.",
+     "cita": "se deben considerar las singularidades ambientales de éste e incorporarlo dentro del área de influencia."
+    }
+   ]
+  },
+  {
+   "titulo": "Vialidad y transporte",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El EIA describe rutas de transporte por fase, caminos, hermeticidad, brigadas y efectos del incremento vehicular?",
+   "que_revisar": "Rutas de transporte, mapa de sitios relevantes, capacitación de conductores, disuasores de vuelo, km de caminos pavimentados/no pavimentados, KMZ, camiones CAEX, planes de emergencia, bosque nativo",
+   "senales_de_alerta": "Rutas sin georreferenciación, caminos sin justificación, sin brigadas",
+   "normas": "RSEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería y obras lineales",
+   "observaciones": 45,
+   "proyectos": 14,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ampliar antecedentes que justifiquen que aumento de flujos vehiculares ya aprobados no genera impacto significativo sobre receptores",
+     "cita": "el análisis presentado en el Anexo 4.2 ha considerado solamente el flujo asociado al presente proyecto, sin considerar el flujo asociado al proyecto ambientalmente ya aprobado"
+    },
+    {
+     "proyecto": "Actualización Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ampliar información de transporte por fase: rutas, circulación por centros poblados y efectos en grupos humanos.",
+     "cita": "Se solicita al titular ampliar la información del transporte requerido para cada fase del Proyecto, presentada en las Tablas 1.31, 1.33, 1.48 y 1.49, describiendo las rutas que se emplearán según los propósito de cada viaje, si habrá circul"
+    },
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar características de camiones y certificados de hermeticidad del sistema de transporte.",
+     "cita": "se solicita indicar las características de los camiones que se utilizarán para el transporte de insumos y productos... adjuntar certificados que garanticen la hermeticidad"
+    }
+   ]
+  },
+  {
+   "titulo": "Calidad del aire: medidas de control, compensación y monitoreo",
+   "componente": "calidad_aire",
+   "pregunta": "¿Las medidas de control/abatimiento (humectación, bischofita, filtros de mangas, pavimentación, Stage V) están justificadas, con cronograma, responsables, medios de verificación y monitoreo?",
+   "que_revisar": "Esquemas y especificaciones técnicas de control de polvo, eficiencias de abatimiento, supresores, compensación de emisiones sin restar situación base, PCE y estado de ejecución",
+   "senales_de_alerta": "Medidas sin cronograma o verificación, compensación restada de la base, PCE sin ejecución, sin cobertura de toda la operación",
+   "normas": "D.S. 29/2013, RCA, PCE",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con emisiones de material particulado",
+   "observaciones": 105,
+   "proyectos": 12,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aumentar medidas de mitigación en faena minera para disminuir impacto en calidad del aire en Tierra Amarilla (Estación TAMA)",
+     "cita": "se solicita al titular aumentar las medidas de mitigación dentro de la faena minera para disminuir el impacto en la calidad del aire en la localidad de Tierra Amarilla"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aumentar medidas de mitigación en faena minera para disminuir impacto en calidad del aire en Nantoco",
+     "cita": "se solicita al titular aumentar las medidas de mitigación dentro de la faena minera para disminuir el impacto en la calidad del aire en el sector de Nantoco"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Compensar completamente el aporte del proyecto en calidad del aire en zona técnicamente saturada por MP10; mantener por toda la duración del proyecto",
+     "cita": "el titular debe compensar completamente el aporte del proyecto en la calidad del aire en una zona técnicamente saturada por MP10"
+    }
+   ]
+  },
+  {
+   "titulo": "Suelo y restauración",
+   "componente": "suelo",
+   "pregunta": "¿La caracterización de suelo y restauración consideran background de contaminantes, muestras representativas y gestión de suelos en cierre?",
+   "que_revisar": "Unidades homogéneas, geometría de empréstito, muestras de zona afectada, riesgo ambiental, restauración ecológica, procedencia de suelo en reposición, carta gantt",
+   "senales_de_alerta": "Muestras no representativas, sin background, sin restauración, sin procedencia de suelo",
+   "normas": "RSEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería y obras con disturbio de suelo",
+   "observaciones": 27,
+   "proyectos": 12,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Plan de cierre del sector mina con cronograma y KMZ de reconversión del suelo de 4 rajos, ajustado a Política Nacional de Suelos y evaluación de riesgo (Res. 406/2013).",
+     "cita": "Ampliar la presentación incluyendo un “Plan de cierre del sector mina”, el cual deberá contener un cronograma estimativo y un archivo KMZ"
+    },
+    {
+     "proyecto": "Proyecto Minero Tovaku",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aplicar metodología Resolución 406/2013 y NCh 3400/1 y /2 para fase de cierre.",
+     "cita": "se solicita aplicar la metodología indicada en la Resolución 406/2013 del Ministerio del Medio Ambiente que aprueba Guía metodológica para la gestión de suelos con potencial presencia de contaminantes"
+    },
+    {
+     "proyecto": "Proyecto Minero Tovaku",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Complementar línea de base suelo con valores background químicos (WSP-Emgrisa) o muestreos propios.",
+     "cita": "se solicita complementar el informe con información referida a valores naturales o background en el componente suelo desde el punto de vista de su composición química."
+    }
+   ]
+  },
+  {
+   "titulo": "Geología y geomorfología",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿El EIA detalla relaves, material estéril, botaderos, depósitos, túneles y estabilidad geotécnica, con memoria de cálculo y destino de flujos?",
+   "que_revisar": "Revestimiento, drenaje, recubrimiento, reperfilamiento, topografía, relleno fisicoquímico, glaciares y permafrost, restitución y cierre, inestabilidad de laderas, efectos de explosivos",
+   "senales_de_alerta": "Relaves sin caracterización, botaderos sin drenaje, túneles sin georreferenciación, sin memoria de cálculo",
+   "normas": "RSEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería y obras con movimiento de tierras",
+   "observaciones": 53,
+   "proyectos": 11,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar distancia mínima tronadura-glaciares y carga explosiva máxima en construcción y operación.",
+     "cita": "se solicita aclarar la distancia mínima que existirá entre el punto de tronadura y glaciares"
+    },
+    {
+     "proyecto": "Fenix Gold",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Diseñar programa de seguimiento y remediación específico para pila de lixiviación con PAT, umbrales, pozos caracterizados, frecuencia y escenarios de gestión.",
+     "cita": "Se solicita diseñar un programa de seguimiento y remediación específico para pila de lixiviación..."
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Detallar restauración ecológica del Área Mina, restablecimiento del escurrimiento natural y capacidad de sustentar biodiversidad en Sitio Prioritario.",
+     "cita": "la Fase de Cierre debe considerar el pleno restablecimiento del escurrimiento natural de las aguas en su condición original"
+    }
+   ]
+  },
+  {
+   "titulo": "Riesgos naturales y contingencias",
+   "componente": "riesgos_naturales",
+   "pregunta": "¿El análisis de riesgos incluye remoción en masa, aluviones, eventos extremos, sísmico y cambio climático, con plan de contingencias y simulacros?",
+   "que_revisar": "Zonas de riesgo, susceptibilidad por humedad, pluviométricos, olas de calor, eventos de alta pluviometría, umbrales de derrames, responsables, plazos, reporte anual, planos de evacuación",
+   "senales_de_alerta": "Riesgos omitidos, plan sin responsables, sin simulacros, sin actualización",
+   "normas": "RSEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería y obras en zonas de riesgo",
+   "observaciones": 35,
+   "proyectos": 11,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Identificar con planimetría a escala las zonas de mayor riesgo por remoción en masa aguas abajo del cierre (pendientes modificadas y no intervenidas).",
+     "cita": "se requiere que el titular presente a través de planimetría a escala adecuada, la identificación de las zonas o áreas de mayor probabilidad de riesgo por remoción en masa aguas abajo del cierre proyectado"
+    },
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar eventos naturales como emergencia en Plan de Emergencias (Of. Ord. N°180972 de 2018).",
+     "cita": "se solicita al Proponente considerar el Of. Ord. N°180972 de 2018, de la Dirección Ejecutiva del Servicio de Evaluación Ambiental"
+    },
+    {
+     "proyecto": "Rajo Inca",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar medidas preventivas ante aluviones para conducción de relaves, depósito y canales de agua.",
+     "cita": "se solicita al titular, indicar las medidas preventivas ante este tipo de desastre natural, para las obras del sistema de conducción de relaves"
+    }
+   ]
+  },
+  {
+   "titulo": "Ecosistemas acuáticos y humedales",
+   "componente": "ecosistemas_acuaticos",
+   "pregunta": "¿El análisis de ecosistemas acuáticos cubre lagunas, humedales, SVAHT, tapetes microbianos y quebradas, con monitoreo y batimetría?",
+   "que_revisar": "Campañas estacional, NDVI, descensos máximos, rescate/relocalización, banco genético público, parámetros en fracción disuelta/total, estudios microbiológicos, área de influencia de quebradas",
+   "senales_de_alerta": "Humedales omitidos, monitoreo insuficiente, sin batimetría, sin banco genético",
+   "normas": "RSEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos en salares, lagunas y humedales altoandinos",
+   "observaciones": 46,
+   "proyectos": 10,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "kmz puntos monitoreo; nueva campaña estacional; invertebrados acuáticos; extremófilos; NDVI",
+     "cita": "1) un archivo kmz con la ubicación de los puntos de monitoreo en Tilipozo... 5) considerar en la nueva campaña un análisis vegetacional NDVI"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Reiterar análisis de afectación de lagunas La Punta y La Brava por descenso del nivel de agua; impactos adversos significativos.",
+     "cita": "se reitera lo relacionado con la necesidad de analizar la afectación del sistema de lagunas de La Punta y La Brava asociado al descenso del nivel de agua"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar impacto del proyecto sobre ecosistemas acuáticos (microalgas, macroinvertebrados) acorde a calidad de agua modelada en zona alta del Río Blanco.",
+     "cita": "se solicita evaluar el impacto del proyecto sobre este componente, acorde a los valores de calidad de agua modelada para la zona alta del Río Blanco."
+    }
+   ]
+  },
+  {
+   "titulo": "Fauna: mitigación, relocalización y compensación",
+   "componente": "fauna",
+   "pregunta": "¿Las medidas de rescate, relocalización, perturbación controlada y compensación están justificadas, georreferenciadas y enmarcadas en el art. 98 del RSEIA, con monitoreo y criterios de éxito?",
+   "que_revisar": "Conectividad, DRC, áreas de protección, porcentaje de éxito, acciones ante falla, titularidad, zonificación, monitoreo en periodos reproductivos, colisión de aves, efectos fisiológicos de mamíferos, caídas en piscinas",
+   "senales_de_alerta": "Medidas sin georreferenciación, sin criterios de éxito, sin titularidad, sin monitoreo reproductivo, sin control de colisión",
+   "normas": "RSEIA art. 98",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con especies en categoría o baja movilidad",
+   "observaciones": 94,
+   "proyectos": 9,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Ampliar información con mediciones de ruido de tronaduras existentes para fauna en categoría",
+     "cita": "se solicita ampliar la información presentada, complementando dicho criterio mediante mediciones de ruido para las tronaduras existentes"
+    },
+    {
+     "proyecto": "Actualización Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Identificar sitios donde el ruido estimado supera el ruido de fondo en hábitats de fauna, con escenarios de mayor emisión.",
+     "cita": "Se solicita identificar los sitios donde existe una diferencia entre el nivel de ruido estimado producto de las actividades del proyecto y el nivel de ruido de fondo característico de los sitios de relevancia para fauna, conforme a lo señal"
+    },
+    {
+     "proyecto": "Actualización Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Describir especies en categoría en sitios identificados y establecer criterios de evaluación según sistema auditivo de cada especie.",
+     "cita": "Se solicita describir, dentro de los sitios identificados en el punto a) precedente, la presencia de especies en alguna categoría de conservación y establecer criterios de evaluación de impacto conforme a las características propias del sis"
+    }
+   ]
+  },
+  {
+   "titulo": "General: monitoreo, contingencias y cumplimiento",
+   "componente": "general",
+   "pregunta": "¿El plan de monitoreo, contingencias y cumplimiento refleja periodicidad, reportes a SEREMI/SMA, REP y simulacros?",
+   "que_revisar": "Periodicidad y frecuencia de reportes, POS, informe preliminar de emergencias en 48h, deberes de reporte SMA, Ley 20.920 (REP), RCD, iluminación exterior, recuperación de flora costera, art. 11, efectos sincrónicos de proyectos vecinos",
+   "senales_de_alerta": "Monitoreo sin periodicidad, sin reportes, sin simulacros, REP no cumplido",
+   "normas": "Ley 20.920, RSEIA art. 11",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los proyectos",
+   "observaciones": 48,
+   "proyectos": 7,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Recalificar CPL-1 (FV frágiles, 6,25% superficie)",
+     "cita": "destruir de manera irreversible 6,25% de su superficie no es un impacto mediano... Se solicita recalificar adecuadamente el impacto"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Campaña específica semillas/latencia para CPL-2",
+     "cita": "La LdB de flora no indica datos de semillas o indicios de individuos en latencia... se solicita una campaña específica destinada a levantar la información antes señalada"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "No pronunciarse CAS-1; campaña específica chinchilla lanigera",
+     "cita": "no es posible pronunciarse sobre este impacto por cuanto se solicitó una campaña específica destinada a determinar la presencia de colonias de chinchilla de cola larga"
+    }
+   ]
+  },
+  {
+   "titulo": "Luminosidad",
+   "componente": "luminosidad",
+   "pregunta": "¿La evaluación de luminosidad considera nuevas iluminarias, observatorios astronómicos y contaminación lumínica para especies nocturnas?",
+   "que_revisar": "Área de influencia de luminosidad, flujo lumínico por fases, caídas/rescates de aves nocturnas, distanciamiento de observatorios, cumplimiento de DS de contaminación lumínica",
+   "senales_de_alerta": "Sin evaluación de luminosidad, sin medidas de mitigación, sin cumplimiento normativo",
+   "normas": "DS de contaminación lumínica",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Minería y obras lineales",
+   "observaciones": 19,
+   "proyectos": 5,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Realizar mediciones antes de la instalación y en operación para respaldar cumplimiento normativo",
+     "cita": "Se solicita al Titular realizar mediciones antes de la instalación del Proyecto y una vez en operación, para respaldar el cumplimiento de la normativa con mediciones"
+    },
+    {
+     "proyecto": "Continuidad Operacional al año 2040 de Compañía Minera Punta de Lobos LTDA.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Realizar diagnóstico cuantitativo de al menos 5 años de caídas, rescatados y liberados, correlacionando operaciones nocturnas.",
+     "cita": "debe realizar un diagnóstico con los registros de sus faenas, de al menos 5 años: n° de caídas, n° rescatados, liberados etc."
+    },
+    {
+     "proyecto": "Continuidad Operacional al año 2040 de Compañía Minera Punta de Lobos LTDA.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Utilizar Guía SEIA golondrinas de mar para MM1 y MM2, que no cumplen el objetivo de mitigación ni prevalece el principio preventivo.",
+     "cita": "la MM1 y MM2 no cumplen con el objetivo de mitigación, que es evitar o disminuir los efectos adversos del proyecto"
+    }
+   ]
+  },
+  {
+   "titulo": "Medio marino",
+   "componente": "medio_marino",
+   "pregunta": "¿El EIA evalúa captación de agua de mar, pretratamiento, biota marina, batimetría y ruido submarino?",
+   "que_revisar": "Caudal y velocidad de captación, destino de productos de pretratamiento, área de influencia marina, circulación, producción primaria, zooplancton, aves/mamíferos, obras submarinas, envolvente de captación de plancton",
+   "senales_de_alerta": "Captación sin evaluación de biota, sin batimetría, sin ruido submarino",
+   "normas": "RSEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Desalinizadoras y captaciones de agua de mar",
+   "observaciones": 34,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar si se aumentará caudal y velocidad de captación de agua de mar; si positivo, evaluar impacto sobre biota marina; si no, explicar cómo módulo aumenta captación sin aumentar velocidad",
+     "cita": "se solicita al titular indicar si se aumentará el caudal y la velocidad de captación de agua de mar y de ser la respuesta positiva, indicar la evaluación del impacto sobre la biota marina"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar por qué no se considera lote Centinela en el área de influencia del medio marino y analizar extensión del área de influencia",
+     "cita": "Se solicita justificar por qué razón no se ha considerado como parte del área de influencia del medio marino a lo lote Centinela"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar efecto conjunto del aumento de captación y mayor velocidad de captación de agua de mar; tomar medidas paliativas si impacto es significativo",
+     "cita": "si se ha evaluado el efecto en conjunto del aumento de captación de agua de mar, sumado al efecto de una mayor velocidad de captación de agua de mar"
+    }
+   ]
+  },
+  {
+   "titulo": "Medio humano y pueblos indígenas",
+   "componente": "medio_humano",
+   "pregunta": "¿La línea base e identificación de receptores consideran receptores secundarios, educación ambiental y significación cultural para pueblos indígenas?",
+   "que_revisar": "Receptores secundarios (agrícolas, ganaderos), alteraciones sobre relaciones ecosistémicas singulares, programas de educación ambiental, plantas medicinales, significación cultural",
+   "senales_de_alerta": "Receptores secundarios omitidos, sin educación ambiental, sin consideración cultural",
+   "normas": "RSEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería y obras en territorios indígenas",
+   "observaciones": 5,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Rectificar línea base: actividades agrícolas y ganaderas con posible impacto por emisiones",
+     "cita": "se solicita rectificar en las líneas bases del proyecto la existencia de actividades agrícolas y ganaderas que pueden tener un posible impacto por emisiones atmosféricas"
+    },
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Cuantificar alteraciones directas e indirectas sobre componentes del medio ambiente y relaciones ecosistémicas singulares.",
+     "cita": "se solicita al Proponente cuantificar las alteraciones directas e indirectas que se generarán sobre los componentes del medio ambiente"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Rectificar evaluación uso suelo y medio humano receptores secundarios",
+     "cita": "se solicita al titular rectificar la evaluación realizada en el punto 5.2.2.4.1... y en punto 5.2.2.5..."
+    }
+   ]
+  },
+  {
+   "titulo": "Energía y cambio climático",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿El análisis de clima/meteorología y cambio climático considera sensibilidad, escenarios y compromisos de GEI?",
+   "que_revisar": "Variables climáticas relevantes, índices de riesgo climático, datos de viento, precipitación, isoterma cero, erosión glaciar, permafrost, albedo, sensibilidad y escenarios",
+   "senales_de_alerta": "Datos climáticos incorrectos, sin escenarios, sin compromisos de GEI",
+   "normas": "RSEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería y obras lineales",
+   "observaciones": 22,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Agregar variable precipitación máxima diaria en evolución del componente",
+     "cita": "agregar en el análisis la variable precipitación máxima diaria, con el objeto de contar con información para evaluar el impacto de eventos de precipitación intensa"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Análisis cambio climático por cada parte relevante del proyecto + precipitación máxima diaria",
+     "cita": "se solicita que haga este análisis para cada parte relevante del proyecto, a saber: área captación de agua de mar, estaciones de bombeo, subestaciones eléctricas nuevas y ampliadas, área mina y área Negrillar"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir cambio climático en intensidad CAS-1",
+     "cita": "incluir en la evaluación de intensidad del impacto la variable cambio climático tal y como se ha realizado en otros impactos sobre el componente fauna"
+    }
+   ]
+  },
+  {
+   "titulo": "Paisaje",
+   "componente": "paisaje",
+   "pregunta": "¿La evaluación de paisaje considera línea base, fotomontajes, intervisibilidad y valor turístico?",
+   "que_revisar": "Línea base suficiente, fotomontajes e intervisibilidad en todas las fases, valor turístico, actividades de puerto/transporte",
+   "senales_de_alerta": "Paisaje sin línea base, sin fotomontajes, sin evaluación de valor turístico",
+   "normas": "RSEIA",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Proyectos en zonas de paisaje sensible",
+   "observaciones": 11,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar significancia de pérdida de hábitat fauna baja movilidad para especies además de Pristidactylus valeriae.",
+     "cita": "el titular presenta una evaluación de impacto por Pérdida de hábitat fauna de baja movilidad significativa, sólo para la especie Pristidactylus valeriae"
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar significancia de pérdida de hábitat fauna alta movilidad para especies además de Güiña.",
+     "cita": "La evaluación de impacto por Pérdida de hábitat fauna de alta movilidad es considerada como significativo solo para la especie Güiña"
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Reevaluar calificación ambiental de obstrucción de visibilidad/alteración paisajística en Paisaje de Conservación.",
+     "cita": "el titular deberá reevaluar la calificación ambiental (-22) y los criterios para determinar la magnitud del impacto"
+    }
+   ]
+  },
+  {
+   "titulo": "Arqueología y patrimonio",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿El EIA evalúa el potencial de vibraciones de tronaduras de afectar hallazgos arqueológicos y patrimoniales?",
+   "que_revisar": "Monumentos nacionales, caracterización biológica y arqueológica del sitio prioritario, todas las actividades del proyecto",
+   "senales_de_alerta": "Sin evaluación arqueológica, sin monitoreo participativo",
+   "normas": "RSEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con tronaduras en zonas de patrimonio",
+   "observaciones": 3,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Actualización Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ampliar evaluación de vibraciones de tronaduras respecto a hallazgos arqueológicos y patrimoniales.",
+     "cita": "Se solicita al titular ampliar la evaluación de impacto por vibraciones, en particular de las actividades con tronaduras, a objeto de evaluar si dichas emisiones tienen el potencial de generar algún efecto en los hallazgos arqueológicos y p"
+    },
+    {
+     "proyecto": "Rajo Inca",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir caracterización biológica y arqueológica del Sitio Prioritario Quebrada El Jardín y guía descriptiva validada.",
+     "cita": "se solicita incluir una caracterización (biológica y arqueológica) del Sitio Prioritario de Quebrada el Jardín previo inicio de monitoreo ambiental participativo"
+    },
+    {
+     "proyecto": "Continuidad Operacional Distrito Pleito Fase 3",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Corregir análisis de monumentos nacionales considerando actividades en puerto de Guayacán",
+     "cita": "si bien se identifican los monumentos de la región, no es correcto el análisis considerando que tiene actividades en etapa de operación en el sector de puerto de Guayacán"
+    }
+   ]
+  },
+  {
+   "titulo": "Flora y vegetación: rescate, relocalización y compensación",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿Los CAV de rescate/relocalización, viverización y atrapanieblas incluyen herbazal/matorral, pendiente, orientación, suelo, zona control e indicador de éxito, con compensación permanente y derecho real?",
+   "que_revisar": "Banco de semillas autorizado (INIA), rescate de germoplasma, monitoreo de parcelas/MC1 desde el primer año, compensación adicional y equivalente, puesta en valor de especies sensibles",
+   "senales_de_alerta": "Compensación no permanente, sin derecho real, monitoreo no iniciado, sin indicador de éxito",
+   "normas": "RSEIA, Ley 21.600",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería y proyectos con pérdida de vegetación nativa",
+   "observaciones": 35,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Rectificar MC1 como permanente y a perpetuidad o proponer nueva área",
+     "cita": "se solicita rectificar la redacción y expresar la medida como de carácter permanente y a perpetuidad..."
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Rectificar redacción MC1: proteger área permanentemente y a perpetuidad",
+     "cita": "se solicita rectificar la redacción y señalar que: 'el Titular se compromete a proteger de forma permanente y a perpetuidad...'"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Rectificar monitoreo semestral 5 años a permanente; incluir 319 ha como indicador principal",
+     "cita": "se solicita rectificar este indicador y mantener un monitoreo permanente... incluir como indicador de cumplimiento (principal indicador), el compromiso de destinar las 319 ha..."
+    }
+   ]
+  }
+ ]
+}

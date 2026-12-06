@@ -1,0 +1,1259 @@
+ANEXO 4D MODELO HIDROGEOLÓGICO              CONTINUIDAD
+OPERACIONAL MINA ALCAPARROSA
+
+CÓDIGO ARCADIS: N° 4687-0000-MA-INF-002_2
+
+
+MODELO HIDROGEOLÓGICO NUMÉRICO 2D: RESULTADOS
+CALIBRACIÓN, SIMULACIÓN Y ANÁLISIS DE SENSIBILIDAD
+ABRIL 2017
+CONTACTOS
+
+                               PAULA ORTIZ
+                               Jefe de Proyecto
+
+
+
+
+                                                            Arcadis.
+                               T +56 223816000              Av. Antonio Varas 621
+                                                            Providencia, CP 7500966
+                               e paula.ortiz@arcadis.com
+                                                            Santiago | Chile
+
+
+
+
+                               LUIS RAMIREZ
+                               Especialista Hidrogeología
+
+
+
+
+                                                            Arcadis.
+                               T +56 223816000              Av. Antonio Varas 621
+                                                            Providencia, CP 7500966
+                               e Luis.ramirez@arcadis.com
+                                                            Santiago | Chile
+
+
+
+V
+
+
+
+
+Copyright © 2015 Arcadis. All rights reserved.
+                 ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA
+
+
+
+CONTENIDO
+
+1 INTRODUCCIÓN ............................................................................................................... 4
+2 ANTECEDENTES .............................................................................................................. 5
+2.1 REVISIÓN BIBLIOGRÁFICA ........................................................................................................... 5
+2.2 REVISIÓN DATOS EN TERRENO .................................................................................................. 6
+3 CONSTRUCCIÓN DEL MODELO NUMÉRICO ................................................................. 6
+3.1 GEOMETRÍA Y DISCRETIZACIÓN DE LOS PERFILES ................................................................ 6
+3.1.1 GEOMETRÍA .................................................................................................................................. 6
+3.1.2 DISCRETIZACIÓN DE LOS PERFILES ...................................................................................... 18
+3.2 PROPIEDADES HIDRÁULICAS DE LOS MATERIALES ............................................................. 18
+3.3 CONDICIONES DE BORDE .......................................................................................................... 19
+3.4 SECCIONES DE CONTROL .......................................................................................................... 20
+3.5 RESUMEN DE SUPUESTOS ........................................................................................................ 21
+3.6 FASES DE MODELACIÓN ............................................................................................................ 21
+4 RESULTADOS ................................................................................................................ 22
+4.1 CALIBRACIÓN ............................................................................................................................... 22
+4.2 SIMULACIÓN ................................................................................................................................. 24
+5 RESUMEN Y CONCLUSIONES ...................................................................................... 31
+6 REFERENCIAS ............................................................................................................... 32
+
+
+LISTADO DE TABLAS
+
+Tabla 3-1: Caudales Aforados de Cada Sección (Arcadis, 2016) ........................................................... 8
+Tabla 3-2: Coordenadas de los Perfiles Este-Oeste Usados para la Simulación de la Expansión de la
+Mina ........................................................................................................................................................ 13
+Tabla 4-1: Comparación Caudales Calculados y Simulados. ................................................................ 22
+Tabla 4-2: Caudal que Ingresaría a Infraestructuras, Casos Sin Proyecto, Con Proyecto y Con Proyecto
+Sondajes Sellados, Perfil 22 .................................................................................................................. 25
+Tabla 4-3: Caudal Infiltrante en Estructuras, Casos Sin Proyecto,y Con Proyecto, Perfil 28 ................ 27
+Tabla 4-4: Caudal Infiltrante en Estructuras, Casos Sin Proyecto y Con Proyecto, Perfil 3 .................. 28
+Tabla 4-5: Caudal Infiltrante en Estructuras, Escenarios Sin y Con Proyecto, Perfil 4 ......................... 30
+Tabla 4-6: Resumen de Caudales de Infiltración en Cada Perfil (m/d).................................................. 30
+Tabla 5-1: Conductividades Obtenidas en las Fallas (m/d) ................................................................... 31
+Tabla 5-2: Resumen de Caudales de Infiltración en Cada Perfil (m/d).................................................. 32
+
+
+
+LISTADO DE FIGURAS
+
+Figura 1-1: Ubicación de la Mina Alcaparrosa de CCMO ........................................................................ 5
+Figura 3-1: Planta Nivel Mina (GE E Nv-200), Ubicación Secciones Transversales ............................... 7
+Figura 3-2: Planta Nivel Mina, Crecimiento Actual y Futuro .................................................................... 7
+
+
+                                                                                                                                                              2
+                ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA
+
+Figura 3-3: Sección Transversal Tipo (ST-24) con Sondajes. ................................................................ 8
+Figura 3-4: Sección Transversal 22 (ST-22), Conceptual, Sondajes (Arcadis, 2016) ............................. 9
+Figura 3-5: Sección Transversal 28 (ST-28), Conceptual, Sondajes (Arcadis, 2016) ............................. 9
+Figura 3-6: Ejemplo de los Elementos Principales Incluidos en el Modelo ........................................... 10
+Figura 3-7: Geometría Modelo SEEP/W para Perfil 22.......................................................................... 11
+Figura 3-8: Geometría Modelo SEEP/W para Perfil 28.......................................................................... 12
+Figura 3-9: Ubicación de Perfiles de Simulación ................................................................................... 13
+Figura 3-10: Perfil 22, Sin Proyecto ....................................................................................................... 14
+Figura 3-11: Perfil 22, Con Proyecto ...................................................................................................... 14
+Figura 3-12: Perfil 28, Sin Proyecto ....................................................................................................... 15
+Figura 3-13: Perfil 28, Con Proyecto ...................................................................................................... 15
+Figura 3-14: Perfil 3, Sin Proyecto ......................................................................................................... 16
+Figura 3-15: Perfil 3, Con Proyecto ........................................................................................................ 16
+Figura 3-16: Perfil 4, Sin Proyecto ......................................................................................................... 17
+Figura 3-17: Perfil 4, Con Proyecto ........................................................................................................ 17
+Figura 3-18: Ejemplo de Malla Perfil 2, Tamaños de 50 m a 0,5 m ....................................................... 18
+Figura 3-19: Condiciones de Borde en Perfil 28 .................................................................................... 20
+Figura 3-20: Sección de Control para Período de Calibración, Perfil tipo ............................................. 20
+Figura 3-21: Sección de Control para Período de Simulación ............................................................... 21
+Figura 3-22 Esquema de la GE E Nv-200, Secciones de Calibración ................................................... 22
+Figura 4-1: Conductividad Hidráulica Calibrada (m/d) ........................................................................... 23
+Figura 4-2: Perfil 22 Con Proyecto – Infraestructura Mina ..................................................................... 24
+Figura 4-3: Perfil 28 Sin Proyecto - Infraestructuras Mina ..................................................................... 25
+Figura 4-4: Líneas de Flujo- Perfil 28 ..................................................................................................... 26
+Figura 4-5: Perfil 3 Con Proyecto, Líneas de Flujo ................................................................................ 28
+Figura 4-6: Perfil 4 Sin Proyecto - Infraestructuras Mina ....................................................................... 29
+Figura 4-7: Perfil 4 Con Proyecto - Infraestructuras Mina ...................................................................... 29
+
+
+
+
+                                                                                                                                              3
+            ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA
+
+1    INTRODUCCIÓN
+
+Compañía Contractual Minera Ojos del Salado (CCMO), en representación de Lundin Mining, se ha
+presentado al proceso de evaluación ambiental para dar continuidad operacional a la Mina Alcaparrosa,
+ubicada en la comuna de Tierra Amarilla, Región de Atacama. En este contexto, se ha solicitado a
+Arcadis Chile (ACL) que, en base al modelo conceptual y la información disponible a la fecha, construya
+un modelo numérico que permita representar el funcionamiento hidrogeológico del área donde se
+desarrolla el Proyecto.
+
+Para esto se analizan las infiltraciones (ingreso de agua) a las galerías y túneles de la mina en la Galería
+de Exploración Este Nivel 200 (GE E Nv-200,Figura 1-1), las que ocurren principalmente a través de
+sondajes exploratorios. Para realizar dicho análisis, se programaron diferentes visitas a terreno a modo
+de obtener información que se complementó con la línea base hidrogeológica desarrollada por ACL en
+septiembre de 2015 y reportado por Arcadis el año 2016.
+
+Con la información hidrogeológica recopilada se construyó el modelo numérico bidimensional utilizando
+la herramienta SEEP/W 2012. Este modelo numérico se construyó para 2 fases, una de calibración y
+otra de simulación, cuyo objetivo principal es evaluar el efecto de la construcción de túneles, galerías y
+caserones en el marco de la ejecución del proyecto “Continuidad Operacional Mina Alcaparrosa”, el cual
+considera la ampliación de las galerías en cuestión hacia el NE. Posteriormente, para la fase de
+simulación se modelaron 2 escenarios, Sin Proyecto y Con proyecto. Para el escenario Con Proyecto
+se consideraron las nuevas instalaciones de la mina subterránea, el caso Sin Proyecto considera sólo
+las infraestructuras ya en operación.
+
+Los resultados del caudal total drenado desde las galerías en la fase de simulación son corregidos
+posteriormente por un factor operacional para dar cuenta del caudal excedente del sistema.
+
+En este informe se presentan los resultados obtenidos en la calibración y simulación de las posibles
+filtraciones en los escenarios Con y Sin Proyecto, junto con los antecedentes y los supuestos generales
+y específicos considerados.
+
+
+
+
+                                                                                                          4
+             ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA
+
+                       Figura 1-1: Ubicación de la Mina Alcaparrosa de CCMO
+
+
+
+
+                                          Fuente: Elaboración propia
+
+
+2     ANTECEDENTES
+
+A continuación, se listan los antecedentes empleados en la construcción del presente modelo numérico.
+Estos contemplan información de niveles de agua en el acuífero, de geología/hidrogeología,
+infraestructura de la mina y mediciones realizadas en terreno:
+
+2.1     REVISIÓN BIBLIOGRÁFICA
+
+     Modelo Hidrogeológico Conceptual (XTERRAE, 2016)
+      La confección de la Línea de Base Hidrogeológica del EIA del Proyecto, se realizó sobre la base del
+      modelo hidrogeológico conceptual desarrollado por XTERRAE (2016); a partir de él se obtuvo la
+      geometría y ubicación de las diferentes estructuras geológicas presentes, además, de niveles de
+      agua en los 3 pozos ubicados en la zona de la mina Alcaparrosa, pertenecientes a MCCO. Las
+      mediciones de estos pozos abarcan el período de enero de 2010 hasta febrero de 2015 (Apéndice
+      A).
+
+     Información proporcionada por CCMO
+      La información proporcionada por la CCMO consistió en archivo en formato DXF, en donde se
+      representaban las infraestructuras actual y futura de la mina subterránea.
+
+
+
+
+                                                                                                       5
+             ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA
+
+2.2     REVISIÓN DATOS EN TERRENO
+
+     Modelo numérico de la DGA, cuenca del río Copiapó (DGA, 2013):
+      La empresa HIDROMAS desarrolló la segunda actualización de los modelos hidrogeológicos del
+      sector Alto y Bajo de la cuenca del valle del río Copiapó para la DGA. Desde este estudio se extrajo
+      información de niveles de agua en el acuífero y parámetros hidráulicos del sector Bajo, donde se
+      ubica la mina, en particular permeabilidades asociadas a las unidades hidrogeológicas modeladas
+      (aluvial).
+
+     Inspección de la GE E Nv-200 (Arcadis, 2016)
+      En agosto de 2016, ACL realizó una campaña de terreno para la inspección de la Galería de
+      Exploración Este Nv-200 con el propósito de medir caudales desde los sondajes construidos por
+      MCCO. De la información recopilada se consideraron las secciones transversales geológicas, los
+      caudales aforados y la dirección y longitud de cada uno de los sondajes.
+
+     Inspección de la GE E Nv-200 (Arcadis, 2017)
+      En enero 2017, ACL realizó una campaña de terreno para la inspección de la Galería de Exploración
+      Este Nv-200 con el propósito de medir caudales desde los sondajes construidos por MCCO. De
+      campaña se consideraron nuevamente los caudales aforados y dirección y longitud de cada uno de
+      los sondajes.
+
+     Caudales aforados en la piscina superficie
+      Los caudales aforados en la piscina superficie corresponden al flujo excedente del agua que
+      proviene directamente de los afloramientos que ocurren dentro de la mina y los consumos y
+      pérdidas operacionales dentro de las galerías.
+
+3     CONSTRUCCIÓN DEL MODELO NUMÉRICO
+
+3.1     GEOMETRÍA Y DISCRETIZACIÓN DE LOS PERFILES
+
+3.1.1     GEOMETRÍA
+
+Para la construcción de los modelos 2D se analizaron los antecedentes generados en la inspección
+realizada por Arcadis (Arcadis 2016 y 2017) a las galerías de la GE E Nv-200, donde se muestran
+diversas secciones transversales geológicas (este-oeste) perpendiculares a ésta. La Figura 3-1 muestra
+la planta del nivel mina con la ubicación de las secciones transversales.
+
+Cada una de estas secciones, tiene asociados sondajes construidos para exploración desde las galerías
+existentes, en particular la galería GE E Nv-200, además del análisis de las características físicas
+(geológicas) de la roca (realizados por CCMO).
+
+De acuerdo a Arcadis (2017) estos sondajes son la fuente de infiltración de las galerías de exploración
+de la mina, razón por la cual se realizaron aforos para medir el caudal que afloraba en cada uno de
+estos sondajes, los cuales son presentados en la Tabla 3-1.
+
+La Figura 3-1, muestra los perfiles que se realizaron a lo largo de la GE E Nv-200 en los cuales se
+hicieron los sondajes de exploración. En total son 9 perfiles transversales, numerados de sur a norte.
+La Figura 3-3 muestra un ejemplo de sección (corte transversal de la GE E Nv-200) con los sondajes
+asociados
+
+
+
+
+                                                                                                        6
+  ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA
+
+Figura 3-1: Planta Nivel Mina (GE E Nv-200), Ubicación Secciones Transversales
+
+
+
+
+                            Fuente: Elaboración Propria
+
+
+          Figura 3-2: Planta Nivel Mina, Crecimiento Actual y Futuro
+
+
+
+
+                            Fuente: Elaboración Propria
+
+
+                                                                                 7
+           ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA
+
+                   Figura 3-3: Sección Transversal Tipo (ST-24) con Sondajes.
+
+
+
+
+                                         Fuente: Elaboración Propia
+
+
+                  Tabla 3-1: Caudales Aforados de Cada Sección (Arcadis, 2016)
+             Sección Transversal                                  Caudal Total Aforado (L/s)
+                      20                                                    0,42
+                      22                                                    1,35
+                      24                                                    0,41
+                      26                                                    3,06
+                      27                                                    0,91
+                      28                                                    3,74
+                      29                                                    3,53
+                      30                                                    0,21
+                      31                                                    0,68
+                      32                                                    0,61
+                      34                                                    0,23
+              TOTAL GE E Nv-200                                            15,15
+    Total Extraído mina (caudal excedente)                                 12,12
+                                         Fuente: Elaboración Propia
+
+Los caudales que se presentan en la Tabla 3-1 corresponden al valor total medido en cada una de las
+secciones transversales. A partir de esta información, se seleccionaron 2 secciones representativas
+para considerar en la modelación bidimensional, el criterio utilizado para la selección de estas secciones
+fue de acuerdo a la cantidad de agua que ingresaba a través de los sondajes, para el caso de la sección
+28, y la sección 22 fue seleccionada dado que incorporaba parte de las futuras instalaciones de la mina
+subterránea (Figura 3-2).
+
+La Figura 3-4 y la Figura 3-5 muestran las secciones 22 y 28, desarrolladas por Arcadis (2016), con sus
+respectivos sondajes.
+
+
+
+
+                                                                                                        8
+   ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA
+
+Figura 3-4: Sección Transversal 22 (ST-22), Conceptual, Sondajes (Arcadis, 2016)
+
+
+
+
+                                                                    Sondajes
+
+
+
+
+                              Fuente: Arcadis (2016)
+
+
+Figura 3-5: Sección Transversal 28 (ST-28), Conceptual, Sondajes (Arcadis, 2016)
+
+
+
+
+                               Fuente: Arcadis (2016)
+
+
+                                                                                   9
+           ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA
+
+Seleccionados los perfiles que se modelarán, se identificaron las estructuras geológicas presentes a
+incorporar a la modelación 2D. Esto se hizo sobre la base del modelo hidrogeológico conceptual de
+XTERRAE (XTERRAE, 2016), específicamente de su mapa geológico, el cual incluye la geometría del
+relleno aluvial, roca sana y roca fracturada junto con las estructuras más relevantes. Además, indica la
+dirección y extensión de cada una de éstas. Por último, para las estructuras se asumió un espesor
+variable entre 3 y 5 metros (m) a modelar.
+
+Se debe indicar que si bien, el modelo conceptual establece la presencia de una roca meteorizada, su
+espesor y dimensiones a lo largo de las secciones es desconocido. Por esta razón, se consideró su
+inclusión como una franja entre el aluvial y la roca sana, con un espesor supuesto de aproximadamente
+20 m constante (Figura 3-6). Junto a lo anterior, se incluyó la infraestructura de la mina subterránea, la
+cual consiste en galerías, sondajes y caserones, información que se obtuvo a partir de lo proporcionado
+por CCMO. Los sondajes fueron incluidos considerando un espesor de 0,25 m.
+
+La Figura 3-6 presenta un ejemplo con la geometría de las unidades hidrogeológicas, los sondajes y la
+infraestructura de la mina subterránea.
+
+             Figura 3-6: Ejemplo de los Elementos Principales Incluidos en el Modelo
+
+  W                                                                                                 E
+
+
+
+
+                                         Fuente: Elaboración propia
+
+Los elementos mencionados y presentados anteriormente proporcionan la base para la construcción de
+los perfiles tanto para la fase de calibración como de simulación. La Figura 3-7 y la Figura 3-8 muestran
+las secciones utilizadas para la calibración (perfil 22 - long: 4600 m y perfil 28 – long. 4200 m).
+
+
+
+
+                                                                                                        10
+            ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA
+
+
+
+    Figura 3-7: Geometría Modelo SEEP/W para Perfil 22
+
+
+                         Detalle
+
+
+
+
+W                                                                            E
+
+
+
+
+                   Fuente: Elaboración propia
+
+
+
+                                                                                 11
+            ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA
+
+
+
+    Figura 3-8: Geometría Modelo SEEP/W para Perfil 28
+
+
+
+
+                         Detalle
+
+
+
+
+W                                                                            E
+
+
+
+
+                   Fuente: Elaboración propia
+
+
+
+
+                                                                                 12
+           ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA
+
+Para la simulación de las condiciones futuras de expansión de la mina subterránea, se construyeron 2
+perfiles nuevos, manteniendo el perfil 22 y 28. La selección de la cantidad y ubicación de las secciones
+se realizó en base al crecimiento lateral de la mina subterránea, de manera que dicho crecimiento sea
+contenido en su mayor parte por los perfiles. Se debe mencionar que las secciones simuladas para el
+caso Sin y Con proyecto serán modeladas considerando todos los sondajes sellados.
+
+Estos perfiles también se orientan en dirección este-oeste y quedan definidos por su coordenada Norte
+(UTM PSAD56 Huso 19S) de acuerdo a lo presentado en Tabla 3-2. La Figura 3-9 muestra la ubicación
+de las secciones en conjunto con la infraestructura de la mina subterránea actual y futura.
+
+Tabla 3-2: Coordenadas de los Perfiles Este-Oeste Usados para la Simulación de la Expansión
+                                         de la Mina
+            Perfil                                  Coordenada Norte (PSAD56 19S)
+             22                                               6.962.025
+             28                                               6.962.200
+              3                                               6.962.695
+              4                                               6.962.895
+                                            Elaboración propia
+
+
+                          Figura 3-9: Ubicación de Perfiles de Simulación
+
+
+
+
+                                         Fuente: Elaboración propia
+
+
+
+                                                                                                     13
+            ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA
+
+Los perfiles seleccionados, al igual que en la fase de calibración, incorporan las unidades
+hidrogeológicas y estructuras a partir de la información obtenida del modelo hidrogeológico conceptual.
+La infraestructura de la mina (actual y futura) fue proyectada sobre los perfiles a partir de la información
+proporcionada por la CCMO.
+
+Los perfiles construidos se presentan en la Figura 3-10 a la Figura 3-17, éstos muestran la situación sin
+proyecto y con proyecto.
+
+                                  Figura 3-10: Perfil 22, Sin Proyecto
+
+
+
+
+  W                                                                                                   E
+
+
+
+
+                                          Fuente: Elaboración propia
+
+
+                                 Figura 3-11: Perfil 22, Con Proyecto
+
+
+
+
+  W                                                                                                    E
+
+
+
+
+                                          Fuente: Elaboración propia:
+
+
+
+                                                                                                           14
+    ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA
+
+                    Figura 3-12: Perfil 28, Sin Proyecto
+
+
+
+
+W                                                                     E
+
+
+
+
+                           Fuente: Elaboración propia
+
+
+                    Figura 3-13: Perfil 28, Con Proyecto
+
+
+
+
+W                                                                     E
+
+
+
+
+                           Fuente: Elaboración propia
+
+
+
+
+                                                                          15
+    ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA
+
+                    Figura 3-14: Perfil 3, Sin Proyecto
+
+
+
+
+W                                                                     E
+
+
+
+                           Fuente: Elaboración propia
+
+
+
+                    Figura 3-15: Perfil 3, Con Proyecto
+
+
+
+
+W                                                                     E
+
+
+
+
+                           Fuente: Elaboración propia
+
+
+
+
+                                                                          16
+    ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA
+
+                    Figura 3-16: Perfil 4, Sin Proyecto
+
+
+
+
+W                                                                     E
+                           Fuente: Elaboración propia
+
+
+
+                    Figura 3-17: Perfil 4, Con Proyecto
+
+
+
+
+W                                                                     E
+                           Fuente: Elaboración propia
+
+
+
+
+                                                                          17
+           ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA
+
+3.1.2    DISCRETIZACIÓN DE LOS PERFILES
+
+3.1.2.1 Discretización Espacial
+
+El modelo numérico en SEEP/W utiliza elementos finitos, estos elementos tienen la propiedad de formar
+mallas irregulares que permiten acomodarse a geometrías con formas complejas. Esto se refiere, a que
+las zonas de menor importancia, o de menor complejidad espacial, tienen una discretización con
+elementos de mayor tamaño y aquellas zonas de mayor importancia, o mayor complejidad, tienen
+elementos de menor tamaño.
+
+Para estos perfiles se utilizaron elementos triangulares y cuadriláteros con dimensiones no mayores a
+50 m (eg. rocas) en el caso de geometrías no complejas y elementos con lados de máximo 0,5 m en las
+geometrías más complejas (eg. Sondajes). Los elementos tenían longitudes máximas entre los valores
+25 m a 1 m. En la. La Figura 3-18 muestra un ejemplo de las mallas utilizadas.
+
+                Figura 3-18: Ejemplo de Malla Perfil 2, Tamaños de 50 m a 0,5 m
+
+
+
+
+                                       Fuente: Elaboración propia
+
+3.1.2.2 Discretización Temporal
+
+Ambos escenarios, ya sea calibración y de simulación no presentan discretización temporal dado que
+se modelaron en régimen permanente.
+
+3.2     PROPIEDADES HIDRÁULICAS DE LOS MATERIALES
+
+Las propiedades hidráulicas de los materiales incluidos en el modelo fueron definidas tomando en
+consideración lo siguiente:
+
+
+
+
+                                                                                                  18
+             ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA
+
+     Para el relleno aluvial, se utilizó la conductividad obtenida a partir del modelo calibrado realizado
+      por la DGA (DGA, 2013) del acuífero del Río Copiapó, cuyo valor es igual a 17 metros por día (m/d),
+      para esta zona.
+
+     En el caso de los materiales de los sondajes y galerías, se usaron regiones con una conductividad
+      hidráulica muy alta (3.000 m/d) para representar un elemento de gran permeabilidad, con el objetivo
+      de que el agua escurra prácticamente de forma libre. En el caso donde los sondajes se encuentran
+      sellados se utilizó una conductividad hidráulica para éstos igual a 10-7 m/d.
+
+     La roca sana se consideró impermeable con una conductividad hidráulica de 10-7 m/d.
+
+     Las permeabilidades de la roca meteorizada y las fallas fueron definidas en función de la calibración
+      del presente modelo.
+
+Para las rocas (sana y meteorizada) se asumió isotropía en las permeabilidades, es decir 𝐾𝑣 /𝐾ℎ = 1 y
+en el caso de las fallas se asumió anisotropía 𝐾𝑇 /𝐾𝐿 = 0,01, aplicada en la dirección preferencial de la
+falla, de acuerdo al rumbo y manteo de ésta, este criterio se define según experiencia del consultor.
+
+Finalmente, a modo de simplificación y de proporcionar un enfoque más conservador, desde el punto
+de vista ambiental, se utilizaron materiales de tipo “saturado”, lo que implica que las conductividades
+hidráulicas se mantienen constantes a través del tiempo e igual al valor máximo (conductividad
+hidráulica saturada), dejando de lado el uso de curvas características (humedad versus succión y
+succión vs conductividad hidráulica). Este supuesto maximiza el caudal de infiltración por lo que es el
+caso más desfavorable de modelación.
+
+3.3     CONDICIONES DE BORDE
+
+Para representar las entradas y salidas de agua en el modelo se utilizaron 2 tipos de condiciones de
+borde:
+
+     Condición de nivel conocido:
+             o Para representar el nivel de agua dentro del aluvial asociado al río Copiapó,
+                 considerando una cota de 350 m.s.n.m., consistente con lo reportado por XTERRAE
+                 (2016).
+             o Para representar el nivel de agua en la roca, considerando una cota de 310 m.s.n.m.,
+                 consistente con lo reportado por Arcadis (2016), se consideraron los niveles obtenidos
+                 del informe de la DGA. Los niveles se consideraron en los bordes del modelo, con una
+                 distancia de más de 1 km de la zona de modelación, a modo tal que la influencia de
+                 éstos no afectara el comportamiento del acuífero en el sector de estudio.
+
+     Condición de borde mixta (flujo dependiente del nivel) o seepage face (en terminología SEEPW):
+             o Para representar las galerías como un sistema de drenaje, asignada a los bordes de
+                 cada galería. Este tipo de condición de borde obliga al modelo a sacar agua de un nodo
+                 para evitar que este tome carga, calculando el caudal necesario para mantenerlo a una
+                 presión de 0 kilo Pascales (kPa).
+
+En la Figura 3-19 se presenta gráficamente la disposición de las condiciones de borde para el perfil 28.
+Para el resto de los perfiles las condiciones de borde se definen de igual forma.
+
+
+
+
+                                                                                                        19
+           ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA
+
+                          Figura 3-19: Condiciones de Borde en Perfil 28
+
+
+
+
+                                        Fuente: Elaboración propia
+3.4   SECCIONES DE CONTROL
+
+Para estimar el caudal que ingresa o sale desde un área particular, Seep/W requiere definir secciones
+de control. Así, para el período de calibración se utilizaron para estimar los caudales que ingresan en
+cada sondaje. Por esta razón, estas secciones se localizaron en el perímetro de cada uno de ellos, y
+así comparar los caudales simulados con los caudales aforados por Arcadis (2017).
+
+Para el período de simulación, las secciones de control, se situaron circundantes a cada estructura de
+la mina (galerías y caserones). El objetivo de éstas fue estimar los caudales que entran a cada una de
+ellas.
+             Figura 3-20: Sección de Control para Período de Calibración, Perfil tipo
+
+
+
+
+                                        Fuente: Elaboración propia
+
+
+
+
+                                                                                                    20
+             ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA
+
+                     Figura 3-21: Sección de Control para Período de Simulación
+
+
+
+
+                                          Fuente: Elaboración propia
+
+
+
+3.5     RESUMEN DE SUPUESTOS
+
+     La estimación de agua que fluye por los sondajes hacia la mina se realiza a través de una
+      modelación saturada con el código SEEP/W 2012.
+     El análisis para los períodos de calibración y simulación se realiza en base a una modelación en
+      régimen permanente.
+     No se modela evaporación desde el acuífero, dado que la simulación se encuentra a una gran
+      profundidad.
+     Todos los materiales se simulan bajo el supuesto de homogeneidad, con la excepción de las fallas,
+      las cuales se subdividen para emular heterogeneidad a lo largo de ésta. . Esta homogeneidad se
+      replica en todo el eje Norte-Sur, por lo que se asumen las mismas propiedades en todos los perfiles.
+     Se consideró un aspecto conservador en las propiedades hidráulicas de los materiales, es decir, los
+      materiales mantienen el valor de conductividad en su valor máximo (conductividad saturada).
+     Se extendió el dominio utilizando la información provista por CCMO, extrapolándola hacia los límites
+      de los perfiles.
+     La proyección de las fallas hacia los perfiles se hizo de manera simplificada, considerando un
+      romboide en la dirección del manteo preferencial de cada una.
+     Se asumió un espesor de alrededor de 20 m como franja de roca meteorizada, así como un espesor
+      de 0,25 m para los sondajes. Las fallas fueron consideradas con espesores variables de 3 a 5 m y
+      fueron modeladas explícitamente como materiales con permeabilidad.
+
+3.6     FASES DE MODELACIÓN
+
+Calibración: El proceso de calibración busca minimizar la diferencia entre los caudales simulados y
+aquellos medidos en terreno en los sondajes, para los perfiles 22 y 28 (se esperan diferencias menores
+a un 5%), para esto se ajustaban las permeabilidades de las unidades hidrogeológicas. La Figura 3-22,
+muestra un esquema de la GE E Nv-200, donde se observa que está intersectada por diversas
+secciones, todas ellas monitoreadas (medición de caudal) en terreno por Arcadis (2017), las secciones
+22 y 28 fueron seleccionadas para realizar la calibración. Estas secciones fueron consideradas como
+representativas para simular el caudal que infiltraba en la GE E Nv-200. La calibración se realizó de
+forma manual e iterativa (prueba y error).
+
+
+
+
+                                                                                                       21
+            ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA
+
+
+
+
+                   Figura 3-22 Esquema de la GE E Nv-200, Secciones de Calibración
+
+
+
+
+                                         Fuente: Elaboración Propia
+
+Simulación: El objetivo de las simulaciones es cuantificar las infiltraciones que se generarán, producto
+de la nueva infraestructura proyectada por el crecimiento de la mina subterránea. Se utilizaron los
+mismos 2 perfiles considerados en la calibración (22 y 28) y las simulaciones. La situación futura se
+modela bajo 2 escenarios: Sin proyecto y Con proyecto. La situación sin proyecto (final del proyecto
+actual), corresponde a la geometría del modelo simulado en la calibración, con la diferencia que los
+sondajes incorporados (sondajes que fueron aforados en terreno) en esta fase del proyecto se
+encontrarán sellados.
+
+4     RESULTADOS
+
+A continuación, se presentan los resultados obtenidos de la modelación numérica 2D, en particular para
+cada una de las etapas (calibración y simulación).
+
+4.1    CALIBRACIÓN
+
+Se calibraron en forma paralela los perfiles 22 y 28, tal como lo indica la sección anterior, el objetivo
+principal fue ajustar los valores de permeabilidad en cada unidad geológica, a modo de minimizar la
+diferencia entre el caudal medido en terreno (Arcadis, 2017) y el caudal simulado.
+
+En la Tabla 4-1 se presentan los caudales obtenidos del modelo, en comparación con los caudales
+aforados en terreno y, en la Figura 4-1 se presentan conductividades hidráulicas calibradas para dicha
+sección.
+
+
+
+                      Tabla 4-1: Comparación Caudales Calculados y Simulados.
+       Sondaje            Caudal Medido (L/s)              Caudal Calculado (L/s)         Error (%)
+      Sección 22                 1,35                                 1,35                    0%
+      Sección 28                 3,74                                 3,63                  3,03%
+       TOTAL                     5,09                                 4,98                  2,16%
+                                         Fuente: Elaboración propia
+
+Al calibrar las secciones se determinó que en la falla ubicada en el extremo Este de la mina, existe una
+zona de roca meteorizada que bordea esta estructura, con una conductividad intermedia entre la falla y
+la roca sana. El proceso de calibración mostró la necesidad de separar fallas en diferentes regiones con
+distintas conductividades, para ajustar los caudales presentados.
+
+
+                                                                                                      22
+         ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA
+
+
+
+Figura 4-1: Conductividad Hidráulica Calibrada (m/d)
+
+
+
+
+                Fuente: Elaboración propia
+
+
+
+
+                                                                             23
+            ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA
+
+
+
+4.2   SIMULACIÓN
+
+En la fase de simulación se representa el crecimiento de la mina para evaluar los caudales infiltrados
+(secciones de control) tanto para la situación actual como futura de la mina subterránea.
+
+Se modelan 2 escenarios, Sin proyecto y Con proyecto, para analizar los posibles impactos que el
+crecimiento de la mina pudiese ocasionar, las simulaciones se realizaron en régimen permanente, que
+entrega como resultado la situación estabilizada es decir el máximo efecto.
+
+Los valores de permeabilidades utilizados fueron aquellos obtenidos en la calibración para el material
+aluvial, la roca meteorizada y las estructuras. Para la unidad hidrogeológica roca sana, se mantuvo los
+valores obtenidos en la fase de calibración los cuales se indican en el capítulo 3.2. Para los sondajes
+los valores de permeabilidad utilizado fue igual a 10-7 m/d, a modo de simular el hecho que se
+encontrarán sellados.
+
+Para el Perfil 22, el caso Sin Proyecto presenta sólo la GE E NV-200 (Figura 3-10), pues no existe otra
+infraestructura asociada a éste. Sin embargo, en el caso Con Proyecto se observan 3 elementos tipo
+caserones, los que fueron numerados e identificados tal como se presenta en la Figura 4-2.
+                      Figura 4-2: Perfil 22 Con Proyecto – Infraestructura Mina
+
+
+
+
+  W                                                                                                    E
+                                           Fuente: Elaboración propia
+
+El efecto del proyecto se materializará como agua infiltrada desde la roca, producto de la intersección
+de la infraestructura (I), con fallas geológicas. En este perfil el caudal total corresponde a la suma de los
+caudales infiltrados en todas las infraestructuras (ver Tabla 4-2).
+
+En el caso Sin proyecto, las estructuras geológicas no atraviesan ninguna infraestructura asociada al
+proyecto, por lo que el caudal infiltrado en este perfil es nulo. El caso Con proyecto la única instalación
+que presenta caudales es la segunda, cuyo caudal es 0,26 L/s.
+
+En resumen para este perfil el efecto del proyecto es un aumento del caudal infiltrado de 0,26 L/s, que
+se mitiga completamente.
+
+
+
+
+                                                                                                           24
+           ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA
+
+ Tabla 4-2: Caudal que Ingresaría a Infraestructuras, Casos Sin Proyecto, Con Proyecto y Con
+                            Proyecto Sondajes Sellados, Perfil 22
+                                                 Sin Proyecto            Con Proyecto
+                    Infraestructura
+                                                 Caudal (L/s)             Caudal (L/s)
+                        1                              -                      0
+                        2                              -                     0,26
+                        3                              -                      0
+                 TOTAL GE E Nv-200                     0                     0,26
+                      TOTAL                            0                     0,26
+                                         Fuente: Elaboración propia
+
+
+
+                     Figura 4-3: Perfil 28 Sin Proyecto - Infraestructuras Mina
+
+
+
+
+   W                                                                                                E
+                                         Fuente: Elaboración propia
+
+
+
+La Figura 4-3 presenta el perfil 28 en la situación sin proyecto, se observa que cuenta con cinco
+infraestructuras, además de la GE E Nv-200. Dichas infraestructuras captan agua sólo a través de la
+falla que los atraviesa. El escenario Con proyecto se muestra en la Figura 4-4. En dicho escenario las
+instalaciones aumentan en seis llegando a un total de once entre galerías y caserones.
+
+Como criterio de análisis se ha considerado como significativos aquellos flujos superiores a 0,03 L/s,
+por lo que las infraestructuras consideradas en el análisis son las numeradas del 1 al 11.
+
+El criterio de cálculo del caudal total para este caso tal como lo muestra la Figura 4-4, es que el flujo
+llega a través de la falla que atraviesa las superficies 1, 2, 3, 4 y 5. Éstas se encuentran posicionadas
+en serie, por lo que el caudal total que ingresa a estas infraestructuras es la de la instalación 5. Dado
+
+
+
+                                                                                                        25
+           ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA
+
+que el flujo entra a la infraestructura 1, y el mismo caudal es transportado a través de la falla hacia la
+infraestructura 2, y así sucesivamente, hasta llegar a la última instalación.
+
+En resumen, el caudal total que ingresa al Perfil 28 en el caso Sin proyecto será la suma entre la
+instalación 5 y el caudal entrante a la GE E Nv-200. Para el caso con proyecto el caudal infiltrado es la
+sumatoria de las infraestructuras 5 a la 11.
+
+                                 Figura 4-4: Líneas de Flujo- Perfil 28
+                                                   (a)
+
+
+
+
+  W                                                                                                  E
+
+
+
+
+                                                                                                         26
+           ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA
+
+                                                    (b)
+
+
+
+
+  W                                                                                                E
+                                         Fuente: Elaboración propia
+
+
+   Tabla 4-3: Caudal Infiltrante en Estructuras, Casos Sin Proyecto,y Con Proyecto, Perfil 28
+                                             Sin Proyecto             Con Proyecto
+                  Infraestructura
+                                             Caudal (L/s)              Caudal (L/s)
+                        1                         0,00                     0,14
+                        2                         0,00                     0,14
+                        3                         0,00                     0,14
+                        4                         0,00                     0,26
+                        5                         0,17                     0,75
+                        6                         1,30                     3,56
+                        7                           -                      0,00
+                        8                           -                      0,00
+                        9                           -                      0,07
+                       10                           -                      0,03
+                       11                           -                      0,00
+                TOTAL GE E Nv-200                 1,30                     3,56
+                     TOTAL                        1,47                     4,41
+                                         Fuente: Elaboración propia
+
+
+
+El caudal total calculado para el Perfil 28 asciende a 3,56 L/s (Tabla 4-3). El caudal original simulado
+para el caso Sin Proyecto es 1,47 L/s, por lo que el aumento de caudal producido por el crecimiento de
+la mina es de aproximadamente 2,09 L/s. Por otro lado, las instalaciones 6 y 11 aportan agua
+directamente a la GE E Nv-200, y su valor de caudal infiltrado es igual a 3,56 L/s. En comparación con
+
+
+
+
+                                                                                                       27
+           ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA
+
+el caudal que se infiltra a través de la GE E Nv-200 se puede decir que aumenta en 2,26 L/s, debido a
+la presencia del caserón posicionado alrededor de esta galería la cual intercepta una falla geológica.
+
+El Perfil 3 presenta para el escenario Sin Proyecto una sola infraestructura, pues la GE E Nv-200 no
+atraviesa dicho Perfil. El escenario Con Proyecto se identifican 6 infraestructuras asociadas al
+crecimiento de la mina, cuyas ubicaciones se presentan en la Figura 4-5.
+
+                         Figura 4-5: Perfil 3 Con Proyecto, Líneas de Flujo
+
+
+
+
+  W                                                                                               E
+
+
+
+                                        Fuente: Elaboración propia
+
+El resultado de los caudales infiltrados para los escenario Sin Proyecto y Con proyecto se encuentran
+resumidos en la Tabla 4-4.
+
+    Tabla 4-4: Caudal Infiltrante en Estructuras, Casos Sin Proyecto y Con Proyecto, Perfil 3
+                                            Sin Proyecto             Con Proyecto
+                  Infraestructura
+                                            Caudal (L/s)              Caudal (L/s)
+                        1                       0,00                     0,00
+                        2                         -                      0,00
+                        3                         -                      0,00
+                        4                         -                      0,00
+                        5                         -                      0,00
+                        6                         -                      0,00
+                      TOTAL                     0,00                     0,00
+                                        Fuente: Elaboración Propia
+
+Como se observa desde los resultados presentados en la Tabla 4-4, la expansión no proporciona un
+ingreso de caudal a las instalaciones del perfil 3, si bien las instalaciones son atravesadas por una
+unidad geológica, esta unidad no aporta caudal significativo, debido a que su permeabilidad es baja, no
+permitiendo el traspaso de agua desde el material aluvial hasta dichas instalaciones.
+
+
+
+                                                                                                      28
+           ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA
+
+Finalmente, el Perfil 4 presenta diversa infraestructura en el escenario Sin Proyecto, sin embargo
+ninguna de éstas interceptan la falla identificada en este perfil. La Figura 4-6 y la Figura 4-7 muestran
+las infraestructuras identificadas numéricamente para el escenario Sin y Con proyecto.
+
+                      Figura 4-6: Perfil 4 Sin Proyecto - Infraestructuras Mina
+
+
+
+
+    W                                                                                                  E
+                                         Fuente: Elaboración propia
+
+                     Figura 4-7: Perfil 4 Con Proyecto - Infraestructuras Mina
+
+
+
+
+  W                                                                                                E
+                                         Fuente: Elaboración propia
+
+El resultado de los caudales infiltrados para los escenarios Sin Proyecto y Con proyecto, se encuentran
+resumidos en la Tabla 4-5.
+
+
+
+
+                                                                                                       29
+           ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA
+
+
+
+       Tabla 4-5: Caudal Infiltrante en Estructuras, Escenarios Sin y Con Proyecto, Perfil 4
+                                                   Sin Proyecto              Con Proyecto
+                  Infraestructura
+                                                   Caudal (L/s)               Caudal (L/s)
+                        1                              0,00                      0,00
+                        2                              0,00                      0,00
+                        3                              0,00                      0,00
+                        4                              0,00                      0,00
+                     Sondajes                          0,00
+                      TOTAL                            0,00                      0,00
+                                               Fuente: Elaboración propia
+
+
+Como se observa en la Tabla 4-5, los resultados para los distintos escenarios presentan valores nulos,
+en el caso Sin proyecto las instalaciones no atraviesan ninguna estructura geológica por lo que la
+infiltración hacia estas infraestructuras es nula, luego en el escenario Con proyecto se observa que con
+el hecho de aumentar el número de infraestructuras no existe un aumento significativo de caudal.
+Adicionalmente, las nuevas infraestructuras atraviesan la falla geológica que se observa en la Figura
+4-7, sin embargo ésta unidad no representa un ingreso adicional de agua en el sistema dado que el
+valor de permeabilidad no permite el ingreso de agua a través de esta desde el material aluvial.
+
+En la Tabla 4-6, se presentan los caudales totales que ingresan a la mina subterránea, para los casos
+Sin proyecto y Con proyecto.
+
+Para el cálculo del caudal total que aflora a través de las galerías de la mina, se debe corregir el caudal
+que infiltra desde la GE E Nv-200.
+
+En conformidad a los valores presentados en la Tabla 3-1, el caudal total que aflora en la GE E Nv-200
+corresponde a la sumatoria de los caudales que infiltran en cada uno de los perfiles aforados, de lo que
+se desprende que los perfiles 22 y 28 aportan el 34% del caudal total (15,05 L/s) de la GE E Nv-200.
+
+Considerando lo anterior, el caudal simulado se corrige por este factor a modo de obtener el caudal total
+que aflora a través de las instalaciones de la mina subterránea. Consecuentemente, según Tabla 5-2,
+el caudal Total corregido corresponde a la adición de los perfiles 3 y 4 más los caudales corregidos de
+los perfiles 22 y 28, tal como se ejemplifica en la siguiente ecuación:
+
+                                             𝑃𝑒𝑟𝑓𝑖𝑙 22 + 𝑃𝑒𝑟𝑓𝑖𝑙 28
+                        𝑄𝑡𝑜𝑡𝑎𝑙 𝑐𝑜𝑟𝑟𝑒𝑔𝑖𝑑𝑜 =                         + 𝑃𝑒𝑟𝑓𝑖𝑙 3 + 𝑃𝑒𝑟𝑓𝑖𝑙 4
+                                                     34%
+
+               Tabla 4-6: Resumen de Caudales de Infiltración en Cada Perfil (m/d)
+
+               Perfil                                 Sin Proyecto                      Con Proyecto
+                                                           L/S                              L/s
+                22                                         0,00                             0,26
+                28                                   1,47 (1,3+0,17)                        4,41
+                 3                                         0,00                             0,00
+                 4                                         0,00                             0,00
+        Total GE E Nv-200                                  1,30                             4,68
+         Total Corregido                                   3,99                            12,10
+                                               Fuente: Elaboración Propia
+
+
+
+
+                                                                                                        30
+            ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA
+
+En la Tabla 5-2, se muestran los valores de caudales totales en la GE E Nv-200 y los totales corregidos,
+de esto se debe mencionar, que sólo algunas de las infraestructuras infiltran a través de la GE E Nv-
+200, para el perfil 22 dicha infraestructura corresponde a la 2 (ver Figura 4-2), y para el perfil 28 las
+instalaciones que aportan sus caudales a la GE E Nv-200 corresponden a la 6 y 11 (ver Figura 4-4 (b)).
+
+De los resultados obtenidos, que se resumen en la Tabla 5-2, se debe indicar que la diferencia de
+caudales de infiltración entre el caso Sin y Con proyectos es de 8,11 L/s. Es necesario mencionar que
+el agua infiltrada para los 2 escenarios, proviene exclusivamente de las unidades geológicas que
+atraviesan las diferentes infraestructuras.
+
+5   RESUMEN Y CONCLUSIONES
+
+La estimación de filtraciones se analizó a través de una modelación con el código SEEP/W 2012, con
+un modelo en régimen permanente, representativo a la situación actual de la mina subterránea
+Alcaparrosa. Si bien para la simulación, el régimen permanente considera un caso más desfavorable,
+se decidió modelar bajo este régimen al ser un escenario más conservador.
+
+La calibración fue realizada utilizando las secciones 22 y 28, ésta toma en cuenta los caudales aforados
+en terreno (Arcadis 2017) y los caudales simulados en la fase de calibración, el resultado presenta
+errores menores que el 5% respecto de lo medido, por lo que se entiende la simulación representa bien
+el flujo local y su resultado corresponde a las permeabilidades de las distintas unidades hidrogeológicas
+presentadas en los perfiles.
+
+Las conductividades para la zona aluvial y la roca sana, se definieron de los modelos realizados
+anteriormente del acuífero del río Copiapó y de la experiencia del consultor, siendo sus valores igual a
+17 m/d y 10-7 m/d, respectivamente. A continuación, en la Tabla 5-1 presenta las conductividades
+calibradas asociadas a cada una de las unidades geológicas (fallas y roca meteorizada) presentes, en
+donde el número identifica cada una desde oeste al este, y el número de tramo, representa la
+estratificación vertical en cada una de ellas.
+
+                     Tabla 5-1: Conductividades Obtenidas en las Fallas (m/d)
+
+
+     Unidad         Tramo 1        Tramo 2             Tramo 3           Tramo 4   Tramo 5   Tramo 6
+
+
+      Falla 1          50              -                   -                -         -          -
+      Falla 2          50             0,2                  -                -         -          -
+      Falla 3          90             0,2                  -                -         -          -
+      Falla 4          20             20                  30               1         10          1
+      Falla 5          40             30                  35               10       0,01         -
+      Falla 6          0,1             -                   -                -         -          -
+      Falla 7          0,1            0,5                  -                -         -          -
+Roca Meteorizada                                                 0,1
+                                            Fuente: Elaboración Propia
+
+De las simulaciones se desprende que el caso Con Proyecto de los Perfiles 22 y 28 (perfiles del sector
+sur) presentan las mayores infiltraciones. Esto se debe a las estructuras geológicas, que en este caso
+presentan una gran cantidad de fallas. Esto produce a su vez que haya una conexión entre el acuífero
+y la mina.
+
+
+
+
+                                                                                                       31
+           ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA
+
+El Perfil 22 no presenta caudales para el escenario Sin Proyecto, mientras que el caso Con Proyecto
+asciende a 0,26 L/s, por lo que el caudal adicional que ingresará producto del crecimiento de la mina es
+de 0,26 L/s.
+
+Caso análogo ocurre en el Perfil 28, ya que el caudal total calculado Sin Proyecto es de 1,47 L/s,
+mientras que para el caso Con Proyecto el caudal calculado asciende a 4,41 L/s, por lo que el caudal
+adicional sería del orden de 2,94 L/s.
+
+De la estimación de infiltraciones para los Perfiles 22 y 28, se desprende que se debe poner especial
+atención en futuros crecimientos de la mina. La construcción de caserones y galerías que se conecten
+al acuífero mediante fallas geológicas, especialmente en el sector Este de la mina.
+
+En el caso del sector Norte de la mina, no se identifican mayores infiltraciones, pero es necesario revisar
+la extensión de los sondajes de exploración minera, con el objetivo de no generar una conexión que
+produzca un flujo libre de agua.
+
+Los caudales que ingresan a cada infraestructura para ambos perfiles en el caso Sin proyecto son nulos
+(despreciables), se debe a que las instalaciones presentes en dicho perfiles no interceptan ninguna
+estructura geológica, la cual pueda trasmitir agua hacia dentro de las dependencias.
+
+En el caso Con Proyecto, existen instalaciones en ambos perfiles que son interceptadas por la falla
+existente, sin embargo esto no proporciona un ingreso adicional de caudal debido a la baja
+permeabilidad que dicha falla posee.
+
+En la Tabla 5-2, se presentan los caudales totales que ingresan a la mina subterránea, para los casos
+Sin proyecto, Con proyectos en conformidad a los resultados obtenidos en los perfiles modelados. En
+ésta tabla se puede observar que en la situación actual los valores de caudales infiltrados alcanzaban
+un valor igual a 3,99 L/s, valor que asciende a 12,10 en el caso Con Proyecto.
+
+               Tabla 5-2: Resumen de Caudales de Infiltración en Cada Perfil (m/d)
+
+               Perfil                            Sin Proyecto                      Con Proyecto
+                                                      L/S                              L/s
+                22                                   0,00                              0,26
+                28                                   1,47                              4,41
+                 3                                   0,00                              0,00
+                 4                                   0,00                              0,00
+        Total GE E Nv-200                            1,30                              4,67
+         Total Corregido                             3,99                             12,10
+                                          Fuente: Elaboración Propia
+
+El modelo construido es susceptible a cambios en el cálculo de caudal en el lado Este de la mina, ya
+que en éste sector presenta una mayor presencia de estructuras, por el contrario, al lado Oeste, las
+estructuras geológicas no presentan importancia en el flujo de agua.
+
+En las simulaciones desarrolladas en este documento, en general, se logró una buena aproximación de
+los caudales a los medidos en terreno, con una combinación de conductividades adecuadas desde el
+punto de vista conceptual.
+
+6    REFERENCIAS
+
+   Arcadis, 2016. Monitoreo Inicial de Presiones y Aforos, NV200 (Agosto). Documento N° 4687-0000-
+    MA-MMT-003.
+   CCMO, 2016. Infraestructura actual y futura Mina Alcaparrosa. Archivo digital formato DXF.
+
+
+
+
+                                                                                                        32
+           ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA
+
+   DGA, 2013. Actualización de la Modelación Integrada y Subterránea del Acuífero de la Cuenca del
+    Río Copiapó, Santiago. Preparado por HIDROMAS.
+   XTERRAE, 2016. Estudio Hidrogeológico del Área del Proyecto Alcaparrosa, comuna de Tierra
+    Amarilla. Preparado para Arcadis.
+
+
+
+
+                                                                                                33
+              ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA
+
+
+
+
+Arcadis
+
+Av. Antonio Varas 621
+Providencia, Santiago
+T: +56 2 2381 6000
+
+
+arcadis.com
+
+
+
+
+                                                                                  34
+ ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA
+
+
+
+
+                  APÉNDICE A
+
+Modelo Hidrogeológico Conceptual
+        (XTERRAE, 2016)
+
+
+
+
+                                                                     35
+

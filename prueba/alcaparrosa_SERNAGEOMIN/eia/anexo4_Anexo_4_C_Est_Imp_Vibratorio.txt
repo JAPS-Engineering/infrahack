@@ -1,0 +1,975 @@
+           EIA CONTINUIDAD OPERACIONAL MINA ALCAPARROSA
+
+                   ANEXO 4-C - ESTUDIO DE IMPACTO VIBRATORIO
+                                                            ÍNDICE
+
+1       VIBRACIONES .............................................................................................................. 3
+        1.1     INTRODUCCIÓN ............................................................................................. 3
+        1.2     OBJETIVOS ..................................................................................................... 4
+        1.2.1   Objetivo general ............................................................................................. 4
+        1.2.2   Objetivos específicos .................................................................................... 4
+        1.3     DESCRIPCIÓN DE PROYECTO ..................................................................... 4
+        1.4     METODOLOGÍA .............................................................................................. 5
+        1.4.1   Normativa ....................................................................................................... 5
+        1.4.2   Predicción de vibraciones generada por tronaduras .................................. 7
+        1.4.3   Predicción de vibraciones generada por tránsito vehicular ....................... 8
+        1.4.4   Medición de vibraciones.............................................................................. 12
+        1.5     PUNTOS DE EVALUACIÓN .......................................................................... 12
+        1.5.1   Máximos permitidos .................................................................................... 15
+        1.5.1.1 DIN 4150-3/1999 “Efectos de vibraciones en estructuras” ....................... 15
+        1.5.1.2 FTA – Transit Noise and Vibration Impact Assessment ............................ 16
+        1.6     RESULTADOS............................................................................................... 17
+        1.6.1   Proyección de vibraciones por tronadura .................................................. 17
+        1.6.2   Proyección de vibraciones por tránsito vehicular ..................................... 18
+        1.6.3   Medición de vibraciones por tronadura ..................................................... 18
+        1.7     EVALUACIÓN ................................................................................................ 19
+        1.7.1   Niveles de vibración proyectados por tronadura ...................................... 19
+        1.7.2   Niveles de vibración proyectados por tránsito vehicular ......................... 20
+        1.7.3   Niveles de vibración medidos ..................................................................... 20
+        1.8     SÍNTESIS ...................................................................................................... 22
+        1.9     REFERENCIAS BIBLIOGRÁFICAS ............................................................... 23
+        1.10    INSTRUMENTAL ........................................................................................... 23
+
+
+LISTADO DE APÉNDICES
+
+Apéndice 4-C.1              Certificado de Calibración
+
+
+LISTADO DE TABLAS
+
+Tabla 1-1: Pauta de valores para velocidad de vibración a ser usados cuando se evalúan
+vibraciones de corta duración en estructuras. ......................................................................... 6
+Tabla 1-2: Criterio de impacto para niveles generales de vibración. Extracto FTA. ................. 7
+Tabla 1-3: Diferentes valores de las constantes del suelo K y α. ............................................ 8
+Tabla 1-4: Ubicación y descripción de puntos de evaluación (receptores sensibles). ........... 14
+
+
+4840-0000-MA-EIA-001_1                                                                                                  Marzo, 2017
+Anexo 4-C - Estudio de Impacto Vibratorio                                                                             Página 1 de 23
+Tabla 1-5: Límites de referencia indicados por la norma DIN 4150-3/1999. .......................... 15
+Tabla 1-6: Valores de referencia para vibraciones. Máximo de referencia para cada receptor.
+............................................................................................................................................. 16
+Tabla 1-7: Valores de VPP proyectados para la operación del proyecto. Tronaduras. .......... 17
+Tabla 1-8: Valores de VPP proyectados para la operación del proyecto. Tránsito Vehicular. 18
+Tabla 1-9: Valores de velocidad de vibración máximos en mm/s, en tercios de octava.
+Tronadura punto 4. ............................................................................................................... 19
+Tabla 1-10: Valores de VPP proyectados para la fase de operación. Tronaduras................. 19
+Tabla 1-11: Valores de VdB proyectados para la fase de operación. Tránsito Vehicular. ...... 20
+Tabla 1-12: Valores de VPP proyectados para la fase de operación. Tronaduras................. 21
+
+
+LISTADO DE FIGURAS
+
+Figura 1-1: Extracto FTA, figura 10-1. ..................................................................................... 9
+Figura 1-2: Distancia entre puntos, acera y eje calzada. Calle Luis Villarroel. ....................... 10
+Figura 1-3: Distancia entre puntos, acera y eje calzada. Sector El Escorial. ......................... 11
+Figura 1-4: Distancia entre puntos, acera y eje calzada. Calle Pedro Aguirre Cerda. ........... 11
+Figura 1-5: Ubicación de los puntos de evaluación. Vista general*. ...................................... 13
+
+LISTADO GRÁFICOS
+
+Gráfico 1-1: Evaluación de niveles medidos en punto 4. Eje X en azul, eje Y en celeste, eje Z
+en marrón, valor límite en rojo. ............................................................................................. 21
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                                             Marzo, 2017
+Anexo 4-C - Estudio de Impacto Vibratorio                                                                                        Página 2 de 23
+1     VIBRACIONES
+
+1.1      INTRODUCCIÓN
+
+El presente documento, elaborado por Gerard Ingeniería Acústica SpA, contiene la modelación
+y evaluación de las vibraciones generadas por las tronaduras en las faenas subterráneas y por
+el tránsito vehicular de la operación de Mina Alcaparrosa para el proyecto “EIA Continuidad
+Operacional Mina Alcaparrosa” (en adelante Proyecto), la cual se encuentra ubicada en la
+Comuna de Tierra Amarilla, Región de Atacama.
+
+El Proyecto considera la extensión de la vida útil del proyecto minero que actualmente se
+encuentra en operación, no considerando la incorporación de nuevas obras o instalaciones, ni
+tampoco actividades distintas a las ya aprobadas.
+
+La evaluación de las vibraciones del Proyecto al interior de Mina Alcaparrosa considera el
+aporte exclusivo de la vibración subterránea por concepto de las tronaduras necesarias a
+realizar para la operación de la mina subterránea y por las actividades de transporte debido al
+flujo vehicular generado por la operación del Proyecto, contemplando para ello el periodo
+diurno y nocturno.
+
+Para el caso del transporte fuera de Mina Alcaparrosa la generación de vibraciones se
+circunscribe a los flujos de transporte de mineral en los Tramos Mina Alcaparrosa – Mina
+Candelaria y Mina Santos - Mina Candelaria y para el transporte del personal, residuos e
+insumos que se genera desde Mina Santos – Mina Alcaparrosa y viceversa.
+
+El Proyecto en su fase de operación considera la realización de tronaduras para el desarrollo
+y explotación de la mina subterránea, lo cual potencialmente podría alterar los niveles de
+vibraciones en receptores sensibles cercanos, por lo que se realizarán proyecciones de
+vibraciones en los lugares que cuenten con estructuras (edificaciones). Se realizarán
+proyecciones en un total de veintiún (21) puntos, con el fin de evaluar el impacto acústico que
+el Proyecto genera. De ellos, veinte (20) corresponden a receptores asociados a
+asentamientos humanos y un (1) punto referencial relacionado con el monitoreo ambiental que
+Minera Candelaria realiza actualmente en la Estación Tierra Amarilla. No se consideraron los
+puntos de interés de fauna debido a que no existen normas o referencias bibliográficas que
+valoren o evalúen el impacto de vibraciones de tronadura sobre estos.
+
+Adicionalmente y de manera coordinada con las operaciones de Mina Alcaparrosa, se realiza
+una (1) medición de vibraciones en uno de los puntos de receptores sensibles (punto 4), con
+la finalidad de obtener un registro in situ en terreno de los niveles de vibración, que se generan
+en el mismo momento cuando se realiza una tronadura en Mina Alcaparrosa.
+
+Debido a la inexistencia de normativa nacional que contenga niveles máximos vibratorios
+permitidos generados por eventos de tronadura, se utilizará una normativa de referencia de
+Alemania, parte de listado de países mencionados en el artículo 11 del D.S. 40/2012 del
+Ministerio de Medioambiente (MMA). De esta forma, los valores obtenidos se compararán con
+la normativa alemana DIN 4150-3:99 Deutsches Institut für Normung—DIN. Structural
+Vibration, la cual evalúa los efectos de vibración en estructuras diseñadas principalmente para
+cargas estáticas. Para esta evaluación no se consideraron los puntos de fauna debido a que
+no existen normas o referencias bibliográficas que valoren o evalúen el impacto de vibraciones
+de tronadura sobre estos receptores.
+
+4840-0000-MA-EIA-001_1                                                                   Marzo, 2017
+Anexo 4-C - Estudio de Impacto Vibratorio                                              Página 3 de 23
+1.2       OBJETIVOS
+
+1.2.1      Objetivo general
+
+Proyectar y evaluar la velocidad de vibraciones generadas por tronaduras producto de la
+operación actual de la Mina Alcaparrosa en los receptores sensibles que podrían ser afectados
+por el Proyecto “EIA Continuidad Operacional Mina Alcaparrosa”, en alguna de sus fases
+(principalmente para este caso operación).
+
+1.2.2      Objetivos específicos
+
+          Identificar los receptores sensibles a las vibraciones por eventos de tronaduras
+           producidas por el Proyecto, dentro del área de influencia del mismo.
+
+          Proyectar y evaluar la principal fuente de emisión de vibraciones, considerando la
+           proyección de los valores de velocidad de vibración generados por tronaduras
+           asociadas a la operación de la faena minera, según los máximos permitidos de la
+           normativa alemana DIN 4150-3:99 Deutsches Institut für Normung—DIN. Structural
+           Vibration.
+
+          Proyectar y evaluar el nivel de vibración provocado por el tránsito vehicular cercano a
+           los receptores de acuerdo a lo indicado por la norma FTA – Transit Noise and Vibration
+           Impact Assessment.
+
+          Verificar, mediante mediciones, el cumplimiento de máximos permitidos establecidos
+           en estándares internacionales de referencia utilizados.
+
+
+1.3       DESCRIPCIÓN DE PROYECTO
+
+El Proyecto “Continuidad Operacional Mina Alcaparrosa” considera la extensión de la vida útil
+del proyecto minero que actualmente se encuentra en operación (Res. Ex. N°003/2005), sin
+considerar nuevas obras o instalaciones, ni tampoco actividades distintas a las ya aprobadas.
+El Proyecto busca extender la vida útil del yacimiento en cinco años, con el objetivo de
+continuar con la explotación subterránea del mismo, en virtud de la confirmación de nuevos
+recursos mineros encontrados dentro de la misma propiedad minera que ampara la actual
+autorización ambiental, dando así continuidad operativa a la faena hasta el año 2022.
+
+Esta extensión de vida útil considera a su vez dar continuidad operacional al transporte de
+1.400 tpd de mineral proveniente de Mina Santos, el que irá en su totalidad a Mina Candelaria,
+considerando para esto una optimización en el transporte de mineral que actualmente se lleva
+a Mina Alcaparrosa. El transporte de mineral se realizará por las rutas que se encuentran
+aprobadas ambientalmente, según tramitaciones realizadas con anterioridad al ingreso del
+presente Proyecto.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                    Marzo, 2017
+Anexo 4-C - Estudio de Impacto Vibratorio                                               Página 4 de 23
+La optimización operacional en el transporte de 1.400 tpd de mineral, consistirá en transportar
+el mineral en su totalidad desde Mina Santos1 hasta el sector de descarga de mineral ubicado
+en el depósito de estériles Norte perteneciente a Compañía Contractual Minera Candelaria
+(CCMC), eliminando con ello el remanejo y el transporte de mineral que se efectúa actualmente
+entre Mina Santos y Mina Alcaparrosa. Según lo descrito en el Capítulo 1 Descripción de
+Proyecto esta actividad se realizará en periodo diurno.
+
+El Proyecto no incorpora nuevas obras o instalaciones, ni tampoco actividades distintas a las
+ya aprobadas ambientalmente y por esta razón no se considera una fase de construcción.
+Complementariamente, la operación mantendrá el método Sub Level Stoping para la
+explotación de la mina subterránea y el material estéril generado será usado en el relleno de
+las cámaras explotadas no requiriendo aumentar la capacidad del Botadero N°1, el cual será
+utilizado ocasionalmente para la disposición del material estéril.
+
+
+1.4       METODOLOGÍA
+
+1.4.1       Normativa
+
+a)      DIN 4150-3/1999 “Efectos de vibraciones en estructuras”
+
+La normativa alemana DIN 4150-3/1999: “Efectos de vibraciones en estructuras” especifica un
+método de medición y evaluación de los efectos de vibración en estructuras diseñadas
+principalmente para cargas estáticas. Se aplica a estructuras que no necesitan ser diseñadas
+para normas específicas o códigos de práctica en lo que respecta a carga dinámica.
+
+El documento indica valores criterio para evitar daños que tengan un efecto adverso en la
+funcionalidad de las estructuras. En algunos casos, también establece valores de referencia
+para una evaluación simplificada.
+
+Para la evaluación de efectos de vibración de corta duración, el estándar se basa en el máximo
+valor absoluto de la señal de velocidad |𝑣|𝑖,𝑚𝑎𝑥 para los tres componentes (donde i= 𝑥, 𝑦 𝑜 𝑧),
+sin ponderación, medidos a ras de suelo.
+
+En la Tabla 1-1 se entregan los valores 𝑣𝑖 definidos por la normativa para la evaluación a ras
+de piso y pisos superiores de diferentes tipos de edificaciones. A su vez, el documento
+menciona que la superación de tales índices no necesariamente genera daño sobre la
+estructura, puesto que dicho valor representa un umbral preventivo.
+
+
+
+
+1
+    De acuerdo a lo descrito en el Capítulo 1 el mineral actualmente es transportado en camiones de 28 ton y para esta optimización
+    el transporte se realizará en camiones de mayor capacidad (45 ton).
+
+4840-0000-MA-EIA-001_1                                                                                                 Marzo, 2017
+Anexo 4-C - Estudio de Impacto Vibratorio                                                                            Página 5 de 23
+      Tabla 1-1: Pauta de valores para velocidad de vibración a ser usados cuando se
+                   evalúan vibraciones de corta duración en estructuras.
+                                                            Pauta de valores para velocidad 𝒗𝒊 , en mm/s
+                                                                          de vibraciones.
+                                                              Nivel de vibración en las     Vibraciones
+                                                            fundaciones, según rango de      en el plano
+  Línea                      Tipo de estructura                      frecuencia              horizontal
+                                                                                               del piso
+                                                             1Hz a      10Hz a     50Hz a   superior en
+                                                             10Hz        50Hz      100Hz      todas las
+                                                                                            frecuencias
+           Edificaciones usadas con propósito
+      1    comercial, edificaciones industriales y      20       20 a 40   40 a 50         40
+           edificaciones de similar diseño
+           Viviendas y edificaciones de similar
+    2                                                    5       5 a 15    15 a 20         15
+           diseño y habitabilidad
+           Estructuras que debido a su particular
+           sensibilidad a las vibraciones no
+           pueden ser clasificadas bajo las líneas
+    3                                                    3        3a8       8 a 10          8
+           1 y 2 y por su gran valor intrínseco (ej.
+           Listado de edificaciones bajo orden de
+           preservación.
+ *Para frecuencias sobre los 100 Hz, el valor dado en esta columna puede ser usado como el
+ mínimo valor.
+                                              Fuente: DIN 4150-3:1999.
+
+b)             FTA – Transit Noise and Vibration Impact Assessment (Ruido de tránsito y
+               Evaluación de impacto de la vibración)
+
+Para la evaluación de impacto vibratorio que puede generar el tránsito vehicular asociado al
+Proyecto, se utiliza el estándar norteamericano “Transit Noise and vibration Impact
+Assessment”, elaborado por la Federal Transit Administration (FTA), y que establece valores
+de molestia a partir de Nivel de Velocidad (Lv) en [VdB].
+
+Este criterio indica máximos permitidos de acuerdo a la frecuencia del evento en evaluación y
+su relación con el uso de suelo en el lugar del receptor potencialmente afectado.
+
+Estos valores son expresados en [VdB] y corresponden a los indicados en la Tabla 1-2.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                           Marzo, 2017
+Anexo 4-C - Estudio de Impacto Vibratorio                                                      Página 6 de 23
+     Tabla 1-2: Criterio de impacto para niveles generales de vibración. Extracto FTA.
+                                                                          Nivel de impacto [LV]
+                                                                 (valores en VdB ref. 1 [µ pulgadas/s]2)
+                      Uso de suelo
+                                                              Eventos            Eventos           Eventos
+                                                            frecuentes1       ocasionales2      infrecuentes3
+ Categoría 1:
+ Edificaciones donde el nivel de vibración                       654              654               654
+ interferiría con su operación.
+ Categoría 2:
+ Viviendas y edificaciones donde las                              72              75                 80
+ personas normalmente duermen.
+ Categoría 3:
+ Uso de suelo institucional (escuelas,
+                                                                  75              78                 83
+ iglesias, instituciones, etc.) cuyo uso es
+ principalmente en periodo diurno.
+ Notas:
+ 1 “Eventos frecuentes” se define como los eventos que ocurren más de 70 eventos/día
+ 2 “Eventos ocasionales” se definen entre 30 y 70 eventos/día
+ 3 “Eventos infrecuentes” se definen como eventos con una ocurrencia menor a 30 eventos/día.
+
+ 4 Este criterio está basado en niveles límites que son aceptables para equipamientos moderadamente sensibles
+
+ como microscopios ópticos. Edificaciones manufactureras sensibles a la vibración deberán ser evaluadas con
+ un análisis más detallado de niveles. Asegurar bajos niveles de vibraciones dentro de la misma edificación
+ requiere un diseño especial de sistemas de ventilación y extracción.
+                         Fuente: Transit Noise and Vibration Impact Assessment, FTA.
+
+1.4.2      Predicción de vibraciones generada por tronaduras
+
+Para predecir las vibraciones generadas por tronaduras se utiliza la expresión que indica la
+Ecuación 1, la cual permite estimar la velocidad peak de partícula para distintas distancias, de
+acuerdo a la carga de explosivo utilizada. Por lo demás, este método de cálculo es propuesto
+por el estándar australiano AS 2187.2-2006, el cual es utilizado como estándar referencial para
+la evaluación de molestia.
+
+                                                            
+                                                     d 
+                                            VPP  K            mm/s                              Ecuación 1
+                                                     Q
+                                                       
+
+Dónde:
+
+           PPV: Velocidad peak de partícula en mm/s.
+           d : Distancia desde la fuente al receptor m.
+           Q: Carga de explosivo por retardo kg.
+           K y : constantes.
+
+
+
+
+2 Micro pulgadas por segundo.
+
+
+
+4840-0000-MA-EIA-001_1                                                                                 Marzo, 2017
+Anexo 4-C - Estudio de Impacto Vibratorio                                                            Página 7 de 23
+Las constantes de suelo K y  son adimensionales y se relacionan con las características
+geológicas del lugar. Para poder determinar su valor es necesario realizar una serie de
+ensayos, registrando la magnitud de las vibraciones y las distancias para cada una de ellas.
+Luego, es posible calcular estos factores aplicando el método de mínimos cuadrados a los
+datos obtenidos. En caso de no disponer de dichos datos, es posible utilizar algún valor de K
+y  que permita representar la peor situación posible (Quezada R., Maulen S. y Pesse R.,
+2014).
+
+A continuación se indican valores encontrados en bibliografía relacionada.
+
+                   Tabla 1-3: Diferentes valores de las constantes del suelo K y α.
+                          Fuente                             K                     
+    López Jimeno (1959)                                    1.400                  1,6
+    Chapot (1881)                                           250                   1,8
+    Trish, (1983)                                          1.274                  1,76
+    Midéia et al. (1978), para macizos basálticos          51,48                 1,298
+    Blastronics (norte de Chile)                            375                   2,07
+
+Para efectos de proyección se consideraron aquellos valores que permiten representar el
+escenario más conservador, los que corresponden a 1.400 y 1,6 para K y  respectivamente
+(López Jimeno, Madrid 1959).
+
+La carga Q equivale a 150 kg/retardo. Para el valor de distancia se considera la mínima
+distancia entre el receptor y cualquier evento de tronadura. A modo de hacer más conservador
+el cálculo, se utiliza la proyección del trazado subterráneo como si estuviera en la superficie.
+
+
+1.4.3       Predicción de vibraciones generada por tránsito vehicular
+
+El tránsito de vehículos pesados por caminos y/o infraestructura vial, pueden generar un
+impacto en los receptores ubicados en las cercanías de las vías de circulación.
+
+El enfoque de predicción de vibraciones por el tránsito de vehículos pesados descrito en la
+norma norteamericana “Transit Noise and vibration Impact Assessment”, elaborada por la
+Federal Transit Administration (FTA), define una curva o serie de curvas que predicen la
+vibración en función de la distancia de la fuente.
+
+Estas curvas se desarrollaron a partir de diversas mediciones de vibración, donde fueron
+seleccionados los mayores niveles de vibración registrados. Estos niveles corresponden al
+paso de un evento de vibración (1 vehículo), por tanto es independiente del flujo total. Si bien
+es posible esperar que los niveles de vibración presenten fluctuaciones importantes, no es de
+esperar que los niveles superen las curvas que se presentan a continuación, como lo indica la
+normativa de referencia3.
+
+
+
+
+3
+    Normativa FTA, Paginas 10-3 y 10-4.
+
+4840-0000-MA-EIA-001_1                                                                  Marzo, 2017
+Anexo 4-C - Estudio de Impacto Vibratorio                                             Página 8 de 23
+                                            Figura 1-1: Extracto FTA, figura 10-1.
+
+
+
+
+                            Fuente: FTA – “Transit Noise and Vibration Impact Assessment”.
+
+El gráfico anterior, establece curvas para tres (3) sistemas de transporte estándar. La curva
+de superior aplica para sistemas de trenes (diésel o eléctricos), la curva central corresponde
+al tránsito de vehículos (livianos y pesados) o trenes a alta velocidad. Finalmente, la curva
+inferior proyecta un nivel de vibración para vehículos (livianos y pesados) transitando a una
+velocidad media – baja.
+
+A continuación se entrega el cálculo de las distancias críticas de todos los puntos y la distancia
+a la acera y al eje de la calzada, considerando estas distancias a los receptores ubicados en
+las vías más cercana, calle Luis Villarroel, Pedro Aguirre Cerda y sector El Escorial, tal como
+lo muestra la Figura 1-2, Figura 1-3 y Figura 1-4.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                         Marzo, 2017
+Anexo 4-C - Estudio de Impacto Vibratorio                                                    Página 9 de 23
+         Figura 1-2: Distancia entre puntos, acera y eje calzada. Calle Luis Villarroel.
+
+
+
+
+                                            Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                        Marzo, 2017
+Anexo 4-C - Estudio de Impacto Vibratorio                                                  Página 10 de 23
+           Figura 1-3: Distancia entre puntos, acera y eje calzada. Sector El Escorial.
+
+
+
+
+                                            Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+    Figura 1-4: Distancia entre puntos, acera y eje calzada. Calle Pedro Aguirre Cerda.
+
+
+
+
+                                            Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+4840-0000-MA-EIA-001_1                                                                        Marzo, 2017
+Anexo 4-C - Estudio de Impacto Vibratorio                                                  Página 11 de 23
+Esta estimación de velocidad se realiza para cada distancia fuente-receptor (en pies), de
+acuerdo a las figuras antes presentadas, en que se visualiza que las distancias más cercanas
+se encuentran en los receptores ubicados en la Calle Luis Villarroel, luego en los puntos de
+los receptores de sector Escorial y luego en los puntos ubicados en la Calle Pedro Aguirre
+Cerda. La distancia se obtiene entre el receptor y el eje central de la ruta a evaluar4. Mediante
+el grafico se realiza la proyección del nivel de velocidad esperado en el receptor, que para el
+Proyecto los vehículos circularán a una velocidad máxima de 50 Km/h.
+
+1.4.4       Medición de vibraciones
+
+A modo de realizar una evaluación de tronadura de la situación actual, y considerando que el
+Proyecto no implica cambios significativos en la fase de explotación, se realizó una medición
+de vibraciones en uno de los puntos considerados como receptores sensibles (Punto 4 según
+Tabla 1-4).
+
+Esta medición se realizó el 29 de octubre de 2015 a las 19:45 horas. Los registros obtenidos
+corresponden a velocidad de vibración en bandas de tercio de octavas, entre 1 [Hz] y 100 [Hz].
+El transductor se ubicó sobre una estaca metálica insertada en el suelo.
+
+Los valores fueron registrados por un analizador de tiempo real marca Svantek modelo 958,
+en conjunto con un kit de medición de vibraciones. En el Apéndice 4-C.1 se presentan los
+certificados de calibración correspondientes.
+
+
+1.5       PUNTOS DE EVALUACIÓN
+
+En esta sección se entrega la ubicación y descripción de los puntos de evaluación, que
+corresponden a los mismos receptores potencialmente sensibles (asentamientos humanos y
+1 punto referencial) definidos en el informe de Línea de base de Vibraciones del Proyecto
+(Capítulo 3.4 del presente EIA), indicando el punto donde se realizó la medición de la tronadura
+in situ.
+
+
+
+
+4
+    Normativa FTA, paginas 10-4.
+
+4840-0000-MA-EIA-001_1                                                                   Marzo, 2017
+Anexo 4-C - Estudio de Impacto Vibratorio                                             Página 12 de 23
+                 Figura 1-5: Ubicación de los puntos de evaluación. Vista general*.
+
+
+
+
+                                            Fuente: Gerard Ingeniería Acústica SpA 2017.
+                                     * Se excluyen los puntos 7’ y 8’ por simplicidad del diagrama.
+
+
+La siguiente tabla indica la ubicación en coordenadas de estos receptores sensibles
+considerados para la presente evaluación, correspondiente a los mismos puntos considerados
+para la Línea de Base del presente EIA.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                   Marzo, 2017
+Anexo 4-C - Estudio de Impacto Vibratorio                                                             Página 13 de 23
+    Tabla 1-4: Ubicación y descripción de puntos de evaluación (receptores sensibles).
+                                                                                                         Coordenadas UTM
+                                                                                                          Datum WGS 84
+     Receptores                                  Descripción                          Uso efectivo
+                                                                                                             Huso 19J
+                                                                                                          Este     Norte
+            1               Vivienda de 1 piso ubicada en fundo Alcaparrosa.           Residencial      374.413     6.960.770
+
+            2               Vivienda de 1 piso ubicado en calle Luis Rivera #
+                                                                                       Residencial      374.738     6.960.925
+                            002.
+            3               Vivienda de 1 piso ubicado en Sector Alto Meléndez,
+                                                                                       Residencial      374.688     6.961.125
+                            camino a Alcaparrosa.
+            4               Vivienda de 1 piso ubicada en pasaje Mons. Miguel
+                                                                                       Residencial      374.847     6.961.636
+                            Lemeür # 01
+            5               Planta de áridos Buitrón "Fundo el Buitrón" 1 piso a
+                                                                                         Industrial     374.737     6.962.279
+                            un costado de Ruta C-35.
+            6               Punto Base (Estación Meteorológica de Candelaria
+                                                                                       Referencial      374.905     6.960.233
+                            Avda. Lemeür).
+            6'              Vivienda de 1 piso, ubicada en Miguel Lemeür #311.         Habitacional     374.901     6.960.265
+                            Vivienda de 1 piso, abandonada y deshabitada
+            7               ubicada en Miguel Lemeür #306. Sector con pantalla               *          374.879     6.960.274
+                            acústica5
+                            Patio de vivienda de 1 piso, abandonada y
+            7'              deshabitada ubicada en Miguel Lemeür #306.                       *          374.860     6.960.275
+                            Sector con pantalla acústica5.
+            8               Vivienda de 1 piso, ubicada en Margarita Rocco
+                                                                                       Habitacional     374.828     6.960.275
+                            #305. Sector con pantalla acústica5.
+            8'              Patio de vivienda de 1 piso, ubicada en Margarita
+                                                                                       Habitacional     374.843     6.960.274
+                            Rocco #305. Sector con pantalla acústica5.
+            9               Vivienda de 1 piso, ubicada en Gonzalo Zavala
+                                                                                       Habitacional     375.173     6.960.198
+                            Guggiana #781. Receptor con pandereta6.
+            10              Vivienda de 1 piso, ubicada en Gonzalo Zavala
+                                                                                       Habitacional     375.117     6.960.212
+                            Guggiana #725. Receptor con pandereta6.
+            11              Vivienda de 1 piso, ubicada en Gonzalo Zavala
+                                                                                       Habitacional     375.052     6.960.224
+                            Guggiana #657. Receptor con pandereta6.
+            12              Vivienda 2 pisos, ubicada en Pedro Aguirre Cerda
+                                                                                       Habitacional     375.077     6.960.517
+                            #641.
+            13              Vivienda 1 piso, ubicada en Pedro Aguirre Cerda
+                                                                                       Habitacional     375.114     6.960.799
+                            #137.
+            14              Vivienda y taller de 1 piso, ubicada en Pedro Aguirre
+                                                                                       Habitacional     375.104     6.960.696
+                            Cerda S/N.
+            15              Patio de vivienda de 1 piso, abandonada y
+                                                                                             *          374.846     6.960.308
+                            deshabitada ubicada en Luis Villarroel S/N.
+            16              Vivienda de 1 piso, ubicada en Margarita Rocco
+                                                                                       Habitacional     374.833     6.960.314
+                            #295.
+            17              Vivienda de 1 piso, ubicada en Chacra Amelia S/N.          Habitacional     374.518     6.960.655
+            18              Vivienda de 1 piso, ubicada en Parcela Santa Clara.        Habitacional     374.649     6.960.267
+                                Fuente: Gerard Ingeniería Acústica SpA 2017. * Vivienda abandonada.
+
+
+
+
+5
+  La pantalla acústica en este receptor corresponde a una medida de mitigación de un compromiso asociado a la RCA 006-1999
+  Modificación Proyecto Alcaparrosa, en que el titular construyó una pandereta como barrera física, con el fin de atenuar el ruido
+  al interior de las viviendas localizadas en Av. Miguel Lemeür y Luis Villarroel.
+6
+  Esta pandereta ha sido construida por el Titular del Proyecto y funciona a modo de pantalla acústica.
+
+4840-0000-MA-EIA-001_1                                                                                                Marzo, 2017
+Anexo 4-C - Estudio de Impacto Vibratorio                                                                          Página 14 de 23
+1.5.1       Máximos permitidos
+
+1.5.1.1 DIN 4150-3/1999 “Efectos de vibraciones en estructuras”
+
+En el presente acápite se presentan los límites de referencia para cada receptor sensible
+identificado. Cada límite se define de acuerdo al tipo de estructura del receptor, considerando
+el tipo de estructura definido por la Tabla 1-1. En la siguiente tabla se presentan los valores de
+referencia para cada receptor.
+
+            Tabla 1-5: Límites de referencia indicados por la norma DIN 4150-3/1999.
+                                  Pauta de valores para velocidad 𝒗𝒊 , en mm/s de vibraciones.
+                      Tipo de               Nivel de vibración en las fundaciones, según         Vibraciones en el
+  Punto de           estructura                          rango de frecuencia                     plano horizontal
+ evaluación          según DIN                                                                   del piso superior
+                    4150-3/1999             1Hz a 10Hz       10Hz a 50Hz          50Hz a 100Hz     en todas las
+                                                                                                    frecuencias
+        1                   2                    5              5 a 15              15 a 20              15
+        2                   2                    5              5 a 15              15 a 20              15
+        3                   2                    5              5 a 15              15 a 20              15
+        4                   2                    5              5 a 15              15 a 20              15
+        5                   1                   20              20 a 40             40 a 50              40
+        6                   2                    5              5 a 15              15 a 20              15
+       6'                   2                    5              5 a 15              15 a 20              15
+        7                   2                    5              5 a 15              15 a 20              15
+       7'                   2                    5              5 a 15              15 a 20              15
+        8                   2                    5              5 a 15              15 a 20              15
+       8'                   2                    5              5 a 15              15 a 20              15
+        9                   2                    5              5 a 15              15 a 20              15
+       10                   2                    5              5 a 15              15 a 20              15
+       11                   2                    5              5 a 15              15 a 20              15
+       12                   2                    5              5 a 15              15 a 20              15
+       13                   2                    5              5 a 15              15 a 20              15
+       14                   2                    5              5 a 15              15 a 20              15
+       15                   2                    5              5 a 15              15 a 20              15
+       16                   2                    5              5 a 15              15 a 20              15
+       17                   2                    5              5 a 15              15 a 20              15
+       18                   2                    5              5 a 15              15 a 20              15
+                                                 Fuente: Norma DIN 4150-3/1999.
+
+
+A modo de hacer más conservadora la verificación, se utilizarán los límites definidos entre 1 y
+10 Hz. Por lo que en los puntos 1, 2, 3, 4, y 6 al 18 se establece un valor de referencia de 5
+mm/s, debido a su carácter de vivienda (Categoría 2), y para el punto 5 un valor de 20 mm/s
+debido a su uso industrial (Categoría 1).
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                     Marzo, 2017
+Anexo 4-C - Estudio de Impacto Vibratorio                                                               Página 15 de 23
+1.5.1.2 FTA – Transit Noise and Vibration Impact Assessment
+
+Similar al caso anterior, los máximos permitidos para vibración por flujo vehicular se definen
+de acuerdo a cada receptor identificado. A continuación en la Tabla 1-6 se presentan los límites
+establecidos para el criterio de impacto por vibraciones.
+
+    Tabla 1-6: Valores de referencia para vibraciones. Máximo de referencia para cada
+                                         receptor.
+          Punto                  Categoría uso de suelo                    Máximo nivel de impacto Lv en VdB
+             1                              Categoría 2                                     72
+             2                              Categoría 2                                     72
+             3                              Categoría 2                                     72
+             4                              Categoría 2                                     72
+             5                              Categoría 3                                     75
+             6                              Categoría 3                                     75
+            6’                              Categoría 2                                     72
+             7                              Categoría 2                                     72
+            7'                              Categoría 2                                     72
+             8                              Categoría 2                                     72
+            8'                              Categoría 2                                     72
+             9                              Categoría 2                                     72
+            10                              Categoría 2                                     72
+            11                              Categoría 2                                     72
+            12                              Categoría 2                                     72
+            13                              Categoría 2                                     72
+            14                              Categoría 2                                     72
+            15                              Categoría 2                                     72
+            16                              Categoría 2                                     72
+            17                              Categoría 2                                     72
+            18                              Categoría 2                                     72
+                                             Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+En todos los casos se considerará la categoría de eventos frecuentes, debido a que se
+producirán más de 70 eventos al día.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                    Marzo, 2017
+Anexo 4-C - Estudio de Impacto Vibratorio                                                              Página 16 de 23
+1.6      RESULTADOS
+
+1.6.1      Proyección de vibraciones por tronadura
+
+Se indican a través de la Tabla 1-7 los valores de VPP obtenidos para la operación del
+proyecto, asociada a labores con tronaduras.
+
+   Tabla 1-7: Valores de VPP proyectados para la operación del proyecto. Tronaduras.
+                                                    Distancia mínima a                     VPP Proyectado
+                   Punto
+                                                 sector de tronadura en m                     en mm/s
+                      1                                     810                                 1,71
+                      2                                     790                                 1,78
+                      3                                     600                                 2,77
+                      4                                     440                                 4,54
+                      5                                     410                                 5,09
+                      6                                    1.490                                0,65
+                     6'                                    1.480                                0,65
+                      7                                    1.460                                0,67
+                     7'                                    1.460                                0,67
+                      8                                    1.430                                0,69
+                     8'                                    1.430                                0,69
+                      9                                    1.700                                0,52
+                     10                                    1.650                                0,55
+                     11                                    1.600                                0,58
+                     12                                    1.410                                0,71
+                     13                                    1.260                                0,84
+                     14                                    1.320                                0,78
+                     15                                    1.410                                0,71
+                     16                                    1.400                                0,71
+                     17                                     940                                 1,35
+                     18                                    1.350                                0,76
+                                            Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                   Marzo, 2017
+Anexo 4-C - Estudio de Impacto Vibratorio                                                             Página 17 de 23
+1.6.2       Proyección de vibraciones por tránsito vehicular
+
+A continuación se presentan los niveles de vibración proyectados, en VdB, según sección
+1.4.3.
+
+        Tabla 1-8: Valores de VPP proyectados para la operación del proyecto. Tránsito
+                                          Vehicular.
+                                                        Distancia al eje           Distancia         Nivel de
+                              Distancia acera,             central de           mínima a vía de     velocidad
+           Punto
+                                 en metros.               calzada, en           circulación, en   proyectado, en
+                                                            metros.                  pies7.            VdB
+              1                        163                    177                     581              < 50
+              2                        527                    530                    1.739             < 50
+              3                        507                    510                    1.673             < 50
+              4                        827                    830                    2.723             < 50
+              5                       1.197                  1.200                   3.937             < 50
+              6                         35                     40                     131              54,3
+             6’                         10                     15                      49              63,5
+              7                          6                      9                      30              68,1
+             7'                          6                      9                      30              68,1
+              8                          6                      9                      30              68,1
+             8'                          6                      9                      30              68,1
+              9                         12                     17                      56              62,2
+             10                         12                     17                      56              62,2
+             11                         20                     25                      82              58,6
+             12                        144                    149                     489              < 50
+             13                         97                    100                     328              < 50
+             14                        142                    145                     476              < 50
+             15                         18                     25                      82              58,6
+             16                         18                     25                      82              58,6
+             17                        131                    135                     443              < 50
+             18                        142                    145                     476              < 50
+                                            Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+1.6.3       Medición de vibraciones por tronadura
+
+Como fue indicado en sección 1.4.4, se realizó una medición de vibraciones durante un evento
+de tronadura de Mina Alcaparrosa. Esta se realizó a las 19:45 horas del 29 de octubre de 2015.
+En la Tabla 1-9 se presentan los resultados obtenidos para el punto seleccionado. Estos
+representan el mayor nivel de vibración registrado durante el periodo de medición del evento
+de tronadura en cada uno de los ejes, por bandas de octava en rango de frecuencia desde 1
+a 100 Hz.
+
+
+
+
+7
+    Considerando que 1 metro es equivalente a 3,28 pies.
+
+4840-0000-MA-EIA-001_1                                                                                    Marzo, 2017
+Anexo 4-C - Estudio de Impacto Vibratorio                                                              Página 18 de 23
+ Tabla 1-9: Valores de velocidad de vibración máximos en mm/s, en tercios de octava.
+                                  Tronadura punto 4.
+                                               Eje X                      Eje Y                   Eje Z
+        Frecuencia, en Hz
+                                        Velocidad, en mm/s         Velocidad, en mm/s      Velocidad, en mm/s
+                     1                        0,08000                    0,30000                 0,40000
+                    1,3                       0,06000                    0,03000                 0,09000
+                    1,6                       0,04000                    0,07000                 0,10000
+                     2                        0,05000                    0,05000                 0,04000
+                    2,5                       0,02000                    0,06000                 0,02000
+                    3,1                       0,01000                    0,01000                 0,00900
+                     4                        0,01000                    0,00600                 0,00500
+                     5                        0,00700                    0,00800                 0,01000
+                    6,3                       0,00500                    0,00600                 0,00500
+                     8                        0,00300                    0,00600                 0,00500
+                   10,0                       0,00400                    0,00200                 0,00200
+                   12,5                       0,00300                    0,00200                 0,00200
+                    16                        0,00200                    0,00100                 0,00100
+                    20                        0,00200                    0,00200                 0,00200
+                    25                        0,00100                    0,00100                 0,00200
+                   31,5                       0,00100                    0,00090                 0,00100
+                    40                        0,00070                    0,00100                 0,00200
+                    50                        0,00070                    0,00060                 0,00090
+                    63                        0,00040                    0,00050                 0,00060
+                    80                        0,00040                    0,00050                 0,00060
+                   100                        0,00030                    0,00030                 0,00040
+                                            Fuente: Gerard Ingeniería Acústica SpA 2016.
+
+
+1.7      EVALUACIÓN
+
+1.7.1      Niveles de vibración proyectados por tronadura
+
+      Tabla 1-10: Valores de VPP proyectados para la fase de operación. Tronaduras.
+                            VPP proyectado                  VPP máximo de referencia
+      Punto                                                                                       Evaluación
+                               en mm/s                             en mm/s
+         1                       1,71                                  5                          Bajo norma
+         2                       1,78                                  5                          Bajo norma
+         3                       2,77                                  5                          Bajo norma
+         4                       4,54                                  5                          Bajo norma
+         5                       5,09                                 20                          Bajo norma
+         6                       0,65                                  5                          Bajo norma
+        6’                       0,65                                  5                          Bajo norma
+         7                       0,67                                  5                          Bajo norma
+        7'                       0,67                                  5                          Bajo norma
+         8                       0,69                                  5                          Bajo norma
+        8'                       0,69                                  5                          Bajo norma
+         9                       0,52                                  5                          Bajo norma
+        10                       0,55                                  5                          Bajo norma
+        11                       0,58                                  5                          Bajo norma
+        12                       0,71                                  5                          Bajo norma
+        13                       0,84                                  5                          Bajo norma
+        14                       0,78                                  5                          Bajo norma
+        15                       0,71                                  5                          Bajo norma
+
+4840-0000-MA-EIA-001_1                                                                                    Marzo, 2017
+Anexo 4-C - Estudio de Impacto Vibratorio                                                              Página 19 de 23
+        16                          0,71                                    5              Bajo norma
+        17                          1,35                                    5              Bajo norma
+        18                          0,76                                    5              Bajo norma
+                                            Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+En la Tabla 1-10 se aprecia que los valores vibratorios VPP están por debajo del límite
+establecido por la norma DIN 4150-3/1999.
+
+
+1.7.2      Niveles de vibración proyectados por tránsito vehicular
+
+Tabla 1-11: Valores de VdB proyectados para la fase de operación. Tránsito Vehicular.
+                          Nivel de velocidad               Máximo nivel de impacto Lv,
+     Punto                                                                                 Evaluación
+                         proyectado, en VdB                         en VdB
+         1                       < 50                                  72                  Bajo norma
+         2                       < 50                                  72                  Bajo norma
+         3                       < 50                                  72                  Bajo norma
+         4                       < 50                                  72                  Bajo norma
+         5                       < 50                                  75                  Bajo norma
+         6                       54,3                                  75                  Bajo norma
+        6’                       63,5                                  72                  Bajo norma
+         7                       68,1                                  72                  Bajo norma
+        7'                       68,1                                  72                  Bajo norma
+         8                       68,1                                  72                  Bajo norma
+        8'                       68,1                                  72                  Bajo norma
+         9                       62,2                                  72                  Bajo norma
+        10                       62,2                                  72                  Bajo norma
+        11                       58,6                                  72                  Bajo norma
+        12                       < 50                                  72                  Bajo norma
+        13                       < 50                                  72                  Bajo norma
+        14                       < 50                                  72                  Bajo norma
+        15                       58,6                                  72                  Bajo norma
+        16                       58,6                                  72                  Bajo norma
+        17                       < 50                                  72                  Bajo norma
+        18                       < 50                                  72                  Bajo norma
+                                            Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+De la Tabla 1-11, se observa que los valores proyectados están bajo los establecidos por la
+normativa de referencia de la sección 3.1.5.1.2 FTA – Transit Noise and Vibration Impact
+Assessment.
+
+
+1.7.3      Niveles de vibración medidos
+
+Como fue indicado en la metodología de la norma DIN 4150-3/1999 (capítulo 1.4.1), de los
+valores presentados en la Tabla 1-9, se utilizan los máximos valores registrados en cualquiera
+de los tres componentes. En el presente caso, este corresponde a la medición del eje Z para
+la banda de 1 Hz, con un valor de velocidad de 0,4 mm/s.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                             Marzo, 2017
+Anexo 4-C - Estudio de Impacto Vibratorio                                                       Página 20 de 23
+      Tabla 1-12: Valores de VPP proyectados para la fase de operación. Tronaduras.
+                              VPP medido                    VPP máximo de referencia
+     Punto                                                                                 Evaluación
+                               en mm/s                             en mm/s
+         4                        0,4                                 5                    Bajo norma
+                                            Fuente: Gerard Ingeniería Acústica SpA 2016.
+
+
+De este modo, considerando los valores registrados en terreno, se demuestra que los valores
+registrados para el evento de tronadura están por debajo de los máximos establecidos por la
+norma DIN 4150-3/1999.
+
+Adicionalmente, se observa que los valores medidos son menores a los valores proyectados
+teóricamente, por lo que se demuestra que la proyección corresponde a un escenario
+altamente conservador.
+
+A modo de evidenciar la evaluación de los niveles registrados, en el Gráfico 1-1se realiza la
+representación gráfica considerando todas las bandas de frecuencia registradas en la
+medición y sus respectivos máximos por cada banda.
+
+Gráfico 1-1: Evaluación de niveles medidos en punto 4. Eje X en azul, eje Y en celeste,
+                         eje Z en marrón, valor límite en rojo.
+
+
+
+
+                                            Fuente: Gerard Ingeniería Acústica SpA 2016.
+
+
+Del gráfico anterior se observa que los niveles registrados para el evento de tronadura, están
+por debajo de los límites máximos permitidos establecidos por la normativa DIN 4150-3/1999.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                             Marzo, 2017
+Anexo 4-C - Estudio de Impacto Vibratorio                                                       Página 21 de 23
+1.8      SÍNTESIS
+
+En el presente documento se realiza un análisis de los efectos de las vibraciones generadas
+por las tronaduras y el tránsito vehicular asociado a la operación de Mina Alcaparrosa en los
+receptores sensibles cercanos al emplazamiento del Proyecto “EIA Continuidad Operacional
+Mina Alcaparrosa”, ubicado en la comuna de Tierra Amarilla, Región de Atacama.
+
+Los receptores identificados corresponden a los mencionados en el informe de Línea de base
+de vibraciones del Proyecto, para el presente análisis se utilizaron los receptores sensibles
+descritos en la Tabla 1-4. No se consideraron los puntos de fauna debido a que no existen
+normas o referencias bibliográficas que valoren o evalúen el impacto de vibraciones de
+tronadura sobre estos.
+
+Para la proyección de vibración producto de tronaduras, se consideró la normativa DIN 4150-
+3/1999, de acuerdo a los máximos establecidos, según el tipo de estructura identificada para
+los puntos en evaluación. Para las proyecciones de vibraciones por tránsito vehicular, se utilizó
+la normativa FTA – Transit Noise and Vibration Impact Assessment.
+
+Para vibración por eventos de tronadura, detallada en la Tabla 1-10, se muestra que los valores
+obtenidos están por debajo de los límites establecidos por la normativa DIN 4150-3/1999. Para
+la vibración producida por la circulación de vehículos, se comprueba que se estará bajo los
+límites de la normativa FTA.
+
+Adicionalmente, y debido a que la naturaleza del Proyecto no contempla una modificación en
+el método de explotación de la mina subterránea, se realizaron mediciones de velocidad de
+partícula en el punto 4, cuyos resultados arrojaron valores bajo los máximos permitidos por la
+norma DIN 4150-3/1999. También estos resultados demuestran que las proyecciones del nivel
+de vibración son realizadas considerando un escenario conservador.
+
+Por último, se concluye que tanto las proyecciones como mediciones de niveles de vibración
+cumplen con lo recomendado por la norma de referencia utilizada, tanto para los eventos de
+tronadura como para la vibración generada por el tránsito vehicular del Proyecto, en todos los
+puntos evaluados, incluso en los que se encuentran más cercanos a las principales rutas
+donde por el presente Proyecto genera flujo vial, es decir en los puntos evaluados en la calle
+Luis Villarroel y en el sector garita escorial.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                   Marzo, 2017
+Anexo 4-C - Estudio de Impacto Vibratorio                                             Página 22 de 23
+1.9       REFERENCIAS BIBLIOGRÁFICAS
+
+          DIN 4150-2: 1999-02 Structural Vibration “Effects of Vibration on Structure”.
+
+          FTA – Transit Noise and Vibration Impact Assessment
+
+
+1.10 INSTRUMENTAL
+
+          Analizador de tiempo real marca Svantek, modelo 958A.
+
+          Acelerómetro triaxial.
+
+
+
+
+            PATRICIO PRIEDE SÁNCHEZ                           MAX GLISSER DONOSO
+      INGENIERO CIVIL EN SONIDO Y ACÚSTICA             INGENIERO CIVIL EN SONIDO Y ACÚSTICA
+               JEFE DE PROYECTO                                 GERENTE TÉCNICO
+        GERARD INGENIERÍA ACÚSTICA SPA.                  GERARD INGENIERÍA ACÚSTICA SPA.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                        Marzo, 2017
+Anexo 4-C - Estudio de Impacto Vibratorio                                                  Página 23 de 23
+

@@ -1,0 +1,830 @@
+{
+ "entidad": "DIRECTEMAR",
+ "estadisticas": {
+  "observaciones": 253,
+  "proyectos_con_observaciones": 5,
+  "proyectos_analizados": 11,
+  "obs_por_proyecto": 50.6,
+  "por_ronda": {
+   "1": 174,
+   "2": 65,
+   "3": 14
+  },
+  "gravedad": {
+   "media": 149,
+   "alta": 72,
+   "baja": 32
+  },
+  "pct_reiteracion": 4,
+  "componentes": [
+   [
+    "medio_marino",
+    205
+   ],
+   [
+    "fauna",
+    13
+   ],
+   [
+    "geologia_geomorfologia",
+    11
+   ],
+   [
+    "residuos_sustancias",
+    10
+   ],
+   [
+    "general",
+    6
+   ],
+   [
+    "ecosistemas_acuaticos",
+    3
+   ],
+   [
+    "aguas_superficiales",
+    2
+   ],
+   [
+    "calidad_aire",
+    1
+   ]
+  ],
+  "capitulos": [
+   [
+    "descripcion_proyecto",
+    70
+   ],
+   [
+    "prediccion_impactos",
+    38
+   ],
+   [
+    "linea_base",
+    29
+   ],
+   [
+    "art11",
+    28
+   ],
+   [
+    "seguimiento",
+    20
+   ],
+   [
+    "normativa",
+    20
+   ]
+  ],
+  "sectores": [
+   [
+    "Portuaria",
+    120
+   ],
+   [
+    "Saneamiento",
+    95
+   ],
+   [
+    "Mineria",
+    33
+   ],
+   [
+    "Fabriles",
+    5
+   ]
+  ],
+  "normas": [
+   [
+    "DS 40/2014",
+    11
+   ],
+   [
+    "Guía SEA Evaluación Impacto Ambiental Art. 11 letra b)",
+    5
+   ],
+   [
+    "Circular Marítima A-52/008",
+    3
+   ],
+   [
+    "Guía SEA Área de Influencia",
+    3
+   ],
+   [
+    "EPA",
+    3
+   ],
+   [
+    "D.S. (MMA) N° 40/12 PAS N° 115",
+    2
+   ],
+   [
+    "D.S. (MMA) N° 40/12 PAS N° 111",
+    2
+   ],
+   [
+    "Ley N° 2.222 art. 142",
+    2
+   ],
+   [
+    "Res. Subpesca N° 659",
+    2
+   ],
+   [
+    "D.S. N° 90",
+    2
+   ],
+   [
+    "Guía SEA Art. 11 letra b)",
+    2
+   ],
+   [
+    "SHOA N°3201 punto 2.3.2",
+    2
+   ]
+  ],
+  "obras": [
+   [
+    "modelo descarga salmuera",
+    13
+   ],
+   [
+    "línea de base",
+    12
+   ],
+   [
+    "PVA",
+    10
+   ],
+   [
+    "dragado",
+    8
+   ],
+   [
+    "captación de agua de mar",
+    8
+   ],
+   [
+    "modelo suspensión sedimentos",
+    8
+   ],
+   [
+    "explanada de respaldo",
+    7
+   ],
+   [
+    "dragado y vertimiento",
+    7
+   ],
+   [
+    "descarga hipersalina",
+    7
+   ],
+   [
+    "emisario submarino",
+    6
+   ],
+   [
+    "modelo captación plancton",
+    6
+   ],
+   [
+    "pretratamiento de agua de mar",
+    5
+   ]
+  ],
+  "pas": [
+   [
+    "115",
+    23
+   ],
+   [
+    "111",
+    20
+   ],
+   [
+    "112",
+    1
+   ]
+  ]
+ },
+ "cobertura_pct": 76,
+ "checklist": [
+  {
+   "titulo": "Químicos y sustancias peligrosas",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Los productos químicos cuentan con autorización previa, almacenamiento seguro y hoja de datos de seguridad?",
+   "que_revisar": "El proyecto debe listar todos los productos químicos, su dosificación, concentración y frecuencia, hojas de datos de seguridad, clasificación de sustancias peligrosas, autorización previa de la Autoridad Marítima y almacenamiento seguro.",
+   "senales_de_alerta": "Químicos sin autorización; ausencia de HDS; sustancias peligrosas no declaradas.",
+   "normas": "Directiva A-52/008; Reglamento Operacional de Carga Peligrosa; Resolución A-53/003",
+   "gravedad_tipica": "media",
+   "aplica_a": "Desalinizadoras, puertos, terminales, obras de saneamiento",
+   "observaciones": 18,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Aclarar si se recepcionará y almacenará nitrato de amonio (sustancia comburente, Div. Riesgo 5.1).",
+     "cita": "Aclarar si el proyecto considera la recepción y almacenamiento de NITRATO DE AMONIO... esta es una sustancia con Clase de Peligrosidad «sustancia comburente» y División de Riesgo 5.1 de acuerdo a la NCh. 382:2017."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Aclarar razón del uso de sustancias químicas en el medio marino sin autorización previa",
+     "cita": "se requiere que el titular aclare la razón del uso de sustancias químicas en el medio marino sin previa autorización de la autoridad marítima, infringiendo el art. 142° de la Ley de Navegación"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Incorporar antecedentes de productos químicos (dosificación, concentración, frecuencia)",
+     "cita": "se requiere que el titular incorpore los antecedentes de todos los productos químicos que serán utilizados (ej. hipoclorito de sodio), especificando para ello la dosificación, concentración y frecuencia con que serán usados"
+    }
+   ]
+  },
+  {
+   "titulo": "Captación de agua de mar y fauna",
+   "componente": "fauna",
+   "pregunta": "¿La captación de agua de mar define velocidad máxima, ubicación bajo termoclina, medidas disuasivas y monitoreo trazable?",
+   "que_revisar": "El proyecto debe indicar velocidad de entrada/aducción, ubicación de la campana bajo la termoclina en marea baja, distancia al fondo, dimensiones de apertura, medidas disuasivas contra larvas/juveniles y monitoreo diario trazable de la velocidad de captación.",
+   "senales_de_alerta": "Ausencia de velocidad máxima o de monitoreo; campana sin justificar profundidad; falta de medidas contra atrapamiento de fauna.",
+   "normas": "Directivas de captación; normas de protección de fauna marina",
+   "gravedad_tipica": "media",
+   "aplica_a": "Plantas desalinizadoras, captación de agua de mar, obras de saneamiento y minería",
+   "observaciones": 8,
+   "proyectos": 4,
+   "sectores": [
+    "Fabriles",
+    "Mineria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Sistema de succión bajo la termoclina para minimizar mortalidad larvaria y afectar distribución/biomasa de plancton",
+     "cita": "La succión de agua de mar de la torre de captación submarina debe minimizar la mortalidad larvaria, por lo cual el sistema de succión deberá estar bajo la termoclina."
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir monitoreo diario de velocidad de captación con registro electrónico trazable y reportes en PSA.",
+     "cita": "se deberá considerar un monitoreo diario de la velocidad de captación, contando con un registro electrónico trazable... incluido en los reportes del Plan de Seguimiento Ambiental del Medio Marino."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar velocidad o rango del sistema de captación en operación (máx. EPA 0,15 m/s).",
+     "cita": "¿Cuál sería la velocidad o rango del sistema de captación en etapa de operación?"
+    }
+   ]
+  },
+  {
+   "titulo": "Dragado, vertimiento y morfología",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿El dragado y vertimiento cuentan con estudio geotécnico, consistencia de volúmenes y medidas de control?",
+   "que_revisar": "El proyecto debe presentar estudio geotécnico de dragado, volúmenes consistentes, metodología de vertimiento, manejo del excedente, medidas de control de resuspensión, alternativas de contención de sedimentos y consistencia de coordenadas de descarga.",
+   "senales_de_alerta": "Volúmenes inconsistentes; ausencia de estudio geotécnico; vertimiento sin área definida.",
+   "normas": "Lineamientos SHOA; directrices de dragado y vertimiento",
+   "gravedad_tipica": "media",
+   "aplica_a": "Dragados, rellenos, explanadas, obras portuarias",
+   "observaciones": 23,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Indicar si el material de la Explanada de Servicio del Terminal Graneles Limpios será vertido al mar; volumen, características y metodología.",
+     "cita": "Si el material extraído de la Explanada de Servicio del Terminal de Graneles Limpios será vertido en el mar en forma anexa al material obtenido en la actividad de dragado. De ser así, indicar volumen (m³), características físico-químicas y "
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Caracterizar el área de vertimiento (solo estación CH5 en lugar de dragado).",
+     "cita": "De las características y composición de la materia, el actual proyecto sólo contempló una estación de muestreo en el lugar de dragado (estación CH5), sin embargo, el área de vertimiento no fue caracterizada."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Evaluar escenarios sin cortina anti-turbidez o con inefectividad de contención",
+     "cita": "los escenarios presentados abarcaron sólo el uso de cortina anti- turbidez, por lo que se requiere que se atienda, de igual forma, la posibilidad en el caso que no sea posible el uso de estas barreras o no se logre la efectividad de la cont"
+    }
+   ]
+  },
+  {
+   "titulo": "Planes de contingencia y derrames",
+   "componente": "medio_marino",
+   "pregunta": "¿Existen planes de contingencia aprobados para derrames, hidrocarburos y otras sustancias, con aviso a la Autoridad Marítima?",
+   "que_revisar": "El proyecto debe contar con contenedores de respuesta ante derrames, plan de contingencia para hidrocarburos y otras sustancias, aviso inmediato a la Autoridad Marítima Local, apoyo de empresa OSR acreditada y planes de emergencia aprobados para embarcaciones.",
+   "senales_de_alerta": "Ausencia de plan de contingencia; falta de aviso a Autoridad Marítima; contenedores incompletos.",
+   "normas": "Resolución A-53/003; directivas de planes de contingencia",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Puertos, terminales, obras marinas y embarcaciones",
+   "observaciones": 16,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Tramitar Plan de Contingencia para Control de Derrames de Hidrocarburos con anexo de sustancias (harina, granos, hormigón, fertilizantes).",
+     "cita": "Se deberá tramitar para aprobación con la Autoridad Marítima un «Plan de Contingencia para el Control de Derrames de Hidrocarburos...» de acuerdo a los lineamientos de la Directiva DGTM Y MM. ORD. N° A-53/003... Además, se deberá incluir un"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Detalle tipo y número de materiales para contención y recuperación de derrames en el Atracadero.",
+     "cita": "se almacenarán en un contenedor, equipos para la contención y recuperación de derrames al medio marino... no se entrega detalle del tipo y número de materiales considerados."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Identificar medidas de contención y plan de acción ante derrames en interfases muelle-atracadero y atracadero-nave.",
+     "cita": "no se identifican medidas de contención ni del Plan de Acción ante eventuales derrames de hidrocarburos en las interfases muelle-atracadero ni atracadero-nave."
+    }
+   ]
+  },
+  {
+   "titulo": "Emisario, difusores y medición de descarga",
+   "componente": "medio_marino",
+   "pregunta": "¿El emisario y sus difusores cuentan con medición, verificación y registro trazable de caudales y concentración?",
+   "que_revisar": "El proyecto debe especificar número, ubicación y georreferenciación de difusores, caudal y concentración de sólidos disueltos, medición en tiempo real/diaria, inspecciones semestrales y verificación anual del emisario.",
+   "senales_de_alerta": "Inconsistencia entre número de difusores y cartografía; ausencia de medición o registro trazable; falta de inspecciones programadas.",
+   "normas": "Directrices de emisario; Resolución Exenta N°223/2015",
+   "gravedad_tipica": "media",
+   "aplica_a": "Desalinizadoras, plantas de tratamiento, obras de saneamiento",
+   "observaciones": 9,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Especificar dosificación, concentración y frecuencia de hipoclorito de sodio y evaluar descarga accidental; requiere autorización.",
+     "cita": "se deberá especificar la dosificación, concentración y frecuencia con que será utilizado este producto en el medio marino, además de evaluar la posibilidad de una descarga accidental al mar."
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Verificar hermeticidad del emisario y difusores anualmente; mantener inspección semestral de tubería de dosificación de hipoclorito.",
+     "cita": "verificar la hermeticidad del emisario y la correcta operación de los difusores en forma anual... mantener el programa de inspección semestral de la tubería de dosificación de hipoclorito..."
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Incorporar medición en tiempo real de caudales dispensados por emisario",
+     "cita": "Se solicita al titular incorporar medición en tiempo real de caudales dispensados por emisario, en función de la relevancia de tal información para la Modelación de la Pluma de Descarga propuesta en EIA."
+    }
+   ]
+  },
+  {
+   "titulo": "Ecosistemas acuáticos y fauna",
+   "componente": "ecosistemas_acuaticos",
+   "pregunta": "¿El proyecto evalúa impactos sobre comunidades bentónicas, planctónicas, algas y recursos hidrobiológicos?",
+   "que_revisar": "El proyecto debe georreferenciar puntos rocosos, perforaciones y tronaduras respecto de praderas marinas y concesiones de acuicultura, evaluar impactos de salmuera sobre comunidades bentónicas/planctónicas/algas y establecer que no afectará recursos hidrobiológicos.",
+   "senales_de_alerta": "Ausencia de georreferenciación; impactos no evaluados; proximidad a concesiones sin medidas.",
+   "normas": "Directrices de protección de ecosistemas marinos",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Desalinizadoras, puertos, obras portuarias",
+   "observaciones": 9,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Ubicación georeferenciada de puntos rocosos, perforaciones y tronaduras respecto de praderas y concesiones de acuicultura.",
+     "cita": "es relevante conocer la ubicación georeferenciada de estos puntos rocosos y su emplazamiento respecto de las praderas de Zostera chilensis, macroalgas Laminariales y concesiones de acuicultura aledañas."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Evaluar impacto de la salmuera sobre abundancia, reclutamiento y crecimiento de algas Laminariales.",
+     "cita": "El Titular no identifica los impactos resultantes de la descarga de salmuera sobre las comunidades bentónicas y planctónicas de la zona. Se debe evaluar el impacto de la salmuera sobre la abundancia, tasa de reclutamiento y de crecimiento d"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "No posible establecer que el emplazamiento no afectará recursos hidrobiológicos de actividades operativas (ostión, pectinidos, acuicultura Carrizal).",
+     "cita": "no es posible establecer que el emplazamiento de las instalaciones terrestres... no afectará los recursos hidrobiológicos de las actividades descritas como antecedentes... los estudios de suspensión de sedimentos... denotan una afectación d"
+    }
+   ]
+  },
+  {
+   "titulo": "Caracterización y toxicidad del efluente",
+   "componente": "medio_marino",
+   "pregunta": "¿El efluente se caracteriza con bioensayos agudos y crónicos y se acredita su nocividad según la normativa?",
+   "que_revisar": "El proyecto debe caracterizar el efluente en máxima operación, incluir bioensayos agudos y crónicos sobre especies endémicas/locales y acreditar los requisitos técnicos de nocividad para el PAS.",
+   "senales_de_alerta": "Falta de bioensayos; caracterización incompleta; ausencia de acreditación de nocividad.",
+   "normas": "Normativa de emisiones; directrices de nocividad de efluentes",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Desalinizadoras, plantas de tratamiento, obras de saneamiento",
+   "observaciones": 6,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Caracterizar la descarga según literal d) art. 115 RSEIA con bioensayos agudos y crónicos sobre especies locales en condición más desfavorable.",
+     "cita": "caracterizar la descarga respecto a su nocividad de acuerdo a lo indicado en el literal d) del Artículo 115 del RSEIA, desarrollando para ello bioensayos de toxicidad aguda y crónica sobre especies locales..."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Presentar caracterización completa del efluente (hipoclorito y otros) con análisis de toxicidad aguda y crónica.",
+     "cita": "se requiere que el titular presente una completa caracterización del efluente considerando estos últimos en su grado de nocividad, persistencia y predicción... análisis de toxicidad aguda y crónica para las especies como erizo, huiro negro,"
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "No se acogen antecedentes; estudios de toxicidad aguda y crónica de especies marinas endémicas",
+     "cita": "No se acogen los antecedentes presentados por el titular, siendo necesario realizar estudios que puedan establecer la toxicidad del efluente, mediante bioensayos de toxicidad aguda y crónica de especies marinas endémicas del sector de influ"
+    }
+   ]
+  },
+  {
+   "titulo": "Producto secundario y general",
+   "componente": "general",
+   "pregunta": "¿El proyecto especifica cantidad de producto secundario, destino final y descripción de estanques/suministro?",
+   "que_revisar": "El proyecto debe indicar cantidad concreta de producto secundario requerida mensualmente, destino final si no hay interesados locales, descripción de estanques de combustible y suministro a naves menores.",
+   "senales_de_alerta": "Producto secundario sin cuantificar; estanques sin coordenadas; suministro sin detalle.",
+   "normas": "Normativa de residuos y productos secundarios",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Fabriles, puertos, terminales",
+   "observaciones": 6,
+   "proyectos": 3,
+   "sectores": [
+    "Fabriles",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Indicar número, capacidad, coordenadas y método de detección de fugas de estanques de combustible.",
+     "cita": "Respecto a los estanques subterráneos que abastecerán de combustible diésel... se solicita indicar: número, capacidad (m³) y coordenadas de emplazamiento."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Especificar manguera, distancia máxima camión-nave y número de faenas de combustible por mes.",
+     "cita": "se solicita especificar: características de la manguera flexible a utilizar (material, diámetro en pulgadas), distancia máxima entre el camión cisterna y las naves y número de faenas de combustible a efectuar por mes."
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Explicar uso o disposición final de la sal si no hay interesados locales",
+     "cita": "Explicar en detalle cual será el uso o disposición final que tendrá la sal en caso de no existir interesados locales en la adquisición del concentrado de sal."
+    }
+   ]
+  },
+  {
+   "titulo": "Modelación de dispersión y validación estadística",
+   "componente": "medio_marino",
+   "pregunta": "¿La modelación de plumas (salmuera, sedimentos, cloro) incorpora campos hidrodinámicos, módulos de entrada/salida y validación estadística?",
+   "que_revisar": "El EIA debe presentar modelos con campos hidrodinámicos asociados a cada escenario, módulos de entrada/salida, validación estadística (MAE/RMS), escenarios desfavorables, y representar capas de fondo y superficial según la actividad.",
+   "senales_de_alerta": "Modelación sin campos hidrodinámicos; ausencia de validación estadística; figuras sin rotular o inconsistentes.",
+   "normas": "Directrices de modelación de plumas; lineamientos de autoridad marítima",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Desalinizadoras, dragados, vertimientos, pilotes, obras portuarias",
+   "observaciones": 38,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Analizar cambios en patrones sedimentarios e hidrodinámicos en toda la bahía Chasco, no solo en el área puntual.",
+     "cita": "se tendrán que analizar los cambios en los patrones sedimentarios e hidrodinámicos en la circulación en toda la bahía Chasco, no sólo asociado al área puntual donde se proyecta a la construcción de la explanada del Terminal Multipropósito."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Realizar estimación de componentes verticales de velocidad de corriente en áreas directas de las obras.",
+     "cita": "La descripción y caracterización de los patrones dispersivos y difusivos... fue realizado en áreas aledañas y no en las áreas directas donde operarán las obras... debió haber sido realizado... configurando... la estimación de las componente"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Reevaluar predicción y evaluación de dispersión de pluma salina con valores medios y extremos y batimetría de precisión.",
+     "cita": "Se requiere que el titular reevalúe la predicción y evaluación de los impactos ambientales asociados a la dispersión de la pluma salina, poniendo especial énfasis a la evolución de la descarga, usando para ello los valores medios y extremos"
+    }
+   ]
+  },
+  {
+   "titulo": "Programa de vigilancia ambiental (PVA)",
+   "componente": "medio_marino",
+   "pregunta": "¿El PVA cubre toda la vida útil, mantiene estaciones y parámetros de la línea base y cumple la normativa de informes?",
+   "que_revisar": "El PVA debe tener frecuencia semestral (construcción y operación), mantener número de estaciones y transectas, medir parámetros fisicoquímicos de columna de agua y sedimentos, comparar con guías internacionales y cumplir la Resolución Exenta N°223/2015.",
+   "senales_de_alerta": "PVA sin cobertura de vida útil; parámetros incompletos; informes sin formato normativo.",
+   "normas": "Resolución Exenta N°223/2015; guías de calidad de agua",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los proyectos con obras marinas",
+   "observaciones": 16,
+   "proyectos": 2,
+   "sectores": [
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Plan de Seguimiento Ambiental en cuerpo receptor: monitoreo continuo SST, OD, turbidez; 3 estaciones + control; detención si >400 mg/L",
+     "cita": "se deberá implementar un Plan de Seguimiento Ambiental en el cuerpo receptor del área de influencia del proyecto. El plan deberá considerar un monitoreo continuo en la columna de agua de los parámetros sólidos suspendidos totales, oxígeno d"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Reconsiderar duración del Plan de Vigilancia Ambiental durante la vida útil del proyecto",
+     "cita": "el Titular debe reconsiderar la duración del PVA durante la vida útil del proyecto"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Reconsiderar duración del PVA durante la vida útil del proyecto",
+     "cita": "el Titular debe reconsiderar la duración del PVA durante la vida útil del proyecto"
+    }
+   ]
+  },
+  {
+   "titulo": "Línea base oceanográfica completa",
+   "componente": "medio_marino",
+   "pregunta": "¿La línea base incluye temperatura, salinidad, oxígeno disuelto y datos digitales de todas las campañas?",
+   "que_revisar": "El proyecto debe incluir coordenadas de estaciones, datos digitales de oceanografía de todas las campañas (invierno/verano), justificación de estaciones, y valores correctos de salinidad, densidad y corrientes.",
+   "senales_de_alerta": "Datos ausentes o inconsistentes; estaciones sin justificar; figuras mal rotuladas.",
+   "normas": "Lineamientos SHOA; especificaciones técnicas de correntometría",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con obras marinas y línea base oceanográfica",
+   "observaciones": 13,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Completar datos de temperatura, salinidad y oxígeno disuelto en agua de mar (campaña primavera 2021).",
+     "cita": "Faltan los datos de temperatura, salinidad y oxígeno disuelto en agua de mar de la campaña de primavera 2021."
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Autorización Autoridad Marítima para Rodamina WT",
+     "cita": "respecto al punto 4 \"Dispersión\" se debe informar al titular que requiere la autorización de la Autoridad Marítima para utilizar el trazador químico Rodamina WT."
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Adjuntar datos digitales de registros invierno y verano (oceanografía física)",
+     "cita": "Se requiere que el titular adjunte los datos digitales correspondientes a los registros de la campaña de invierno y verano, para la componente oceanografía física."
+    }
+   ]
+  },
+  {
+   "titulo": "Tipología de ingreso y encuadre normativo",
+   "componente": "general",
+   "pregunta": "¿El proyecto justifica adecuadamente su tipología de ingreso al SEIA y las categorías aplicables según la normativa sectorial?",
+   "que_revisar": "El EIA/DIA debe identificar y justificar la tipología de ingreso (y tipologías secundarias) aplicable a las obras portuarias/marinas, incluyendo obras de ingreso, efluentes y actividades, y verificar si corresponde el ingreso por SEIA o por otro procedimiento.",
+   "senales_de_alerta": "Justificación genérica o ausente de tipología; contradicción entre naturaleza de las obras y la vía de ingreso; omisión de categorías aplicables.",
+   "normas": "RSEIA; Ley 19.300; guías de ingreso SEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos portuarios, mineros, saneamiento y fabriles con obras marinas",
+   "observaciones": 4,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "2",
+     "resumen": "Considerar literal o.3 como vía de ingreso al SEIA para el proyecto",
+     "cita": "Se solicita al titular considerar literal o.3 como vía de ingreso al SEIA."
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar motivo por el cual no se consideró el literal f) del artículo 3 del RSEIA entre las tipologías secundarias.",
+     "cita": "se solicita aclarar el motivo por el cual no se consideró el literal f) del artículo 3 del RSEIA entre las tipologías secundarias aplicables al proyecto."
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Incluir literal f) como tipología secundaria aplicable al proyecto",
+     "cita": "Por lo anterior, se solicita incluir literal f) como tipología secundaria del proyecto."
+    }
+   ]
+  },
+  {
+   "titulo": "Ruido, vibraciones y pilotes",
+   "componente": "ruido_vibraciones",
+   "pregunta": "¿El proyecto identifica impactos de ruido y vibraciones por hincado de pilotes y medidas ambientales?",
+   "que_revisar": "El proyecto debe identificar impactos de ruido por hincado de pilotes, modelar emisión de partículas y campo hidrodinámico, y describir medidas ambientales para la instalación de pilotes.",
+   "senales_de_alerta": "Ausencia de evaluación de ruido; pilotes sin medidas ambientales.",
+   "normas": "Directrices de hincado de pilotes",
+   "gravedad_tipica": "media",
+   "aplica_a": "Obras portuarias, pilotes, obras de saneamiento",
+   "observaciones": 2,
+   "proyectos": 2,
+   "sectores": [
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Identificar impactos del ruido generado por el hincado de pilotes en la etapa de construcción.",
+     "cita": "El proyecto no identifica los impactos resultantes del ruido generado por el hincado de pilotes durante la etapa de construcción."
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Medidas ambientales durante construcción del muelle provisorio para pilotes",
+     "cita": "indicar las medidas ambientales que se adoptarán durante la etapa de construcción del muelle, para prevenir la generación de impactos sobre el ecosistema marino y cualquier modificación natural del fondo marino"
+    }
+   ]
+  },
+  {
+   "titulo": "Calidad documental y consistencia",
+   "componente": "general",
+   "pregunta": "¿El documento está libre de inconsistencias, figuras mal rotuladas y citas de guías vigentes?",
+   "que_revisar": "El proyecto debe tener figuras correctamente rotuladas, índices sin repeticiones, escalas y unidades claras, redacción clara, guías vigentes citadas y resultados coherentes.",
+   "senales_de_alerta": "Figuras mal rotuladas; índices con repeticiones; guías obsoletas.",
+   "normas": "Estándares de redacción de EIA/DIA",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Todos los proyectos",
+   "observaciones": 15,
+   "proyectos": 1,
+   "sectores": [
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Considerar condiciones extremas (valores máximos y mínimos) en las tres modelaciones",
+     "cita": "En las tres modelaciones presentadas, se debe considerar condiciones extremas, para lo cual se requiere usar valores máximos y mínimos que permitan la potencial identificación de los peores escenarios de daño ambiental."
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Definir conceptos de Tabla 2.2 y discutir variabilidad temporal",
+     "cita": "Se requiere que el titular defina los conceptos detallados en la Tabla 2.2: \"Ciclo medio diario de la marea\", \"Ciclo medio diario del viento\", \"Ciclo máximo diario de viento\"."
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Discutir variabilidad temporal de figura 3.1",
+     "cita": "Se solicita al titular discutir respecto a la variabilidad temporal de la figura 3.1."
+    }
+   ]
+  },
+  {
+   "titulo": "Oceanografía y estudios de campo",
+   "componente": "medio_marino",
+   "pregunta": "¿Los estudios oceanográficos (corrientes, mareas, vientos) están aprobados, en tramitación o se indica su estado?",
+   "que_revisar": "El proyecto debe adjuntar permisos SHOA de estudios con valor oceanográfico, información completa de registros en simultaneidad de fechas, climas de oleaje y viento operacional y extremo, y estado de tramitación.",
+   "senales_de_alerta": "Estudios sin permisos; registros incompletos; ausencia de climas de oleaje/viento.",
+   "normas": "Lineamientos SHOA; especificaciones técnicas de correntometría",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con obras marinas y línea base oceanográfica",
+   "observaciones": 7,
+   "proyectos": 1,
+   "sectores": [
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Ajustar línea de base oceanográfica al área de influencia directa del proyecto",
+     "cita": "Los antecedentes fundados, consistentes en el establecimiento de la Línea de base, a partir de la caracterización de los elementos del medio de tipo oceanografía física, no se ajusta al área de influencia directa del proyecto"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Adjuntar permisos SHOA para oleaje, correntometría euleriana y lagrangiana y viento con valor oceanográfico.",
+     "cita": "se requiere que el Titular adjunte los permisos correspondientes a las resoluciones de los siguientes estudios: oleaje, correntometría euleriana y lagrangiana y viento, con «valor oceanográfico»."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Adjuntar información de registros de oceanografía física en simultaneidad de fechas y totalidad de registros.",
+     "cita": "De los registros de las variables de oceanografía física desarrollados para la Línea de Base, se requiere que el Titular adjunte similar información que la contenida en el informe técnico, en simultaneidad de fechas y en la totalidad de los"
+    }
+   ]
+  },
+  {
+   "titulo": "Servidumbre de paso y borde costero",
+   "componente": "general",
+   "pregunta": "¿El proyecto respeta la servidumbre de paso, la morfología del borde costero y la proximidad a concesiones?",
+   "que_revisar": "El proyecto debe respetar la franja de servidumbre de paso en construcción y operación, no alterar la morfología del borde costero fuera de la concesión y considerar proximidad a concesiones de acuicultura u otros usos costeros.",
+   "senales_de_alerta": "Obras fuera de concesión; ausencia de respeto a servidumbre; proximidad sin medidas.",
+   "normas": "Normativa de servidumbre de paso; directrices de borde costero",
+   "gravedad_tipica": "media",
+   "aplica_a": "Obras portuarias, saneamiento, minería",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Evaluar proximidad de explanada a Concesión de Acuicultura Carrizal",
+     "cita": "la explanada proyectada se encuentra a menos de 10 m de la Concesión de Acuicultura \"Carrizal\" otorgada bajo la Res. Subpesca N° 659"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Evaluar proximidad de la explanada a la Concesión de Acuicultura Carrizal (<10 m)",
+     "cita": "la explanada proyectada se encuentra a menos de 10 m de la Concesión de Acuicultura \"Carrizal\" otorgada bajo la Res. Subpesca N° 659 de fecha 07 de marzo de 2018"
+    }
+   ]
+  }
+ ]
+}

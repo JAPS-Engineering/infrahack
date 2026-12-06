@@ -1,0 +1,1021 @@
+{
+ "entidad": "SEREMI Salud",
+ "estadisticas": {
+  "observaciones": 2571,
+  "proyectos_con_observaciones": 29,
+  "proyectos_analizados": 30,
+  "obs_por_proyecto": 88.7,
+  "por_ronda": {
+   "1": 1641,
+   "2": 608,
+   "3": 322
+  },
+  "gravedad": {
+   "baja": 420,
+   "media": 1719,
+   "alta": 432
+  },
+  "pct_reiteracion": 5,
+  "componentes": [
+   [
+    "residuos_sustancias",
+    1424
+   ],
+   [
+    "calidad_aire",
+    514
+   ],
+   [
+    "ruido_vibraciones",
+    157
+   ],
+   [
+    "general",
+    123
+   ],
+   [
+    "hidrogeologia",
+    114
+   ],
+   [
+    "aguas_superficiales",
+    90
+   ],
+   [
+    "geologia_geomorfologia",
+    38
+   ],
+   [
+    "medio_humano",
+    29
+   ]
+  ],
+  "capitulos": [
+   [
+    "pas",
+    1135
+   ],
+   [
+    "normativa",
+    526
+   ],
+   [
+    "descripcion_proyecto",
+    444
+   ],
+   [
+    "art11",
+    155
+   ],
+   [
+    "prediccion_impactos",
+    109
+   ],
+   [
+    "medidas",
+    89
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    2571
+   ]
+  ],
+  "normas": [
+   [
+    "D.S. N°144/61",
+    67
+   ],
+   [
+    "D.S. N°38/11",
+    57
+   ],
+   [
+    "RSEIA art. 140",
+    37
+   ],
+   [
+    "RSEIA art. 138",
+    30
+   ],
+   [
+    "D.S. Nº 43/2015 del MINSAL",
+    30
+   ],
+   [
+    "Ley 19.300 art. 11",
+    25
+   ],
+   [
+    "DS 43/2015",
+    25
+   ],
+   [
+    "PAS 140",
+    23
+   ],
+   [
+    "DS 95 art. 5 letra a)",
+    20
+   ],
+   [
+    "D.S. 148/03",
+    18
+   ],
+   [
+    "DS 148/2003",
+    15
+   ],
+   [
+    "PAS 142",
+    12
+   ]
+  ],
+  "obras": [
+   [
+    "relleno sanitario",
+    87
+   ],
+   [
+    "PTAS",
+    72
+   ],
+   [
+    "emisiones atmosféricas",
+    37
+   ],
+   [
+    "fundición",
+    30
+   ],
+   [
+    "sistemas de aguas servidas",
+    27
+   ],
+   [
+    "sector mina",
+    23
+   ],
+   [
+    "planta de tratamiento de RILES",
+    22
+   ],
+   [
+    "plantas de tratamiento de aguas servidas",
+    21
+   ],
+   [
+    "planta desaladora",
+    21
+   ],
+   [
+    "relleno de madera",
+    21
+   ],
+   [
+    "sustancias peligrosas",
+    20
+   ],
+   [
+    "sistemas de manejo de lodos",
+    18
+   ]
+  ],
+  "pas": [
+   [
+    "140",
+    327
+   ],
+   [
+    "138",
+    319
+   ],
+   [
+    "142",
+    175
+   ],
+   [
+    "141",
+    111
+   ],
+   [
+    "139",
+    99
+   ],
+   [
+    "126",
+    72
+   ],
+   [
+    "161",
+    26
+   ],
+   [
+    "145",
+    23
+   ]
+  ]
+ },
+ "cobertura_pct": 99,
+ "checklist": [
+  {
+   "titulo": "Calidad de aire: línea base, inventario y modelación",
+   "componente": "calidad_aire",
+   "pregunta": "¿La línea base, el inventario de emisiones y la modelación de dispersión son completos, consistentes y representativos, incluyendo receptores y aportes preexistentes?",
+   "que_revisar": "Línea base (≥1 año o estaciones), factores de emisión, humedad/densidad/esponjamiento, fuentes estacionarias y móviles, grupos electrógenos, modelación con estación meteorológica representativa, receptores (incluidos campamentos y eventuales), saturación de zona y efectos acumulativos.",
+   "senales_de_alerta": "Inventario incompleto o inconsistente entre capítulos, modelación sin receptores o sin saturación preexistente, estaciones meteorológicas no representativas, ausencia de datos de medición.",
+   "normas": "NCh 1333, DS 138/05, guías SEA de calidad del aire",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería y obras con emisiones de material particulado",
+   "observaciones": 275,
+   "proyectos": 23,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar medidas de mitigación de NO2 con evaluación de eficiencia y medios verificadores",
+     "cita": "se observa una superación del 80% de la norma, por concentración de 1 hora de NO2; por lo cual se indica que deberá presentar medidas de mitigación para sus emisiones de NO2, con su respectiva evaluación de eficiencia de esta, y medios veri"
+    },
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar medidas adicionales para reducir aporte del proyecto en polígono saturado (María Elena).",
+     "cita": "el proponente deberá considerar medidas adicionales a las propuestas, que permitan reducir el aporte del proyecto en el polígono saturado (María Elena), a efecto de minimizar la exposición de la población"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Modelo meteorológico 2016 no idóneo para Guayacán; subestima concentraciones por no representar ciclo diario de dirección del viento",
+     "cita": "el modelo meteorológico 2016 empleado, no es el más idóneo para realizar la modelación de la calidad del aire... debido a que el modelo no representa bien el ciclo diario de la dirección del viento"
+    }
+   ]
+  },
+  {
+   "titulo": "Sustancias peligrosas: almacenamiento, clasificación y autorizaciones",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Las sustancias peligrosas están clasificadas, almacenadas y autorizadas?",
+   "que_revisar": "Cantidades máximas por clase, HDS legibles, bodegas/estanques/silos con distanciamientos, ventilación, contención de derrames, extinción, cuadro consolidado, autorizaciones sanitarias, cal viva/nitrato de amonio/polvorines, estanques y contención.",
+   "senales_de_alerta": "HDS ilegibles, almacenamiento sin distanciamiento, sin autorización sanitaria, sin contención de derrames.",
+   "normas": "DS 43/2015, DS 594/1999",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería y sectores con almacenamiento de sustancias peligrosas",
+   "observaciones": 270,
+   "proyectos": 23,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Actualización Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Informar si se utilizan pilas de cianuración; etapa, caracterización química y test de precipitación sintética",
+     "cita": "informar si, en el presente proyecto se utilizaran producto de su proceso productivo pilas de cianuración"
+    },
+    {
+     "proyecto": "Actualización Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Informar si se utilizan pilas de cianuración; etapa; caracterización química y test de precipitación sintética (Hg, CN-, As)",
+     "cita": "se deberá informar en qué etapa del proyecto se utilizaran, además de presentar la caracterización química y test de precipitación sintética"
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Señalar si considera pilas de cianuración; etapa, caracterización química y test de precipitación sintética (Hg, CN-, As) con laboratorios acreditados.",
+     "cita": "señale si su proyecto considera contar con pilas de cianuración, de ser así, se deberá informar en qué etapa del proyecto se utilizaran, presentar la caracterización química y test de precipitación sintética"
+    }
+   ]
+  },
+  {
+   "titulo": "General: instalaciones, documentación, consistencia y cumplimiento",
+   "componente": "general",
+   "pregunta": "¿El EIA describe todas las instalaciones, etapas y cierre, y cumple normativa?",
+   "que_revisar": "Descripción de instalaciones y actividades por etapa, cuadro resumen, explosivos/talleres/chancado/acopios, estado de avance de obras, piscina de emergencia, calificación industrial (B32/04), área de influencia, consistencia documental, anexos, plan de cumplimiento, contingencias, normativa vigente, tablas por fase.",
+   "senales_de_alerta": "Documentación inconsistente, instalaciones no descritas, normativa vencida, anexos inconsistentes.",
+   "normas": "DS 43/2015, DS 594/1999, Circular B32/04/2020",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los proyectos en SEIA",
+   "observaciones": 159,
+   "proyectos": 22,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar antecedentes técnicos que acrediten cumplimiento del DS Nº43/2015 del MINSAL (requisitos constructivos, distanciamiento y control de externalidades).",
+     "cita": "se deberá presentar al menos, la siguiente información"
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Describir manejo de estériles y evaluar impacto de DAR (depósito Donoso).",
+     "cita": "el proponente deberá describir en detalle el manejo de los estériles que se generarán... y evaluar el impacto ambiental del potencial generador de DAR..."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Pronunciamiento pendiente hasta aclarar observaciones de calidad de aire, ruido ambiental y campos electromagnéticos.",
+     "cita": "Referente al análisis sobre los impactos, presentada en el capitulo 5, esta Autoridad dejará pendiente el pronunciamiento hasta que las observaciones realizadas a los informes relacionados a la calidad de aire, ruido ambiental y campos elec"
+    }
+   ]
+  },
+  {
+   "titulo": "Residuos no peligrosos y relleno sanitario",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Se manejan residuos no peligrosos y relleno sanitario conforme a normativa?",
+   "que_revisar": "Clasificación DS 148/2003, cuantificación por fase, sitios de almacenamiento autorizados, relleno sanitario (emplazamiento, impermeabilización, celdas, drenaje, lixiviados, cierre, biogás, monitoreo, baños), PAS 140/141, REP, neumáticos, estimación y proyección.",
+   "senales_de_alerta": "Relleno sin antecedentes de emplazamiento, sin balance hídrico, residuos sin cuantificación, sin autorización.",
+   "normas": "DS 189/2008, DS 148/2003, PAS 140/141",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con disposición final de residuos sólidos",
+   "observaciones": 321,
+   "proyectos": 21,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar todos los antecedentes del PAS 141, balance hídrico que demuestre ausencia de lixiviados e población proyectada.",
+     "cita": "deberá presentar todos los antecedentes técnicos y formales del presente PAS para su evaluación, además de incorporar el balance hídrico que demuestre que no existirá generación de lixiviados e indicar la población proyectada."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Habilitar al menos un sitio temporal por área (Chacay, Chacay-Mauro, Mauro, Mauro-Punta Chungo, Punta Chungo) para RSD de construcción.",
+     "cita": "se requiere que habilite a lo menos un sitio temporal por área (Chacay, Chacay-Mauro, Mauro, Mauro-Punta Chungo, Punta Chungo) para dar adecuado manejo a los residuos sólidos asimilables a domésticos generados en etapa de construcción."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Diseñar sitios con características constructivas sanitarias (cobertura, piso lavable, contención derrames, área lavado, cierre perimetral, ventilación, retiro diario, frecuencia ≥3 veces/semana).",
+     "cita": "deberá cumplir con las características constructivas según la normativa sanitaria aplicable (tipo de cobertura, piso lavable, sistema de contención de derrames y área de lavado... cierre perimetral propio, sistema de ventilación, retiro dia"
+    }
+   ]
+  },
+  {
+   "titulo": "Residuos peligrosos: caracterización, almacenamiento y disposición",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Los residuos peligrosos se caracterizan, cuantifican, almacenan y disponen conforme a normativa?",
+   "que_revisar": "Caracterización química/física acreditada, peligrosidad, infraestructura de almacenamiento (piso, cubierta, cierre, distanciamiento), derrames, neumáticos fuera de uso, taller de mantención, mitigación, disposición final, registro y trazabilidad.",
+   "senales_de_alerta": "Residuos sin caracterización, almacenamiento sin piso/cubierta, neumáticos sin condiciones sanitarias, sin registro de envíos.",
+   "normas": "DS 148/2003, DS 594/1999",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería y faenas con residuos peligrosos",
+   "observaciones": 299,
+   "proyectos": 20,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Llevar RESPEL diariamente a patio o autorizar sitios de tránsito; revisar plan de manejo DS 148",
+     "cita": "los residuos peligrosos deben ser llevados diariamente a patio de almacenamiento de residuos peligrosos o deberá autorizar los sitios de transito para almacenamiento temporal este tipo de residuos, dado lo anterior debe revisar y actualizar"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Llevar RESPEL diariamente a patio o autorizar sitios de tránsito; revisar plan de manejo DS 148",
+     "cita": "los residuos peligrosos deben ser llevados diariamente a patio de almacenamiento de residuos peligrosos o deberá autorizar los sitios de transito para almacenamiento temporal este tipo de residuos, dado lo anterior debe revisar y actualizar"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Llevar RESPEL diariamente a patio o autorizar sitios de tránsito; revisar plan de manejo DS 148",
+     "cita": "los residuos peligrosos deben ser llevados diariamente a patio de almacenamiento de residuos peligrosos o deberá autorizar los sitios de transito para almacenamiento temporal este tipo de residuos, dado lo anterior debe revisar y actualizar"
+    }
+   ]
+  },
+  {
+   "titulo": "Calidad de aire: medidas de control de emisiones",
+   "componente": "calidad_aire",
+   "pregunta": "¿Las medidas de control de polvo y emisiones están cuantificadas, justificadas y verificadas durante toda la vida útil?",
+   "que_revisar": "Humectación/supresores de caminos, cobertura de chancado/correas/chutes, balance hídrico, kmz tratados, frecuencia, registro diario, eficiencias por contaminante, planimetrías y compromisos de verificación.",
+   "senales_de_alerta": "Medidas sin eficiencia ni frecuencia, humectación sin balance hídrico, caminos sin registro, ausencia de compromiso de monitoreo.",
+   "normas": "NCh 1333, DS 148/2003",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Caminos, acopios, excavación y transferencia de material",
+   "observaciones": 176,
+   "proyectos": 20,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar antecedentes que aseguren medidas suficientes para control de emisiones por humectación; medidas complementarias y programa de mantención si no es suficiente.",
+     "cita": "se solicita presentar antecedentes adicionales que aseguren que las medidas a considerar serán suficientes para el control de emisiones."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar frecuencia y volúmenes de agua, localización de caminos, programa de humectación al menos 4 veces al día y registro diario.",
+     "cita": "Indicar frecuencia y volúmenes de agua a aplicar en los frentes de trabajo y caminos de acceso no pavimentados... al menos 4 veces al día... registro diario..."
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar medidas anexas para reducir emisiones en fase operación (Las Condes), corregir cálculo línea base.",
+     "cita": "el titular deberá indicar medidas anexas a las propuestas en el EIA, reduciendo las emisiones de esta fase, de tal forma que no afecten a la Región Metropolitana o de Valparaíso"
+    }
+   ]
+  },
+  {
+   "titulo": "Aguas servidas y PTAS",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Los sistemas de tratamiento de aguas servidas cumplen normativa y se manejan correctamente?",
+   "que_revisar": "PAS 138, caudales, dotación, plano de planta/elevación, memoria descriptiva y de cálculo, disposición final, reúso, infiltración, riesgo sanitario por aerosoles, vectores, baños químicos, monitoreo, contingencias, disposición en plantas autorizadas.",
+   "senales_de_alerta": "PTAS sin caudales o planos, infiltración sin ensayo, vectores sin control, sin autorización sanitaria.",
+   "normas": "DS 594/1999, PAS 138",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Campamentos, faenas mineras y obras con aguas servidas",
+   "observaciones": 292,
+   "proyectos": 19,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Presentar antecedentes técnicos y formales del PAS 141 solicitados en Oficios 0901/2023 y 0478/2024, Circular B32/014 y DS 189/08.",
+     "cita": "Se reitera nuevamente al titular que debe presentar todos los antecedentes técnicos y formales del presente PAS solicitados en el Oficio Nº 0901/2023 y 0478/2024, de pronunciamientos al EIA por parte de esta Autoridad Sanitaria y en concord"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Acreditar estudio estratigráfico del terreno de drenes/zanjas de infiltración para 6 instalaciones de faena.",
+     "cita": "el titular deberá acreditar en el marco de este proceso, un estudio estratigráfico del terreno donde se emplazarán los drenes o zanjas de infiltración"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "No valida uso de efluente de aguas servidas para humectación de caminos por riesgo de aerosoles.",
+     "cita": "se aclara al titular que dicha práctica no es validada por la Autoridad Sanitaria Regional, ya que ésta puede propiciar el contacto entre los trabajadores y las aguas servidas tratadas"
+    }
+   ]
+  },
+  {
+   "titulo": "Hidrogeología y agua subterránea",
+   "componente": "hidrogeologia",
+   "pregunta": "¿Se evalúan acuíferos, extracción, infiltración y aguas alumbradas con monitoreo?",
+   "que_revisar": "Ensayo de infiltración (lugar/profundidad, superficie, distanciamiento), pozos de monitoreo arriba/abajo, balance hídrico, PAS 125, escenario más desfavorable, conectividad, afloramientos en rajos, DGA, drenes (≥80 l/m2/día, ≤30 m).",
+   "senales_de_alerta": "Extracción sin fundamentar, infiltración sin ensayo, pozos sin monitoreo, ausencia de evaluación de PAS 125.",
+   "normas": "DS 125/2002, DS 594/1999",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería con extracción de aguas subterráneas o infiltración",
+   "observaciones": 114,
+   "proyectos": 16,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ensayo de Índice de infiltración (L/m²/día), superficie requerida, profundidad de napa, tiempo de ensayos, diseño de drenes/pozo y distanciamiento a fuentes de agua potable.",
+     "cita": "Ensayo para la obtención del Índice de infiltración (L/m²/dia), indicando: Superficie requerida para infiltrar y profundidad de la napa..."
+    },
+    {
+     "proyecto": "Actualización Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Impermeabilizar botaderos Chimberos Sur, Arqueros e Integrado definiendo material, espesor y dimensiones",
+     "cita": "Impermeabilización de los botaderos, definiendo tipo de material, espesor y dimensiones"
+    },
+    {
+     "proyecto": "Actualización Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Sistema de desvío de aguas lluvias con dimensiones, ubicación y material",
+     "cita": "Sistema de desvío de aguas lluvias, detallando dimensiones, ubicación"
+    }
+   ]
+  },
+  {
+   "titulo": "Aguas superficiales y balance hídrico",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿Se manejan correctamente las aguas superficiales, escurrimientos y balance hídrico?",
+   "que_revisar": "Balance hídrico, extracción y efectos aguas abajo, restitución natural, sedimentos, efluentes PTAS (NCh 1333), reúso, reservorios, fugas, aguas de contacto/alumbradas, humectación de caminos, abastecimiento industrial.",
+   "senales_de_alerta": "Balance inconsistente, descarga sin control, restitución no demostrada, ausencia de monitoreo.",
+   "normas": "NCh 1333, DS 46/02",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería y obras con captación/descarga de aguas",
+   "observaciones": 89,
+   "proyectos": 13,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Actualización Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Piscina para aguas contactadas con dimensiones, capacidad (100 años) y manejo",
+     "cita": "Piscina para aguas contactadas, presentando dimensiones, capacidad (considerando tormenta con período de retorno de 100 años)"
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Eliminar uso de aguas de contacto para riego, dentro y fuera del proyecto",
+     "cita": "esta Autoridad señala que dichas aguas no pueden ser utilizadas para riego, ni fuera ni dentro del proyecto, debido a que el fin principal de esta evaluación es la prevención de afectación ambiental... se debe eliminar la probabilidad de qu"
+    },
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar composición fisicoquímica de aguas contactadas y residuos sólidos; verificar peligrosidad DS 148/2003; determinar manejo y PAS 144 o 140.",
+     "cita": "el proponente deberá verificar si estos residuos revisten alguna característica de peligrosidad, según lo establecido en los art. 12 al 17 del DS 148/2003 del MINSAL"
+    }
+   ]
+  },
+  {
+   "titulo": "Medio humano",
+   "componente": "medio_humano",
+   "pregunta": "¿Se evalúan población, trabajadores, agua potable y condiciones sanitarias?",
+   "que_revisar": "Trayecto y acceso, socialización con juntas de vecinos, población coherente por fase, trabajadores (incluidos contratistas), exposición a arsénico, agua potable (DS 735/1969, DS 594/1999, cloro libre), condiciones sanitarias y laborales, olores y vectores.",
+   "senales_de_alerta": "Población inconsistente, trabajadores sin contratistas, agua potable sin control de cloro, condiciones sanitarias no acreditadas.",
+   "normas": "DS 594/1999, DS 735/1969",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, campamentos y rellenos sanitarios",
+   "observaciones": 33,
+   "proyectos": 13,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Analizar si puede aumentar la concentración de arsénico en acopios; si aumenta significativamente, analizar rutas de exposición (agua o aire) y población cercana.",
+     "cita": "el proponente deberá analizar si es posible que esta situación se produzca"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Informar trayecto a realizar, considerando el de menor impacto en la población",
+     "cita": "Informar del trayecto a realizar, específicamente debe considerarse el trayecto con menor impacto en la población (alejado de asentamientos humanos)"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Mantener acceso restringido al área de trabajo y frentes con riego, seguridad y condiciones laborales",
+     "cita": "Mantener acceso restringido al área de trabajo y mantener los frentes de trabajo con el riego requerido, medidas de seguridad, uso de equipos de protección personal y correctas condiciones laborales y ambientales"
+    }
+   ]
+  },
+  {
+   "titulo": "Ruido y vibraciones",
+   "componente": "ruido_vibraciones",
+   "pregunta": "¿La evaluación acústica considera operación realista, receptores y fondo de ruido?",
+   "que_revisar": "Línea base representativa, receptores (viviendas, campamentos, trabajadores, predios), fuentes fijas/móviles, modelación LDN, isobaras, cumplimiento normativo, medidas de control y monitoreo.",
+   "senales_de_alerta": "Receptores omitidos, fondo no representativo, modelación no validada con mediciones, tablas inconsistentes.",
+   "normas": "DS 38/2011 (ruido), NCh 1320",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería y obras con fuentes de ruido",
+   "observaciones": 156,
+   "proyectos": 12,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Rectificar modelación acústica: límites DS 38/2011 en fachada, no interior; proyectar niveles al exterior en RC 02-O, RC-02-N, RC 02-P.",
+     "cita": "los límites de ruido máximos permitidos en el DS 38/2011 del MMA, corresponde a valores que deben ser evaluados en fachada y no al interior de las construcciones"
+    },
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Verificar cumplimiento normativo en RC 02-O, RC-02-N, RC 02-P; corregir Tablas 79, 81, 83 y 84; proponer medidas de control.",
+     "cita": "En base a la nueva modelación, el proponente deberá verificar el cumplimiento normativo en estos puntos, corrigiendo la información presentada en las Tablas 79, 81, 83 y 84"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Corregir escenarios de modelación: Construcción + Operación al 100% y Operación al 100%",
+     "cita": "se debe corregir los escenarios de modelación en el siguiente sentido, Escenario 1 (Fase de Construcción + Operación Futura o al 100% de producción) y Escenario 2 (Fase de Operación Futura o al 100% de producción)"
+    }
+   ]
+  },
+  {
+   "titulo": "Lodos y residuos líquidos industriales",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Se manejan correctamente los lodos y residuos líquidos?",
+   "que_revisar": "Cantidad, peligrosidad, unidades/equipos, estanques/reactores, rendimientos, monitoreo de parámetros críticos, estabilización/higienización, destino final, PAS 126/139, planta de ácido, RILES, efluentes de PTAS.",
+   "senales_de_alerta": "Lodos sin caracterización, sin destino final, sin monitoreo, PAS incompleto.",
+   "normas": "DS 148/2003, PAS 126/139",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería y faenas con PTAS y residuos líquidos",
+   "observaciones": 134,
+   "proyectos": 11,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Completar Anexo 8.1 con componentes de línea de lodos y deshidratación en PTAS Saladillo; memoria técnica de capacidad del deshidratado mecánico y acumulación",
+     "cita": "el proponente deberá complementar la información presentada en el Anexo 8.1, incluyendo todos los componentes asociados a la línea de lodos y posterior tratamiento mediante deshidratación"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Presentar memoria técnica que garantice la capacidad del digestor de la PTAS Saladillo para el aumento de lodos proyectado",
+     "cita": "el proponente deberá presentar una memoria técnica que garantice que la unidad del digestor de la PTAS Saludillo cuenta con la capacidad necesaria para recibir el aumento de lodos proyectado"
+    },
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Pronunciamiento del PAS art. 126 sujeto a respuestas del titular sobre manejo de lodos (art. 138)",
+     "cita": "Considerando las observaciones a manejo de lodos de plantas de tratamiento de aguas servidas del permiso singularizado en el artículo 138, el pronunciamiento de este PAS se sujetará a las respuestas del titular."
+    }
+   ]
+  },
+  {
+   "titulo": "Vialidad y transporte",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿Se aborda integralmente el transporte de materiales y residuos?",
+   "que_revisar": "Matriz de transporte completa (rutas, frecuencias, emisiones, distancias), caminos construidos, flujo de camiones, carga horaria, transporte de residuos, postes de línea de transmisión, zonas sensibles.",
+   "senales_de_alerta": "Matriz incompleta, rutas no definidas, emisiones no recalculadas, transporte de residuos no abordado.",
+   "normas": "DS 594/1999",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería y faenas con transporte de materiales",
+   "observaciones": 22,
+   "proyectos": 9,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Medidas para proveer agua a personas afectadas si accidente derrame afecta curso de agua con uso sanitario.",
+     "cita": "En caso de ocurrencia de un accidente o contingencia en la ruta de transporte, producto de derrames de sustancias o residuos peligrosos, que afecte un curso de agua con uso sanitario, se deberán adoptar las medidas necesarias para proveer d"
+    },
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Elaborar plan de emergencias para contingencias en transporte de sustancias peligrosas.",
+     "cita": "El Titular deberá elaborar un plan de emergencias, que especifique los procedimientos para abordar las distintas contingencias asociadas al transporte de sustancias peligrosas"
+    },
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Plan: notificar inmediato a Autoridad Sanitaria ante vertimiento de ácido; informe en 10 días si ocurre en Atacama.",
+     "cita": "en caso de accidentes con resultado de vertimiento de ácido, se notifique de forma inmediata a la Autoridad Sanitaria respectiva"
+    }
+   ]
+  },
+  {
+   "titulo": "Riesgos naturales y emergencias",
+   "componente": "riesgos_naturales",
+   "pregunta": "¿Se evalúan riesgos naturales, explosivos e incendios?",
+   "que_revisar": "Explosivos (sobrepresión, polvorín), almacenamiento de combustible/neumáticos (carga de fuego, extinción, alarmas, evacuación), remoción en masa/inundación, terrorismo de terceros, evacuación y zonas seguras, erosión glaciar, aluvión.",
+   "senales_de_alerta": "Explosivos sin análisis de sobrepresión, incendios sin carga de fuego, riesgos no evaluados.",
+   "normas": "DS 594/1999, DS 43/2015",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos en zonas de riesgo o con almacenamiento",
+   "observaciones": 41,
+   "proyectos": 7,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Demostrar cálculo de la onda de presión de explosivos medido en el límite de la propiedad",
+     "cita": "el almacenamiento de explosivos deberá demostrar el cálculo de la onda de presión medido en el límite de la propiedad"
+    },
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar sistema de control de incendio, análisis de riesgo y estudio de carga de combustible para patio de neumáticos",
+     "cita": "no se presenta sistema de control de incendio de acuerdo a la carga de combustible, no presenta análisis de riesgo ni estudio de carga de combustible"
+    },
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Reiterar considerar sistema de control de incendios según carga de combustible (neumáticos CAEX)",
+     "cita": "el titular no responde a lo solicitado. Por tanto, se reitera considerar sistema de control de incendios según carga de combustible."
+    }
+   ]
+  },
+  {
+   "titulo": "Calidad de aire: riesgo a la salud, olores y efectos",
+   "componente": "calidad_aire",
+   "pregunta": "¿Se evalúan los efectos sobre la salud y los olores en todas las etapas y receptores?",
+   "que_revisar": "Incremento de PM10/MP2.5 y contaminantes (As, Pb, Cu, Cd, Hg, Mn, Zn, selenio, SO2), validación art. 11 letra a, olores en comunidades y trabajadores, encuestas y quejas.",
+   "senales_de_alerta": "Ausencia de evaluación de salud, saturación no considerada, olores no evaluados, receptores ignorados.",
+   "normas": "DS 594/1999, guías de riesgo a la salud",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con emisiones y riesgo sanitario",
+   "observaciones": 57,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar efectos en salud y mitigar/compensar MP10 construcción",
+     "cita": "debe considerar los efectos que genera sobre la salud de población, de acuerdo al artículo 5 letra a) y mitigar y compensar el impacto generado en la calidad del aire"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar efectos en salud y mitigar/compensar MP10 anual construcción",
+     "cita": "debe considerar los efectos que genera sobre la salud de población, de acuerdo al artículo 5 letra a) y mitigar y compensar el impacto generado en la calidad del aire"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar efectos en salud y mitigar/compensar MP2.5 P98 construcción",
+     "cita": "debe considerar los efectos que genera sobre la salud de población, de acuerdo al artículo 5 letra a) y mitigar y compensar el impacto generado en la calidad del aire"
+    }
+   ]
+  },
+  {
+   "titulo": "Relaves, estériles y botaderos",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿Los relaves, estériles y botaderos cuentan con alternativas, impermeabilización y manejo de drenaje ácido?",
+   "que_revisar": "≥3 alternativas de remoción de relaves, emisiones, RCA con organismo competente, botaderos impermeabilizados con canales de contorno, drenaje ácido, oxidación/lixiviación, migración de metales pesados, reducción de extracción.",
+   "senales_de_alerta": "Botaderos sin impermeabilización, drenaje ácido no identificado, alternativas no evaluadas, RCA no canalizada.",
+   "normas": "DS 43/2015, guías de botaderos",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería con relaves o depósitos de estériles",
+   "observaciones": 28,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Botadero Norte: sistema de impermeabilización considerando potencial de generación de acidez; tipo de material, espesor y dimensiones.",
+     "cita": "dicho botadero cuente con un sistema de impermeabilización, con el fin de asegurar que no existirá infiltración del botadero; definiendo tipo de material, espesor y dimensiones"
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Impermeabilizar bases de botaderos previo a inicio para proteger suelo y acuíferos",
+     "cita": "se indica al proponente que deberá impermeabilizar las bases de los botaderos, previo a su inicio, con el fin de proteger el suelo y los acuíferos existentes en el lugar."
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Presentar análisis del art. 12 DS 148/2003 y conclusiones sobre si el cianuro en el relave supera las CTAL (dermal, oral, inhalación).",
+     "cita": "esta autoridad sanitaria requiere que presente el análisis del art. 12 del DS. 148/2003 del MINSAL y las respectivas conclusiones, en las cuales señale si el porcentaje de cianuro que existirá en su relave superará o no las concentraciones "
+    }
+   ]
+  },
+  {
+   "titulo": "Energía y cambio climático",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿Se individualizan generadores y se consideran efectos del cambio climático?",
+   "que_revisar": "Potencia nominal de cada unidad generadora, DS 138/05, fluido aislante y derrames, maquinaria/combustión, orientaciones de Guía Metodológica de Cambio Climático del SEA, capacidad de sistemas ante sequía.",
+   "senales_de_alerta": "Generadores sin potencia, DS 138/05 no acreditado, cambio climático no considerado.",
+   "normas": "DS 138/05, Guía Metodológica SEA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con autogeneración o sistemas críticos",
+   "observaciones": 11,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Operacional Faena Minera Caserones",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Individualizar cada unidad generadora adicional respecto a la informada en RCA 13/2013",
+     "cita": "se indica al proponente... informar este aumento individualizando cada unidad generadora adicional respecto a la informada"
+    },
+    {
+     "proyecto": "Continuidad Operacional Distrito Pleito Fase 3",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar orientaciones de la Guía Metodológica para la Consideración del Cambio Climático en el SEIA.",
+     "cita": "El análisis técnico que sustente que el aumento en la extracción... deberá incorporar las orientaciones detalladas en la Guía Metodológica para la Consideración del Cambio Climático en el SEIA..."
+    },
+    {
+     "proyecto": "Continuidad Operacional Distrito Pleito Fase 3",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar Guía Metodológica cambio climático en análisis de extracción",
+     "cita": "El análisis técnico... deberá incorporar las orientaciones detalladas en la Guía Metodológica para la Consideración del Cambio Climático en el SEIA..."
+    }
+   ]
+  },
+  {
+   "titulo": "Geología, geomorfología y suelo",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿Se caracterizan suelo, finos y emplazamientos?",
+   "que_revisar": "Caracterización de suelo en laboratorio acreditado, fracción fina consistente con humedad proyectada, emplazamiento de rellenos/bodegas, parámetros sanitarios.",
+   "senales_de_alerta": "Suelo no caracterizado, finos inconsistentes, emplazamiento sin antecedentes.",
+   "normas": "DS 594/1999, DS 148/2003",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con movimiento de suelos o suelo contaminado",
+   "observaciones": 18,
+   "proyectos": 5,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Depósitos y piscinas: impermeabilización resistente, geotextil, recolección lixiviados, monitoreo de fugas.",
+     "cita": "los depósitos y piscinas u otros sitios de manejo de líquidos generados en procesos en que se hace uso de sustancias con características de peligrosidad... tanto en los taludes y el fondo deberán contar con un sistema de impermeabilización "
+    },
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Analizar cumplimiento de requisitos de emplazamiento del relleno sanitario.",
+     "cita": "El titular deberá analizar el cumplimiento de los requisitos de emplazamiento establecidos en el art. 11 del DS 189/2005..."
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Informe técnico que avale la instalación de un relleno sanitario en el sector propuesto (estudio geológico e hidrogeológico no garantiza Art. 11 DS 189).",
+     "cita": "Estudio geológico e hidrogeológico del sitio, no garantiza el cumplimiento al Art. 11 del DS 189, por lo que se solicita presentar informe técnico que avale que se puede instalar un relleno sanitario en el sector propuesto."
+    }
+   ]
+  },
+  {
+   "titulo": "Planes de manejo de residuos (PAS): contenidos y consistencia",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Los PAS cumplen requisitos técnicos/formales y son consistentes entre sí?",
+   "que_revisar": "PAS 138/139/140/141/142 completos, actualizados por fase, consistencia entre documentos, autorizaciones sanitarias, aplicabilidad del PAS 142.",
+   "senales_de_alerta": "PAS incompletos o inconsistentes, autorizaciones faltantes, PAS no actualizado tras modificaciones.",
+   "normas": "DS 594/1999, PAS sectoriales",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todo proyecto con generación de residuos",
+   "observaciones": 42,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Tovaku",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Complementar PAS 142: descripción sitios, constructivas, clase/cantidades, medidas minimización, retención derrames.",
+     "cita": "De los literales presentados, debe complementar y corregir con lo siguiente..."
+    },
+    {
+     "proyecto": "Fenix Gold",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Solicitar autorización sanitaria para retiro de predio de residuos industriales no peligrosos en construcción, operación y cierre",
+     "cita": "El proponente deberá solicitar tanto en la etapa de construcción, operación y cierre del proyecto, autorización sanitaria para el retiro de predio"
+    },
+    {
+     "proyecto": "Fenix Gold",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Actualizar todos los antecedentes del PAS 138 por modificaciones de la Adenda.",
+     "cita": "PAS 138: Se solicita actualizar todos los antecedentes para evaluación del presente PAS por las modificaciones realizadas en la Adenda."
+    }
+   ]
+  },
+  {
+   "titulo": "Ordenamiento territorial, medio marino, fauna y otros",
+   "componente": "otro",
+   "pregunta": "¿Se evalúan instrumentos de planificación territorial, medio marino, fauna y aspectos sanitarios no clasificados?",
+   "que_revisar": "Aplicabilidad de instrumentos de planificación, efluentes marinos, CEM, anidamiento de aves, otros aspectos sanitarios no cubiertos.",
+   "senales_de_alerta": "Ordenamiento territorial no evaluado, efluentes marinos no descritos, CEM no estimado.",
+   "normas": "DS 594/1999",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Proyectos en áreas con planificación territorial o costeras",
+   "observaciones": 14,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Fenix Gold",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Evaluar si el proyecto tiene asociado IPT (APRICOST) y presentar antecedentes para su evaluación.",
+     "cita": "Se solicita al Titular evaluar si el Proyecto no tiene asociado un Instrumento de Planificación Territorial (IPT) en caso particular el instrumento de Actualización del Plan Regulador Intercomunal Costero de Atacama (APRICOST)"
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Acreditar referencia bibliográfica de valores límite ICNIRP (5000 V/m y 200 micro Tesla).",
+     "cita": "Acreditar la referencia bibliográfica utilizada para los valores límite ICNIRP, señalados en la tabla 12..."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Identificar receptores en trazado de LTE y acreditar estimación de CEM en borde de franja o receptores.",
+     "cita": "Identificar los receptores existentes en el trazado de las líneas de transmisión eléctrica (LTE), y acreditar la estimación de la emisión de Campos Electromagnéticos (CEM)..."
+    }
+   ]
+  },
+  {
+   "titulo": "Seguimiento y monitoreo post-cierre",
+   "componente": "seguimiento",
+   "pregunta": "¿Se define el plan de monitoreo post-cierre y seguimiento?",
+   "que_revisar": "Frecuencia de monitoreo (≥mensual), puntos de monitoreo de aguas superficiales, medios de verificación, reportes a autoridad ambiental, post-cierre.",
+   "senales_de_alerta": "Monitoreo sin frecuencia, puntos sin mantener, sin reportes.",
+   "normas": "DS 594/1999",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con sistemas de tratamiento y cierre",
+   "observaciones": 9,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Modificación Fase de Cierre Pascua Lama",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "El plan de monitoreo post-cierre debe estar establecido y definido en la presente evaluación.",
+     "cita": "se aclara que el Plan debe estar establecido y definido en la presente evaluación."
+    },
+    {
+     "proyecto": "Modificación Fase de Cierre Pascua Lama",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Monitoreo diario de CLR además de muestreo mensual de NCh 1333.",
+     "cita": "Debe considerar un monitoreo diario de CLR además de muestreo mensual de NCh. 1333."
+    },
+    {
+     "proyecto": "Modificación Fase de Cierre Pascua Lama",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar resolución sanitaria de funcionamiento del sistema de tratamiento particular Sector Garita de Acceso.",
+     "cita": "Se solicita presentar la resolución sanitaria de funcionamiento de los siguientes sistemas de tratamiento particular: Sector Garita de Acceso."
+    }
+   ]
+  }
+ ]
+}

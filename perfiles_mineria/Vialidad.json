@@ -1,0 +1,494 @@
+{
+ "entidad": "Vialidad",
+ "estadisticas": {
+  "observaciones": 78,
+  "proyectos_con_observaciones": 11,
+  "proyectos_analizados": 30,
+  "obs_por_proyecto": 7.1,
+  "por_ronda": {
+   "1": 69,
+   "2": 7,
+   "3": 2
+  },
+  "gravedad": {
+   "media": 60,
+   "baja": 16,
+   "alta": 2
+  },
+  "pct_reiteracion": 4,
+  "componentes": [
+   [
+    "vialidad_transporte",
+    77
+   ],
+   [
+    "general",
+    1
+   ]
+  ],
+  "capitulos": [
+   [
+    "normativa",
+    26
+   ],
+   [
+    "otro",
+    22
+   ],
+   [
+    "descripcion_proyecto",
+    20
+   ],
+   [
+    "medidas",
+    4
+   ],
+   [
+    "ppdr",
+    3
+   ],
+   [
+    "compromisos_voluntarios",
+    2
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    78
+   ]
+  ],
+  "normas": [
+   [
+    "DFL MOP Nº850/97 art. 30",
+    3
+   ],
+   [
+    "D.S. Nº158 y 200",
+    3
+   ],
+   [
+    "DFL MOP Nº850/97 art. 36",
+    3
+   ],
+   [
+    "DFL 850/97 arts. 30, 36, 39, 40, 41",
+    2
+   ],
+   [
+    "Ley 18.290 arts. 62, 63, 64, 96, 136",
+    2
+   ],
+   [
+    "DS 1910/03 MOP",
+    2
+   ],
+   [
+    "DS 75/87 MINTRATEL",
+    2
+   ],
+   [
+    "DS 298/97 MINTRATEL",
+    2
+   ],
+   [
+    "DV 232/02 VIALIDAD",
+    2
+   ],
+   [
+    "D.F.L Nº 850/97",
+    2
+   ],
+   [
+    "Resolución D.V. Nº 232",
+    2
+   ],
+   [
+    "DFL 850/97",
+    2
+   ]
+  ],
+  "obras": [
+   [
+    "caminos públicos",
+    9
+   ],
+   [
+    "rutas y caminos de tuición",
+    5
+   ],
+   [
+    "accesos a caminos públicos",
+    4
+   ],
+   [
+    "transporte por caminos públicos",
+    3
+   ],
+   [
+    "acceso a caminos públicos",
+    2
+   ],
+   [
+    "atraviesos y paralelismos",
+    2
+   ],
+   [
+    "accesos y caminos",
+    2
+   ],
+   [
+    "rutas o caminos de tuición",
+    2
+   ],
+   [
+    "rutas C-13 y C115-B",
+    2
+   ],
+   [
+    "rutas C-13 y C-115 B",
+    2
+   ],
+   [
+    "tuberías de agua de mar",
+    1
+   ],
+   [
+    "plan de contingencias",
+    1
+   ]
+  ],
+  "pas": []
+ },
+ "cobertura_pct": 100,
+ "checklist": [
+  {
+   "titulo": "Accesos, atraviesos y paralelismos: factibilidad y permisos",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El proyecto acredita la factibilidad técnica y los permisos sectoriales de accesos, atraviesos y paralelismos con caminos públicos antes de su ejecución?",
+   "que_revisar": "EIA debe indicar coordenadas, longitud y trazado de accesos/atraviesos/paralelismos (kmz), acreditar permisos sectoriales, manual de carreteras e instructivo de la Dirección de Vialidad, y distinguir obras autorizadas de no previstas; incluir trámite de desafectación si cierra caminos.",
+   "senales_de_alerta": "Falta de coordenadas o longitud de accesos; ausencia de permisos; paralelismos no autorizados; obras en caminos públicos sin aprobación previa; accesos a predios particulares en rutas concesionadas.",
+   "normas": "DFL MOP N° 850/1997; Manual de Carreteras; Instructivo de atraviesos, paralelismos y accesos (Dirección de Vialidad)",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos mineros y de infraestructura con intervenciones en caminos públicos",
+   "observaciones": 28,
+   "proyectos": 8,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Solo autorizar cruces/atraviesos, no paralelismos; caminos nacionales e internacionales tienen faja de protección de 35 m a cada lado que no puede ser interferida.",
+     "cita": "Revisar la servidumbre requerida por el proyecto y establecer, dependiendo de su magnitud, que solo se autorizarán cruces o atraviesos de tendido u otra estructura del proyecto, por los caminos públicos no así paralelismos"
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Accesos a predios particulares en Ruta 152 Km 71 (doble calzada autopista) totalmente descartados; no contempla nuevos accesos.",
+     "cita": "los accesos a predios particulares se encuentra totalmente descartados, ya que esta importante ruta es una carretera de doble calzada con estándar de autopista"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar oficialmente la regularización de accesos, atraviesos y paralelismos en rutas de la Red Vial administrada.",
+     "cita": "la regularización de Accesos, Atraviesos y Paralelismos que se tienen en cuenta para este proyecto, deberán ser presentados de manera oficial acorde a las exigencias de la normativa vigente."
+    }
+   ]
+  },
+  {
+   "titulo": "Pesos por eje y condiciones de carga",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El proyecto acredita el cumplimiento de pesos por eje, condiciones de carga, transporte de carga peligrosa y límites de circulación en caminos públicos?",
+   "que_revisar": "EIA debe cuantificar vehículos y cargas, acreditar pesaje calibrado, pesos por eje permitidos, condiciones de carga y transporte de carga peligrosa, y autorizaciones de sobrepeso/sobredimensión cuando aplique.",
+   "senales_de_alerta": "Ausencia de cuantificación de tránsito pesado; sin pesaje calibrado; sin acreditación de pesos por eje o condiciones de carga; sin autorización de sobrepeso.",
+   "normas": "DFL MOP N° 850/1997; Ley de Tránsito; normativa de pesos y dimensiones",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con transporte de materiales y carga pesada",
+   "observaciones": 18,
+   "proyectos": 5,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Entregar cantidad de vehículos/día en ambas etapas, caminos públicos utilizados, tipos de vehículos y análisis de impactos sobre ellos.",
+     "cita": "se deben entregar los datos de la cantidad de vehículos/día... Además, deberá señalar cuáles serán los caminos públicos que se utilizarán para ambas etapas y los tipos de vehículos que circularán."
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Explicar medidas de cumplimiento del DFL MOP Nº850/97, arts. 30 (pesos por eje) y 36 (prohibición de vertidos).",
+     "cita": "El titular del proyecto debe explicar las medidas que implementará para dar cumplimiento al DFL MOP Nº850/97 en los siguientes Artículos: Art. Nº30... Art. Nº36..."
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Si hay movimientos de carga superiores a 60.000 toneladas, instalar romana calibrada y certificada por Vialidad para pesaje de camiones.",
+     "cita": "Si el proyecto considera movimientos de carga superiores a las 60.000 toneladas, de acuerdo al D.S.Nº18/93, se debe considerar la instalación de una romana calibrada y certificada por Vialidad..."
+    }
+   ]
+  },
+  {
+   "titulo": "Impacto de tránsito adicional y mitigación vial",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El proyecto evalúa y mitiga el impacto del tránsito adicional sobre las rutas afectadas y considera la renovación de accesos?",
+   "que_revisar": "EIA debe estimar volumen de tránsito por fase, evaluar deterioro acelerado de pavimentos, definir nivel de intervención de intersecciones, comprometer medidas de mitigación y renovación periódica de accesos.",
+   "senales_de_alerta": "Sin estimación de tránsito por fase; sin evaluación de deterioro de rutas; sin medidas de mitigación; sin renovación de accesos.",
+   "normas": "Manual de Carreteras; DFL MOP N° 850/1998",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con demanda vial adicional sobre rutas existentes",
+   "observaciones": 12,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Plantear compromisos voluntarios en rutas C-13 y C115-B por uso y operatividad del proyecto en todas sus etapas.",
+     "cita": "se solicita al Titular plantear compromisos voluntarios en las rutas C-13 y C115-B, por su uso y operatividad. de proyecto minero en todas sus etapas."
+    },
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Proponer e implementar medidas de conservación de pavimentos de las rutas C-13 y C115-B.",
+     "cita": "Proponer e Implementar medidas de conservación de pavimentos de la rutas C-13 y C115-B."
+    },
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Implementar medidas de mitigación para la Ruta C-13, ya que el aumento de demanda sí impacta la carpeta de rodado.",
+     "cita": "Se reitera que lo señalado por el Titular, no corresponde a la realidad, en su conclusión de la Línea Base de Vialidad... se requiere que el Titular implemente medidas."
+    }
+   ]
+  },
+  {
+   "titulo": "Faja de seguridad y faja fiscal",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El proyecto respeta la faja de seguridad de 35 m a cada lado de los cierres y la faja fiscal de caminos públicos?",
+   "que_revisar": "EIA debe acreditar metraje de faja de seguridad real, respeto de faja fiscal, autorización expresa de la Dirección de Vialidad para intervenciones y aplicación del volumen 9 del manual de carreteras.",
+   "senales_de_alerta": "Faja de seguridad declarada no coincide con real; intervenciones en faja fiscal sin autorización; paralelismos dentro de faja de protección.",
+   "normas": "Manual de Carreteras (volumen 9); DFL MOP N° 850/1997",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con faenas en faja fiscal o faja de seguridad de caminos públicos",
+   "observaciones": 3,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Corregir metraje de faja de seguridad en ruta 5 y A-760; no ocupar fajas de 35 m.",
+     "cita": "en la ruta 5 y ruta A-760 respectivamente se considera un franja de seguridad de 100 m, no obstante en sectores de la ruta 5 no coincide con el metraje dado siendo, este menor"
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Revisar incorporación de medidas basadas en el cumplimiento del volumen N.º 9 del manual de carreteras para obras en faja fiscal.",
+     "cita": "Todas las obras que se ejecuten dentro de la faja fiscal y que sean de responsabilidad de la dirección de vialidad, sean ejecutadas atendiéndose al volumen número 9 del manual de carreteras"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "No permitir intervenciones en la Faja Fiscal de los Caminos Públicos sin autorización expresa de la Dirección de Vialidad.",
+     "cita": "No se permitirán intervenciones en la Faja Fiscal de los Caminos Públicos, sin la autorización expresa de la Dirección de Vialidad."
+    }
+   ]
+  },
+  {
+   "titulo": "Plan de contingencias e incidentes viales",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El plan de contingencias incluye coordinación con el organismo administrador y comunicación de incidentes en rutas?",
+   "que_revisar": "EIA debe incluir coordinación con la Dirección de Vialidad, evaluación de daños de sustancias peligrosas sobre infraestructura vial, mecanismo de comunicación de incidentes y acuerdos con concesionarias conocidos por Vialidad y SEA.",
+   "senales_de_alerta": "Sin coordinación con organismo vial; sin mecanismo de comunicación de incidentes; acuerdos con concesionarias no acreditados.",
+   "normas": "DFL MOP N° 850/1997",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Proyectos con transporte de carga peligrosa o en rutas concesionadas",
+   "observaciones": 3,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir coordinación con Dirección de Vialidad y evaluar daños de sustancias peligrosas sobre infraestructura vial y su reparación.",
+     "cita": "éste no hace referencia a la coordinación con la Dirección de Vialidad, debe incluir. Además, deberá incorporar una evaluación de los posibles daños producidos por el contacto de las sustancias peligrosas con las obras de infraestructura vi"
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Los acuerdos con la empresa concesionaria deben ser conocidos por Vialidad y SEA y quedar establecidos en la RCA.",
+     "cita": "Los acuerdos que el titular suscriba con la empresa concesionaria del sector del proyecto, deben ser conocidos por la dirección de vialidad y el servicio de evaluación ambiental"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Comunicar de inmediato a las Jefaturas Provinciales de Vialidad cualquier incidente o accidente en las Rutas bajo tuición de la Dirección de Vialidad.",
+     "cita": "Se deberá dar inmediata comunicación a las Jefaturas Provinciales de Vialidad de Antofagasta, El Loa y Tocopilla, respecto a cualquier incidente o accidente, en la Rutas bajo la tuición de la Dirección de Vialidad."
+    }
+   ]
+  },
+  {
+   "titulo": "Vertidos y escurrimientos en rutas",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El proyecto contempla medidas para evitar vertidos o escurrimientos de materiales, productos o desechos en las rutas o caminos públicos?",
+   "que_revisar": "EIA debe describir medidas de contención y limpieza de rutas, plan de cumplimiento de prohibición de vertidos y garantía de que camiones abandonan la planta sin residuos.",
+   "senales_de_alerta": "Sin medidas de contención; sin plan de limpieza; camiones con residuos; ausencia de plan de cumplimiento de prohibición de vertidos.",
+   "normas": "DFL MOP N° 850/1997; normativa de tránsito y caminos",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con transporte de carga por caminos públicos",
+   "observaciones": 5,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Dar cumplimiento al DFL MOP Nº850/97 art. 36 que prohíbe vertido o escurrimiento de materiales en rutas o caminos de tuición.",
+     "cita": "Art. Nº36 que prohíbe el vertido o escurrimiento de materiales, productos o desechos , generados a causa de las actividades del proyecto, en las rutas o caminos de tuición de la Dirección de Vialidad."
+    },
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Cumplir DFL MOP 850/97 art. 36 que prohíbe vertido o escurrimiento de materiales en rutas o caminos de tuición de Vialidad.",
+     "cita": "Art. Nº36 que prohíbe el vertido o escurrimiento de materiales, productos o desechos, generados a causa de las actividades del proyecto, en las rutas o caminos de tuición de la Dirección de Vialidad"
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Establecer acciones/medidas para cumplimiento del art. 36 DFL 850/97 (prohibición de ocupar, cerrar, obstruir caminos públicos y vertidos).",
+     "cita": "N.º 36, sobre prohibición de ocupar, cerrar, obstruir o desviar los caminos públicos"
+    }
+   ]
+  },
+  {
+   "titulo": "Descripción y cuantificación del transporte vial",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El proyecto describe y cuantifica rutas, orígenes, destinos, frecuencia y características del transporte por caminos públicos?",
+   "que_revisar": "EIA debe detallar rutas (ROL), cartografía de caminos públicos con nomenclatura y mejoramientos, volumen de tránsito, flujo de camiones, velocidades máximas e identificación de vehículos.",
+   "senales_de_alerta": "Rutas no detalladas; sin cartografía de caminos; sin frecuencia ni flujo de camiones; sin velocidades máximas.",
+   "normas": "Manual de Carreteras; normativa de tránsito",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con transporte de materiales y personal por caminos públicos",
+   "observaciones": 5,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Revisar tipo de insumos/productos/residuos/equipos, orígenes y destinos, frecuencia y tipo de vehículos, y medidas de protección y mantención vial.",
+     "cita": "Respecto al tránsito de vehículos por caminos públicos, para el transporte de insumos, productos, residuos, personal y/o equipos, se debe revisar"
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Revisar cartografía del entorno con caminos públicos (MOP, roles), conexiones viales, nomenclatura, símbolos, mejoramientos, caminos no públicos, compensación y financiamiento.",
+     "cita": "Revisar cartografía con la información relevante del entorno y del área específica del proyecto, donde figuren los caminos públicos"
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Revisar condiciones de transporte, recorrido, duración, flujo de camiones, tonelajes, tipo de camiones y número de viajes.",
+     "cita": "Si los insumos, materiales (tuberías u otros) son transportados desde otras ciudades o bien desde países limítrofes, a través de diversos caminos públicos, se debe revisar información acerca de las condiciones de transporte"
+    }
+   ]
+  },
+  {
+   "titulo": "Tenencia de suelo para acceso",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El titular acredita la tenencia de suelo necesaria para solicitar la factibilidad de acceso a camino público?",
+   "que_revisar": "EIA debe acreditar la tenencia de suelo o acuerdos de acceso que permitan solicitar la factibilidad técnica de acceso a caminos públicos.",
+   "senales_de_alerta": "No se acredita tenencia de suelo o derecho de acceso; acceso proyectado sobre predios sin titularidad.",
+   "normas": "DFL MOP N° 850/1997",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con accesos nuevos o modificados a caminos públicos",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Demostrar tenencia del suelo para presentar factibilidad de acceso a camino público",
+     "cita": "El titular deberá demostrar la tenencia del suelo para poder presentar la factibilidad de acceso a camino público."
+    },
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Demostrar tenencia de suelo para solicitar factibilidad de acceso al camino público.",
+     "cita": "Se reitera al titular que deberá demostrar la tenencia del suelo para solicitar ante la Dirección Regional de Vialidad, la factibilidad de acceso de su proyecto al camino público"
+    },
+    {
+     "proyecto": "Continuidad Operacional al año 2040 de Compañía Minera Punta de Lobos LTDA.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Demostrar tenencia del suelo para solicitar factibilidad de acceso desde/hacia instalaciones por ruta A-750.",
+     "cita": "El titular deberá demostrar la tenencia del suelo para solicitar ante la Dirección Regional de Vialidad, la factibilidad de acceso desde el camino público ruta A-750"
+    }
+   ]
+  },
+  {
+   "titulo": "Normativa sectorial y permisos ambientales",
+   "componente": "general",
+   "pregunta": "¿El EIA acredita el cumplimiento de la normativa sectorial aplicable y de los permisos ambientales sectoriales correspondientes?",
+   "que_revisar": "EIA debe acreditar cumplimiento de normativa sectorial aplicable y de los permisos ambientales sectoriales correspondientes al proyecto.",
+   "senales_de_alerta": "Ausencia de acreditación de normativa sectorial; permisos ambientales sectoriales no presentados.",
+   "normas": "Normativa sectorial aplicable; SEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los proyectos",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Verificar y dar cumplimiento a la normativa sectorial aplicable",
+     "cita": "Verificar y dar cumplimiento correspondiente a la normativa setorial aplicable"
+    }
+   ]
+  }
+ ]
+}

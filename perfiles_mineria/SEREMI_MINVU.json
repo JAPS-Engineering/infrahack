@@ -1,0 +1,800 @@
+{
+ "entidad": "SEREMI MINVU",
+ "estadisticas": {
+  "observaciones": 259,
+  "proyectos_con_observaciones": 25,
+  "proyectos_analizados": 30,
+  "obs_por_proyecto": 10.4,
+  "por_ronda": {
+   "1": 189,
+   "2": 43,
+   "3": 24,
+   "4": 3
+  },
+  "gravedad": {
+   "media": 165,
+   "baja": 82,
+   "alta": 12
+  },
+  "pct_reiteracion": 7,
+  "componentes": [
+   [
+    "general",
+    151
+   ],
+   [
+    "ordenamiento_territorial",
+    36
+   ],
+   [
+    "vialidad_transporte",
+    27
+   ],
+   [
+    "medio_humano",
+    17
+   ],
+   [
+    "aguas_superficiales",
+    5
+   ],
+   [
+    "calidad_aire",
+    4
+   ],
+   [
+    "geologia_geomorfologia",
+    4
+   ],
+   [
+    "paisaje",
+    3
+   ]
+  ],
+  "capitulos": [
+   [
+    "pas",
+    173
+   ],
+   [
+    "descripcion_proyecto",
+    38
+   ],
+   [
+    "compromisos_voluntarios",
+    13
+   ],
+   [
+    "ppdr",
+    9
+   ],
+   [
+    "normativa",
+    8
+   ],
+   [
+    "linea_base",
+    7
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    259
+   ]
+  ],
+  "normas": [
+   [
+    "LGUC art. 55",
+    9
+   ],
+   [
+    "LGUC",
+    8
+   ],
+   [
+    "OGUC art. 5.1.11",
+    7
+   ],
+   [
+    "OGUC",
+    7
+   ],
+   [
+    "OGUC art. 2.2.4 Bis",
+    6
+   ],
+   [
+    "PAS 160",
+    5
+   ],
+   [
+    "Circular Ord. 0295 DDU 218 de 29.04.2009",
+    5
+   ],
+   [
+    "art. 55 LGUC",
+    5
+   ],
+   [
+    "Art. 55 LGUC",
+    4
+   ],
+   [
+    "Circular Ord. 0295 DDU 218 de 29.04.2009, numeral 5.2",
+    3
+   ],
+   [
+    "OGUC art. 2.1.29",
+    2
+   ],
+   [
+    "Circular Ord. 300 DDU 110 de 14.08.2002",
+    2
+   ]
+  ],
+  "obras": [
+   [
+    "PAS 160",
+    13
+   ],
+   [
+    "instalaciones del proyecto",
+    12
+   ],
+   [
+    "proyecto completo",
+    10
+   ],
+   [
+    "caminos de acceso",
+    8
+   ],
+   [
+    "obras del proyecto",
+    7
+   ],
+   [
+    "camino de acceso",
+    5
+   ],
+   [
+    "Área Mina",
+    4
+   ],
+   [
+    "campamento de construcción",
+    4
+   ],
+   [
+    "instalación de faenas",
+    4
+   ],
+   [
+    "trabajadores del proyecto",
+    4
+   ],
+   [
+    "proyecto",
+    4
+   ],
+   [
+    "edificaciones e instalaciones",
+    4
+   ]
+  ],
+  "pas": [
+   [
+    "160",
+    173
+   ],
+   [
+    "161",
+    1
+   ]
+  ]
+ },
+ "cobertura_pct": 96,
+ "checklist": [
+  {
+   "titulo": "Declaración de obras y superficies del PAS 160",
+   "componente": "general",
+   "pregunta": "¿El PAS 160 declara correctamente todas las obras e instalaciones del proyecto (permanentes, temporales, rellenos sanitarios, plantas de tratamiento, obras complementarias), con superficies, fases, predios, fases de cierre y planimetría, y las superficies declaradas coinciden entre tablas, cuadros y planimetría?",
+   "que_revisar": "Listado de obras, superficies por instalación, fases, predios, cierre; consistencia entre tablas, cuadros y planos; metodología vigente de superficies",
+   "senales_de_alerta": "Obras no declaradas, superficies inconsistentes entre anexos, falta de detalle de instalaciones",
+   "normas": "PAS 160 (Resolución exenta MINVU), normativa de superficies vigente",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros y de infraestructura con permiso sectorial PAS",
+   "observaciones": 94,
+   "proyectos": 18,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Detallar y aclarar m² totales a construir por fases (construcción, operación, cierre), distribuidos por áreas y predios.",
+     "cita": "se solicita al titular detallar y aclarar la cantidad total de metros cuadrados a construir asociados a las diferentes fases del proyecto"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "No incluir Instalación de Faena N°5 (área urbana PRC Antofagasta) en el PAS 160.",
+     "cita": "No procede incluir la Instalación de Faena N°5 dentro del PAS 160, por cuanto ésta se emplaza en área urbana del PRC de Antofagasta (sector La Negra)"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Revisar y declarar instalaciones de infraestructura no parte de la red (ej. PTAS) en el PAS 160.",
+     "cita": "el titular deberá revisar y declarar, todas aquellas instalaciones o edificaciones del tipo de uso de suelo infraestructura, que no formen parte de la red, entre otras las Plantas de Tratamiento de Aguas Servidas (PTAS)"
+    }
+   ]
+  },
+  {
+   "titulo": "Transporte, vialidad y caminos de acceso",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El componente transporte analiza flujos en hora punta y valle, rutas de origen/destino, alternativas de bypass, infraestructura peatonal y estacionamientos, y acredita caminos de acceso, empalme con vías públicas y autorización requerida?",
+   "que_revisar": "Estudio de flujos, rutas, bypass, peatonal/estacionamientos, acreditación de caminos de acceso y empalme",
+   "senales_de_alerta": "Flujos no analizados, caminos de acceso no acreditados, empalme sin autorización",
+   "normas": "Normativa de transporte y vialidad sectorial",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con transporte de personal, concentrado o insumos",
+   "observaciones": 27,
+   "proyectos": 11,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Acreditar existencia de caminos de acceso y autorización de empalme por Vialidad MOP.",
+     "cita": "el titular deberá acreditar, mediante la documentación pertinente, la existencia de los caminos de acceso al proyecto"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Analizar impacto vial de transporte de personal en Copiapo y Tierra Amarilla, cartografía de flujos, alternativa con buses y logos/cursos de conducción",
+     "cita": "Se solicita realizar un análisis al impacto vial en las ciudades mencionadas, presentar una cartografía con el origen y destino, con flujos vehiculares en horarios punta y valle"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Evaluar bypass proyectado por MOP u otra alternativa para retirar flujo de concentrado/insumos de la ruta C-35 y Margarita Roco",
+     "cita": "se solicita evaluar la utilización del by pass proyectado por el MOP, la huella ubicada a pie de cerro al sur del río Copiapo u otra alternativa que permita retirar este flujo vehicular de la ruta C-35"
+    }
+   ]
+  },
+  {
+   "titulo": "Planimetría, plano de ubicación y archivos de entrega",
+   "componente": "general",
+   "pregunta": "¿La planimetría del PAS (emplazamiento, plantas, elevaciones, cuadros de superficies) es completa y consistente, el plano de ubicación incluye poblados, comunidades indígenas, vialidad, SNASPE y proyectos cercanos con distancias, y se entregan archivos SIG/KMZ en el datum y huso exigido?",
+   "que_revisar": "Plano de ubicación, cuadros de superficies, consistencia arquitectónica, archivos shape/KMZ, datum y huso",
+   "senales_de_alerta": "Planimetría incompleta o inconsistente, falta de archivos SIG/KMZ, datum incorrecto",
+   "normas": "PAS 160, estándares de planimetría MINVU",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con PAS 160 y obras de edificación",
+   "observaciones": 54,
+   "proyectos": 10,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Actualización Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Corregir y completar plano de ubicación general con poblados, comunidades, vialidad, SNASPE y distancias.",
+     "cita": "El plano de ubicación general carece de información de necesaria para su correcta identificación. Corregir y agregar poblados, comunidades indígenas, roles de vialidad, SNASPE, proyectos relevantes cercanos y distancias en kilómetros de los"
+    },
+    {
+     "proyecto": "Actualización Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Especificar superficies que solicitan permiso en informe y planos, con cuadro de coordenadas y superficies.",
+     "cita": "Se requiere que en el informe y en los planos se especifiquen las superficies que solicitan permiso. Ambos deben contener un cuadro de coordenadas y de superficies indicando los totales."
+    },
+    {
+     "proyecto": "Actualización Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar plano general del proyecto completo con instalaciones y partes, indicando cuáles solicitan permiso y coordenadas de polígonos.",
+     "cita": "Debe presentar un plano general que presente el proyecto completo con todas sus instalaciones y partes. Precisando cuales son las instalaciones que solicitan permiso, coordenadas de polígonos y coordenadas de polígonos del predio."
+    }
+   ]
+  },
+  {
+   "titulo": "Medio humano: población flotante y compromiso social",
+   "componente": "medio_humano",
+   "pregunta": "¿El estudio cuantifica la población flotante y la demanda de alojamiento, salud, transporte y alimentación en los asentamientos cercanos, plantea compromisos voluntarios para preservar la calidad de vida y el compromiso de generación de empleos incluye verificación de residencia de beneficiarios y coordinación con la autoridad?",
+   "que_revisar": "Cuantificación de población flotante, demanda de servicios, compromisos voluntarios, verificación de residencia y coordinación con autoridad",
+   "senales_de_alerta": "Población flotante no cuantificada, empleos sin verificación de residencia",
+   "normas": "Normativa de impacto sociocultural y PAS 160",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con flujo de trabajadores y población flotante",
+   "observaciones": 17,
+   "proyectos": 8,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Rajo Inca",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar informe de impactos en asentamientos humanos de Chañaral por 1700 trabajadores: alojamiento, salud, flujos vehiculares, aeropuerto, buses, alimentación, lavado de ropa; precisar % mano de obra local.",
+     "cita": "Se solicita presentar un informe que identifique los impactos generados por el proyecto en los asentamientos humanos de la provincia de Chañaral ya que el proyecto incorporará 1700 trabajadores."
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Que las medidas voluntarias consideren el proceso de actualización del PRC de Los Andes para evitar incompatibilidades de uso de suelo.",
+     "cita": "Se solicita que estas medidas consideren el proceso de actualización del PRC de Los Andes... con el objeto de que las medidas comprometidas... no presenten posteriormente incompatibilidades territoriales respecto a los usos de suelo permiti"
+    },
+    {
+     "proyecto": "Actualización Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Agregar ciudad de Diego de Almagro al medio humano y determinar afectaciones por flujos vehiculares, accidentes, población flotante y buses de trabajadores.",
+     "cita": "Se solicita agregar en medio humano a la ciudad de Diego de Almagro y determinar las afectaciones por los flujos vehiculares, riesgos de accidentes vehiculares, aumento de población flotante, buses de acercamiento de trabajadores, etc."
+    }
+   ]
+  },
+  {
+   "titulo": "Ordenamiento territorial, predios y edificación",
+   "componente": "ordenamiento_territorial",
+   "pregunta": "¿El proyecto declara coordenadas UTM de todas las instalaciones, predios y servidumbres con certificados de dominio, cumple la LGUC (art. 55), informe sectorial y calificación de establecimientos, y distingue correctamente las instalaciones que constituyen edificación de las que no (PTAS, relleno sanitario, baños químicos)?",
+   "que_revisar": "Coordenadas UTM, certificados de dominio, LGUC art. 55, informe sectorial, calificación, distinción edificación vs infraestructura",
+   "senales_de_alerta": "Predios sin certificados, edificación mal clasificada, LGUC no cumplida",
+   "normas": "LGUC (art. 55), normativa de ordenamiento territorial",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con instalaciones en predios rurales y urbanos",
+   "observaciones": 16,
+   "proyectos": 8,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Verificar que las instalaciones en María Elena, si proceden, den cumplimiento al PAS 160.",
+     "cita": "en el caso de María Elena, de proceder, dichas instalaciones deberán dar cumplimiento al PAS 160"
+    },
+    {
+     "proyecto": "Rajo Inca",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Retomar el Master Plan de Diego de Almagro y complementar obras de macrourbanización (pavimentación, iluminación, sanitario, espacios públicos, DIA).",
+     "cita": "Se solicita retomar esta iniciativa que quedó desarrollada hasta la propuesta metodológica del 'Plan Maestro de Diego de Almagro' en el año 2009."
+    },
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Declarar coordenadas UTM de instalaciones de faena 2 a 9 con datos que permitan evaluar efectos ambientales",
+     "cita": "el titular ha informado datos que no permiten la adecuada evaluación de efectos ambientales"
+    }
+   ]
+  },
+  {
+   "titulo": "Calificación sanitaria y disponibilidad de antecedentes",
+   "componente": "general",
+   "pregunta": "¿El proyecto cumple las exigencias urbanísticas del instrumento de planificación aplicable, cuenta con la calificación de la Autoridad Sanitaria, los antecedentes del PAS están disponibles en SEIA y las instalaciones que transforman energía fueron calificadas por la autoridad sanitaria?",
+   "que_revisar": "Exigencias urbanísticas, calificación sanitaria, antecedentes en SEIA, calificación de instalaciones energéticas",
+   "senales_de_alerta": "Antecedentes no disponibles en SEIA, calificación sanitaria ausente",
+   "normas": "Normativa de SEIA, normativa sanitaria",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos en zonas urbanas o con instrumentos de planificación",
+   "observaciones": 15,
+   "proyectos": 8,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión El Way Este",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Informar bajo qué RCA se amparan las cinco edificaciones existentes y los permisos sectoriales (IFC, permisos de edificación, recepciones DOM); si no existen, informar irregularidad y evaluar regularización.",
+     "cita": "el titular adjunta planimetría singularizando cinco edificaciones existentes... sin embargo no señala bajo cual RCA se encuentran amparadas tales instalaciones y los correspondientes permisos sectoriales"
+    },
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ampliar información con planta de edificaciones con Recepción Final y Permiso de Edificación, sobre todo las del galpón a remodelar.",
+     "cita": "Se solicita al titular amplíe información adjuntando una planta indicando cuáles edificaciones se encuentran con Recepción Final, cuáles con Permiso de Edificación"
+    },
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Solicitar informe favorable señalado en el Art. 55 de la LGUC.",
+     "cita": "El titular debe tener presente que debe solicitar el informe favorable señalado en el Art. 55 de la LGUC."
+    }
+   ]
+  },
+  {
+   "titulo": "Calidad del aire y emisiones",
+   "componente": "calidad_aire",
+   "pregunta": "¿El plan de medidas contempla mitigaciones de material particulado y SO2 (bosques urbanos, áreas verdes, arborización, barrido/pavimentación de caminos) y monitoreo permanente de calidad de aire?",
+   "que_revisar": "Medidas de mitigación de emisiones, monitoreo permanente, planes de arborización y control de polvo",
+   "senales_de_alerta": "Ausencia de monitoreo, mitigación de polvo insuficiente",
+   "normas": "Normativa ambiental de calidad del aire (SEIA/MINVU)",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros y de transporte con emisiones atmosféricas",
+   "observaciones": 4,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Realizar mitigaciones con cretas en la ciudad para disminuir MPS, MP10 y MP2,5 en Tierra Amarilla y MP10 y SO2 en Paipote",
+     "cita": "Se solicita realizar mitigaciones con cretas en la ciudad que permitan disminuir las emisiones de material particulado MPS, MP 10 y MP 2,5 en Tierra Amarilla y MP 10 y SO2 en sector Paipote, Copiapó."
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Implementar generación de bosques urbanos, áreas verdes, arborización de calles y pasajes, barrido periódico y pavimentación de caminos",
+     "cita": "Consistente en generación de bosques urbanos, áreas verdes o arborización de calles y pasajes. Prevención de las emisiones como barrido periódico de calles, pavimentación de caminos de acceso a los proyectos."
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Detallar especies y plan de mantención de la compensación arbórea y evaluar alternativa en bien nacional de uso público",
+     "cita": "Respecto de la compensación de emisiones atmosféricas con una superficie arbórea, se solicita detallar más la propuesta, indicando las especies a utilizar y plan de mantención"
+    }
+   ]
+  },
+  {
+   "titulo": "Relaves, relaves urbanos y desmantelamiento",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿El compromiso voluntario de remoción de relaves está focalizado en los relaves urbanos identificados y coordinado con la SEREMI, con plazo acorde a la duración del proyecto?",
+   "que_revisar": "Identificación de relaves urbanos, compromiso de remoción, coordinación con SEREMI, cronograma de cierre",
+   "senales_de_alerta": "Compromiso genérico sin foco, plazo incompatible con duración del proyecto",
+   "normas": "Normativa de cierre minero y PAS 160",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros con relaves y obras de cierre",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Modificar y focalizar el compromiso voluntario de remoción de relaves en los relaves de San Juan y El Porvenir, El Palomar",
+     "cita": "se sugiere, que el compromiso voluntario que ofrece se pueda modificar y focalizar en los relaves mencionados, a través de un trabajo coordinado con esta Seremi."
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Aumentar plazo de caducidad del compromiso voluntario de relevo y reportar releves evaluados y avances",
+     "cita": "el titular propone una caducidad de 2 años del compromiso. Se sugiere aumentar plazos para decaer el CAV considerando que la duración del proyecto es hasta el año 2040"
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Comprometer en la etapa de cierre el desmantelamiento y retiro de todas las instalaciones.",
+     "cita": "En la etapa de cierre, se debe comprometer al desmantelamiento y retiro de todas las instalaciones."
+    }
+   ]
+  },
+  {
+   "titulo": "Paisaje y turismo",
+   "componente": "paisaje",
+   "pregunta": "¿Las instalaciones del proyecto consideran criterios de integración paisajística y tratamiento cromático acorde al entorno, y compromisos voluntarios para mitigar impactos sobre turismo y actividades deportivas?",
+   "que_revisar": "Criterios de integración paisajística, tratamiento cromático, compromisos voluntarios para turismo/deportes",
+   "senales_de_alerta": "Instalaciones sin tratamiento paisajístico, ausencia de compromisos voluntarios",
+   "normas": "Normativa de paisaje y turismo sectorial",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Proyectos en zonas de valor paisajístico o turístico",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Pintar todas las instalaciones del proyecto en colores acorde al paisaje desértico de la cordillera.",
+     "cita": "Se requiere que todas las instalaciones del proyecto, ya sea plantas, bodegas, comedores, etc. Se pinten en colores acorde al paisaje desértico cordillera."
+    },
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar compromiso voluntario de apoyo al turismo y deportes como montañismo (refugios, actividades deportivas de clubes locales).",
+     "cita": "Respecto del impacto turístico, se recomienda presentar un compromiso voluntario orientado al turismo y de apoyo a los deportes como el montañaismo ya sea mejorando instalaciones como refugios o apoyando actividades deportivas de clubes loc"
+    },
+    {
+     "proyecto": "Rajo Inca",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Pintar todas las instalaciones (plantas, bodegas, comedores) en colores acorde al paisaje desértico cordillerano.",
+     "cita": "Se requiere que todas las instalaciones del proyecto, ya sea plantas, bodegas, comedores, etc. Se pinten en colores acorde al paisaje desértico cordillerano."
+    }
+   ]
+  },
+  {
+   "titulo": "Aguas superficiales y quebradas protegidas",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El proyecto justifica la omisión de canales de contorno, compromete el resguardo permanente de quebradas bajo protección oficial durante la operación y describe medidas para no dañarlas?",
+   "que_revisar": "Justificación de canales de contorno, medidas de resguardo de quebradas protegidas, operación",
+   "senales_de_alerta": "Omisión sin justificación, quebradas sin medidas de resguardo",
+   "normas": "Normativa de aguas superficiales y protección de quebradas",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con obras de movimiento de tierra y drenaje",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ampliar información sobre cómo se hace cargo de las quebradas bajo protección oficial durante la operación",
+     "cita": "El titular no aclara como se hace cargo de las quebradas bajo protección oficial, durante el periodo de operación, olvidando mencionar la responsabilidad permanente de no dañar dichas áreas."
+    },
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ampliar información sobre cómo se hace cargo de las quebradas bajo protección oficial durante la operación.",
+     "cita": "El titular no aclara como se hace cargo de las quebradas bajo protección oficial, durante el periodo de operación"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Informar sobre la no consideración de canales de contorno en rajo oriente y botadero de estériles N°3",
+     "cita": "Respecto del objetivo de evitar generar “aguas de contacto”, se solicita al titular informar sobre la no consideración de canales de contorno en las obras denominadas rajo (sector Oriente) y Botadero de estériles N°3"
+    }
+   ]
+  },
+  {
+   "titulo": "Energía y cambio climático",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿El proyecto declara superficies y unidades de instalaciones energéticas y analiza su relación con planes regionales de cambio climático?",
+   "que_revisar": "Declaración de superficies/unidades energéticas, relación con planes regionales de cambio climático",
+   "senales_de_alerta": "Instalaciones energéticas no declaradas, cambio climático no analizado",
+   "normas": "Normativa de energía y cambio climático",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos fotovoltaicos y de almacenamiento",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Tovaku",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Informar superficie por unidades de paneles, número de unidades, superficies totales y centros de transformadores",
+     "cita": "Del Parque Fotovoltaico: se solicita informar superficie por unidades de paneles según corresponda, así como el número de unidades y superficies total"
+    },
+    {
+     "proyecto": "Proyecto Minero Tovaku",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Graficar planimetría de áreas de baterías BESS e indicar superficies y número de unidades",
+     "cita": "De las áreas de baterías Bess; se solicita graficar planimetría, e indicar superficies y número de unidades de los elementos que componen el almacenamiento"
+    },
+    {
+     "proyecto": "Modificación Fase de Cierre Pascua Lama",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Analizar la relación del proyecto con los lineamientos del PARCC Región de Atacama (Res. Ex. N°447).",
+     "cita": "En el capítulo 14 falta analizar la relación del proyecto con los lineamientos del Plan de Acción Regional de Cambio Climático (PARCC) Región de Atacama vigente desde el 28.07.2023 por Resolución Exenta N°447."
+    }
+   ]
+  },
+  {
+   "titulo": "Relaciones con planes y políticas e infraestructura de agua",
+   "componente": "ordenamiento_territorial",
+   "pregunta": "¿El capítulo de relaciones con planes y políticas incorpora los criterios de sustentabilidad y objetivos ambientales de los instrumentos de planificación aplicables, y la infraestructura de agua en el área rural está justificada conforme a la OGUC, declarando la solución de servicios básicos (agua potable, alcantarillado, electricidad) para cada área del proyecto?",
+   "que_revisar": "Criterios de sustentabilidad, objetivos ambientales, OGUC, solución de servicios básicos por área",
+   "senales_de_alerta": "Planes/políticas no incorporados, OGUC no justificada, servicios básicos omitidos",
+   "normas": "OGUC, normativa de planificación territorial",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos sujetos a instrumentos de planificación",
+   "observaciones": 2,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar análisis de la EAE del Plan Regulador Metropolitano de Valparaíso – Satélite Alto Aconcagua en capítulo 14.",
+     "cita": "El titular deberá incorporar en capítulo \"14\" ... análisis de la Evaluación Ambiental Estratégica del estudio \"Plan Regulador Metropolitano de Valparaíso – Satélite Alto Aconcagua\"..."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar que el SIAM y sus obras complementarias se entienden admitidas en el área rural.",
+     "cita": "se entiende que el proyecto suministro de agua a largo plazo, que consiste en un Sistema de Impulsión de Agua de Mar (SIAM) sin desalación, corresponde a una obra de infraestructura"
+    }
+   ]
+  },
+  {
+   "titulo": "Flora y vegetación en APEs",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿El proyecto identifica las especies arbóreas que eliminará en zonas de Área de Preservación Ecológica según el PRMS?",
+   "que_revisar": "Identificación de especies arbóreas en APEs según PRMS",
+   "senales_de_alerta": "Especies no identificadas, eliminación sin registro",
+   "normas": "PRMS, normativa de áreas de preservación ecológica",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros en zonas de APE",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Identificar especies arbóreas que eliminará el escarpe en zona de Área de Preservación Ecológica",
+     "cita": "El titular debe ampliar información identificando cuales son las especies arbóreas que eliminara con el Escarpe considerando que se encuentra en zona normada por el PRMS como Área de Preservación Ecológica en su Art. 8.3.1.1."
+    },
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Identificar las especies arbóreas que eliminará con el escarpe en zona de Área de Preservación Ecológica PRMS.",
+     "cita": "El titular debe ampliar información identificando cuales son las especies arbóreas que eliminara con el Escarpe"
+    }
+   ]
+  },
+  {
+   "titulo": "Hidrogeología",
+   "componente": "hidrogeologia",
+   "pregunta": "¿El sector de captación transitorio está exento de la prohibición de mayores extracciones en acuíferos que alimentan vegas y bofedales?",
+   "que_revisar": "Exención de mayores extracciones, acuíferos que alimentan vegas/bofedales, sector de captación",
+   "senales_de_alerta": "Captación sin exención, acuífero de vegas/bofedales sin protección",
+   "normas": "Normativa de aguas subterráneas",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con captación de agua en zonas de vegas/bofedales",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Revisar y confirmar que el sector Negrillar esté exento de la prohibición de mayores extracciones (acuíferos que alimentan vegas/bofedales).",
+     "cita": "se solicita revisar y confirmar que efectivamente el sector de Negrillar esté exento de esta prohibición"
+    }
+   ]
+  },
+  {
+   "titulo": "Áreas protegidas e IPT",
+   "componente": "areas_protegidas",
+   "pregunta": "¿El capítulo de áreas protegidas e IPT considera las zonas de protección de valor natural declaradas por los instrumentos de planificación aprobados antes de 2009?",
+   "que_revisar": "Cobertura de áreas protegidas e IPT, zonas de valor natural pre-2009",
+   "senales_de_alerta": "Zonas de valor natural ignoradas, IPT no consideradas",
+   "normas": "Normativa de áreas protegidas e IPT",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos en zonas de valor natural o áreas protegidas",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir en capítulo 3.19 las zonas de protección de valor natural declaradas por IPTs aprobados antes de 2009.",
+     "cita": "El titular debe incluir en el capítulo 3.19 “Áreas protegidas y Sitios Prioritarios para la conservación”, las zonas declaradas como áreas de protección de valor natural por los IPTs aprobados con anterioridad al año 2009"
+    }
+   ]
+  },
+  {
+   "titulo": "Suelo",
+   "componente": "suelo",
+   "pregunta": "¿Se presenta un informe de suelo con fotografías de calicatas, detalle de muestreo y resultados, patrocinado por un profesional competente?",
+   "que_revisar": "Informe de suelo, fotografías de calicatas, detalle de muestreo y resultados, profesional competente",
+   "senales_de_alerta": "Informe sin fotografías/muestreo, patrocinio incompetente",
+   "normas": "Normativa de estudios de suelo",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con obras de infraestructura y edificación",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar informe con fotografías de calicatas, detalle de muestreo y resultados del tipo de suelo, patrocinado por profesional competente.",
+     "cita": "Respecto del tipo de suelo presente en el lugar del proyecto, se debe presentar un informe con fotografías de calicatas, detalle del muestreo y resultados. Patrocinado por un profesional competente."
+    }
+   ]
+  },
+  {
+   "titulo": "Baños químicos y residuos",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El proyecto incluye registro de cumplimiento de disposiciones técnicas para baños químicos?",
+   "que_revisar": "Registro de cumplimiento de disposiciones técnicas para baños químicos",
+   "senales_de_alerta": "Baños químicos sin registro de cumplimiento",
+   "normas": "Normativa de residuos y baños químicos",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Proyectos con baños químicos temporales",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir registro de cumplimiento de disposiciones técnicas para baños químicos y sistema de limpieza y mantención.",
+     "cita": "debiendo incluir el registro de cumplimiento de las disposiciones técnicas y regulatorias para unidades sanitarias de baños químicos y su debido sistema de limpieza y mantención."
+    }
+   ]
+  },
+  {
+   "titulo": "Riesgo de remoción en masa e inundación",
+   "componente": "riesgos_naturales",
+   "pregunta": "¿La línea de base incluye estudio de riesgo de remoción en masa e inundación considerando la cercanía a asentamientos poblados?",
+   "que_revisar": "Estudio de riesgo de remoción en masa e inundación, cercanía a asentamientos poblados",
+   "senales_de_alerta": "Riesgo no estudiado, asentamientos ignorados",
+   "normas": "Normativa de riesgos naturales",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos en zonas de riesgo natural",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Modernización Fundición HVL - Paipote",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar estudio de riesgo en línea de base que determine nivel de exposición a riesgo de remoción en masa e inundación en el área de influencia.",
+     "cita": "se solicita presentar en Línea de base estudio de riesgo que permita determinar nivel de exposición a riesgo de remoción en masa e inundación en el área de influencia de Proyecto"
+    }
+   ]
+  }
+ ]
+}

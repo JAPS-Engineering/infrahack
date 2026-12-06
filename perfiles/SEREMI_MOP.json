@@ -1,0 +1,1170 @@
+{
+ "entidad": "SEREMI MOP",
+ "estadisticas": {
+  "observaciones": 92,
+  "proyectos_con_observaciones": 8,
+  "proyectos_analizados": 11,
+  "obs_por_proyecto": 11.5,
+  "por_ronda": {
+   "1": 62,
+   "2": 23,
+   "3": 7
+  },
+  "gravedad": {
+   "media": 65,
+   "baja": 23,
+   "alta": 4
+  },
+  "pct_reiteracion": 9,
+  "componentes": [
+   [
+    "vialidad_transporte",
+    71
+   ],
+   [
+    "general",
+    8
+   ],
+   [
+    "flora_vegetacion",
+    5
+   ],
+   [
+    "aguas_superficiales",
+    4
+   ],
+   [
+    "geologia_geomorfologia",
+    2
+   ],
+   [
+    "residuos_sustancias",
+    1
+   ],
+   [
+    "medio_marino",
+    1
+   ]
+  ],
+  "capitulos": [
+   [
+    "descripcion_proyecto",
+    51
+   ],
+   [
+    "medidas",
+    12
+   ],
+   [
+    "normativa",
+    12
+   ],
+   [
+    "otro",
+    8
+   ],
+   [
+    "contingencias",
+    4
+   ],
+   [
+    "compromisos_voluntarios",
+    3
+   ]
+  ],
+  "sectores": [
+   [
+    "Hidraulica",
+    37
+   ],
+   [
+    "Mineria",
+    36
+   ],
+   [
+    "Energia",
+    14
+   ],
+   [
+    "Portuaria",
+    5
+   ]
+  ],
+  "normas": [
+   [
+    "DFL MOP 850/97 art. 53",
+    2
+   ],
+   [
+    "DS MOP 18/93",
+    2
+   ],
+   [
+    "Res. DV N° 232/2002",
+    2
+   ],
+   [
+    "HDM3",
+    1
+   ],
+   [
+    "Instructivo Sobre Atravieso en camino público",
+    1
+   ],
+   [
+    "DFL 850 de 1997",
+    1
+   ],
+   [
+    "D.F.L. MOP 850/97 arts. 30, 31, 36, 39, 40, 41",
+    1
+   ],
+   [
+    "Resolución D.V. 232/02 art. 01",
+    1
+   ],
+   [
+    "Decreto MOP N° 850 de 1997 art. 19",
+    1
+   ],
+   [
+    "DFL MOP 850/97",
+    1
+   ],
+   [
+    "DFL MOP 850/97 art. 40 y 41",
+    1
+   ],
+   [
+    "DFL MOP 850/97 arts. 30, 36, 40, 41",
+    1
+   ]
+  ],
+  "obras": [
+   [
+    "cambio de trazado Ruta C-397",
+    9
+   ],
+   [
+    "red vial MOP",
+    9
+   ],
+   [
+    "estudio de impacto vial",
+    7
+   ],
+   [
+    "ducto Bodega – Candelaria",
+    4
+   ],
+   [
+    "reforestación",
+    3
+   ],
+   [
+    "estudio vial",
+    3
+   ],
+   [
+    "línea de transmisión",
+    3
+   ],
+   [
+    "fase de construcción",
+    2
+   ],
+   [
+    "botaderos",
+    2
+   ],
+   [
+    "red vial local",
+    2
+   ],
+   [
+    "transporte terrestre",
+    2
+   ],
+   [
+    "ruta C-397",
+    1
+   ]
+  ],
+  "pas": []
+ },
+ "cobertura_pct": 99,
+ "checklist": [
+  {
+   "titulo": "Coordenadas y tablas de transporte",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El proyecto indica las coordenadas UTM de accesos temporales, instalaciones temporales y atraviesos aéreos con km balizado; las tablas de coordenadas permiten identificar los puntos de intervención y vincularlos con la cartografía; las tablas de transporte presentan rutas, flujo, tipo de vehículos, carga, origen-destino, periodicidad y rol de cada ruta; y describe medidas de control de flujo en vías afectadas por paralelismos y atraviesos?",
+   "que_revisar": "Coordenadas UTM con km balizado, tablas de coordenadas vinculadas a cartografía, tablas de transporte completas y medidas de control de flujo.",
+   "senales_de_alerta": "Tablas sin identificadores o sin vinculación con cartografía; transporte sin rutas/cargas/periodicidad.",
+   "normas": "Dirección de Vialidad",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos de energía",
+   "observaciones": 8,
+   "proyectos": 2,
+   "sectores": [
+    "Energia"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Parque Fotovoltaico Cristaria Solar",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Complementar tablas de transporte (cuadros 1.8.6, 1.8.7, 1.8.17, 1.8.18, 1.9.1, 1.9.5, 1.10.7.7) con rutas y datos por fase (construcción, operación, cierre).",
+     "cita": "Se solicita al Titular complementar las tablas de transporte presentadas especialmente en los cuadros N°1.8.6..."
+    },
+    {
+     "proyecto": "Parque Fotovoltaico Cristaria Solar",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Indicar medidas de control de flujo durante la colocación de 72 estructuras metálicas.",
+     "cita": "se solicita al titular indicar las medidas de control de flujo que implementará durante la colocación de 72 estructuras metálicas"
+    },
+    {
+     "proyecto": "Parque Fotovoltaico Cristaria Solar",
+     "sector": "Energia",
+     "ronda": "2",
+     "resumen": "Corregir tablas de transporte e incluir rol de rutas y cargas asociadas al proyecto",
+     "cita": "se reitera al titular corregir las tablas de transporte y presentar información que contenga todos los datos conforme lo señala el punto 2 de la Guía para la Descripción de la Acción del Transporte Terrestre en el SEIA (SEA, 2017)"
+    }
+   ]
+  },
+  {
+   "titulo": "Seguridad vial, accesos y vehículos",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El proyecto cuenta con Proyecto de Seguridad Vial y Medidas de Seguridad que identifique accesos provisorios; estudio de impacto vial con vías/puntos de acceso en construcción y operación, planos de situación existente por cruce; accesos con autorización de la Dirección de Vialidad; vehículos identificados con datos de contacto y letreros de identificación con seguimiento?",
+   "que_revisar": "PSMV, identificación de accesos provisorios, planos de situación por cruce, autorización de accesos por Vialidad, vehículos identificados y letreros con informes periódicos.",
+   "senales_de_alerta": "Falta de PSMV, de autorización de accesos o de identificación de vehículos/letreros.",
+   "normas": "Normativa de seguridad vial; Dirección de Vialidad",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con infraestructura vial (minería, hidrocarburos)",
+   "observaciones": 6,
+   "proyectos": 2,
+   "sectores": [
+    "Hidraulica",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar Proyecto de Seguridad Vial y Medidas de Seguridad, identificando accesos provisorios",
+     "cita": "Considerar la presentación de un “Proyecto de Seguridad Vial y Medidas de Seguridad”, identificando los accesos provisorios que requiere el proyecto"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Accesos autorizados por Dirección de Vialidad previa presentación de proyecto de acceso de detalles",
+     "cita": "Los accesos que genere el proyecto deberán ser autorizados por la Dirección de Vialidad, previa presentación del proyecto de acceso de detalles"
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "2",
+     "resumen": "Preparar e evacuar informes periódicos a la SMA con copia al SDMAT de la DVR MOP RMS sobre funcionamiento de la medida de letreros de identificación de camiones; trimestrales el primer año y semestrales después.",
+     "cita": "se considera necesario que respecto a su control y seguimiento se prepare y evacúe Informes periódicos a la SMA con copia al SDMAT de la DVR MOP RMS"
+    }
+   ]
+  },
+  {
+   "titulo": "Respuestas a observaciones y pronunciamiento",
+   "componente": "general",
+   "pregunta": "¿El titular ha respondido satisfactoriamente las observaciones de los organismos sectoriales competentes (MOP y otros) y el pronunciamiento favorable queda supeditado a la aprobación de otros organismos en adenda?",
+   "que_revisar": "Respuestas completas y satisfactoria a observaciones sectoriales y condición de pronunciamiento supeditada a otros organismos.",
+   "senales_de_alerta": "Respuestas incompletas o pronunciamiento sin condición de adenda.",
+   "normas": "SEIA; normativa de adenda",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los proyectos",
+   "observaciones": 4,
+   "proyectos": 2,
+   "sectores": [
+    "Hidraulica",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Entregar respuestas satisfactorias a las observaciones realizadas por la DGA y DOH Región de Valparaíso.",
+     "cita": "El Titular deberá entregar respuestas satisfactorias a las observaciones realizadas por la DGA y DOH Región de Valparaíso, organismos pertenecientes al Ministerio de Obras Públicas."
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Entregar respuestas satisfactorias a las observaciones de DGA y DOH Región de Valparaíso",
+     "cita": "El Titular deberá entregar respuestas satisfactorias a las observaciones realizadas por la DGA y DOH Región de Valparaíso, organismos pertenecientes al Ministerio de Obras Públicas."
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Entregar respuestas satisfactorias a observaciones de DGA y DOH Región de Valparaíso.",
+     "cita": "El Titular deberá entregar respuestas satisfactorias a las observaciones realizadas por DGA y DOH Región de Valparaíso"
+    }
+   ]
+  },
+  {
+   "titulo": "Obras hidráulicas: método, cartografía y materiales",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿El proyecto justifica el método constructivo de las obras hidráulicas y las áreas de nueva intervención, indica la cartografía digital clara de botadero e interceptores, y contempla re-uso de excedentes bajo economía circular?",
+   "que_revisar": "Justificación del método constructivo, cartografía digital verificable y plan de re-uso de excedentes de materiales.",
+   "senales_de_alerta": "Cartografía confusa o sin justificación del método constructivo; excedentes sin re-uso.",
+   "normas": "Guías de obras hidráulicas; normativa de economía circular",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos de minería e infraestructura hidráulica",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Hidraulica",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ampliar caracterización del método constructivo de interceptores y canal derivador; identificar áreas de nueva intervención sin caminos cercanos.",
+     "cita": "Se solicita al titular ampliar la caracterización correspondiente al método constructivo considerado para los interceptores como el canal derivador; adicionalmente identificar y presentar antecedentes de aquellas áreas que presentaran nueva"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Proporcionar cartografía digital kmz de canales de contorno para clarificar traslape entre borde del Botadero Cardenilla e interceptor N°5.",
+     "cita": "El proyecto deberá proporcionar cartografía digital en formato kmz que permita identificar con mayor claridad la ubicación espacial de los canales de contorno..."
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Recomendar dar uso y re-uso a excedentes de materiales bajo economía circular, explorando pasivos ambientales del Gran Santiago y la región.",
+     "cita": "se estima pertinente recomendar la necesidad de dar uso y re-uso a los recursos materiales excedentes... bajo el concepto de Economía Circular..."
+    }
+   ]
+  },
+  {
+   "titulo": "Accesos y permisos Faja Fiscal",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El EIA acredita la aprobación o factibilidad sectorial del proyecto de acceso para ingreso y salida de vehículos, y el cumplimiento de la regulación de accesos, atraviesos y paralelismos en la Faja Fiscal de Caminos Públicos, con permiso previo de la Dirección de Vialidad?",
+   "que_revisar": "Aprobación/factibilidad sectorial de acceso y acreditación de permisos previos de Vialidad para intervenciones en Faja Fiscal.",
+   "senales_de_alerta": "Falta de factibilidad de acceso o de permisos previos de Vialidad.",
+   "normas": "Ley de Caminos Públicos; Dirección de Vialidad",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos de energía",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Energia"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Adjuntar documentación que acredite aprobación del proyecto de acceso o solicitar factibilidad sectorial.",
+     "cita": "El titular deberá adjuntar la documentación necesaria, que de cuenta que el proyecto de acceso... se encuentra aprobado"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Incorporar al capítulo respectivo la forma de cumplimiento de la regulación de accesos a camino público y Faja Fiscal, con permiso previo de Dirección de Vialidad",
+     "cita": "cualquier intervención (accesos, atraviesos, paralelismos) en la Faja Fiscal de Caminos Públicos debe contar con el permiso de la Dirección de Vialidad en forma previa a la ejecución de las obras... se solicita incorporar al capítulo respec"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "2",
+     "resumen": "Incorporar cumplimiento DFL 850/1997 sobre permisos de intervenciones viales en Faja Fiscal (accesos, atraviesos, paralelismos)",
+     "cita": "el titular no establece el cumplimiento del DFL N° 850/1997, sobre los permisos para ejecutar intervenciones viales en la Faja Fiscal de Caminos Públicos"
+    }
+   ]
+  },
+  {
+   "titulo": "Estudio vial: diagnóstico, cartografía y permisos",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El EIA sistematiza los puntos críticos de interacción con la red vial pública (cruces, paralelismos, accesos) con jerarquía, servicio de tuición, impacto y solución; presenta solicitudes de accesos/atraviesos/paralelismos autorizadas por la repartición vial; sistematiza diagnóstico, cartografía y tabla de tuición; y el organismo accedió a antecedentes completos?",
+   "que_revisar": "Sistematización de puntos críticos, solicitudes de permisos ingresadas y autorizadas, diagnóstico/cartografía/tabla de tuición y antecedentes completos.",
+   "senales_de_alerta": "Falta de sistematización de puntos críticos o de solicitudes de permisos autorizadas.",
+   "normas": "Dirección de Vialidad; Ley de Caminos Públicos",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos de infraestructura (hidráulica)",
+   "observaciones": 8,
+   "proyectos": 1,
+   "sectores": [
+    "Hidraulica"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Presentar solicitudes de accesos, atraviesos y paralelismos bajo tuición MOP antes del inicio de construcción, cumpliendo arts. 40 y 41 DFL 850/97.",
+     "cita": "se requiere presentar la solicitud de accesos, atraviesos y/o paralelismos de vialidad bajo tuición de este órgano del estado (MOP)..."
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Agregar tabla/cartografía que sistematice puntos y sub-tramos críticos de caminos de tuición MOP (cruces, paralelismos, accesos).",
+     "cita": "es recomendable y se solicita al titular agregar un Cuadro o Tabla que identifique y sistematice aquellos puntos y/o sub-tramos más críticos..."
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "2",
+     "resumen": "Rectificar y adjuntar Diagnóstico, medidas de mitigación viales y cartografía solicitada en Anexo III.9 (Apéndice 4.4 Estudio Vial).",
+     "cita": "se solicita al titular rectificar y adjuntar dicha información"
+    }
+   ]
+  },
+  {
+   "titulo": "Trazado camino público: evaluación técnica",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El cambio de trazado evalúa aspectos ambientales, conectividad presente y futura de usuarios (estándar igual o superior), costo económico (HDM3) vs ruta original, estándar de carpeta de rodadura y accesibilidad de la situación existente?",
+   "que_revisar": "Comparación técnica y económica de la alternativa (conectividad, HDM3, estándar de rodadura, accesibilidad) frente a la ruta original, con análisis ambiental.",
+   "senales_de_alerta": "Falta de comparación económica/técnica con la ruta original o de análisis de accesibilidad y conectividad.",
+   "normas": "Metodologías HDM3; guías de diseño vial",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos de cambio de trazado de caminos públicos",
+   "observaciones": 5,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar alternativa de trazado considerando aspectos ambientales",
+     "cita": "Se debe evaluar la alternativa de trazado considerando aspectos ambientales"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Garantizar conectividad presente y futura de usuarios en estándar igual o superior",
+     "cita": "garantizar que la alternativa propuesta mantenga la conectividad presente y futura de los usuarios, en un Standard igual o superior al existente"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluación económica del costo para usuarios, con HDM3, comparando costos actuales y medida de mitigación",
+     "cita": "evaluación económica analizando el costo que representa para el resto de los usuarios... utilizando HDM3"
+    }
+   ]
+  },
+  {
+   "titulo": "Impacto vial: saturación, seguridad y mitigación",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El estudio de impacto vial evalúa saturación de intersecciones, seguridad de todos los cruces, medidas de mitigación en construcción y operación, y entrega el diseño de la vía propuesta al inicio del proyecto con puntos críticos (intersecciones y accesos)?",
+   "que_revisar": "Análisis de saturación y seguridad de cruces, medidas de mitigación por etapa, diseño de vía con puntos críticos, orientado a mantención de caminos.",
+   "senales_de_alerta": "Ausencia de análisis de saturación/seguridad o de medidas de mitigación por etapa.",
+   "normas": "Guías de impacto vial; Dirección de Vialidad",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con impacto vial (minería)",
+   "observaciones": 5,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar medida mitigatoria, p.ej. cruce regulado mediante semáforos en Ruta 31-CH con Ruta C-391",
+     "cita": "se solicita se incorpore como parte del proyecto alguna medida mitigatoria, considerando por ejemplo evaluar la implementación de un cruce regulado mediante semáforos en Ruta 31-CH (Av. Copayapu) con Ruta C-391"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar condiciones de seguridad de todos los cruces y proponer medidas de mitigación",
+     "cita": "Se solicita evaluar las condiciones de seguridad de todos los cruces que considera el estudio. Y proponer medidas de mitigación en caso de que corresponda"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Atender medidas de mitigación en etapas de construcción y operación",
+     "cita": "Falta atender medidas de mitigación, etapa de construcción y etapa de operación"
+    }
+   ]
+  },
+  {
+   "titulo": "Reforestación: riego, indicador y duración",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿La medida de reforestación indica el requerimiento hídrico mensual y volumen total de agua de riego por especie y total, la procedencia del agua, un indicador de cumplimiento asociado al año de establecimiento y justifica técnicamente su duración?",
+   "que_revisar": "Requerimiento hídrico mensual y total por especie, procedencia del agua, indicador de cumplimiento y justificación técnica de la duración.",
+   "senales_de_alerta": "Falta de requerimiento hídrico, procedencia o indicador de cumplimiento.",
+   "normas": "Guías de reforestación; SEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos de minería con reforestación",
+   "observaciones": 5,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar requerimiento hídrico mensual (L/mes) y volumen total de riego para 1.100 Molles en 3 años en bermas de bancos de explotación.",
+     "cita": "Para los 1100 individuos de la especie Molle a establecer en las bermas de los bancos de explotación, indicar el requerimiento hídrico en litros por mes para la especie Molle y el volumen agua requerido para los 1100 árboles en los 3 años, "
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar requerimiento hídrico mensual (L/mes) y volumen total de riego para 9.150 árboles (5.000 Quillay y 4.150 Espino) en 3 años en el Botadero Cardenilla.",
+     "cita": "Para los 9150 individuos (5000 quillay y 4150 espinos) considerados a establecer en el Botadero Cardenilla indicar el requerimiento hídrico tanto para la especie Quillay y la especie Espino en litros por mes y el volumen agua requerido para"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar la procedencia del agua a utilizar para labores de riego en la reforestación.",
+     "cita": "Procedencia del agua a utilizar para labores de riego;"
+    }
+   ]
+  },
+  {
+   "titulo": "Trazado camino público: dominio y legalidad",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El cambio de trazado de un camino público acredita el dominio de los terrenos superficiales intervenidos, la faja vial, el análisis territorial y legal de usuarios, el catastro de propiedades afectadas y el proyecto de ingeniería con procedimiento administrativo?",
+   "que_revisar": "El EIA debe acreditar dominio/faja vial, análisis territorial y legal de usuarios, catastro de propiedades, y proyecto de ingeniería de detalles con procedimiento administrativo para materialización.",
+   "senales_de_alerta": "Falta de acreditación de dominio o faja vial; ausencia de catastro, análisis legal o proyecto de ingeniería del trazado.",
+   "normas": "Ley de Caminos Públicos; instructivos de Dirección de Vialidad",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos de cambio de trazado de caminos públicos (minería)",
+   "observaciones": 4,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Acreditar dominio de terrenos superficiales intervenidos para cambio de trazado Ruta C-397",
+     "cita": "es necesario acreditar el dominio de los terrenos superficiales intervenidos"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Análisis territorial y legal de usuarios existentes y futuros, con catastro de propiedades afectadas",
+     "cita": "análisis territorial y legal de los usuarios existentes y futuros usuarios... catastro con todas las propiedades aledañas"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Respaldar legalmente dominio de terrenos superficiales y faja del nuevo trazado",
+     "cita": "respaldar legalmente el dominio de los terrenos superficiales por donde se emplazará el nuevo trazado del camino y su faja"
+    }
+   ]
+  },
+  {
+   "titulo": "Emergencias viales: recursos y contactos",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El plan de contingencias incluye contactos de emergencia de la autoridad vial competente; el titular compromete recursos materiales y humanos para responder a emergencias en la red vial afectada y contribución ante emergencias o siniestros viales en su área de influencia?",
+   "que_revisar": "Contactos de emergencia vial, compromiso de recursos materiales y humanos y contribución en emergencias.",
+   "senales_de_alerta": "Ausencia de contactos de emergencia o de compromiso de recursos.",
+   "normas": "Plan de contingencias; Dirección de Vialidad",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos de infraestructura (hidráulica)",
+   "observaciones": 4,
+   "proyectos": 1,
+   "sectores": [
+    "Hidraulica"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Contribuir con recursos materiales y humanos para superar siniestros mayores o emergencias en la red vial de tuición MOP.",
+     "cita": "se solicita al Titular contribuir disponiendo recursos materiales y humanos que ayuden a superar tales eventos..."
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "2",
+     "resumen": "En caso de siniestros mayores o emergencias en red vial tuición MOP, contribuir con recursos materiales y humanos.",
+     "cita": "se solicita al Titular contribuir disponiendo recursos materiales y humanos que ayuden a superar tales eventos"
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Incorporar números telefónicos de Jefaturas Provinciales de Cordillera y Santiago de la DRV MOP RMS en el numeral 8.5 de contactos de emergencia.",
+     "cita": "se recomienda incorporar los números telefónicos de las Jefaturas Provinciales de Cordillera y Santiago, de la DRV MOP RMS..."
+    }
+   ]
+  },
+  {
+   "titulo": "Impactos hidrológicos sobre red vial",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El proyecto cumple los requerimientos de las direcciones de obras hidráulicas y aguas respecto de impactos hidrológicos sobre la infraestructura vial, entrega todos los antecedentes y cumple las exigencias de la autoridad de aguas y obras hidráulicas para los PAS, y establece medidas para evitar o mitigar impactos hidrológicos sobre la red vial local?",
+   "que_revisar": "Cumplimiento de requerimientos de obras hidráulicas y aguas, antecedentes completos para PAS y medidas de mitigación hidrológica sobre red vial local.",
+   "senales_de_alerta": "Falta de antecedentes para PAS o de medidas de mitigación hidrológica.",
+   "normas": "Dirección de Obras Hidráulicas; DGA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos de infraestructura (hidráulica)",
+   "observaciones": 4,
+   "proyectos": 1,
+   "sectores": [
+    "Hidraulica"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "2",
+     "resumen": "Cumplir estricto cumplimiento de requerimientos y condiciones de DROH y DG Aguas del MOP RMS ante impactos hidrológicos sobre la red vial local.",
+     "cita": "se deberá dar estricto cumplimiento a los requerimientos y condiciones que establezcan en el presente proceso las Direcciones Regionales de Obras Hidráulicas y DG Aguas del MOP RMS"
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Cumplir estrictamente los requerimientos de DROH y DG Aguas MOP RMS sobre impactos hidrológicos/hidráulicos en la red vial.",
+     "cita": "se deberá dar estricto cumplimiento a los requerimientos y condiciones que establezcan... las Direcciones Regionales de Obras Hidráulicas y DG Aguas del MOP RMS..."
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Entregar todos los antecedentes y cumplir las exigencias de DG Aguas y DROH MOP RMS para la evaluación de los PAS de su competencia.",
+     "cita": "El titular deberá entregar todos los antecedentes y cumplir las exigencias indicadas por la Dirección General de Aguas y la Dirección de Obras hidráulicas ambas MOP RMS..."
+    }
+   ]
+  },
+  {
+   "titulo": "Ducto: trazado, interferencias y detalles",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El ducto incluye trazado y detalle con indicación de interferencias con caminos, atraviesos con proyecto de detalles conforme al instructivo vigente y emplaza fuera de la faja vial de caminos públicos?",
+   "que_revisar": "Trazado detallado del ducto, mapa de interferencias con caminos, proyectos de detalles de atraviesos y verificación de no ocupación de faja vial.",
+   "senales_de_alerta": "Ausencia de mapa de interferencias o de proyectos de detalle de atraviesos; ducto dentro de faja vial.",
+   "normas": "Instructivo de atraviesos de ductos; Ley de Caminos Públicos",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos de ductos (minería)",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar trazado y detalle del ducto, indicando interferencia con caminos (KMZ)",
+     "cita": "Se solicita presentar trazado y detalle del proyecto, indicando su interferencia con caminos. (KMZ)"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Proyecto de detalles de atraviesos conforme Instructivo Sobre Atravieso en camino público",
+     "cita": "En caso de Interferir con atraviesos, se deberá presentar el proyecto de detalles respectivo conforme al Instructivo Sobre Atravieso en camino público vigente"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Emplazar trazado fuera de la faja vial de los caminos públicos",
+     "cita": "El trazado deberá emplazarse fuera de la faja vial de los caminos públicos"
+    }
+   ]
+  },
+  {
+   "titulo": "Conservación de rutas públicas",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El proyecto contempla medidas de conservación de las rutas públicas impactadas durante toda su vida útil, con compromisos concretos por ruta y coordinación de ejecución con la Dirección de Vialidad, presentando el proyecto de intervención antes del inicio?",
+   "que_revisar": "Compromisos de conservación por ruta, coordinación con Vialidad y presentación del proyecto de intervención antes del inicio de obras.",
+   "senales_de_alerta": "Compromisos genéricos sin medidas concretas o sin coordinación con Vialidad.",
+   "normas": "Ley de Caminos Públicos; Dirección de Vialidad",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos portuarios y de transporte",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Indicar medidas para conservar las rutas públicas impactadas durante la vida útil del proyecto",
+     "cita": "se solicita al titular indicar la medidas que titular contempla para la conservación de la rutas públicas que el proyecto impactará"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Corregir y complementar la tabla de CAV de conservación de rutas públicas con medidas concretas por cada ruta impactada.",
+     "cita": "se solicita corregir y complementar la tabla mencionada anteriormente señalando las medidas concretas que titular contempla para la conservación de cada una de las rutas públicas que el proyecto impactará."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Compromiso 12.1 debe ceñirse a coordinación con Dirección de Vialidad; periodicidad de conservaciones la define esa dirección y antes del inicio el titular debe presentar el proyecto de intervención de caminos públicos.",
+     "cita": "lo señalado en compromiso Ambiental voluntario 12. 1, debe ceñirse a la entera coordinación de la Dirección de Vialidad del Ministerio de Obras Públicas... la periodicidad las conservaciones del camino en cuestión corresponde determinarlo a"
+    }
+   ]
+  },
+  {
+   "titulo": "Capacidad de carga de estructuras viales",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El proyecto cuenta con la aprobación actualizada de la verificación de capacidad de carga de los puentes existentes en las rutas afectadas y se ha verificado la capacidad de carga de puentes y estructuras viales dentro del área de influencia?",
+   "que_revisar": "Verificación actualizada de capacidad de carga de puentes y estructuras viales en rutas afectadas y área de influencia.",
+   "senales_de_alerta": "Ausencia de verificación de capacidad de carga o antecedentes desactualizados.",
+   "normas": "Normativa de puentes; Dirección de Vialidad",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos de infraestructura (hidráulica)",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Hidraulica"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "2",
+     "resumen": "Solicitar Estudio de Verificación de la Capacidad de Carga de puentes y obras de arte en rutas G-25, G-27 y G-427 para evitar restricciones de tonelaje que afecten el proyecto.",
+     "cita": "se solicita un Estudio de Verificación de la Capacidad de Carga de dichas estructuras"
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Exhibir aprobación actualizada del Departamento de Puentes y Estructuras sobre Estudio de Verificación de Capacidad de Carga de puentes en Rutas G-25, G-27 y G-427.",
+     "cita": "El titular deberá exhibir durante el presente proceso, la aprobación actualizada... de un Estudio de Verificación de la Capacidad de Carga de los puentes/obras de arte existentes..."
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "3",
+     "resumen": "Realizar y aprobar estudio de verificación de capacidad de carga de puentes en rutas G-25, G-27 y G-427",
+     "cita": "Dentro del primer semestre contado desde la fecha de total tramitación de la RCA favorable del Proyecto, tendrá que estar realizado por el Titular y aprobado oficialmente por el Departamento de Puentes y Estructuras de la Dirección de Viali"
+    }
+   ]
+  },
+  {
+   "titulo": "Mantención, restauración y carpeta de rodado",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿Existe una carpeta de rodado rígida o pavimentada entre las zonas de lavado de ruedas y la vía pública con mantención permanente; el titular compromete la restauración o repuesta de vías y espacios públicos afectados; y toda intervención sobre infraestructura vial cuenta con aprobación previa de la autoridad vial competente?",
+   "que_revisar": "Carpeta de rodado con mantención permanente, compromiso de restauración/repuesta de vías y aprobación previa de intervenciones viales.",
+   "senales_de_alerta": "Falta de carpeta de rodado, de compromiso de restauración o de aprobación previa.",
+   "normas": "Dirección de Vialidad; Ley de Caminos Públicos",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos de infraestructura (hidráulica)",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Hidraulica"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Comprometer restaurar o reponer cualquier vía, espacio público o infraestructura afectada por faenas de construcción.",
+     "cita": "El titular debe comprometerse a restaurar a su estado original (o reponer) cualquier vía, espacio público, u otra infraestructura..."
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Toda intervención sobre infraestructura vial de tuición MOP debe ser previamente aprobada por DVN, DGC o DRV MOP RMS.",
+     "cita": "cualquier iniciativa y/o acción que producto del proyecto implique intervención en y/o sobre la infraestructura vial de tuición MOP... deberá ser previamente aprobada..."
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Disponer carpeta de rodado rígida/pavimentada con mantención permanente entre zona de lavado de ruedas y vialidad pública.",
+     "cita": "se recomienda que entre la zona de lavado de ruedas... y la vialidad pública adyacente, se disponga una carpeta de rodado rígida o pavimentada..."
+    }
+   ]
+  },
+  {
+   "titulo": "Rutas de transporte: adecuación e información",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El estudio justifica que las rutas propuestas son adecuadas para el transporte asociado al proyecto, considera escenarios hipotéticos de volúmenes y actualiza la información de rutas utilizadas, incluyendo las no supervisadas por MOP?",
+   "que_revisar": "Justificación de adecuación de rutas, escenarios de volúmenes y actualización de rutas (incluidas no supervisadas por MOP).",
+   "senales_de_alerta": "Rutas sin justificación de capacidad o sin actualización de información.",
+   "normas": "Guías de transporte de carga; Dirección de Vialidad",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos portuarios y de transporte",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Incorporar la variable transporte y evaluar si las rutas propuestas son adecuadas",
+     "cita": "Se solicita al titular, incorporar la variable transporte al presente proyecto, toda vez que se debe evaluar si la propuesta de caminos a utilizar es la adecuada"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Actualizar la información sobre rutas, incluyendo aquellas no supervisadas por MOP como la C-426",
+     "cita": "Se debe actualizar la información que el titular dispone respecto de las rutas, toda vez que en la descripción del proyecto indica que algunas rutas no se encuentran supervisadas por el Ministerio de Obras Públicas, como lo es el caso de la"
+    }
+   ]
+  },
+  {
+   "titulo": "Intervenciones viales: localización y normativa",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El EIA identifica y localiza con rutas y coordenadas UTM las intervenciones viales (accesos, atraviesos y paralelismos) sobre caminos públicos y acredita el cumplimiento de la normativa vial aplicable a ellas?",
+   "que_revisar": "Identificación y localización UTM de intervenciones viales y acreditación de cumplimiento de normativa vial (accesos, atraviesos, paralelismos).",
+   "senales_de_alerta": "Intervenciones sin localización UTM o sin acreditación de normativa.",
+   "normas": "Ley de Caminos Públicos; Dirección de Vialidad",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos de minería",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar cumplimiento de normativa vial para intervenciones en faja de caminos públicos y actualizar Ficha Resumen",
+     "cita": "Se solicita a la titular indicar el cumplimiento de la siguiente normativa vial, referida a cualquier intervención en la faja de caminos públicos... D.F.L. M.O.P. 850/97, Art. Nº 30, Art. Nº 31, Art. Nº 36, Art. Nº 39, Art. Nº 40, Art. Nº 4"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar rutas y coordenadas UTM (WGS 84 H19) de accesos, atraviesos y paralelismos a caminos públicos",
+     "cita": "se observan diversos accesos viales, atraviesos aéreos y eventuales paralelismos a Caminos Públicos... se solicita indicar las Rutas y coordenadas UTM (WGS 84 H19) de estas intervenciones viales."
+    }
+   ]
+  },
+  {
+   "titulo": "Empresa Generadora de Carga",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El EIA cuantifica el material ingresado y egresado por frente de trabajo y evalúa si el titular califica como Empresa Generadora de Carga, considerando todos los elementos y materiales y aplicando la normativa según el volumen de carga?",
+   "que_revisar": "Cuantificación de material por frente de trabajo, evaluación de calificación EGC y aplicación de normativa según volumen de carga.",
+   "senales_de_alerta": "Falta de cuantificación de material o de evaluación de EGC.",
+   "normas": "Normativa de Empresa Generadora de Carga",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos de infraestructura (hidráulica)",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Hidraulica"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Ampliar información de material ingresado/egresado y evaluar si califica como Empresa Generadora de Carga (≥60.000 t/año), con Memoria de Cálculo y Tablas [ton/año].",
+     "cita": "se solicita ampliar la información del material que ingresará y que saldrá... analizar y evaluar con mayor detalle si califica o no en esta categoría..."
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "2",
+     "resumen": "Ampliar análisis de Empresa Generadora de Carga con metodología de Tabla 246, considerando tuberías, hormigón, maderas, metales, etc.; incluir DS 18/1993 si supera 60.000 toneladas.",
+     "cita": "se solicita ampliar el análisis con la misma metodología empleada en la Tabla 246"
+    }
+   ]
+  },
+  {
+   "titulo": "Accesibilidad y coordinación anual vial",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿Las consideraciones de accesibilidad y conectividad vial consideran la guía/manual técnico de la autoridad vial y el titular compromete un programa anual de coordinación con la autoridad vial competente, entregado oportunamente?",
+   "que_revisar": "Consideración de guía/manual técnico vial y programa anual de coordinación con la autoridad vial.",
+   "senales_de_alerta": "Falta de guía técnica o de programa anual de coordinación.",
+   "normas": "Guías/manuales técnicos de Vialidad",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos de infraestructura (hidráulica)",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Hidraulica"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Establecer coordinación anual entre titular, DRV MOP RMS, DVN y DGC, con programa anual entregado en los 2 primeros meses desde la RCA.",
+     "cita": "Es indispensable que entre el Titular, la Dirección Regional de Vialidad (DRV MOP RMS), y las Direcciones de Vialidad Nacional (DVN) y General De Concesiones (DGC)... se establezca una coordinación..."
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Considerar el Manual de Carreteras Volumen 9 (Aspectos Ambientales) de la Dirección de Vialidad del MOP en las temáticas de accesibilidad y conectividad vial.",
+     "cita": "todas las temáticas relacionadas a la Accesibilidad y Conectividad Vial... deben desarrollarse teniendo siempre en consideración... el Manual de Carreteras Volumen 9..."
+    }
+   ]
+  },
+  {
+   "titulo": "Normativa vial y plan de cumplimiento",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El EIA acredita el cumplimiento de la normativa vial aplicable (pesos por eje, obras en caminos, permisos de acceso, paralelismos y atraviesos) y el plan de cumplimiento incorpora los artículos de la normativa vial que regulan ocupación y rotura de caminos y la prohibición de vertido?",
+   "que_revisar": "Acreditación de cumplimiento de normativa vial y plan de cumplimiento con artículos de ocupación/rotura de caminos y prohibición de vertido.",
+   "senales_de_alerta": "Falta de acreditación de normativa o de plan de cumplimiento.",
+   "normas": "Ley de Caminos Públicos; Dirección de Vialidad",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos de infraestructura (hidráulica)",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Hidraulica"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Precisar cumplimiento de arts. 30, 36, 40 y 41 del DFL MOP 850/97 (pesos por eje, obras en caminos, permisos de acceso y paralelismos/atraviesos).",
+     "cita": "se indican a continuación algunas precisiones y complementaciones... para el caso del DFL MOP 850/97, en sus artículos N°30... N°36... N°40... N°41..."
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "2",
+     "resumen": "Incorporar art. 36 DFL 850/1997 (permiso de ocupación/rotura de caminos y prohibición de vertido de materiales) y detallar obras que requieren cumplimiento, además del transporte.",
+     "cita": "solo solicitar además incorporar el art. N°36"
+    }
+   ]
+  },
+  {
+   "titulo": "Duración de la construcción",
+   "componente": "general",
+   "pregunta": "¿El cronograma de construcción precisa la duración exacta de cada fase y el titular precisa claramente la duración de la fase de construcción?",
+   "que_revisar": "Cronograma con duración exacta de cada fase y precisión de duración de la fase de construcción.",
+   "senales_de_alerta": "Cronograma sin duración exacta o fase de construcción sin precisión.",
+   "normas": "SEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos de infraestructura (hidráulica)",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Hidraulica"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "2",
+     "resumen": "Precisar claramente la duración de la Fase de Construcción (25 a 55 meses según menciones).",
+     "cita": "el cual contemplaría una Fase de Construcción que se extendería entre los 25 y 55 meses según distintas menciones en los antecedentes (Aspecto a precisar también claramente por parte del Titular)"
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "3",
+     "resumen": "Precisar con exactitud la duración de la Fase de Construcción (25 a 55 meses)",
+     "cita": "el cual contemplaría una Fase de Construcción que se extendería entre los 25 y 55 meses según distintas menciones en los antecedentes (el titular debe precisar con exactitud)"
+    }
+   ]
+  },
+  {
+   "titulo": "Transporte de sobrepeso y puentes",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El EIA indica el transporte de elementos de sobrepeso o sobredimensión y las rutas autorizadas por la Dirección Regional de Vialidad, e identifica los puentes que utilizará el proyecto y su tonelaje permitido?",
+   "que_revisar": "Indicación de transporte de sobrepeso/sobredimensión, rutas autorizadas y puentes con tonelaje permitido.",
+   "senales_de_alerta": "Falta de rutas autorizadas o de identificación de puentes con tonelaje.",
+   "normas": "Dirección Regional de Vialidad",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos de energía",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Energia"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Indicar transporte de elementos de sobrepeso/sobredimensión y rutas a utilizar, previamente autorizadas.",
+     "cita": "Indicar el transporte de elementos de sobrepeso y/o sobredimensión y las rutas a utilizar... deberán ser previamente autorizados"
+    },
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Indicar puentes a utilizar y su tonelaje permitido.",
+     "cita": "Indicar que puentes utilizaran y su tonelaje permitido."
+    }
+   ]
+  },
+  {
+   "titulo": "Agua industrial: demanda y estándar",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El proyecto indica la superficie a humectar, el estándar objetivo y el mes de mayor requerimiento de agua industrial en la fase de construcción?",
+   "que_revisar": "Superficie a humectar, estándar objetivo de humectación y mes de mayor demanda de agua industrial.",
+   "senales_de_alerta": "Falta de superficie, estándar o mes de mayor requerimiento.",
+   "normas": "Guías de humectación; DGA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos de minería",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar superficie a humectar, estándar objetivo y mes de mayor requerimiento de agua industrial (1.500 m3).",
+     "cita": "...el titular señala que el requerimiento de agua industrial será de 1.500 m3. Al respecto, se solicita indicar la superficie a humectar, el estándar objetivo y según el cronograma fase de construcción el mes de mayor requerimiento."
+    }
+   ]
+  },
+  {
+   "titulo": "Combustible: surtido y control de fugas",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El proyecto identifica el lugar habilitado de surtido de combustible y las medidas para evitar fugas o derrames que afecten el recurso hídrico?",
+   "que_revisar": "Identificación del lugar habilitado de surtido y medidas de control de fugas/derrames con protección del recurso hídrico.",
+   "senales_de_alerta": "Ausencia de lugar habilitado o de medidas de control de derrames.",
+   "normas": "Normativa de almacenamiento de combustibles; DGA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos de minería",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar lugar habilitado para surtido de diésel y medidas para evitar fuga o deriva de combustible que afecte el recurso hídrico.",
+     "cita": "...el proyecto deberá indicar si existe un lugar habilitado para dicha función y las medidas consideradas para evitar fuga o deriva de combustible que pudiese generar afectación del recurso hídrico."
+    }
+   ]
+  },
+  {
+   "titulo": "Permisos sectoriales obras portuarias/marítimas",
+   "componente": "medio_marino",
+   "pregunta": "¿Las obras portuarias/marítimas cuentan con el permiso sectorial y la aprobación de la DOP antes del inicio de las obras?",
+   "que_revisar": "Permiso sectorial y aprobación de la DOP antes del inicio de obras.",
+   "senales_de_alerta": "Falta de permiso sectorial o de aprobación de DOP.",
+   "normas": "Normativa portuaria; DOP",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos portuarios/marítimos",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Asegurar aprobación DOP antes del inicio de obras de captación de agua de mar y protección costera",
+     "cita": "El Titular debe dar cumplimiento a lo establecido en el Art.° 19 del Decreto MOP N° 850 de 1997... torre de captación de agua de mar, la estructura de soporte de la captación y las obras de protección costera... deberán contar con la aproba"
+    }
+   ]
+  },
+  {
+   "titulo": "Accesos materializados antes de iniciar obras",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿La construcción del proyecto se inicia solo cuando los accesos y singularidades viales están materializados y aprobados?",
+   "que_revisar": "Confirmación de que accesos y singularidades viales están materializados y aprobados antes del inicio de construcción.",
+   "senales_de_alerta": "Inicio de obras sin accesos aprobados o materializados.",
+   "normas": "Dirección de Vialidad",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos de infraestructura (hidráulica)",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Hidraulica"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "2",
+     "resumen": "No iniciar construcción hasta que accesos y singularidades estén materializados en terreno con aprobaciones y recepciones de correcta ejecución; mencionar número y fecha de RCA en las tramitaciones.",
+     "cita": "sólo se podrá dar inicio a la construcción de las obras del proyecto, cuando dichos accesos y singularidades se encuentren debidamente materializados en terreno"
+    }
+   ]
+  },
+  {
+   "titulo": "Flujos viales periódicos",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El proyecto incluye un programa de mediciones periódicas de flujos viales en puntos críticos, con informe y medidas correctivas?",
+   "que_revisar": "Programa de mediciones periódicas de flujos viales, informe y medidas correctivas.",
+   "senales_de_alerta": "Falta de programa de mediciones o de medidas correctivas.",
+   "normas": "Dirección de Vialidad",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos de infraestructura (hidráulica)",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Hidraulica"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Realizar mediciones cuatrimestrales de flujos viales en puntos críticos (más frecuentes en vacaciones) e informar a través del SEA RMS; proponer medidas si aumentan.",
+     "cita": "se solicita que se realicen mediciones de flujos viales cuatrimestrales en los puntos que se propongan y determinen como más críticos..."
+    }
+   ]
+  },
+  {
+   "titulo": "Cumplimiento DGA y obras hidráulicas",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El EIA da cumplimiento a las observaciones y condiciones requeridas por la DGA y la Dirección Regional de Obras Hidráulicas?",
+   "que_revisar": "Cumplimiento de observaciones y condiciones de DGA y Dirección Regional de Obras Hidráulicas.",
+   "senales_de_alerta": "Falta de cumplimiento de observaciones de DGA u obras hidráulicas.",
+   "normas": "DGA; Dirección Regional de Obras Hidráulicas",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos de energía",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Energia"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Dar cumplimiento a observaciones y condiciones de la DGA y la Dirección Regional de Obras Hidráulicas.",
+     "cita": "Se deberá dar cumplimiento a las observaciones y cumplir con las condiciones establecidas si así lo solicitara la Dirección General de Aguas y Dirección Regional de Obras Hidráulicas."
+    }
+   ]
+  }
+ ]
+}

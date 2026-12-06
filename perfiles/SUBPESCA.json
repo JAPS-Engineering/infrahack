@@ -1,0 +1,1044 @@
+{
+ "entidad": "SUBPESCA",
+ "estadisticas": {
+  "observaciones": 389,
+  "proyectos_con_observaciones": 9,
+  "proyectos_analizados": 11,
+  "obs_por_proyecto": 43.2,
+  "por_ronda": {
+   "1": 202,
+   "2": 131,
+   "3": 56
+  },
+  "gravedad": {
+   "media": 213,
+   "baja": 42,
+   "alta": 134
+  },
+  "pct_reiteracion": 16,
+  "componentes": [
+   [
+    "medio_marino",
+    119
+   ],
+   [
+    "fauna",
+    94
+   ],
+   [
+    "ecosistemas_acuaticos",
+    86
+   ],
+   [
+    "general",
+    24
+   ],
+   [
+    "flora_vegetacion",
+    17
+   ],
+   [
+    "ruido_vibraciones",
+    10
+   ],
+   [
+    "aguas_superficiales",
+    10
+   ],
+   [
+    "residuos_sustancias",
+    7
+   ]
+  ],
+  "capitulos": [
+   [
+    "pas",
+    58
+   ],
+   [
+    "seguimiento",
+    54
+   ],
+   [
+    "linea_base",
+    45
+   ],
+   [
+    "descripcion_proyecto",
+    44
+   ],
+   [
+    "prediccion_impactos",
+    41
+   ],
+   [
+    "medidas",
+    39
+   ]
+  ],
+  "sectores": [
+   [
+    "Portuaria",
+    213
+   ],
+   [
+    "Saneamiento",
+    81
+   ],
+   [
+    "Mineria",
+    33
+   ],
+   [
+    "Fabriles",
+    25
+   ],
+   [
+    "Energia",
+    19
+   ],
+   [
+    "Hidraulica",
+    18
+   ]
+  ],
+  "normas": [
+   [
+    "FIPA 2016-53",
+    8
+   ],
+   [
+    "PAS 119",
+    6
+   ],
+   [
+    "Ley General de Pesca y Acuicultura art. 136",
+    6
+   ],
+   [
+    "D.S. (MINECON) N° 461/95",
+    3
+   ],
+   [
+    "Artículo 6° RSEIA",
+    3
+   ],
+   [
+    "art. 6° RSEIA",
+    3
+   ],
+   [
+    "R.Ex. (SUBPESCA) N°289/2023",
+    3
+   ],
+   [
+    "D.S. (MMA) N° 40 de 2012 art. 119",
+    2
+   ],
+   [
+    "R. EX. (SUBPESCA) N° 2353-2010",
+    2
+   ],
+   [
+    "Convención Interamericana para la Protección y Conservación de las Tortugas Marinas (CIT)",
+    2
+   ],
+   [
+    "Guía Técnica Para La Predicción Y Evaluación De Impactos Por Sonido Antropogénico En Fauna Marina",
+    2
+   ],
+   [
+    "FIPA (SUBPESCA) N° 2018-42",
+    2
+   ]
+  ],
+  "obras": [
+   [
+    "captación de agua de mar",
+    32
+   ],
+   [
+    "proyecto general",
+    23
+   ],
+   [
+    "PAS 119",
+    17
+   ],
+   [
+    "emisario submarino",
+    16
+   ],
+   [
+    "línea base algas",
+    9
+   ],
+   [
+    "bancos naturales",
+    8
+   ],
+   [
+    "obras de cruce de cauce",
+    8
+   ],
+   [
+    "tortugas marinas",
+    7
+   ],
+   [
+    "toma de agua de mar",
+    7
+   ],
+   [
+    "planta de tratamiento de osmosis inversa",
+    7
+   ],
+   [
+    "sistema de captación",
+    6
+   ],
+   [
+    "PVA",
+    6
+   ]
+  ],
+  "pas": [
+   [
+    "119",
+    63
+   ]
+  ]
+ },
+ "cobertura_pct": 96,
+ "checklist": [
+  {
+   "titulo": "Normativa sectorial y avisos a autoridad de pesca",
+   "componente": "general",
+   "pregunta": "¿El EIA incorpora la normativa sectorial aplicable (Ley General de Pesca y Acuicultura, vedas, especies protegidas, PAS 119, aviso a SERNAPESCA) con forma de cumplimiento y seguimiento, y aviso anticipado a la autoridad de pesca?",
+   "que_revisar": "Todas las normas sectoriales aplicables; fase, parte, medida, indicador y forma de control; aviso anticipado a SERNAPESCA sobre inicio de puesta en marcha, operación, cierre, campañas de línea base, monitoreos y emergencias.",
+   "senales_de_alerta": "Normativa incompleta, sin forma de cumplimiento, sin aviso a autoridad de pesca.",
+   "normas": "Ley General de Pesca y Acuicultura, PAS 119, vedas, especies protegidas",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Todos los sectores y proyectos costeros/marinos",
+   "observaciones": 29,
+   "proyectos": 8,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Hidraulica",
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Considerar literales art. 7 RSEIA incluyendo efectos sobre industria abalonera.",
+     "cita": "considerar dentro del ingreso del proyecto al SEIA como un Estudio de Impacto Ambiental, los literales del Artículo 7 del D.S. N° 40/12"
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Incorporar art. 136 LGPA como normativa ambiental y detallar fase, parte, medida, indicador y forma de control/seguimiento.",
+     "cita": "se requiere que el incorpore al Artículo N.º 136 de la Ley general de Pesca y Acuicultura (LGPA), como parte de la normativa ambiental del proyecto..."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Incluir R. EX. (SUBPESCA) N°2353-2010 en normativa aplicable.",
+     "cita": "considere dentro de la normativa de carácter ambiental aplicable al Proyecto la R. EX. (SUBPESCA) N°2353-2010"
+    }
+   ]
+  },
+  {
+   "titulo": "Captación de agua de mar y pérdida de adultos equivalentes",
+   "componente": "medio_marino",
+   "pregunta": "¿El proyecto documenta y evalúa el sistema de captación de agua de mar (diseño, monitoreo de velocidad de succión, rejilla, profundidad justificada por estratificación, barreras físicas e ictiofauna) y cuantifica la pérdida de adulto equivalente (PAE) y el PAS 119?",
+   "que_revisar": "Procedimiento e instrumental de verificación de velocidad de captación; profundidad de captación justificada; rejilla adecuada al tamaño de especies; barreras físicas/mallas/bypass; estación de muestreo y muestreos en épocas reproductivas; monitoreo en operación; condicionamiento de aprobación a información verificada de bancos naturales y monitoreo de planctónicos.",
+   "senales_de_alerta": "Velocidad de succión no verificada, ausencia de PAE/PAS 119, falta de barreras físicas para ingreso de especies, monitoreo solo en construcción.",
+   "normas": "PAS 119, Ley General de Pesca y Acuicultura, RSEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, Fabril, Portuaria, Hidráulica, Energía, desaladoras y proyectos con captación de agua de mar",
+   "observaciones": 58,
+   "proyectos": 7,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Hidraulica",
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Proporcionar antecedentes para solicitar aprobación PAS-119 con programa de seguimiento de pérdidas de adultos equivalentes (6 años, semestral).",
+     "cita": "El Titular deberá proporcionar todos los antecedentes necesarios para solicitar la aprobación del PAS – 119, dentro de lo cual deberá adjuntar en detalle, una propuesta del programa de seguimiento vinculado al monitoreo de la perdida de adu"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Incorporar propuesta de programa de seguimiento de pérdida de adultos equivalentes por captación de agua de mar (FIPA 2016-53, 6 años, monitoreo velocidad).",
+     "cita": "incorpore una propuesta de programa de seguimiento, asociado al monitoreo de la perdida de adultos equivalentes generados por el sistema de captación de la planta desaladora."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Proporcionar fundamentos de que captación no generará impactos significativos; estimar pérdidas de adultos equivalentes.",
+     "cita": "deberá proporcionar los fundamentos necesarios para afirmar que el sistema de captación no generará impactos significativos en la mortalidad de especies hidrobiológicas..."
+    }
+   ]
+  },
+  {
+   "titulo": "Plan de seguimiento y monitoreo integral",
+   "componente": "general",
+   "pregunta": "¿El EIA/PAS incluye un plan de seguimiento y monitoreo completo, estacional y por toda la vida útil, con todas las medidas y los impactos significativos incorporados, ETFA y responsabilidades?",
+   "que_revisar": "Metodología, monitoreo, indicadores, responsabilidades; estacionalidad; vida útil completa; ETFA; resolución actualizada; ajustes acordados.",
+   "senales_de_alerta": "Plan incompleto o solo en construcción, sin indicadores ni responsables, sin ETFA.",
+   "normas": "Ley General de Pesca y Acuicultura, RSEIA, PAS 119",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Todos los proyectos con PAS/seguimiento ambiental",
+   "observaciones": 47,
+   "proyectos": 5,
+   "sectores": [
+    "Fabriles",
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Incorporar seguimiento de IEM-03-CO en PVA (no voluntario) y presentar información sectorial identificada.",
+     "cita": "se solicita al titular informar por qué el plan de seguimiento... no se encuentra debidamente informado en el plan de seguimiento del proyecto o PVA"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Replicar muestreos de línea base para Heleobia atacamensis en plan de seguimiento",
+     "cita": "se solicita que como plan de seguimiento del proyecto se repliquen los muestreos realizados en el marco de la línea base"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "2",
+     "resumen": "Incorporar Pingüino de Magallanes en el plan de seguimiento.",
+     "cita": "se solicita incorporar a Pingüino de Magallanes en el plan de seguimiento del proyecto"
+    }
+   ]
+  },
+  {
+   "titulo": "Fauna, rescate y relocalización",
+   "componente": "fauna",
+   "pregunta": "¿El proyecto considera medidas para minimizar colisiones y rescate de especies protegidas, y plan de rescate y relocalización de especies (ícticas, bentónicas, mamíferos, reptiles, aves)?",
+   "que_revisar": "Medidas para minimizar colisiones; rescate de especies protegidas; plan de rescate y relocalización con metodología técnica y permiso especial.",
+   "senales_de_alerta": "Sin plan de rescate, sin metodología técnica, sin permiso especial.",
+   "normas": "Ley General de Pesca y Acuicultura, especies protegidas",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Puertos, dragados, obras costeras; Portuaria, Minería, Hidráulica, Energía",
+   "observaciones": 19,
+   "proyectos": 4,
+   "sectores": [
+    "Energia",
+    "Hidraulica",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Incorporar plan de rescate y relocalización de especies ícticas nativas en Adenda",
+     "cita": "incorpore un plan de rescate y relocalización de especies ícticas nativas que puedan quedar atrapadas en pozas o en el área de intervención de cauce... la metodología y aspectos técnicos... deberá ser presentado en Adenda"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Definir o descartar existencia de zona de relevancia para desove de pelágicos menores.",
+     "cita": "definir o descartar si en la zona marítima costera asociada emplazamiento del proyecto, existen antecedentes que puedan determinar la existencia de una zona de relevancia para el desove de especies de pelágicos menores."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Especificar medidas para minimizar probabilidad de colisión con especies protegidas en traslado de embarcaciones.",
+     "cita": "se solicita al titular que especifique las medidas a implementar destinadas a minimizar la probabilidad de colisión con dichas especies en el traslado de embarcaciones menores y mayores..."
+    }
+   ]
+  },
+  {
+   "titulo": "Ruido submarino, vibraciones y tronaduras",
+   "componente": "ruido_vibraciones",
+   "pregunta": "¿El proyecto evalúa el ruido submarino y vibraciones generadas por obras marítimas (pilotes, detonaciones, tronaduras) y define medidas de mitigación en construcción y operación?",
+   "que_revisar": "Análisis de ruido submarino para todas las especies relevantes (mamíferos marinos, pingüinos, alimentación/caza); barreras acústicas, cortinas de burbujas; protocolo de rescate de especies en categoría; medidas de mitigación en construcción y operación.",
+   "senales_de_alerta": "Ausencia de análisis de ruido, tronaduras sin barreras acústicas, sin protocolo de rescate.",
+   "normas": "Ley General de Pesca y Acuicultura, normativa ambiental sectorial",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Puertos, dragados, obras marítimas, minería costera, proyectos con tronaduras submarinas",
+   "observaciones": 18,
+   "proyectos": 4,
+   "sectores": [
+    "Fabriles",
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Aplicar enfoque precautorio para ruido submarino; proponer medidas de mitigación y protocolos de avistamiento/ahuyentamiento/rescate.",
+     "cita": "deberá para este caso aplicar un enfoque precautorio, por lo cual deberá proponer medidas de mitigación que minimicen los efectos del ruido submarino..."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Considerar impacto de ruido sobre fauna marina como significativo y analizarlo bajo Art 6 letra b).",
+     "cita": "se solicita al titular que, bajo el enfoque precautorio, considere como significativo el impacto del ruido sobre la fauna marina y lo incluya dentro del análisis del Artículo 6 letra b)"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Analizar ingreso al SEIA Art 6 letra e) por ruido sobre Isla Cima Cuadrada e Islote Cachitos (nidificación).",
+     "cita": "Se solicita al titular analizar el ingreso del proyecto al sistema de evaluación de Impacto Ambiental como un EIA considerando también el Artículo 6 letra e)"
+    }
+   ]
+  },
+  {
+   "titulo": "Línea base y área de influencia",
+   "componente": "general",
+   "pregunta": "¿El proyecto define correctamente el área de influencia y la línea base ambiental, incluyendo AMERB, sitios de nidificación, zonas de fondeo/espera/maniobra, actividades futuras y consistencia documental (PVA)?",
+   "que_revisar": "Definición del área de influencia integral; línea base ambiental; consistencia de transectas, estaciones, tablas, figuras y especies; PVA completo para todos los cuerpos de agua y recursos.",
+   "senales_de_alerta": "Área de influencia incompleta, inconsistencias documentales, PVA incompleto.",
+   "normas": "RSEIA, normativa sectorial",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los proyectos costeros y sectores",
+   "observaciones": 27,
+   "proyectos": 3,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Definir en conjunto con autoridad competente las zonas de espera y fondeo y rutas de navegación e incorporarlas al área de influencia de ecosistemas marinos.",
+     "cita": "solicita al titular que defina en conjunto con la autoridad competente... las zonas de espera y fondeo, con el propósito de incorporarlas dentro del área de influencia de los ecosistemas marinos"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Incluir AMERB Pajonales completo, Isla Cima Cuadrada e Islote Cachitos en el área de influencia.",
+     "cita": "el titular deberá incluir dentro del área de influencia toda el AMERB Pajonales y no los primeros 100 m, incorporando también la Isla Cima Cuadrada y el Islote Cachitos"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Incluir todo el AMERB Pajonales y la Isla Cima Cuadrada e Islote Cachitos en área de influencia.",
+     "cita": "debe incluir dentro del área de influencia toda el AMERB Pajonales y no los primeros 100 m, incorporando también la Isla Cima Cuadrada y el Islote Cachitos"
+    }
+   ]
+  },
+  {
+   "titulo": "Evaluación de impactos y medidas de manejo",
+   "componente": "general",
+   "pregunta": "¿La evaluación de impactos es consistente y actualizada con nuevos antecedentes, y el plan de manejo identifica todos los impactos (salmuera, ruido, tortugas, pasto marino, actividades extractivas) con medidas resumidas y jerarquización?",
+   "que_revisar": "Consistencia y actualización de evaluación de impactos; identificación de todos los impactos; medidas de mitigación, reparación y compensación; jerarquización de impactos con ajustes de manejo y seguimiento; medidas resumidas.",
+   "senales_de_alerta": "Impactos no identificados, evaluación desactualizada, sin jerarquización ni medidas de compensación.",
+   "normas": "RSEIA, normativa sectorial ambiental",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Todos los proyectos costeros y con impactos significativos",
+   "observaciones": 14,
+   "proyectos": 3,
+   "sectores": [
+    "Energia",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Reevaluar IEM-01, IEM-05 e IEM-06 incorporando nuevos antecedentes de ruido submarino.",
+     "cita": "se solicita al titular que reevalúe los siguientes impactos incorporando los nuevos antecedentes: IEM-01... IEM-05... IEM-06"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Identificar impactos y proponer plan de manejo acorde; considerar dragado y cambio de condiciones ambientales.",
+     "cita": "por cuanto no se identifican debidamente los impactos y por ello no se propone un plan de manejo acorde a estos"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Persisten faltas de información: salmuera, ruido, Chelonia mydas, Zostera chilensis, actividades extractivas, área de influencia.",
+     "cita": "la adenda del EIA no puede dar respuesta satisfactoria, por cuanto la evaluación sectorial de esta, evidencia que persiste la falta de información relevante"
+    }
+   ]
+  },
+  {
+   "titulo": "Sedimentos, suelo marino y dragado",
+   "componente": "suelo",
+   "pregunta": "¿El proyecto caracteriza adecuadamente sedimentos, suelo marino y disposición de material de dragado, y evalúa el impacto de dragados de mantención y obras marítimas?",
+   "que_revisar": "Caracterización de sedimentos y suelo marino; volumen de material a dragar y datos técnicos; disposición de material de dragado; impacto de dragados de mantención, tronaduras y obras marítimas sobre ecosistema marino, suelo marino y fauna.",
+   "senales_de_alerta": "Volumen de dragado no indicado, sin caracterización de sedimentos, sin disposición de material.",
+   "normas": "Normativa sectorial ambiental",
+   "gravedad_tipica": "media",
+   "aplica_a": "Puertos, dragados, obras costeras; Portuaria, Minería",
+   "observaciones": 7,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Analizar magnitud y duración del impacto en etapa de construcción sobre suelo marino.",
+     "cita": "se reitera considerar la letra c), en virtud del reconocimiento como recurso natural renovable al suelo marino"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Aumentar estaciones de muestreo para caracterizar sedimentos en área de dragado y vertimiento.",
+     "cita": "para obtener una adecuada representación de la suspensión de sedimentos... se solicita una caracterización más detallada de los sedimentos presentes en dicha área, que implique aumentar el número de estaciones de muestreo."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Informar destino de sedimentos dragados de mantención y medidas de protección del ecosistema acuático, siguiendo el protocolo de dragado de construcción.",
+     "cita": "se solicita al titular que informe cuál será el destino de los sedimentos dragados para la mantención del área y las medidas que se implementarán para proteger el ecosistema acuático"
+    }
+   ]
+  },
+  {
+   "titulo": "Pasto marino, algas y macroalgas",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿El proyecto evalúa y protege praderas de pasto marino y algas/macroalgas, con estudios ecológicos específicos y plan de repoblamiento?",
+   "que_revisar": "Estudios ecológicos específicos; pérdida y estado de explotación de pasto marino y macroalgas; focos de interés institucional; reevaluación de stocks; plan de repoblamiento.",
+   "senales_de_alerta": "Ausencia de estudios ecológicos, sin plan de repoblamiento, explotación sin reevaluación de stocks.",
+   "normas": "Ley General de Pesca y Acuicultura, especies protegidas",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Puertos, dragados, obras costeras en áreas de pasto marino y algas; Portuaria, Minería, Fabril",
+   "observaciones": 33,
+   "proyectos": 2,
+   "sectores": [
+    "Fabriles",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Realizar evaluación directa de praderas de algas y pasto marino en coordinación con Comités de Manejo, con isodensidades e indicadores zonificados.",
+     "cita": "se indica al titular que deberá realizar una evaluación directa de las praderas de algas y pasto marino presentes en Bahía Chasco."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Realizar estudios ecológicos específicos de pradera endémica; considerar re-suspensión de sedimentos y contaminación; asignar significancia.",
+     "cita": "se solicita la realización de estudios ecológicos específicos de esta pradera endémica, para evaluar el riesgo y asignar un valor de significancia."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Presentar en Adenda estudios ecológicos específicos de pradera de pasto marino.",
+     "cita": "se solicita al titular presentar en Adenda estudios ecológicos específicos de esta pradera, ya que información debe recopilarse durante el EIA y no como un compromiso ambiental voluntario."
+    }
+   ]
+  },
+  {
+   "titulo": "Bancos naturales y comunidades bentónicas",
+   "componente": "ecosistemas_acuaticos",
+   "pregunta": "¿El proyecto identifica y evalúa los bancos naturales y comunidades bentónicas afectados, con metodologías estadísticas, cartografía y ajustes de medidas según presencia/ausencia?",
+   "que_revisar": "Identificación en todo el área de intervención (ductos, captación, emisario, pluma de dilución); metodologías estadísticas y cartografía; ajustes de impactos y seguimiento según presencia/ausencia; condicionamiento de aprobación a información verificada.",
+   "senales_de_alerta": "Bancos naturales sin evaluar, sin cartografía, sin ajuste de medidas.",
+   "normas": "Ley General de Pesca y Acuicultura, RSEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Puertos, dragados, obras costeras, saneamiento/desalación y obras submarinas en zonas costeras",
+   "observaciones": 31,
+   "proyectos": 2,
+   "sectores": [
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Evaluar bancos naturales afectados: isodensidades, abundancia/biomasa, muestras suficientes (CV<30%), estructuras de talla.",
+     "cita": "el titular deberá realizar una evaluación de dichos bancos, definiendo a su vez indicadores poblacionales... a) Desarrollo e incorporación de cartas de isodensidades..."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Revisar antecedentes y presentar diseño completo de repoblamiento y rescate/relocalización; informar a Sernapesca.",
+     "cita": "el titular deberá revisar y utilizar todos los antecedentes técnicos... para presentar un diseño de repoblamiento de especies y rescate y relocalización completo y actualizado"
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Identificar bancos naturales de recursos bentónicos en track de construcción de ductos y obras de captación/emisario",
+     "cita": "identificar la presencia de Banco naturales de recursos bentónicos en todo el track o área de intervención del sustrato marino por la construcción"
+    }
+   ]
+  },
+  {
+   "titulo": "Descargas, dispersión acuática y pluma de dilución",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El proyecto evalúa la dispersión acuática de contaminantes, la descarga de salmuera/efluente hiperdenso y el monitoreo del medio marino y la pluma de dilución?",
+   "que_revisar": "Dispersión acuática de contaminantes portuarios y químicos; modelación de salmuera/efluente hiperdenso con datos recientes, área de influencia, calibración/validación; seguimiento de descarga de salmuera y muestreo de calidad de agua cerca del fondo; monitoreo georreferenciado en construcción y operación.",
+   "senales_de_alerta": "Modelación sin calibración, sin monitoreo de pluma, sin seguimiento de salmuera.",
+   "normas": "Normativa sectorial ambiental, RSEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Puertos, dragados, obras costeras, desaladoras y proyectos con descargas al medio marino",
+   "observaciones": 25,
+   "proyectos": 2,
+   "sectores": [
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Incluir contaminación con compuestos orgánicos o inorgánicos como impacto potencial en todas las fases.",
+     "cita": "Se solicita incluir este punto ('contaminación con compuestos orgánicos o inorgánicos') como un impacto potencial en todas las fases del proyecto y asignar un nivel de significancia en cada etapa."
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Realizar nueva campaña de verano e invierno para línea base del medio marino",
+     "cita": "se solicita al titular que realice una nueva campaña en temporada de verano e invierno"
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Realizar nuevas modelaciones de descarga con condición basal más reciente y redefinir área de influencia",
+     "cita": "se solicita realizar nuevas modelaciones de la descarga de salmuera considerando como condición basal, la información de terreno más reciente"
+    }
+   ]
+  },
+  {
+   "titulo": "Plan de contingencias",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El plan de contingencia cubre emergencias, Sernapesca y biota acuática, protocolos ante mamíferos marinos heridos y sustancias nocivas, y es coherente entre respuestas?",
+   "que_revisar": "Emergencias marinas; protocolos ante mamíferos marinos heridos y sustancias nocivas; aviso a Sernapesca; biota acuática; coherencia entre respuestas.",
+   "senales_de_alerta": "Plan incompleto, sin protocolos específicos, incoherente entre respuestas.",
+   "normas": "Normativa sectorial ambiental, Ley General de Pesca y Acuicultura",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Puertos, dragados, obras costeras; todos los proyectos costeros/marinos",
+   "observaciones": 9,
+   "proyectos": 2,
+   "sectores": [
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Complementar acciones ante descarga de hipoclorito y reportar fundadamente que el efluente no generará efectos adversos.",
+     "cita": "el titular no detalla las acciones a desarrollar en caso de que el hipoclorito de sodio sea descargado al mar... Se solicita al titular informar de manera fundada, que el vertido del efluente de la planta desaladora no generará efectos adve"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Cubrir todas las especies (mamíferos, pingüinos, tortugas) y aviso inmediato a Sernapesca ante accidentes.",
+     "cita": "los requisitos que deberán tener las naves que operen para el proyecto deberán abordar la protección de todas estas especies y no solo algunas"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Incluir Sernapesca en plan de contingencia y complementar muestreos con análisis de biota acuática.",
+     "cita": "incluya al Servicio Nacional de Pesca y Acuicultura como parte de los organismos del Estado que deban ser informados"
+    }
+   ]
+  },
+  {
+   "titulo": "Mamíferos marinos, aves y especies en categoría",
+   "componente": "fauna",
+   "pregunta": "¿Se identifica y evalúa la presencia de mamíferos marinos y aves en categoría, incluyendo iluminación artificial, hábitos de forrajeo, y se justifica la no generación de efectos con variables de seguimiento?",
+   "que_revisar": "Identificación y evaluación de mamíferos marinos y aves en categoría; iluminación artificial; hábitos de forrajeo; variables de seguimiento; justificación de no generación de efectos.",
+   "senales_de_alerta": "Sin evaluación de especies en categoría, sin variables de seguimiento, sin justificación.",
+   "normas": "Ley General de Pesca y Acuicultura, especies protegidas",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Portuaria, Minería, Fabril, Fabril/Portuaria",
+   "observaciones": 9,
+   "proyectos": 2,
+   "sectores": [
+    "Fabriles",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Replicar muestreos de línea base para Heleobia atacamensis en plan de seguimiento",
+     "cita": "se solicita que como plan de seguimiento del proyecto se repliquen los muestreos realizados en el marco de la línea base"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Presentar en adenda estudio de presencia de Spheniscus magellanicus en época de verano",
+     "cita": "es necesario que se presente en adenda un estudio de la presencia de la especie en época de verano"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Justificar la no generación de efectos del art. 11 letra b) respecto de Spheniscus magellanicus",
+     "cita": "el titular deberá justificar la no generación de los efectos y características señalados en el artículo 11 letra b) de la Ley 19.300"
+    }
+   ]
+  },
+  {
+   "titulo": "Cruces de cauce y aguas superficiales",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El proyecto que cruza cursos de agua presenta medidas para evitar contaminación, plan de contingencias con aviso a autoridades sectoriales y seguimiento de la alteración de biota acuática?",
+   "que_revisar": "Medidas para evitar contaminación; plan de contingencias con aviso a autoridades sectoriales; alteración de biota acuática por modificación de hábitat; seguimiento.",
+   "senales_de_alerta": "Sin medidas de protección, sin aviso a autoridades, sin seguimiento de biota acuática.",
+   "normas": "Normativa sectorial ambiental",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos lineales (energía, ductos) que cruzan cursos de agua",
+   "observaciones": 4,
+   "proyectos": 2,
+   "sectores": [
+    "Energia"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Incluir impacto 'Alteración de la biota acuática durante la etapa de construcción' en matriz EAC",
+     "cita": "incluya en Adenda dentro de los impactos del EAC la 'Alteración de la biota acuática durante la etapa de construcción', junto con el análisis respectivo de impacto"
+    },
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Entregar en Adenda detalle del plan de seguimiento de biota acuática",
+     "cita": "el titular deberá entregar en Adenda un detalle del plan de seguimiento de la biota acuática a realizar durante y después de la construcción de las obras de cruce de cauce"
+    },
+    {
+     "proyecto": "Parque Fotovoltaico Cristaria Solar",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Presentar medidas para evitar contaminar el Río Huasco por la línea de alta tensión.",
+     "cita": "se deberán presentar medidas para evitar contaminar el curso de agua, producto de estas actividades."
+    }
+   ]
+  },
+  {
+   "titulo": "Navegación y protocolo de navegación",
+   "componente": "medio_marino",
+   "pregunta": "¿Existe un protocolo de navegación que minimice interferencia con especies marinas, colisiones y ruido submarino en zonas sensibles?",
+   "que_revisar": "Protocolo de navegación; minimización de interferencia con especies marinas; colisiones; ruido submarino en zonas sensibles.",
+   "senales_de_alerta": "Sin protocolo de navegación, sin medidas para zonas sensibles.",
+   "normas": "Normativa sectorial ambiental",
+   "gravedad_tipica": "media",
+   "aplica_a": "Portuaria, Fabril",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Fabriles",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Incluir nueva línea base en IEM-06 e IEM-08 y protectores de hélice.",
+     "cita": "incorpore los resultados solicitados en el presente informe técnico que complementan la línea de base, dentro de la evaluación de los impactos IEM-06 e IEM-08"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "2",
+     "resumen": "Presentar protocolo de navegación para el estrecho de Magallanes (velocidades, atraque/salida, ruido submarino).",
+     "cita": "se solicita al titular presentar un protocolo de navegación para su aplicación en el estrecho de Magallanes"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "2",
+     "resumen": "Considerar seguimiento de la aplicación del protocolo de navegación en el estrecho de Magallanes.",
+     "cita": "se solicita considerar el seguimiento de la aplicación de un protocolo de navegación en el estrecho de Magallanes"
+    }
+   ]
+  },
+  {
+   "titulo": "Tortugas marinas",
+   "componente": "fauna",
+   "pregunta": "¿La línea base y el PAS consideran la agregación de tortugas marinas (Chelonia mydas), su comportamiento, salud, hábitat, dieta, zonas de anclaje/fondeo y cumplimiento de la CIT?",
+   "que_revisar": "Agregación, comportamiento, salud poblacional, hábitat y dieta; zonas de anclaje/fondeo; medidas de mitigación y seguimiento; cumplimiento de la CIT.",
+   "senales_de_alerta": "Ausencia de línea base de tortugas, sin medidas de mitigación, sin seguimiento.",
+   "normas": "Ley General de Pesca y Acuicultura, CIT, especies protegidas",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Puertos, dragados, obras costeras en zonas de agregación de tortugas; Portuaria, Minería, Fabril",
+   "observaciones": 30,
+   "proyectos": 1,
+   "sectores": [
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Agregar revisión bibliográfica exhaustiva sobre agregación de tortugas verdes en Bahía Chasco y alrededores.",
+     "cita": "se solicita agregar una revisión bibliográfica exhaustiva en relación con la agregación de tortugas marinas de Bahía Chascos y alrededores..."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Incorporar metodologías para predecir comportamiento de tortugas; telemetría, monitorear al menos 50% de agregación.",
+     "cita": "se requiere incorporar metodologías de estudio que permitan inferir directamente el comportamiento de estos ejemplares... se recomienda monitorear al menos el 50% de esta agregación..."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Incorporar metodologías de estudio, sustento estadístico y literatura sobre comportamiento de tortugas marinas.",
+     "cita": "se requiere de mayores antecedentes que permitan acreditar que 3 de 21 individuos contabilizados... incorporar y dar a conocer las metodologías de estudio y su sustento estadístico"
+    }
+   ]
+  },
+  {
+   "titulo": "Ingreso al SEIA y efectos sobre industria pesquera",
+   "componente": "general",
+   "pregunta": "¿El proyecto analiza correctamente el ingreso al SEIA (Arts. 6/7/8) y los efectos sobre la industria pesquera, acceso de recolectores y permisos del embarcadero?",
+   "que_revisar": "Literales del artículo 7 RSEIA; efectos sobre comunidades bentónicas, suelo marino, químicos, actividades productivas y áreas protegidas; efectos sobre industria pesquera, acceso de recolectores y permisos del embarcadero.",
+   "senales_de_alerta": "Ingreso al SEIA mal clasificado, sin análisis de efectos sobre industria pesquera o acceso de recolectores.",
+   "normas": "RSEIA (Arts. 6/7/8), Ley General de Pesca y Acuicultura",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Todos los proyectos costeros; Portuaria, Minería, Fabril",
+   "observaciones": 11,
+   "proyectos": 1,
+   "sectores": [
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Analizar ingreso al SEIA Art 6 letra b) por efectos a comunidades bentónicas (bancos naturales y praderas de algas).",
+     "cita": "Letra b). Por los efectos que se generarán a las comunidades bentónicas producto de las actividades asociadas a las obras marítimas"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Analizar Art 6 letra c) por magnitud y duración del impacto sobre suelo marino (descarga de salmuera y químicos).",
+     "cita": "Letra c) En virtud del reconocimiento como recurso natural renovable al suelo marino... considerando que además de la construcción de las obras marítimas... el suelo marino será impactado en forma permanente"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Presentar análisis de pertinencia de ingreso al SEIA Art 6 letra f) por químicos y manchas oleosas.",
+     "cita": "Letra f) Considerando el uso de elementos químicos que serán descargados al medio marino... se deberá presentar el análisis de pertinencia de ingreso al SEIA"
+    }
+   ]
+  },
+  {
+   "titulo": "Sustancias químicas, fouling y residuos de membranas",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El proyecto describe las sustancias químicas usadas (antiincrustantes, agentes de limpieza de membranas), sus dosificaciones, residuos y controles de fouling?",
+   "que_revisar": "Sustancias químicas; antiincrustantes; agentes de limpieza de membranas; dosificaciones; residuos; controles de fouling.",
+   "senales_de_alerta": "Sin descripción de sustancias, sin controles de fouling, sin gestión de residuos de membranas.",
+   "normas": "Normativa sectorial ambiental",
+   "gravedad_tipica": "media",
+   "aplica_a": "Plantas de desalación y proyectos con membranas y antiincrustantes",
+   "observaciones": 7,
+   "proyectos": 1,
+   "sectores": [
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Especificar acciones/sustancias para controlar crecimiento de especies marinas y detallar dosificaciones en diagrama de flujo",
+     "cita": "especificar las acciones, mecanismo, sustancia y/o equipamiento que será implementado por el proyecto para controlar y prevenir el crecimiento de especies marinas"
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Detallar agentes antiincrustantes y frecuencia de mantención de membranas",
+     "cita": "que agentes antiincrustantes serían usado en la limpieza de esas membranas; cuantas veces al día se deberá efectuar esta mantención"
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Detallar dosificaciones y concentraciones de agentes de limpieza de membranas que entran en contacto con el medio marino",
+     "cita": "cuáles serían las dosificaciones y concentraciones de estos elementos destinados a la limpieza de las membranas de filtración"
+    }
+   ]
+  },
+  {
+   "titulo": "Oceanografía y modelación",
+   "componente": "medio_marino",
+   "pregunta": "¿El proyecto valida los modelos oceanográficos y evalúa el efecto hidrodinámico?",
+   "que_revisar": "Validación de modelos oceanográficos; evaluación de efecto hidrodinámico; datos de terreno recientes.",
+   "senales_de_alerta": "Modelos no validados, sin datos recientes, sin evaluación hidrodinámica.",
+   "normas": "Normativa sectorial ambiental",
+   "gravedad_tipica": "media",
+   "aplica_a": "Puertos, dragados, obras costeras",
+   "observaciones": 6,
+   "proyectos": 1,
+   "sectores": [
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Validar modelo HYCOM usado para modelación de vertido de salmuera y suspensión de sedimentos.",
+     "cita": "se solicita validar el modelo HYCOM usado para la modelación del vertido de salmuera y, para la modelación de la suspensión del sedimento por dragado, vertimiento e hincamiento."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Nuevo análisis de escenario futuro completo: hidrodinámica y efecto sobre ecosistema marino.",
+     "cita": "se solicita al titular que realice un nuevo análisis considerando el 'escenario futuro' completo para evaluar la afectación de la hidrodinámica del sector"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Modificar área de influencia de oceanografía física según nuevas modelaciones y adecuar ecosistema marino y buffer ecosistémico.",
+     "cita": "se solicita al titular que modifique el área de influencia del componente Oceanografía Física, considerando los antecedentes que serán obtenidos a partir de las nuevas modelaciones."
+    }
+   ]
+  },
+  {
+   "titulo": "Ordenamiento territorial y zonificación marina",
+   "componente": "ordenamiento_territorial",
+   "pregunta": "¿El proyecto se compatibiliza con el ordenamiento territorial y la zonificación marina?",
+   "que_revisar": "Compatibilidad con ordenamiento territorial y zonificación marina; relación con actividades futuras y dragados.",
+   "senales_de_alerta": "Incompatibilidad con zonificación, sin análisis de ordenamiento territorial.",
+   "normas": "Ordenamiento territorial y zonificación marina",
+   "gravedad_tipica": "media",
+   "aplica_a": "Puertos, dragados, obras costeras",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Realizar análisis territorial integrado derivado en plan de zonificación/planificación espacial marina.",
+     "cita": "se solicita al titular que realice un análisis territorial integrado que derive en medida o acciones de protección... Guía de Planificación Espacial Marina..."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Desarrollar taller de Planificación Espacial Marina para acuerdo de zonificación territorial de la bahía.",
+     "cita": "se indica al titular que dentro de las actividades a desarrollar en la etapa de construcción, se desarrolle un taller de 'Planificación Espacial Marina'..."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Consultar compatibilidad de AMCP-MU con instalaciones de Copiaport-E.",
+     "cita": "se consulta al titular, ¿Cómo podría ser compatible un AMCP-MU con las instalaciones de Copiaport-E?"
+    }
+   ]
+  },
+  {
+   "titulo": "Otros temas aislados de operación",
+   "componente": "general",
+   "pregunta": "¿El proyecto aborda medidas ante falla de cortina de antiturbidez, explosivos y uso de motores a gas?",
+   "que_revisar": "Medidas ante falla de cortina de antiturbidez; gestión de explosivos; uso de motores a gas.",
+   "senales_de_alerta": "Sin medidas ante falla de cortina, sin gestión de explosivos o motores a gas.",
+   "normas": "Normativa sectorial ambiental",
+   "gravedad_tipica": "media",
+   "aplica_a": "Puertos, dragados, obras costeras",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Aclarar inconsistencia sobre explosivos en dragado de roca y evaluar impactos y medidas de mitigación si se realizan tronaduras.",
+     "cita": "se deberá aclarar este antecedente y en el caso de efectivamente realizar tronaduras en el medio marino, se tendrán que evaluar los posibles impactos, además de presentar medidas de mitigación"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Incorporar medidas ante falla de cortina de antiturbidez en dragado y vertimiento.",
+     "cita": "incorpore dentro del plan de prevención de contingencias y emergencias, las medidas a implementar en la eventualidad de que exista una falla en la cortina de antiturbidez..."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Evaluar pertinencia de exigir motores a gas a embarcaciones menores para evitar manchas oleosas.",
+     "cita": "se recomienda al titular que evalué la pertinencia de exigir que las embarcaciones menores... cuenten con motores a gas como los que han sido implementados en la industria salmonera"
+    }
+   ]
+  }
+ ]
+}

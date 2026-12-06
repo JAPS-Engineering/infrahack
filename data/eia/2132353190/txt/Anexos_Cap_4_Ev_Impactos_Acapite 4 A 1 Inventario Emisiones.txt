@@ -1,0 +1,1006 @@
+                         ACÁPITE 4-A.1
+     INVENTARIO DE EMISIONES PRODUCCIÓN PUNTUAL MÁXIMA
+
+
+
+
+4840-0000-MA-EIA-001_1                                      Marzo, 2017
+Acápite 4-A.1 – Inventario de Emisiones Producción Máxima
+          EIA CONTINUIDAD OPERACIONAL MINA ALCAPARROSA
+       ACÁPITE 4-A.1 – INVENTARIO DE EMISIONES PRODUCCIÓN
+                              MÁXIMA
+                                                               ÍNDICE
+
+1       INTRODUCCIÓN ........................................................................................................... 4
+2       METODOLOGÍA............................................................................................................ 5
+3       ANTECEDENTES ......................................................................................................... 7
+        3.1   NIVELES DE ACTIVIDAD ................................................................................ 7
+        3.1.1 Flujos vehiculares .......................................................................................... 7
+        3.1.2 Movimientos de material ............................................................................. 11
+        3.1.3 Maquinaria .................................................................................................... 11
+        3.1.4 Generador de energía eléctrica ................................................................... 12
+4       ESTIMACIÓN DE EMISIONES.................................................................................... 12
+        4.1   FACTORES DE EMISIÓN.............................................................................. 12
+        4.2   ESTIMACIÓN DE EMISIONES ...................................................................... 16
+        4.2.1 Transferencia de material ............................................................................ 16
+        4.2.2 Erosión eólica .............................................................................................. 17
+        4.2.3 Resuspensión de material particulado en caminos pavimentados .......... 17
+        4.2.4 Resuspensión de material particulado en caminos no pavimentados .... 20
+        4.2.5 Combustión de motores de vehículos........................................................ 23
+        4.2.6 Funcionamiento de maquinaria. ................................................................. 25
+        4.2.7 Generación de energía eléctrica. ................................................................ 25
+        4.2.8 Resumen Inventario de Emisiones ............................................................. 25
+
+LISTADO DE TABLAS
+
+Tabla 2-1: Resumen de tipo de emisiones estimadas. ............................................................ 6
+Tabla 3-1: Flujo vehicular para escenarios evaluados............................................................. 7
+Tabla 3-2: Características de vehículos de transporte. ........................................................... 8
+Tabla 3-3: Rutas de transporte Operación Máxima del Proyecto. ......................................... 11
+Tabla 3-4: Rutas de transporte al interior de la faena minera. ............................................... 11
+Tabla 3-5: Material producido por tipo y origen. .................................................................... 11
+Tabla 3-6: Características de maquinaria.............................................................................. 12
+Tabla 3-7: Características de generador eléctrico. ................................................................ 12
+Tabla 4-1: Factores de emisión de polvo resuspendido (MPS, MP10 y MP2,5) por uso de
+caminos. ............................................................................................................................... 13
+Tabla 4-2: Factor de emisión material particulado por transferencia de material ................... 13
+Tabla 4-3: Factores de emisión de gases y partículas en operación de vehículos ................ 14
+Tabla 4-4: Factor de emisión erosión eólica. ......................................................................... 15
+Tabla 4-5: Factores de emisión para operación de maquinaria (g/kW-h) .............................. 15
+
+
+4840-0000-MA-EIA-001_1                                                                                                        Marzo, 2017
+Acápite 4-A.1 – Inventario de Emisiones Producción Máxima                                                                   Página 2 de 26
+Tabla 4-6: Factores de emisión para Grupos Electrógenos (kg/kW-h) .................................. 15
+Tabla 4-7: Parámetros utilizados para estimación de emisiones ........................................... 16
+Tabla 4-8: Emisiones atmosféricas producto de la transferencia de material – Operación
+Máxima Proyecto .................................................................................................................. 17
+Tabla 4-9: Emisiones atmosféricas producto de erosión eólica –Operación Proyecto. .......... 17
+Tabla 4-10: Emisiones atmosféricas producto de transito por caminos pavimentados –
+Operación Máxima Proyecto ................................................................................................. 19
+Tabla 4-11: Emisiones atmosféricas producto de tránsito por caminos no pavimentados –
+Operación Máxima Proyecto ................................................................................................. 21
+Tabla 4-12: Factores de emisión por tipo de vehículo y contaminante. ................................. 23
+Tabla 4-13: Emisiones atmosféricas producto de combustión de motores – Operación Máxima
+Proyecto ............................................................................................................................... 24
+Tabla 4-14: Factores de emisión y emisiones estimadas para maquinaria............................ 25
+Tabla 4-15: Factores de emisión y emisiones por funcionamiento de generador eléctrico. ... 25
+Tabla 4-16: Resumen emisiones Operación Máxima Proyecto (kg/día) ................................ 26
+
+LISTADO DE FIGURAS
+
+Figura 3-1: Rutas consideradas escenarios ............................................................................ 9
+Figura 3-2: Rutas internas Faena Minera Alcaparrosa .......................................................... 10
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                                        Marzo, 2017
+Acápite 4-A.1 – Inventario de Emisiones Producción Máxima                                                                   Página 3 de 26
+1     INTRODUCCIÓN
+
+El presente informe contiene la estimación de emisiones atmosféricas del Proyecto
+denominado “Continuidad Operacional Mina Alcaparrosa” (en adelante, el Proyecto), de
+Compañía Contractual Minera Ojos del Salado (en adelante CCMO), considerando su
+producción puntal máxima, equivalente a 5.000 ktpd.
+
+Cabe señalar que tales condiciones de operación no representan una condición normal de
+funcionamiento, sino que forman parte de una situación particular que se produce de forma
+puntual y acotada en el tiempo.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                           Marzo, 2017
+Acápite 4-A.1 – Inventario de Emisiones Producción Máxima                      Página 4 de 26
+2     METODOLOGÍA
+
+Para la realización del inventario de emisiones, se consideraron todas las actividades del
+Proyecto, correspondientes a:
+
+     Carga y descarga de material.
+     Erosión eólica.
+     Resuspensión de material particulado por tránsito vehicular.
+     Combustión de motores de vehículos.
+     Funcionamiento de maquinaria.
+     Funcionamiento de grupos electrógenos.
+
+De acuerdo a lo indicado en el Apéndice 4-A.1 Inventario de emisiones, las emisiones
+generadas por las actividades subterráneas no son consideradas en la estimación, debido a
+que se encuentran alejadas de la superficie, y a que existen medidas específicas para el
+control del material particulado que podría ser generado al interior de la mina. Durante las
+actividades de extracción se consideran las siguientes medidas:
+
+     •    Después de cada tronadura de desarrollo, y antes de realizar la marina, se riega el
+          material quebrado antes de comenzar su extracción.
+
+     •    Existe un regadío permanente en los sectores de tránsito de camiones con camión
+          aljibe.
+
+     •    El material quebrado producto de las tronaduras de producción se encuentra húmedo
+          debido a las actividades de perforación, lo que hace que la extracción se realice
+          siempre con la mínima polución.
+
+     •    Otras medidas son la prohibición de empatar y perforar en seco, y el riego regular de
+          la rampa principal.
+
+Sobre la base de los antecedentes recopilados y tomando en consideración el nivel de
+actividad de las fuentes emisoras, se realizó una estimación de las emisiones de material
+particulado respirable en su fracción gruesa (MPS y MP10) y fina (MP2,5), y gases (CO, NOX,
+SO2 y HC), por medio de la aplicación de factores de emisión.
+
+Los factores de emisión fueron recopilados de la guía de compilación AP-42, desarrollada por
+la Agencia de Protección Ambiental de los Estados Unidos (EPA), del informe de “Servicio de
+recopilación y sistematización de factores de emisión al aire para el Servicio de Evaluación
+Ambiental” del año 2015, de la “Guía para la Estimación de Emisiones Atmosféricas de
+Proyectos Inmobiliarios”, MMA 2012, de la guía metodológica del “Computer programme to
+calculate emissions from road transport” (COPERT 4) y del documento “Exhaust and
+Crankcase Emission Factors for Nonroad Engine Modeling - Compression-Ignition” – EPA, de
+julio del año 2010.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                 Marzo, 2017
+Acápite 4-A.1 – Inventario de Emisiones Producción Máxima                            Página 5 de 26
+Complementariamente, para caracterizar los caminos utilizados por el Proyecto para el
+transporte de mineral, insumos y personal, en cuanto a contenidos de silt, así como la
+eficiencia de la aplicación de bischofita como medida de control de emisiones, fueron
+realizadas tomas de muestra y medición de eficiencia, las que se incluyen en el Apéndice 4-
+A.5 Informe ensayo muestras y Apéndice 4-A.4 Mediciones Eficiencias DICTUC,
+respectivamente.
+
+A continuación en la Tabla 2-1 se muestra un resumen de las variables estimadas para las
+distintas fuentes emisoras consideradas.
+
+                           Tabla 2-1: Resumen de tipo de emisiones estimadas.
+                                                                                Variables de Interés
+                        Fuente emisora
+                                                                MPS      MP10      MP2,5       CO     NOx       SO2 HC
+ Carga y descarga de material                                     X        X          X
+ Erosión eólica                                                   X        X          X
+ Resuspensión de material particulado por tránsito
+                                                                  X        X          X
+ vehicular
+ Combustión de motores de vehículos                               X        X          X         X      X         X       X
+ Funcionamiento de maquinaria                                     X        X          X         X      X         X       X
+ Funcionamiento de grupos electrógenos                            X        X          X         X      X         X
+              Fuente: ARCADIS 2017, en base a los antecedentes entregados por el Titular del Proyecto (CCMO).
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                            Marzo, 2017
+Acápite 4-A.1 – Inventario de Emisiones Producción Máxima                                                       Página 6 de 26
+3         ANTECEDENTES
+
+A continuación se presenta en detalle la información utilizada para la estimación de emisiones
+de material particulado y gases, asociada a cada una de las actividades Escenario de
+Operación del Proyecto bajo condiciones de máxima extracción.
+
+
+3.1         NIVELES DE ACTIVIDAD
+
+Los niveles de actividad utilizados para la estimación de emisiones de cada una de las fuentes
+emisoras indicadas en la Tabla 2-1, se indican a continuación.
+
+3.1.1         Flujos vehiculares
+
+Los flujos vehiculares considerados en los escenarios evaluados, corresponden al transporte
+de mineral desde Mina Santos y desde Mina Alcaparrosa, al flujo de vehículos de transporte
+de personal, al flujo de camiones de transporte de insumos y flujo de camiones de transporte
+residuos. La Tabla 3-1 indica el flujo diario por tipo de vehículo, su origen y destino, para cada
+escenario evaluado.
+
+                           Tabla 3-1: Flujo vehicular para escenarios evaluados.
+                                                                                       Flujo (vehículos/día)
+
+                                                 Origen                  Destino       Operación Proyecto
+           Tipo de vehículo
+ Camión capacidad 65
+                                          Mina Alcaparrosa               CCMC1                  77
+ toneladas
+ Camión capacidad 28
+                                             Mina Santos            Mina Alcaparrosa             -
+ toneladas
+ Camión capacidad 45
+                                             Mina Santos                 CCMC1                  32
+ toneladas
+
+ Camión de agua potable                      Mina Santos            Mina Alcaparrosa            12
+
+ Camión insumos y residuos                   Mina Santos            Mina Alcaparrosa            12
+
+ Buses                                       Mina Santos            Mina Alcaparrosa            15
+
+ Automóviles / camionetas                    Mina Santos            Mina Alcaparrosa           140
+
+ Furgones                                    Mina Santos            Mina Alcaparrosa            12
+                                                       Fuente: ARCADIS, 2017.
+
+
+La Tabla 3-2 indica las características de los vehículos de transporte considerados para la
+estimación de emisiones.
+
+
+
+    1
+        CCMC: Compañía Contractual Minera Candelaria.
+
+4840-0000-MA-EIA-001_1                                                                                 Marzo, 2017
+Acápite 4-A.1 – Inventario de Emisiones Producción Máxima                                            Página 7 de 26
+                          Tabla 3-2: Características de vehículos de transporte.
+ Tipo de vehículo                   Carga               Peso vacío (toneladas) Capacidad de carga (toneladas)
+ Camión                    Mineral Alcaparrosa                     41                       65
+ Camión                    Mineral Santos                          18                       45
+ Camión                    Estéril desde mina                      50                       27
+ Camión                    Mineral desde mina                      50                       27
+ Camión cisterna           Agua                                    12                       20
+ Camioneta                 Personal                                 2                        1
+ Bus                       Personal                                 9                        2
+ Camión                    Insumos/residuos                        6,4                      10,4
+ Furgón                    Personal                                2,2                       1
+                                                       Fuente: ARCADIS, 2016.
+
+
+El flujo de vehículos tanto dentro de la Faena Mina Alcaparrosa, como fuera de ella, se
+describe a continuación:
+
+         Dentro de la Faena Mina Alcaparrosa:
+             o Transporte de mineral desde el interior de la mina hasta el área de traspaso de
+                 mineral,
+             o Transporte de mineral desde el interior de la mina al Botadero Nº1,
+             o Transporte de mineral desde el área de traspaso a la garita de acceso a Mina
+                 Alcaparrosa, y
+             o Transporte desde la garita de acceso, hasta las oficinas de Mina Alcaparrosa
+                 (insumos, residuos y personal).
+
+         Fuera de la Faena Mina Alcaparrosa considera:
+             o Transporte de personal e insumos desde Mina Santos hasta Mina Alcaparrosa,
+             o Transporte de mineral desde garita de acceso a Mina Alcaparrosa al sector de
+                 descarga de mineral ubicada en el Depósito de Estériles Norte de CCMC, y
+             o Transporte de mineral desde Mina Santos al sector de descarga de mineral,
+                 ubicada en el Depósito de Estériles Norte de CCMC, esto último en el Escenario
+                 de Operación del Proyecto. Las rutas utilizadas para transporte, fuera de la
+                 Faena Mina Alcaparrosa, se indican a continuación en la Tabla 3-1.
+
+Las rutas utilizadas, son representadas en Figura 3-1. Detalle de las rutas utilizadas al interior
+de la faena Mina Alcaparrosa, son representadas en la Tabla 3-4 y Figura 3-2. La Tabla 3-3
+indican las rutas utilizadas en los escenarios evaluados, para el transporte de distintos tipos
+de cargas.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                Marzo, 2017
+Acápite 4-A.1 – Inventario de Emisiones Producción Máxima                                           Página 8 de 26
+                                   Figura 3-1: Rutas consideradas escenarios
+
+
+
+
+                                                       Fuente: ARCADIS, 2017.
+
+
+El tramo F-H posee una carpeta de asfalto en malas condiciones y con un alto contenido de
+polvo en su superficie, y es considerado para efectos de estimación de emisiones, como un
+camino no pavimentado.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                            Marzo, 2017
+Acápite 4-A.1 – Inventario de Emisiones Producción Máxima                       Página 9 de 26
+                           Figura 3-2: Rutas internas Faena Minera Alcaparrosa
+
+
+
+
+                                                       Fuente: ARCADIS, 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                              Marzo, 2017
+Acápite 4-A.1 – Inventario de Emisiones Producción Máxima                        Página 10 de 26
+                  Tabla 3-3: Rutas de transporte Operación Máxima del Proyecto.
+             Carga transportada                                             Ruta                      Distancia (km)
+ Mineral Mina Santos – Depósito Norte
+                                                              I – K – M - H – F – E –B – C – D             7,59
+ CCMC
+ Agua Mina Santos – Mina Alcaparrosa                            J – K –M - H – F – E –B – A                2,62
+ Insumos y residuos Mina Santos – Mina
+                                                                      H–F–E–B–A                            2,62
+ Alcaparrosa
+ Personal Mina Santos – Mina Alcaparrosa                              H – F – E –B – A                     2,62
+ Mineral Mina Alcaparrosa – CCMC1                                      A–B–C–D                             6,33
+                                                       Fuente: ARCADIS, 2017.
+
+
+                     Tabla 3-4: Rutas de transporte al interior de la faena minera.
+                                  Origen – Destino                                    Ruta       Distancia (km)
+                Mina subterránea – Área de traspaso de mineral                        1–2             0,15
+                Mina subterránea – Botadero Nº 1                                      1–3             0,58
+                Área de traspaso de mineral – Garita Mina Alcaparrosa                 2–A             0,24
+                Oficinas Mina Alcaparrosa – Garita Mina Alcaparrosa                   4–A             0,29
+                                                       Fuente: ARCADIS, 2016.
+
+
+
+3.1.2     Movimientos de material
+
+La operación máxima de Mina Alcaparrosa considera el movimiento de material debido a la
+extracción de mineral y al transporte de mineral desde Mira Santos. La Tabla 3-5 indica la
+cantidad de material considerado para cada escenario evaluado.
+
+                               Tabla 3-5: Material producido por tipo y origen.
+                                                                                Toneladas/día
+                                                                Tipo de          Operación
+                                  Origen del material
+                                                                material         Proyecto
+                                 Mina Alcaparrosa                Mineral            5.000
+                                 Mina Alcaparrosa                Estéril              -
+                                 Mina Santos                     Mineral            1.400
+                                                       Fuente: ARCADIS, 2017.
+
+
+El escenario de Operación del Proyecto considera que el estéril se utiliza para rellenar las
+cámaras ya explotadas, por lo tanto no existe depositación de este material en el Botadero
+Nº1.
+
+
+3.1.3     Maquinaria
+
+La operación de Mina Alcaparrosa considera la utilización de un cargador que opera en el área
+de traspaso de mineral, en donde es depositado el mineral extraído desde la mina subterránea,
+para posteriormente ser cargado en los camiones de transporte hacia CCMC. La Tabla 3-6
+indica las características del cargador frontal en operación, y que continuará operando durante
+el Proyecto.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                        Marzo, 2017
+Acápite 4-A.1 – Inventario de Emisiones Producción Máxima                                                  Página 11 de 26
+                                    Tabla 3-6: Características de maquinaria.
+                         Maquinaria                         Cantidad      Potencia (hp)   Horas/día
+                      Cargador frontal                         1                420          12
+                                                       Fuente: ARCADIS, 2017.
+
+
+
+3.1.4     Generador de energía eléctrica
+
+Dentro de la operación de Mina Alcaparrosa existe un equipo generador de emergencia, para
+el que se considera 1 hora de operación mensual para mantención. Las características de este
+equipo se indican en la Tabla 3-7.
+
+                              Tabla 3-7: Características de generador eléctrico.
+                                        Tipo de               Potencia       Operación
+                                        equipo                  (kW)        (horas/mes)
+                                       Generador
+                                                                   215            1
+                                        eléctrico
+                                                       Fuente: ARCADIS, 2016.
+
+
+
+4     ESTIMACIÓN DE EMISIONES
+
+4.1     FACTORES DE EMISIÓN
+
+Como se indicó en la Tabla 2-1, las actividades que se desarrollen durante la operación de la
+Mina Alcaparrosa, generan emisiones de material particulado y gases, las cuales fueron
+estimadas utilizando factores de emisión. A continuación se detallan los factores de emisión
+utilizados para la estimación de emisiones tanto de material particulado como de gases.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                   Marzo, 2017
+Acápite 4-A.1 – Inventario de Emisiones Producción Máxima                                             Página 12 de 26
+  Tabla 4-1: Factores de emisión de polvo resuspendido (MPS, MP10 y MP2,5) por uso
+                                     de caminos.
+     Actividad                                  Factor de emisión                              Observación
+
+                                                                             k: 4,9
+                                                                  MPS       a: 0,7    fe: Factor en g/VKT
+                                                                            b: 0,45   k: Constante empírica por tamaño
+                                                                                      de partícula (lb/VMT)
+ Tránsito por                                                                k: 1,5   a: Constante empírica por tamaño
+ caminos no                               a          b
+                                                                 MP10        a: 0,9   de partícula
+                                     s  w                               b: 0,45
+ pavimentados              fe  k *      *    281,9
+                                      12   3                                      b: Constante empírica por tamaño
+                                                                            k: 0,15   de partícula
+                                                                 MP2,5      a: 0,9    s: Contenido de finos (%)
+                                                                            b: 0,45   w: Peso medio del vehículo (Ton)
+
+
+                                                                                      fe: Factor en g/VKT
+                                                                     k MPS: 3,23
+                                              0,91        1,02                        k: Constante empírica por tamaño
+ Tránsito por              𝑓𝑒 = 𝑘 ∗ 𝑠𝐿               ∗𝑊
+                                                                                      de partícula
+ caminos                                                            k MP10: 0,62
+                                                                                      sL: Contenido de finos (g/m²)
+ pavimentados
+                                                                                      W: Peso medio de los vehículos
+                                                                    k MP2,5: 0,15
+                                                                                      que transitan por la vía (T)
+
+  Fuente: Elaboración propia en base a Guía para la Estimación de Emisiones Atmosféricas de Proyectos Inmobiliarios. MMA
+                                                           2012.
+
+
+      Tabla 4-2: Factor de emisión material particulado por transferencia de material
+
+              Actividad                                  Factor de Emisión (kg/t)                Parámetros
+
+
+                                                                         𝑈 1,3
+                                                                       ( )            fe: Factor de emisión kg/tonelada
+  Transferencia de Material,                                            2,2
+                                                     𝑓𝑒 = 𝑘 ∗ 0,0016 ∗                U: Velocidad de Viento (m/s).
+ carguío y volteo de camiones                                           𝑀 1,4         M: % de humedad del material.
+                                                                       (2)
+  Fuente: Elaboración propia en base a Guía para la Estimación de Emisiones Atmosféricas de Proyectos Inmobiliarios. MMA
+                                                           2012.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                          Marzo, 2017
+Acápite 4-A.1 – Inventario de Emisiones Producción Máxima                                                    Página 13 de 26
+        Tabla 4-3: Factores de emisión de gases y partículas en operación de vehículos
+  Tipo de
+                    Contaminante                                             Factor de Emisión (g/km)
+  Vehículo
+                          MPS                                               
+                                                                     0,67  4,5  105 V 2  0,004885 V  0,1932              
+                          MP10                                                                               
+                                                                 0,67  4,5  105  V 2  0,004885 V  0,1932
+                         MP2,5                                   0,67  4,5  10  V  0,004885 V  0,1932
+                                                                                     5          2
+
+
+                                                                 0,84  2,41 10  V  0,03181 V  2,0247
+ Camioneta                                                                             4            2
+                           NOX
+ (EURO III)
+                           CO                                      0,82  2,23  10  V  0,026  V  1,076
+                                                                                            4           2
+
+
+                           HC                                    0,62  1,75  10  V  0,00284 V  0,2162
+                                                                                       5            2
+
+
+                         SO2 (*)                                                
+                                                                  5  10 7  1,98  10 2  V 2  2,506  V  137,42               
+                                                                                                                             (-0,044498 8627049973  V)
+                                                0,109356689160901+ 0,424929311536733 exp
+                          MPS
+                                                + 0,792130437431232 exp(-0,259271 964140274 V)
+                                                0,109356689160901+ 0,424929311536733 exp(-0,044498 8627049973 V)
+                          MP10
+                                                + 0,792130437431232 exp(-0,259271 964140274 V)
+                                                0,109356689160901+ 0,424929311536733 exp(-0,044498 8627049973 V)
+                         MP2,5
+                                                + 0,792130437431232 exp(-0,259271 964140274 V)
+   Bus                                           6,83481038799362+ 24,2137681687706 exp(- 0,05657192 17055109 V)
+ (EURO 3)                  NOX
+                                                 + 81,2148544422182 exp(-0,358042 508344665 V)
+                                                   1,0008850031912+ 5,92534609673967 exp(-0,052615 1095799285 V)
+                           CO
+                                                    + 16,031866052335 exp(-0,244223 968035646 V)
+                                                                                         1
+                           HC                                       0,17045263 3296351 + 0,04096444 47872211  V
+                                                                      173,847511 007266 + 596,162545 047804  exp (-0,048974 075282995  V) 
+                         SO2 (*)                        5  10  7                                                                        
+                                                                                                                                             
+                                                                       + 3566,31377 631362  exp
+                                                                                                  (-0,459079 093021153  V)
+                                                                                                                                             
+                                                                                       1
+                          MPS                   0,00067929 8495626843 * (V2 ) + (0.1389599 6862282 * V) + 0.63153567 3737756
+                                                                                       1
+                          MP10                  0,00067929 8495626843 * (V2 ) + (0.1389599 6862282 * V) + 0.63153567 3737756
+  Camión                                                                               1
+                         MP2,5                  0,00067929 8495626843 * (V2 ) + (0.1389599 6862282 * V) + 0.63153567 3737756
+  Pesado
+ (EURO 3)                  NOX                      ((93,2631002090678*(1,00614364788993V))*(V-0,721619249374867))
+                                                   1,67812237863425+5,32284707407364/(1+e((((-1)*1,19347405860832)+(-
+                           CO                                   0,168886119361936*LN(V)))+(0,107763209880022*V)))
+
+                           HC                    ((-0,0806027844244527+(0,072859960611419*V))((-1)/1,26912193037237))
+                          SO22                 2*0,00005*((2317,66624162053*(1,003889278223^V))*(V-0,588502718071857))
+Fuente: Guía para la Estimación de Emisiones Atmosféricas de Proyectos Inmobiliarios para la Región Metropolitana, SEREMI
+                                  Medio Ambiente Región Metropolitana 2012 y Copert 4.
+
+
+
+
+  2
+      Se consideró un contenido de azufre para el combustible de 50 ppm.
+
+4840-0000-MA-EIA-001_1                                                                                                                     Marzo, 2017
+Acápite 4-A.1 – Inventario de Emisiones Producción Máxima                                                                               Página 14 de 26
+                                  Tabla 4-4: Factor de emisión erosión eólica.
+              Actividad                            Factor de emisión                               Parámetros
+                                                                                      fe: factor de emisión en kg/ha_día
+                                                                                      k: Constante empírica por tamaño
+                                                               s   f  N  P     de partícula
+                                               fe  k  1,9           
+                                                                1,5   15      N
+                                                                                      s: Contenido de finos (%)
+            Erosión eólica                                                            f: porcentaje de vientos cuya
+                                                                                      magnitud es superior a 5,4 m/s
+                                                                                      P: Días con precipitación mayor a
+                                             KMPS: 1 - KMP10: 0,5 - KMP2,5:
+                                                                                      0,254 mm
+                                                        0,075
+                                                                                      N: Días del período evaluado
+      Fuente: Informe “Servicio de recopilación y sistematización de factores de emisión al aire para el Servicio de Evaluación
+                                                         Ambiental” 2015.
+
+
+              Tabla 4-5: Factores de emisión para operación de maquinaria (g/kW-h)
+    Contaminante              0-20                20-37                   37-75             75-130                  >130
+          CO                  8,38                6,43                    5,06               3,76                   3,00
+          HC                  3,87                2,96                    2,33               1,72                   1,35
+          NOx                14,36               14,36                   14,36              14,36                  14,36
+          MP                  2,22                1,81                    1,51               1,23                   1,10
+         SO2 3               0,0247              0,0247                  0,0247             0,0222                 0,0222
+                Fuente: Guía para la Estimación de Emisiones Atmosféricas de Proyectos Inmobiliarios, MMA 2012.
+
+
+                Tabla 4-6: Factores de emisión para Grupos Electrógenos (kg/kW-h)
+     Combustible           Unidad                 CO                      NOx               MP10                     SO2
+        Diésel
+                           Kg/kW-h            4,06 E-03                  0,0188           1,34 E-03              1,25 E-03
+    (hasta 600 hp)
+                Fuente: Guía para la Estimación de Emisiones Atmosféricas de Proyectos Inmobiliarios, MMA 2012.
+
+
+Para el cálculo de los factores de emisión presentados en la Tabla 4-1, Tabla 4-2, Tabla 4-3 y
+Tabla 4-4, se utilizan diversos parámetros que responden a la característica de la fuente, y que
+son considerados dentro de la metodología de cálculo. La Tabla 4-7 que se presenta a
+continuación indica los parámetros utilizados para la estimación de emisiones.
+
+
+
+
+3
+    “Exhaust and Crankcase Emission Factors for Nonroad Engine Modeling - Compression-Ignition” – EPA, julio/2010.
+
+4840-0000-MA-EIA-001_1                                                                                                 Marzo, 2017
+Acápite 4-A.1 – Inventario de Emisiones Producción Máxima                                                           Página 15 de 26
+                   Tabla 4-7: Parámetros utilizados para estimación de emisiones
+                                              Parámetro                                           Valor       Unidad
+ Contenido de silt en caminos no pavimentados 4                                                     10            %
+ Contenido de silt en caminos pavimentados 5                                                        2,4         g/m2
+ Contenido de silt en Botadero Nº16                                                                 5,5           %
+ Humedad material del mineral7                                                                      0,4           %
+ Velocidad del viento promedio8                                                                     2,2         (m/s)
+ Días con precipitaciones superiores a 0,254 mm                                                      0          Días
+ Porcentaje de vientos cuya magnitud es superior a 5,4 (m/s)                                      0,091           %
+ Eficiencia control de emisiones por humectación 9                                                  70            %
+ Eficiencia control de emisiones por aplicación de bischofita 10)                                   85            %
+                                                       Fuente: ARCADIS, 2016.
+
+
+El contenido de silt para caminos no pavimentados corresponde a la muestra tomada en el
+camino utilizado como blanco para medición de eficiencia de control de emisiones. No es
+posible utilizar muestras tomadas directamente en las calles utilizadas por el Proyecto, debido
+a que todas poseen algún tipo de intervención, y por lo tanto los caminos no se encuentran en
+una condición natural de contenido de silt.
+
+
+4.2     ESTIMACIÓN DE EMISIONES
+
+A continuación se entrega el resultado de la estimación de emisiones, que considera las
+actividades desarrolladas en el Escenario de Operación del Proyecto considerando la máxima
+extracción, tomando en cuenta los niveles de actividad presentados en el punto 3.1, y los
+factores de emisión indicados en el punto 4.1.
+
+
+4.2.1     Transferencia de material
+
+La Tabla 4-8, indica los niveles de actividad, parámetros considerados y factores de emisión
+con los cuales se obtienen las emisiones por transferencia de material, para los escenarios
+evaluados.
+
+
+
+
+  4
+    Valor obtenido de análisis de muestra tomada en camino utilizado como blanco (Apéndice 4-A.5 Informe muestras).
+  5
+    Valor por defecto para flujo entre 500 y 5.000 vehículos/día
+  6
+    Valor obtenido de análisis de muestra tomada en el Botadero Nº1 (Apéndice 4-A.5 Informe muestras).
+  7
+    Valor obtenido de análisis de muestra tomada en el punto de traspaso (Apéndice 4-A.5 Informe muestras).
+  8
+    Valor obtenido de registros meteorológicos estación TAMA 2014.
+  9
+    Valor obtenido de mediciones (Apéndice 4-A.4 Mediciones Eficiencias DICTUC).
+  10
+     Valor obtenido de mediciones (Apéndice 4-A.4 Mediciones Eficiencias DICTUC).
+
+4840-0000-MA-EIA-001_1                                                                                           Marzo, 2017
+Acápite 4-A.1 – Inventario de Emisiones Producción Máxima                                                     Página 16 de 26
+        Tabla 4-8: Emisiones atmosféricas producto de la transferencia de material –
+                               Operación Máxima Proyecto
+                                                             Factor de emisión (kg/t)               Emisión (kg/día)
+                                         Toneladas
+             Actividad                                      MPS       MP10        MP2,5       MPS       MP10         MP2,5
+                                            /día
+ Descarga de mineral Mina
+                                             5.000          0,0113    0,0053     8,07E-04     56,35      26,65        4,04
+ Alcaparrosa
+ Carga camiones a Mina
+                                             5.000          0,0113    0,0053     8,07E-04     56,35      26,65        4,04
+ Candelaria (CCMC)
+                                                                                   Total     112,70      53,30        8,07
+                                                       Fuente: ARCADIS, 2017.
+
+
+
+4.2.2     Erosión eólica
+
+La erosión eólica es producida sobre material que ha sido removido o intervenido, dejando
+expuestas partículas finas que pueden ser resuspendido por el viento (potencial de erosión).
+El potencial de erosión disminuye con el tiempo, y si no existe intervención, no existirá material
+fino en la superficie que pueda ser afectado por el viento, y por lo tanto no se producirá erosión
+eólica.
+
+A continuación, la Tabla 4-9 indica los niveles de actividad, parámetros considerados y factores
+de emisión con los cuales se obtienen las emisiones generadas por la erosión eólica producida
+en el Botadero Nº 1 y en el punto de traspaso.
+
+  Tabla 4-9: Emisiones atmosféricas producto de erosión eólica –Operación Proyecto.
+                                                Factor de emisión (kg/día/ha)                  Emisiones (kg/día)
+                         Superficie
+     Actividad                              FE MPS           FE MP10       FE MP2,5         MPS       MP10          MP2,5
+                           (ha)
+  Erosión eólica
+                             1,52            0,0584           0,029             0,004       0,09       0,04           0,01
+    botadero
+  Erosión eólica
+                             0,05            0,0531           0,027             0,004      0,0027     0,0013        0,0002
+  punto traspaso
+                                                                                Total       0,09       0,05           0,01
+                                                       Fuente: ARCADIS, 2017.
+
+
+
+4.2.3     Resuspensión de material particulado en caminos pavimentados
+
+El transporte generado por la operación de la Mina Alcaparrosa, considera el tránsito por la
+calle Luis Villarroel, entre la calle Margarita Rocco y Avenida Miguel Lemeür, que corresponde
+a un tramo de carpeta asfáltica (Tramo E-F).
+
+El tramo de la calle Luis Villarroel entre Avenida Miguel Lemeür y la garita de acceso a Mina
+Santos, en el sector de El Escorial (Tramo F-H), se considera como asfaltado, y en buenas
+condiciones, ya que corresponde a la medida de compensación propuesta por el Titular, en
+términos de calidad del aire.
+
+Por otro lado, el camino de acceso entre la garita El Escorial y el cruce con el camino interno
+a Mina Santos (Tramo H-M) también se considera como asfaltado en el escenario de operación
+el Proyecto.
+
+4840-0000-MA-EIA-001_1                                                                                              Marzo, 2017
+Acápite 4-A.1 – Inventario de Emisiones Producción Máxima                                                        Página 17 de 26
+La Tabla 4-10, indican los niveles de actividad, parámetros y factores de emisión utilizados
+para la estimación de emisiones de material particulado por tránsito de vehículos por caminos
+pavimentados, para los escenarios evaluados.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                               Marzo, 2017
+Acápite 4-A.1 – Inventario de Emisiones Producción Máxima                         Página 18 de 26
+       Tabla 4-10: Emisiones atmosféricas producto de transito por caminos pavimentados – Operación Máxima Proyecto
+                                                                                                   Factor de emisión (g/km)                     Emisión (kg/día)
+
+       Tipo de                                         Tramo               Viajes     Distancia
+                             Tipo de carga                   11   W12                                  MPS     MP10        MP2,5         MPS          MP10        MP2,5
+       vehículo                                                          /día (ida)     (km)
+
+ Camión                   Mineral Santos                    E-F   8,7       32           0,1           65,1     12,5         3,0         0,42         0,08         0,02
+ Camión cisterna          Agua                              E-F   8,7       12           0,1           65,1     12,5         3,0         0,16         0,03         0,01
+ Camión                   Insumos /residuos                 E-F   8,7       12           0,1           65,1     12,5         3,0         0,16         0,03         0,01
+ Camioneta                Personal                          E-F   8,7      140           0,1           65,1     12,5         3,0         1,82         0,35         0,08
+ Bus                      Personal                          E-F   8,7       15           0,1           65,1     12,5         3,0         0,20         0,04         0,01
+ Furgón                   Personal                          E-F   8,7       12           0,1           65,1     12,5         3,0         0,16         0,03         0,01
+ Camión                   Mineral Santos                    F-H   6,6       32          0,17           49,3      9,5         2,3        0,536         0,10         0,025
+ Camión cisterna          Agua                              F-H   6,6       12          0,17           49,3      9,5         2,3        0,201         0,04         0,009
+ Camión                   Insumos /residuos                 F-H   6,6       12          0,17           49,3      9,5         2,3        0,201        0,039         0,009
+ Camioneta                Personal                          F-H   6,6      140          0,17           49,3      9,5         2,3         2,35         0,45         0,11
+ Bus                      Personal                          F-H   6,6       15          0,17           49,3      9,5         2,3         0,25         0,05         0,01
+ Furgón                   Personal                          F-H   6,6       12          0,17           49,3      9,5         2,3         0,20         0,04         0,009
+ Camión                   Mineral Santos                    H-M   15,7      32          0.17        118,5       22,7         5,5         1,27         0,27         0,059
+ Camión cisterna          Agua                              H-M   15,7      12          0.17        118,5       22,7         5,5         0,48         0,09         0,022
+ Camión                   Insumos /residuos                 H-M   15,7      12          0.17        118,5       22,7         5,5         0,48         0,09         0,022
+ Camioneta                Personal                          H-M   15,7     140          0.17        118,5       22,7         5,5         5,57         1,07         0,26
+ Bus                      Personal                          H-M   15,7      15          0.17        118,5       22,7         5,5         0,60         0,11         0,03
+ Furgón                   Personal                          H-M   15,7      12          0.17        118,5       22,7         5,5         0,48         0,09         0,022
+
+                                                                                                                            Total       15,52         2,98         0,72
+                                                                              Fuente: ARCADIS, 2017.
+
+
+
+
+  11
+    Figura 3-1.
+  12
+    Peso promedio ponderado de los vehículos que circulan por el tramo, de acuerdo a los conteos vehiculares realizados para el Estudio de Impacto Vial (Anexo 4-E Anexo Estudio
+  Impacto Vial), más la modificación de flujo del Proyecto en Operación.
+
+4840-0000-MA-EIA-001_1                                                                                                                                               Marzo, 2017
+Acápite 4-A.1 – Inventario de Emisiones Producción Máxima                                                                                                         Página 19 de 26
+4.2.4     Resuspensión de material particulado en caminos no pavimentados
+
+El transporte de mineral, estériles, insumos y traslado de personal, realizado por Mina
+Alcaparrosa, es realizado principalmente por caminos no pavimentados, con tratamiento para
+controlar las emisiones de material particulado.
+
+Las emisiones de material particulado por tránsito de vehículos en caminos no pavimentados,
+se encuentran controladas mediante la humectación de caminos y aplicación de bischofita en
+las áreas industriales, ruta C-397, camino interno Mina Santos y camino privado de acceso a
+Alcaparrosa, lo que permite minimizar estas emisiones.
+
+Para los caminos internos de la Faena Minera Alcaparrosa, se considera una eficiencia
+conservadora de un 50% para el control de emisiones de material particulado por
+resuspensión, en donde se cuenta con caminos estabilizados con bischofita y humectación.
+
+La ruta utilizada para transporte de mineral (tramo A – B – C – D en la Figura 3-1) desde Mina
+Alcaparrosa al sector de descarga de mineral, ubicado en el depósito de estériles norte de
+CCMC, posee tratamiento de aplicación de bischofita para control de emisiones de material
+particulado. La eficiencia de este supresor (de un 85%) fue medida, y los resultados se
+entregan en el Apéndice 4-A.4 Mediciones Eficiencias DICTUC.
+
+Una gran parte de la ruta utilizada para transporte de insumos, residuos, personal y mineral
+desde Mina Santos a Mina Alcaparrosa, posee tratamiento de aplicación de bischofita para
+control de emisiones de material particulado (tramo B – E – F en la Figura 3-1), el cual posee
+el mismo estándar y tratamiento del camino utilizado para el transporte de mineral desde Mina
+Alcaparrosa a CCMC. Otros tramos que presentan un estándar similar corresponden a los
+caminos internos de Mina Santos (tramos M-K, K-J y K-I).
+
+La Tabla 4-11, indican los niveles de actividad, parámetros y factores de emisión utilizados
+para la estimación de emisiones de material particulado por tránsito de vehículos por caminos
+no pavimentados, para los escenarios evaluados.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                Marzo, 2017
+Acápite 4-A.1 – Inventario de Emisiones Producción Máxima                          Página 20 de 26
+      Tabla 4-11: Emisiones atmosféricas producto de tránsito por caminos no pavimentados – Operación Máxima Proyecto
+                                                                                                     Factor de emisión (g/km)                        (kg/día)
+     Tipo de       Tipo de                                  Viajes/día   Distancia   Eficiencia
+                                    Tramo           W13                                               MPS        MP10       MP2,5         MPS         MP10         MP2,5
+     vehículo       carga                                      (ida)       (km)       control
+                                   Mina -
+     Camión        Mineral                         70,0        185         0,15         50%           5017        1481        148        139,4        41,1           4,1
+                                  Traspaso
+                                 Traspaso -
+     Camión        Mineral                         81,0        77          0,24         50%           5358        1582        158         99,0        29,2           2,9
+                                   Garita
+     Camión        Mineral          A-B            23,4        77          0,77         85%           3061         904         90         54,5        16,1           1,6
+     Camión        Mineral        B-C-D            31,0        77          5,56         85%           3477        1026        103        446,6        131,8         13,2
+                   Mineral
+     Camión                       B-C-D            31,0        32          5,56         85%           3477        1026        103        185,6        54,8           5,5
+                   Santos
+                   Mineral
+     Camión                          B-E            6,7        32          0,69         85%           1746         515         52         11,6         3,4           0,3
+                   Santos
+                   Mineral
+     Camión                          M-K           15,7        32          0,65         85%           2557         755         75         16,1         4,7           0,5
+                   Santos
+                   Mineral
+     Camión                           K-I          44,6        32          0,25         85%           4098        1210        121          9,8         2,9           0,3
+                   Santos
+     Camión                       Oficinas -
+                     Agua                           5,4        12          0,29         50%           1589         469         47          5,5         1,6           0,2
+     cisterna                      Garita
+     Camión
+                     Agua            A-B           23,4        12          0,77         85%           3061         904         90          8,5         2,5           0,3
+     cisterna
+     Camión
+                     Agua            B-E            6,7        12          0,69         85%           1746         515         52          4,3         1,3           0,1
+     cisterna
+     Camión
+                     Agua            M-K           15,7        12          0,65         85%           2557         755         75          6,0         1,8           0,2
+     cisterna
+     Camión
+                     Agua            K-J            4,7        12          0,10         85%           1489         439         44          0,5         0,2          0,02
+     cisterna
+                  Insumos/        Oficinas -
+     Camión                                         5,4        12          0,29         50%           1589         469         47          5,5         1,6           0,2
+                   residuos        Garita
+                  Insumos/
+     Camión                          A-B           23,4        12          0,77         85%           3061         904         90          8,5         2,5           0,3
+                   residuos
+                  Insumos/
+     Camión                          B-E            6,7        12          0,69         85%           1746         515         52          4,3         1,3           0,1
+                   residuos
+
+13
+  Corresponde al peso promedio ponderado de los vehículos que circulan por el tramo, de acuerdo a los conteos vehiculares realizados para el Estudio de Impacto Vial (Anexo 4-E
+Anexo Estudio Impacto Vial), más la modificación de flujo del Proyecto en Operación, e información entregada por el titular del Proyecto (CCMO).
+
+4840-0000-MA-EIA-001_1                                                                                                                                              Marzo, 2017
+Acápite 4-A.1 – Inventario de Emisiones Producción Máxima                                                                                                        Página 21 de 26
+                                                                                                     Factor de emisión (g/km)           (kg/día)
+  Tipo de          Tipo de                                  Viajes/día   Distancia   Eficiencia
+                                    Tramo           W13                                               MPS     MP10    MP2,5     MPS     MP10        MP2,5
+  vehículo          carga                                      (ida)       (km)       control
+                  Insumos/
+   Camión                           M–K            15.7        12          0,65         85%           2557     755      75       6,0     1,8           0,2
+                   residuos
+                  Insumos/
+   Camión                            K-J            4.7        12           0,1         85%           1489     439      44       0,5     0,2          0,02
+                   residuos
+                                  Oficinas -
+ Camioneta Personal                                 5,4        140         0,29         50%           1589     469      47      64,5     19,0          1,9
+                                   Garita
+ Camioneta Personal                 A-B            23,4        140         0,77         85%           3061     904      90      99,0     29,2          2,9
+ Camioneta Personal                  B-E            6,7        140         0,69         85%           1746     515      52      50,6     14,9          1,5
+ Camioneta Personal                 M–K            15,7        140         0,65         85%           2557     755      75      70,2     20,7          2,1
+ Camioneta Personal                 K-J             4,7        140          0,1         85%           1489     439      44       6,3     1,8           0,2
+                                  Oficinas -
+     Bus          Personal                          5,4        15          0,29         50%           1589     469      47       6,9     2,0           0,2
+                                   Garita
+     Bus          Personal          A-B            23,4        15          0,77         85%           3061     904      90      10,6     3,1           0,3
+     Bus          Personal           B-E            6,7        15          0,69         85%           1746     515      52       5,4     1,6           0,2
+     Bus          Personal          M–K            15,7        15          0,65         85%           2557     755      75       7,5     2,2           0,2
+     Bus          Personal          K-J             4,7        15           0,1         85%           1489     439      44       0,7     0,2          0,02
+                                  Oficinas -
+   Furgón         Personal                          5,4        12          0,29         50%           1589     469      47       5,5     1,6           0,2
+                                   Garita
+   Furgón         Personal          A-B            23,4        12          0,77         85%           3061     904      90       8,5     2,5           0,3
+   Furgón         Personal           B-E            6,7        12          0,69         85%           1746     515      52       4,3     1,3           0,1
+   Furgón         Personal          M–K            15,7        12          0,65         85%           2557     755      75       6,0     1,8           0,2
+   Furgón         Personal           K-J            4,7        12           0,1         85%           1489     439      44       0,5     0,2          0,02
+
+                                                                                                                       Total    1.359    401          40,1
+                                                                            Fuente: ARCADIS, 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                                                                Marzo, 2017
+Acápite 4-A.1 – Inventario de Emisiones Producción Máxima                                                                                          Página 22 de 26
+4.2.5     Combustión de motores de vehículos
+
+La Tabla 4-12 presenta los tipos de vehículos y los factores de emisión utilizados para la
+estimación de emisiones, producto del funcionamiento de los motores de vehículos en el
+escenario evaluado. La Tabla 4-13, indica las emisiones estimadas para cada tipo de vehículo
+y contaminante.
+
+              Tabla 4-12: Factores de emisión por tipo de vehículo y contaminante.
+                                                                                FE (g/km)
+  Tipo de                               V
+                      Carga                          MPS        MP10      MP2,5    NOX       CO      HC         SO2
+  vehículo                            (km/h)
+                    Mineral
+   Camión                                40         0,0950     0,0950     0,0950   3,811    0,967   0,224    1,50E-02
+                  Alcaparrosa
+                    Mineral
+   Camión                                40         0,0950     0,0950     0,0950   3,811    0,967   0,224    1,50E-02
+                    Santos
+                     Estéril
+   Camión                                10         0,3835     0,3835     0,3835   8,855    2,472   0,692    3,21E-02
+                  Alcaparrosa
+  Camión            Mineral              10         0,3835     0,3835     0,3835   8,855    2,472   0,692    3,21E-02
+  Camión
+                       Agua              40         0,0468     0,0468     0,0468   3,811    0,967   0,224    1,50E-02
+  cisterna
+ Camioneta          Personal             60         0,0416     0,0416     0,0416   0,826    0,261   0,067    2,92E-03
+     Bus            Personal             60         0,1388     0,1388     0,1388   7,647    1,253   0,380    1,03E-02
+                    Insumos
+   Camión                                50         0,0412     0,0412     0,0412   3,617    0,832   0,185    1,42E-02
+                    /residuos
+   Furgón           Personal             60         0,0416     0,0416     0,0416   0,826    0,261   0,067    2,92E-03
+                                                       Fuente: ARCADIS, 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                       Marzo, 2017
+Acápite 4-A.1 – Inventario de Emisiones Producción Máxima                                                 Página 23 de 26
+                Tabla 4-13: Emisiones atmosféricas producto de combustión de motores – Operación Máxima Proyecto
+                                                                                                   Emisiones (kg/día)
+                                                   Viajes
+     Tipo de                                                Distancia
+                                Carga               / día                MPS           MP10        MP2,5        NOX     CO       HC          SO2
+     vehículo                                                 (km)
+                                                    (ida)
+      Camión                   Mineral                77      6,33       0,09           0,09        0,09        3,72    0,94    0,22      1,5E-02
+      Camión              Mineral Santos              32      6,94       0,04           0,04        0,04        1,69    0,43    0,10      6,7E-03
+     Camión                    Mineral               185      0,24       0,02           0,02        0,02        0,79    0,22    0,06      2,9E-03
+     Camión
+                                 Agua                 12      2,29      5,2E-03       5,2E-03      5,2E-03      0,21    0,05    0,01      8,2E-04
+     cisterna
+    Camioneta                 Personal               140      2,29       0,03           0,03        0,03        0,53    0,17    0,04      1,9E-03
+         Bus                  Personal                15      2,29       0,01           0,01        0,01        0,52    0,09    0,03      7,0E-04
+      Camión            Insumos/residuos              12      2,29      4,5E-03       4,5E-03      4,5E-03      0,20    0,05    0,01      7,8E-04
+      Furgón                  Personal                12      2,29      2,3E-03       2,3E-03      2,3E-03      0,05    0,01   3,7E-03    1,6E-04
+                                                              Total      0,21           0,21        0,21        7,70    1,96    0,48      2,9E-02
+                                                                          Fuente: ARCADIS, 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                                                      Marzo, 2017
+Acápite 4-A.1 – Inventario de Emisiones Producción Máxima                                                                                Página 24 de 26
+4.2.6      Funcionamiento de maquinaria.
+
+Para la tarea de carga de mineral en camiones para transporte hasta el sector de descarga de
+mineral, ubicado en el depósito de estériles norte de CCMC, se utiliza un cargador que opera
+en el área de traspaso de mineral, y seguirá siendo utilizado durante la operación del Proyecto,
+con la misma cantidad de horas diarias. La Tabla 4-14 indica los factores de emisión utilizados
+y las emisiones resultantes.
+
+           Tabla 4-14: Factores de emisión y emisiones estimadas para maquinaria.
+                                                     FE (g/kw_h)                                    MP10 (kg/día)
+ Potencia           Horas/        MP     MP      MP                                 MP      MP     MP
+                 C                                     NOX CO HC           SO2                         NOX CO         HC      SO2
+   (kW)              día           S     10       2,5                                S      10     2,5
+    315         0,5  12           1,1    1,1     1,07 14,3 3,00 1,35      0,022     2,1     2,1    2,1 27,1 5,7       2,6     0,04
+                                                       Fuente: ARCADIS, 2016.
+
+
+
+4.2.7      Generación de energía eléctrica.
+
+En la operación del Proyecto, se considera la existencia de un generador de electricidad de
+emergencia, el cual opera 1 hora al mes, para labores de mantención del generador.
+
+      Tabla 4-15: Factores de emisión y emisiones por funcionamiento de generador
+                                        eléctrico.
+                          Factor de emisión (g/kW_h)                                     Emisiones (kg/día)
+ Potencia
+                 MP10         MP2,5        NOX        CO      SO2      MPS       MP10      MP2,5     NOx      CO        SO2
+   (kW)
+                                          1,9E-      4,1E-    1,3E-   2,9E-      2,9E-     2,9E-    4,0E-     8,7E-    2,7E-
+     215        1,3E-03      1,3E-03
+                                           02         03       03      04         04        04       03        04       04
+                                                       Fuente: ARCADIS, 2016.
+
+
+
+4.2.8      Resumen Inventario de Emisiones
+
+A continuación en la Tabla 4-16, se presenta un resumen de las emisiones del escenario
+evaluado (operación máxima Proyecto).
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                              Marzo, 2017
+Acápite 4-A.1 – Inventario de Emisiones Producción Máxima                                                        Página 25 de 26
+              Tabla 4-16: Resumen emisiones Operación Máxima Proyecto (kg/día)
+              Fuente                      MPS               MP10      MP2,5     NOX        CO         HC        SO2
+ Carga descarga                             112,7              53,3       8,1
+ Erosión eólica                               0,09          0,0457    0,0069
+ Caminos no pavimentados                   1359,0            401,1       40,1
+ Caminos pavimentados                         15,5              3,0       0,7
+ Motores vehículos                            0,21             0,21      0,21      7,70      1,96 0,48              0,03
+ Maquinaria                                     2,1             2,1       2,0      27,1         5,7   2,6           0,04
+ Generador eléctrico                     2,9E-04            2,9E-04   2,9E-04   4,0E-03   8,7E-04              2,7E-04
+
+               Total                      1.489,6            459,7       51,1      34,8         7,6   3,0           0,07
+                                                       Fuente: ARCADIS, 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                         Marzo, 2017
+Acápite 4-A.1 – Inventario de Emisiones Producción Máxima                                                   Página 26 de 26
+

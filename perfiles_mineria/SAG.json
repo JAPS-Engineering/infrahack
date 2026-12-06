@@ -1,0 +1,1268 @@
+{
+ "entidad": "SAG",
+ "estadisticas": {
+  "observaciones": 1864,
+  "proyectos_con_observaciones": 30,
+  "proyectos_analizados": 30,
+  "obs_por_proyecto": 62.1,
+  "por_ronda": {
+   "1": 998,
+   "2": 529,
+   "3": 298,
+   "4": 39
+  },
+  "gravedad": {
+   "baja": 252,
+   "media": 1127,
+   "alta": 485
+  },
+  "pct_reiteracion": 6,
+  "componentes": [
+   [
+    "fauna",
+    965
+   ],
+   [
+    "flora_vegetacion",
+    314
+   ],
+   [
+    "suelo",
+    246
+   ],
+   [
+    "general",
+    140
+   ],
+   [
+    "ruido_vibraciones",
+    42
+   ],
+   [
+    "calidad_aire",
+    39
+   ],
+   [
+    "ecosistemas_acuaticos",
+    30
+   ],
+   [
+    "luminosidad",
+    16
+   ]
+  ],
+  "capitulos": [
+   [
+    "linea_base",
+    421
+   ],
+   [
+    "medidas",
+    340
+   ],
+   [
+    "prediccion_impactos",
+    243
+   ],
+   [
+    "pas",
+    219
+   ],
+   [
+    "compromisos_voluntarios",
+    157
+   ],
+   [
+    "seguimiento",
+    111
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    1864
+   ]
+  ],
+  "normas": [
+   [
+    "Ley 19.300 art. 11",
+    22
+   ],
+   [
+    "art. 146 RSEIA",
+    9
+   ],
+   [
+    "RSEIA art. 6",
+    6
+   ],
+   [
+    "RNTFS",
+    5
+   ],
+   [
+    "art. 6 RSEIA",
+    5
+   ],
+   [
+    "Guía SEA 2022",
+    5
+   ],
+   [
+    "DS 43/2012 MMA",
+    4
+   ],
+   [
+    "Criterios técnicos para la aplicación de una perturbación controlada (SEA)",
+    4
+   ],
+   [
+    "Guía Criterio de evaluación en el SEIA: golondrinas de mar en el marco del SEIA",
+    4
+   ],
+   [
+    "D.S. 40/2013 art. 160 literal b.5)",
+    3
+   ],
+   [
+    "D.S. 06/2022 MMA",
+    3
+   ],
+   [
+    "Pauta para Estudio de Suelos SAG 2011 (rectificada)",
+    3
+   ]
+  ],
+  "obras": [
+   [
+    "proyecto completo",
+    61
+   ],
+   [
+    "rescate y relocalización",
+    50
+   ],
+   [
+    "área de influencia",
+    49
+   ],
+   [
+    "perturbación controlada",
+    43
+   ],
+   [
+    "proyecto general",
+    36
+   ],
+   [
+    "plan de contingencias",
+    31
+   ],
+   [
+    "obras del proyecto",
+    30
+   ],
+   [
+    "proyecto minero",
+    30
+   ],
+   [
+    "PAS 160",
+    29
+   ],
+   [
+    "línea de base fauna",
+    27
+   ],
+   [
+    "PAS 146",
+    23
+   ],
+   [
+    "obras mineras",
+    21
+   ]
+  ],
+  "pas": [
+   [
+    "146",
+    131
+   ],
+   [
+    "160",
+    96
+   ],
+   [
+    "140",
+    1
+   ]
+  ]
+ },
+ "cobertura_pct": 99,
+ "checklist": [
+  {
+   "titulo": "Fauna: rescate, relocalización y PAS",
+   "componente": "fauna",
+   "pregunta": "¿El PAS de rescate/relocalización cuantifica ejemplares, define sitios receptores con capacidad de carga, época, indicadores y aviso previo?",
+   "que_revisar": "Número de ejemplares por especie, sitios de origen/destino georreferenciados, capacidad de carga, indicadores de éxito, duración",
+   "senales_de_alerta": "Sitios receptores sin idoneidad, ausencia de cuantificación, indicadores no verificables",
+   "normas": "RSEIA, SEA, guía técnica SAG",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con fauna de baja movilidad o protegida",
+   "observaciones": 330,
+   "proyectos": 24,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Estimación de ejemplares a relocalizar incorrecta: promedia campañas de épocas distintas, sin escenario más desfavorable.",
+     "cita": "La estimación del número de ejemplares a relocalizar es incorrecta, ya que se calcula en base al promedio de las diferentes campañas realizadas, sin considerar que las épocas son distintas"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "El sitio de relocalización no presenta todas las especies a rescatar (sólo tres).",
+     "cita": "En el sitio de relocalización no están presentes todas las especies a rescatar (sólo hay tres), condición basal para evaluar la idoneidad del sitio propuesto."
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "No hay caracterización adecuada del sitio de relocalización; no existe hábitat bosque catalogado.",
+     "cita": "No se realiza una adecuada caracterización que permita determinar que el sitio de relocalización propuesto cumple con los requisitos... en el sitio propuesto no existe hábitat catalogado como bosque."
+    }
+   ]
+  },
+  {
+   "titulo": "Evaluación de impactos (flora/fauna/general)",
+   "componente": "general",
+   "pregunta": "¿La evaluación de impactos cuantifica ejemplares/individuos, considera singularidades, duración, probabilidad y criticidad, con criterios objetivos?",
+   "que_revisar": "Cuantificación de ejemplares, art. 11, CAS, singularidades, pérdida de hábitat/fragmentación, calificación de impactos",
+   "senales_de_alerta": "Impactos no cuantificados, jerarquía arbitraria, ausencia de criterios objetivos, descartar afectación a especies en categoría sin evidencia",
+   "normas": "RSEIA, SEA, art. 11",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Todos los proyectos",
+   "observaciones": 152,
+   "proyectos": 22,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Realizar nueva evaluación de impacto para el componente fauna, sobre antecedentes de línea base deficiente.",
+     "cita": "El titular debe realizar una nueva evaluación de impacto para el componente fauna, ya que la evaluación se realiza sobre antecedentes de una Línea de base deficiente"
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir número de individuos afectados en la evaluación de impactos de fauna",
+     "cita": "Dentro de los criterios mencionados en la tabla 4-5 del capítulo 4, no se considera el número de individuos que se verán afectados por las obras y acciones del proyecto"
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Corregir evaluación del impacto SMP-SCC-SSH-C-FT-4",
+     "cita": "La evaluación realizada por el Titular para el impacto SMP-SCC-SSH-C-FT-4: 'Pérdida de individuos de Lagartija de Rosenmann', no es correcta"
+    }
+   ]
+  },
+  {
+   "titulo": "Línea base de flora/vegetación",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿La línea base de flora/vegetación es actual, representativa de la época de máxima expresión, cuantitativa, georreferenciada y consistente?",
+   "que_revisar": "Parcelas/transectos, abundancia/frecuencia, cobertura, NDVI, cartografía SIG, especies en categoría, singularidades",
+   "senales_de_alerta": "Muestreo no representativo, falta de fechas/coordenadas, ausencia de datos cuantitativos, inconsistencia entre capítulos",
+   "normas": "RSEIA, SEA, SAG",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con vegetación natural o especies singulares",
+   "observaciones": 165,
+   "proyectos": 20,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Actualizar campañas de flora en Negrillar o presentar validación de datos (2016-2018, 2019 sin monitoreo, 2020-2023 incompleto).",
+     "cita": "Se solicita actualizar las campañas del área Negrillar puesto que el titular presenta monitoreos desde diciembre del 2016 hasta noviembre del 2018"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Caracterización cuantitativa de flora con rangos ≤5% de cobertura",
+     "cita": "La caracterización de la línea de base de flora es semicuantitativa por lo que se requiere caracterización con métodos cuantitativos, que permita discriminar cobertura en rangos no mayores al 5%"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Complementar clasificación satelital con método cuantitativo para 161 ha de vegetación zonal; caracterizar Patosia clandestina; caracterizar en época de mayor actividad para flora.",
+     "cita": "para las 161 ha de vegetación zonal... no hay una cuantificación que permita descartar efectos significativos"
+    }
+   ]
+  },
+  {
+   "titulo": "Suelo: caracterización, CCUS y erosión",
+   "componente": "suelo",
+   "pregunta": "¿La línea base de suelos incluye calicatas representativas, perfiles, unidades homogéneas, clase de capacidad de uso y riesgo de erosión?",
+   "que_revisar": "Calicatas georreferenciadas, perfiles, drenaje, pendientes, CCUS, PAS 160, erosión, mapas SIG",
+   "senales_de_alerta": "Calicatas sin ubicación, perfiles incoherentes, CCUS no justificada, PAS 160 mal aplicado",
+   "normas": "Pauta SAG 2011, PAS 160, RSEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, viales e infraestructura con afectación de suelo",
+   "observaciones": 214,
+   "proyectos": 19,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "No presenta mapa digital SIG de unidades homogéneas de suelo con representatividad de muestreo, CCU, obras temporales/permanentes y metadata.",
+     "cita": "El titular no presenta un mapa digital, en formato SIG, que identifique las unidades homogéneas de suelo en el área de influencia... georreferenciación, Unidad Homogénea de Suelo, Clase de Capacidad de Uso..."
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "PAS 160: contradicción pendiente <60% vs >60% en calicata 6; SAG posterga pronunciamiento y pide antecedentes rectificados.",
+     "cita": "En la tabla 3-144 de dicho anexo se describe pendiente menor a 60% para la calicata 6 (que no determina Clase VIII), lo que se contradice con la descripción del perfil... este Servicio posterga su pronunciamiento"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Completar requisitos técnicos PAS 160: caracterización de suelo con pauta SAG 2011 y calicatas en sectores de construcción",
+     "cita": "El titular no cumple con los requisitos técnicos para el otorgamiento del PAS 160 respecto del literal b.5 que corresponde a la caracterización de suelo con la descripción de parámetros de la pauta de estudio de suelos SAG, 2011 rectificada"
+    }
+   ]
+  },
+  {
+   "titulo": "Medidas de fauna: contingencias, atracción y refugios",
+   "componente": "fauna",
+   "pregunta": "¿Las medidas de fauna (ahuyentamiento, refugios, contingencias, atracción) están especificadas, georreferenciadas y con indicadores?",
+   "que_revisar": "Protocolos de rescate/rehabilitación, centros de rescate, velocidad máxima, perímetro de seguridad, contenedores herméticos, rellenos sanitarios",
+   "senales_de_alerta": "Falta de cadena de contacto, contenedores abiertos, ausencia de protocolos ante derrames",
+   "normas": "RSEIA, SEA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con fauna silvestre",
+   "observaciones": 112,
+   "proyectos": 18,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Incluir procesos erosivos como contingencia con umbrales y acciones correctivas",
+     "cita": "el titular no ha abordado el riesgo de activación de procesos erosivos en el suelo cuantificándolo, ni lo ha considerado como contingencia en el Plan de prevención de riegos y emergencias"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar plan específico de contingencias y emergencias con avifauna y fauna silvestre en todas las etapas, con indicadores.",
+     "cita": "se solicita presentar un plan específico para contingencias y emergencias donde se vea involucrada avifauna y fauna silvestre"
+    },
+    {
+     "proyecto": "Obras complementarias de decantación y otras acciones, Proyecto Mina Invierno",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Complementar planes de contingencias con plan de reacción alternativo ante eventos climático-meteorológicos catastróficos",
+     "cita": "Se solicita al titular complementar los planes de Contingencias y Emergencias, para el caso en que todo el sistema diseñado y montado que se presenta a evaluación, sea sobrepasado por la ocurrencia de eventos climático-meteorológicos de car"
+    }
+   ]
+  },
+  {
+   "titulo": "Área de influencia y cartografía SIG",
+   "componente": "general",
+   "pregunta": "¿El área de influencia de cada componente cubre todas las obras, etapas y singularidades, y la cartografía se entrega en SIG con metadata, coordenadas y polígonos consistentes?",
+   "que_revisar": "Polígonos de área de influencia por componente, mapas digitales de obras/instalaciones, metadata, coherencia entre capítulos y superficies, permisos RCA",
+   "senales_de_alerta": "Áreas de influencia inconsistentes o sin justificar, polígonos superpuestos, superficies que no coinciden entre secciones, falta de metadata",
+   "normas": "RSEIA, SEA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Todos los proyectos",
+   "observaciones": 104,
+   "proyectos": 18,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar no considerar a Copiapoa boliviana como singularidad o incorporarla (especie endémica VU).",
+     "cita": "el titular no considera a Copiapoa boliviana, a pesar de ser una especie endémica... y estar clasificada como una especie vulnerable (VU)"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar el efecto adverso sobre aves marinas en el área de captación en todas las fases del proyecto.",
+     "cita": "El titular no considera el efecto adverso sobre las aves marinas en el área de captación por las partes, obras y acciones del proyecto en sus distintas fases"
+    },
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Asociar las obras del proyecto sujetas al PAS 160 con los puntos de muestreo (calicatas)",
+     "cita": "El EIA no presenta los requisitos para el otorgamiento del PAS 160, ya que no asocia las obras del proyecto sujetas a este permiso con los puntos de muestreo (calicatas)."
+    }
+   ]
+  },
+  {
+   "titulo": "Línea base de fauna",
+   "componente": "fauna",
+   "pregunta": "¿La línea base de fauna cubre todos los ambientes, con esfuerzo de muestreo suficiente, curvas de acumulación, especies en categoría y datos SIG?",
+   "que_revisar": "Ambientes, puntos de muestreo, esfuerzo, fenología, especies en categoría, archivos geográficos",
+   "senales_de_alerta": "Curvas de acumulación no estabilizadas, ambientes no muestreados, falta de esfuerzo representativo",
+   "normas": "RSEIA, SEA, SAG",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con fauna silvestre",
+   "observaciones": 156,
+   "proyectos": 17,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Campañas de fauna realizadas en temporadas no representativas (primavera y verano tardío); no favorecen detección de fauna.",
+     "cita": "Las campañas se realizan en temporadas que no corresponden a épocas de mayor representatividad de la fauna del sector, primavera y verano tardío"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Contrastar tercera campaña de fauna con fechas de menor actividad biológica; cuantificar ejemplares afectados en totalidad.",
+     "cita": "Se solicita que ésta sea contrastada con las fechas de menor actividad biológica... no hay una cuantificación de ejemplares de fauna y flora afectados en su totalidad"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "El esfuerzo de muestreo de fauna es insuficiente: curva de acumulación no alcanza la asíntota.",
+     "cita": "no se logra la estabilización o que ésta llegue a la asíntota, por lo que queda espacio para que queden especies sin detectarse, por lo tanto el esfuerzo de muestreo aún es insuficiente."
+    }
+   ]
+  },
+  {
+   "titulo": "Ruido y vibraciones",
+   "componente": "ruido_vibraciones",
+   "pregunta": "¿La evaluación de ruido/vibraciones considera receptores, fauna, época de sensibilidad, modelación y umbrales de referencia?",
+   "que_revisar": "Nivel de fondo, puntos representativos, barreras acústicas, tronaduras, buffers, seguimiento de fauna",
+   "senales_de_alerta": "Receptores no considerados, ausencia de época reproductiva, modelación sin metodología",
+   "normas": "RSEIA, SEA, guía SEA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería y obras con maquinaria pesada",
+   "observaciones": 46,
+   "proyectos": 15,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir receptores de fauna en el análisis de impacto por ruido del puerto.",
+     "cita": "solo fue realizado en base a receptores humanos (R-35 a R-46), no contemplando los receptores para fauna para ninguna de las etapas del proyecto"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Reiterar considerar medidas para evitar perturbar fauna en época reproductiva; tronadura supera 115 dB.",
+     "cita": "para las actividades de tronadura se estaría superando el umbral (115 dB) por lo que se reitera al titular considerar medidas que eviten perturbar a la fauna en su época reproductiva"
+    },
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Valores de ruido deben considerar nivel de fondo actual y representatividad de puntos",
+     "cita": "los valores que entregan en el anexo 7 deben considerar el nivel de fondo actual. Por otra parte la escasa representatividad de los puntos, no son suficientes para descartar afectación"
+    }
+   ]
+  },
+  {
+   "titulo": "Seguimiento, indicadores, alerta temprana y contingencias",
+   "componente": "general",
+   "pregunta": "¿El plan de seguimiento define indicadores cuantificables, umbrales, puntos de control, alerta temprana y contingencias?",
+   "que_revisar": "Puntos de muestreo, frecuencia, informes, indicadores de éxito, umbrales, GPS, compensación y seguimiento",
+   "senales_de_alerta": "Indicadores no cuantificables, umbrales ausentes, alerta temprana sin fases",
+   "normas": "RSEIA, SEA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Todos los proyectos con medidas de mitigación",
+   "observaciones": 153,
+   "proyectos": 13,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar nuevo Plan de Seguimiento Ambiental específico para cada medida, con Límites Comprometidos",
+     "cita": "se le solicita al titular presentar un nuevo Plan de Seguimiento Ambiental (PSA) específico para cada medida implementada, asociando Límites Comprometidos que permitan verificar que la variable ambiental que fue objeto de la evaluación y so"
+    },
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar PAT con acciones asociadas a umbrales de afectación, fases de activación bióticas y no solo hidrogeológicas.",
+     "cita": "se le solicita al titular presentar un PAT que defina acciones asociadas a umbrales de afectación... fases de activación en función de parámetros bióticos y no únicamente hidrogeológicos"
+    },
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Incluir umbrales de desviaciones de la evaluación para flora y fauna en el PAT.",
+     "cita": "El PAT adolece de umbrales que den cuenta de desviaciones de la evaluación respecto del componente flora y fauna"
+    }
+   ]
+  },
+  {
+   "titulo": "Avifauna, nidificación y colisiones",
+   "componente": "fauna",
+   "pregunta": "¿Se estiman nidos/colonias, altura de vuelo, colisiones con LTE y disuasores visibles en la noche?",
+   "que_revisar": "Nidos/colonias, buffer justificado, modelo de colisiones, disuasores, monitoreo de aves, horario de actividad",
+   "senales_de_alerta": "Ausencia de modelo de colisiones, disuasores no visibles, nidos fuera de polígono no excluidos",
+   "normas": "RSEIA, SEA, guías SEA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos costeros, LTE y obras lineales",
+   "observaciones": 83,
+   "proyectos": 12,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar avifauna del islote cercano en la línea base de ruido del sector puerto.",
+     "cita": "los puntos de interés por fauna (R6, R7 y R8)... no considerando la avifauna del sector ubicada en el islote cercano"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar no incorporar Islote Centinela Negro en la línea base de fauna y medio marino.",
+     "cita": "la línea base de fauna ni de medio marino presentadas no consideran dentro del área de influencia del sector del puerto, el islote Centinela Negro"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Implementar medidas para evitar impacto sobre avifauna del Islote Centinela Negro.",
+     "cita": "la etapa de construcción de estas obras se desarrollará durante el año 2023, abarcando la época de reproducción de estas aves, por lo cual el titular deberá implementar medidas"
+    }
+   ]
+  },
+  {
+   "titulo": "Normativa, otros temas y energía",
+   "componente": "general",
+   "pregunta": "¿El listado de normativa aplicable incluye normas sectoriales relevantes y se consideran alternativas de extracción, energía, velocidad vial y buffer de reptiles?",
+   "que_revisar": "Normas ambientales, acreditación de acciones concretas, energía de transmisión/distribución, control de velocidad, buffer de reptiles, ordenamiento territorial",
+   "senales_de_alerta": "Normas irrelevantes, acciones sin acreditación, energía no considerada",
+   "normas": "RSEIA, SEA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los proyectos",
+   "observaciones": 32,
+   "proyectos": 10,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Caracterizar componentes ambientales afectados por obras de desvío de quebradas (suelo y vegetación)",
+     "cita": "figuran obras asociadas al desvío de quebradas para canalización, con afectación de suelo y vegetación... no se realiza una caracterización adecuada"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Reevaluar el artículo 6 del RSEIA (literal b) y e)); proponer acciones/medidas y sus indicadores de cumplimiento.",
+     "cita": "se solicita al titular, reevaluar el artículo 6 del RSEIA, específicamente el literal b) y e)"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Proponer medidas de mitigación que incluyan seguimiento de los atributos del componente",
+     "cita": "Considerando la fragilidad de los ecosistemas, a juicio de este Servicio, el titular debe proponer medidas de mitigación que incluyan seguimiento de los atributos del componente."
+    }
+   ]
+  },
+  {
+   "titulo": "Calidad de aire y material particulado",
+   "componente": "calidad_aire",
+   "pregunta": "¿La línea base y la modelación de calidad de aire consideran emisiones de MPS, receptores y cumplimiento de norma?",
+   "que_revisar": "Estaciones de monitoreo, receptores, predicción de emisiones, sinergia con proyectos cercanos, humectación",
+   "senales_de_alerta": "Estaciones no representativas, predicción sin medidas de control, incumplimiento de norma",
+   "normas": "RSEIA, norma chilena de calidad de aire",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con emisiones atmosféricas",
+   "observaciones": 34,
+   "proyectos": 9,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Utilizar DS 4/92 como norma de referencia para MPS en vez de normativa argentina.",
+     "cita": "se debe utilizar el DS 4/92 como la norma de referencia"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar Anexo 6 de actualización de predicción de impactos para evaluar impacto MPS.",
+     "cita": "no se encuentra el Anexo 6 de actualización de la predicción de los impactos, por lo que no es posible evaluar el análisis respecto del MPS"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Modelar MPS sin medidas de abatimiento para exponer el aporte real del proyecto",
+     "cita": "La modelación de MPS, se realizó con las medidas de abatimiento de suspención de polvo implementadas, no exponiendo, por tanto, el aporte real del proyecto"
+    }
+   ]
+  },
+  {
+   "titulo": "Plan de contingencias de fauna",
+   "componente": "fauna",
+   "pregunta": "¿El plan de contingencias define protocolo de rescate/rehabilitación/liberación, centros de rescate inscritos y acciones ante derrames?",
+   "que_revisar": "Protocolo de rescate, registro de incidentes, profesionales responsables, visado SAG, velocidad máxima",
+   "senales_de_alerta": "Falta de protocolo, centros de rescate no inscritos, ausencia de acciones ante derrames",
+   "normas": "RSEIA, SEA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con fauna silvestre en área de influencia",
+   "observaciones": 45,
+   "proyectos": 8,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar plan de contingencias para fauna silvestre (atropellamientos, aves inmersas); planilla de registro; profesionales responsables.",
+     "cita": "Se le solicita al titular presentar un Plan de Contingencias en el que se detalle el procedimiento a seguir en los casos en que... se pudiera ver afectada fauna silvestre... plan y protocolo específico para incidentes con fauna silvestres, "
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "No factible traslado de Golondrinas de Mar a centros de rescate; titular debe hacerse cargo de todo el procedimiento; no trasladar a otras regiones.",
+     "cita": "Se hace presente que no es factible el traslado de ejemplares de Golondrinas de Mar a centros de rescate y rehabilitación, dado que no existe ninguno autorizado en la región... el titular debe hacerse cargo de todo el procedimiento incluyen"
+    },
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar acciones para evitar atracción y afectación de Lycalopex culpaeus y detallar actuación ante encuentros (comedor, personas, vehículos, maquinaria).",
+     "cita": "Debido a la presencia de Lycalopex culpaeus en el área de influencia del proyecto, se solicita que presente las acciones tendientes a evitar su atracción y afectación. Además debido a que el proyecto considera la habilitación de un comedor,"
+    }
+   ]
+  },
+  {
+   "titulo": "Ecosistemas acuáticos y humedales",
+   "componente": "ecosistemas_acuaticos",
+   "pregunta": "¿Se evalúan humedales, quebradas, erosión, percolación y restitución de vegas, con compensación de adicionalidad?",
+   "que_revisar": "Variación estacional, compensación de humedales, interacción con red de drenaje, alerta temprana",
+   "senales_de_alerta": "Humedales no considerados, compensación sin adicionalidad, erosión no evaluada",
+   "normas": "RSEIA, SEA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con humedales o quebradas",
+   "observaciones": 47,
+   "proyectos": 7,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar plan de manejo y línea de base de MC1 en el actual proceso de evaluación",
+     "cita": "Respecto de la tabla 6.3-2 que dice relación con la ficha de la medida MC1, el titular propone que a futuro se implementará un plan de manejo y se ejecutará un estudio de línea de base, lo que a juicio de este Servicio debe ser presentado e"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Elegir lugar de compensación con amenazas/sitios mejorables y presentar brecha de mejora",
+     "cita": "Se debe elegir un lugar en el que existan amenazas y/o sitios que puedan ser mejorados y presentar esa brecha que justifique la compensación de la pérdida de las hectáreas de vega."
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Conocer condición actual del área de compensación (vegetación azonal, matorrales, MPS)",
+     "cita": "Es necesario conocer la condición actual de lo que se propone como área de compensación, para ver si existen brechas de mejoras, especialmente lo que se refiere a vegetación azonal y matorrales que sirvan de sustento para habitat de fauna. "
+    }
+   ]
+  },
+  {
+   "titulo": "Perturbación controlada",
+   "componente": "fauna",
+   "pregunta": "¿La perturbación controlada se justifica, define época/horario fuera de reproducción, cartografía de sitios y evita especies de baja movilidad?",
+   "que_revisar": "Especies objetivo, área de captura/destino, buffer, movilidad, indicadores de abundancia creciente, CAV",
+   "senales_de_alerta": "Sin justificación, sin cartografía, horario inadecuado, afectación a especies de baja movilidad",
+   "normas": "RSEIA, SEA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos mineros y obras lineales con fauna sensible",
+   "observaciones": 43,
+   "proyectos": 7,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "MM5: medida inadecuada para vizcacha; no identifica microambientes ni sectores afectados; indicadores no garantizan éxito.",
+     "cita": "Este Servicio considera que la medida MM5, perturbación controlada de vizcachas no es la adecuada para la especie... La vizcacha habita en agujeros entre rocas y grietas... Si bien el titular identifica los lugares donde fue detectada la es"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Rechazar MM3; presentar nueva medida para IFACOP-2 en obras lineales con polígono SIG, indicadores de riqueza y abundancia y épocas de no aplicación.",
+     "cita": "Se rechaza la medida MM3 ya que... no existe continuidad de ambientes para que la medida sea viable, por lo que se solicita presentar una nueva medida para el impacto IFACOP-2"
+    },
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "No considerar rescate y relocalización; usar solo perturbación controlada cercana a la intervención con profesional especialista",
+     "cita": "en caso de aprobación del proyecto se solicita no considerar la medida de rescate y relocalización... bastaría sólo con la perturbación controlada"
+    }
+   ]
+  },
+  {
+   "titulo": "PAS: superficies, obras y congruencia",
+   "componente": "general",
+   "pregunta": "¿El PAS detalla obras y superficies afectas, construidas vs proyectadas, y excluye obras autorizadas con RCA?",
+   "que_revisar": "Obras sujetas, polígonos en formato digital, superficies congruentes, compromisos voluntarios y PAS justificados",
+   "senales_de_alerta": "Polígonos no congruentes, confusión con obras no afectos, compromisos sin objetivos",
+   "normas": "RSEIA, PAS 160",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con PAS",
+   "observaciones": 30,
+   "proyectos": 7,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Literal b.1: entregar cuadro de superficies separadas obras temporales y permanentes y superficie total requerida.",
+     "cita": "Respecto del literal b.1, no se define en forma clara obras y superficies afectas a dicho permiso... se solicita entregar un cuadro de superficie detallando cada una de las edificaciones afectas al permiso en forma separada para obras tempo"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar cuadro de superficies totales y desglose por obra del PAS 160.",
+     "cita": "se solicita al Titular presentar un cuadro de superficies con el total y el desglose por cada una de las obras afectas al presente permiso"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar cuáles obras están construidas y cuáles proyectadas, en planos a escala adecuada.",
+     "cita": "se solicita complementar la información entregada, indicando cuáles obras se encuentran construidas y cuáles se encuentran proyectadas (nuevas). La información anterior se debe presentar también en planos a escala adecuada"
+    }
+   ]
+  },
+  {
+   "titulo": "Flora: medidas de rescate, relocalización y compensación",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿Las medidas de rescate, relocalización y compensación de flora cuantifican ejemplares, con indicadores y capacidad de carga?",
+   "que_revisar": "Ejemplares por especie, sitios receptores, estrategia de replante, sobrevivencia, CAV, brechas de mejora",
+   "senales_de_alerta": "Ejemplares no cuantificados, sitios sin capacidad de carga, indicadores no verificables",
+   "normas": "RSEIA, SEA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con flora protegida o singular",
+   "observaciones": 80,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Cuantificar ejemplares de flora en categoría de conservación en el área de influencia",
+     "cita": "no se indica la cuantificación de ejemplares que se presentan en el área de influencia y sólo realiza un análisis de abundancia para el caso de Porlieria chilensis"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Realizar el micro ruteo de cactáceas en este proceso de evaluación.",
+     "cita": "todas las acciones deben quedar establecidas en este proceso de evaluación, por lo que se solicita realizar el micro ruteo en este proceso"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Realizar la prospección de terreno de poblaciones que abastecerán de propágulos en este proceso.",
+     "cita": "todas las acciones deben quedar establecidas en este proceso de evaluación, por lo que se solicita realizar la prospección de terreno durante este proceso"
+    }
+   ]
+  },
+  {
+   "titulo": "Cierre, modificaciones y restauración",
+   "componente": "general",
+   "pregunta": "¿El EIA distingue cierre operacional, operación y construcción, y explica cómo las modificaciones afectan la fase de cierre?",
+   "que_revisar": "Plan de cierre, restauración de suelo, cobertura vegetal, condiciones mínimas, plazos diferenciados",
+   "senales_de_alerta": "Cierre no definido, modificaciones sin efecto en cierre, restauración incompleta",
+   "normas": "RSEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con cierre operacional",
+   "observaciones": 22,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Titular debe señalar claramente cómo el proyecto modifica la fase de cierre aprobada mediante la RCA 242/2008.",
+     "cita": "Las modificaciones de RCA señaladas por el titular no tienen relación al objetivo del proyecto en evaluación, el titular debe señalar claramente cómo modifica este proyecto a la fase de cierre aprobada mediante la RCA 242/2008"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Realizar nuevamente el análisis del artículo 6° del RSEIA para los literales b y d.",
+     "cita": "se solicita que se realice nuevamente el análisis del artículo 6° del RSEIA para el literal b, y d"
+    },
+    {
+     "proyecto": "Continuidad Operacional Distrito Pleito Fase 3",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "PAS 160: obras no presentadas en proyecto/superficies; informar si obras Tabla 5.1 cuentan con PAS 160 e IFC.",
+     "cita": "El titular presenta obras que requieren el otorgamiento del PAS 160, sin embargo, no presenta estas obras dentro de las obras contempladas por el proyecto ni sus superficies... Se solicita informar si todas las obras que se encuentran menci"
+    }
+   ]
+  },
+  {
+   "titulo": "Hidrogeología y aguas superficiales",
+   "componente": "hidrogeologia",
+   "pregunta": "¿Se evalúa el descenso de nivel freático, extracción de agua, arrastre de masa y lixiviación de acopios?",
+   "que_revisar": "Descenso piezométrico, pozos autorizados, imágenes multitemporales, lixiviación, informes a SMA",
+   "senales_de_alerta": "Extracción no autorizada, descenso no evaluado, riesgo de arrastre no considerado",
+   "normas": "RSEIA, SEA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con extracción de agua o acuíferos",
+   "observaciones": 10,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar afectación en abastecimiento de agua superficial por intervención de flujos subterráneos.",
+     "cita": "en el área Los Bronces Subterráneo “podría existir una afectación en el abastecimiento de agua superficial a raíz de la intervención de flujos de las aguas subterráneas.”, dicho impacto no se encuentra evaluado"
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Precisar composición de la biomasa (riesgo de purines de origen animal y lixiviación de nitrato) e incorporar medidas preventivas.",
+     "cita": "se solicita precisar la composición de la biomasa, considerando que, en caso de incluir purines de origen animal, podría generarse riesgo de lixiviación de nitrógeno orgánico en forma de nitrato"
+    },
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "4",
+     "resumen": "Extender la observación a AN-6: pérdida de ambientes singulares de fauna por descenso piezométrico",
+     "cita": "Esta observación debe hacerse extensiva a la evaluación del impacto AN-6, Pérdida de ambientes singulares de fauna por disminución del nivel piezométrico"
+    }
+   ]
+  },
+  {
+   "titulo": "Residuos y seguridad de combustible",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Los contenedores de residuos son herméticos y se describen medidas de seguridad de combustible y destino de suelos contaminados?",
+   "que_revisar": "Contenedores herméticos, periodicidad de recolección, carga de combustible, suelos contaminados",
+   "senales_de_alerta": "Contenedores abiertos, ausencia de periodicidad, falta de medidas de seguridad",
+   "normas": "RSEIA, SEA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con generación de residuos",
+   "observaciones": 8,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Usar contenedores con cierre hermético para RSD en todas las fases del proyecto.",
+     "cita": "para todas las fases del proyecto, el titular utilice para los residuos sólidos domiciliarios, contenedores no sólo cerrados, si no que con cierre hermético"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar detalle y representación gráfica del cierre perimetral de los contenedores, que impida ingreso de fauna excavadora o trepadora.",
+     "cita": "Presentar en detalle las características del cierre perimetral donde se mantendrán los contenedores. Incluir una representación gráfica con el detalle."
+    },
+    {
+     "proyecto": "Extensión El Way Este",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Contenedor de RSD debe poseer tapa hermética",
+     "cita": "Se solicita que el contenedor de RSD posea tapa hermética a fin de evitar que ésta pueda ser abierta por fauna silvestre oportunista"
+    }
+   ]
+  },
+  {
+   "titulo": "Perturbación controlada y madrigueras",
+   "componente": "fauna",
+   "pregunta": "¿Las medidas de perturbación controlada/madrigueras cubren todos los microambientes y sectores afectados?",
+   "que_revisar": "Microambientes, sectores, indicadores de abundancia creciente, cartografía",
+   "senales_de_alerta": "Microambientes no cubiertos, indicadores ausentes",
+   "normas": "RSEIA, SEA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con fauna de madriguera",
+   "observaciones": 20,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "MM5: medida inadecuada para vizcacha; no identifica microambientes ni sectores afectados; indicadores no garantizan éxito.",
+     "cita": "Este Servicio considera que la medida MM5, perturbación controlada de vizcachas no es la adecuada para la especie... La vizcacha habita en agujeros entre rocas y grietas... Si bien el titular identifica los lugares donde fue detectada la es"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Rechazar MM3; presentar nueva medida para IFACOP-2 en obras lineales con polígono SIG, indicadores de riqueza y abundancia y épocas de no aplicación.",
+     "cita": "Se rechaza la medida MM3 ya que... no existe continuidad de ambientes para que la medida sea viable, por lo que se solicita presentar una nueva medida para el impacto IFACOP-2"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "MM3: especificar fecha de ejecución; indicadores deben detectar aumentos en poblaciones y continuidad de ambientes.",
+     "cita": "Para la medida MM3... el titular debe especificar la fecha del año en la que se ejecutará esta medida... el indicador de cumplimiento... éstos no dan cuenta del éxito de la medida. Se debe considerar indicadores de cumplimiento que permitan"
+    }
+   ]
+  },
+  {
+   "titulo": "Compensación de biodiversidad",
+   "componente": "general",
+   "pregunta": "¿La medida de compensación cumple la métrica de Ganancia de Biodiversidad, con sitio que contiene los mismos componentes clave?",
+   "que_revisar": "Adicionalidad, equivalencia, cálculo de diferencia inicial/final, amenazas eliminadas",
+   "senales_de_alerta": "Compensación sin adicionalidad, sitio sin componentes clave, cálculo inconsistente",
+   "normas": "Guías SEA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con impactos significativos sobre biodiversidad",
+   "observaciones": 16,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar medidas de mitigación, restauración y/o compensación por afectación significativa de fauna silvestre en Botadero, Empréstito y Hornitos",
+     "cita": "Se solicita al Titular la presentación de medidas ambientales de mitigación, de restauración y/o compensación, equivalentes a la afectación significativa de fauna silvestre"
+    },
+    {
+     "proyecto": "Continuidad Operacional Distrito Pleito Fase 3",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "MC-1: corregir métrica de Ganancia de Biodiversidad (GB 218,92 ha vs 2020 ha; IR -60,8, GB 24,3).",
+     "cita": "se observan errores en la aplicación de la métrica de cuantificación de Ganancia de Biodiversidad (GB), ya que en la Tabla N°17 del anexo N°10.1 se indica un valor resultante de 218,92 hectáreas... se obtiene un Impacto Residual (IR) de –60"
+    },
+    {
+     "proyecto": "Continuidad Operacional Distrito Pleito Fase 3",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Actualizar Matriz de Componentes Clave de Biodiversidad para AI y sitio de compensación; incluir especies con valor intrínseco (Eulychnia acida, A. argyrophilla).",
+     "cita": "Se solicita actualizar la Matriz de Componentes Clave de Biodiversidad, tanto para el área de influencia como para el área de compensación... la tabla N°344... no contiene a la especie Eulychnia acida... se incluye a la especie A. argyrophi"
+    }
+   ]
+  },
+  {
+   "titulo": "Evaluación de impactos: calificación y jerarquía",
+   "componente": "general",
+   "pregunta": "¿Los rangos de calificación y jerarquización de impactos están justificados sobre la base de la MIA?",
+   "que_revisar": "Criterios objetivos, discriminación poco probable/muy probable, criterios de intensidad/extensión/periodicidad/criticidad",
+   "senales_de_alerta": "Criterios arbitrarios, jerarquía sin justificación, criterios no consistentes",
+   "normas": "RSEIA, SEA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con evaluación de impactos",
+   "observaciones": 15,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión El Way Este",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Rehacer análisis del artículo 6 letra b) del Reglamento del SEIA",
+     "cita": "se solicita que el titular realice nuevamente el análisis del artículo 6 letra b) del Reglamento del SEIA"
+    },
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Nuevo análisis art. 11 y art. 6 RSEIA sobre recursos escasos, únicos y representativos",
+     "cita": "Se solicita presentar un nuevo análisis del artículo 11 de la Ley, y artículo 6 del RSEIA, atendiendo las observaciones realizadas sobre la caracterización de los componentes suelo, vegetación, flora y fauna silvestre"
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Replantear metodología y presentar nuevamente evaluación de impactos fauna",
+     "cita": "se solicita replantear la metodología propuesta y presentar nuevamente la evaluación de impactos sobre el componente fauna, sustentando la valoración de los atributos propuestos..."
+    }
+   ]
+  },
+  {
+   "titulo": "Compromisos voluntarios",
+   "componente": "general",
+   "pregunta": "¿Los compromisos voluntarios reflejan fielmente los sitios de actividades y no reemplazan medidas obligatorias?",
+   "que_revisar": "Objetivo directo en beneficio de la especie, indicadores de no afectación, actualización ante modificaciones",
+   "senales_de_alerta": "Compromisos sin objetivo, reemplazo de medidas obligatorias, falta de actualización",
+   "normas": "RSEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con compromisos voluntarios",
+   "observaciones": 9,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Continuidad Operacional al año 2040 de Compañía Minera Punta de Lobos LTDA.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Compromisos no tienen objetivo en directo beneficio de golondrinas; deben ser replanteados",
+     "cita": "estas medidas no tienen un objetivo que vaya en directo beneficio de las Golondrinas de mar que caen en las instalaciones del proyecto, razón por la cual deben ser replanteadas."
+    },
+    {
+     "proyecto": "Continuidad Operacional al año 2040 de Compañía Minera Punta de Lobos LTDA.",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar CAVs CAV6 y CAV7 como parte integral del plan de medidas, no como compromisos voluntarios",
+     "cita": "estos últimos (CAVs) deben ser presentados como parte integral del plan de medidas, dado que se asocian a impactos significativos"
+    },
+    {
+     "proyecto": "Continuidad Operacional al año 2040 de Compañía Minera Punta de Lobos LTDA.",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Descartar CAV 06 y CAV 07 del plan de medidas y establecerlos como voluntarios; proponer compensación",
+     "cita": "no es correcto proponer los CAV 06 y CAV 07 como parte de dicho Plan de medidas"
+    }
+   ]
+  },
+  {
+   "titulo": "Luminosidad y su impacto sobre fauna",
+   "componente": "luminosidad",
+   "pregunta": "¿La evaluación de luminosidad especifica dispositivos, balance de carga y su impacto sobre aves/colonias reproductivas?",
+   "que_revisar": "Dispositivos, fechas de luna nueva/llena, atracción de aves nocturnas, medidas de gestión",
+   "senales_de_alerta": "Iluminación nocturna sin gestión, atracción de aves no considerada",
+   "normas": "RSEIA, SEA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, energía, puertos",
+   "observaciones": 19,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar impacto de instalaciones lumínicas sobre poblaciones de Hydrobatidae y sitios de nidificación",
+     "cita": "se requiere que se realice la evaluación del impacto a estas poblaciones, teniendo en consideración la afectación por las instalaciones lumínicas"
+    },
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Cuantificar atracción de luminarias sobre volantones de Golondrinas de Mar en Salar Grande",
+     "cita": "el titular no entrega antecedentes que justifiquen la no afectación por atracción que las luminarias generan sobre volantones de golondrinas"
+    },
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Normativa lumínica desactualizada; medida insuficiente para evitar impactos en colonias",
+     "cita": "la normativa mencionada sobre contaminación lumínica esta desactualizada. Por lo demás y a juicio de este Servicio, esta medida no se hace cargo de la afectación generada, por lo cual es insuficiente"
+    }
+   ]
+  },
+  {
+   "titulo": "Medio marino y colisión de aves marinas",
+   "componente": "medio_marino",
+   "pregunta": "¿El área de influencia y la línea base consideran aves marinas, nidificación y especies marinas con normativa aplicable?",
+   "que_revisar": "Nidificación, especies marinas, colisión de aves, contaminación lumínica, plan de medidas",
+   "senales_de_alerta": "Ausencia de nidificación, colisiones no estimadas, luminosidad no gestionada",
+   "normas": "RSEIA, SEA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos costeros/marinos",
+   "observaciones": 8,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar impacto a poblaciones de aves Hydrobatidae y sitios de nidificación considerando instalaciones lumínicas.",
+     "cita": "Considerando la gran cantidad de registros de incidentes de aves, principalmente de la familia Hydrobatidae... se requiere que se realice la evaluación del impacto a estas poblaciones, teniendo en consideración la afectación por las instala"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Cuantificar afectación por atracción de luminarias sobre volantones de Golondrinas de Mar en Salar Grande.",
+     "cita": "Respecto de la afectación a colonias reproductivas de Golondrinas de Mar (Ocenodroma markhami), y considerando la cercanía al sitios de nidificación ubicado en el Salar Grande, el titular no entrega antecedentes que justifiquen la no afecta"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Corregir criterio Certidumbre de IFACOP-3 e IFACOP-4 a Certeza Alta; presentar Plan de Medidas y Seguimiento; rechazar compromiso voluntario Anexo 13-H.",
+     "cita": "se solicita corregir dicho criterio a Certeza Alta ya que existe certeza total de que el impacto ocurrirá... se rechaza el compromiso voluntario presentado en el Anexo 13-H"
+    }
+   ]
+  },
+  {
+   "titulo": "Obras lineales y trazado",
+   "componente": "general",
+   "pregunta": "¿El EIA define características técnicas de obras lineales, trazado georreferenciado y torres con dispositivos anticolisión?",
+   "que_revisar": "Trazado definitivo, torres, dispositivos anticolisión, características técnicas",
+   "senales_de_alerta": "Trazado no georreferenciado, torres sin anticolisión",
+   "normas": "RSEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos lineales",
+   "observaciones": 6,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar especificaciones técnicas de canales de contorno, caminos y tuberías; indicar si son sobre/bajo tierra y metros en terrenos naturales; analizar impacto en recursos naturales renovables y proponer medidas.",
+     "cita": "se solicita al Titular presentar las especificaciones técnicas de construcción de los canales de contorno, caminos de estos canales y tuberías proyectadas, mencionando si éstas últimas son por sobre o bajo tierra..."
+    },
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Definir el trazado de la LTE entre estación de bombeo principal y estación auxiliar",
+     "cita": "se solicita que el trazado sea definido dentro de este proceso de evaluación"
+    },
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar la incorporación de Islote Patillos y Chanavayita al área de influencia de animales silvestres",
+     "cita": "se solicita al titular que justifique la incorporación de estos sitios al área de influencia"
+    }
+   ]
+  },
+  {
+   "titulo": "Geología, áridos y movimientos de tierra",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿Se justifica la procedencia de áridos y se presenta tabla de movimientos de tierra y análisis de extracción?",
+   "que_revisar": "Procedencia de áridos, tabla de movimientos, impacto de extracción",
+   "senales_de_alerta": "Áridos sin justificación, tabla incompleta, extracción no analizada",
+   "normas": "RSEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con extracción de material",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Obras complementarias de decantación y otras acciones, Proyecto Mina Invierno",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Exigir canteras autorizadas por la Municipalidad o plan de restauración del área intervenida si se extraen áridos del predio",
+     "cita": "En el caso de obtener áridos desde el mismo predio (canteras nuevas), el titular debera presentar un plan de restauración para área intervenida una vez finalizadas las obras"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar cuánto de los 46.544 m3 de empréstito corresponde a terreno natural, lugar georreferenciado de obtención y analizar impactos en recursos naturales renovables.",
+     "cita": "se solicita aclarar cuánto de este material corresponderá a empréstito de terreno natural y lugar georreferenciado de dónde se obtendrá."
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar tabla con obras que requerirán movimientos de tierra, cota de ubicación, volumen, profundidad de extracción y destino final o temporal.",
+     "cita": "se solicita presentar en una tabla, las obras que requerirán de este tipo de intervención y cota de ubicación de éstas, volumen y profundidad de extracción y el destino final o temporal de dicho volumen."
+    }
+   ]
+  }
+ ]
+}

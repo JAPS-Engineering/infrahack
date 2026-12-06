@@ -1,0 +1,558 @@
+3.7      HIDROLOGÍA
+
+3.7.1      Introducción
+
+En el presente informe se describen las principales características de la componente
+hidrológica del área de influencia del Proyecto “Continuidad Operacional Mina Alcaparrosa”
+(en adelante, el Proyecto), de propiedad de Compañía Contractual Minera Ojos del Salado
+(CCMO).
+
+El Proyecto se localiza frente al poblado de Tierra Amarilla, aproximadamente a 20 km al
+sureste de la ciudad de Copiapó, en la provincia del mismo nombre, comuna de Tierra Amarilla,
+Región de Atacama (Figura 3.7-1).
+
+La caracterización realizada en la presente línea de base se enfocó en la descripción del
+régimen de precipitaciones en el área de influencia y en el análisis de los caudales extremos
+generados en las áreas aportantes al área de emplazamiento del Proyecto.
+
+Para la elaboración de este capítulo se ha considerado la información registrada por las
+estaciones hidrometeorológicas administradas por la Dirección General de Aguas (DGA) en
+las cercanías del área de influencia del Proyecto.
+
+En el Capítulo 2 “Justificación y Determinación del Área de Influencia” de este EIA, se detallan
+los criterios para determinar y justificar el área de influencia del componente ambiental
+hidrología, que corresponde a la subcuenca aportante al área de emplazamiento de las obras
+del Proyecto.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                  Marzo, 2017
+3.7 - Línea de Base Hidrología                                                        Página 1 de 12
+                                      Figura 3.7-1: Ubicación General del Proyecto
+
+
+
+
+                                 Fuente: ©2010 Google, Image © 2012 Digital Globe, ©2012Cnes/Spot Image.
+                                       Nota: Información complementaria ha sido incluida por Arcadis.
+
+
+4840-0000-MA-EIA-001_1                                                                                       Marzo, 2017
+3.7 - Línea de Base Hidrología                                                                             Página 2 de 12
+3.7.2      Objetivos
+
+El objetivo del presente estudio es caracterizar, de forma general, la hidrografía e hidrología
+del área de influencia del Proyecto, en cuanto al tipo de cuencas, régimen hidrológico y
+características morfológicas.
+
+Los objetivos específicos de este estudio son los siguientes:
+
+          Caracterizar las cuencas hidrográficas en el área de influencia del Proyecto y la red de
+           drenaje;
+          Caracterizar y cuantificar la precipitación en el área de influencia del Proyecto;
+          Caracterizar y cuantificar los escurrimientos superficiales en el área de influencia del
+           Proyecto.
+
+
+3.7.3      Metodología de Trabajo
+
+La metodología se enfocará en el desarrollo de los siguientes ítems:
+
+          Revisión de antecedentes y recopilación de Información base para el desarrollo del
+           estudio;
+          Campaña de terreno;
+          Caracterización de precipitaciones en el área de influencia, y
+          Estimación de caudales.
+
+
+3.7.3.1 Revisión de Antecedentes
+
+Se efectuó una revisión de antecedentes correspondiente a estudios, proyectos, planos,
+estadísticas y cartografía disponible que permitieron conformar una amplia base de datos para
+el presente estudio hidrológico. Esta revisión incluyó aquellos antecedentes necesarios para
+caracterizar la información histórica de precipitaciones y régimen de escurrimiento en el área
+de influencia del Proyecto.
+
+
+3.7.3.2 Campaña de Terreno
+
+Durante el día 14 de mayo de 2015 se efectuó una campaña de terreno cuyo objetivo principal
+fue el reconocimiento en terreno de la cuenca aportante del Proyecto, correspondiente al área
+de influencia, cuya información fue utilizada para la estimación del coeficiente de escorrentía.
+
+
+3.7.3.3 Caracterización de Precipitaciones
+
+Para la caracterización de las precipitaciones se consideró un análisis a nivel mensual, con el
+objetivo de definir como se distribuyen las precipitaciones en el año hidrológico y además se
+determinaron las precipitaciones máximas en 24 horas, para distintos periodos de retorno y
+precipitación máxima probable (PMP), las cuales se utilizan posteriormente para el cálculo de
+los caudales de crecida.
+
+4840-0000-MA-EIA-001_1                                                                     Marzo, 2017
+3.7 - Línea de Base Hidrología                                                           Página 3 de 12
+La determinación de las precipitaciones para periodos de retorno de 10, 50, 100 y 200 años
+se realizó por medio de un análisis de frecuencia a la serie de precipitaciones máximas en 24
+horas representativas del área de influencia. Para ello se consideraron las distribuciones
+Normal, Log Normal, Gumbel, Peason III y Log-Pearson, y se evaluó la bondad de ajuste por
+medio del test Chi cuadrado.
+
+      a)     Estimación PMP
+
+Para la estimación de la precipitación máxima probable se utilizó un método estadístico
+propuesto por Herschfield en 1961 (WMO, 2009). Esta metodología considera que la PMP se
+determina a partir de una envolvente superior, definida por los máximos coeficientes de
+frecuencia medidos en distintas regiones, principalmente de Estados Unidos:
+
+La fórmula utilizada es la siguiente:
+
+                                              ̅̅̅
+                                        𝑃𝑀𝑃 = 𝑃 𝑛 + 𝐾𝑚 ∙ 𝑆𝑛
+
+𝑃𝑀𝑃        : Precipitación máxima probable
+̅̅̅
+𝑃 𝑛        : Precipitación media máxima en 24 horas
+𝑆𝑛         : Desviación estándar precipitaciones máximas
+𝐾𝑚         : Coeficiente de Frecuencia
+
+Para la correcta aplicación de este método, el coeficiente de frecuencia máximo debe ser bien
+estimado puesto que de otro modo se pueden generar sobre o subestimaciones de la PMP.
+En este contexto, L. Stowhas en 1983 presentó un artículo “Precipitaciones Máximas Diarias
+en Chile” en el VI Congreso de Ingeniería Hidráulica, en el que se establece que el coeficiente
+de frecuencia K=11 corresponde a la envolvente superior de las precipitaciones máximas
+registradas en Chile hasta la fecha del estudio.
+
+En función de lo anterior, se ha definido aplicar la metodología propuesta por Herschfield
+considerando un coeficiente de frecuencia K=11 correspondiente a la envolvente superior para
+Chile de acuerdo a lo indicado por L. Stowhas en 1983.
+
+
+3.7.3.4 Estimación de Caudales
+
+Dado que el cauce en cuestión posee sólo escurrimiento eventual y no existen registros de
+medición de caudales en la área de influencia, se determinó los caudales de crecida utilizando
+los métodos de precipitación de escorrentía recomendados en el Manual de Cálculo de
+Crecidas y Caudales Mínimos en cuencas sin información Fluviométrica (DGA,1995). Debido
+a que el área de influencia del Proyecto posee una superficie inferior a 10 km2, el cálculo de
+caudales máximos se realiza mediante la aplicación de la fórmula racional.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                 Marzo, 2017
+3.7 - Línea de Base Hidrología                                                       Página 4 de 12
+Según el Método Racional, el caudal máximo para un determinado período de retorno, se
+calcula mediante la siguiente expresión:
+                                            C i  A
+                                         Q
+                                              3,6
+Dónde:
+
+Q          : Caudal (m3/s)
+C          : Coeficiente de escorrentía de la cuenca.
+I          : Intensidad de la lluvia (mm/h)
+A          : Área de la cuenca (Km2)
+
+El coeficiente de escorrentía asociado a 10 años se determinó según las recomendaciones del
+Manual de Carreteras tabla 3.702.503 B en conjunto con la información levantada en la
+campaña de terreno y se aplicaron coeficientes de 1,2 y 1,25 para obtener los coeficientes de
+escorrentía para los períodos de retorno de 50 y 100 años, respectivamente.
+
+                                         Tabla 3.7-1: Coeficiente de Escorrentía
+  Cuenca         Relieve            Infiltración   Cob. Vegetal     Alm. Sup.      C(T=10)      C(T=50)    C(T=100)
+ Proyecto           0,30               0,14            0,12            0,11          0,67           0,80     0,84
+                                                     Fuente: ARCADIS, 2016.
+
+
+Para determinar laPara determinar
+                   intensidad de lalalluvia
+                                       intensidad en el tiempo
+                                            en el tiempo                    (I), se( Iutilizó
+                                                                de concentración
+                                                           de concentración            ), se utilizó la relación:
+                                                                                              la relación:
+                                                                                    𝑇
+                                                               𝑇
+                                                              𝑃𝑇𝑐                  𝑃𝑇𝑐
+                                                           𝐼=                 𝐼=
+                                                              𝑇𝑐                   𝑇𝑐
+
+Donde,                     PTcT :
+                          Precipitación máxima en el tiempo de concentración para un periodo de retorno T
+                          [mm].
+                  Tc máxima
+PTcT: Precipitación            en el
+                          Tiempo   de tiempo  de concentración para un período de retorno T (mm)
+                                       Concentración (hr)
+Tc:    Tiempo de concentración (hr)
+                  El valor de la precipitación correspondiente a una duración de Tc minutos y T período de
+                  retorno, resulta:
+El valor de la precipitación  correspondiente a una duración de Tc minutos y T período de
+retorno, resulta:
+                                             𝑇          𝑇 𝑃𝑇 = 𝐶𝐷 ∙ 𝑃𝑇
+                                            𝑃𝑇𝑐 = 𝐶𝐷 ∙ 𝑃24  𝑇𝑐        7
+Donde,
+                   P7T : Precipitación máxima en 7 horas, para un periodo de retorno T [mm].
+P24T: Precipitación
+                  CD máxima    en 24 de
+                          Coeficiente   horas para un período de retorno T (mm)
+                                          duración.
+CD: Coeficiente de duración
+                  Para calcular los coeficientes de duración asociados a tiempos de concentración se utilizó la
+Para calcular los fórmula
+                   coeficientes  de duración asociados a tiempos de concentración se utilizó la
+                           de Bell:
+fórmula de Bell:
+                                                                                                1
+                                       𝑇𝑐 𝑚𝑒𝑛𝑜𝑟 𝑎 1 ℎ𝑜𝑟𝑎               0,54 ∙ 𝑇𝑐 0,25 − 0,5 ∙
+                                                                                                𝑡
+                          𝐶𝐷 =
+                                                                                         1
+                                       𝑇𝑐 𝑚𝑎𝑦𝑜𝑟 𝑖𝑔𝑢𝑎𝑙 𝑎 1 ℎ𝑜𝑟𝑎
+                                                                                         𝑡
+
+                          Donde:
+4840-0000-MA-EIA-001_1
+                           Tc
+3.7 - Línea de Base Hidrología
+                                      Tiempo de Concentración (min)                                          Marzo, 2017
+                                                                                                           Página 5 de 12
+                          t           Tiempo de duración de la tormenta (hr).
+Donde t corresponde a la duración de la tormenta.
+
+Los tiempos de concentración Tc (hr) fueron estimados a partir de las siguientes fórmulas:
+
+           California Culverts Practice (1942)
+
+                                                                0,385
+                                          𝑇𝑐 = 0,95 ∗ 𝐿3 ⁄𝐻
+
+           Giandotti
+
+                                   𝑇𝑐 =    4 𝐴0,5 + 1,5𝐿 ⁄ 0,8𝐻𝑚 0,5
+
+           Normas Españolas
+
+                                          𝑇𝑐 = 0,3 ∗ 𝐿0,76 ⁄𝑆 0,19
+
+Dónde:
+
+Tc:        Tiempo de concentración (hr)
+L:         Longitud del cauce (Km).
+S:         Pendiente media del cauce (m/m)
+A          Área de la cuenca (km²)
+Hm         Diferencia de nivel entre la cota media de la cuenca y la cota de salida (m)
+H:         Desnivel máximo de la cuenca (m).
+
+Se adoptó como tiempo de concentración, el promedio de los resultados obtenidos por las
+fórmulas, cuyo detalle se presenta a continuación:
+
+                                 Tabla 3.7-2: Tiempo de Concentración
+                                            Tc (min)
+ Cuenca                                                                            Tc Adoptado (hr)
+          California Highways         Giandotti Normas Españolas        Adoptado
+ Proyecto           9                    25            33                  22             0,37
+                                            Fuente: ARCADIS, 2016.
+
+
+
+3.7.4      Resultados
+
+3.7.4.1 Caracterización de Precipitaciones en el Área de Influencia
+
+      a)     Estaciones Meteorológicas
+
+En la cuenca del río Copiapó, específicamente en las cercanías del área de influencia, se
+dispone de un considerable número de estaciones pluviométricas administradas por la DGA
+(ver Figura 3.7-2), las que se utilizaron para caracterizar el régimen de precipitaciones en el
+área de influencia.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                       Marzo, 2017
+3.7 - Línea de Base Hidrología                                                             Página 6 de 12
+                                         Figura 3.7-2: Estaciones pluviométricas
+
+
+
+
+                                 Fuente: ©2010 Google, Image © 2012 Digital Globe, ©2012Cnes/Spot Image.
+                                       Nota: Información complementaria ha sido incluida por Arcadis.
+
+
+4840-0000-MA-EIA-001_1                                                                                       Marzo, 2017
+3.7 - Línea de Base Hidrología                                                                             Página 7 de 12
+La información general de las estaciones, incluyendo coordenadas de ubicación y periodo de
+registro se presentan en la Tabla 3.7-3.
+
+  Tabla 3.7-3: Datos Estaciones pluviométricas en las cercanías del área de influencia
+     Código                                     UTM Este* UTM Norte*        Altitud    Año de
+                                  Nombre                                                          Estado
+      BNA                                         (m)        (m)           (m.s.n.m)    Inicio
+                      Jorquera En La
+ 03404002-8                                      425.936       6.920.652     2000      Oct-66     Vigente
+                      Guardia
+ 03414002-2           Iglesia Colorada           413.301       6.884.719     1550      Jun-88     Vigente
+ 03421004-7           Manflas Hacienda           404.398       6.887.886     1410      Jul-66     Vigente
+ 03430006-2           Lautaro Emb.               401.637       6.905.070     1110      May-30     Vigente
+ 03430007-0           Los Loros                  389.966       6.921.010      940      Sep-67     Vigente
+ 03431004-1           Elibor Campamento          381.871       6.933.269      750      Ene-78     Vigente
+ 03450004-5           Copiapó                    367.713       6.971.954      385      Ene-71     Vigente
+ 03701001-4           Canto De Agua              324.824       6.890.186      330      Feb-87     Vigente
+                                                  Fuente: BNA, DGA.
+                                                 *Datum WGS84 H19S
+
+
+Las estaciones más cercanas al área de influencia corresponden a Copiapó y Elibor
+Campamento. La estación Copiapó posee una altitud de 385 m.s.n.m., mientras que Elibor
+Campamento se localiza a una elevación de 750 m.s.n.m., dado que la elevación media del
+área de influencia del Proyecto se ubica en torno a los 900 m.s.n.m., se considera que Elibor
+Campamento es la estación pluviométrica más representativa del área de influencia.
+
+      b)     Caracterización de precipitaciones mensuales
+
+Las precipitaciones mensuales promedio (ver Figura 3.7-3) y aquellas asociadas a años secos
+y húmedos para la estación Elibor Campamento, definida como la más representativa del área
+de influencia, se presentan en la Tabla 3.7-4.
+
+    Tabla 3.7-4: Precipitación estación Elibor Campamento (promedio, año seco y año
+                                         húmedo)
+                                                        Precipitación (mm)
+                                   Mes      Mensuales    Año Seco       Año húmedo
+                                            Promedio       (2006)          (1997)
+                                   Enero       0,0           0,0              0,0
+                                  Febrero      0,0           0,0              0,0
+                                   Marzo       1,7           0,0              0,0
+                                    Abril      0,5           0,0              0,0
+                                    Mayo       3,1           0,0              0,0
+                                    Junio      7,8           0,0            109,0
+                                    Julio      8,6           0,0              0,0
+                                   Agosto      5,1           0,0             92,0
+                                 Septiembre    0,9           0,0              0,0
+                                  Octubre      0,1           0,0              0,0
+                                 Noviembre     0,0           0,0              0,0
+                                 Diciembre     0,0           0,0              0,0
+                                   Anual      27,8           0,0            201,0
+                                                Fuente: ARCADIS, 2016.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                             Marzo, 2017
+3.7 - Línea de Base Hidrología                                                                   Página 8 de 12
+      Figura 3.7-3 Distribución de la Precipitación Mensual Promedio Estación Elibor
+                                        Campamento
+                                  9,0
+
+                                  8,0                                            Precipitación Mensual Promedio
+
+                                  7,0
+
+
+
+
+             Precipitación (mm)
+                                  6,0
+
+                                  5,0
+
+                                  4,0
+
+                                  3,0
+
+                                  2,0
+
+                                  1,0
+
+                                  0,0
+                                        ABR MAY JUN   JUL   AGO SEP OCT NOV              DIC    ENE    FEB MAR
+
+                                                                      Mes
+                                                        Fuente: ARCADIS, 2016.
+
+
+Resulta importante destacar que los registros de precipitación de las estaciones DGA indican
+que la mayor parte de las precipitaciones se producen entre los meses de mayo a agosto, y
+que existe un número considerable de años en que la precipitación es nula, o que la totalidad
+de la precipitación anual se concentra en uno o dos días del año.
+
+      c)     Análisis de Precipitaciones Máximas
+
+Las precipitaciones máximas en el área de influencia se caracterizaron a partir de los registros
+de precipitaciones máximas en 24 horas en la estación Elibor Campamento. Se realizó un
+análisis de frecuencia para determinar las precipitaciones asociadas a periodos de retorno de
+5, 10, 50, 100 y 500 años, y se determinó la Precipitación Máxima Probable utilizando el
+método estadístico presentado en la sección 3.7.3.3 del presente informe (Estimación PMP).
+
+Los resultados obtenidos en la aplicación de dichas metodologías se presentan a continuación:
+
+          Análisis de Frecuencia
+
+Para desarrollar el análisis de frecuencia de precipitaciones, se ajustaron los datos de las
+precipitaciones diarias de todas las estaciones de la zona, considerando las distribuciones Log
+Pearson Tipo III, Valores extremos Tipo I (Gumbel), Pearson III, Normal y Log Normal,
+verificándose la bondad de ajuste, por medio del test 2 y el coeficiente de correlación R2.
+
+Los resultados obtenidos en este proceso se presentan en la Tabla 3.7-5.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                              Marzo, 2017
+3.7 - Línea de Base Hidrología                                                                                    Página 9 de 12
+                                      Tabla 3.7-5: Análisis de Frecuencia
+                                                Precipitación máxima en 24 horas
+                                 Periodo de
+                                                               (mm)
+                                  retorno
+                                                       Elibor Campamento
+                                       5                        26,0
+                                      10                        43,5
+                                      50                        91,6
+                                     100                       114,7
+                                     200                       138,8
+                                 Distribución             Log-Pearson III
+                                   Test 2                  Aprobado
+                                      R2                        0,97
+                                                Fuente: ARCADIS, 2016.
+
+
+          Estimación de PMP
+
+Para la estimación de la PMP se utilizó la metodología propuesta por Herschfield, (WMO,
+2009), considerando que la envolvente para el factor de frecuencia corresponde a Km=11. Este
+valor fue estimado por Stowhas en 1983, quien realizó un análisis de los parámetros
+estadísticos de las series de precipitaciones máximas diarias, en un total de 190 estaciones
+con 6.504 años de registro, determinando que dicho factor es suficientemente conservador
+para la estimación de la PMP en Chile.
+
+Para la aplicación de esta metodología es necesario determinar el promedio y la desviación
+estándar de la serie de precipitaciones máximas anuales, los cuales deben ser corregidos por
+los siguientes factores:
+
+          Intervalo de mediciones, que regularmente corresponde a 24 horas, puesto que la
+           precipitación se mide sólo una vez al día;
+          Longitud del registro, puesto que la precipitación máxima tiende a aumentar mientras
+           mayor es el número de datos históricos;
+          Presencia de datos “outliers” (fuera de rango), puesto que puede ocurrir que un evento
+           de un periodo de retorno superior a la longitud de registro se encuentre en los datos
+           históricos, lo que incrementaría el valor de la PMP estimada.
+
+Las correcciones aplicadas se obtienen a través de gráficos presentados en el “Manual para
+la estimación de la Precipitación Máxima Probable (PMP)”, WMO 2009.
+
+Los resultados obtenidos para la PMP en 24 horas en la estación Elibor Campamento se
+presentan en la Tabla 3.7-6.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                   Marzo, 2017
+3.7 - Línea de Base Hidrología                                                        Página 10 de 12
+   Tabla 3.7-6 Estimación Precipitación Máxima Probable en 24 horas Estación Elibor
+                                      Campamento
+                                      Estación                  Elibor Campamento (mm)
+                          Factor por N° mediciones                        1,13
+                          Promedio                                        17,13
+                          Desv. Estándar                                  21,9
+                          Años Registro                                    38
+                          Factor por outliers                             0,88
+                          Factor por longitud del registro                1,01
+                          Promedio corregido                              15,22
+
+                          Factor por Outliers                             0,85
+                          Factor por longitud del registro                1,025
+                          Desv. Corregida                                 19,0
+
+                          PMP Stowhas con promedios y                     225
+                          desv standard corregidas
+                                                 Fuente: ARCADIS, 2016.
+
+
+          Comentarios al Análisis de Precipitaciones
+
+Dada la magnitud de la precipitación acontecida durante el mes de marzo del año 2015, es
+importante mencionarla y compararla con los parámetros calculados. De acuerdo con los datos
+de la estación Elibor Campamento (ver detalle en Anexo 3.7-A), el día 25 de marzo precipitaron
+16,5 mm. Cabe señalar que dicho evento no corresponde al mayor registrado ese mismo año,
+ya que el 12 de julio cayeron 26,5 mm, valor que se asocia a un evento de precipitación de 5
+años de periodo de retorno según los resultados indicados en la Tabla 3.7-5.
+
+Adicionalmente, se dispone de datos de la estación Mina, perteneciente a CCMO, la cual se
+ubica cerca del área de influencia del Proyecto a una elevación aproximada de 780 m.s.n.m.
+Esta estación indica que las precipitaciones durante el mes de marzo ascendieron a un total
+de 32,8 mm, las cuales concentraron el 98,8 % durante los días 24 y 25 de marzo de 2015,
+precipitando 12,3 mm y 20,0 mm, respectivamente. Valores comparables a los registros de la
+estación Elibor Campamento.
+
+
+3.7.4.2 Caracterización de caudales en el Área de Influencia del Proyecto
+
+En el área de influencia del Proyecto no existen cauces con escurrimiento permanente. Para
+la caracterización de los caudales en el área de influencia del Proyecto se han estimado los
+caudales de crecida para periodos de retorno de 10, 50 y 100 años. Para ello y debido a que
+el área de influencia posee una superficie inferior a 10 km2, se aplicó la fórmula Racional
+indicada en la sección 3.7.3.4 del presente informe.
+
+En la Tabla 3.7-7 se presentan los resultados del caudal máximo obtenido para la cuenca
+aportante del Proyecto.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                      Marzo, 2017
+3.7 - Línea de Base Hidrología                                                           Página 11 de 12
+                                 Tabla 3.7-7 Caudales en cuenca aportante
+                                      Periodo de Retorno       Racional
+                                            (Años)              (m3/s)
+                                               10                 3,8
+                                               50                 9,6
+                                              100                12,5
+                                             Fuente: ARCADIS, 2016.
+
+
+
+3.7.5      Síntesis
+
+La cuenca intervenida por el Proyecto se localiza en la cuenca del río Copiapó, en las
+cercanías de la localidad de Tierra Amarilla. En esta cuenca se identificó una quebrada con
+escurrimiento eventual según las cartas del IGM, escala 1:50.000.
+
+Se revisó la estadística de precipitaciones registradas en la zona concluyendo que la estación
+más representativa del área de influencia corresponde a Elibor Campamento. De acuerdo a
+los registros de dicha estación, las precipitaciones se concentran entre los meses de mayo a
+agosto, siendo prácticamente nulas el resto del año. Por otra parte, las precipitaciones
+máximas en 24 horas, constituyen eventos de mucha intensidad, alcanzando 139 mm para un
+periodo de retorno de 100 años.
+
+Para la caracterización de los caudales máximos se aplicó la fórmula racional dado que la
+cuenca en análisis es inferior a 10 km2. Los caudales estimados se resumen en la Tabla 3.7-7.
+
+Si bien es cierto, las quebradas que conforman la cuenca intervenida tienen pendientes
+abruptas, cuando éstas llegan al cauce presentan un importante arrastre de sedimentos
+gruesos que hace que se transforme en un dren, el cual genera un efecto de retraso de la onda
+de crecida. Dado lo anterior, es posible indicar que los caudales han sido estimados de manera
+conservadora, puesto que se ha desestimado el efecto de retraso en la onda de crecida antes
+descrito.
+
+
+3.7.6      Referencias Bibliográficas
+
+Dirección General de Aguas (DGA), Ministerio de Obras Públicas “Manual de Cálculo de
+Crecidas y Caudales Mínimos en Cuencas sin información Fluviométrica”, 1995.
+
+Ministerio de Obras Públicas, Manual de Carreteras, Vol. Nº3, 2001.
+
+World Meteorological Organization WMO, Manual on Estimation of Probable Maximum
+Precipitation (PMP), 2009.
+
+Banco Nacional de Aguas (BNA), Dirección General de Aguas.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                Marzo, 2017
+3.7 - Línea de Base Hidrología                                                     Página 12 de 12
+

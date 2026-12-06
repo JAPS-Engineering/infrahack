@@ -1,0 +1,950 @@
+{
+ "entidad": "SERNAGEOMIN",
+ "estadisticas": {
+  "observaciones": 379,
+  "proyectos_con_observaciones": 8,
+  "proyectos_analizados": 11,
+  "obs_por_proyecto": 47.4,
+  "por_ronda": {
+   "1": 296,
+   "2": 72,
+   "3": 11
+  },
+  "gravedad": {
+   "media": 225,
+   "baja": 72,
+   "alta": 82
+  },
+  "pct_reiteracion": 3,
+  "componentes": [
+   [
+    "geologia_geomorfologia",
+    158
+   ],
+   [
+    "hidrogeologia",
+    119
+   ],
+   [
+    "riesgos_naturales",
+    53
+   ],
+   [
+    "general",
+    29
+   ],
+   [
+    "aguas_superficiales",
+    5
+   ],
+   [
+    "residuos_sustancias",
+    4
+   ],
+   [
+    "vialidad_transporte",
+    3
+   ],
+   [
+    "flora_vegetacion",
+    3
+   ]
+  ],
+  "capitulos": [
+   [
+    "pas",
+    170
+   ],
+   [
+    "linea_base",
+    138
+   ],
+   [
+    "descripcion_proyecto",
+    36
+   ],
+   [
+    "prediccion_impactos",
+    17
+   ],
+   [
+    "contingencias",
+    12
+   ],
+   [
+    "area_influencia",
+    3
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    343
+   ],
+   [
+    "Hidraulica",
+    12
+   ],
+   [
+    "Saneamiento",
+    12
+   ],
+   [
+    "Energia",
+    8
+   ],
+   [
+    "Fabriles",
+    4
+   ]
+  ],
+  "normas": [
+   [
+    "PAS 136",
+    8
+   ],
+   [
+    "PAS 137",
+    8
+   ],
+   [
+    "Guía PAS 135",
+    4
+   ],
+   [
+    "Ley 20.551",
+    3
+   ],
+   [
+    "Guía PAS 137",
+    2
+   ],
+   [
+    "Guidelines for waste dump and stockpile design (Hawley and Cunning)",
+    2
+   ],
+   [
+    "Guía Guidelines for waste dump and stockpile design (Hawley and Cunning)",
+    2
+   ],
+   [
+    "Saragoni 2005",
+    1
+   ],
+   [
+    "URS 2014",
+    1
+   ],
+   [
+    "Hawley y Cunning",
+    1
+   ],
+   [
+    "SERNAGEOMIN 2012",
+    1
+   ],
+   [
+    "DS 248",
+    1
+   ]
+  ],
+  "obras": [
+   [
+    "sistema MNT",
+    26
+   ],
+   [
+    "botadero",
+    21
+   ],
+   [
+    "depósitos",
+    16
+   ],
+   [
+    "depósito de relaves",
+    15
+   ],
+   [
+    "botaderos",
+    13
+   ],
+   [
+    "área de influencia",
+    13
+   ],
+   [
+    "faena",
+    12
+   ],
+   [
+    "plan de cierre",
+    10
+   ],
+   [
+    "botadero de estériles",
+    10
+   ],
+   [
+    "pilas de lixiviación",
+    7
+   ],
+   [
+    "sector Tilopozo",
+    7
+   ],
+   [
+    "botadero de ripios",
+    6
+   ]
+  ],
+  "pas": [
+   [
+    "136",
+    114
+   ],
+   [
+    "137",
+    46
+   ],
+   [
+    "135",
+    12
+   ]
+  ]
+ },
+ "cobertura_pct": 98,
+ "checklist": [
+  {
+   "titulo": "Línea de base geológica y geomorfológica",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿La línea de base geológica/geomorfológica cubre toda la cuenca, caracteriza fallas corticales, unidades geológicas y aluviales, pisos altitudinales, cartografía a escala de detalle y estructuras geológicas, relacionando las obras con las unidades?",
+   "que_revisar": "Cobertura de cuenca, fallas corticales, unidades geológicas/aluviales, pisos altitudinales, cartografía detallada y relación de estructuras con instalaciones.",
+   "senales_de_alerta": "Línea de base incompleta, cartografía a escala inadecuada o fallas no identificadas.",
+   "normas": "DS 90/2010",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con obras en cuencas y obras lineales",
+   "observaciones": 30,
+   "proyectos": 7,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Hidraulica",
+    "Mineria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ampliar el área de influencia y caracterización geológica a toda la cuenca.",
+     "cita": "se solicita ampliar el área de influencia, y en consecuencia la caracterización de la componente geológica a toda la cuenca. Toda vez que para el análisis de los peligros geológicos se requieren los estudios de la geología local de la cuenc"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Caracterizar la geología local de toda la cuenca a escala que permita relacionar obras con unidades geológicas.",
+     "cita": "se solicita caracterizar la geología local de toda la cuenca de la Mina Cardenilla, a una escala que permita relacionar las partes y obras del proyecto con las unidades geológicas, que permita identificar los contactos de los distintos tipo"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Complementar fallas corticales y actividad sísmica (Sistema de Fallas de Atacama).",
+     "cita": "se solicita complementar con información actualizada acerca de fallas corticales y su estado de actividad sísmica. Profundizar en Sistema de Fallas de Atacama"
+    }
+   ]
+  },
+  {
+   "titulo": "Peligros naturales y remociones en masa",
+   "componente": "riesgos_naturales",
+   "pregunta": "¿Se caracterizan y cuantifican los peligros de remoción en masa, flujos de detritos, caída de rocas, tsunami e inundaciones, con medidas de control, análisis por tipo de proceso y catastro de eventos?",
+   "que_revisar": "Caracterización y cuantificación de remociones en masa, deslizamientos y flujos aluvionales/detritos, catastro de eventos, zonas de evacuación y plan de contingencia.",
+   "senales_de_alerta": "Sin cuantificación, sin catastro de eventos o sin medidas de control.",
+   "normas": "DS 90/2010",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Áreas de influencia con pendientes y remoción en masa",
+   "observaciones": 39,
+   "proyectos": 5,
+   "sectores": [
+    "Energia",
+    "Mineria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Adjuntar estudio de caída de rocas desde el botadero; máximo alcance y trayectoria, especialmente para ruta C-397.",
+     "cita": "Se solicita adjuntar un estudio de caída de rocas desde el botadero, de manera de determinar el máximo alcance"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Caracterizar áreas susceptibles a remoción en masa e inundaciones; figura en planta de tramos.",
+     "cita": "Se solicita ampliar la información referida a los Riesgos geológicos"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Establecer riesgos para personas e instalaciones por remoción en masa en sector Mina y Puerto.",
+     "cita": "se deben establecer riesgos para personas e instalaciones como producto de procesos de remoción en masa para el sector Mina"
+    }
+   ]
+  },
+  {
+   "titulo": "Línea de base hidrogeológica",
+   "componente": "hidrogeologia",
+   "pregunta": "¿La línea de base hidrogeológica actualiza derechos de aprovechamiento y describe perforaciones, alumbramientos, espejos de agua y niveles de agua subterránea actualizados de sondajes y pozos, con fechas, cotas, perfiles y estratigrafía?",
+   "que_revisar": "Derechos de aprovechamiento, perforaciones, alumbramientos, espejos de agua, niveles de agua con fechas, cotas, perfiles y estratigrafía consistente.",
+   "senales_de_alerta": "Derechos desactualizados, niveles sin fecha/cota o estratigrafía inconsistente.",
+   "normas": "DS 90/2010; normativa de aguas",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con recursos subterráneos",
+   "observaciones": 14,
+   "proyectos": 4,
+   "sectores": [
+    "Fabriles",
+    "Hidraulica",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar técnicamente la delimitación del área de influencia hidrogeológica.",
+     "cita": "Se solicitan los argumentos técnicos que justifiquen lo expresado en el párrafo citado, específicamente a lo señalado en la siguiente frase: \"se puede esperar que el reducido aporte de filtraciones subterráneas de la cuenca de la mina Carde"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar que las obras no afectan la recarga por precipitaciones aguas abajo.",
+     "cita": "Respecto a lo indicado, sobre que las obras y partes descritas en el capítulo 1 “Descripción de proyecto” no afectarían la recarga por precipitaciones aguas abajo de la ubicación del proyecto, se solicita justificar con antecedentes técnico"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Revisar catastros DGA y actualizar referencia Inverex 2016.",
+     "cita": "Se solicita revisar los catastros de Derechos de Aprovechamientos de Agua de la DGA para actualizar lo expresado, ya que la referencia citada (Inverex, 2016) tiene más de 5 años de antigüedad. Además, se solicita la referencia Inverex (2016"
+    }
+   ]
+  },
+  {
+   "titulo": "Estabilidad de botaderos y pilas",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿Los depósitos cuentan con estudios de estabilidad física y diseño respaldados por ensayos certificados, memorias de cálculo, curva granulométrica, justificación de calicatas y factores de seguridad conservadores ante fallas superficiales, profundas y globales?",
+   "que_revisar": "Estudios de estabilidad y diseño, memorias de cálculo, ensayos certificados, curva granulométrica, calicatas, topografía real, sismo máximo creíble y factores de seguridad.",
+   "senales_de_alerta": "Sin memorias de cálculo, ensayos ausentes o factores de seguridad no conservadores.",
+   "normas": "DS 248/2012; normas técnicas de estabilidad de depósitos",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Botaderos de estériles, pilas de relaves y depósitos de estériles",
+   "observaciones": 62,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Explicitar curva Leps para Botaderos Sur Sur, Nantoco y Norte; cruzar con ensayos URS 2014; memoria de cálculo.",
+     "cita": "Se solicita explicitar la curva de Leps ingresada en el programa para el caso del Botadero Sur Sur, Nantoco y Norte"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Caracterizar material estéril bajo Botadero Sur Sur; ensayos triaxiales/uniaxiales; interfase; materiales Aluvio y Enrocado.",
+     "cita": "Para el caso del material estéril ya existente bajo el Botadero Sur Sur, se solicita indicar cuánto tiempo lleva de depositado"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Confirmar características de materiales de base del botadero El Buitre (relaves drenados y no drenados); curva Leps.",
+     "cita": "En relación con la caracterización de los materiales de la base del botadero el Buitre (incluyendo los relaves), se requiere que se confirmen las características"
+    }
+   ]
+  },
+  {
+   "titulo": "Plan de cierre (PAS) y post-cierre",
+   "componente": "general",
+   "pregunta": "¿El Plan de Cierre (PAS) presenta contenidos técnicos y formales completos para todas las acumulaciones y ampliaciones de botaderos, con desglose de etapas, actividades, tramitaciones sectoriales, cronograma y monitoreos diferenciando fase de cierre y post-cierre?",
+   "que_revisar": "Contenido técnico y formal del PAS, etapas y actividades de cierre, cronograma, tramitaciones sectoriales, monitoreos post-cierre y nueva configuración de depósitos.",
+   "senales_de_alerta": "PAS incompleto, sin cronograma, sin monitoreos post-cierre o sin diferenciación entre cierre y post-cierre.",
+   "normas": "DS 248/2012; Ley 20.920 (Ley de Cierre Minero); DS 90/2010 (EIA)",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros con depósitos de estériles/relaves",
+   "observaciones": 34,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar contenidos técnicos y formales del PAS 136 para acumulaciones de mineral y ampliaciones de botaderos.",
+     "cita": "Presentar los contenidos técnicos y formales del PAS 136 para todas las acumulaciones de mineral anunciadas en la descripción"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar metodología utilizada para determinar tipo de medidas de cierre según evaluación de riesgos.",
+     "cita": "se solicita al titular indicar que metodología utilizó para determinar el tipo de medidas a implantar"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Describir medidas de cierre considerando nueva configuración del depósito de relaves Candelaria.",
+     "cita": "el titular indica las medidas de cierre que se mantendrán para el depósito, sin embargo, no describe las medidas que se implementarán considerando que existirá una nueva configuración"
+    }
+   ]
+  },
+  {
+   "titulo": "Descripción general del proyecto y aspectos administrativos",
+   "componente": "general",
+   "pregunta": "¿La descripción del proyecto entrega antecedentes técnicos completos de todas las instalaciones, accesos y obras, junto con cronograma, fechas de inicio y cierre, autorizaciones vigentes, distancias mínimas, implicancias de DIA asociada y manejo de residuos peligrosos?",
+   "que_revisar": "Antecedentes técnicos de instalaciones y obras, cronograma, fechas de inicio/cierre, autorizaciones vigentes, distancias mínimas, implicancias de DIA y manejo de residuos peligrosos.",
+   "senales_de_alerta": "Información técnica incompleta, cronograma ausente o autorizaciones vencidas/inexistentes.",
+   "normas": "DS 90/2010; RCA/DIA sectorial",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los proyectos mineros",
+   "observaciones": 27,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Analizar interacción de Fase 10 del Rajo Candelaria, mina subterránea y faena circundante, con figuras y planos.",
+     "cita": "Se solicita analizar interacción de la Fase 10 del Rajo Candelaria, la mina subterránea Candelaria y la Faena circundante."
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Entregar antecedentes técnicos del pique de traspaso vertical (4m diámetro, 468m profundidad).",
+     "cita": "Se solicita entregar todos los antecedentes técnicos respecto al “pique de traspaso vertical”, ya que se trata de una nueva instalación"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Describir actividades económicas relevantes cercanas que puedan verse afectadas por riesgos de estabilidad física y química.",
+     "cita": "Deberá describir las actividades económicas relevantes (incluyendo otras faenas mineras) cercanas al proyecto"
+    }
+   ]
+  },
+  {
+   "titulo": "Dimensionamiento, capacidad y seguimiento de depósitos",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿Los datos de capacidad, área, alturas y volúmenes son coherentes entre PAS, anexos y planos, y el proyecto presenta dimensiones, secuencia de llenado, cubicaciones, crecimiento en etapas y registros de operación?",
+   "que_revisar": "Coherencia de capacidad/área/alturas entre PAS, anexos y planos; secuencia de llenado, cubicaciones, crecimiento en etapas, registros de depositación y flujo de ripios.",
+   "senales_de_alerta": "Inconsistencias entre texto y planos, sin cubicaciones o sin registros de operación.",
+   "normas": "DS 248/2012; DS 90/2010",
+   "gravedad_tipica": "media",
+   "aplica_a": "Botaderos existentes y ampliaciones",
+   "observaciones": 27,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar distancia mínima entre depósitos e instalaciones; descartar riesgos de estabilidad.",
+     "cita": "Se solicita indicar la distancia mínima que existirá entre los depósitos y el resto de las instalaciones... Se debe descartar técnicamente que existan riesgos de afectar la estabilidad de los depósitos"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar omisión de capa impermeabilizante o contemplar monitoreos y obras de contención.",
+     "cita": "En caso de pretender no instalar una geomembrana se solicita explicar y fundamentar con mayor detalle por qué no se contempla la instalación de una capa impermeabilizante"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar cotas aprobadas y aumentadas y cambios de configuración del Depósito Estéril Norte.",
+     "cita": "Se solicita aclarar, las cotas aprobadas y las que se está aumentando, y los cambios de la configuración"
+    }
+   ]
+  },
+  {
+   "titulo": "Riesgo sísmico y amenaza",
+   "componente": "riesgos_naturales",
+   "pregunta": "¿El análisis sísmico considera sismos intraplaca e interplaca, sismo máximo creíble, acelerogramas con bibliografía especializada y respuesta categórica con aceleraciones máximas (PGA) por falla cortical?",
+   "que_revisar": "Sismos intraplaca/interplaca, sismo máximo creíble, acelerogramas, PGA por falla cortical y bibliografía especializada.",
+   "senales_de_alerta": "Sin respuesta categórica, sin PGA o sin sismo máximo creíble.",
+   "normas": "DS 90/2010; normas sísmicas",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Botaderos, relaves, obras críticas, energía e infraestructura",
+   "observaciones": 6,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Referencias y análisis del sismo máximo creíble; fórmula Saragoni 2005; aceleraciones usadas.",
+     "cita": "Se solicita adjuntar las referencias para el sismo máximo creíble utilizado, y presentar el análisis realizado"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Abordar efecto intraplaca de Saragoni y cuantificar aceleraciones descartadas",
+     "cita": "se solicita indicar cómo es abordado este tema en el análisis sísmico presentado, en el sentido de descartar la expresión intraplaca de Saragoni"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Realizar análisis sísmico con acelerogramas, diferenciando sismos intraplaca e interplaca.",
+     "cita": "Se solicita un análisis sísmico, que considere los acelerogramas informados en el Centro Sismológico Nacional, con el fin de verificar que los modelos estén incluyendo aceleraciones de los sismos de mayor magnitud. El análisis debe diferenc"
+    }
+   ]
+  },
+  {
+   "titulo": "Plan de prevención de contingencias",
+   "componente": "riesgos_naturales",
+   "pregunta": "¿El plan de prevención de contingencias se actualiza con los resultados de línea de base y riesgos identificados?",
+   "que_revisar": "Actualización del plan de prevención de contingencias con línea de base y riesgos identificados.",
+   "senales_de_alerta": "Plan desactualizado o no vinculado a riesgos identificados.",
+   "normas": "DS 90/2010",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los sectores",
+   "observaciones": 6,
+   "proyectos": 3,
+   "sectores": [
+    "Energia",
+    "Mineria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Actualizar plan de prevención de contingencias y emergencias según resultados de la mejora de metodología y escala.",
+     "cita": "se reitera la observación y se solicita una actualización de plan de prevención de contingencias y emergencias en virtud de los resultados que se logren con la mejora en la metodología y escala de trabajo."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Actualizar capítulo 3.5.3.4 Medidas de Contingencia según cambios del nuevo modelo",
+     "cita": "el Titular no realiza cambios en el capítulo 3.5.3.4: Medidas de Contingencia... Se reitera la observación acorde a los cambios que arroje el nuevo modelo"
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Reconocer riesgos en zona de emplazamiento concordantes con el plan de prevención de contingencias.",
+     "cita": "se deben reconocer los riesgos en la zona de emplazamiento del proyecto, los que deben ser concordantes con los riesgos identificados en el plan de prevención de contingencias y emergencias"
+    }
+   ]
+  },
+  {
+   "titulo": "Tsunami, inundaciones y precipitaciones",
+   "componente": "riesgos_naturales",
+   "pregunta": "¿El riesgo de tsunami e inundación incluye figuras, cotas críticas y medidas de control en todas las fases, y el análisis de precipitaciones y quebradas va más allá del catastro de eventos pasados?",
+   "que_revisar": "Figuras, cotas críticas y medidas de control de tsunami/inundación; comportamiento futuro de precipitaciones y quebradas.",
+   "senales_de_alerta": "Solo catastro de eventos pasados, sin cotas críticas o sin medidas de control.",
+   "normas": "DS 90/2010",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Saneamiento, energía, infraestructura, hidráulica",
+   "observaciones": 5,
+   "proyectos": 3,
+   "sectores": [
+    "Energia",
+    "Hidraulica",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Referirse a la amenaza de remoción en masa de tipo flujo y medidas de control",
+     "cita": "Se solicita referirse específicamente a la amenaza de remoción en masa de tipo flujo, y cómo esta podría o no interactuar con las obras del Proyecto"
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "2",
+     "resumen": "Antecedentes técnicos y medidas/acciones contra tsunami, incluyendo efectos indirectos",
+     "cita": "no se presentan antecedentes técnicos que respalden lo anterior. Además, no se considera que pueden existir efectos indirectos de un tsunami... Se solicita incluir medidas y acciones de control para todas las fases del proyecto, o en su def"
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Incluir figura con proyecto y área de inundación, escala de detalle y bibliografía de cotas críticas.",
+     "cita": "Respecto al riesgo de tsunami se solicita incluir una figura que incluya el proyecto y el área de inundación definida... incluir la bibliografía correspondiente para la definición de las cotas críticas"
+    }
+   ]
+  },
+  {
+   "titulo": "Modelo hidrogeológico y contexto",
+   "componente": "hidrogeologia",
+   "pregunta": "¿El modelo hidrogeológico y sus datos (pozos, isopiezas, unidades, estructuras, archivos digitales) son consistentes y técnicamente sustentados, con recarga, fallas conductoras/barrera, parámetros hidráulicos y modelos de niveles simulados?",
+   "que_revisar": "Modelo hidrogeológico, pozos, isopiezas, unidades hidrogeológicas, estructuras, archivos digitales, recarga, fallas, parámetros hidráulicos y permeabilidad conservadora.",
+   "senales_de_alerta": "Modelo inconsistente, datos ausentes o permeabilidad no conservadora.",
+   "normas": "DS 90/2010",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros con hidrogeología e infraestructura",
+   "observaciones": 83,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ampliar información hidrogeológica: nivel freático, acuíferos, conductividad, direcciones de flujo, interacción agua superficial/subterránea.",
+     "cita": "Se solicita ampliar la información hidrogeológica presentada de tal manera de determinar los parámetros hidrogeológicos"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Argumentos técnicos para caracterizar Sistema Aluvial Copiapó con 3 pozos vs 23 pozos SERNAGEOMIN 2012.",
+     "cita": "se solicitan los argumentos técnicos que sustenten la caracterización del Sistema Aluvial Copiapó con 3 pozos"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ampliar muestreo en Sistema Aluvial y Rocoso; contrastar resultados con capítulo y anexo 4.4.A.",
+     "cita": "Se solicita ampliar el muestreo en el Sistema Aluvial y en el Sistema Rocoso"
+    }
+   ]
+  },
+  {
+   "titulo": "Drenaje ácido y estabilidad química",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Se informan los análisis de potencial de drenaje ácido, caracterización mineralógica, composición de capas profundas del botadero y medidas de manejo de drenaje ácido según resultados?",
+   "que_revisar": "Análisis de potencial de drenaje ácido, caracterización mineralógica, composición de capas profundas y medidas de manejo de drenaje ácido.",
+   "senales_de_alerta": "Sin análisis de drenaje ácido o sin medidas de manejo.",
+   "normas": "DS 90/2010; DS 248/2012",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Depósitos de estériles y relaves",
+   "observaciones": 8,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Informar análisis de potencial de drenaje ácido, caracterización mineralógica y seguimiento de operación.",
+     "cita": "Respecto a la estabilidad química de los botaderos en etapa de construcción y operación, se requiere que el titular informe los análisis realizados para determinar el potencial de drenaje acido, se informe además la caracterización mineraló"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar potencial de drenaje ácido, caracterización mineralógica, seguimiento y controles de cierre; presentar estudios químicos en adenda.",
+     "cita": "Respecto a la estabilidad química de los botaderos, se requiere de una evaluación del potencial de drenaje ácido, considerando caracterización mineralógica de los estériles de los botaderos con sus respectivos respaldos. Informar el seguimi"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Contemplar medidas para manejo de drenaje ácido o monitoreos para contener tempranamente.",
+     "cita": "considerando que en este último informe se reconoce un potencial generador ácido, deberá contemplarse medidas para su manejo, que deben ser descritas o describir monitoreos que permitan tomar acciones para contener tempranamente cualquier d"
+    }
+   ]
+  },
+  {
+   "titulo": "Interacción obras-nivel freático y destino de aguas",
+   "componente": "hidrogeologia",
+   "pregunta": "¿Las obras bajo la cota piezométrica se caracterizan con perfil hidrogeológico, destino de aguas canalizadas y medidas de control ante afloramiento?",
+   "que_revisar": "Perfil hidrogeológico de obras bajo cota piezométrica, destino de aguas canalizadas y medidas de control ante afloramiento.",
+   "senales_de_alerta": "Obras bajo cota piezométrica sin medidas de control o destino de aguas no definido.",
+   "normas": "DS 90/2010",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Hidráulica, fabriles, saneamiento",
+   "observaciones": 6,
+   "proyectos": 2,
+   "sectores": [
+    "Fabriles",
+    "Hidraulica"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Presentar perfil hidrogeológico y revaluar interacción con agua subterránea",
+     "cita": "El titular deberá presentar un perfil hidrogeológico perpendicular al eje del río... A partir de estos antecedentes, se solicita revaluar la interacción de las obras con el agua subterránea"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Incluir figura del nivel freático con las obras y medidas de control ante afloramiento de aguas subterráneas en construcción",
+     "cita": "se solicita incluir una figura que relacione el nivel freático (especialmente en las zonas someras) con las obras y partes del proyecto... se solicita incluir, según corresponda, medidas y acciones de control en caso de afloramiento de agua"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "2",
+     "resumen": "Especificar destino de aguas canalizadas en excavaciones ante afloramientos",
+     "cita": "se solicita especificar el destino de las aguas que serán canalizadas, toda vez que en el Anexo V-14: Estudio Hidrogeológico Complementario, el titular señala que las unidades hidrogeológicas UH.1b y UH-1c se encuentran confinadas..."
+    }
+   ]
+  },
+  {
+   "titulo": "Infiltraciones, filtraciones y monitoreo",
+   "componente": "hidrogeologia",
+   "pregunta": "¿El proyecto describe control de infiltraciones, monitoreo de calidad de aguas, reubicación de pozos ante nuevas obras y pozos aguas abajo para monitorear filtraciones con plan de respuesta y estudios adicionales por aguas acidificadas?",
+   "que_revisar": "Control de infiltraciones, monitoreo de calidad de aguas, pozos aguas abajo, plan de respuesta y estudios por aguas acidificadas.",
+   "senales_de_alerta": "Sin monitoreo de filtraciones, sin plan de respuesta o sin estudios de aguas acidificadas.",
+   "normas": "DS 90/2010; DS 248/2012",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería - botaderos, pilas, depósitos",
+   "observaciones": 8,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Detallar medidas de control de infiltraciones desde pilas de lixiviación y botadero de ripios y sistema de monitoreo.",
+     "cita": "Se solicita detallar sobre las medidas de control de infiltraciones desde pilas de lixiviación y botadero de ripios. Además del sistema de monitoreo de las mismas."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar si se lavarán ripios antes de depositar o especificar medidas de control e impermeabilización del botadero de ripios.",
+     "cita": "al respecto se solicita indicar si se considera lavado de ripios previa depositación en botadero, o bien especificar qué medidas de control implementará, sistema de impermeabilización, etc."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Corroborar reubicación de pozos de monitoreo/bombeo; evaluar nuevos pozos robusteciendo el sistema.",
+     "cita": "Se solicita corroborar si por ampliación de instalaciones o nuevas obras de este proyecto se deberá reubicar pozos de monitoreo o bombeo (asociados a la barrera hidráulica)"
+    }
+   ]
+  },
+  {
+   "titulo": "Pozos: inyección, barrera y reubicación",
+   "componente": "hidrogeologia",
+   "pregunta": "¿Se detallan los pozos de inyección/reinyección y barrera hidráulica (habilitación, distribución, química, salinidad y justificación de inyección) y todos los pozos de monitoreo y bombeo a reubicar, con nueva ubicación y anexo cartográfico actualizado?",
+   "que_revisar": "Pozos de inyección/reinyección y barrera hidráulica, química y salinidad, justificación de inyección, pozos a reubicar y anexo cartográfico.",
+   "senales_de_alerta": "Sin justificación de inyección, sin anexo cartográfico o pozos sin nueva ubicación.",
+   "normas": "DS 90/2010",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería",
+   "observaciones": 6,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Detallar reinyección: habilitación, distribución espacial, química y manejo de salinidad.",
+     "cita": "Se contempla la construcción de 4 pozos para un caudal de infiltración total de hasta 14 l/s, los que se ubicarán en Tilopozo... Se solicita detallar cómo se gestionará la reinyección, cuál será la habilitación de cada pozo, cuál será la di"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Explicar lógica de extraer agua del mismo acuífero y cómo 14 l/s disminuyen descensos en vegas.",
+     "cita": "Se solicita explicar la lógica de extraer agua desde el mismo acuífero al cual se reinyectará y cómo se estima que, con un caudal de 14 l/s, se disminuirán los descensos en el área de las vegas."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar habilitación de pozos MR-1, SX-1, MR-2, PO-1; perfil; pozos de muestras isótopos.",
+     "cita": "Se solicita presentar la habilitación de los pozos MR-1, SX-1, MR-2 y PO-1 y un perfil que los contenga, mostrando la litología, habilitación y acuíferos. Además, indicar desde qué pozos fueron obtenidas las muestras de isótopos de agua"
+    }
+   ]
+  },
+  {
+   "titulo": "Aguas superficiales y drenaje",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El proyecto describe modificación o construcción de canales de contorno, vertederos de seguridad y quebradas susceptibles de activarse?",
+   "que_revisar": "Modificación/construcción de canales de contorno, vertederos de seguridad y quebradas susceptibles de activarse.",
+   "senales_de_alerta": "Sin descripción de drenaje o quebradas no consideradas.",
+   "normas": "DS 90/2010",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería - área de influencia y depósitos",
+   "observaciones": 4,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar si canales de contorno existentes serán modificados o nuevos; anexar kmz.",
+     "cita": "Respecto de canales de contorno, se solicita indicar si las obras existentes serán modificadas o bien si se implementarán nuevos canales de contorno"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Detallar quebradas susceptibles de activarse en cada cuenca ante evento extremo.",
+     "cita": "Se solicita detallar las quebradas que pudieran ser susceptibles de activarse en cada una de las cuencas, especialmente ante un evento meteorológico extremo"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Explicar por qué no se consideran canales de contorno milenario para instalaciones remanentes.",
+     "cita": "Se solicita explicar por qué no ha sido considerada como una medida de cierre el diseño y construcción para un período milenario de canales de contorno para todas las instalaciones remanentes"
+    }
+   ]
+  },
+  {
+   "titulo": "Interacción de depósitos con instalaciones y faenas",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿Se describen la interacción de los depósitos de estériles/relaves con otras instalaciones y faenas mineras cercanas?",
+   "que_revisar": "Descripción de la interacción espacial y operacional de depósitos con instalaciones y faenas vecinas.",
+   "senales_de_alerta": "Ausencia de análisis de interacción o solapamiento de faenas y depósitos.",
+   "normas": "DS 90/2010",
+   "gravedad_tipica": "media",
+   "aplica_a": "Depósitos de estériles y relaves",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Adjuntar antecedentes de interacción entre Depósito Estériles Nantoco y Depósito de relaves Los Diques.",
+     "cita": "Se solicita adjuntar antecedentes respecto a la interacción entre este Depósito de Estériles y el Depósito de relaves Los Diques"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Entregar interacción entre Depósito los Diques y las instalaciones que lo circundan, con planos.",
+     "cita": "Deposito los Diques, se solicita la interacción entre esta instalación y las que la circundan, apoyada con planos"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar interacción del Depósito Estériles Sur Sur con faenas mineras cercanas.",
+     "cita": "Deposito Estériles Sur Sur, se solicita indicar la interacción con faenas mineras cercanas."
+    }
+   ]
+  },
+  {
+   "titulo": "Geotécnia y fundación",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿El área específica de emplazamiento cuenta con caracterización geológica y geotécnica que justifica el horizonte de fundación de las estructuras?",
+   "que_revisar": "Caracterización geológica y geotécnica del emplazamiento y justificación del horizonte de fundación.",
+   "senales_de_alerta": "Sin caracterización geotécnica o horizonte de fundación no justificado.",
+   "normas": "DS 90/2010; normas geotécnicas",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Energía, saneamiento, infraestructura",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Energia"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Caracterización geológica del área específica de emplazamiento y definición del horizonte de fundación y características geotécnicas.",
+     "cita": "Se solicita una caracterización geológica del área específica de emplazamiento del proyecto... no se identifica el horizonte de fundación de las estructuras y las características geotécnicas de este."
+    }
+   ]
+  },
+  {
+   "titulo": "Cambio climático y proyecciones",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿El EIA aclara el modelo utilizado para las proyecciones de cambio climático?",
+   "que_revisar": "Modelo de cambio climático utilizado y consistencia de proyecciones.",
+   "senales_de_alerta": "Modelo no especificado o proyecciones sin respaldo.",
+   "normas": "DS 90/2010",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería y energía",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar qué modelo se utilizó para precipitación y temperatura con cambio climático 2023-2150.",
+     "cita": "se solicita aclarar qué modelo fue utilizado para esto."
+    }
+   ]
+  },
+  {
+   "titulo": "Suelo y geoquímica",
+   "componente": "suelo",
+   "pregunta": "¿La línea de base geoquímica del suelo (elementos mayores y trazas) se presenta antes de la instalación del proyecto?",
+   "que_revisar": "Línea de base geoquímica del suelo con elementos mayores y trazas previa a instalación.",
+   "senales_de_alerta": "Línea de base geoquímica ausente o posterior a la instalación.",
+   "normas": "DS 90/2010",
+   "gravedad_tipica": "media",
+   "aplica_a": "Saneamiento",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Indicar fuente de clasificación de suelos y caracterizar geoquímica de suelos (elementos mayores y trazas).",
+     "cita": "el titular no indica la fuente de clasificación de los tipos de suelo... Se solicita caracterizar la geoquímica de los suelos, considerando elementos mayores y trazas"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1660 @@
+          EIA CONTINUIDAD OPERACIONAL MINA ALCAPARROSA
+
+                    ANEXO 4-B - ESTUDIO DE IMPACTO ACÚSTICO
+                                                              ÍNDICE
+
+1       RUIDO ........................................................................................................................... 5
+        1.1     INTRODUCCIÓN ............................................................................................. 5
+        1.2     OBJETIVOS ..................................................................................................... 5
+        1.2.1   Objetivo general ............................................................................................. 5
+        1.2.2   Objetivos específicos .................................................................................... 6
+        1.3     DESCRIPCIÓN DE PROYECTO ..................................................................... 6
+        1.4     METODOLOGÍA .............................................................................................. 7
+        1.4.1   Normativa ....................................................................................................... 7
+        1.4.2   Proyección de niveles de ruido................................................................... 12
+        1.5     PUNTOS DE EVALUACIÓN .......................................................................... 14
+        1.5.1   Máximos permitidos .................................................................................... 17
+        1.5.1.1 Decreto Supremo Nº 38/2011 del Ministerio del Medio Ambiente............. 17
+        1.5.1.2 Evaluación de efectos en la Fauna - EPA - Effects of Noise on Wildlife
+                and Other Animals ....................................................................................... 18
+        1.5.1.3 Norma Suiza OPB 814.41 ............................................................................. 18
+        1.6     DATOS DE ENTRADA AL MODELO ACÚSTICO .......................................... 19
+        1.6.1   Fuentes de ruido para D.S. 38/2011 del MMA............................................. 19
+        1.6.2   Fuentes de ruido móviles para Normativa de Referencia (OPB 814.41)... 21
+        1.7     RESULTADOS............................................................................................... 28
+        1.7.1   Proyección de niveles de presión sonora fuentes fijas en receptores
+                sensibles ...................................................................................................... 29
+        1.7.2   Proyección de niveles de presión sonora fuentes fijas en sectores de
+                fauna ............................................................................................................. 31
+        1.7.3   Proyección de niveles de presión sonora para flujo vehicular en
+                receptores sensibles ................................................................................... 33
+        1.8     EVALUACIÓN ................................................................................................ 48
+        1.8.1   Proyecciones de niveles de presión sonora de fuentes fijas en receptores
+                sensibles ...................................................................................................... 48
+        1.8.2   Proyección de niveles de presión sonora en sectores de fauna .............. 49
+        1.8.3   Proyecciones de niveles de presión sonora por flujo vehicular en
+                receptores sensibles ................................................................................... 50
+        1.9     SÍNTESIS ...................................................................................................... 52
+        1.10    REFERENCIAS BIBLIOGRÁFICAS ............................................................... 53
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                                        Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                                     Página 1 de 53
+LISTADO DE TABLAS
+
+Tabla 1-1: Descripción de usos de suelo permitidos para cada tipo de zona según D.S. N°
+38/2011 MMA. ........................................................................................................................ 7
+Tabla 1-2: Niveles máximos permisibles de NPC según D.S. N° 38/2011 del MMA. ............... 8
+Tabla 1-3: Sensibilidad y rango de frecuencia para cada especie animal. .............................. 8
+Tabla 1-4: Efectos potenciales del ruido sobre la fauna. ......................................................... 9
+Tabla 1-5: Clasificación de zonas según grado de sensibilidad. ........................................... 11
+Tabla 1-6: Valores límites de exposición al ruido del tráfico vial, según la normativa de la
+Confederación Suiza Nº 814.41. ........................................................................................... 12
+Tabla 1-7: Resumen de entradas y salidas en proceso de cálculo del modelo SoundPLAN. 12
+Tabla 1-8: Ubicación y descripción de puntos de evaluación (receptores sensibles). ........... 16
+Tabla 1-9: Niveles máximos permisibles de NPC según el D.S. Nº 38/2011 del MMA. ......... 17
+Tabla 1-10: Niveles máximos permisibles de NPS para fauna, según la EPA - Effects of noise
+in wildlife and other animals. ................................................................................................. 18
+Tabla 1-11: Clasificación de Zonas para cada punto y niveles límite de inmisión descritos por
+la normativa OPB 814.41. ..................................................................................................... 18
+Tabla 1-12: Nivel de presión sonora de fuentes de ruido relevantes en superficie. ............... 20
+Tabla 1-13: Nivel de potencia acústica de fuentes de ruido relevantes en superficie. ........... 21
+Tabla 1-14: Flujos del Proyecto, fase de operación (sólo ida). .............................................. 24
+Tabla 1-15: Flujo vehicular utilizado en modelo acústico. ..................................................... 25
+Tabla 1-16: Distancias a acera y eje calzada de receptores. ................................................ 27
+Tabla 1-17: Nivel Proyectado en receptor sensible en dB(A). Operación Mina Alcaparrosa.. 31
+Tabla 1-18: Nivel Proyectado en receptor de fauna en dB. Operación Mina Alcaparrosa. .... 33
+Tabla 1-19: Nivel Proyectado en el receptor en dB(A). Operación del Proyecto.................... 47
+Tabla 1-20: Evaluación según D.S. Nº38/2011 del MMA. Periodo Diurno. ............................ 48
+Tabla 1-21: Evaluación según D.S. Nº38/2011 del MMA. Periodo Nocturno. ........................ 49
+Tabla 1-22: Evaluación según criterio EPA. .......................................................................... 49
+Tabla 1-23: Evaluación según OPB 814.41. Periodo Diurno. ................................................ 50
+Tabla 1-24: Evaluación según OPB 814.41. Periodo Nocturno. ............................................ 50
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                                     Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                                  Página 2 de 53
+LISTADO DE FIGURAS
+
+Figura 1-1: Umbrales de ruido para determinados efectos en aves. ..................................... 11
+Figura 1-2: Croquis que representa la propagación en infraestructura vial. ........................... 13
+Figura 1-3: Ubicación de los puntos de evaluación receptores sensibles. Vista general. ...... 14
+Figura 1-4: Ubicación de los puntos de evaluación receptores sensibles. Vista acercamiento.
+............................................................................................................................................. 15
+Figura 1-5: Rutas y caminos utilizados para transporte de mineral Fase operación del Proyecto.
+............................................................................................................................................. 22
+Figura 1-6: Rutas y caminos utilizados para transporte de personal, residuos e insumos fase
+operación del Proyecto ......................................................................................................... 23
+Figura 1-7: Flujo en rutas y caminos del modelo acústico. .................................................... 24
+Figura 1-8: Distancia entre puntos, acera y eje calzada. Calle Luis Villarroel. ....................... 25
+Figura 1-9: Distancia entre puntos, acera y eje calzada. Sector El Escorial. ......................... 26
+Figura 1-10: Distancia entre puntos, acera y eje calzada. Calle Pedro Aguirre Cerda........... 26
+Figura 1-11: Operación actual Mina Alcaparrosa. Vista general. ........................................... 29
+Figura 1-12: Operación actual Mina Alcaparrosa. Vista acercamiento receptores calles Pedro
+Aguirre Cerda, Luis Villarroel y sector garita escorial. ........................................................... 30
+Figura 1-13: Operación Mina Alcaparrosa. Puntos F1 y F2 Receptores de Fauna. ............... 32
+Figura 1-14: Operación flujo diurno operación proyecto Mina Alcaparrosa. Vista General. ... 34
+Figura 1-15: Operación flujo diurno proyecto Mina Alcaparrosa. Acercamiento 1 receptores
+calle Pedro Aguirre Cerda. .................................................................................................... 35
+Figura 1-16: Operación flujo diurno proyecto Mina Alcaparrosa. Acercamiento 2 receptor calle
+Pedro Aguirre Cerda. ............................................................................................................ 36
+Figura 1-17: Operación flujo diurno proyecto Mina Alcaparrosa. Acercamiento 3 receptores
+sector garita escorial. ............................................................................................................ 37
+Figura 1-18: Operación flujo diurno proyecto Mina Alcaparrosa. Acercamiento 4, receptores
+Calle Luis Villarroel, entre Miguel Lemeür y Margarita Rocco. .............................................. 38
+Figura 1-19: Operación flujo diurno proyecto Mina Alcaparrosa. Acercamiento 5, receptores
+cercanos a fundo Alcaparrosa. ............................................................................................. 39
+Figura 1-20: Operación flujo nocturno Fase operación Proyecto Mina Alcaparrosa. Vista
+general.................................................................................................................................. 41
+Figura 1-21: Operación flujo nocturno Fase operación Proyecto Mina Alcaparrosa.
+Acercamiento 1, receptores calle Pedro Aguirre Cerda......................................................... 42
+Figura 1-22: Operación flujo nocturno Fase operación Proyecto Mina Alcaparrosa.
+Acercamiento 2, receptor calle Pedro Aguirre Cerda. ........................................................... 43
+Figura 1-23: Operación flujo nocturno Fase operación Proyecto Mina Alcaparrosa.
+Acercamiento 3, receptores sector garita escorial. ................................................................ 44
+
+
+4840-0000-MA-EIA-001_1                                                                                                             Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                                          Página 3 de 53
+Figura 1-24: Operación flujo nocturno Fase operación Proyecto Mina Alcaparrosa.
+Acercamiento 4, receptores Calle Luis Villarroel, entre Miguel Lemeür y Margarita Rocco. .. 45
+Figura 1-25: Operación flujo nocturno Fase Operación Proyecto Mina Alcaparrosa.
+Acercamiento 5, receptores cercanos a fundo Alcaparrosa. ................................................. 46
+
+
+LISTADO DE FOTOGRAFÍAS
+
+Fotografía 1-1: Fuentes de ruido en superficie. ..................................................................... 19
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                       Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                    Página 4 de 53
+1     RUIDO
+
+1.1     INTRODUCCIÓN
+
+El presente documento, elaborado por Gerard Ingeniería Acústica SpA, contiene la modelación
+y evaluación acústica de la operación actual de Mina Alcaparrosa para el Proyecto “EIA
+Continuidad Operacional Mina Alcaparrosa”, (en adelante el Proyecto) de la Compañía
+Contractual Minera Ojos del Salado (CCMO), el cual se encuentra ubicado en la Comuna de
+Tierra Amarilla, Región de Atacama.
+
+La evaluación de ruido del Proyecto al interior de Mina Alcaparrosa considera el aporte
+exclusivo de la maquinaria y del funcionamiento de las principales instalaciones superficiales
+generadoras de ruido asociadas a la fase de operación propiamente tal al interior de Mina
+Alcaparrosa y por las actividades de transporte debido al flujo vehicular generado por la
+operación del Proyecto, contemplando para ello el periodo diurno y nocturno.
+
+Para el caso del transporte fuera de Mina Alcaparrosa la generación de ruido se circunscribe
+a los flujos de transporte de mineral en los Tramos Mina Alcaparrosa – Mina Candelaria y Mina
+Santos - Mina Candelaria y para el transporte del personal, residuos e insumos que se genera
+desde oficina Mina Santos – Mina Alcaparrosa y viceversa.
+
+Dado lo anterior , a definición del Área de Influencia (AI) para la componente ruido se ha
+establecido en función de la existencia de asentamientos humanos (receptores cuyos usos
+actuales son residencial, habitacional e industrial) y sectores o hábitats con relevancia de fauna
+que se encuentran cercanos a las áreas de emplazamiento del Proyecto y en los tramos donde
+se generará ruido por tránsito vehicular por los flujos del Proyecto, los que pudiesen verse
+afectados por un potencial cambio en los niveles de presión sonora a causa de las actividades
+de operación y cierre del Proyecto, materia que es tratada en el Capítulo 2 del presente
+Proyecto.
+
+En base a lo anterior, se realizarán proyecciones en un total de veintitrés (23) puntos, los
+mismos presentados en el Capítulo 3.3 Línea de Base Ruido del presente EIA, con el fin de
+evaluar el impacto acústico que el Proyecto genera. De ellos, veinte (20) corresponden a
+receptores asociados a asentamientos humanos, un (1) punto referencial relacionado con el
+monitoreo ambiental que Minera Candelaria realiza actualmente en la Estación Tierra Amarilla
+y dos (2) puntos para sectores o hábitats de fauna.
+
+
+1.2     OBJETIVOS
+
+1.2.1      Objetivo general
+
+Evaluar el impacto acústico actual de la operación de Mina Alcaparrosa en los sectores que
+podrían ser afectados por el Proyecto “EIA Continuidad Operacional Mina Alcaparrosa”, en
+alguna de sus fases.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                   Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                Página 5 de 53
+1.2.2       Objetivos específicos
+
+           Identificar los receptores sensibles a las futuras emisiones de ruido producidas por el
+            Proyecto, dentro del área de influencia (sectores sensibles más cercanos establecidos
+            en el Informe de Línea de base de Ruido del Proyecto y en base lo determinado en el
+            Capítulo 2 del presente EIA).
+
+           Identificar e indicar las principales fuentes emisoras de ruido participantes en la fase
+            de operación del Proyecto.
+
+           Efectuar una predicción de los niveles de ruido que se generarán en cada receptor, a
+            través de modelaciones computacionales.
+
+           Comparar los resultados modelados con los niveles máximos permitidos por las
+            normativas aplicables seleccionadas para tal efecto, evaluando su respectivo
+            cumplimiento.
+
+1.3        DESCRIPCIÓN DE PROYECTO
+
+El Proyecto “Continuidad Operacional Mina Alcaparrosa” considera la extensión de la vida útil
+del proyecto minero que actualmente se encuentra en operación (Res. Ex. N°003/2005), sin
+considerar nuevas obras o instalaciones, ni tampoco actividades distintas a las ya aprobadas.
+El Proyecto busca extender la vida útil del yacimiento en cinco años, con el objetivo de
+continuar con la explotación subterránea del mismo, en virtud de la confirmación de nuevos
+recursos mineros encontrados dentro de la misma propiedad minera que ampara la actual
+autorización ambiental, dando así continuidad operativa a la faena hasta el año 2022.
+
+Esta extensión de vida útil considera a su vez dar continuidad operacional al transporte de
+1.400 tpd de mineral proveniente de Mina Santos el que irá en su totalidad a Mina Candelaria,
+considerando para esto una optimización en el transporte de mineral que actualmente se lleva
+a Mina Alcaparrosa. El transporte de mineral se realizará por las rutas que se encuentran
+actualmente aprobadas ambientalmente.
+
+La optimización operacional en el transporte de 1.400 tpd de mineral, consistirá en transportar
+el mineral en su totalidad desde Mina Santos1 hasta el sector de descarga de mineral ubicado
+en el depósito de estériles Norte perteneciente a Compañía Contractual Minera Candelaria
+(CCMC), eliminando con ello el remanejo y el transporte de mineral que se efectúa actualmente
+entre Mina Santos y Mina Alcaparrosa. Según lo descrito en el Capítulo 1 Descripción de
+Proyecto esta actividad se realizará en periodo diurno.
+
+El Proyecto no incorpora nuevas obras o instalaciones, ni tampoco actividades distintas a las
+ya aprobadas ambientalmente y por esta razón no se considera una fase de construcción.
+Complementariamente, la operación mantendrá el método Sub Level Stoping para la
+explotación de la mina subterránea y el material estéril generado será usado en el relleno de
+las cámaras explotadas no requiriendo aumentar la capacidad del Botadero N°1, el cual será
+utilizado ocasionalmente para la disposición del material estéril.
+
+
+1
+    De acuerdo a lo descrito en el Capítulo 1 el mineral actualmente es transportado en camiones de 28 ton y para esta optimización
+    el transporte se realizará en camiones de mayor capacidad (45 ton).
+
+4840-0000-MA-EIA-001_1                                                                                                 Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                              Página 6 de 53
+1.4       METODOLOGÍA
+
+1.4.1       Normativa
+
+a)      Decreto Supremo Nº 38/2011 del Ministerio del Medio Ambiente
+
+El D.S. N° 38/2011 del MMA fue publicado en el diario oficial el 12 de junio de 2012. El objetivo
+de esta normativa es proteger la salud de la comunidad mediante el establecimiento de niveles
+máximos de inmisión de ruido generados por las fuentes emisoras de ruido definidas en su
+Artículo N° 6, punto 13.
+
+Las mediciones de ruido se efectuaron según lo dispuesto en su Artículo 16º, donde se señala
+que el equipo de medición se ubicará, en caso de ser posible, entre 1,2 y 1,5 metros sobre el
+nivel del piso y a 3,5 metros o más de cualquier estructura reflectante en caso de mediciones
+exteriores.
+
+Los límites máximos permitidos por la normativa están asociados a la zonificación acorde con
+el Instrumento de Planificación Territorial (IPT) respectivo. La siguiente tabla presenta las
+definiciones para cada zona:
+
+Tabla 1-1: Descripción de usos de suelo permitidos para cada tipo de zona según D.S.
+                                  N° 38/2011 MMA.
+       Tipo de Zona                                               Descripción
+                               Aquella zona definida en el IPT respectivo y ubicada dentro del límite urbano,
+            Zona I             que permite exclusivamente uso de suelo Residencial o bien este uso de suelo
+                               y alguno de los siguientes usos de suelo: Espacio Público y/o Área Verde.
+                               Aquella zona definida en el IPT respectivo y ubicada dentro del límite urbano,
+           Zona II
+                               que permite además los usos de la Zona I, Equipamiento a cualquier escala.
+                               Aquella zona definida en el IPT respectivo y ubicada dentro del límite urbano,
+           Zona III            que permite además de los usos de suelo de la Zona II, Actividades Productivas
+                               y/o de Infraestructura.
+                               Aquella zona definida en el IPT respectivo y ubicada dentro del límite urbano,
+           Zona IV             que permite sólo usos de suelo de Actividades Productivas y/o de
+                               Infraestructura.
+                               Aquella ubicada al exterior del límite urbano establecido en el Instrumento de
+         Zona Rural
+                               Planificación Territorial respectivo.
+                      Fuente: D.S. 38/2011 del Ministerio de Medio Ambiente, artículos 28°, 29°, 30°, 31° y 32°.
+
+
+Los Niveles de Presión Sonora Corregidos (NPC2) que se obtengan de la emisión no podrán
+exceder los valores presentados en la siguiente tabla, correspondientes a la zona en que se
+encuentra el receptor.
+
+
+
+
+2
+    Nivel de inmisión acústica obtenido a partir del procedimiento de medición y correcciones según el D.S. Nº 38/11 del MMA.
+
+4840-0000-MA-EIA-001_1                                                                                                Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                             Página 7 de 53
+     Tabla 1-2: Niveles máximos permisibles de NPC según D.S. N° 38/2011 del MMA.
+                                    Nivel de Presión Sonora Corregido (NPC) Máximo Permitido [dB(A)]
+      Tipo de Zona                           Periodo Diurno                        Periodo Nocturno
+                                           7:00 a 21:00 horas                      21:00 a 7:00 horas
+           Zona I                                  55                                      45
+          Zona II                                  60                                      45
+          Zona III                                 65                                      50
+          Zona IV                                  70                                      70
+                                    Menor nivel entre el Nivel de Ruido de Fondo +10 [dB], y el NPC máximo
+        Zona Rural
+                                                              permitido para Zona III
+                                          Fuente: D.S. 38/2011 del MMA, artículos 7° y 8°.
+
+
+El criterio para zona rural se aplicará en periodo diurno y nocturno de manera independiente.
+
+b)    Evaluación de efectos en la Fauna
+
+EPA - Effects of Noise on Wildlife and Other Animal
+
+En la Guía de Evaluación Ambiental: Componente Fauna Silvestre G-PR-GA-03 publicada por
+el Servicio Agrícola Ganadero (SAG) del Ministerio de Agricultura en 2012, en el punto 5.2,
+letra (g) se recomienda utilizar como referencia la EPA que establece como referencia un
+máximo de 85 dB para no generar efectos sobre fauna silvestre. A continuación, se muestran
+aspectos de este documento.
+
+Si bien el tema del efecto del ruido en la fauna silvestre, y la fauna en general, cuenta con una
+nutrida pero poco accesible bibliografía resultado de numerosas investigaciones y estudios
+elaborados por universidades y centros de estudio tanto de EEUU como de Europa, aún no
+existen normativas que regulen la emisión de fuentes de ruido a partir de la respuesta animal
+ante el ruido, con valores máximos para cada especie y sus características.
+
+En general, un efecto del ruido en la fauna se puede determinar por el grado al cual el ruido
+modifica las características propias del hábitat. El ruido tiene el potencial de afectar la fauna
+de distintas maneras, variando entre diversos tipos de animales. Investigaciones demuestran
+que el grado de reacción al ruido varía a menudo con la edad, el sexo, la estación, la situación,
+la exposición previa al ruido (habituación), el nivel del ruido, y el espectro de frecuencia.
+
+            Tabla 1-3: Sensibilidad y rango de frecuencia para cada especie animal.
+            Grupo de fauna                        Rango de frecuencia Hz                       Sensibilidad dB
+              Mamíferos                               < 10 a 150000                               Desde 20
+                Aves                                  100 a 8-10000                                 0 – 10
+               Reptiles                                 50 a 2000                                  40 – 50
+               Anfibios                                100 a 2000                                  10 – 60
+Fuente: United States Environmental Protection Agency (EPA); “Effects of Noise on Wildlife and Other Animals”, 1971 (Resumen de
+                                                        antecedentes).
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                              Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                           Página 8 de 53
+Los efectos potenciales del ruido sobre la fauna incluyen: daño auditivo, cambios fisiológicos
+y alteraciones del comportamiento. Estos efectos pueden ser de tipo primarios o secundarios.
+Los efectos primarios son efectos físicos directos al animal, en tanto que los secundarios son
+cambios indirectos que ocurren entre el animal y su ambiente. La Tabla 1-4 describe estos
+efectos más detalladamente.
+
+                         Tabla 1-4: Efectos potenciales del ruido sobre la fauna.
+    Tipo de efecto                       Primario                                      Secundario
+                               Pérdida de audición                    Cambio en relaciones depredador-presa
+ Auditivo
+                               Corrimiento de umbral                  Reducción en funcionamiento
+                               Tensión                                Capacidad reproductiva reducida
+ Fisiológico                   Cambio metabólico                      Sistema inmunológico debilitado
+                               Cambio hormonal                        Reducción en funcionamiento
+                                                                      Cambio en relaciones depredador-presa
+                               Enmascaramiento de señal
+                                                                      Reducción de población
+ Comportamiento
+                                                                      Migración y pérdida de hábitat
+                               Comportamiento evasivo
+                                                                      Interferencia en apareamiento
+Fuente: United States Environmental Protection Agency (EPA); “Effects of Noise on Wildlife and Other Animals”, 1971 (Resumen de
+                                                        antecedentes).
+
+
+Efectos Auditivos
+
+Los efectos auditivos se asocian a niveles de ruido muy altos (a menudo sobre los 90 dB que
+por lo general sólo existen bajo condiciones de laboratorio. Estos efectos implicarían pérdida
+auditiva o corrimiento de umbral, que son una sensibilidad al sonido reducida, similar a una
+pérdida auditiva parcial. Los corrimientos de umbral interfieren potencialmente con la
+comunicación y reducen la capacidad de funcionamiento de un animal.
+
+Efectos fisiológicos
+
+Los efectos fisiológicos, tales como cambios metabólicos y hormonales, a menudo se asocian
+con la tensión. La tensión en la fauna en su entorno natural es una respuesta difícil de
+cuantificar. Para la fauna, las reacciones de tensión son parte de la supervivencia y de una
+vida cotidiana, e implican lo que se refiere comúnmente como respuesta "lucha o vuela". Se
+comienza a ver efectos cuando esta reacción es inadecuada, como por ejemplo huir de un
+ruido que no representa una amenaza. Las reacciones inadecuadas agotan innecesariamente
+los recursos energéticos del animal, pudiendo aumentar su susceptibilidad, mayor tendencia
+a desarrollar enfermedades y en el caso de los depredadores llega a aumentar el hambre,
+tornándolos más agresivos.
+
+Efectos en el comportamiento
+
+Los cambios en los patrones de comportamiento normal son los efectos más evidentes del
+ruido en la fauna. Cuando el ruido se convierte en una intrusión desagradable en su hábitat,
+estos cambios incluyen alteraciones en la localización de hábitat (sectores de alimentación y
+descanso) y en los patrones de migración, así como en un comportamiento anormal que puede
+causar dificultad en el apareamiento y la supervivencia.
+
+
+4840-0000-MA-EIA-001_1                                                                                              Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                           Página 9 de 53
+En resumen, el ruido tiene el efecto mayor en la fauna que confía en gran medida en las
+señales auditivas para sobrevivir, siendo el contenido de frecuencia del ruido un factor de
+alteración para las especies que utilizan señales específicas para establecer apareamiento o
+territorio. El aumento en los niveles de ruido de fondo podrían interferir o enmascarar las
+señales de comunicación utilizadas en el apareamiento o en la supervivencia, lo que a la postre
+podría influenciar la actividad de apareamiento, distribuciones de población y detección de
+depredadores o presa. Los ruidos que asustan o hacen huir a la fauna pueden potencialmente,
+agotar los recursos del animal, resultando en una disminución de su funcionamiento y en una
+posibilidad de daño o lesión.
+
+Es importante, sin embargo, considerar que existen numerosos hábitats de la fauna en
+ambientes de alto nivel de ruido, tales como aeropuertos e instalaciones militares. Estas áreas
+a menudo se convierten en hábitats atractivos debido a que su uso humano es limitado y/o
+prohibido. Para las especies que emigran hacia estas áreas, la exposición al ruido puede ser
+menos significativa que el beneficio de aislamiento y hábitat que estas áreas proporcionan.
+
+Según la información recopilada a través de los estudios científicos disponibles, se pueden ver
+en las siguientes tablas los niveles de ruido en los cuales los animales sufren daños de algún
+tipo.
+                   Mamíferos                                             90 dB
+ Niveles de Ruido sobre los 90 dB es más probable que generen efectos adversos en mamíferos y
+ están asociados a gran número de conductas como retiro de la zona de la fuente de ruido, inmovilidad,
+ o una respuesta fuertemente asustadiza. Niveles de ruido bajo los 90 dB, normalmente causan
+ efectos adversos menores. Estudios de laboratorio en animales domésticos mamíferos han indicado
+ que las respuestas conductuales varían de acuerdo al tipo de ruido y a su nivel, y que los animales
+ parecen aclimatarse a algún tipo de alteraciones.
+              Fuente: Anthony et al. 1959; Bond et al. 1963; Ames y Arehart 1072; Espmark et al. 1974; Ames 1978.
+
+
+                       Roedores                                                         85 - 105 dB
+ Investigaciones efectuadas por Moller (1978) y Borg (1979,1981) demostraron que roedores en
+ ambientes donde estaban expuestos a niveles de presión sonora de entre 85 y 105 dB por 10 horas
+ al día, durante la mayor parte de sus vidas, no mostraban ningún cambio significativo en la presión
+ de sangre, peso corporal, consumo de agua, tiempo de vida o enfermedades. Excediendo estos
+ niveles se podrían presentar efectos adversos.
+             Fuente: Borg E and AR Moller (1978) Noise and blood pressure: Effect on lifelong exposure in the rat.
+
+
+                      Aves                                              85 dB
+ Reporte del comité del “problema del ruido” estableció que para asustar a aves, de forma que
+ abandonan el área, era necesario generar un nivel de ruido de 85 dB medidos en el oído del ave.
+ Por otro lado, en muchas aves que tienen umbrales de audición similares a los de los humanos, se
+ ha demostrado que incurren en pérdida auditiva producto de niveles de ruido de entre 95 a 100 dB.
+     Fuente: Marler, 1973 “Effect of continuous noise on avian hearing and development, proceeding of the National Academy of
+                                                             Sciences”.
+
+
+                      Reptiles                                             95 dB
+ Bondello et al. (1979) experimentó con lagartos en laboratorio, llegando a la conclusión que sobre los
+ 95 [dB(A)] de 510 segundos de exposición se generaba una pérdida auditiva.
+ Fuente: Bondello, 1979 “Effect of dune buggy sound on the telencephalic auditory evokes response in the Mojave fringe-toed lizard”.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                                   Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                               Página 10 de 53
+En atención a lo anterior, se considera que la fauna estará apropiadamente resguardada con
+un nivel igual o inferior a 85 dB, el cual será utilizado como máximo permitido en la evaluación
+de fauna.
+
+                Figura 1-1: Umbrales de ruido para determinados efectos en aves.
+
+
+
+
+                              Fuente: Newman, Steven; Beattie Kristy; “Aviation Noise Effects”, 1985.
+
+
+c)     Evaluación de fuentes móviles
+
+NORMA SUIZA OPB 814.41
+
+Debido a que en Chile no existe norma específica para emisiones acústicas generadas por
+fuentes móviles, se hace referencia a la Normativa de la Confederación Suiza OPB 814.41.
+Dicha normativa plantea un valor límite de inmisión para zonas con distintos grados de
+sensibilidad, los cuales se definen a continuación.
+
+                   Tabla 1-5: Clasificación de zonas según grado de sensibilidad.
+     Zona de sensibilidad                                         Características
+                                      Zona que requiere una protección elevada contra el ruido, especialmente
+             Grado I
+                                      zonas de conservación.
+                                      Zonas donde ninguna actividad molesta está permitida, especialmente
+            Grado II                  zonas habitacionales, así como aquellas reservadas a la construcción e
+                                      instalaciones públicas.
+                                      Zonas donde se admiten actividades moderadamente molestas,
+            Grado III
+                                      especialmente en zonas habitacionales, artesanales y agrícolas.
+                                      Zonas donde se permiten actividades molestas, especialmente zonas
+            Grado IV
+                                      industriales.
+                                                Fuente: Norma Suiza OPB 814.41.
+
+
+La siguiente tabla muestra los valores límites de exposición al ruido según el grado de
+sensibilidad de la zona evaluada.
+
+4840-0000-MA-EIA-001_1                                                                                     Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                 Página 11 de 53
+Tabla 1-6: Valores límites de exposición al ruido del tráfico vial, según la normativa de
+                           la Confederación Suiza Nº 814.41.
+                                                                   Valor límite de inmisión [dB(A)]
+            Grado de sensibilidad
+                                                                   Día                         Noche
+                           I                                       55                            45
+                          II                                       60                            50
+                         III                                       65                            55
+                         IV                                        70                            60
+                                                Fuente: Norma Suiza OPB 814.41.
+
+
+1.4.2       Proyección de niveles de ruido
+
+La metodología de modelación de ruido generado por maquinaria e instalaciones se basa en
+la normativa ISO 9613-2, la que utiliza los principios de atenuación divergente, junto a
+atenuación extra introducida por obstáculos y atenuación por aire.
+
+El modelo contempla el aporte exclusivo generado por las fuentes del Proyecto en evaluación,
+en base a información de ubicación espacial de fuentes proporcionado por el mandante.
+
+El software de simulación computacional utilizado corresponde a SoundPLAN v7.4, el cual
+incorpora variables físicas del entorno y características acústicas de las fuentes sonoras.
+
+La temperatura se fijó en 10º C y la humedad relativa en 70%, constituyendo un escenario
+conservador, debido a la baja atenuación de la propagación de la onda sonora debido a estos
+efectos meteorológicos. Además, la norma de cálculo utilizada considera siempre la velocidad
+del viento entre 1 y 5 [m/s]3, en dirección de las fuentes de ruido hacia los receptores, es decir,
+a favor de la propagación (escenario conservador). En la siguiente tabla se muestra un
+resumen da las variables de entrada y salida esperadas en el modelo.
+
+          Tabla 1-7: Resumen de entradas y salidas en proceso de cálculo del modelo
+                                       SoundPLAN.
+                                                Ítem                                   Descripción
+                           Topografía                                     Cotas de terreno
+                           Ubicación de fuentes de ruido                  Puntos, áreas o líneas de emisión
+        Entradas           Ubicación de receptores                        Puntos de inmisión
+          (Input)                                   Existentes            Cotas de Terreno / Viviendas
+                           Obstáculos
+                                                    Introducidos          -
+                           Algoritmo de cálculo                           ISO 9613, parte 1 y 2
+                                                                          Mapas de propagación sonora
+         Salidas
+                           Niveles de Presión Sonora modelados            Niveles de Presión Sonora en puntos de
+         (Output)
+                                                                          inmisión (Receptores)
+                                                    Fuente: SoundPLAN v7.4.
+
+
+
+3
+    ISO 9613-2:1996, Meteorological conditions, página 3.
+
+4840-0000-MA-EIA-001_1                                                                                      Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                  Página 12 de 53
+Por otro lado, para la modelación del flujo vehicular, el cálculo se efectúa de acuerdo a la
+normativa alemana RLS-90, la que se divide en dos partes. La primera de ellas se refiere al
+descriptor principal de la línea de emisión de una carretera, llamado LME25, y que corresponde
+al nivel de inmisión producido por una carretera en un punto situado a 25 [m] del eje central y
+a 4 [m] sobre el nivel del suelo.
+
+La predicción de este descriptor (LME25) utiliza como variables básicas la cantidad de
+vehículos livianos y pesados, la velocidad de los mismos y el tipo de superficie por el que
+circulan.
+
+La segunda parte de la norma se refiere al cálculo de propagación sonora desde la línea de
+emisión, utilizando el LME25 como dato de entrada, el cual es calculado según la primera parte
+de la norma.
+
+La normativa RLS-90 fragmenta la línea de emisión como pequeños segmentos, tomando
+cada uno de ellos como una fuente puntual. Esto permite emular el comportamiento de una
+fuente lineal mediante varias fuentes puntuales.
+
+Las siguientes ilustraciones contienen croquis que ejemplifican la propagación de una línea de
+emisión en conjunto con las atenuaciones en [dB] que se generan al incrementar la distancia
+entre fuente – receptor.
+
+          Figura 1-2: Croquis que representa la propagación en infraestructura vial.
+
+
+
+
+                                          Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+Esto se utilizó tanto para el flujo vehicular que circulará al interior del área de emplazamiento
+del Proyecto, al cual aplica el D.S. 38/2011 del MMA, como para el flujo exterior que circule
+por vías públicas, para el cual se utilizará la normativa de referencia OPB 814.41.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                      Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                  Página 13 de 53
+1.5     PUNTOS DE EVALUACIÓN
+
+En esta sección se entrega la ubicación y descripción de los puntos de evaluación, que
+corresponden a los mismos receptores definidos en el informe de Línea de base de Ruido del
+Proyecto (Capítulo 3.3).
+
+Si bien se distinguen entre puntos receptores sensibles (amarillo) y puntos de evaluación flujo
+vehicular (turquesa), las proyecciones y evaluaciones tanto de fuentes fijas como para flujo
+vehicular se realizaron para todos los receptores sensibles.
+
+Figura 1-3: Ubicación de los puntos de evaluación receptores sensibles. Vista general.
+
+
+
+
+                                          Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                      Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                  Página 14 de 53
+       Figura 1-4: Ubicación de los puntos de evaluación receptores sensibles. Vista
+                                       acercamiento.
+
+
+
+
+                                          Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                      Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                  Página 15 de 53
+    Tabla 1-8: Ubicación y descripción de puntos de evaluación (receptores sensibles).
+                                                                                                    Coordenadas UTM
+    Receptores                            Descripción                         Uso efectivo       Datum WGS 84 Huso 19J
+                                                                                                    Este        Norte
+        1           Vivienda de 1 piso ubicada en fundo Alcaparrosa.           Residencial          374.413         6.960.770
+
+        2           Vivienda de 1 piso ubicado en calle Luis Rivera #
+                                                                               Residencial          374.738         6.960.925
+                    002.
+        3           Vivienda de 1 piso ubicado en Sector Alto
+                                                                               Residencial          374.688         6.961.125
+                    Meléndez, camino a Alcaparrosa.
+        4           Vivienda de 1 piso ubicada en pasaje Mons.
+                                                                               Residencial          374.847         6.961.636
+                    Miguel Lemeür # 01
+        5           Planta de áridos Buitrón "Fundo el Buitrón" 1 piso
+                                                                                 Industrial         374.737         6.962.279
+                    a un costado de Ruta C-35.
+        6           Punto Base (Estación Meteorológica de
+                                                                               Referencial          374.905         6.960.233
+                    Candelaria Avda. Lemeür).
+                    Vivienda de 1 piso, ubicada en Miguel Lemeür
+        6'                                                                     Habitacional         374.901         6.960.265
+                    #311.
+                    Vivienda de 1 piso, abandonada y deshabitada
+        7           ubicada en Miguel Lemeür #306. Sector con                        *              374.879         6.960.274
+                    pantalla acústica4
+                    Patio de vivienda de 1 piso, abandonada y
+        7'          deshabitada ubicada en Miguel Lemeür #306.                       *              374.860         6.960.275
+                    Sector con pantalla acustica4.
+                    Vivienda de 1 piso, ubicada en Margarita Rocco
+        8                                                                      Habitacional         374.828         6.960.275
+                    #305. Sector con pantalla acustica4.
+                    Patio de vivienda de 1 piso, ubicada en Margarita
+        8'                                                                     Habitacional         374.843         6.960.274
+                    Rocco #305. Sector con pantalla acustica4.
+                    Vivienda de 1 piso, ubicada en Gonzalo Zavala
+        9                                                                      Habitacional         375.173         6.960.198
+                    Guggiana #781. Receptor con pandereta5.
+                    Vivienda de 1 piso, ubicada en Gonzalo Zavala
+       10                                                                      Habitacional         375.117         6.960.212
+                    Guggiana #725. Receptor con pandereta5.
+                    Vivienda de 1 piso, ubicada en Gonzalo Zavala
+       11                                                                      Habitacional         375.052         6.960.224
+                    Guggiana #657. Receptor con pandereta5.
+                    Vivienda 2 pisos, ubicada en Pedro Aguirre Cerda
+       12                                                                      Habitacional         375.077         6.960.517
+                    #641.
+                    Vivienda 1 piso, ubicada en Pedro Aguirre Cerda
+       13                                                                      Habitacional         375.114         6.960.799
+                    #137.
+                    Vivienda y taller de 1 piso, ubicada en Pedro
+       14                                                                      Habitacional         375.104         6.960.696
+                    Aguirre Cerda S/N.
+                    Patio de vivienda de 1 piso, abandonada y
+       15                                                                            *              374.846         6.960.308
+                    deshabitada ubicada en Luis Villarroel S/N.
+                    Vivienda de 1 piso, ubicada en Margarita Rocco
+       16                                                                      Habitacional         374.833         6.960.314
+                    #295.
+                    Vivienda de 1 piso, ubicada en Chacra Amelia
+       17                                                                      Habitacional         374.518         6.960.655
+                    S/N.
+                    Vivienda de 1 piso, ubicada en Parcela Santa
+       18                                                                      Habitacional         374.649         6.960.267
+                    Clara.
+       F1           Punto ubicado en las cercanías de ducto de                Sector hábitat
+                                                                                                    373.546         6.961.298
+                    ventilación Sur, minera Alcaparrosa.                         fauna
+       F2           Punto ubicado en las cercanías de ducto de                Sector hábitat
+                                                                                                    374.139         6.961.717
+                    ventilación Norte, minera Alcaparrosa.                       fauna
+             Fuente: Gerard Ingeniería Acústica SpA 2017. Coordenadas obtenidas en terreno. * Vivienda abandonada
+
+
+
+4
+  La pantalla acústica en este receptor corresponde a una medida de mitigación de un compromiso asociado a la RCA 006-1999
+  Modificación Proyecto Alcaparrosa, en que el titular construyó una pandereta como barrera física, con el fin de atenuar el ruido
+  al interior de las viviendas localizadas en Av. Miguel Lemeür y Luis Villarroel.
+5
+  Esta pandereta ha sido construida por el Titular del Proyecto y funciona a modo de pantalla acústica.
+
+4840-0000-MA-EIA-001_1                                                                                                Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                            Página 16 de 53
+1.5.1      Máximos permitidos
+
+1.5.1.1 Decreto Supremo Nº 38/2011 del Ministerio del Medio Ambiente
+
+En el presente acápite se presentan los límites máximos definidos para cada receptor
+identificado en la Tabla anterior y que corresponden a los mismos puntos del informe de Línea
+de Base de Ruido del Proyecto. Estos valores se determinaron en función de los límites
+definidos por el D. S. Nº 38/2011 del MMA. En relación con la homologación descrita en la
+Tabla 1-1 continuación, se entregan los máximos permitidos para cada punto muestreado.
+
+   Tabla 1-9: Niveles máximos permisibles de NPC según el D.S. Nº 38/2011 del MMA.
+                            Zonificación según              Periodo diurno                 Periodo nocturno
+     Punto de
+                            D.S. Nº 38/2011 del          NPC Máximo permitido            NPC Máximo permitido
+     medición
+                                   MMA                          [dB(A)]                         [dB(A)]
+           1                    Zona Rural                        51                              49
+           2                      Zona III                        65                              50
+           3                      Zona III                        65                              50
+           4                      Zona III                        65                              50
+           5                    Zona Rural                        65                              47
+           6                      Zona III                        65                              50
+          6'                      Zona III                        65                              50
+           7                      Zona III                        65                              50
+          7'                      Zona III                        65                              50
+           8                      Zona III                        65                              50
+          8'                      Zona III                        65                              50
+           9                      Zona III                        65                              50
+          10                      Zona III                        65                              50
+          11                      Zona III                        65                              50
+          12                      Zona III                        65                              50
+          13                      Zona III                        65                              50
+          14                      Zona III                        65                              50
+          15                      Zona III                        65                              50
+          16                      Zona III                        65                              50
+          17                    Zona Rural                        59                              50
+          18                    Zona Rural                        58                              50
+                                          Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+En la Tabla 1-9 se aprecia que para el periodo diurno los máximos permitidos varían entre 51
+y 65 dB(A), mientras que para el periodo nocturno estos varían entre 47 y 50 dB(A).
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                   Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                               Página 17 de 53
+1.5.1.2 Evaluación de efectos en la Fauna - EPA - Effects of Noise on Wildlife and
+        Other Animals
+
+Para los puntos de interés de fauna aplica la Guía de Evaluación Ambiental: Componente
+sauna silvestre. G-PR-GA-03 publicada por el Servicio Agrícola Ganadero (SAG) del Ministerio
+de Agricultura en 2012, en donde en el punto 5.2, letra (g) recomienda utilizar como referencia
+el criterio del documento de la EPA.
+
+A continuación, se presenta la Tabla 1-10 con los máximos de referencia para los dos (2)
+puntos seleccionados de fauna.
+
+Tabla 1-10: Niveles máximos permisibles de NPS para fauna, según la EPA - Effects of
+                         noise in wildlife and other animals.
+                        Punto de evaluación                               Nivel criterio dB
+
+                                     F1                                           85
+                                     F2                                           85
+                                          Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+Tal como se aprecia en la tabla anterior, los puntos de fauna tendrán un máximo de referencia
+de 85 [dB], esto aplicará tanto para el periodo diurno, como nocturno.
+
+
+1.5.1.3 Norma Suiza OPB 814.41
+
+Para la evaluación de flujo vehicular, se considerará la Zona de Sensibilidad descrita por la
+normativa OPB 814.41 como Grado III para todos los puntos, donde se admiten actividades
+moderadamente molestas, especialmente en zonas habitacionales, artesanales y agrícolas.
+
+En la Tabla 1-11 se indican los valores máximos de referencia para cada receptor sensible.
+
+      Tabla 1-11: Clasificación de Zonas para cada punto y niveles límite de inmisión
+                           descritos por la normativa OPB 814.41.
+     Punto de             Grado de sensibilidad                       Valor límite de inmisión [dB(A)]
+    evaluación             según OPB 814.41                           Día                       Noche
+         1                         III                                65                          55
+         2                         III                                65                          55
+         3                         III                                65                          55
+         4                         III                                65                          55
+         5                         III                                65                          55
+         6                         III                                65                          55
+        6’                         III                                65                          55
+         7                         III                                65                          55
+        7'                         III                                65                          55
+         8                         III                                65                          55
+        8'                         III                                65                          55
+         9                         III                                65                          55
+        10                         III                                65                          55
+
+
+4840-0000-MA-EIA-001_1                                                                                      Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                  Página 18 de 53
+     Punto de             Grado de sensibilidad                       Valor límite de inmisión [dB(A)]
+    evaluación             según OPB 814.41                           Día                       Noche
+        11                         III                                65                          55
+        12                         III                                65                          55
+        13                         III                                65                          55
+        14                         III                                65                          55
+        15                         III                                65                          55
+        16                         III                                65                          55
+        17                         III                                65                          55
+        18                         III                                65                          55
+                                          Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+De la tabla anterior, se observa que los valores límite de inmisión definidos por la normativa
+de referencia serán de 65 [dB(A)] para el día y 55 [dB(A)] para la noche.
+
+
+1.6     DATOS DE ENTRADA AL MODELO ACÚSTICO
+
+1.6.1      Fuentes de ruido para D.S. 38/2011 del MMA
+
+La operación actual es imperceptible en los receptores sensibles definidos para la evaluación
+ambiental del Proyecto, debido a que el tránsito vehicular enmascara las emisiones sonoras
+de la faena Mina Alcaparrosa, por lo tanto para cumplir con el D.S. N° 38/2011 del MMA se
+realizará la proyección de los niveles de la operación actual de las maquinarias de mayor
+generación de ruido ubicadas en la superficie del yacimiento.
+
+Las siguientes fotografías muestran los sectores más relevantes respecto de la generación de
+emisiones de ruido.
+
+                                Fotografía 1-1: Fuentes de ruido en superficie.
+
+
+
+
+             Ventiladores chimenea central                                           Medición a 195 m
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                      Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                  Página 19 de 53
+         Ventilador chimenea extracción sur                                          Medición a 112 m
+
+
+
+
+                       Cargador Frontal                                               Medición a 35 m
+                                          Fuente: Gerard Ingeniería Acústica SpA 2016.
+
+
+La Tabla 1-12 contiene la información registrada en terreno, con la distancia a las fuentes de
+ruido, los resultados por bandas de octava de dicha medición y el NPSeq en dB(A) de la misma.
+
+     Tabla 1-12: Nivel de presión sonora de fuentes de ruido relevantes en superficie.
+                                                                     NPS en [dB(A)] por bandas de                NPSeq
+                                                    Distancia                octava en Hz
+                Fuente de ruido                                                                                   en
+                                                      en m
+                                                                  63 125 250 500 1k 2k 4k 8k                     dB(A)
+ Ventiladores chimenea central                          195       34 38 45 47 53 49 39 29                         56
+ Ventilador chimenea extracción sur                     112       42 48 52 54 57 55 49 32                         61
+ Cargador Frontal                                        35       51 58 63 64 72 63 57 47                         74
+                      Fuente: Gerard Ingeniería Acústica SpA 2016, en base a registros medidos en terreno.
+
+
+Estos valores fueron ingresados al modelo acústico, y mediante iteraciones del modelo de
+ruido inicial, se logra obtener un nivel de potencia acústica (Lw) de las fuentes sonoras
+registradas, utilizando los valores medidos para calibrar. A continuación, se presentan los
+valores resultantes de potencia acústica para cada una de las fuentes relevantes en la
+superficie del yacimiento.
+
+
+
+4840-0000-MA-EIA-001_1                                                                                          Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                      Página 20 de 53
+   Tabla 1-13: Nivel de potencia acústica de fuentes de ruido relevantes en superficie.
+                                                       Lw en dB(A) por bandas de octava en Hz                      Lw
+               Fuente de ruido                      63   125 250 500        1     2      4     8                   en
+                                                    Hz   Hz    Hz     Hz   kHz kHz kHz kHz                        dB(A)
+ Ventiladores chimenea central                      80   91    101 108 110 105          98    91                    113
+ Ventilador chimenea de extracción sur              91       99     105     106      111     105     102     88     114
+ Cargador Frontal                                   90       97     102     103      110     102      96     86     112
+                      Fuente: Gerard Ingeniería Acústica SpA 2016, en base a registros medidos en terreno.
+
+
+Es importante precisar que debido a la naturaleza del Proyecto, que consiste en una
+continuidad operacional de un proyecto existente, no contempla una fase de construcción
+asociada al mismo.
+
+Para el tránsito vehicular al interior del área de emplazamiento del Proyecto, se aplicó el mismo
+flujo vehicular detallado en la sección a continuación.
+
+1.6.2      Fuentes de ruido móviles para Normativa de Referencia (OPB 814.41)
+
+Para el tránsito vehicular que se desplaza fuera del área de emplazamiento del Proyecto, por
+medio de vías públicas, se consideró lo descrito en la Figura 1-5 y en la Tabla 1-14,
+presentadas a continuación.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                          Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                      Página 21 de 53
+                       Figura 1-5: Rutas y caminos utilizados para transporte de mineral Fase operación del Proyecto.
+
+
+
+
+                                                             Fuente: ARCADIS, 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                                     Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                                 Página 22 de 53
+      Figura 1-6: Rutas y caminos utilizados para transporte de personal, residuos e insumos fase operación del Proyecto
+
+
+
+
+                                                      Fuente: ARCADIS, 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                              Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                          Página 23 de 53
+En la siguiente Tabla se presentan los flujos del Proyecto.
+
+                     Tabla 1-14: Flujos del Proyecto, fase de operación (sólo ida).
+                                                                                         Viajes de camiones
+                                   Flujos
+                                                                                Viajes/día             Viajes/hr
+    Transporte de mineral
+       Tramo Mina Alcaparrosa – Mina Candelaria                                    70                        3
+       Tramo Mina Santos – Mina Candelaria                                         32                        3
+    Transporte de personal, residuos e insumos
+       Tramo Oficinas Mina Santos – Mina Alcaparrosa
+        - Camiones (agua potable, humectación, insumos
+                                                                                    24                        2
+            y residuos)
+        - Buses (transporte personal)                                               15                    56
+        - Vehículos livianos (automóviles, camionetas y
+                                                                                    152                       6
+            furgones)
+    Total Flujos Proyecto fase de operación                                         293
+                                                     Fuente: ARCADIS, 2016.
+
+
+En los siguientes diagramas y tablas se presentan los flujos utilizados para el modelo acústico.
+
+                        Figura 1-7: Flujo en rutas y caminos del modelo acústico.
+
+
+
+
+                                          Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+
+
+6
+    Considerando que sería el flujo máximo horario que se pudiera dar.
+
+4840-0000-MA-EIA-001_1                                                                                       Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                   Página 24 de 53
+                        Tabla 1-15: Flujo vehicular utilizado en modelo acústico.
+                  Flujo diurno,              Flujo nocturno,            Velocidad en
+                                                                                           Descripción tipo de
+ Tramo              Veh/hora                     Veh/hora               Km/h (Diurno
+                                                                                                  flujo
+              Livianos Pesados             Livianos Pesados              y nocturno)
+                                                                                         Transporte de personal,
+     1             11              2            0             0                50        residuos    e    insumos
+                                                                                         (diurno)
+                                                                                         Transporte Mineral de
+     2              0              3            0             0                50
+                                                                                         Santos a CCMC (diurno)
+                                                                                         Transporte de personal,
+                                                                                         residuos e insumos y
+     3             11              5            0             0                50
+                                                                                         transporte de mineral de
+                                                                                         Santos a CCMC (diurno)
+                                                                                         Transporte de personal,
+                                                                                         residuos    e    insumos
+                                                                                         (diurno) y transporte de
+     4             11              8            0             0                50
+                                                                                         mineral      de      Mina
+                                                                                         Alcaparrosa a CCMC (24
+                                                                                         horas)
+                                                                                         Transporte Mineral de
+     5              0              3            0             3                50        Mina     Alcaparrosa    a
+                                                                                         CCMC (24 horas)
+
+A continuación se entrega la distancia a los puntos, considerando la vía más cercana y la
+distancia a la acera y al eje de la calzada. Los siguientes diagramas muestran los puntos
+cercanos a calle Luis Villarroel, población El Escorial y calle Pedro Aguirre Cerda.
+
+         Figura 1-8: Distancia entre puntos, acera y eje calzada. Calle Luis Villarroel.
+
+
+
+
+                                          Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+
+4840-0000-MA-EIA-001_1                                                                                    Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                Página 25 de 53
+          Figura 1-9: Distancia entre puntos, acera y eje calzada. Sector El Escorial.
+
+
+
+
+                                          Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+   Figura 1-10: Distancia entre puntos, acera y eje calzada. Calle Pedro Aguirre Cerda.
+
+
+
+
+                                          Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+4840-0000-MA-EIA-001_1                                                                      Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                  Página 26 de 53
+                       Tabla 1-16: Distancias a acera y eje calzada de receptores.
+         Punto                Distancia acera, en metros.           Distancia a eje calzada, en metros
+           1                              163                                       177
+           2                              527                                       530
+           3                              507                                       510
+           4                              827                                       830
+           5                             1.197                                     1.200
+           6                               35                                        40
+           6’                              10                                        15
+           7                                6                                         9
+           7'                               6                                         9
+           8                                6                                         9
+           8'                               6                                         9
+           9                               12                                        17
+          10                               12                                        17
+          11                               20                                        25
+          12                              144                                       149
+          13                               97                                       100
+          14                              142                                       145
+          15                               18                                        25
+          16                               18                                        25
+          17                              131                                       135
+          18                              142                                       145
+                                          Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+Para efectos de la modelación, los camiones y los buses fueron considerados como vehículos
+pesados, la velocidad máxima de circulación se fijó en 50 Km/h, se consideró la utilización de
+vías asfaltadas en los tramos dentro de la ciudad y camino de tierra compactado en el tramo
+interior de Mina Santos.
+
+Por otro lado y dado la optimización que contempla el presente Proyecto las proyecciones han
+sido realizadas sin el transporte remanejo de mineral que actualmente se realiza en Mina
+Alcaparrosa y considerando que el transporte de mineral de Mina Santos a Mina Candelaria
+se realiza en forma directa y en camiones de mayor capacidad, de 28 ton que se realiza
+actualmente aumenta a 45 ton.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                      Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                  Página 27 de 53
+1.7     RESULTADOS
+
+A continuación se presentan los resultados de los niveles de ruido proyectados en los
+receptores identificados, generados por las maquinarias e instalaciones involucradas en las
+actividades productivas del Proyecto.
+
+Los resultados se entregan mediante tablas de valores y mapas de propagación sonora cuya
+coloración está referida a una altura de 1,5 m del suelo.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                             Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                         Página 28 de 53
+1.7.1      Proyección de niveles de presión sonora fuentes fijas en receptores sensibles
+
+                                          Figura 1-11: Operación actual Mina Alcaparrosa. Vista general.
+
+
+
+
+                                                         Fuente: Gerard Ingeniería Acústica SpA 2017
+
+
+
+4840-0000-MA-EIA-001_1                                                                                        Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                    Página 29 de 53
+Figura 1-12: Operación actual Mina Alcaparrosa. Vista acercamiento receptores calles Pedro Aguirre Cerda, Luis Villarroel y
+                                                  sector garita escorial.
+
+
+
+
+                                             Fuente: Gerard Ingeniería Acústica SpA 2017..
+
+
+4840-0000-MA-EIA-001_1                                                                                             Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                         Página 30 de 53
+        Tabla 1-17: Nivel Proyectado en receptor sensible en dB(A). Operación Mina
+                                       Alcaparrosa.
+                             Punto                            NPSeq proyectado, en dB(A)
+                                1                                              45
+                                2                                              45
+                                3                                              48
+                                4                                              49
+                                5                                              45
+                                6                                              38
+                               6’                                              37
+                                7                                              23
+                               7'                                              34
+                                8                                              34
+                               8'                                              38
+                                9                                              35
+                               10                                              35
+                               11                                              35
+                               12                                              25
+                               13                                              26
+                               14                                              39
+                               15                                              23
+                               16                                              28
+                               17                                              45
+                               18                                              24
+                                          Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+1.7.2      Proyección de niveles de presión sonora fuentes fijas en sectores de fauna
+
+En el siguiente mapa se proyectan los niveles de ruido en dB, sin ponderación en frecuencia.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                        Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                    Página 31 de 53
+                                   Figura 1-13: Operación Mina Alcaparrosa. Puntos F1 y F2 Receptores de Fauna.
+
+
+
+
+                                                          Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+4840-0000-MA-EIA-001_1                                                                                               Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                           Página 32 de 53
+Tabla 1-18: Nivel Proyectado en receptor de fauna en dB. Operación Mina Alcaparrosa.
+                            Punto                               NPSeq proyectado, en dB
+
+                               F1                                             64
+                               F2                                             59
+                                          Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+1.7.3      Proyección de niveles de presión sonora para flujo vehicular en receptores
+           sensibles
+
+En los siguientes mapas de ruido se presentan los resultados producto del flujo vehicular, tanto
+para periodo diurno como nocturno.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                       Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                   Página 33 de 53
+                            Figura 1-14: Operación flujo diurno operación proyecto Mina Alcaparrosa. Vista General.
+
+
+
+
+                                                        Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                                   Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                               Página 34 de 53
+     Figura 1-15: Operación flujo diurno proyecto Mina Alcaparrosa. Acercamiento 1 receptores calle Pedro Aguirre Cerda.
+
+
+
+
+                                               Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                             Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                         Página 35 de 53
+       Figura 1-16: Operación flujo diurno proyecto Mina Alcaparrosa. Acercamiento 2 receptor calle Pedro Aguirre Cerda.
+
+
+
+
+                                                Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                              Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                          Página 36 de 53
+        Figura 1-17: Operación flujo diurno proyecto Mina Alcaparrosa. Acercamiento 3 receptores sector garita escorial.
+
+
+
+
+                                                Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                                Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                            Página 37 de 53
+     Figura 1-18: Operación flujo diurno proyecto Mina Alcaparrosa. Acercamiento 4, receptores Calle Luis Villarroel, entre
+                                              Miguel Lemeür y Margarita Rocco.
+
+
+
+
+                                                Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                                Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                            Página 38 de 53
+ Figura 1-19: Operación flujo diurno proyecto Mina Alcaparrosa. Acercamiento 5, receptores cercanos a fundo Alcaparrosa.
+
+
+
+
+                                             Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                           Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                       Página 39 de 53
+Para el periodo nocturno se presenta la vista general y es importante destacar que según se
+visualiza en los mapas de propagación el acercamiento a los receptores (1 y 17) corresponden
+a los que tendran un potencial efecto del tránsito nocturno (Ruta desde Mina Alcaparrosa a
+Mina Candelaria, producto del flujo 24 horas del mineral). El punto 1 se ubica a 177 m de la
+ruta a Candelaria, y el punto 17 a 145 m de la misma. Los acercamiento a los demás puntos
+se presentan a modo referencial.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                              Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                          Página 40 de 53
+                      Figura 1-20: Operación flujo nocturno Fase operación Proyecto Mina Alcaparrosa. Vista general.
+
+
+
+
+                                                     Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                                    Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                                Página 41 de 53
+ Figura 1-21: Operación flujo nocturno Fase operación Proyecto Mina Alcaparrosa. Acercamiento 1, receptores calle Pedro
+                                                     Aguirre Cerda.
+
+
+
+
+                                            Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                          Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                      Página 42 de 53
+   Figura 1-22: Operación flujo nocturno Fase operación Proyecto Mina Alcaparrosa. Acercamiento 2, receptor calle Pedro
+                                                      Aguirre Cerda.
+
+
+
+
+                                             Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                            Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                        Página 43 de 53
+Figura 1-23: Operación flujo nocturno Fase operación Proyecto Mina Alcaparrosa. Acercamiento 3, receptores sector garita
+                                                        escorial.
+
+
+
+
+                                            Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                           Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                       Página 44 de 53
+  Figura 1-24: Operación flujo nocturno Fase operación Proyecto Mina Alcaparrosa. Acercamiento 4, receptores Calle Luis
+                                     Villarroel, entre Miguel Lemeür y Margarita Rocco.
+
+
+
+
+                                             Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                           Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                       Página 45 de 53
+ Figura 1-25: Operación flujo nocturno Fase Operación Proyecto Mina Alcaparrosa. Acercamiento 5, receptores cercanos a
+                                                   fundo Alcaparrosa.
+
+
+
+
+                                            Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                         Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                     Página 46 de 53
+       Tabla 1-19: Nivel Proyectado en el receptor en dB(A). Operación del Proyecto.
+                                         Periodo diurno                                Periodo nocturno
+         Punto                                                                     NPSeq proyectado, en dB(A
+                                   NPSeq proyectado, en dB(A)
+             1                                    38                                          33
+             2                                    35                                          28
+             3                                    34                                          27
+             4                                    28                                          21
+             5                                    22                                          15
+             6                                    46                                          26
+            6’                                    55                                          23
+             7                                    55                                           9
+            7'                                    47                                          24
+             8                                    47                                          16
+            8'                                    56                                          27
+             9                                    50                                          19
+            10                                    49                                          20
+            11                                    50                                          21
+            12                                    43                                           7
+            13                                    42                                           6
+            14                                    43                                          23
+            15                                    51                                          23
+            16                                    44                                          16
+            17                                    42                                          34
+            18                                    40                                          16
+                                          Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+Respecto a los puntos de ruido que se encuentran en el sector escorial (puntos 9, 10 y 11) son
+los que presentan valores bajos en la modelación producto que la pandereta contigua a las
+viviendas que se encuentran aledañas a la garita escorial atenúa las emisiones de ruido
+generado por el tránsito vehicular de los camiones de mineral y otros vehículos menores. Esta
+misma situación ocurre para el sector de Luis Villarroel (puntos 7, 7’, 8 y 8’), donde existe una
+pantalla acústica en este sector, la cual corresponde a una medida de mitigación de un
+compromiso asociado a la RCA 006/1999 Modificación Proyecto Alcaparrosa, en que el titular
+construyó una pandereta como barrera física, con el fin de atenuar el ruido al interior de las
+viviendas localizadas en Av. Miguel Lemeür y Luis Villarroel.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                    Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                                Página 47 de 53
+1.8     EVALUACIÓN
+
+La evaluación del ruido generada por las fuentes asociadas al proyecto Continuidad
+operacional Mina Alcaparrosa se presenta en las siguientes tablas para los receptores
+sensibles (asentamientos humanos) y sectores sensibles de fauna para el periodo diurno y
+nocturno.
+
+1.8.1       Proyecciones de niveles de presión sonora de fuentes fijas en receptores
+            sensibles
+
+             Tabla 1-20: Evaluación según D.S. Nº38/2011 del MMA. Periodo Diurno.
+                                                                                         Evaluación según
+                     NPSeq proyectado en               NPC Máximo Permitido en
+      Punto                                                                              D.S. Nº 38/2011 del
+                    dB(A). Aporte exclusivo             dB(A). Periodo Diurno
+                                                                                                MMA.
+        1                           45                                51                       Cumple
+        2                           45                                65                       Cumple
+        3                           48                                65                       Cumple
+        4                           49                                65                       Cumple
+        5                           45                                65                       Cumple
+        6                           38                                65                       Cumple
+       6’                           37                                65                       Cumple
+        7                           23                                65                       Cumple
+       7'                           34                                65                       Cumple
+        8                           34                                65                       Cumple
+       8'                           38                                65                       Cumple
+        9                           35                                65                       Cumple
+       10                           35                                65                       Cumple
+       11                           35                                65                       Cumple
+       12                           25                                65                       Cumple
+       13                           26                                65                       Cumple
+       14                           39                                65                       Cumple
+       15                           23                                65                       Cumple
+       16                           28                                65                       Cumple
+       17                           45                                59                       Cumple
+       18                           24                                58                       Cumple
+                                          Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                  Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                              Página 48 de 53
+            Tabla 1-21: Evaluación según D.S. Nº38/2011 del MMA. Periodo Nocturno.
+                                                                                         Evaluación según
+                     NPSeq proyectado en               NPC Máximo Permitido en
+    Punto                                                                                D.S. Nº 38/2011 del
+                    dB(A). Aporte exclusivo             dB(A). Periodo Nocturno
+                                                                                                MMA.
+        1                           45                                49                       Cumple
+        2                           45                                50                       Cumple
+        3                           48                                50                       Cumple
+        4                           49                                50                       Cumple
+        5                           45                                47                       Cumple
+        6                           38                                50                       Cumple
+       6’                           37                                50                       Cumple
+        7                           23                                50                       Cumple
+       7'                           34                                50                       Cumple
+        8                           34                                50                       Cumple
+       8'                           38                                50                       Cumple
+        9                           35                                50                       Cumple
+       10                           35                                50                       Cumple
+       11                           35                                50                       Cumple
+       12                           25                                50                       Cumple
+       13                           26                                50                       Cumple
+       14                           39                                50                       Cumple
+       15                           23                                50                       Cumple
+       16                           28                                50                       Cumple
+       17                           45                                50                       Cumple
+       18                           24                                50                       Cumple
+                                          Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+De la Tabla 1-20 y Tabla 1-21 se observa el cumplimiento tanto en periodo diurno, como
+nocturno de los valores proyectados para presión sonora producida por maquinarias e
+instalaciones (fijas) involucradas en las actividades productivas del Proyecto, para todos los
+receptores sensibles (cuyos usos corresponden a residencial, habitacional, industrial, y
+referencial) seleccionados.
+
+
+1.8.2       Proyección de niveles de presión sonora en sectores de fauna
+
+                                   Tabla 1-22: Evaluación según criterio EPA.
+                    NPSeq proyectado en dB.
+    Punto                                               Nivel Criterio EPA en dB            Evaluación
+                       Aporte exclusivo
+       F1                     64                                      85                      Cumple
+       F2                     59                                      85                      Cumple
+                                          Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+En la tabla anterior se observa que los valores proyectados para los puntos de fauna se
+encuentran por debajo del nivel criterio indicado por la EPA.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                  Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                              Página 49 de 53
+1.8.3       Proyecciones de niveles de presión sonora por flujo vehicular en receptores
+            sensibles
+
+                      Tabla 1-23: Evaluación según OPB 814.41. Periodo Diurno.
+                     NPSeq proyectado en               NPC Máximo Permitido en
+    Punto                                                                                Evaluación
+                    dB(A). Aporte exclusivo             dB(A). Periodo Diurno
+        1                     38                                  65                      Cumple
+        2                     35                                  65                      Cumple
+        3                     34                                  65                      Cumple
+        4                     28                                  65                      Cumple
+        5                     22                                  65                      Cumple
+        6                     46                                  65                      Cumple
+       6’                     55                                  65                      Cumple
+        7                     55                                  65                      Cumple
+       7'                     47                                  65                      Cumple
+        8                     47                                  65                      Cumple
+       8'                     56                                  65                      Cumple
+        9                     50                                  65                      Cumple
+       10                     49                                  65                      Cumple
+       11                     50                                  65                      Cumple
+       12                     43                                  65                      Cumple
+       13                     42                                  65                      Cumple
+       14                     43                                  65                      Cumple
+       15                     51                                  65                      Cumple
+       16                     44                                  65                      Cumple
+       17                     42                                  65                      Cumple
+       18                     40                                  65                      Cumple
+                                          Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+                    Tabla 1-24: Evaluación según OPB 814.41. Periodo Nocturno.
+                     NPSeq proyectado en               NPC Máximo Permitido en
+    Punto                                                                                Evaluación
+                    dB(A). Aporte exclusivo             dB(A). Periodo Nocturno
+        1                     33                                   55                     Cumple
+        2                     28                                   55                     Cumple
+        3                     27                                   55                     Cumple
+        4                     21                                   55                     Cumple
+        5                     15                                   55                     Cumple
+        6                     26                                   55                     Cumple
+       6’                     23                                   55                     Cumple
+        7                      9                                   55                     Cumple
+       7'                     24                                   55                     Cumple
+        8                     16                                   55                     Cumple
+       8'                     27                                   55                     Cumple
+        9                     19                                   55                     Cumple
+       10                     20                                   55                     Cumple
+       11                     21                                   55                     Cumple
+       12                      7                                   55                     Cumple
+
+4840-0000-MA-EIA-001_1                                                                             Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                         Página 50 de 53
+                     NPSeq proyectado en               NPC Máximo Permitido en
+    Punto                                                                                Evaluación
+                    dB(A). Aporte exclusivo             dB(A). Periodo Nocturno
+       13                      6                                   55                     Cumple
+       14                     23                                   55                     Cumple
+       15                     23                                   55                     Cumple
+       16                     16                                   55                     Cumple
+       17                     34                                   55                     Cumple
+       18                     16                                   55                     Cumple
+                                          Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+De la Tabla 1-23 y Tabla 1-24 se concluye que se cumple a cabalidad con la normativa de
+referencia, tanto en periodo diurno como nocturno de los valores proyectados para presión
+sonora por flujo vehicular, para todos los receptores sensibles seleccionados.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                             Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                         Página 51 de 53
+1.9     SÍNTESIS
+
+Se realizaron proyecciones de ruido de la Continuidad Operacional Mina Alcaparrosa, en
+receptores sensibles identificados, cuyos usos corresponden principalmente a residencial,
+habitacional, industrial y referencial que se encuentran en sectores sensibles, tanto para
+asentamientos humanos como para fauna, en las cercanías del área de emplazamiento en los
+tramos donde se generará ruido por tránsito vehicular producto de los flujos del Proyecto.
+
+La evaluación de ruido del Proyecto al interior de Mina Alcaparrosa consideró el aporte
+exclusivo de la maquinaria y del funcionamiento de las principales instalaciones superficiales
+generadoras de ruido, asociadas a la fase de operación propiamente tal al interior de Mina
+Alcaparrosa y por las actividades de transporte debido al flujo vehicular generado por la
+operación del Proyecto en los tramos Mina Alcaparrosa - Mina Candelaria y Mina Santos -
+Mina Candelaria, contemplando para ello las proyecciones en el periodo diurno y nocturno
+(según correspondiera). Dicha evaluación considera las proyecciones sin el remanejo de
+mineral que actualmente se realiza desde Mina Santos a Mina Alcaparrosa y considerando el
+transporte de mineral desde Mina Santos a Mina Candelaria en camiones de mayor capacidad.
+
+Los receptores identificados correspondieron a un total de veintitrés (23) puntos, los mismos
+presentados en el Capítulo 3.3 Línea de Base Ruido del presente EIA, con el fin de evaluar el
+impacto acústico que el Proyecto genera. De ellos, veinte (20) asociados a receptores de
+asentamientos humanos, un (1) punto referencial relacionado con el monitoreo ambiental que
+Minera Candelaria realiza actualmente en la Estación Tierra Amarilla y dos (2) puntos para
+sectores o hábitats de fauna.
+
+En función de los valores obtenidos en la Línea de Base del Proyecto, se establecieron los
+máximos permitidos para el D.S. Nº 38/2011 del MMA en cada punto de evaluación indicados
+en la sección 1.5.1.1.
+
+Para el caso de los puntos relacionados a hábitat de fauna y en función a lo señalado en la
+Guía de Evaluación Ambiental: Componente Fauna Silvestre G-PR-GA-03 publicada por el
+Servicio Agrícola Ganadero (SAG) del Ministerio de Agricultura en 2012, se utilizan los valores
+de referencia establecidos por el criterio de la EPA, que establece un máximo de 85 dB para
+no generar efectos sobre la fauna silvestre.
+
+Para la evaluación de flujo vehicular en caminos públicos, se utilizó la normativa de referencia
+OPB 814.41, Normativa Suiza, la cual establece valores límite de inmisión, de acuerdo a lo
+descrito en el capítulo 1.5.1.3. Para los sectores de interés de flujo vehicular, principalmente
+los puntos 7. 7’, 8, 8’, 9, 10 y 11, que se ubican en calle Luis Villarroel, es importante mencionar
+la existencia de panderetas, las que actúan a modo de barreras acústicas. Estas fueron
+construidas por el mandante y disminuyen el nivel de ruido al que están expuestos a los niveles
+de ruido del Proyecto, sector garita escorial y receptores ubicados en calle Luis Villarroel.
+
+Los resultados obtenidos en las modelaciones fueron comparados con los límites máximos
+establecidos según el D.S. 38/2011 del MMA, la Guía SAG y la normativa de referencia OPB
+814.41, constatando que la operación del Proyecto, cumple con lo establecido por las
+normativas, tanto nacional como normativas de referencia utilizadas, para el periodo diurno y
+nocturno.
+
+
+
+4840-0000-MA-EIA-001_1                                                                     Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                                 Página 52 de 53
+1.10 REFERENCIAS BIBLIOGRÁFICAS
+
+          IEC 61672-1:2002, Electroacoustic – Sound Level Meters – Part 1: Specifications.
+
+          Decreto Supremo Nº 38/2011 del Ministerio del Medio Ambiente: Establece Norma de
+           Ruido generados para fuentes que indica, elaborada a partir de la revisión del Decreto
+           Nº 146, de 1997, Ministerio Secretaria General de la República.
+
+          Guía de evaluación ambiental: Componente Fauna Silvestre. G-PR-GA-03 publicada
+           por el SAG del Ministerio de Agricultura, Gobierno de Chile en 2012.
+
+          ISO 9613-2:1996, Acoustics -- Attenuation of sound during propagation outdoors -- Part
+           2: General method of calculation.
+
+          Software Designers & Consulting Engineers for Noise Control & Environmental Protection
+           SoundPLAN v7.0– User Manual.
+
+          RLS-90: Richtlinien für den Lärmschutz an Straben, 1990. (RLS-90: Directrices para la
+           protección contra el ruido en las carreteras, 1990)
+
+          Ordonnance sur la Protection Contre le Bruit (ordenanzas sobre la Protección Contra
+           el Ruido), OPB 814.41, Suiza, 1986.
+
+
+
+
+           PATRICIO PRIEDE SÁNCHEZ                           MAX GLISSER DONOSO
+     INGENIERO CIVIL EN SONIDO Y ACÚSTICA             INGENIERO CIVIL EN SONIDO Y ACÚSTICA
+              JEFE DE PROYECTO                                 GERENTE TÉCNICO
+       GERARD INGENIERÍA ACÚSTICA SPA.                  GERARD INGENIERÍA ACÚSTICA SPA.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                   Marzo, 2017
+Anexo 4-B - Estudio de Impacto Acústico                                               Página 53 de 53
+

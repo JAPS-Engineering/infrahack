@@ -1,0 +1,582 @@
+{
+ "entidad": "SEREMI Energia",
+ "estadisticas": {
+  "observaciones": 27,
+  "proyectos_con_observaciones": 8,
+  "proyectos_analizados": 11,
+  "obs_por_proyecto": 3.4,
+  "por_ronda": {
+   "1": 24,
+   "2": 3
+  },
+  "gravedad": {
+   "media": 25,
+   "baja": 2
+  },
+  "pct_reiteracion": 4,
+  "componentes": [
+   [
+    "energia_cambio_climatico",
+    25
+   ],
+   [
+    "general",
+    2
+   ]
+  ],
+  "capitulos": [
+   [
+    "descripcion_proyecto",
+    16
+   ],
+   [
+    "contingencias",
+    6
+   ],
+   [
+    "linea_base",
+    2
+   ],
+   [
+    "compromisos_voluntarios",
+    2
+   ],
+   [
+    "ppdr",
+    1
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    9
+   ],
+   [
+    "Energia",
+    9
+   ],
+   [
+    "Saneamiento",
+    5
+   ],
+   [
+    "Fabriles",
+    2
+   ],
+   [
+    "Hidraulica",
+    2
+   ]
+  ],
+  "normas": [
+   [
+    "DS 298/2005",
+    1
+   ],
+   [
+    "DS 160/2008",
+    1
+   ],
+   [
+    "DS 101/2013",
+    1
+   ],
+   [
+    "DS 138/2016",
+    1
+   ],
+   [
+    "DS 34/2019",
+    1
+   ],
+   [
+    "DS 109",
+    1
+   ],
+   [
+    "DS 08",
+    1
+   ],
+   [
+    "DS 109 art. 13",
+    1
+   ],
+   [
+    "Criterios de evaluación para el efecto sombra intermitente en parques eólicos (SEA)",
+    1
+   ],
+   [
+    "Guía Técnica Alemana",
+    1
+   ],
+   [
+    "Agenda de Energía 2022–2026, Eje 4",
+    1
+   ],
+   [
+    "Política Energética 2050",
+    1
+   ]
+  ],
+  "obras": [
+   [
+    "línea de transmisión",
+    4
+   ],
+   [
+    "aerogeneradores",
+    3
+   ],
+   [
+    "planta desalinizadora",
+    2
+   ],
+   [
+    "parque solar fotovoltaico",
+    2
+   ],
+   [
+    "líneas de alta tensión",
+    1
+   ],
+   [
+    "líneas de transmisión",
+    1
+   ],
+   [
+    "grupos electrógenos",
+    1
+   ],
+   [
+    "suministro de combustible",
+    1
+   ],
+   [
+    "líneas de transmisión eléctrica",
+    1
+   ],
+   [
+    "obras de ampliación instalaciones eléctricas",
+    1
+   ],
+   [
+    "mantenimiento y retiro de líneas de transmisión",
+    1
+   ],
+   [
+    "consumo de electricidad",
+    1
+   ]
+  ],
+  "pas": []
+ },
+ "cobertura_pct": 100,
+ "checklist": [
+  {
+   "titulo": "Plan de contingencias energéticas",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿El plan de contingencias describe medidas de prevención y emergencia ante fallas internas de generación y transmisión, desperfectos en aerogeneradores y líneas, y respaldo energético para continuidad operacional?",
+   "que_revisar": "El plan debe contemplar fallas internas de generación/transmisión, desperfectos en aerogeneradores (construcción y operación), desperfectos en líneas de transmisión, canales de comunicación con autoridad competente y sistemas de respaldo ante desastres o interrupciones eléctricas.",
+   "senales_de_alerta": "Plan de contingencias incompleto; ausencia de medidas para etapa constructiva; falta de respaldo energético o canales de comunicación.",
+   "normas": "Normativa de seguridad y contingencia energética",
+   "gravedad_tipica": "media",
+   "aplica_a": "Energía, saneamiento, proyectos con operación continua",
+   "observaciones": 4,
+   "proyectos": 2,
+   "sectores": [
+    "Energia",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Describir medidas de prevención ante fallas internas en generación y transmisión, e indicar canales de comunicación con la Superintendencia de Electricidad y Combustibles",
+     "cita": "Describir las acciones o medidas de prevención que minimicen interrupciones de servicios en caso de fallas internas en la generación y transmisión de la energía eléctrica, e indicar los canales de comunicación con la Autoridad competente"
+    },
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Implementar medidas de prevención y emergencia ante desperfectos en aerogeneradores también para la etapa constructiva (Tablas 8-16 y 8-32)",
+     "cita": "se solicita que también se implemente este tipo de medidas para la etapa constructiva, reforzando las acciones de prevención"
+    },
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Incluir medidas de prevención y acciones ante desperfectos en la línea de transmisión eléctrica de 15 km",
+     "cita": "No se observan medidas de prevención y acciones ante desperfectos en la línea de transmisión eléctrica de 15 kilómetros de longitud"
+    }
+   ]
+  },
+  {
+   "titulo": "Eficiencia energética en operación",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿El proyecto evalúa e implementa medidas de eficiencia energética en toda la operación (bombeo, distribución, tratamiento, redes, gestión de presión)?",
+   "que_revisar": "El EIA debe incorporar medidas de eficiencia energética en toda la cadena del servicio o operación, no solo en parte de ella.",
+   "senales_de_alerta": "Eficiencia energética limitada a un solo componente; ausencia de medidas de optimización de redes, presión o tratamiento.",
+   "normas": "Normativa de eficiencia energética; guías de eficiencia energética",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, saneamiento, proyectos con operación energética continua",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Detallar medidas de eficiencia energética en la distribución de agua potable (redes, presión, pérdidas).",
+     "cita": "no se proporcionan detalles específicos sobre medidas concretas de eficiencia energética en la distribución de agua potable"
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "2",
+     "resumen": "Incorporar compromisos de eficiencia energética en el sistema de distribución de agua potable (sectorización, control de presión, gestión de pérdidas).",
+     "cita": "Se sugiere incorporar compromisos complementarios en esta línea, en concordancia con el Eje 4 de la Agenda de Energía 2022–2026"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar e implementar medidas de eficiencia energética en toda la operación",
+     "cita": "es importante evaluar e implementar medidas que permiten hacer más eficiente el consumo de energía en toda la operación"
+    }
+   ]
+  },
+  {
+   "titulo": "Afectaciones a infraestructura energética existente",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿El EIA evalúa las posibles afectaciones sobre la operación e infraestructura de proyectos energéticos existentes (centrales operativas, en construcción o en pruebas)?",
+   "que_revisar": "El EIA debe evaluar afectaciones sobre la operación e infraestructura de proyectos energéticos asociados y centrales operativas, en construcción o en pruebas, en el área de influencia.",
+   "senales_de_alerta": "No se evalúan afectaciones a centrales o infraestructura energética existente; omisión de interferencias con proyectos en construcción o pruebas.",
+   "normas": "Normativa de planificación energética; RCA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Hidráulica, energía, proyectos en área de influencia de infraestructura energética",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Energia",
+    "Hidraulica"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Indicar si se evaluaron afectaciones sobre operación e infraestructura de proyectos energéticos asociados",
+     "cita": "Se solicita al titular indicar si se evaluaron posibles afectaciones (indicando las consideraciones al respecto) sobre la operación o infraestrauctura relacionada a los siguientes proyectos: Obras de restitución de agua de la Central Las La"
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "2",
+     "resumen": "Evaluar posibles afectaciones sobre la operación de infraestructura eléctrica e hidroeléctrica en el área de influencia.",
+     "cita": "Se reitera la solicitud de evaluar posibles afectaciones sobre la operación de infraestructura relacionada a los siguientes proyectos en el área de influencia: Línea de transmisión eléctrica Alto Maipo – Florida 2x110 kV; Central hidroeléct"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Examinar e informar si existen obras de generación intervenidas, incluidas renovables en construcción o pruebas",
+     "cita": "se solicita examinar e informar si existen obras de generación que puedan ser intervenidas por el proyecto, considerando centrales de energías renovables en etapa de construcción, así como en pruebas o que recientemente han comenzado a inye"
+    }
+   ]
+  },
+  {
+   "titulo": "Líneas de transmisión existentes y RCA",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿El EIA identifica las líneas de transmisión existentes o proyectadas que podrían verse afectadas o modificadas por el proyecto y describe los procedimientos de coordinación y contingencia asociados a su relocalización?",
+   "que_revisar": "El EIA debe identificar líneas de transmisión existentes con RCA, indicar si modificarán su trazado, considerarlas en la línea base y describir procedimientos de coordinación y planes de contingencia para su relocalización.",
+   "senales_de_alerta": "Ausencia de identificación de líneas de transmisión existentes con RCA; línea base que no incluye infraestructura eléctrica existente; falta de procedimientos de coordinación o contingencia para relocalización.",
+   "normas": "Reglamento de Seguridad de Instalaciones Eléctricas; RCA; normativa de planificación energética",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, proyectos que cruzan o afectan infraestructura eléctrica",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Informar procedimientos de relocalización de líneas AT, coordinaciones y planes de contingencia",
+     "cita": "se solicita informar sobre los procedimientos correspondientes inherentes a este tipo de faenas, como ser coordinaciones entre empresas, y con la Autoridad, y planes de contingencia asociados, entre otros."
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar la no inclusión de la línea 1x110 kV Cardones-Refugio en la línea base",
+     "cita": "se solicita justificar la no inclusión de la Línea 1x110 kV Cardones - Refugio (Maricunga), la cual deberá modificar cierta parte de su actual trazado, ubicado en el sector Mina."
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Informar si las otras dos líneas eléctricas cuentan con RCA y considerarlas si es así",
+     "cita": "se solicita informar si las otras dos líneas eléctricas que modificarán sus trazados cuentan con RCA. De contar con RCA, se debe hacer la misma consideración del punto anterior."
+    }
+   ]
+  },
+  {
+   "titulo": "Reglamento seguridad instalaciones eléctricas",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿Las obras eléctricas de alta y media tensión, las instalaciones de consumo en baja tensión y el mantenimiento/retiro de líneas eléctricas cumplen el reglamento de seguridad de instalaciones eléctricas?",
+   "que_revisar": "El EIA debe indicar el cumplimiento del reglamento de seguridad para obras de alta/media tensión, baja tensión, y para mantenimiento y retiro de líneas (art. 13).",
+   "senales_de_alerta": "Ausencia de referencias al reglamento de seguridad; omisión de obligaciones de mantenimiento y retiro de líneas.",
+   "normas": "Reglamento de Seguridad de Instalaciones Eléctricas (incl. art. 13)",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería y proyectos con infraestructura eléctrica",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Construcción de 9 LTE debe cumplir Reglamento de Seguridad de Instalaciones Eléctricas DS 109",
+     "cita": "Reglamento de Seguridad de las Instalaciones Eléctricas -Decreto 109. Este Decreto incluye 17 pliegos técnicos y aplica a redes de Alta, media tensión"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Obras de ampliación deben cumplir Reglamento de Seguridad de Instalaciones de Consumo DS 08",
+     "cita": "Reglamento de Seguridad de las Instalaciones de Consumo de Energía Eléctrica- Decreto 08. Este Decreto incluye 19 pliegos técnicos y aplica a Instalaciones de consumo en baja tensión"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Mantenimiento y retiro de líneas de transmisión debe considerar artículo 13 DS 109",
+     "cita": "En relación con lo descrito en punto 7.5.2.1.5 Mantenimiento de líneas eléctricas y lo indicado en correlación al retiro de LTE, tener presente el Artículo 13 del Reglamento de Seguridad de las Instalaciones Eléctricas - DS 109"
+    }
+   ]
+  },
+  {
+   "titulo": "Fuentes renovables y ERNC",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿El proyecto evalúa la incorporación de fuentes renovables o compromisos ERNC dado el potencial local y la continuidad operacional?",
+   "que_revisar": "El EIA debe evaluar sistemas fotovoltaicos u otras fuentes renovables, considerando potencial local, resiliencia energética y continuidad operacional.",
+   "senales_de_alerta": "No se evalúan fuentes renovables pese a potencial local; ausencia de compromisos ERNC o de resiliencia energética.",
+   "normas": "Normativa de energías renovables no convencionales (ERNC)",
+   "gravedad_tipica": "media",
+   "aplica_a": "Saneamiento, proyectos con potencial solar o eólico",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Incorporar sistemas fotovoltaicos para alimentar parte o totalidad de la planta desalinizadora.",
+     "cita": "Se recomienda la incorporación de sistemas fotovoltaicos para alimentar parte o la totalidad de las operaciones de la planta desalinizadora."
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "2",
+     "resumen": "Evaluar integrar energía solar fotovoltaica en etapas futuras como mitigación de emisiones indirectas o respaldo operacional.",
+     "cita": "se recomienda evaluar la posibilidad de integrar energía solar fotovoltaica en etapas futuras"
+    }
+   ]
+  },
+  {
+   "titulo": "Líneas de servicio y gasoductos afectadas",
+   "componente": "general",
+   "pregunta": "¿El EIA considera las líneas de servicio y gasoductos existentes o proyectados que podrían verse afectadas por la construcción y operación del proyecto?",
+   "que_revisar": "El EIA debe identificar líneas de servicio y gasoductos existentes/proyectados, evaluar afectaciones y contemplar riesgos en planes de emergencia y contingencias.",
+   "senales_de_alerta": "Ausencia de identificación de líneas de servicio o gasoductos; planes de emergencia que no consideran riesgos sobre infraestructura energética existente.",
+   "normas": "Normativa de infraestructura de servicios; reglamentos de gasoductos",
+   "gravedad_tipica": "media",
+   "aplica_a": "Fabriles y proyectos que atraviesan infraestructura de servicios",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Fabriles"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Considerar puntos georreferenciados de líneas de servicio y gasoducto que comprometen la entregabilidad de gas natural.",
+     "cita": "Para efecto de la presente EIA, el titular deberá tener en consideración los puntos georreferenciados de las líneas de servicio 18\", gasoducto de 20\", y poliducto de 8\"..."
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Incluir la información de líneas de servicio en los planes de emergencia y contingencias para no comprometer el suministro.",
+     "cita": "Los planes de emergencia deben contemplar esta información, estableciendo los planes de riesgos y contingencias, de manera de no comprometer el suministro..."
+    }
+   ]
+  },
+  {
+   "titulo": "Sombra intermitente y control operativo",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿El EIA describe los procedimientos de desconexión/conexión de aerogeneradores bajo control operativo por sombra intermitente y estima la energía dejado de producir por esas detenciones?",
+   "que_revisar": "El EIA debe describir procedimientos de desconexión/conexión, número de aerogeneradores bajo ese régimen y estimar la energía no producida por detenciones y reconexiones.",
+   "senales_de_alerta": "No se detallan procedimientos de control operativo por sombra intermitente; ausencia de estimación de energía perdida.",
+   "normas": "Normativa de operación de parques eólicos; normas de control operativo",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos eólicos",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Energia"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Describir procedimientos de desconexión y conexión de aerogeneradores bajo sistema de control operativo por sombra intermitente e indicar cuáles y cuántos aerogeneradores estarían bajo este régimen",
+     "cita": "se solicita describir los procedimientos de desconexión y conexión para volver a generar energía, además de indicar cuales y cuantos aerogeneradores se encontrarían bajo este régimen"
+    },
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Estimar la energía que se dejaría de producir por las detenciones y procedimientos de conexión de aerogeneradores con control operativo por sombras intermitentes",
+     "cita": "se solicita estimar la energía que se dejaría de producir, producto de las detenciones y procedimientos de conexión de los aerogeneradores"
+    }
+   ]
+  },
+  {
+   "titulo": "Certificación grupos electrógenos <500 kW",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿Los grupos electrógenos nuevos inferiores a 500 kW cuentan con Certificación de Aprobación vigente?",
+   "que_revisar": "El EIA debe indicar la existencia y vigencia de la Certificación de Aprobación de los grupos electrógenos nuevos menores a 500 kW.",
+   "senales_de_alerta": "No se menciona la certificación de grupos electrógenos pequeños; ausencia de antecedentes de aprobación vigente.",
+   "normas": "Normativa de certificación de grupos electrógenos",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería y proyectos con grupos electrógenos auxiliares",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Grupos electrógenos <500 kW nuevos deben contar con Certificación de Aprobación",
+     "cita": "Los grupos electrógenos de potencia inferior de 500 Kw, en caso de ser nuevo, deberá contar con su correspondiente Certificación de Aprobación emitida por un Organismo de Certificación autorizado"
+    }
+   ]
+  },
+  {
+   "titulo": "Seguridad de combustibles líquidos",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿El suministro y almacenamiento de combustibles líquidos cumple el reglamento de seguridad vigente?",
+   "que_revisar": "El EIA debe demostrar el cumplimiento del reglamento de seguridad vigente para el suministro y almacenamiento de combustibles líquidos (tanques, ductos, accesorios, medidas de seguridad).",
+   "senales_de_alerta": "No se describen las condiciones de almacenamiento o suministro de combustibles; ausencia de cumplimiento normativo.",
+   "normas": "Reglamento de seguridad de almacenamiento y transporte de combustibles",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, proyectos con consumo de combustibles líquidos",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Suministro de combustible debe cumplir reglamento de seguridad de combustibles",
+     "cita": "debe considerar el cumplimiento de: D.S. Nº160 de 2008... Reglamento de Seguridad para las Instalaciones y Operaciones de Producción y Refinación, Transporte, Almacenamiento, Distribución y Abastecimiento de Combustibles Líquidos"
+    }
+   ]
+  },
+  {
+   "titulo": "Infraestructura de combustibles atravesada",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿El proyecto evalúa los riesgos y contingencias frente a infraestructura energética de combustibles atravesada?",
+   "que_revisar": "El EIA debe evaluar riesgos y contingencias ante infraestructura de combustibles atravesada (oleoductos, gasoductos, terminales).",
+   "senales_de_alerta": "No se evalúan riesgos sobre infraestructura de combustibles; omisión de medidas de contingencia.",
+   "normas": "Normativa de seguridad de infraestructura de combustibles",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos que atraviesan infraestructura de combustibles",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Energia"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Evaluar planes de prevención de riesgos y contingencias frente a infraestructura de combustibles atravesada (gasoducto Troncal Paso Jama – Crucero)",
+     "cita": "Infraestructura energética asociada a combustibles que es atravesada por el proyecto. Se solicita tener en consideración dicha infraestructura, por ejemplo el gasoducto Troncal Paso Jama – Crucero. En este sentido, se deben evaluar los plan"
+    }
+   ]
+  },
+  {
+   "titulo": "Políticas energéticas aplicables",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿El análisis de las políticas energéticas aplicables considera los propósitos, pilares, objetivos y metas del documento, incluyendo almacenamiento de energía?",
+   "que_revisar": "El análisis debe considerar propósitos, pilares, objetivos y metas de las políticas energéticas aplicables, incluyendo almacenamiento de energía.",
+   "senales_de_alerta": "Análisis de políticas energéticas superficial o incompleto; omisión de almacenamiento de energía.",
+   "normas": "Políticas energéticas nacionales y regionales",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos energéticos",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Energia"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Parque Fotovoltaico Cristaria Solar",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Complementar el análisis de la Política Energética 2050, incluyendo almacenamiento de energía u otros temas.",
+     "cita": "se solicita al titular reiterar su revisión toda vez que dicho documento contiene propósitos, pilares y objetivos... complementar su análisis por ejemplo en temas asociados al almacenamiento de energía"
+    }
+   ]
+  },
+  {
+   "titulo": "Potencia neta de inyección a la red",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿La descripción del proyecto indica la potencia neta de inyección a la red, además de la capacidad instalada?",
+   "que_revisar": "La descripción del proyecto debe indicar la potencia neta de inyección a la red, no solo la capacidad instalada.",
+   "senales_de_alerta": "Solo se indica capacidad instalada sin potencia neta de inyección.",
+   "normas": "Normativa de conexión a sistemas eléctricos",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Proyectos de generación eléctrica",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Energia"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Parque Fotovoltaico Cristaria Solar",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Indicar la potencia neta de inyección a la red del parque, además de la capacidad instalada (200 MWp).",
+     "cita": "se solicita al titular indicar la potencia neta de inyección a la red del parque solar fotovoltaico, ya que sólo expone la capacidad instalada de éste, cuyo registro es de 200 MWp"
+    }
+   ]
+  }
+ ]
+}

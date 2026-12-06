@@ -1,0 +1,20 @@
+# Datos pesados o regenerables
+data/raw/
+data/text/
+data/eia/*/pdf/
+data/eia/*/zip/
+data/eia/*/arch/
+data/eia/*/ocr/
+data/eia/*/kmz/
+data/descarga.log
+data/logs/
+salida/**/*.xlsx
+.venv-ocr/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+# Secretos y registros locales
+.env
+.japs-registro-pendiente.json

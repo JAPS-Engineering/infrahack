@@ -1,0 +1,1208 @@
+{
+ "entidad": "SEREMI MOP",
+ "estadisticas": {
+  "observaciones": 243,
+  "proyectos_con_observaciones": 23,
+  "proyectos_analizados": 30,
+  "obs_por_proyecto": 10.6,
+  "por_ronda": {
+   "1": 175,
+   "2": 51,
+   "3": 16,
+   "4": 1
+  },
+  "gravedad": {
+   "media": 174,
+   "baja": 57,
+   "alta": 12
+  },
+  "pct_reiteracion": 10,
+  "componentes": [
+   [
+    "vialidad_transporte",
+    197
+   ],
+   [
+    "general",
+    18
+   ],
+   [
+    "aguas_superficiales",
+    7
+   ],
+   [
+    "flora_vegetacion",
+    6
+   ],
+   [
+    "geologia_geomorfologia",
+    6
+   ],
+   [
+    "medio_humano",
+    2
+   ],
+   [
+    "otro",
+    2
+   ],
+   [
+    "residuos_sustancias",
+    1
+   ]
+  ],
+  "capitulos": [
+   [
+    "descripcion_proyecto",
+    100
+   ],
+   [
+    "medidas",
+    28
+   ],
+   [
+    "compromisos_voluntarios",
+    26
+   ],
+   [
+    "contingencias",
+    21
+   ],
+   [
+    "normativa",
+    16
+   ],
+   [
+    "otro",
+    11
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    243
+   ]
+  ],
+  "normas": [
+   [
+    "DFL MOP 850/97",
+    6
+   ],
+   [
+    "Manual de Carreteras Volumen 9 MOP",
+    4
+   ],
+   [
+    "Guía Área de Influencia de los Sistemas de Vida y Costumbres de Grupos Humanos en el SEIA (2020)",
+    4
+   ],
+   [
+    "Guía área de influencia de los sistemas de vida y costumbres de grupos humanos en el SEIA (2020)",
+    4
+   ],
+   [
+    "Art. 7 Reglamento SEIA",
+    3
+   ],
+   [
+    "D.S. 200/93 MOP",
+    3
+   ],
+   [
+    "Resolución N°1/1995 MTT",
+    3
+   ],
+   [
+    "Resolución N°232/02 Dirección de Vialidad",
+    3
+   ],
+   [
+    "Art. 7 Reglamento del SEIA",
+    3
+   ],
+   [
+    "Manual de Carreteras",
+    2
+   ],
+   [
+    "DFL MOP 850/97 art. 40 y 41",
+    2
+   ],
+   [
+    "DS MOP 18/93 art. 2",
+    2
+   ]
+  ],
+  "obras": [
+   [
+    "ruta G-21",
+    16
+   ],
+   [
+    "plan de contingencias",
+    12
+   ],
+   [
+    "cambio de trazado Ruta C-397",
+    9
+   ],
+   [
+    "estudio de impacto vial",
+    8
+   ],
+   [
+    "plan de gestión vial",
+    8
+   ],
+   [
+    "camino de acceso",
+    7
+   ],
+   [
+    "área de influencia vial",
+    6
+   ],
+   [
+    "tranque de relaves N°7",
+    5
+   ],
+   [
+    "transporte de carga",
+    5
+   ],
+   [
+    "ducto Bodega – Candelaria",
+    4
+   ],
+   [
+    "proyecto",
+    4
+   ],
+   [
+    "vialidad",
+    4
+   ]
+  ],
+  "pas": [
+   [
+    "155",
+    1
+   ],
+   [
+    "156",
+    1
+   ],
+   [
+    "157",
+    1
+   ]
+  ]
+ },
+ "cobertura_pct": 98,
+ "checklist": [
+  {
+   "titulo": "Estudio de impacto vial y área de influencia",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El EIA presenta estudio de impacto vial (flujos, tipos de vehículos, rutas, periodicidad y etapas, metodología adecuada y consistencia con RCA) y delimita con precisión el área de influencia vial?",
+   "que_revisar": "Estudio de impacto vial completo, delimitación del área de influencia (inicio/fin, kilometraje, coordenadas UTM) y cobertura de todos los tramos de ruta",
+   "senales_de_alerta": "Estudio superficial o ausente, área de influencia incompleta o sin coordenadas",
+   "normas": "Guía SEIA; normativa vial MOP",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería y obras con transporte de carga; todos los proyectos con transporte sobre caminos públicos",
+   "observaciones": 40,
+   "proyectos": 12,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Reiterar la observación sobre la intersección 2 Ruta 5 / Camino Cerro Blanco-Polpaico y resguardar la infraestructura vial pública crítica ante tránsito pesado.",
+     "cita": "la solicitud/exigencia que se reiteró en la Adenda 1 se estima que mantiene vigencia ... tiende a resguardar la infraestructura vial pública y crítica, la cual es también un componente del Medio Ambiente"
+    },
+    {
+     "proyecto": "Actualización Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Complementar tablas de transporte con flujo, tipo de vehículos, peso, rutas y periodicidad en construcción, operación y cierre.",
+     "cita": "se solicita al Titular complementar dichas tablas desarrollando clara y detalladamente la componente Transporte, entregando una tabla que señale el flujo de vehículos a utilizar, tipo de vehículos, peso en toneladas, rutas a utilizar, perio"
+    },
+    {
+     "proyecto": "Actualización Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar impacto en seguridad vial del flujo de camiones y presentar Estudio de Impacto Vial según Dirección de Vialidad y Manual de Carreteras.",
+     "cita": "se solicita al Titular evaluar el impacto en la seguridad vial que provocará el flujo de camiones proyectado, señalando además cuáles serán las medidas que abordará el Titular para minimizar su impacto, por lo tanto, se solicita que toda la"
+    }
+   ]
+  },
+  {
+   "titulo": "Saturación, deterioro y mantención de caminos",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El proyecto evalúa el deterioro físico de caminos por aumento de TMDA y cuenta con convenio de mantención/conservación vial vigente con la autoridad vial regional que cubra toda la vida útil del proyecto y todas las rutas afectadas?",
+   "que_revisar": "Deterioro por TMDA, programas de conservación y mantención coordinados con la autoridad vial, convenio vigente y cobertura total de rutas",
+   "senales_de_alerta": "Sin convenio vigente, mantención insuficiente, rutas afectadas sin cubrir",
+   "normas": "Normativa vial MOP; convenios con autoridad vial regional",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, transporte de carga, rutas interurbanas",
+   "observaciones": 32,
+   "proyectos": 10,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar medida mitigatoria, p.ej. cruce regulado mediante semáforos en Ruta 31-CH con Ruta C-391",
+     "cita": "se solicita se incorpore como parte del proyecto alguna medida mitigatoria, considerando por ejemplo evaluar la implementación de un cruce regulado mediante semáforos en Ruta 31-CH (Av. Copayapu) con Ruta C-391"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Orientar análisis de saturación a medidas de mitigación (seguridad vial, mantención, convenios)",
+     "cita": "el análisis debe orientarse a lo indicado en punto anterior, desarrollar medidas de mitigación que implican la mejora o mantención de la situación actual"
+    },
+    {
+     "proyecto": "Actualización Arqueros",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Asegurar que el Titular asuma los daños a la ruta si el proyecto deteriora la vía.",
+     "cita": "se solicita al Titular que en la eventualidad de un deterioro evidente de la ruta en las inmediaciones del proyecto, se haga cargo de los daños que pudieren producirse a la vía."
+    }
+   ]
+  },
+  {
+   "titulo": "Autorizaciones y permisos viales sectoriales",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El proyecto solicita y acredita las autorizaciones sectoriales viales necesarias (accesos, atraviesos, paralelismos, sobrepeso, sobredimensión) antes de la construcción?",
+   "que_revisar": "Autorizaciones viales sectoriales (accesos, atraviesos, paralelismos, sobrepeso/sobredimensión) antes de iniciar obras",
+   "senales_de_alerta": "Obras sin autorizaciones, atraviesos sin permiso, sobrepeso sin acreditación",
+   "normas": "Normativa vial MOP; permisos sectoriales",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, obras lineales, transporte de carga",
+   "observaciones": 18,
+   "proyectos": 10,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Solicitar a Vialidad autorizaciones sectoriales (sobredimensión, sobrepeso, atraviesos, paralelismos) e informar obras con atraviesos/paralelismos.",
+     "cita": "El Titular deberá solicitar a la Dirección Regional de Vialidad, las autorizaciones sectoriales correspondientes en el caso de: sobredimensión, sobrepeso, atraviesos o paralelismos..."
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Solicitar a Vialidad autorizaciones sectoriales (sobredimensión, sobrepeso, atraviesos, paralelismos) e informar obras con atraviesos/paralelismos.",
+     "cita": "El Titular deberá solicitar a la Dirección Regional de Vialidad, las autorizaciones sectoriales correspondientes en el caso de: sobredimensión, sobrepeso, atraviesos o paralelismos..."
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar permisos de acceso a caminos públicos y regularizar ante Dirección Regional de Vialidad MOP RMS",
+     "cita": "El titular debe presentar el o los permiso (s) de acceso (s) de caminos públicos (de tuición MOP) al proyecto"
+    }
+   ]
+  },
+  {
+   "titulo": "Seguridad vial y puntos de conexión",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El proyecto identifica accesos provisorios, medidas de seguridad vial, condiciones de seguridad de usuarios en puntos de conexión y seguimiento anual de la conexión?",
+   "que_revisar": "Accesos provisorios, seguridad vial, protección de infraestructura en puntos de conexión y seguimiento anual",
+   "senales_de_alerta": "Sin medidas de seguridad, conexión sin seguimiento, accesos provisorios sin señalizar",
+   "normas": "Normativa vial MOP; reglamentos de seguridad vial",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, obras viales, transporte de carga",
+   "observaciones": 17,
+   "proyectos": 7,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar Proyecto de Seguridad Vial y Medidas de Seguridad, identificando accesos provisorios",
+     "cita": "Considerar la presentación de un “Proyecto de Seguridad Vial y Medidas de Seguridad”, identificando los accesos provisorios que requiere el proyecto"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar condiciones de seguridad de todos los cruces y proponer medidas de mitigación",
+     "cita": "Se solicita evaluar las condiciones de seguridad de todos los cruces que considera el estudio. Y proponer medidas de mitigación en caso de que corresponda"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Atender medidas de mitigación en etapas de construcción y operación",
+     "cita": "Falta atender medidas de mitigación, etapa de construcción y etapa de operación"
+    }
+   ]
+  },
+  {
+   "titulo": "Aguas superficiales y botaderos",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿La ubicación de botaderos y piscinas de contacto está justificada considerando la dinámica hídrica y riesgos aguas abajo?",
+   "que_revisar": "Justificación de ubicación de botaderos y piscinas de contacto frente a dinámica hídrica y riesgos aguas abajo",
+   "senales_de_alerta": "Botaderos mal ubicados, sin análisis de riesgos aguas abajo",
+   "normas": "Normativa de aguas superficiales; DG Aguas",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, botaderos y obras hidráulicas",
+   "observaciones": 6,
+   "proyectos": 5,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Fundamentar criterios ambientales de la ubicación de botaderos proyectados en quebradas.",
+     "cita": "fundamentar los criterios ambientales considerados en la definición de la ubicación de los botaderos proyectados en quebradas..."
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Detallar el sistema o método que detecta y subsana eventuales fugas de aguas de contacto en la piscina de 110.000 m3 del DLN.",
+     "cita": "no es posible identificar en la descripción del proyecto, el sistema o método que permita detectar fugas de aguas de contacto que eventualmente pudieran existir en la piscina"
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Proporcionar antecedentes sobre el movimiento hídrico producido por el área de expansión sector oriente.",
+     "cita": "Adicionalmente, deberá proporcionar antecedentes respecto al movimiento hídrico producido por el área de expansión sector oriente."
+    }
+   ]
+  },
+  {
+   "titulo": "Plan de contingencias y emergencias viales",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El plan de contingencias contempla aviso inmediato a las autoridades viales competentes ante accidentes, derrames o rotura de sistemas que afecten caminos públicos?",
+   "que_revisar": "Plan de contingencias con aviso inmediato a autoridades viales, comunicación externa y protocolos de emergencia",
+   "senales_de_alerta": "Plan sin aviso a autoridades viales, sin protocolo de derrames/accidentes",
+   "normas": "Normativa vial MOP; planes de contingencia",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con transporte de cargas sobre caminos públicos",
+   "observaciones": 8,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir procedimiento de informar inmediatamente accidentes/derrames a Vialidad y SEREMI MOP (y concesionaria si aplica).",
+     "cita": "se solicita que en caso de accidentes y/o derrame de sustancias peligrosas... se considere el procedimiento de informar inmediatamente vía telefónica, correo electrónico y por oficio..."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Plan de emergencias y aviso al MOP ante rotura del sistema de impulsión que afecte caminos públicos.",
+     "cita": "en ningún caso se podrá afectar caminos públicos y en el caso de que tal situación ocurriera deberá existir un plan de emergencias y un procedimientos de aviso al Ministerio de Obras Públicas"
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Procedimiento inmediato de aviso (tel., correo, oficio) ante accidentes o derrames en caminos públicos.",
+     "cita": "se solicita que en caso de accidentes y/o derrame de sustancias peligrosas, que alteren la libre circulación vehicular y/o peatonal, se considere el procedimiento de informar inmediatamente vía telefónica, correo electrónico y por oficio"
+    }
+   ]
+  },
+  {
+   "titulo": "Obras hidráulicas y cartografía",
+   "componente": "general",
+   "pregunta": "¿La cartografía digital y las obras hidráulicas permiten verificar la relación espacial entre botaderos, interceptores y obras proyectadas?",
+   "que_revisar": "Cartografía digital y obras hidráulicas que permitan verificar relación espacial botaderos/interceptores/obras",
+   "senales_de_alerta": "Cartografía incompleta, relación espacial no verificable",
+   "normas": "Normativa de Obras Hidráulicas",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, obras hidráulicas y botaderos",
+   "observaciones": 8,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ampliar caracterización del método constructivo de interceptores y canal derivador; identificar áreas de nueva intervención sin caminos cercanos.",
+     "cita": "Se solicita al titular ampliar la caracterización correspondiente al método constructivo considerado para los interceptores como el canal derivador; adicionalmente identificar y presentar antecedentes de aquellas áreas que presentaran nueva"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar caminos habilitados para canales de contorno y detallar constructivamente la solución del atravieso canal 4 norte E y F.",
+     "cita": "incorporar los caminos que serán habilitados para construcción de los canales de contorno... detallar constructivamente (incorporando planos), como se implementa la solución..."
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Proporcionar cartografía digital kmz de canales de contorno para clarificar traslape entre borde del Botadero Cardenilla e interceptor N°5.",
+     "cita": "El proyecto deberá proporcionar cartografía digital en formato kmz que permita identificar con mayor claridad la ubicación espacial de los canales de contorno..."
+    }
+   ]
+  },
+  {
+   "titulo": "Área de influencia, adenda y consistencia documental",
+   "componente": "general",
+   "pregunta": "¿El área de influencia está justificada por componente ambiental, la adenda presenta capítulos y anexos correctamente identificados y la nomenclatura de rutas es consistente en todos los capítulos del EIA?",
+   "que_revisar": "Justificación del área de influencia por componente, adenda con capítulos/anexos identificados y nomenclatura de rutas consistente",
+   "senales_de_alerta": "Área de influencia no justificada, adenda mal identificada, nomenclatura inconsistente",
+   "normas": "Guía SEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los proyectos con SEIA; minería y obras con múltiples rutas",
+   "observaciones": 8,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Analizar y fundamentar la idéntica área de influencia en superficie y forma del polígono para varios componentes.",
+     "cita": "para varios componentes ambientales susceptibles de ser afectados, se constata una idéntica área de influencia, en superficie y forma del polígono... Analizar y fundamentar."
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Detallar la forma de incidencia del transporte de concentrado sobre la comuna de Ollagüe.",
+     "cita": "se solicita detallar la forma de incidencia sobre la comuna de Ollagüe, localidad que también se menciona en el área de influencia del proyecto."
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Actualizar análisis del Estudio Vial considerando RCA N°71 de 25.05.20 del Puerto de Coquimbo.",
+     "cita": "Respecto a los análisis efectuados a partir del Estudio Vial del proyecto 'Modernización Puerto Coquimbo...', se hace presente que recientemente ha sido dictada la RCA N° 71..."
+    }
+   ]
+  },
+  {
+   "titulo": "Normativa de transporte de cargas y pesaje",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El proyecto acredita el cumplimiento de la normativa de pesos, dimensiones máximas y pesaje por eje, y cuantifica el material que ingresa y sale del predio por etapa?",
+   "que_revisar": "Cumplimiento de pesos/dimensiones máximas, pesaje por eje y cuantificación de material por etapa",
+   "senales_de_alerta": "Sobrepeso sin acreditación, material no cuantificado por etapa",
+   "normas": "Normativa de transporte de cargas; reglamento de pesos y dimensiones",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con transporte de cargas sobre vías públicas",
+   "observaciones": 7,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Cumplir normativa de pesos, dimensiones y pesaje por eje para transporte de carga.",
+     "cita": "se recuerda que deberá dar cumplimiento a la siguiente normativa: Artículo 30 de DFL. MOP Nº 850/97..."
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ampliar información del material que ingresará y saldrá del predio en fase de construcción; evaluar calificación como Empresa Generadora de Carga",
+     "cita": "se solicita ampliar la información del material que ingresará y que saldrá del predio, con motivo de la fase de construcción del proyecto... analizar y evaluar con mayor detalle si califica o no en esta categoría"
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ampliar información sobre dimensión y montaje de elementos/artefactos para verificar aplicación de Res. MTT 1/95 y DFL MTT 1/09",
+     "cita": "Es necesario ampliar información en relación a la dimensión y montaje de diversos elementos y/o artefactos que se utilizarán en el proyecto"
+    }
+   ]
+  },
+  {
+   "titulo": "Cambio de trazado y ductos/acueductos",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El cambio de trazado de un camino público y el trazado de ductos/acueductos acreditan dominio de terrenos, faja vial, evaluación ambiental, conectividad, análisis territorial/legal, evaluación económica e interferencias con caminos públicos?",
+   "que_revisar": "Dominio de terrenos, faja vial, conectividad, interferencias, atraviesos y paralelismos fuera de faja vial, análisis territorial/legal y económica",
+   "senales_de_alerta": "Trazado sin dominio acreditado, interferencias no mapeadas, ductos dentro de faja vial sin autorización",
+   "normas": "Ley de Caminos Públicos; normativa MOP de fajas viales",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, obras viales, cambio de trazado de caminos públicos, ductos y acueductos",
+   "observaciones": 14,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Acreditar dominio de terrenos superficiales intervenidos para cambio de trazado Ruta C-397",
+     "cita": "es necesario acreditar el dominio de los terrenos superficiales intervenidos"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar alternativa de trazado considerando aspectos ambientales",
+     "cita": "Se debe evaluar la alternativa de trazado considerando aspectos ambientales"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Análisis territorial y legal de usuarios existentes y futuros, con catastro de propiedades afectadas",
+     "cita": "análisis territorial y legal de los usuarios existentes y futuros usuarios... catastro con todas las propiedades aledañas"
+    }
+   ]
+  },
+  {
+   "titulo": "Compromisos voluntarios viales verificables",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿Los compromisos voluntarios viales (mejoramiento, control de polvo, señalética, mantención) tienen características, plazos, medios de verificación y resultados medibles?",
+   "que_revisar": "Características, plazos, medios de verificación y resultados medibles de compromisos voluntarios viales",
+   "senales_de_alerta": "Compromisos vagos, sin plazos ni medios de verificación",
+   "normas": "Guía SEIA; normativa vial MOP",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con compromisos voluntarios de gestión vial",
+   "observaciones": 8,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Modificar medio de verificación del compromiso de mesas de trabajo Ruta D-215 por hitos concretos y medibles.",
+     "cita": "se solicita modificar el medio de verificación, por hitos más concretos y medibles tales como: Convenio firmado entre el Titular y la Dirección de Vialidad..."
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Reorientar el compromiso de mesas de trabajo hacia el programa de mejoramiento de la Ruta D-215.",
+     "cita": "el participar en mesas es el medio, no el fin último que se refiere al “mejoramiento de la Ruta D-215”, por lo tanto el compromiso debería estar enfocado en el programa de mejoramiento de la Ruta"
+    },
+    {
+     "proyecto": "Adecuación Operacional Faena Minera Caserones",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Abordar propuesta de gestión de compromisos viales y gestión vial ante nueva realidad del entorno.",
+     "cita": "se solicita al titular abordar minuciosamente una propuesta que aborde la gestión de los compromisos viales del proyecto y una propuesta de gestión vial, dada la nueva realidad del entorno."
+    }
+   ]
+  },
+  {
+   "titulo": "Efectos sobre sistemas de vida e infraestructura vial",
+   "componente": "medio_humano",
+   "pregunta": "¿El análisis de efectos adversos sobre sistemas de vida considera la pérdida o menoscabo de infraestructura vial y de transporte, incluyendo RCA vigente y extensión temporal del proyecto?",
+   "que_revisar": "Pérdida/menoscabo de infraestructura vial y transporte, RCA vigente y extensión temporal del proyecto",
+   "senales_de_alerta": "Infraestructura vial no considerada, sin RCA, sin extensión temporal",
+   "normas": "Guía SEIA; normativa de sistemas de vida",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, obras en áreas con sistemas de vida; proyectos con impacto en infraestructura vial y comunidades",
+   "observaciones": 9,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar pérdida o menoscabo de infraestructura vial y de transporte según página 29 de la Guía (2020).",
+     "cita": "deberá tener en consideración lo dispuesto en la 'Guía Área de Influencia...', específicamente lo señalado en la página N° 29, relativo a considerar la 'Pérdida o menoscabo de infraestructura vial y de transporte'."
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar pérdida o menoscabo de infraestructura vial y de transporte según página 29 de la Guía (2020).",
+     "cita": "deberá tener en consideración lo dispuesto en la 'Guía Área de Influencia...', específicamente lo señalado en la página N° 29..."
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Analizar cómo los nuevos flujos de tránsito afectan la infraestructura pública considerando el tipo de carga transportada.",
+     "cita": "no analiza como esos nuevos flujos de tránsito, que se generan con ocasión del proyecto, pudieran afectar a la infraestructura pública, considerando el tipo de carga que será transportada."
+    }
+   ]
+  },
+  {
+   "titulo": "Requerimiento hídrico y reforestación",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿Las medidas de reforestación e fitoestabilización indican requerimiento hídrico, procedencia del agua y volumen total de riego?",
+   "que_revisar": "Requerimiento hídrico, procedencia del agua y volumen total de riego en reforestación/fitoestabilización",
+   "senales_de_alerta": "Sin requerimiento hídrico, sin procedencia de agua, sin volumen de riego",
+   "normas": "Normativa de reforestación y fitoestabilización",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, reforestación y fitoestabilización",
+   "observaciones": 7,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar superficie a humectar, estándar objetivo y mes de mayor requerimiento de agua industrial (1.500 m3).",
+     "cita": "...el titular señala que el requerimiento de agua industrial será de 1.500 m3. Al respecto, se solicita indicar la superficie a humectar, el estándar objetivo y según el cronograma fase de construcción el mes de mayor requerimiento."
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar requerimiento hídrico mensual (L/mes) y volumen total de riego para 1.100 Molles en 3 años en bermas de bancos de explotación.",
+     "cita": "Para los 1100 individuos de la especie Molle a establecer en las bermas de los bancos de explotación, indicar el requerimiento hídrico en litros por mes para la especie Molle y el volumen agua requerido para los 1100 árboles en los 3 años, "
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar requerimiento hídrico mensual (L/mes) y volumen total de riego para 9.150 árboles (5.000 Quillay y 4.150 Espino) en 3 años en el Botadero Cardenilla.",
+     "cita": "Para los 9150 individuos (5000 quillay y 4150 espinos) considerados a establecer en el Botadero Cardenilla indicar el requerimiento hídrico tanto para la especie Quillay y la especie Espino en litros por mes y el volumen agua requerido para"
+    }
+   ]
+  },
+  {
+   "titulo": "Respuestas a organismos sectoriales",
+   "componente": "general",
+   "pregunta": "¿El titular ha respondido satisfactoriamente las observaciones de los organismos sectoriales competentes?",
+   "que_revisar": "Respuestas satisfactoria a observaciones de organismos sectoriales competentes",
+   "senales_de_alerta": "Observaciones sin responder o con respuesta insatisfactoria",
+   "normas": "Guía SEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Todos los proyectos con SEIA",
+   "observaciones": 5,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Entregar respuestas satisfactorias a las observaciones realizadas por la DGA y DOH Región de Valparaíso.",
+     "cita": "El Titular deberá entregar respuestas satisfactorias a las observaciones realizadas por la DGA y DOH Región de Valparaíso, organismos pertenecientes al Ministerio de Obras Públicas."
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Entregar respuestas satisfactorias a las observaciones de DGA y DOH Región de Valparaíso",
+     "cita": "El Titular deberá entregar respuestas satisfactorias a las observaciones realizadas por la DGA y DOH Región de Valparaíso, organismos pertenecientes al Ministerio de Obras Públicas."
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Entregar respuestas satisfactorias a observaciones de DGA y DOH Región de Valparaíso.",
+     "cita": "El Titular deberá entregar respuestas satisfactorias a las observaciones realizadas por DGA y DOH Región de Valparaíso"
+    }
+   ]
+  },
+  {
+   "titulo": "Plan de cumplimiento de normativa MOP",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El plan de cumplimiento de la legislación ambiental incluye todas las normas viales MOP aplicables al proyecto?",
+   "que_revisar": "Plan de cumplimiento que incluya todas las normas viales MOP aplicables",
+   "senales_de_alerta": "Plan incompleto, normas viales omitidas",
+   "normas": "Legislación ambiental; normas viales MOP",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los proyectos con impacto vial",
+   "observaciones": 4,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir D.S 158/80 MOP, DS MOP 200/93 y DFL MOP 850/97 en plan de cumplimiento",
+     "cita": "Debe incluir D.S 158/80 del MOP, DS MOP 200/93 y el DFL MOP 850/97."
+    },
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir DS MOP 200/93 en el Plan de cumplimiento de la Legislación Ambiental Aplicable",
+     "cita": "Debe incluir DS MOP 200/93."
+    },
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar Manual de Carreteras Volumen 9 (Estudios y Criterios Ambientales en Proyectos Viales) en temáticas de accesibilidad y conectividad vial",
+     "cita": "el Manual de Carreteras Volumen 9 de la Dirección de Vialidad del MOP, sobre Estudios y Criterios Ambientales en Proyectos Viales"
+    }
+   ]
+  },
+  {
+   "titulo": "Descripción del proyecto: tránsito y límites",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿La descripción del proyecto consolida en tabla el tránsito de vehículos por camino público (carga, frecuencia, origen/destino) y define claramente los límites del proyecto?",
+   "que_revisar": "Tabla de tránsito por camino público, carga, frecuencia, origen/destino y límites del proyecto",
+   "senales_de_alerta": "Tránsito no cuantificado, límites imprecisos, sin tabla de vehículos",
+   "normas": "Guía SEIA; normativa vial MOP",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con transporte sobre caminos públicos",
+   "observaciones": 2,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Consolidar en tabla el tránsito vial por fase del proyecto, con datos por camino público.",
+     "cita": "se solicita consolidar la información mediante la presentación de una tabla elaborada en base a la Tabla Nº 3 de la Guía para la descripción de la acción del transporte terrestre en el SEIA"
+    },
+    {
+     "proyecto": "Modificación Fase de Cierre Pascua Lama",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar componente de transporte (ruta principal y rutas de emergencia) con formato Tabla 3 de la Guía SEA 2017",
+     "cita": "se solicita evaluar la componente de transporte tanto para ruta de acceso principal (Punta Colorada) como las rutas de emergencia aprobadas"
+    }
+   ]
+  },
+  {
+   "titulo": "Restauración y reposición de vías afectadas",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El proyecto contempla la restauración o reposición de vías, espacios públicos e infraestructura afectadas por las faenas de construcción?",
+   "que_revisar": "Plan de restauración/reposición de vías, espacios públicos e infraestructura afectada",
+   "senales_de_alerta": "Sin plan de restauración, infraestructura afectada sin compensación",
+   "normas": "Normativa vial MOP",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con obras en o sobre vías públicas",
+   "observaciones": 2,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Restaurar o reponer vías, espacios públicos e infraestructura afectadas por faenas de construcción",
+     "cita": "Restaurar a su estado original (o reponer en caso de que resultasen destruidas) cualquier vía, espacio público, u otra infraestructura que resultasen afectadas por faenas de construcción del proyecto"
+    },
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Restaurar a su estado original o reponer vías, espacios públicos e infraestructura afectadas por faenas de construcción",
+     "cita": "Restaurar a su estado original (o reponer en caso de que resultasen destruidas) cualquier vía, espacio público, u otra infraestructura que resultasen afectadas por faenas de construcción del proyecto"
+    }
+   ]
+  },
+  {
+   "titulo": "Coordinación con autoridades viales",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿Existe coordinación permanente con las direcciones viales del MOP, concesionarias y municipios, documentada en mesas de trabajo y acuerdos?",
+   "que_revisar": "Mesas de trabajo, acuerdos y coordinación documentada con direcciones viales, concesionarias y municipios",
+   "senales_de_alerta": "Sin mesas de trabajo, coordinación informal o inexistente",
+   "normas": "Normativa vial MOP",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, obras viales, transporte de carga",
+   "observaciones": 13,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Exhibir documentación oficial de acuerdos de ciclovía y ensanches, o documentar el proceso si no existen",
+     "cita": "se solicita exhibirla. En la eventualidad de no existir, se solicita documentar tal proceso."
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Establecer coordinación permanente entre Titular, DVRMS, DGC y municipio",
+     "cita": "Es indispensable que entre el Titular, la Dirección Regional de Vialidad del MOP RMS, y la Dirección General De Concesiones (DGC) del MOP, se establezca una estrecha y permanente coordinación..."
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Las Mesas Territoriales y de Seguridad Vial deben explicitar su accionar mediante informes semestrales con avances y acuerdos.",
+     "cita": "dichas Mesas Territoriales y de Seguridad Vial deberán explicitar su accionar mediante Informes semestrales, en que se de cuenta pormenorizada de los avances y acuerdos"
+    }
+   ]
+  },
+  {
+   "titulo": "Ciclismo, movilidad y accesibilidad",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El proyecto evalúa la movilidad y accesibilidad universal, incluyendo ciclovías segregadas y flujos de ciclistas?",
+   "que_revisar": "Movilidad y accesibilidad universal, ciclovías segregadas y flujos de ciclistas",
+   "senales_de_alerta": "Sin evaluación de ciclismo, accesibilidad ignorada",
+   "normas": "Normativa de accesibilidad universal; normativa vial MOP",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Minería, rutas urbanas y rurales con demanda ciclística",
+   "observaciones": 12,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Reiterar la necesidad de ciclovía adecuadamente segregada en la ruta G-21, con financiamiento de entidades públicas y privadas.",
+     "cita": "lo recomendable sería pensar en una ciclovía, adecuadamente segregada, en cuyo financiamiento se haga participar a distintas entidades públicas y privadas"
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Reevaluar impactos considerando movilidad y accesibilidad universal, uso de bicicleta y seguridad vial",
+     "cita": "se solicita reevaluar los impactos ambientales señalados en función del aspecto que se introduce con el uso de la bicicleta y la seguridad vial..."
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar ciclovía adecuadamente segregada en la ruta G-21 con financiamiento público-privado",
+     "cita": "lo recomendable sería pensar en una ciclovía, adecuadamente segregada, en cuyo financiamiento se haga participar a distintas entidades públicas y privadas"
+    }
+   ]
+  },
+  {
+   "titulo": "Geología y geomorfología",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿El proyecto cuantifica escarpe, localiza sitio de disposición, describe preparación de botaderos y define parámetros verificables de cierre?",
+   "que_revisar": "Cuantificación de escarpe, localización de sitio de disposición, preparación de botaderos y parámetros de cierre verificables",
+   "senales_de_alerta": "Escarpe no cuantificado, sitio de disposición sin localizar, cierre sin parámetros",
+   "normas": "Normativa de geología y botaderos",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, botaderos y cierre",
+   "observaciones": 6,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar volumen total de escarpe, ubicación y superficie del sitio temporal de depósito (plano).",
+     "cita": "indicar (considerando la superficie del tranque como la profundidad del escarpe) el volumen total de escarpe, ubicación y superficie del sitio temporal..."
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Demostrar y argumentar técnicamente la no factibilidad de restauración de geoforma y vegetación en cierre.",
+     "cita": "se solicita que lo mencionado, se demuestre y argumente técnicamente."
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Detallar constructivamente la preparación del terreno basal y los objetivos de la misma.",
+     "cita": "detallar constructivamente la preparación del terreno basal y cuales son los objetivos que persigue realizar esta preparación."
+    }
+   ]
+  },
+  {
+   "titulo": "Línea de base vial: rutas en desarrollo y RCA",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿La línea de base vial considera obras públicas en ejecución o proyectadas que interactúan con el proyecto, incluyendo polvo, visibilidad, accidentes y mantenimiento?",
+   "que_revisar": "Obras viales en ejecución/proyectadas, efectos de polvo, visibilidad, accidentes y mantenimiento",
+   "senales_de_alerta": "Línea de base sin obras viales en ejecución, sin análisis de interacción",
+   "normas": "Guía SEIA; RCA vigente",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos en zonas con obras viales en ejecución",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir en línea de base la intervención de la Circunvalación Oriente de Calama en obras.",
+     "cita": "Respecto del CAPÍTULO 3.22 LINEA DE BASE CARACTERIZACIÓN VIAL, no se considera en el presente proyecto la intervención de la Circunvalación Oriente de Calama, en proceso de ejecución de obras."
+    },
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Analizar incidencia del proyecto en Ruta 24 y Circunvalación Oriente, polvo, visibilidad, accidentes y mantenimiento de iluminación.",
+     "cita": "Se solicita analizar la incidencia en el servicio de infraestructura pública de Ruta 24... en cuanto a las emisiones de material particulado... y el posible impacto sobre la circulación vial..."
+    },
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Análisis detallado de incidencia en infraestructura vial Ruta 24/25 y visibilidad durante toda la vida útil del proyecto",
+     "cita": "se solicita al titular un análisis más detallado y que alcance toda la duración del proyecto, indicando eventuales medidas ambientales a considerar para no afectar la visibilidad en rutas"
+    }
+   ]
+  },
+  {
+   "titulo": "Riesgos naturales, hidráulicas y vertimientos viales",
+   "componente": "riesgos_naturales",
+   "pregunta": "¿El proyecto analiza acciones para mitigar riesgos naturales en el trazado del camino de acceso, cumple requerimientos de Obras Hidráulicas/DG Aguas y garantiza que no se vertirán materiales hacia rutas de tuición MOP?",
+   "que_revisar": "Mitigación de riesgos naturales en camino de acceso, requerimientos de Obras Hidráulicas/DG Aguas y control de vertimientos hacia rutas MOP",
+   "senales_de_alerta": "Trazado sin mitigación de riesgos, vertimientos hacia rutas MOP",
+   "normas": "Normativa de Obras Hidráulicas; DG Aguas; normativa vial MOP",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con caminos de acceso y transporte de carga",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ampliar detalle de acciones para evitar o aminorar riesgos naturales/antrópicos en el trazado del camino S/R-G-136",
+     "cita": "se solicita al Titular ampliar detalle de las acciones consideradas para contribuir a evitar o aminorar tales posibles riesgos"
+    },
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Cumplir Art. 36 Decreto MOP 850/97: prohibición de vertido o escurrimiento de materiales hacia rutas MOP",
+     "cita": "El proyecto debe cumplir con las Normas estipuladas en el Art. Nº 36 del Decreto MOP Nº 850/97"
+    },
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Dar estricto cumplimiento a requerimientos de DROH y DG Aguas del MOP RMS para evitar/mitigar impactos hidrológicos sobre el camino S/R-G-136",
+     "cita": "se deberá dar estricto cumplimiento a los requerimientos y condiciones que establezcan en el presente proceso las Direcciones Regionales de Obras Hidráulicas y DG Aguas del MOP RMS"
+    }
+   ]
+  },
+  {
+   "titulo": "Infraestructuras de terceros con RCA",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿La línea de base identifica infraestructuras existentes de terceros con RCA y evalúa los efectos acumulativos o sinérgicos con el proyecto?",
+   "que_revisar": "Infraestructuras de terceros con RCA y análisis de efectos acumulativos/sinérgicos",
+   "senales_de_alerta": "Infraestructuras de terceros omitidas, sin análisis acumulativo",
+   "normas": "Guía SEIA; normativa de RCA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos en áreas con infraestructuras existentes de terceros",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Explicar si el oleoducto Hualpén – San Fernando cuenta con RCA para determinar efectos acumulativos/sinérgicos.",
+     "cita": "se le solicita al titular, explicar si el oleoducto cuenta con una resolución de calificación ambiental para determinar los efectos acumulativos y/o sinérgicos que podrían afectar a diversos componentes ambientales entre ambos proyectos."
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Agregar/complementar información sobre titularidad de la RCA del oleoducto, aplicando directrices SEA de antecedentes legales.",
+     "cita": "se solicita al titular aplique las directrices entregadas por los instructivos para la evaluación del impacto ambiental, particularmente el Ordinario N°180127 de 2018 del Servicio de Evaluación Ambiental (SEA) que imparte instrucciones sobr"
+    }
+   ]
+  },
+  {
+   "titulo": "Acuerdos definitivos con organismos viales",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El proyecto cuenta con acuerdos definitivos con el organismo de obras públicas/transporte respecto de las vías y accesos críticos necesarios para su operación?",
+   "que_revisar": "Acuerdos definitivos con MOP/transporte sobre vías y accesos críticos",
+   "senales_de_alerta": "Sin acuerdos definitivos, accesos críticos sin resolver",
+   "normas": "Normativa vial MOP",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con accesos críticos o vías definitivas",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Operacional Faena Minera Caserones",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Pronunciarse sobre bypass de Los Loros y vía multipropósito y establecer acuerdo definitivo con el Ministerio MOP.",
+     "cita": "se solicita que el Titular se pronuncie respecto del bypass de Los Loros y la vía multipropósito... estableciendo un acuerdo definitivo con este Ministerio... para materializar los compromisos señalados en la RCA N°13/2010 y RCA N° 057/2014"
+    },
+    {
+     "proyecto": "Adecuación Operacional Faena Minera Caserones",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Pronunciarse sobre bypass de Los Loros y vía multipropósito y acordar definitivo con MOP para compromisos RCA 13/2010 y 057/2014.",
+     "cita": "se solicita que el Titular se pronuncie respecto del bypass de Los Loros y la vía multipropósito, toda vez que el transporte es una variable crítica para su proyecto"
+    }
+   ]
+  },
+  {
+   "titulo": "Compatibilidad con tránsito aéreo (DGAC)",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El proyecto ha consultado a la DGAC sobre la compatibilidad del emplazamiento con el tránsito aéreo?",
+   "que_revisar": "Consulta a DGAC sobre compatibilidad del emplazamiento con tránsito aéreo",
+   "senales_de_alerta": "Sin consulta a DGAC en zonas con tránsito aéreo",
+   "normas": "Normativa DGAC",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos en zonas con tránsito aéreo",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Consultar a DGAC respecto al tránsito aéreo y riesgos asociados en fase de construcción y operación",
+     "cita": "se solicita consultar a la “Dirección General de Aeronáutica Civil” (DGAC) respecto al tránsito aéreo y los riesgos asociados"
+    }
+   ]
+  },
+  {
+   "titulo": "Residuos y combustible",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El proyecto identifica el lugar habilitado de surtido de combustible y medidas para evitar fugas o derrames que afecten el recurso hídrico?",
+   "que_revisar": "Lugar habilitado de surtido de combustible y medidas de prevención de fugas/derrames sobre el recurso hídrico",
+   "senales_de_alerta": "Surtido sin lugar habilitado, sin medidas de prevención de derrames",
+   "normas": "Normativa de residuos y almacenamiento de combustible",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, obras con almacenamiento de combustible",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar lugar habilitado para surtido de diésel y medidas para evitar fuga o deriva de combustible que afecte el recurso hídrico.",
+     "cita": "...el proyecto deberá indicar si existe un lugar habilitado para dicha función y las medidas consideradas para evitar fuga o deriva de combustible que pudiese generar afectación del recurso hídrico."
+    }
+   ]
+  },
+  {
+   "titulo": "Medio marino y portuario",
+   "componente": "medio_marino",
+   "pregunta": "¿Las obras portuarias/marítimas cuentan con permiso sectorial y aprobación de la DOP antes del inicio de las obras?",
+   "que_revisar": "Permiso sectorial y aprobación de la DOP antes del inicio de obras portuarias/marítimas",
+   "senales_de_alerta": "Obras sin permiso sectorial o sin aprobación DOP",
+   "normas": "Normativa portuaria; DOP",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, obras portuarias y marítimas",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Asegurar aprobación DOP antes del inicio de obras de captación de agua de mar y protección costera",
+     "cita": "El Titular debe dar cumplimiento a lo establecido en el Art.° 19 del Decreto MOP N° 850 de 1997... torre de captación de agua de mar, la estructura de soporte de la captación y las obras de protección costera... deberán contar con la aproba"
+    }
+   ]
+  },
+  {
+   "titulo": "Calidad del aire",
+   "componente": "calidad_aire",
+   "pregunta": "¿El proyecto justifica el efecto conjunto con proyectos colindantes en material particulado y su acumulación en glaciares?",
+   "que_revisar": "Efecto conjunto con proyectos colindantes en material particulado y acumulación en glaciares",
+   "senales_de_alerta": "Sin análisis de efecto conjunto, sin acumulación en glaciares",
+   "normas": "Normativa de calidad del aire",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, obras con emisiones de material particulado",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Proporcionar antecedentes técnicos del efecto conjunto con el proyecto colindante (Mina Andina) en material particulado y su acumulación en glaciares.",
+     "cita": "el titular deberá proporcionar antecedentes técnicos que permitan evaluar y analizar el efecto que poseen en conjunto al proyecto colindante en materia de material particulado en suspensión (Proyecto Mina Andina) y su acumulación en glaciar"
+    }
+   ]
+  },
+  {
+   "titulo": "Hidrogeología y PAS",
+   "componente": "hidrogeologia",
+   "pregunta": "¿Los PAS de recursos hídricos presentan información suficiente que resguarde el objeto de protección del recurso hídrico?",
+   "que_revisar": "Información suficiente de PAS de recursos hídricos que resguarde el objeto de protección",
+   "senales_de_alerta": "PAS insuficiente, objeto de protección no resguardado",
+   "normas": "Normativa de PAS; DG Aguas",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, obras con PAS de recursos hídricos",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "4",
+     "resumen": "Reiterar insuficiencia de información en PAS 155, 156 y 157 para resguardar el recurso hídrico.",
+     "cita": "Este Servicio se suma a las observaciones realizadas por la DGA y DOH, organismos pertenecientes al Ministerio de Obras Públicas, relativas a la insuficiencia de la información presentada en los PAS 155, 156 y 157, que permita resguardar el"
+    }
+   ]
+  }
+ ]
+}

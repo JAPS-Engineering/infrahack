@@ -1,0 +1,1135 @@
+{
+ "entidad": "SAG",
+ "estadisticas": {
+  "observaciones": 387,
+  "proyectos_con_observaciones": 10,
+  "proyectos_analizados": 10,
+  "obs_por_proyecto": 38.7,
+  "por_ronda": {
+   "1": 264,
+   "2": 97,
+   "3": 26
+  },
+  "gravedad": {
+   "baja": 74,
+   "media": 225,
+   "alta": 88
+  },
+  "pct_reiteracion": 4,
+  "componentes": [
+   [
+    "fauna",
+    198
+   ],
+   [
+    "flora_vegetacion",
+    59
+   ],
+   [
+    "general",
+    42
+   ],
+   [
+    "suelo",
+    42
+   ],
+   [
+    "ruido_vibraciones",
+    16
+   ],
+   [
+    "residuos_sustancias",
+    12
+   ],
+   [
+    "calidad_aire",
+    6
+   ],
+   [
+    "medio_marino",
+    5
+   ]
+  ],
+  "capitulos": [
+   [
+    "linea_base",
+    92
+   ],
+   [
+    "pas",
+    55
+   ],
+   [
+    "compromisos_voluntarios",
+    45
+   ],
+   [
+    "descripcion_proyecto",
+    39
+   ],
+   [
+    "prediccion_impactos",
+    38
+   ],
+   [
+    "art11",
+    27
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    151
+   ],
+   [
+    "Energia",
+    138
+   ],
+   [
+    "Portuaria",
+    44
+   ],
+   [
+    "Fabriles",
+    35
+   ],
+   [
+    "Hidraulica",
+    12
+   ],
+   [
+    "Saneamiento",
+    4
+   ],
+   [
+    "Inmobiliarios",
+    3
+   ]
+  ],
+  "normas": [
+   [
+    "Ley 19.300 art. 11",
+    3
+   ],
+   [
+    "Guía SEA Evaluación de impactos por ruido sobre fauna nativa",
+    2
+   ],
+   [
+    "RSEIA art. 6",
+    2
+   ],
+   [
+    "Ley de Caza",
+    2
+   ],
+   [
+    "Guía SEA Evaluación de Impactos por ruido sobre fauna nativa",
+    2
+   ],
+   [
+    "RSEIA art. 160",
+    2
+   ],
+   [
+    "Criterios Técnicos para la Aplicación de una Perturbación Controlada (SEIA)",
+    2
+   ],
+   [
+    "Resolución N° 133/2005",
+    1
+   ],
+   [
+    "Reglamento del SEIA arts. 6 y 11",
+    1
+   ],
+   [
+    "Registro de Clasificación de especies 17mo proceso del Ministerio del Medio Ambiente",
+    1
+   ],
+   [
+    "Guía SEA criterios técnicos para campañas de terreno de fauna terrestre y validación de datos",
+    1
+   ],
+   [
+    "D.S. 06/2022 MMA",
+    1
+   ]
+  ],
+  "obras": [
+   [
+    "línea de transmisión",
+    75
+   ],
+   [
+    "parque eólico",
+    26
+   ],
+   [
+    "proyecto general",
+    17
+   ],
+   [
+    "rescate cactáceas",
+    17
+   ],
+   [
+    "PAS 146",
+    12
+   ],
+   [
+    "proyecto eólico",
+    10
+   ],
+   [
+    "rescate y relocalización",
+    9
+   ],
+   [
+    "perturbación controlada",
+    8
+   ],
+   [
+    "ruido fauna",
+    6
+   ],
+   [
+    "área de minería",
+    5
+   ],
+   [
+    "obras lineales",
+    5
+   ],
+   [
+    "línea base flora",
+    5
+   ]
+  ],
+  "pas": [
+   [
+    "146",
+    35
+   ],
+   [
+    "160",
+    26
+   ]
+  ]
+ },
+ "cobertura_pct": 98,
+ "checklist": [
+  {
+   "titulo": "Medidas de mitigación de fauna",
+   "componente": "fauna",
+   "pregunta": "¿Las medidas de mitigación (disuasores, perturbación controlada, rescate/relocalización, dispositivos anticolisión, vallado) son cuantitativas, medibles, cubren todas las fases y consideran especies en categoría y época reproductiva?",
+   "que_revisar": "Perturbación controlada (dirección, época, bibliografía, sitios geográficos), anticolisión, vallado de piscinas y sitios de disposición, resguardo de especies en categoría, intervenciones fuera de cría",
+   "senales_de_alerta": "Medidas cualitativas sin cuantificar, sin cobertura de fases, intervenciones en época reproductiva",
+   "normas": "RSEIA art. 11",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Energía, líneas de transmisión, minería, saneamiento, portuaria, hidráulica",
+   "observaciones": 24,
+   "proyectos": 8,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Hidraulica",
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Reevaluar significancia de impactos por colisión y barotrauma en quirópteros y avifauna con medidas cuantificables.",
+     "cita": "se solicita reevaluar al Titular el nivel de significancia de estos impactos, en términos de cuantificación de las especies afectadas y que incluya medidas de mitigación con indicadores de éxito"
+    },
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "2",
+     "resumen": "Considerar medidas que disminuyan impacto de aves con estructuras y efectos de barotrauma",
+     "cita": "deberá considerar otras medidas que disminuyan el impacto de aves con las estructuras y los efectos de baro traumas."
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "2",
+     "resumen": "El titular debe realizar la medida en época de mayor eficiencia y no intervenir individuos en período reproductivo o de cría.",
+     "cita": "se le indica al titular, que debe realizar la medida en la época de mayor eficiencia y considerar no intervenir individuos en su período reproductivo y de cría"
+    }
+   ]
+  },
+  {
+   "titulo": "Plan de contingencias de fauna",
+   "componente": "fauna",
+   "pregunta": "¿El plan de contingencias contempla fauna lesionada, colisiones, barotrauma y rescate, con notificación a autoridad ambiental, responsabilidad del titular, coordinación con centros autorizados y coordenadas UTM?",
+   "que_revisar": "Eventos con fauna en todas las etapas, rescate autónomo de atropellados, coordinación con centros de rescate inscritos, roles, ahuyentamiento, coherencia riesgo-acción-control",
+   "senales_de_alerta": "Plan sin centros identificados, sin responsabilidad definida, sin coordenadas UTM",
+   "normas": "RSEIA art. 11",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros, obras lineales, energía, saneamiento, portuaria, fabriles",
+   "observaciones": 22,
+   "proyectos": 7,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar plan específico de contingencias y emergencias con avifauna y fauna silvestre en todas las etapas, con indicadores.",
+     "cita": "se solicita presentar un plan específico para contingencias y emergencias donde se vea involucrada avifauna y fauna silvestre"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Incorporar medidas de recuperación del área afectada con estándares PICV (60% cobertura en 2 temporadas) ante derrames o incendios.",
+     "cita": "se deben incorporar medidas para recuperar el área afectada con los mismos estándares de recuperación del Plan de Intervención de Cubierta Vegetal PICV"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar medidas si se detecta nuevamente Lagidium viscacia.",
+     "cita": "en la línea base del proyecto se detectó ejemplar de Lagidium viscacia, el cual no fue detectado en monitoreos posteriores... se solicita indicar qué medidas se implementarán"
+    }
+   ]
+  },
+  {
+   "titulo": "Área de influencia y cartografía SIG",
+   "componente": "general",
+   "pregunta": "¿El área de influencia considera todas las etapas, obras y singularidades del proyecto, con buffer justificado y cartografía SIG consistente entre texto, tablas y shapefiles?",
+   "que_revisar": "Etapas, obras, singularidades, buffer justificado, consistencia de superficies, metadata de shapefiles/Kmz, vagilidad de taxones, conectividad, humedales y superposición de AI",
+   "senales_de_alerta": "AI incompleta, buffers sin justificación, inconsistencias entre texto/tablas/shapefiles",
+   "normas": "RSEIA art. 6, DS 40/2012",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Todos los sectores",
+   "observaciones": 36,
+   "proyectos": 6,
+   "sectores": [
+    "Energia",
+    "Hidraulica",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar no considerar a Copiapoa boliviana como singularidad o incorporarla (especie endémica VU).",
+     "cita": "el titular no considera a Copiapoa boliviana, a pesar de ser una especie endémica... y estar clasificada como una especie vulnerable (VU)"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar el efecto adverso sobre aves marinas en el área de captación en todas las fases del proyecto.",
+     "cita": "El titular no considera el efecto adverso sobre las aves marinas en el área de captación por las partes, obras y acciones del proyecto en sus distintas fases"
+    },
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "2",
+     "resumen": "Redefinir y justificar área de influencia para fauna con esfuerzo de muestreo acorde y estudio de tránsito aéreo",
+     "cita": "No responde lo solicitado en Ord N°544... sobre redefinir y justificar el área de influencia para el componente fauna"
+    }
+   ]
+  },
+  {
+   "titulo": "Art. 6 y 11, matriz de impactos y consistencia",
+   "componente": "general",
+   "pregunta": "¿El análisis del art. 6 del RSEIA se actualiza tras las observaciones, los anexos presentan información actualizada, consistencia de superficies y figuras de relocalización, la matriz Causa-Efecto incluye todas las actividades y se analiza el efecto sinérgico/acumulativo, y el art. 11 cubre impactos significativos?",
+   "que_revisar": "Actualización art. 6, anexos, consistencia de superficies, figuras de relocalización, matriz Causa-Efecto, sinergias/acumulativos, art. 11, plan de medidas, otros temas sectoriales",
+   "senales_de_alerta": "Art. 6 desactualizado, matriz incompleta, sin análisis de sinergias",
+   "normas": "RSEIA arts. 6 y 11",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Todos los sectores",
+   "observaciones": 21,
+   "proyectos": 6,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Realizar nuevamente el análisis del artículo 6° del RSEIA para los literales b y d.",
+     "cita": "se solicita que se realice nuevamente el análisis del artículo 6° del RSEIA para el literal b, y d"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Realizar nuevo análisis del art. 11 LBGMA y art. 6 RSEIA",
+     "cita": "Se solicita realizar un nuevo análisis del art. 11 de la LBGMA y el art. 6 del RSEIA"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Presentar plan de medidas para impactos significativos suelo, vegetación, flora y fauna",
+     "cita": "Se solicita presentar un plan de medidas para aquellos impactos que, como resultado del nuevo análisis del art. 11... resulten significativos"
+    }
+   ]
+  },
+  {
+   "titulo": "Línea base de fauna",
+   "componente": "fauna",
+   "pregunta": "¿La línea base de fauna está actualizada, cubre todas las temporadas y presenta diseño muestral, campañas, réplicas, superficie, horas-hombre, hábitat por sectores y esfuerzo de muestreo acorde al proyecto?",
+   "que_revisar": "Actualización, temporadas, diseño muestral, estaciones de monitoreo de especies sensibles, buffer de ámbito hogar, archivo digital, cámaras trampa, datos consistentes con SIG",
+   "senales_de_alerta": "Línea base desactualizada, sin diseño muestral, sin réplicas o superficie justificada",
+   "normas": "RSEIA art. 6",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros, obras lineales, captación, energía, infraestructura",
+   "observaciones": 36,
+   "proyectos": 5,
+   "sectores": [
+    "Energia",
+    "Inmobiliarios",
+    "Mineria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Actualizar campañas de fauna en Negrillar o presentar validación de datos (2016-2018, 2019-2023 incompleto).",
+     "cita": "Se solicita actualizar las campañas del área Negrillar puesto que el titular presenta monitoreos desactualizados"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar metodología específica y campaña de terreno para Chinchilla lanigera en obras lineales (Caleta El Cobre).",
+     "cita": "se solicita que el titular presente una metodología específica para el monitoreo de esta especie... Presentar la descripción del hábitat y realizar comparación con el área de influencia"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Monitorear fauna en Negrillar; presentar información actualizada de todas las estaciones, tamaño, distribución, épocas de actividad y detalle de alimentación de C. chinchilla.",
+     "cita": "se solicita al titular realizar todos los esfuerzos para monitorear la fauna silvestre en el sector de Negrillar"
+    }
+   ]
+  },
+  {
+   "titulo": "Seguimiento y compromisos voluntarios de fauna",
+   "componente": "fauna",
+   "pregunta": "¿El plan de seguimiento de fauna es cuantificable y medible, cubre colisiones, tránsito aéreo, barotrauma y carcasas durante toda la vida útil, y los compromisos voluntarios/PAS 146 están separados de las medidas de mitigación?",
+   "que_revisar": "Indicadores cuantitativos, cobertura de colisiones/tránsito/barotrauma/carcasas, PAS 146, permisos sectoriales de captura",
+   "senales_de_alerta": "Seguimiento no medible, compromisos voluntarios mezclados con mitigación",
+   "normas": "PAS 146, RSEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Energía, líneas de transmisión, saneamiento",
+   "observaciones": 26,
+   "proyectos": 5,
+   "sectores": [
+    "Energia",
+    "Inmobiliarios",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "3",
+     "resumen": "Vincular permisos de captura de fauna con el ciclo del proyecto y AI; aportar antecedentes para aprobación del PAS 146.",
+     "cita": "estos corresponden a autorizaciones sectoriales específicas y no constituyen un Plan de Cumplimiento de la Legislación Ambiental Aplicable, particularmente respecto del PAS 146..."
+    },
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "3",
+     "resumen": "Cumplir requisitos técnicos y formales del PAS 146.",
+     "cita": "PAS 146: El titular no cumple con los requisitos técnicos y formales para el otorgamiento de este PAS."
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Modificar indicadores y ampliar monitoreo de disuasores de vuelo en toda la LAT",
+     "cita": "Modiﬁcar los indicadores de cumplimiento, ya que una tasa máxima de 10 colisiones/km/año en sectores sensibles no es un umbral conservador"
+    }
+   ]
+  },
+  {
+   "titulo": "Suelo: línea base, evaluación y disposición",
+   "componente": "suelo",
+   "pregunta": "¿La línea base de suelos incluye calicatas con descripción por horizontes, medidas mínimas, registros fotográficos y reevaluación del impacto, y la evaluación se diferencia por ambientes, considera compactación/excavación, destino final de excedentes y lavado de camiones?",
+   "que_revisar": "Calicatas, horizontes, profundidad/ancho, fotografía, ambientes de emplazamiento, compactación, pérdida de suelo agrícola, volúmenes extraídos, disposición final conforme ordenanza municipal, escarpe (suelo vegetal/mineral), restitución ≥60% en dos temporadas, lavado de camiones con áridos autorizados",
+   "senales_de_alerta": "Sin calicatas, sin diferenciación por ambientes, sin destino final de excedentes",
+   "normas": "RSEIA art. 6, PAS 160",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros, obras lineales, hidráulica, portuaria, fabriles",
+   "observaciones": 22,
+   "proyectos": 5,
+   "sectores": [
+    "Fabriles",
+    "Hidraulica",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "No pronunciarse sobre PAS160 hasta subsanar observaciones de suelo.",
+     "cita": "Este Servicio no se pronunciará respecto de este Permiso Ambiental Sectorial, hasta que se subsanen o aclaren las observaciones asociadas al componente suelo"
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Reconocer impacto significativo por compactación de suelo de uso agrícola (2,68 ha).",
+     "cita": "el impacto significativo por compactación de suelo de uso agrícola por implementación temporal de Instalación de Faenas N°1... resultando un total de superficie impactada de (2,68 ha)"
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Proponer compensación de suelo, ya que reparación/mitigación no dan cuenta del impacto de 2,68 ha.",
+     "cita": "la medida que debiese ser propuesta sería la compensación de suelo, ya que, con lo descrito, el impacto negativo generado no puede ser mitigado o reparado"
+    }
+   ]
+  },
+  {
+   "titulo": "Rescate y relocalización de fauna",
+   "componente": "fauna",
+   "pregunta": "¿El plan de rescate/relocalización de fauna indica profesionales, duración, coordenadas efectivas, horario/temporada, tiempo máximo de mantención, transporte, distancia de sitios y sitios caracterizados y georreferenciados?",
+   "que_revisar": "Profesionales, duración, coordenadas, temporada, transporte, sitios de relocalización (ambientes, sustrato, especies objetivo, capacidad), indicador de éxito medible, especies en categoría",
+   "senales_de_alerta": "Sitios sin georreferenciar, sin capacidad ni indicador de éxito, sin referencias ambientales reales",
+   "normas": "RSEIA, PAS 146",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros, obras lineales, portuaria, hidráulica",
+   "observaciones": 22,
+   "proyectos": 4,
+   "sectores": [
+    "Hidraulica",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar potencialidades de otras especies de reptiles y realizar campañas adicionales de monitoreo.",
+     "cita": "este permiso es específicamente para la especie de reptil que se encuentra en análisis y no para reptiles que potencialmente puedan encontrarse en el área de rescate"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Reevaluar área de relocalización de Microlophus atacamensis (demasiado cerca de obras)",
+     "cita": "al observar la Figura N° 5.5.5 esta se emplaza a una distancia menor de 250 metros de las obras, por lo cual se deberá reevaluar el área de relocalización"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Clarificar en base a qué información se establecieron las áreas de rescate si los monitoreos se ubicaron en el sitio de relocalización",
+     "cita": "se solicita al titular clarificar en base a que información estableció las áreas de rescate si las medidas de monitoreo para la realización de la línea base de este componente ambiental se ubicaron en el sitio de relocalización"
+    }
+   ]
+  },
+  {
+   "titulo": "Ruido y vibraciones",
+   "componente": "ruido_vibraciones",
+   "pregunta": "¿El proyecto presenta mapas SIG de isolíneas de ruido y PPV para el escenario más desfavorable, modelación con receptores de fauna, horarios, barreras acústicas georreferenciadas y evaluación de vibraciones de tronaduras en sector terrestre y marino?",
+   "que_revisar": "Isolíneas SIG, PPV, receptores de fauna, horarios diurnos/nocturnos, fecha/horario/viento, barreras acústicas, radio de impacto de tronaduras sobre sitios de relocalización y avifauna",
+   "senales_de_alerta": "Sin isolíneas SIG, sin receptores de fauna, sin evaluación de tronaduras",
+   "normas": "RSEIA, normativa de ruido",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros, obras lineales, energía, portuarios",
+   "observaciones": 17,
+   "proyectos": 4,
+   "sectores": [
+    "Energia",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar avifauna del islote cercano en la línea base de ruido del sector puerto.",
+     "cita": "los puntos de interés por fauna (R6, R7 y R8)... no considerando la avifauna del sector ubicada en el islote cercano"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir receptores de fauna en el análisis de impacto por ruido del puerto.",
+     "cita": "solo fue realizado en base a receptores humanos (R-35 a R-46), no contemplando los receptores para fauna para ninguna de las etapas del proyecto"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Incluir efecto de vibraciones por tronaduras en sector terrestre sobre fauna",
+     "cita": "no se presenta información respecto del efecto de las vibraciones producto de las tronaduras... solo se acota al sector marino y no considera el sector terrestre"
+    }
+   ]
+  },
+  {
+   "titulo": "Predicción de impactos sobre fauna",
+   "componente": "fauna",
+   "pregunta": "¿La predicción de impactos sobre fauna refleja el escenario más desfavorable, usa máxima densidad/abundancia, cubre todas las especies, ambientes y fases, y define umbrales?",
+   "que_revisar": "Escenario más desfavorable, máxima densidad/abundancia, cobertura de especies/ambientes/fases, umbrales definidos",
+   "senales_de_alerta": "Predicción optimista, omisión de especies o fases, sin umbrales",
+   "normas": "RSEIA art. 6",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Líneas de transmisión, energía, minería, inmobiliarios",
+   "observaciones": 20,
+   "proyectos": 3,
+   "sectores": [
+    "Energia"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "2",
+     "resumen": "Nueva valoración de impactos con nuevos antecedentes; puntajes no acordes",
+     "cita": "los puntajes no son acordes a las características del proyecto... debe realizar una nueva valoración de impactos, con los nuevos antecedentes, redefiniendo el impacto, magnitud, duración, extensión sinergia, importancia y valor"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Corregir densidades de especies (reptiles y Cathartes aura) según Guía SEA 2022",
+     "cita": "Se solicita corregir y presentar las densidades tomando como referencia la Tabla 1 de la Guía Criterios Técnicos para Campañas de Terreno de Fauna Terrestre y Validación de Datos (SEA 2022)"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Asociar registros de golondrinas no identificadas a Oceanodroma markhami y aumentar esfuerzo de muestreo",
+     "cita": "se solicita asociar dichos registros a la especie Oceanodroma markhami, clasificada En Peligro"
+    }
+   ]
+  },
+  {
+   "titulo": "Suelo: PAS 160 y compensación",
+   "componente": "suelo",
+   "pregunta": "¿El PAS 160 y la compensación de suelo cubren toda la pérdida en clases II y III, con medidas permanentes, verificables y acordes a la superficie afectada?",
+   "que_revisar": "Cobertura de clases II y III, medidas permanentes y verificables, solicitud de PAS 160, superficie afectada",
+   "senales_de_alerta": "Compensación incompleta, medidas no verificables",
+   "normas": "PAS 160",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Energía, minería, portuarios, inmobiliarios",
+   "observaciones": 20,
+   "proyectos": 3,
+   "sectores": [
+    "Energia",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Titular no cumple requisitos PAS 160; medida de compensación de suelo insuficiente.",
+     "cita": "el titular no cumple con los requisitos para la obtención del Permiso Ambiental Sectorial N°160, dado que el titular declara que mejorará 77,73 hectáreas de suelo con CCUC IV o inferior"
+    },
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Implementar medidas de compensación permanentes acordes a superficie afectada con suelos CCUS II y III.",
+     "cita": "se le solicita al titular la implementación de medidas de compensación permanentes y acordes a la superficie afectada con suelos de CCUS II y III."
+    },
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "2",
+     "resumen": "Nuevo estudio de suelos según pauta SAG, con profundidad a 1 m, metodología y mapa de unidades homogéneas",
+     "cita": "debe realizar un nuevo estudio de suelos, siguiendo la pauta de estudio de suelos SAG... debe informar la metodología de estudio, metodología del levantamiento de pendientes, escala de trabajo y presentar un mapa de unidades homogéneas de s"
+    }
+   ]
+  },
+  {
+   "titulo": "PAS: contenido general y formales",
+   "componente": "general",
+   "pregunta": "¿El PAS incluye antecedentes de frentes de trabajo móviles y sitios de faena, instalaciones temporales y permanentes, superficie afectada por sector e instalación, archivo digital, compromiso de actualización y cumple los contenidos formales del DS 40/2012 art. 160?",
+   "que_revisar": "Frentes de trabajo, sitios de faena, instalaciones, superficies en tabla, archivo digital, actualización, contenidos formales, trazos, propietario y profesional competente",
+   "senales_de_alerta": "PAS incompleto, sin profesional competente, superficies inconsistentes",
+   "normas": "DS 40/2012 art. 160",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros, obras lineales, fabriles",
+   "observaciones": 20,
+   "proyectos": 3,
+   "sectores": [
+    "Fabriles",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Complementar plano de emplazamiento de edificaciones con profesional competente, firmas, croquis, georreferenciación, viñeta y emplazamiento acotado.",
+     "cita": "se solicita al titular complementar la información incorporando las medidas de los trazos de las edificaciones..."
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "2",
+     "resumen": "El proyecto no cumple contenidos técnicos y formales para otorgamiento del PAS N°160",
+     "cita": "El proyecto no cumple con los contenidos técnicos y formales para el otorgamiento del PAS N°160"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar cantidad de profesionales que ejecutarán la labor.",
+     "cita": "Debe indicarse la cantidad de profesionales que ejecutarán la labor"
+    }
+   ]
+  },
+  {
+   "titulo": "Línea base de flora y vegetación",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿La línea base de flora está actualizada, cubre todas las temporadas, presenta transectos monumentados, planillas, estaciones evaluadas, estado fisiológico, listado de especies con densidad/ubicación y ejemplares singulares?",
+   "que_revisar": "Transectos, planillas, estaciones, estado fisiológico, listado de especies en categoría, unidades vegetacionales, seguimiento post construcción",
+   "senales_de_alerta": "Línea base desactualizada, sin especies en categoría, sin seguimiento post construcción",
+   "normas": "RSEIA art. 6",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros, obras lineales, captación, energía, minería, inmobiliarios, portuaria, fabril, hidráulica",
+   "observaciones": 16,
+   "proyectos": 3,
+   "sectores": [
+    "Energia",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Actualizar campañas de flora en Negrillar o presentar validación de datos (2016-2018, 2019 sin monitoreo, 2020-2023 incompleto).",
+     "cita": "Se solicita actualizar las campañas del área Negrillar puesto que el titular presenta monitoreos desde diciembre del 2016 hasta noviembre del 2018"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Incluir y evaluar impacto por pérdida de ejemplares de flora singular",
+     "cita": "Se solicita incluir y evaluar el impacto por pérdida de ejemplares de flora singular durante la fase de construcción"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Incluir y evaluar impacto por pérdida de formaciones vegetacionales",
+     "cita": "Se solicita incluir y evaluar el impacto por pérdida de formaciones vegetacionales durante la fase de construcción"
+    }
+   ]
+  },
+  {
+   "titulo": "Calidad de aire y material particulado",
+   "componente": "calidad_aire",
+   "pregunta": "¿Los valores de caso base en el análisis de depositación de material particulado son consistentes con los monitoreos y se evalúan las medidas de mitigación de MPS considerando el aumento progresivo de emisiones?",
+   "que_revisar": "Consistencia de caso base con monitoreos, arts. 6 y 11 del Reglamento del SEIA, mitigación de MPS en correas y caminos, aumento progresivo de emisiones",
+   "senales_de_alerta": "Caso base inconsistente, sin mitigación de MPS",
+   "normas": "Reglamento del SEIA arts. 6 y 11",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos mineros, obras lineales, portuaria, hidráulica",
+   "observaciones": 6,
+   "proyectos": 3,
+   "sectores": [
+    "Hidraulica",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Presentar línea base de calidad de aire (MPS) en sector Punta Cachos, no Hacienda Castilla",
+     "cita": "el titular deberá presentar línea base efectuada en el sector de emplazamiento de la mayoría de las obras del proyecto, como es el sector de Punta Cachos"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Clarificar valores caso base en Tablas 4.4-111 y 4.4-112.",
+     "cita": "se solicita clarificar el análisis presentado en las Tablas 4.4 -111 y 4.4-112 en relación a los valores señalados como caso base"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Analizar impacto en base a arts. 6 y 11 del Reglamento del SEIA.",
+     "cita": "este Servicio solicita al titular efectuar el análisis de impacto en base a lo establecido en los artículos 6 y 11 del Reglamento del SEIA"
+    }
+   ]
+  },
+  {
+   "titulo": "Rescate, trasplante y relocalización de flora",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿El plan de rescate/trasplante de flora incluye prospección de propágulos, metodología de semillas/germinación/sobrevivencia, porcentaje justificado, trasplante por profesionales capacitados y especies en categoría con lugar georreferenciado y fotográfico?",
+   "que_revisar": "Prospección, germinación, sobrevivencia justificada, trasplante capacitado, archivo digital, resguardo, especies en categoría detectadas",
+   "senales_de_alerta": "Sin metodología de germinación, sin justificación de sobrevivencia, sin georreferenciación",
+   "normas": "RSEIA art. 11",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros, obras lineales, portuaria",
+   "observaciones": 27,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Realizar el micro ruteo de cactáceas en este proceso de evaluación.",
+     "cita": "todas las acciones deben quedar establecidas en este proceso de evaluación, por lo que se solicita realizar el micro ruteo en este proceso"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Realizar la prospección de terreno de poblaciones que abastecerán de propágulos en este proceso.",
+     "cita": "todas las acciones deben quedar establecidas en este proceso de evaluación, por lo que se solicita realizar la prospección de terreno durante este proceso"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Proponer en detalle las acciones o medidas para resguardar y proteger los 174 ejemplares de Nolana onoana removidos.",
+     "cita": "Proponer en detalle las acciones o medidas que implementará para hacerse cargo de la afectación"
+    }
+   ]
+  },
+  {
+   "titulo": "Residuos y sustancias",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Las instalaciones y residuos cuentan con medidas de exclusión de fauna excavadora/trepadora, cierre hermético, atracción por espejo de agua, periodicidad de recolección, contención de tanques, destinos finales y revalorización?",
+   "que_revisar": "Contenedores, relleno sanitario, drenaje, piscinas, luminarias, cubierta flotante, contención de tanques, lodo y sal, transporte y revalorización de residuos",
+   "senales_de_alerta": "Sin contención de tanques, sin destino final, sin medidas de exclusión de fauna",
+   "normas": "RSEIA, normativa de residuos",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos mineros, obras lineales, fabriles, portuaria",
+   "observaciones": 16,
+   "proyectos": 2,
+   "sectores": [
+    "Fabriles",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Especificar medidas para impedir escurrimiento de contenido de tanques (pretil de contención).",
+     "cita": "Se solicita al titular especificar las medidas necesarias y suficientes para impedir el escurrimiento del contenido de los tanques al suelo"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar características del cierre perimetral de instalaciones de faena que impidan ingreso de fauna silvestre con capacidad de excavación.",
+     "cita": "se solicita que su diseño impida el ingreso de fauna silvestre con capacidad de excavación al proyecto"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Detallar características de la Estación de Drenaje que eviten ingreso de fauna excavadora, contingencias por inmersión y atracción por espejo de agua.",
+     "cita": "en el numeral 5.2.2.3.3... se requiere que detalle las características que evitarán el ingreso de fauna silvestre con capacidad de excavación"
+    }
+   ]
+  },
+  {
+   "titulo": "Avifauna, tránsito aéreo, colisiones e islotes/hábitats",
+   "componente": "fauna",
+   "pregunta": "¿Se considera avifauna y fauna en islotes/hábitats cercanos, con tránsito aéreo nocturno, altura de vuelo, modelo de colisiones, población sensible y medidas de protección?",
+   "que_revisar": "Tránsito aéreo nocturno, altura de vuelo, % individuos que no responden a vocalizaciones, modelo predictivo de colisiones, ámbito hogar, islotes y hábitats cercanos",
+   "senales_de_alerta": "Ausencia de modelo de colisiones, islotes sin considerar, sin medidas de protección",
+   "normas": "RSEIA art. 6",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Obras lineales, líneas de transmisión, captación, minería costera",
+   "observaciones": 13,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar no incorporar Islote Centinela Negro en la línea base de fauna y medio marino.",
+     "cita": "la línea base de fauna ni de medio marino presentadas no consideran dentro del área de influencia del sector del puerto, el islote Centinela Negro"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Implementar medidas para evitar impacto sobre avifauna del Islote Centinela Negro.",
+     "cita": "la etapa de construcción de estas obras se desarrollará durante el año 2023, abarcando la época de reproducción de estas aves, por lo cual el titular deberá implementar medidas"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir avifauna del islote en el análisis de impacto de fauna del puerto.",
+     "cita": "el EIA presenta información incompleta respecto de este componente, específicamente en lo referente al sector puerto, dado que no incorpora... la avifauna existente en el islote cercano"
+    }
+   ]
+  },
+  {
+   "titulo": "Medio marino",
+   "componente": "medio_marino",
+   "pregunta": "¿El listado de normativa aplicable incluye planes de recuperación de especies marinas presentes, y las piscinas/reservorios de agua de mar incluyen medidas contra atracción de fauna y contingencias por inmersión? ¿Se aporta luminosidad nocturna y efecto sobre aves marinas, con aves marinas por islote en formato SIG con metadata?",
+   "que_revisar": "Normativa aplicable, planes de recuperación, medidas contra atracción, contingencias por inmersión, luminosidad nocturna, aves marinas por islote en SIG",
+   "senales_de_alerta": "Sin planes de recuperación, sin medidas de atracción, sin SIG de aves marinas",
+   "normas": "RSEIA, normativa marina",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros costeros, captación, portuaria",
+   "observaciones": 4,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Detallar características constructivas de piscinas y reservorios de agua de mar, evitar atracción de fauna por espejo de agua y contingencias por inmersión.",
+     "cita": "se solicita indicar en detalle las características constructivas de las distintas piscinas y reservorios de agua de mar"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir D.S. 06/2022 Plan de Recuperación, Conservación y Gestión de las Golondrinas del Mar del Norte de Chile.",
+     "cita": "Se solicita incluir dentro del listado de normativa aplicable el D.S. 06/2022 Ministerio del Medio Ambiente Aprueba Plan de Recuperación, Conservación y Gestión de las Golondrinas del Mar del Norte de Chile"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Aportar antecedentes de luminosidad LED sobre aves marinas residentes de Punta Cachos",
+     "cita": "el titular deberá aportar los antecedentes para poder evaluar si se generarán efectos adversos significativos sobre las aves marinas residentes del sector Punta Cachos"
+    }
+   ]
+  },
+  {
+   "titulo": "Plagas y enfermedades forestales / biomasa",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿El plan de manejo forestal asegura que la biomasa transportada no vehiculice plagas o enfermedades, con inspección previa, vigilancia de almacenamiento y desembarque con criterios de muestreo?",
+   "que_revisar": "Inspección previa, vigilancia de almacenamiento, criterios de muestreo en desembarque",
+   "senales_de_alerta": "Sin inspección ni criterios de muestreo",
+   "normas": "RSEIA, normativa forestal",
+   "gravedad_tipica": "media",
+   "aplica_a": "Fabriles",
+   "observaciones": 4,
+   "proyectos": 1,
+   "sectores": [
+    "Fabriles"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Indicar medidas para evitar transporte y diseminación de plagas y enfermedades de especies Nothofagus en biomasa.",
+     "cita": "se solicita al titular indicar las medidas que implementará para evitar el transporte y diseminación de plagas y enfermedades presentes en las regiones de origen"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "2",
+     "resumen": "Aportar antecedentes sobre cómo el plan de manejo forestal evitará propagación de plagas/enfermedades vehiculizadas por biomasa",
+     "cita": "aportar mayores antecedentes respecto a cómo asegurará que el alcance y las medidas contenidas en el plan de manejo forestal... no favorezca la propagación o diseminación de plagas y/o enfermedades"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "2",
+     "resumen": "Incorporar trampeos en galpón de almacenamiento de biomasa y áreas circundantes con verificación de plaga viva o muerta",
+     "cita": "incorporación de un sistema de vigilancia mediante trampeos en el galpón de almacenamiento de biomasa del proyecto y áreas circundantes"
+    }
+   ]
+  },
+  {
+   "titulo": "Luminosidad",
+   "componente": "luminosidad",
+   "pregunta": "¿El proyecto describe emisiones lumínicas (fuentes, intensidad, momentos, lugares) y presenta isolíneas SIG, con área de influencia considerando sensibilidad de avifauna?",
+   "que_revisar": "Fuentes, intensidad, momentos, lugares, isolíneas SIG, sensibilidad de avifauna",
+   "senales_de_alerta": "Sin isolíneas SIG, sin consideración de avifauna",
+   "normas": "RSEIA art. 6",
+   "gravedad_tipica": "media",
+   "aplica_a": "Energía, líneas de transmisión",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Energia"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Incluir emisiones lumínicas del proyecto en fases de construcción y operación",
+     "cita": "se solicita incluir las emisiones lumínicas que generará el proyecto, presentando una breve descripción de las fuentes, intensidad, momentos y lugares"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Presentar mapa SIG de isolíneas de iluminación (lux)",
+     "cita": "Mapa de isolíneas de iluminación (lux)"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Definir área de influencia para luminosidad considerando avifauna sensible",
+     "cita": "se solicita definir un AI para este componente considerando las emisiones que generará el proyecto en sus diferentes fases"
+    }
+   ]
+  },
+  {
+   "titulo": "Humedales y ecosistemas acuáticos",
+   "componente": "ecosistemas_acuaticos",
+   "pregunta": "¿El área de influencia incluye humedales y el estudio informa esfuerzo de muestreo por grupo, ambiente y jornadas, con curva de acumulación?",
+   "que_revisar": "Inclusión de humedales en AI, esfuerzo de muestreo por grupo/ambiente/jornadas, curva de acumulación",
+   "senales_de_alerta": "Humedales omitidos, sin curva de acumulación",
+   "normas": "RSEIA art. 6",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Energía, saneamiento",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Energia"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "2",
+     "resumen": "Redefinir área de influencia que incluya humedales y superposición con ruido; nuevo levantamiento representativo",
+     "cita": "el proyecto impacta directamente sobre dichos humedales... no incluye la totalidad del área de influencia del proyecto... deberá redefinir el área de influencia con todos sus componentes de flora, fauna y suelos"
+    },
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "2",
+     "resumen": "Informar esfuerzo de muestreo por grupo taxonómico, ambiente y jornadas; incorporar curva de acumulación",
+     "cita": "En estudio de humedales debe informar el esfuerzo de muestreo por grupo taxonómico, ambiente y jornadas. También debe incorporar curva de acumulación."
+    }
+   ]
+  },
+  {
+   "titulo": "Vialidad y transporte",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿Se indica el medio verificable para controlar la velocidad máxima en caminos internos y las coordenadas UTM de los puntos donde se instalarán los letreros?",
+   "que_revisar": "Medio verificable de control de velocidad, coordenadas UTM de letreros",
+   "senales_de_alerta": "Sin medio verificable, sin coordenadas UTM",
+   "normas": "RSEIA art. 11",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Proyectos mineros, obras lineales",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Indicar medio verificable de velocidad de desplazamiento máximo 30 km/h en caminos internos.",
+     "cita": "Indicar cual será el medio verificable de la velocidad de desplazamiento de vehículos a un máximo de 30 km/h en los caminos internos."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Especificar coordenadas UTM de los puntos donde se instalarán los letreros (tabla AD ITEM VI-18).",
+     "cita": "Especificar a través de coordenadas UTM los puntos donde se instalarán los letreros"
+    }
+   ]
+  },
+  {
+   "titulo": "Monitoreo: indicadores y sedimentos",
+   "componente": "general",
+   "pregunta": "¿Los compromisos voluntarios de monitoreo incluyen indicadores cuantitativos de efectividad y caracterización de sedimentos para descartar efectos adversos?",
+   "que_revisar": "Indicadores cuantitativos, caracterización de sedimentos",
+   "senales_de_alerta": "Monitoreo sin indicadores cuantitativos, sin caracterización de sedimentos",
+   "normas": "RSEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Fabriles",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Fabriles"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "2",
+     "resumen": "Presentar indicadores cuantitativos de efectividad del monitoreo de aves de hábitos acuáticos (puntos muestreados, abundancia, riqueza, población en categorías)",
+     "cita": "presentar indicadores cuantitativos relacionados a la efectividad o desarrollo de la medida, tales como: Número o porcentaje de puntos muestreados, abundancia y riqueza de especies y el porcentaje de población asociado a especies en categor"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "2",
+     "resumen": "Incorporar caracterización de sedimentos de la laguna al CAV VT-01 para registrar situación inicial y evolución",
+     "cita": "considerar incorporar al CAV la caracterización de sedimentos de la laguna, con el fin de mantener un registro de la situación inicial y posterior evolución"
+    }
+   ]
+  },
+  {
+   "titulo": "Operación excepcional",
+   "componente": "general",
+   "pregunta": "¿La operación excepcional del proyecto cuenta con parámetros objetivos, cuantificables y verificables?",
+   "que_revisar": "Parámetros objetivos, cuantificables y verificables de operación excepcional",
+   "senales_de_alerta": "Operación excepcional sin parámetros objetivos",
+   "normas": "RSEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Hidráulica",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Hidraulica"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Presentar parámetros objetivos, cuantificables y verificables de la temporalidad y excepcionalidad de operación.",
+     "cita": "se solicita presentar al titular los parámetros objetivos, cuantificables y verificables que permitan dar cuenta, que su eventual operación, está de acuerdo a lo diseñado"
+    }
+   ]
+  }
+ ]
+}

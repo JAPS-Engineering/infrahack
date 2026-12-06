@@ -1,0 +1,796 @@
+{
+ "entidad": "DIRECTEMAR",
+ "estadisticas": {
+  "observaciones": 279,
+  "proyectos_con_observaciones": 6,
+  "proyectos_analizados": 30,
+  "obs_por_proyecto": 46.5,
+  "por_ronda": {
+   "1": 225,
+   "2": 51,
+   "3": 3
+  },
+  "gravedad": {
+   "media": 161,
+   "alta": 60,
+   "baja": 58
+  },
+  "pct_reiteracion": 4,
+  "componentes": [
+   [
+    "medio_marino",
+    231
+   ],
+   [
+    "fauna",
+    15
+   ],
+   [
+    "residuos_sustancias",
+    9
+   ],
+   [
+    "ecosistemas_acuaticos",
+    8
+   ],
+   [
+    "general",
+    5
+   ],
+   [
+    "aguas_superficiales",
+    5
+   ],
+   [
+    "geologia_geomorfologia",
+    3
+   ],
+   [
+    "calidad_aire",
+    1
+   ]
+  ],
+  "capitulos": [
+   [
+    "linea_base",
+    71
+   ],
+   [
+    "descripcion_proyecto",
+    62
+   ],
+   [
+    "prediccion_impactos",
+    31
+   ],
+   [
+    "seguimiento",
+    24
+   ],
+   [
+    "medidas",
+    22
+   ],
+   [
+    "area_influencia",
+    22
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    279
+   ]
+  ],
+  "normas": [
+   [
+    "D.S. 711",
+    3
+   ],
+   [
+    "D.S. 40/2013 art. 115",
+    3
+   ],
+   [
+    "PAS N° 115",
+    3
+   ],
+   [
+    "D.S. N°40 MMA 2014, Permiso Ambiental Sectorial N°115",
+    3
+   ],
+   [
+    "EPA",
+    2
+   ],
+   [
+    "D.S. 1/92",
+    2
+   ],
+   [
+    "D.S. N°40 MMA 2014",
+    2
+   ],
+   [
+    "RSEIA art. 115",
+    2
+   ],
+   [
+    "RSEIA art. 3 literal f)",
+    1
+   ],
+   [
+    "RSEIA art. 115 literal d)",
+    1
+   ],
+   [
+    "RCA 129/2011",
+    1
+   ],
+   [
+    "SMA ORD N°1968 de 27-06-2019",
+    1
+   ]
+  ],
+  "obras": [
+   [
+    "línea base marina",
+    29
+   ],
+   [
+    "emisario de descarga",
+    21
+   ],
+   [
+    "modelación pluma salina",
+    13
+   ],
+   [
+    "planta desaladora",
+    11
+   ],
+   [
+    "obras marítimas",
+    8
+   ],
+   [
+    "modelo de descarga",
+    8
+   ],
+   [
+    "captación de agua de mar",
+    7
+   ],
+   [
+    "correlación cruzada",
+    7
+   ],
+   [
+    "línea de base",
+    7
+   ],
+   [
+    "sistema de captación de agua de mar",
+    6
+   ],
+   [
+    "predicción impactos",
+    6
+   ],
+   [
+    "sistema de captación",
+    5
+   ]
+  ],
+  "pas": [
+   [
+    "115",
+    17
+   ]
+  ]
+ },
+ "cobertura_pct": 99,
+ "checklist": [
+  {
+   "titulo": "Descarga, efluentes y sustancias químicas",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿La descarga/efluente está caracterizado, cuantificado y evaluado (bioensayos, disolución/dispersión, autorización de químicos), con punto de descarga, difusor, caudal operacional, modalidad de operación, balance de masa y cámara de medición georreferenciada?",
+   "que_revisar": "Punto de descarga, difusor, caudal y modalidad de operación, balance de masa, caracterización de químicos, autorización de sustancias y cámara de medición.",
+   "senales_de_alerta": "Caudal no cuantificado, químicos sin autorización, ausencia de balance de masa o cámara de medición.",
+   "normas": "Reglamento para el Control de la Contaminación Acuática; Guía de Evaluación de Impacto Ambiental",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con descarga de efluentes o químicos",
+   "observaciones": 47,
+   "proyectos": 5,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Caracterizar la descarga según literal d) art. 115 RSEIA con bioensayos agudos y crónicos sobre especies locales en condición más desfavorable.",
+     "cita": "caracterizar la descarga respecto a su nocividad de acuerdo a lo indicado en el literal d) del Artículo 115 del RSEIA, desarrollando para ello bioensayos de toxicidad aguda y crónica sobre especies locales..."
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Incluir concentraciones de reactivos y tasa de incorporación; confirmar que no hay impactos significativos",
+     "cita": "Se solicita al Titular incluir concentraciones de los reactivos a utilizar y su tasa de incorporación al sistema... ¿El titular está seguro de que la actividad no presenta impactos significativos sobre suelo marino y biota?"
+    },
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Evaluar si el punto de inyección del hipoclorito permite la disolución en el medio acuático y demostrar que no afecta a la vida acuática.",
+     "cita": "realizar una evaluación si el lugar de instalación del punto de inyección de este químico permite la disolución en el medio acuático"
+    }
+   ]
+  },
+  {
+   "titulo": "Fauna y biodiversidad marina",
+   "componente": "fauna",
+   "pregunta": "¿El proyecto evalúa y mitiga impactos sobre fauna marina, plancton, planctónica, bentónica y laminariales, con ecotoxicidad, plan de seguimiento y compensación?",
+   "que_revisar": "Evaluación de impactos sobre biota (planctónica, bentónica, laminariales), ecotoxicidad, medidas de mitigación de pérdida de biodiversidad, plan de seguimiento y compensación.",
+   "senales_de_alerta": "Biota no evaluada, ausencia de ecotoxicidad, sin plan de seguimiento ni compensación.",
+   "normas": "Guía de Evaluación de Impacto Ambiental",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con captación/descarga marina",
+   "observaciones": 27,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar medidas complementarias para mitigar succión y atrapamiento de fauna marina.",
+     "cita": "Se solicita indicar medidas complementarias para mitigar la succión (ej. Cortina de aire) y en el caso de atrapamiento en la estación de captación de la fauna marina, indicar las medidas que se adoptarán."
+    },
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Validar antecedente de retención de larvas con recuento empírico de huevos y larvas en cámara de aducción.",
+     "cita": "se solicita al titular validar este antecedente, a partir del recuento empírico de huevos y larvas al interior de la cámara de aducción con un diseño de muestreo específico"
+    },
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar medidas de mitigación de pérdida de biodiversidad en el Cap. 7 Plan de Medidas.",
+     "cita": "se solicita al titular incorporar en el Cap. Capítulo 7: Plan de Medidas de Mitigación, Reparación y Compensación, medidas que permitan mitigar la pérdida de biodiversidad del ecosistema marino"
+    }
+   ]
+  },
+  {
+   "titulo": "Captación de agua de mar",
+   "componente": "medio_marino",
+   "pregunta": "¿La captación define velocidad de succión, profundidad de campana, medidas disuasivas, monitoreo trazable y tecnologías para reducir ingreso de biomasa?",
+   "que_revisar": "Velocidad de succión, profundidad de campana, medidas disuasivas, monitoreo trazable y tecnologías de reducción de ingreso de biomasa.",
+   "senales_de_alerta": "Parámetros no definidos, ausencia de medidas disuasivas, monitoreo no trazable.",
+   "normas": "Guía de Evaluación de Impacto Ambiental",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con captación de agua de mar",
+   "observaciones": 15,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Las características del filtro no aseguran que la succión no provoque efectos adversos en la biomasa planctónica.",
+     "cita": "las características del filtro no aseguran que la succión de agua no provoca efectos adversos y significativos en la biomasa planctónica"
+    },
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Implementar tecnologías que reduzcan el ingreso de biomasa, con mejores tecnologías disponibles.",
+     "cita": "considerar la implementación de tecnologías que aseguren la reducción de ingreso de biomasa, presentando una alternativa con las mejores tecnologías disponibles"
+    },
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar alternativa con mejores tecnologías disponibles para reducir el ingreso de biomasa, considerando velocidades de corrientes y de succión.",
+     "cita": "considerar la implementación de tecnologías que aseguren la reducción de ingreso de biomasa, presentando una alternativa con las mejores tecnologías disponibles"
+    }
+   ]
+  },
+  {
+   "titulo": "Puerto, embarque y embarcaciones",
+   "componente": "medio_marino",
+   "pregunta": "¿El proyecto justifica el embarque de productos no movilizados, cuenta con planes de contingencia de embarcaciones y medidas de seguridad en acopio/transporte?",
+   "que_revisar": "Justificación de embarque de productos no movilizados, planes de contingencia de embarcaciones, seguridad en acopio y transporte.",
+   "senales_de_alerta": "Embarque no justificado, sin plan de contingencia, seguridad insuficiente.",
+   "normas": "Guía de Evaluación de Impacto Ambiental",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con puerto/embarque",
+   "observaciones": 6,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Detallar acciones/medidas previas, durante y posteriores a cada embarque y protocolo de limpieza post-embarque.",
+     "cita": "detallar las acciones/medidas implementadas en forma previa, durante y posterior a cada embarque... protocolo de limpieza post-embarque de correas transportadoras, chute telescópico, cargador de barcos y losa del muelle."
+    },
+    {
+     "proyecto": "Rajo Inca",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Entregar hoja de seguridad, tipo de embalaje, método de embarque e informar si se considera acopio de molibdeno en Puerto Barquito",
+     "cita": "se solicita entregar la hoja de seguridad y describir el tipo de embalaje considerado para el producto, aclarar el método de embarque e informar si se considera el acopio de molibdeno en el puerto"
+    },
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Embarcaciones de construcción deben contar con Planes de Contingencia y Emergencia de A Bordo.",
+     "cita": "las embarcaciones que se utilicen para la construcción del proyecto, cuenten con los respectivos Planes de Contingencia y Emergencia de A Bordo"
+    }
+   ]
+  },
+  {
+   "titulo": "Modelación hidrodinámica, sedimentos y pluma salina",
+   "componente": "medio_marino",
+   "pregunta": "¿La modelación hidrodinámica, de sedimentos y de pluma salina usa datos de línea base reales y medidos, cubre todas las épocas del año, está validada (CFL, Froude) y usa metodología de mareas vigente?",
+   "que_revisar": "Parámetros de entrada medidos, cobertura temporal, validación numérica, metodología de mareas, resultados representativos para escalas mayores a la ventana de simulación.",
+   "senales_de_alerta": "Parámetros no medidos, simulación solo en condiciones favorables, validación ausente, resultados no representativos.",
+   "normas": "Guía de Evaluación de Impacto Ambiental",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con descarga o captación marina",
+   "observaciones": 42,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Efectuar nuevo estudio de mareas según Pub. SHOA N°3201 o usar solo sensor de presión del ADCP.",
+     "cita": "se solicita efectuar un nuevo Estudio de Mareas de acuerdo a los lineamientos descritos en el punto 3.2 de la Pub. SHOA N°3201"
+    },
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Adjuntar información que verifique la validación y calibración del modelo contra datos in situ.",
+     "cita": "se menciona que la validación y calibración del modelo se realizó utilizando las variables de la línea base marina, pero no se observa ningún cálculo... se solicita adjuntar la información"
+    },
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Definir puntos de control considerando dinámica oceanográfica y deriva larvaria, incorporarlos al Plan de Vigilancia.",
+     "cita": "se solicita al titula definir puntos de control en una zona que considere la dinámica oceanográfica de la bahía... los que deberán ser incorporados el Plan de Vigilancia ambiental del Ecosistema Marino"
+    }
+   ]
+  },
+  {
+   "titulo": "Obras, construcción, cierre y franja costera",
+   "componente": "medio_marino",
+   "pregunta": "¿El proyecto describe instalación de estructuras, excavación de zanjas, obras submarinas, remoción de sedimento/material sedimentable, retiro de obras temporales, mantenimiento y plan de cierre con registros?",
+   "que_revisar": "Procedimientos de instalación, excavación de zanjas y obras submarinas, remoción de sedimento, cierre y retiro de obras, mantenimiento y registros.",
+   "senales_de_alerta": "Obras sin procedimiento definido, cierre sin plan, remoción de sedimento sin control.",
+   "normas": "Guía de Evaluación de Impacto Ambiental",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con obras marinas permanentes/temporales",
+   "observaciones": 30,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar modelación de dispersión/dilución/trayectoria del material en suspensión durante construcción de zanjas.",
+     "cita": "se deberá presentar la modelación de la dispersión, dilución y trayectoria del material en suspensión, que se generará durante la construcción de las obras marítimas (zanjas)"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Solicitar autorización sectorial a Gobernación Marítima de Iquique antes de obras de ductos submarinos",
+     "cita": "el titular deberá solicitar a la Gobernación Marítima de Iquique previo al inicio de las obras, la autorización sectorial para realizar la remoción del material sedimentable, presentando los antecedentes necesarios"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar medidas de mitigación ante restos de tubería en el fondo marino en fase de cierre.",
+     "cita": "Indicar cuáles serán las medidas de mitigación ante proyecciones de restos de tubería en el fondo marino."
+    }
+   ]
+  },
+  {
+   "titulo": "Línea base marina completa",
+   "componente": "medio_marino",
+   "pregunta": "¿La línea base marina incluye temperatura, salinidad, oxígeno disuelto, columna de agua, sedimentos, batimetría, ADCP y corrientes de todas las campañas, con estaciones georreferenciadas, justificadas, autorizadas y métodos vigentes?",
+   "que_revisar": "Representatividad de la línea base, estaciones georreferenciadas, límites de cuantificación/detección, resoluciones SHOA de las campañas, métodos vigentes.",
+   "senales_de_alerta": "Campañas sin resolución SHOA, estaciones sin georreferenciación, métodos obsoletos, datos incompletos o no representativos.",
+   "normas": "Guía de Evaluación de Impacto Ambiental; resoluciones SHOA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con descarga o captación en mar (minería, desalación, puertos)",
+   "observaciones": 20,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Regularizar situación de muestreo de sedimentos marinos sin autorización (Oficio SHOA 13270/24/60Nrs).",
+     "cita": "No se cuenta con autorización para efectuar muestreo de sedimentos marinos... Se solicita al titular, regularizar dicha situación ante la autoridad competente"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Establecer línea base para zona de influencia dada por la pluma de dispersión del efluente salino.",
+     "cita": "el titular señala estaciones de muestreo en el área de influencia asociada a la captación de agua de mar y las cercanías de la descarga, sin embargo, no establece línea base correspondiente a la zona de influencia dada por el efluente salin"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar caracterización y calidad ambiental de la columna de agua (CTDO, T, OD, salinidad, nutrientes, SST, clorofila a, Cu/Pb/As/Cd/Hg/Zn, PCBs/HAT/PAHs, coliformes).",
+     "cita": "presentar información sobre la caracterización y calidad ambiental de la columna de agua del área de influencia, en cuanto a sus atributos físico-químicos"
+    }
+   ]
+  },
+  {
+   "titulo": "Área de influencia marina y riesgo",
+   "componente": "medio_marino",
+   "pregunta": "¿El área de influencia incluye la extensión de la pluma del efluente y evalúa el riesgo sobre actividades existentes, georreferenciando el área de influencia marina asociada a la pluma de dispersión según el Criterio 10 de la Guía?",
+   "que_revisar": "Extensión del área de influencia según pluma de dispersión, georreferenciación, justificación según Criterio 10 de la Guía, evaluación de riesgo sobre actividades existentes.",
+   "senales_de_alerta": "Área de influencia insuficiente o sin georreferenciar, riesgo no evaluado, justificación ausente.",
+   "normas": "Guía de Evaluación de Impacto Ambiental (Criterio 10)",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con descarga marina",
+   "observaciones": 10,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar como parte del área de influencia la extensión de la pluma del efluente salino con gradiente de salinidad.",
+     "cita": "se solicita al titular considerar como parte del área de influencia del proyecto, la extensión de la pluma del efluente salino considerando la gradiente de salinidad"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Establecer área de influencia marina asociada a distribución de pluma salina en campo lejano",
+     "cita": "De lo indicado en las preguntas N° 478,491, 492 y 494, no es posible establecer el área de influencia (A.I.) del proyecto en la componente marina, asociado a la distribución de la pluma salina en el campo lejano, sobre el tramo difusor"
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar como AI la pluma de dispersión de la descarga de salmuera; georreferenciarla.",
+     "cita": "Se solicita al Titular considerar como Al la pluma de dispersión de la descarga de salmuera... la modelación de la pluma de descarga debe georreferenciarse y constituir parte del AI del proyecto"
+    }
+   ]
+  },
+  {
+   "titulo": "Concesión marítima y servidumbres",
+   "componente": "medio_marino",
+   "pregunta": "¿El proyecto justifica y georreferencia la concesión marítima, respeta la servidumbre de paso y la Zona de Protección Litoral, y evalúa impactos en franja costera?",
+   "que_revisar": "Justificación y georreferenciación de la concesión marítima, respeto de servidumbre de paso y ZPL, evaluación de impactos en franja costera.",
+   "senales_de_alerta": "Concesión no justificada o sin georreferenciación, afectación de servidumbre o ZPL.",
+   "normas": "Código de Aguas; Ley de Pesca y Acuicultura; Guía de Evaluación de Impacto Ambiental",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con obras marinas/costeras",
+   "observaciones": 6,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Proyecto condicionado a tener concesión marítima otorgada al inicio.",
+     "cita": "Deberá tener concesión marítima otorgada al momento de dar inicio el proyecto."
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "ZPL no aprobada; rectificar Anexo 9.1C (punto 5.2 indica titular Aguas del Pacífico S.A. y coordenadas de Quintero).",
+     "cita": "hasta la fecha la resolución que establece esta zona para el titular del proyecto, no ha sido aprobada por esta Dirección... en el punto 5.2. del citado Anexo se indica el titular Aguas del Pacifico S.A."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Contextualizar límites de la concesión marítima y solicitar decreto si no existe.",
+     "cita": "Contextualizar a través de esquemas, Layout y georreferenciar los límites de la Concesión Marítima correspondiente."
+    }
+   ]
+  },
+  {
+   "titulo": "General: terminología, tuberías de playa y dilución",
+   "componente": "general",
+   "pregunta": "¿El proyecto usa terminología clara, describe tuberías de playa, aplica modelo de dilución con software aplicable y justifica RCA relacionados?",
+   "que_revisar": "Claridad terminológica, descripción de tuberías de playa, modelo de dilución con software aplicable, justificación de RCA.",
+   "senales_de_alerta": "Terminología confusa, tuberías sin descripción, software de dilución inaplicable, RCA sin justificar.",
+   "normas": "Guía de Evaluación de Impacto Ambiental",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Todos los proyectos",
+   "observaciones": 3,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar que el software MIKE usado para campo cercano no es considerado en su aplicabilidad según directrices DIRINMAR 2015.",
+     "cita": "En referencia al modelo usado para campo cercano en el estudio de dilución (MIKE), tener presente que el software utilizado no es considerado en su aplicabilidad..."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar si la tubería en terreno de playa será soterrada o expuesta.",
+     "cita": "Indicar como quedará la tubería en el terreno de playa (entre la estación de captación hasta el inicio de la estructura de captación) si esta será soterrada (indicar profundidad y en que tramo surgirá) o expuesta."
+    },
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Explicar el término 'Liberación ambiental del área' de Tabla 6.1.",
+     "cita": "Explicar a qué se refiere con el término “Liberación ambiental del área”, indicada en Tabla 6.1."
+    }
+   ]
+  },
+  {
+   "titulo": "Datos instrumentales y consistencia interna de la línea base",
+   "componente": "medio_marino",
+   "pregunta": "¿El EIA adjunta los registros instrumentales de vientos, corrientes, mareas y oleajes, y el texto, tablas y gráficos coinciden entre sí, con intervalos correctos y no solapados?",
+   "que_revisar": "Anexos de registros instrumentales, consistencia texto-tablas-gráficos, intervalos de medición y no solapamiento.",
+   "senales_de_alerta": "Registros faltantes, discrepancias entre texto y tablas, intervalos incorrectos o superpuestos.",
+   "normas": "Guía de Evaluación de Impacto Ambiental",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con línea base marina",
+   "observaciones": 26,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Corregir figura 9-61 (corriente superficial inconsistente con Tabla 9-9 y texto 9.6.1.1.2).",
+     "cita": "Corregir figura 9-61, corriente superficial no es consistente con los valores presentados en Tabla 9-9 y al texto descriptivo asociado en 9.6.1.1.2."
+    },
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Corregir texto de corrientes primavera según Tabla 9-7.",
+     "cita": "En punto 9.6.1.1., Corrientes - ADCP 2 capa de fondo, primavera, corregir el texto de acuerdo a resultados de Tabla 9-7."
+    },
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Corregir dirección de corrientes verano según Tabla 9-14.",
+     "cita": "En punto 9.6.1.1.2, Corrientes - ADCP 2 capa de fondo, verano, corregir en el texto... la dirección de las corrientes, de acuerdo a Tabla 9-14."
+    }
+   ]
+  },
+  {
+   "titulo": "Documentación, coherencia y PAS",
+   "componente": "general",
+   "pregunta": "¿El EIA es autocontenido, coherente entre capítulos y reformula PAS, compromisos voluntarios y efectos del art. 11 en atención a observaciones previas?",
+   "que_revisar": "Autocontención del EIA, coherencia entre capítulos, reformulación de PAS, compromisos voluntarios y efectos del art. 11.",
+   "senales_de_alerta": "Incoherencias entre capítulos, PAS no reformulados, compromisos sin efectos del art. 11.",
+   "normas": "RSEIA; Ley 19.300 (art. 11)",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los proyectos evaluados",
+   "observaciones": 17,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Para otorgar conforme PAS N° 115, el titular deberá subsanar las observaciones realizadas.",
+     "cita": "para otorgar conforme el Permiso Ambiental Sectorial N° 115... el titular deberá subsanar las observaciones realizadas"
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Revisar propuesta PAS 115 en atención al análisis de impactos de químicos, floculantes, antiincrustantes y corrosivos.",
+     "cita": "El Titular deberá revisar propuesta en atención al análisis de los impactos resultantes de los químicos, floculantes, antilncrustantes, corrosivos incorporados en el sistema de pretratamiento"
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "El EIA debe estar autocontenido; no remitir a otra RCA ni consulta de pertinencia.",
+     "cita": "toda la información para su evaluación debe estar autocontenida... Referir determinadas instancias o elementos del proyecto a otra RCA, compliciza y debilita el proceso de evaluación"
+    }
+   ]
+  },
+  {
+   "titulo": "Plan de seguimiento y vigilancia ambiental marina",
+   "componente": "medio_marino",
+   "pregunta": "¿Existe plan de seguimiento/vigilancia ambiental marina con monitoreo físico-químico, índices ecológicos, correntometría, mediciones continuas en tiempo real y estaciones control fuera del área de influencia?",
+   "que_revisar": "Monitoreo físico-químico, índices ecológicos, correntometría, mediciones continuas en tiempo real y estaciones control fuera del AI.",
+   "senales_de_alerta": "Plan ausente, monitoreo incompleto, sin estaciones control fuera del AI.",
+   "normas": "Guía de Evaluación de Impacto Ambiental",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con descarga/captación y obras en mar",
+   "observaciones": 13,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Comprometer Programa de Monitoreo en operación (normal y purga): salinidad/densidad tiempo real 2 portas, diseño radial, medición descarga, distancia impacto fondo, tasa dilución, diferencia T/S/densidad.",
+     "cita": "se solicita al Titular comprometer un Programa de Monitoreo durante el proceso de operación, en condiciones normales y de purga... Mediciones en tiempo real de los valores de salinidad y densidad de a lo menos 2 portas del emisario"
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Implementar monitoreo continuo en tiempo real de salinidad y densidad en al menos 2 portas; informar inmediatamente si se supera valor teórico.",
+     "cita": "se requerirá que el Titular implemente un monitoreo de salinidad y densidad continuo, en tiempo real en a lo menos 2 portas de la descarga... debiendo informar inmediatamente a las autoridades correspondientes en caso de superación del valo"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Elaborar plan de seguimiento bentónico con metodología AEL e indicadores de calidad ambiental para fondos blandos y rocosos.",
+     "cita": "se solicita al titular elaborar un plan de seguimiento que considere los resultados obtenidos de la aplicación de la metodología AEL e incorpore indicadores de calidad ambiental para fondos blandos y fondos rocosos"
+    }
+   ]
+  },
+  {
+   "titulo": "Residuos y Reglamento Acuático",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El proyecto define la gestión de residuos marinos y cumple con el Reglamento para el Control de la Contaminación Acuática?",
+   "que_revisar": "Gestión de residuos marinos, cumplimiento del Reglamento para el Control de la Contaminación Acuática.",
+   "senales_de_alerta": "Residuos no gestionados, incumplimiento del reglamento acuático.",
+   "normas": "Reglamento para el Control de la Contaminación Acuática",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con obras marinas",
+   "observaciones": 4,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Generar plan de gestión y manejo de residuos del sector Captación de agua de Mar con programa de limpieza costera.",
+     "cita": "El Titular deberá generar, implementar y mantener durante la vida útil del proyecto, un plan de gestión y manejo de residuos del sector “Captación de agua de Mar”"
+    },
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Definir el destino final de los residuos generados por la mantención de estructuras de filtros.",
+     "cita": "No responde sobre destino final de los residuos generados."
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Reiterar cumplimiento de D.S. 1/92 (Reglamento Control Contaminación Acuática) para calidad de aguas.",
+     "cita": "se reitera al titular que el proyecto deberá cumplir con las exigencias establecidas en el D.S. N° 1/92"
+    }
+   ]
+  },
+  {
+   "titulo": "Infraestructura portuaria, residuos y faenas marítimas",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El EIA define infraestructura portuaria de recepción, cumplimiento de convenios, plan de contingencia contra derrames y autorizaciones de faenas marítimas?",
+   "que_revisar": "Infraestructura portuaria de recepción, cumplimiento de convenios, plan de contingencia contra derrames, autorizaciones de faenas marítimas.",
+   "senales_de_alerta": "Infraestructura no definida, convenios no cumplidos, sin plan de contingencia ni autorizaciones.",
+   "normas": "Guía de Evaluación de Impacto Ambiental; normativa portuaria",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con puerto/embarque y faenas marítimas",
+   "observaciones": 10,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Implementar Plan de Contingencia de respuesta contra contaminación por derrames de concentrado de cobre (Circular A-53/003).",
+     "cita": "Se deberá implementar el Plan de Contingencia de respuesta, contra la contaminación de las aguas por derrames de sustancias susceptibles de contaminar, para el concentrado mineral de cobre"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Cumplir art. 11 D.S. 1/92: planchada resistente entre nave y muelle para evitar caída de concentrado.",
+     "cita": "El titular deberá dar cumplimiento al artículo 11°, del D.S. (M) N° 1/92... se colocará entre la nave y el muelle... una planchada resistente o estructura similar"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Cumplir art. 17 D.S. 1/92: prohibición de rellenos/avances dentro del agua sin autorización.",
+     "cita": "El titular deberá dar cumplimiento al artículo 17°, del D.S. (M) N° 1/92... prohíbe efectuar rellenos o avances dentro del agua, sin la autorización previa de la Autoridad Marítima"
+    }
+   ]
+  },
+  {
+   "titulo": "Tipología de ingreso RSEIA",
+   "componente": "general",
+   "pregunta": "¿El proyecto justifica la tipología de ingreso y las tipologías secundarias aplicables según el RSEIA para sus obras portuarias y marinas?",
+   "que_revisar": "Justificación de la tipología de ingreso principal y secundaria, encuadre legal del proyecto y coherencia con el RSEIA.",
+   "senales_de_alerta": "Tipología no justificada, encuadre ambiguo, omisión de tipologías secundarias aplicables.",
+   "normas": "RSEIA (Ley 19.300 y Reglamento)",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros con obras portuarias/marinas",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar motivo por el cual no se consideró el literal f) del artículo 3 del RSEIA entre las tipologías secundarias.",
+     "cita": "se solicita aclarar el motivo por el cual no se consideró el literal f) del artículo 3 del RSEIA entre las tipologías secundarias aplicables al proyecto."
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Incluir literal f) como tipología secundaria aplicable al proyecto",
+     "cita": "Por lo anterior, se solicita incluir literal f) como tipología secundaria del proyecto."
+    }
+   ]
+  }
+ ]
+}

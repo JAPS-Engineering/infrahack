@@ -1,0 +1,1081 @@
+{
+ "entidad": "SEREMI MMA",
+ "estadisticas": {
+  "observaciones": 966,
+  "proyectos_con_observaciones": 11,
+  "proyectos_analizados": 11,
+  "obs_por_proyecto": 87.8,
+  "por_ronda": {
+   "1": 691,
+   "2": 187,
+   "3": 88
+  },
+  "gravedad": {
+   "media": 608,
+   "baja": 144,
+   "alta": 214
+  },
+  "pct_reiteracion": 5,
+  "componentes": [
+   [
+    "calidad_aire",
+    213
+   ],
+   [
+    "fauna",
+    136
+   ],
+   [
+    "ruido_vibraciones",
+    133
+   ],
+   [
+    "medio_marino",
+    77
+   ],
+   [
+    "flora_vegetacion",
+    77
+   ],
+   [
+    "residuos_sustancias",
+    55
+   ],
+   [
+    "general",
+    52
+   ],
+   [
+    "ecosistemas_acuaticos",
+    44
+   ]
+  ],
+  "capitulos": [
+   [
+    "descripcion_proyecto",
+    209
+   ],
+   [
+    "prediccion_impactos",
+    203
+   ],
+   [
+    "linea_base",
+    135
+   ],
+   [
+    "normativa",
+    125
+   ],
+   [
+    "area_influencia",
+    67
+   ],
+   [
+    "medidas",
+    66
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    305
+   ],
+   [
+    "Energia",
+    219
+   ],
+   [
+    "Portuaria",
+    198
+   ],
+   [
+    "Inmobiliarios",
+    100
+   ],
+   [
+    "Saneamiento",
+    79
+   ],
+   [
+    "Hidraulica",
+    36
+   ],
+   [
+    "Fabriles",
+    29
+   ]
+  ],
+  "normas": [
+   [
+    "D.S. 31/2016",
+    12
+   ],
+   [
+    "AS 2187",
+    10
+   ],
+   [
+    "Guía 2020",
+    9
+   ],
+   [
+    "Guía cambio climático",
+    7
+   ],
+   [
+    "Guía estimación emisiones atmosféricas RM 2020",
+    6
+   ],
+   [
+    "Guía SEA ruido fauna",
+    6
+   ],
+   [
+    "D.S. 38/11 MMA",
+    5
+   ],
+   [
+    "NCh3833/2:2023",
+    5
+   ],
+   [
+    "DS 38/2011 MMA",
+    4
+   ],
+   [
+    "Ley N°19.300 art. 11",
+    4
+   ],
+   [
+    "Guía 2019",
+    4
+   ],
+   [
+    "Guía para la Estimación de Emisiones Atmosféricas RMS",
+    4
+   ]
+  ],
+  "obras": [
+   [
+    "línea de transmisión",
+    35
+   ],
+   [
+    "ruido submarino",
+    29
+   ],
+   [
+    "proyecto",
+    26
+   ],
+   [
+    "Anexo 4.1",
+    24
+   ],
+   [
+    "proyecto general",
+    20
+   ],
+   [
+    "tronaduras",
+    18
+   ],
+   [
+    "ecosistemas marinos",
+    16
+   ],
+   [
+    "ruido",
+    12
+   ],
+   [
+    "fase de construcción",
+    11
+   ],
+   [
+    "dragado",
+    11
+   ],
+   [
+    "oceanografía física",
+    11
+   ],
+   [
+    "Anexo 1-5 cambio climático",
+    11
+   ]
+  ],
+  "pas": [
+   [
+    "148",
+    1
+   ],
+   [
+    "139",
+    1
+   ]
+  ]
+ },
+ "cobertura_pct": 98,
+ "checklist": [
+  {
+   "titulo": "Calidad del aire: emisiones, modelación y medidas",
+   "componente": "calidad_aire",
+   "pregunta": "¿El EIA estima emisiones por fase y año, presenta inventario completo y coherente con datos de entrada trazables, modelación de dispersión que cumple la guía vigente y medidas de abatimiento verificables?",
+   "que_revisar": "Inventario de emisiones, factores de emisión, modelación (fuentes fijas y rutas no pavimentadas), receptores, medidas de abatimiento/barrido, compensación de emisiones",
+   "senales_de_alerta": "Emisiones sin peor escenario, modelación sin receptores o sin apéndice KMZ, medidas sin verificación, inventario incompleto",
+   "normas": "Guía de calidad del aire SEIA; DS 38/11",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con emisiones de polvo/tránsito",
+   "observaciones": 211,
+   "proyectos": 11,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Hidraulica",
+    "Inmobiliarios",
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar medidas adicionales a humectación; presentar estimación de emisiones e impacto en calidad del aire de fase construcción y medidas de mitigación/compensación durante toda la fase",
+     "cita": "se solicita considerar medidas adicionales a las mencionadas, puesto que las emisiones de material particulado estimadas... son de considerable magnitud"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir fuentes de emisión faltantes (nivelación, escarpe, derrame, manejo y transferencia de mineral) y estimar emisiones de todas las actividades en todas las fases",
+     "cita": "faltan fuentes de emisión que debería considerar, de acuerdo a lo señalado en la descripción del proyecto, como lo son las actividades de nivelación, escarpe, derrame de material, manejo y transferencia de mineral"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "No restar el aporte actual del proyecto al evaluar plan minero nuevo completo; impacto en calidad del aire debe ser nulo",
+     "cita": "esta Seremi considera que, al evaluar el plan minero nuevo completo (desde el 2022 en adelante), no corresponde 'restar' el aporte del proyecto actual"
+    }
+   ]
+  },
+  {
+   "titulo": "Fauna y hábitat",
+   "componente": "fauna",
+   "pregunta": "¿El EIA evalúa impactos sobre fauna (endémica, en categoría, RECOGE, baja movilidad, avifauna, tortugas, mamíferos) considerando pérdida/fragmentación de hábitat, rutas de vuelo, colisión/electrocución y cambio climático?",
+   "que_revisar": "Línea base, representatividad de muestreo, especies en categoría, hábitat, corredores biológicos, medidas de colisión/disuasión, compensación de biodiversidad",
+   "senales_de_alerta": "Hábitat fragmentado sin compensación, especies en categoría sin información primaria, sin corredores o sin medidas de colisión",
+   "normas": "Ley 21.600; guía de fauna SEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, portuaria, lineales, energías renovables",
+   "observaciones": 113,
+   "proyectos": 11,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Hidraulica",
+    "Inmobiliarios",
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Analizar cómo relocalización Ruta C-397 afecta área de relocalización especies baja movilidad; especies relocalizadas; nueva relocalización; estado actual de éxito Candelaria 2030",
+     "cita": "Se solicita analizar en específico como la relocalización Ruta C-397 puede afectar el Área de relocalización especies de baja movilidad y en categoría de conservación"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Entregar antecedentes si en etapa construcción pueden existir afectaciones a avifauna residente en lote Centinela; justificar efectos en época reproductiva",
+     "cita": "Se solicita entregar antecedentes referentes a si en etapa de construcción pueden existir afectaciones a avifauna residente en lo lote Centinela"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Mayor análisis de efectos de luminarias sobre aves marinas; plan de iluminación Oikonos-ROC-OPCC 2022; justificar área de influencia (≥20 km).",
+     "cita": "se solicita generar un mayor análisis respecto a los efectos del proyecto sobre aves marinas en relación a las luminarias... generar un plan de iluminación basado en Oikonos-ROC-OPCC (2022)... justificar el área de influencia... al menos un"
+    }
+   ]
+  },
+  {
+   "titulo": "Flora y vegetación",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿La línea base y el área de influencia de flora/vegetación cubren especies en categoría, formaciones únicas, desierto florido y bosque nativo, con análisis sin/con proyecto, restauración y monitoreo?",
+   "que_revisar": "Clasificación vigente, puntos georreferenciados, especies en amenaza, CAV de rescate/relocalización, restauración con indicadores fiscalizables, zona de exclusión, bosque nativo/PAS",
+   "senales_de_alerta": "Especies no identificadas a nivel de especie, sin monitoreo, restauración sin indicadores, bosque nativo sin descarte de efectos",
+   "normas": "Ley 21.600; guía de flora SEIA; PAS",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, obras lineales, desierto florido, bosque nativo",
+   "observaciones": 77,
+   "proyectos": 9,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Hidraulica",
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Reanalizar y justificar ausencia de formaciones vegetacionales únicas, considerando flora en zonas de desierto florido como recurso único",
+     "cita": "dentro del Área de Influencia no hay presencia de formaciones vegetacionales únicas, escasa o de baja representatividad nacional"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ampliar análisis de impacto en Sitio Prioritario Zona Desierto Florido respecto a posible afectación de recurso único (múltiples especies anuales y geófitas en estado latente)",
+     "cita": "es de esperar que dicho sitio prioritario presenta un alto grado de singularidad no solo de especies clasificadas"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Justificar impactos sobre flora y especies del sitio prioritario Desierto Florido",
+     "cita": "el proponente entrega información que no da cuenta de la justificación completa del área de influencia de la componente... se solicita justificar Impactos sobre la componente... además de generar mayores antecedentes de la interacción del p"
+    }
+   ]
+  },
+  {
+   "titulo": "Ruido y vibraciones terrestres",
+   "componente": "ruido_vibraciones",
+   "pregunta": "¿La evaluación de ruido y vibraciones identifica todas las fuentes, usa metodologías y constantes correctas, presenta isolíneas/cartografía, medidas de control acreditadas y Plan de Gestión de Ruido con monitoreo?",
+   "que_revisar": "Fuentes puntuales, maquinaria completa, modos de operación, simultaneidad, receptores y zonas de resguardo, modelación con instrumental calibrado, plan de gestión de ruido",
+   "senales_de_alerta": "Fuentes omitidas, simultaneidad ignorada, medidas sin acreditación, sin monitoreo o sin escenarios más desfavorables",
+   "normas": "DS 38/11; guía de ruido y vibraciones SEIA; AS 2187",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Obras con tronadura, maquinaria, construcción y operación",
+   "observaciones": 135,
+   "proyectos": 8,
+   "sectores": [
+    "Energia",
+    "Hidraulica",
+    "Inmobiliarios",
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Rectificar estimación de ruido de tronaduras: variable salida P del estándar AS 2187 equivale a kPa, no Pa; subestima niveles de emisión (30 dB); evaluar impacto receptores humanos y fauna",
+     "cita": "se que la variable de salida 'P' del estándar AS 2187, equivale a la sobrepresión medida en la unidad kiloPascales (kPa), y no en Pascales (Pa)"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Rectificar cálculo de ruido de tronaduras: presión referencia 20 μPa no 20 mPa",
+     "cita": "la presión de referencia corresponde a la presión estandarizada de 20 μPa, y no a 20 mPa como se indica en la respuesta"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Rectificar AI asociada a ruido de tronaduras por cálculos subestimados",
+     "cita": "se solicita nuevamente rectificar el AI asociada a ruido de tronaduras y dado que los cálculos subestiman la emisión de ruido de esta fuente"
+    }
+   ]
+  },
+  {
+   "titulo": "Residuos y sustancias",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El proyecto estima generación, destino y manejo de residuos y sustancias, con acreditación de gestores, declaración en SIDREP/SINADER y obligaciones REP?",
+   "que_revisar": "Generación/destino de residuos, segregación, valorización, lavado de camiones, cierre y REP, sustancias peligrosas",
+   "senales_de_alerta": "Gestores no acreditados, residuos sin destino, cierre sin manejo, REP sin cumplimiento",
+   "normas": "Ley REP; normativa de residuos; SIDREP/SINADER",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, portuaria, obras con residuos",
+   "observaciones": 52,
+   "proyectos": 8,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Hidraulica",
+    "Mineria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Informar sitio de disposición final de residuos no peligrosos (vertedero colapsado)",
+     "cita": "se solicita al titular informar cual será el sitio de disposición final, toda vez que el vertedero de la ciudad de Punta arenas se encuentra colapsado"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Definir programa de manejo de residuos y convenios con empresas locales de valorización",
+     "cita": "Se insta al titular... a definir un programa para el manejo de los residuos domiciliarios, industriales y/o asimilables, y a realizar convenios de colaboración con las empresas locales de valorización de residuos"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Entregar certeza de tratamiento, gestión y disposición final de lodos en fase de construcción",
+     "cita": "se requiere que el titular entregue certeza en relación con el tratamiento, gestión y lugar disposición final de los lodos"
+    }
+   ]
+  },
+  {
+   "titulo": "Evaluación de impactos, significancia, mitigación y monitoreo",
+   "componente": "general",
+   "pregunta": "¿El EIA evalúa impactos según reglamento SEIA (magnitud, momento, periodicidad, duración, riesgo climático), diferencia mitigación/compensación por especie y escenario, y compromete línea base y monitoreo con copia a la autoridad?",
+   "que_revisar": "Matriz de impactos y significancia, mitigación/compensación diferenciada, línea base, programas de monitoreo por etapa/fase, compromisos voluntarios con mecanismo de reporte",
+   "senales_de_alerta": "Impactos no evaluados, compensación sin superficie/velocidad, monitoreo sin frecuencias o sin copia a la autoridad, compromisos sin reporte",
+   "normas": "Reglamento SEIA art. 6 letra b)",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con impactos ambientales significativos",
+   "observaciones": 31,
+   "proyectos": 8,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Hidraulica",
+    "Inmobiliarios",
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Ampliar antecedentes de inocuidad de sedimentos; análisis comparativo físico-químico; ensayos ecotoxicológicos",
+     "cita": "Se solicita al proponente ampliar antecedentes que demuestren la inocuidad de los sedimentos que serían resuspendidos producto de las faenas de dragado durante las etapas de construcción del proyecto"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Mayor detalle de medidas ante choque/colisión; plan de contingencia mayor envergadura; diferenciar medidas proyecto vs usuarios externos; superficie, velocidad, sonares.",
+     "cita": "se solicita entregar un mayor detalle de las medidas y acciones a realizar ante choque o colisión de embarcaciones... No queda claro por qué el proponente no define un plan de contingencia de mayor envergadura... diferenciar medidas propias"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Modificar PLAN DE PREVENCIÓN DE CONTINGENCIAS Y EMERGENCIAS si se determina impacto significativo sobre cetáceos y tortugas.",
+     "cita": "en caso que en el proceso de evaluación ambiental del proyecto se determine un impacto ambiental significativo asociado a dichas especies, se deberá modificar el PLAN DE PREVENCIÓN DE CONTINGENCIAS Y EMERGENCIAS."
+    }
+   ]
+  },
+  {
+   "titulo": "Geología, geomorfología y suelo",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿El EIA justifica tasas de extracción, cantera, excedentes, escarpe/rellenos, restauración de geoforma, hormigón/áridos y suelo con background de contaminantes?",
+   "que_revisar": "Extracción/cantera, masa excavada/depositada, excedentes, restauración de suelos, hormigón/áridos, explosivos",
+   "senales_de_alerta": "Canteras sin autorización, excedentes sin destino, restauración sin metodología, explosivos sin evaluación",
+   "normas": "Guía de geología SEIA; normativa de canteras",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, obras con movimiento de tierra",
+   "observaciones": 35,
+   "proyectos": 6,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "No descartar conexión entre quebradas y acuífero del río Copiapó; reconsiderar IRHOPC1-02 e IRHOPC1-03",
+     "cita": "este servicio no está de acuerdo, al no descartar la conexión que pudiese haber entre las quebradas y que pudiese finalmente influenciar en el acuífero del río Copiapó"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Justificar 20% de superficie demolida con explosivos, tronaduras, pluma de dragado y vertimiento",
+     "cita": "se solicita al titular indicar evaluación y proyección y aclarar a través de antecedentes para esta proyección de sólo 20% y la cantidad de tronaduras y cantidad de explosivos... Además se solicita análisis y proyección de pluma de dragado "
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Cuantificar magnitud de detonaciones, duración, explosivos según caracterización del terreno",
+     "cita": "Se solicita cuantificar real magnitud de requerimiento de detonaciones, magnitud, duración, cantidad de explosivos, etc, de manera justificada según caracterización del terreno"
+    }
+   ]
+  },
+  {
+   "titulo": "Cambio climático y energía",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿El análisis de cambio climático se realiza por cada parte del proyecto, considera amenazas proyectadas, GEI, SF6, carbono negro y fuente/cantidad de energía?",
+   "que_revisar": "Espacialización de factores, riesgo climático (ARClim), temporalidad, GEI, saturación MP2.5, energía requerida y alternativas",
+   "senales_de_alerta": "Análisis no espacializado, GEI sin estimar, energía sin justificar",
+   "normas": "Guía de cambio climático SEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, obras de gran escala, energías renovables",
+   "observaciones": 31,
+   "proyectos": 6,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Mineria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Aplicar metodología de Guía cambio climático: describir proyecto y espacializar factores generadores (localización, temporalidad, recursos, descargas, objetivo)",
+     "cita": "Paso Nº 1, Describir el proyecto y espacializar los factores generadores de impactos"
+    },
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Incluir evaluación de riesgo ambiental considerando cambio climático en ambos planes; cruzar con Anexo 1-5; ARClim",
+     "cita": "Se solicita que dentro de ambos planes se incluya una evaluación de riesgo ambiental considerando la variable de cambio climático"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "3",
+     "resumen": "Complementar análisis de cadenas de impacto con explorador de amenazas ARClim (precipitación máxima diaria)",
+     "cita": "se reitera al Titular dicha observación de modo que se considere, al menos, el índice de Precipitación Máxima Diaria... evaluar las eventuales consecuencias de este aumento en el contexto del Proyecto y justificar en caso de que no sea sign"
+    }
+   ]
+  },
+  {
+   "titulo": "Aguas superficiales",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El proyecto demuestra que los ejes hidráulicos aguas abajo no se alteran, evalúa atrapanieblas, captación, inundación y operación?",
+   "que_revisar": "Ejes hidráulicos, canales de contorno, atrapanieblas (número, altura, método de medición), riesgo de inundación, descargas y salmuera",
+   "senales_de_alerta": "Canales sin justificar, inundación no descartada, atrapanieblas sin método de medición",
+   "normas": "Guía de aguas superficiales SEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, obras con canales de evacuación",
+   "observaciones": 21,
+   "proyectos": 6,
+   "sectores": [
+    "Energia",
+    "Hidraulica",
+    "Mineria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Demostrar que geometrías y materialidad del canal mitigan el escenario de escorrentía más desfavorable; presentar constructibilidad en detalle.",
+     "cita": "El titular deberá demostrar que las geometrías y materialidad del canal de contorno mitigarán el escenario de escorrentía más desfavorable aguas abajo del cierre proyectado"
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Incluir especies RECOGE en ecosistemas marinos",
+     "cita": "Se solicita al titular incluir a las especies del Plan RECOGE Golondrinas de Mar del Norte de Chile ya que el área en el que se emplaza el proyecto es un Área de Protección Especial"
+    },
+    {
+     "proyecto": "Parque Fotovoltaico Cristaria Solar",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Aportar antecedentes de que el área no está en riesgo de inundación por crecidas y obras hidráulicas de manejo de escorrentías.",
+     "cita": "este servicio no cuenta con antecedentes necesarios que den cuenta de que el área del proyecto no se encuentre en riesgo de inundación por efecto de crecidas"
+    }
+   ]
+  },
+  {
+   "titulo": "Descripción del proyecto, trazabilidad y coherencia",
+   "componente": "general",
+   "pregunta": "¿El EIA describe todas las actividades, obras y modificaciones respecto a la RCA vigente, con cartografía georreferenciada, cronograma realista y coherencia interna?",
+   "que_revisar": "Descripción completa de actividades, mapas y perfiles de obras actuales/proyectadas, cronograma por fase, justificación de localización y trazabilidad de modificaciones vs RCA",
+   "senales_de_alerta": "Incoherencias entre descripción y cronograma, mapas no georreferenciados, modificaciones sin justificar, justificación de localización débil",
+   "normas": "Reglamento SEIA; RCA vigente",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Todos los proyectos",
+   "observaciones": 29,
+   "proyectos": 5,
+   "sectores": [
+    "Energia",
+    "Mineria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar por qué Tabla 1.3-1 señala 115.000 tpd; presentar detalle de modificaciones en Planta de Procesos (caso base vs proyectado) y confirmar que no modifica flotación, molienda, espesamiento e impulsión de relaves",
+     "cita": "se solicita indicar claramente por qué en Tabla 1.3-1... se señala que la tasa de procesamiento aumentará a un máximo de 115.000 tpd"
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Presentar los procesos industriales, físicos o químicos del proyecto",
+     "cita": "el proyecto no presenta los procesos industriales, físicos o químicos que permitan evaluar el objetivo principal del proyecto"
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "No es posible evaluar totalidad del proyecto",
+     "cita": "No es posible evaluar en su totalidad todos los aspectos del proyecto que presenta el titular, debido a informacion faltante"
+    }
+   ]
+  },
+  {
+   "titulo": "Riesgos naturales y contingencias",
+   "componente": "riesgos_naturales",
+   "pregunta": "¿El plan de contingencias incluye eventos extremos naturales, remoción en masa, inundaciones, brigadas de emergencia, evacuación y PDC/PDE?",
+   "que_revisar": "Eventos extremos, remoción en masa, escorrentía, clima, planos de evacuación, brigada de emergencia, derrame mineral, incendios, inundaciones, PDC/PDE",
+   "senales_de_alerta": "Contingencias sin planos de evacuación, brigadas incompletas, sin PDC/PDE, sin eventos extremos",
+   "normas": "Reglamento SEIA; normativa de emergencias",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, obras con riesgo de contingencia",
+   "observaciones": 19,
+   "proyectos": 5,
+   "sectores": [
+    "Energia",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Identificar con planimetría a escala las zonas de mayor riesgo por remoción en masa aguas abajo del cierre (pendientes modificadas y no intervenidas).",
+     "cita": "se requiere que el titular presente a través de planimetría a escala adecuada, la identificación de las zonas o áreas de mayor probabilidad de riesgo por remoción en masa aguas abajo del cierre proyectado"
+    },
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Considerar contingencias por eventos extremos naturales que aumentarán en magnitud y frecuencia por cambio climático",
+     "cita": "todos los proyectos que se sometan a evaluación ambiental deberán considerar las contingencias por eventos extremos naturales que podrán aumentar en magnitud y frecuencia producto del cambio climático"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir eventos meteorológicos extremos con aumento considerable en precipitaciones dentro de riesgos naturales considerados",
+     "cita": "Se solicita incluir dentro de los riesgos naturales considerados, a los eventos meteorológicos extremos, con aumento considerable en las precipitaciones"
+    }
+   ]
+  },
+  {
+   "titulo": "Medio marino y dragado",
+   "componente": "medio_marino",
+   "pregunta": "¿El EIA evalúa captación de agua de mar, dragado, vertimiento, sedimentos, batimetría y modelación 3D, con área de influencia justificada y monitoreo?",
+   "que_revisar": "Captación de agua de mar, dragado/turbidez, vertimiento, sedimentos (análisis comparativo y ecotoxicidad), productividad biológica, circulación, downtime, zooplancton, metales, batimetría y modelación 3D",
+   "senales_de_alerta": "Dragado sin cuantificar, sedimentos sin ensayo ecotoxicológico, área de influencia sin justificar, sin monitoreo",
+   "normas": "Guía de medio marino SEIA; normativa portuaria",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Portuaria, minería con desalinizadora, obras costeras",
+   "observaciones": 74,
+   "proyectos": 4,
+   "sectores": [
+    "Fabriles",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar si se aumentará caudal y velocidad de captación de agua de mar; si positivo, evaluar impacto sobre biota marina; si no, explicar cómo módulo aumenta captación sin aumentar velocidad",
+     "cita": "se solicita al titular indicar si se aumentará el caudal y la velocidad de captación de agua de mar y de ser la respuesta positiva, indicar la evaluación del impacto sobre la biota marina"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar por qué no se considera lote Centinela en el área de influencia del medio marino y analizar extensión del área de influencia",
+     "cita": "Se solicita justificar por qué razón no se ha considerado como parte del área de influencia del medio marino a lo lote Centinela"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar efecto conjunto del aumento de captación y mayor velocidad de captación de agua de mar; tomar medidas paliativas si impacto es significativo",
+     "cita": "si se ha evaluado el efecto en conjunto del aumento de captación de agua de mar, sumado al efecto de una mayor velocidad de captación de agua de mar"
+    }
+   ]
+  },
+  {
+   "titulo": "Hidrogeología",
+   "componente": "hidrogeologia",
+   "pregunta": "¿El proyecto demuestra origen, volumen y flujo de agua extraída, recarga, descensos acumulados, susceptibilidad de acuíferos y residuos líquidos?",
+   "que_revisar": "Origen/volumen de agua extraída, pozos de monitoreo, susceptibilidad de contaminación de acuíferos, residuos líquidos a aguas subterráneas",
+   "senales_de_alerta": "Extracción sin justificar, pozos sin planimetría, acuíferos sin susceptibilidad, residuos líquidos sin normativa",
+   "normas": "Guía de hidrogeología SEIA; normativa de residuos líquidos",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, portuaria, obras con extracción de agua",
+   "observaciones": 22,
+   "proyectos": 4,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Complementar Sector Tilopozo con datos actualizados y distribuidos espacialmente",
+     "cita": "se solicita complementar con datos más actualizados y distribuidos espacialmente, teniendo en consideración la utilización de pozos y punteras cuyo funcionamiento sea el adecuado"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Re-evaluar impactos hídricos superficiales y subterráneos y susceptibilidad de contaminación",
+     "cita": "Se insta al titular a re-evaluar los impactos ambientales sobre la componente hídrica, tanto superficial como subterránea"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Realizar sondajes en área de influencia y caracterizar físico-química y biológica la laguna",
+     "cita": "se requiere que el titular realice sus propios sondajes en el área de influencia del proyecto... se requiere una caracterización físico-química y biológica de sus aguas"
+    }
+   ]
+  },
+  {
+   "titulo": "Ecosistemas acuáticos continentales",
+   "componente": "ecosistemas_acuaticos",
+   "pregunta": "¿El EIA presenta línea base y área de influencia de ecosistemas acuáticos/lagunas con sensibilidad, capacidad adaptativa, muestreo justificado y medidas de mitigación?",
+   "que_revisar": "Cuerpos de agua, estaciones de muestreo, sensibilidad, seguimiento interestacional, banco genético",
+   "senales_de_alerta": "Lagunas omitidas, muestreo no representativo, sin seguimiento estacional",
+   "normas": "Guía de ecosistemas acuáticos SEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, obras con cuerpos de agua",
+   "observaciones": 19,
+   "proyectos": 4,
+   "sectores": [
+    "Energia",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar Plan de Restauración Ecológica para las componentes más afectadas por obras y acciones no autorizadas, recuperando características ecosistémicas.",
+     "cita": "se solicita al titular la presentación de un Plan de Restauración Ecológica, que deberá considerar la restauración de características ecosistémicas similares a las que fueron afectadas por el proyecto"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "kmz puntos monitoreo; nueva campaña estacional; invertebrados acuáticos; extremófilos; NDVI",
+     "cita": "1) un archivo kmz con la ubicación de los puntos de monitoreo en Tilipozo... 5) considerar en la nueva campaña un análisis vegetacional NDVI"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Descensos máximos 2200 sin/con proyecto; impactos lagunas; medidas mitigación",
+     "cita": "1) Presentar descensos máximos hasta el 2200 en la zona de Tilopozo... para la situación sin Proyecto... 2) Presentar descensos máximos... para la situación con Proyecto... 3) Presentar diferencia o impacto en los descensos"
+    }
+   ]
+  },
+  {
+   "titulo": "Luminosidad",
+   "componente": "luminosidad",
+   "pregunta": "¿La evaluación de luminosidad considera nuevas luminarias, observatorios astronómicos y cumplimiento de DS 1/2023 en todas las etapas?",
+   "que_revisar": "Luminarias certificadas, observatorios, zonas astronómicas, iluminación por sub-áreas",
+   "senales_de_alerta": "Luminarias sin certificar, observatorios sin considerar, sin cumplimiento por etapa",
+   "normas": "DS 1/2023 (luminosidad artificial)",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, obras con iluminación",
+   "observaciones": 18,
+   "proyectos": 4,
+   "sectores": [
+    "Energia",
+    "Mineria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Incorporar DS 1/2023 en todas las etapas",
+     "cita": "El titular no indica el cumplimiento del Decreto Supremo N° 1/2023, del Ministerio del Medio Ambiente"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Considerar exigencias de Áreas de Protección Especial astronómica (María Elena): reflexión ≤20% NCh3833/2:2023, apagar/reducir 50% sin faena, luminarias certificadas.",
+     "cita": "el Titular deberá considerar el cumplimiento de las exigencias relacionadas a las Áreas de Protección Especial..."
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Aclarar si se instala luminarias en Reserva Nacional Pampa del Tamarugal y área RECOGE de golondrinas de mar; presentar antecedentes de radiancia espectral.",
+     "cita": "se solicita aclarar si el Proyecto contempla la instalación de luminarias en dichas áreas..."
+    }
+   ]
+  },
+  {
+   "titulo": "Áreas protegidas y ordenamiento territorial",
+   "componente": "areas_protegidas",
+   "pregunta": "¿El proyecto considera compatibilidad con áreas protegidas, sitios prioritarios, sinergia con proyectos con RCA y afectación de sitios prioritarios por material particulado?",
+   "que_revisar": "Compatibilidad art. 92 Ley 21.600, EAE/PRC, sinergia con proyectos con RCA, MPS sobre sitios prioritarios",
+   "senales_de_alerta": "Áreas protegidas sin considerar, sinergia no evaluada, MPS sin análisis",
+   "normas": "Ley 21.600; normativa de áreas protegidas",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos en zonas de sitios prioritarios/AMCP",
+   "observaciones": 14,
+   "proyectos": 4,
+   "sectores": [
+    "Energia",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Considerar peor condición sinérgica con Andes LNG (construcción, operación y cierre); nuevo análisis de capítulo 4",
+     "cita": "Se solicita considerar para todos los efectos de predicción y evaluación de impactos ambientales la peor condición asociada a un efecto sinérgico con proyecto Andes LNG, para etapas de construcción, operación y cierre"
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Incluir sitio prioritario Cuevas de Anzota-Punta Madrid-Camaraca",
+     "cita": "El titular no incluyo en su evaluación al sitio prioritario Cuevas de Anzota-Punta Madrid- Camaraca en cual está a aproximadamente 4.9 Km."
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Complementar Plan de Cumplimiento de Legislación Ambiental respecto de Ley N°21.600 y artículo 92 (Reserva Nacional Pampa del Tamarugal).",
+     "cita": "se solicita complementar el Plan de Cumplimiento de Legislación Ambiental, respecto de la Ley N° 21.600, y especificar cómo se realizará el cumplimiento del artículo 92..."
+    }
+   ]
+  },
+  {
+   "titulo": "Medio humano",
+   "componente": "medio_humano",
+   "pregunta": "¿El proyecto identifica receptores secundarios, evalúa uso de suelo, obras de construcción, zonificación y educación ambiental?",
+   "que_revisar": "Receptores agrícolas/ganaderos, afectación por emisiones, obras de construcción (escarpe, habilitación, caminos), zonificación, educación ambiental",
+   "senales_de_alerta": "Receptores omitidos, zonificación sin aclarar, sin educación ambiental",
+   "normas": "Guía de medio humano SEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, obras con receptores cercanos",
+   "observaciones": 5,
+   "proyectos": 4,
+   "sectores": [
+    "Fabriles",
+    "Hidraulica",
+    "Mineria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Rectificar línea base: actividades agrícolas y ganaderas con posible impacto por emisiones",
+     "cita": "se solicita rectificar en las líneas bases del proyecto la existencia de actividades agrícolas y ganaderas que pueden tener un posible impacto por emisiones atmosféricas"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Rectificar evaluación uso suelo y medio humano receptores secundarios",
+     "cita": "se solicita al titular rectificar la evaluación realizada en el punto 5.2.2.4.1... y en punto 5.2.2.5..."
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Evaluar causas y efectos de obras de construcción (escarpe, habilitación, caminos) con ponderación de factores",
+     "cita": "Dichos componentes deben ser evaluados respecto de las causas y efectos, considerando la ponderación asignada a cada factor"
+    }
+   ]
+  },
+  {
+   "titulo": "Ruido submarino",
+   "componente": "ruido_vibraciones",
+   "pregunta": "¿La modelación y evaluación de ruido submarino incluye todos los sectores, especies presentes, ponderación por especie, criterios actualizados y medidas preventivas?",
+   "que_revisar": "Sectores de dragado/hincado/tronadura submarina, especies (cetáceos, tortugas), ponderación por especie, monitoreo y autorización",
+   "senales_de_alerta": "Especies omitidas, sin ponderación, sin monitoreo o sin autorización",
+   "normas": "Guía de ruido submarino; normativa ambiental marina",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Dragados, hincado de pilotes, tronaduras submarinas",
+   "observaciones": 29,
+   "proyectos": 2,
+   "sectores": [
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Presentar estudio de línea de base de ruido de fondo en sitios de mamíferos marinos y tortugas.",
+     "cita": "no se cuenta con una caracterización basal de niveles de ruido submarino para los sitios asociados a ecosistemas marinos... se solicita ampliar los antecedentes de línea de base..."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Presentar estudio completo de hincado de pilotes abarcando todos los sectores (muelles servicio Terminal Graneles Limpios).",
+     "cita": "La estimación de ruido asociada al hincado de pilotes solo ha abarcado el sector Terminal Multipropósito... Se solicita presentar un estudio completo del hincado de pilotes, abarcando todos los sectores."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Incorporar estimación de ruido por tronaduras (AS 2187-2 cap. 14.2) y evaluación de impacto con medidas preventivas.",
+     "cita": "El titular no presenta una estimación del ruido submarino por tornaduras... deberá aplicar el método que indica la norma técnica de referencia AS 2187-2... presentar una evaluación de impacto específica... acciones preventivas y/o medidas."
+    }
+   ]
+  },
+  {
+   "titulo": "Vialidad y transporte",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El EIA analiza longitudes de caminos, prioriza huellas existentes, presenta plan de humectación y cuantifica flujo de camiones y capacidad de descarga?",
+   "que_revisar": "Caminos utilizados, huellas existentes, humectación, flujo de camiones, capacidad de descarga",
+   "senales_de_alerta": "Caminos sin priorizar, humectación inconsistente, flujo de camiones sin cuantificar",
+   "normas": "Guía de vialidad SEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería y portuaria",
+   "observaciones": 6,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Analizar longitudes de caminos y prioridad de huellas existentes",
+     "cita": "Se solicita generar un análisis de longitudes de caminos a utilizar y definir si se dará prioridad a huellas existentes con el fin de no generar sobre intervención, en dicho caso se deben identificar."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Detallar cartografía de caminos y justificar cálculo de material a remover",
+     "cita": "Se solicita detallar a escala adecuada la cartografía de caminos a construir además de justificar el cálculo de material a remover a lo largo de la instalación de Línea de Aducción de Agua de Piscina"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar y/o rectificar superficie total en Tablas 5-1 a 5-5 (708.000 m² vs sumatoria 972.386 m²)",
+     "cita": "la superficie Total presentada en dichas tablas no corresponde a la sumatoria de las superficies determinadas... ya que indica un valor de 708.000 m² y la sumatoria es 972.386 m²"
+    }
+   ]
+  },
+  {
+   "titulo": "Paisaje",
+   "componente": "paisaje",
+   "pregunta": "¿El EIA describe condiciones meteorológicas, receptores de sombra parpadeante, duración del sombreado y evalúa valor paisajístico según Guías SEIA?",
+   "que_revisar": "Parpadeo/sombreado, sistema de desconexión transitoria, valor paisajístico, CAV post-instalación",
+   "senales_de_alerta": "Sombra sin duración, sin desconexión transitoria, sin CAV post-instalación",
+   "normas": "Guías SEIA de paisaje",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos eólicos y otros con parpadeo/sombreado",
+   "observaciones": 7,
+   "proyectos": 1,
+   "sectores": [
+    "Energia"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Descripción pormenorizada del sistema de desconexión transitoria; medio de verificación; registro de tiempos de restricción; reportar anualmente a SMA; incorporar como CAV",
+     "cita": "Se solicita presentar una descripción pormenorizada del sistema de desconexión transitoria que se implementará"
+    },
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Ampliar información sobre condiciones meteorológicas (escenario astronómico más desfavorable y real)",
+     "cita": "Se solicita ampliar información, con respecto a las condiciones meteorológicas utilizadas tanto para el escenario astronómico más desfavorable, como para el escenario astronómico real"
+    },
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Complementar descripción de receptores de sombra parpadeante (Apéndice 4) según Criterio SEA 2021",
+     "cita": "Se solicita complementar dicha información, presentando una clara descripción de los receptores identificados dentro del área de influencia del proyecto"
+    }
+   ]
+  },
+  {
+   "titulo": "Otros temas aislados",
+   "componente": "otro",
+   "pregunta": "¿El proyecto evalúa vulnerabilidad de hongos, sensibilidad y capacidad adaptativa y temas específicos no cubiertos (línea de transmisión)?",
+   "que_revisar": "Hongos, sensibilidad/capacidad adaptativa, línea de transmisión",
+   "senales_de_alerta": "Temas específicos omitidos",
+   "normas": "Guía SEIA",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Minería, ecosistemas sensibles",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Corregir error sensibilidad vs vulnerabilidad y agregar capacidad adaptativa hongos",
+     "cita": "indica que la Vulnerabilidad para el componente es de 0,105... Lo anterior es un error, ya que esos índices hacen referencia a la sensibilidad. Además, falta agregar el índice de capacidad adaptativa"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Incluir en la tabla descriptiva las obras con luminarias y distanciamiento a observatorios.",
+     "cita": "se solicita al titular incluir en la tabla descriptiva las obras que si consideran luminarias y el distanciamiento de éstas a los observatorios indicados"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Rectificar y complementar coordenadas, altura y altura total de estructuras por tramo de voltaje, y estimar altura de cableado y cable de guarda",
+     "cita": "Se solicita rectificar y complementar presentando las coordenadas de ubicación de las estructuras, la altura y la altura total (considerando m.s.n.m.) de éstas, por tramo de voltaje y estimar la altura del cableado y de cable de guarda"
+    }
+   ]
+  }
+ ]
+}

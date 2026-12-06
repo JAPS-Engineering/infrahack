@@ -1,0 +1,2282 @@
+                                   ANEXO 4-A
+                    EVALUACIÓN DE IMPACTO CALIDAD DEL AIRE
+
+
+
+
+4840-0000-MA-EIA-001_1                                       Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire
+          EIA CONTINUIDAD OPERACIONAL MINA ALCAPARROSA
+
+      ANEXO 4-A – EVALUACIÓN DE IMPACTO CALIDAD DEL AIRE
+                                                             ÍNDICE
+
+1       INTRODUCCIÓN ........................................................................................................... 6
+        1.1   OBJETIVOS ..................................................................................................... 8
+2       ÁREA DE INFLUENCIA ................................................................................................ 8
+3       METODOLOGÍA.......................................................................................................... 10
+4       METEOROLOGÍA ....................................................................................................... 12
+5       CALIDAD DEL AIRE ................................................................................................... 16
+6       MODELACIÓN DE EMISIONES.................................................................................. 23
+        6.1     DESCRIPCIÓN Y JUSTIFICACIÓN DE LA ELECCIÓN DEL MODELO ......... 23
+        6.1.1   Base teórica del modelo utilizado ............................................................... 23
+        6.1.1.1 Dispersión de los puffs en la atmósfera ..................................................... 25
+        6.1.1.2 Parámetros mínimos requeridos por los modelos .................................... 25
+        6.2     CONFIGURACIÓN DEL MODELO ................................................................ 26
+        6.2.1   Dominio de modelación ............................................................................... 26
+        6.2.2   Caracterización meteorológica ................................................................... 27
+        6.2.3   Topografía y usos de suelo ......................................................................... 28
+        6.2.4   Fuentes de emisión...................................................................................... 31
+        6.2.5   Receptores de interés .................................................................................. 35
+        6.3     ANÁLISIS DE DESEMPEÑO ......................................................................... 36
+        6.3.1   Análisis Cualitativo ...................................................................................... 37
+        6.3.1.1 Series de Tiempo ......................................................................................... 37
+        6.3.1.2 Ciclos Diarios ............................................................................................... 45
+        6.3.1.3 Rosas de Viento ........................................................................................... 51
+        6.3.2   Análisis cuantitativo .................................................................................... 52
+7       RESULTADOS DE LA MODELACIÓN ....................................................................... 55
+        7.1   PUNTOS DE MÁXIMA CONCENTRACIÓN ................................................... 55
+        7.2   CONCENTRACIONES EN RECEPTORES DE INTERÉS ............................. 56
+        7.3   CALIDAD DEL AIRE PROYECTADA ............................................................. 58
+        7.4   ISOCONCENTRACIONES............................................................................. 64
+8       ESTIMACIÓN DE COMPENSACIÓN DE APORTES EN CALIDAD DEL AIRE .......... 65
+9       SÍNTESIS .................................................................................................................... 67
+10      REFERENCIAS ........................................................................................................... 68
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                                      Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                                                        Página 2 de 68
+LISTADO DE APÉNDICES
+
+Apéndice 4-A.1 Inventario de Emisiones
+Apéndice 4-A.2 Figuras Isoconcentraciones
+Apéndice 4-A.3 Cálculo Medidas de Compensación
+Apéndice 4-A.4 Mediciones Eficiencias (DICTUC)
+Apéndice 4-A.5 Informe muestras
+Apéndice 4-A.6 Corridas Modelo (archivo en digital)
+Apéndice 4-A.7 Fotografías Camino Luis Villarroel
+
+
+LISTADO DE TABLAS
+
+Tabla 4-1: Ubicación y variables disponibles por estación meteorológica. ............................ 12
+Tabla 4-2: Promedios mensuales estación Mina. .................................................................. 13
+Tabla 4-3: Promedios mensuales estación Tierra Amarilla.................................................... 13
+Tabla 4-4: Promedios mensuales estación Nantoco. ............................................................ 14
+Tabla 5-1: Periodo de monitoreo considerado para la línea de base de calidad del aire. ...... 16
+Tabla 5-2: Coordenadas estaciones calidad del aire. ............................................................ 16
+Tabla 5-3: Resumen de concentración de MP10 - D.S. N°59/98........................................... 17
+Tabla 5-4: Resumen de concentración de MP2,5 - D.S. N°12/11 .......................................... 18
+Tabla 5-5: Resumen de concentración de MPS - D.S. N°4/91 MINAGRI y Decreto N°3395/96
+de la República de Argentina ................................................................................................ 19
+Tabla 5-6: Resumen de concentración de NO2 (D.S. N° 114/02, MINSEGPRES) ................. 19
+Tabla 5-7: Resumen de concentración de SO2 (D.S. N° 113/02, del MINSEGPRES) ........... 20
+Tabla 5-8: Resumen de concentraciones monitoreadas en área de influencia Proyecto. ...... 22
+Tabla 5-9: Períodos considerados para la estimación de estadísticos. ................................. 22
+Tabla 6-1: Definición de dominio de modelación. .................................................................. 26
+Tabla 6-2: Resumen emisiones Operación Actual (kg/día) ................................................... 31
+Tabla 6-3: Resumen emisiones Operación Proyecto (kg/día) ............................................... 31
+Tabla 6-4: Descripción de receptores de interés. .................................................................. 36
+Tabla 6-5. Determinación nivel de ajuste periodo 2016. ........................................................ 53
+Tabla 6-6. Determinación de sesgo promedio normalizado 2016. ......................................... 53
+Tabla 6-7. Determinación de sesgo 2016.............................................................................. 54
+Tabla 7-1: Puntos de máxima concentración Operación Actual. ........................................... 55
+
+
+
+4840-0000-MA-EIA-001_1                                                                                              Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                                                Página 3 de 68
+Tabla 7-2: Puntos de máxima concentración Operación Proyecto. ....................................... 56
+Tabla 7-3: Concentraciones obtenidas en receptores de interés para Escenario Operación
+Actual. .................................................................................................................................. 57
+Tabla 7-4: Concentraciones obtenidas en receptores de interés para Escenario Operación
+Proyecto. .............................................................................................................................. 57
+Tabla 7-5: Calidad del aire proyectada material particulado (valores en µg/m³). ................... 59
+Tabla 7-6: Calidad del aire proyectada Material Particulado Sedimentable (valores en
+mg/m²/día). ........................................................................................................................... 60
+Tabla 7-7: Calidad del aire proyectada gases (valores en µg/m³). ........................................ 62
+Tabla 7-8: Aporte de gases (µg/m3) Fase de Operación Estación Nantoco ........................... 63
+Tabla 8-1: Reducción de emisiones producto de flujos del proyecto por calle Luis Villarroel, y
+aporte en calidad del aire. ..................................................................................................... 65
+
+
+LISTADO DE FIGURAS
+
+Figura 2-1: Área de influencia componente calidad del aire .................................................... 9
+Figura 4-1: Ubicación estaciones meteorológicas. ................................................................ 15
+Figura 5-1: Ubicación estaciones de calidad del aire ............................................................ 21
+Figura 6-1: Dominio de modelación. ..................................................................................... 27
+Figura 6-2: Elevaciones de terreno en dominio de modelación. ............................................ 29
+Figura 6-3: Distribución de usos de suelo. ............................................................................ 30
+Figura 6-4: Distribución de fuentes consideradas en la modelación de Operación Actual. .... 33
+Figura 6-5: Distribución de fuentes consideradas en la modelación de Operación Proyecto. 34
+Figura 6-6: Distribución de receptores de interés. ................................................................. 35
+
+
+LISTADO DE GRÁFICOS
+
+Gráfico 6-1: Series de tiempo velocidad del viento estación Tierra Amarilla. ........................ 38
+Gráfico 6-2: Series de tiempo velocidad del viento estación Nantoco. .................................. 39
+Gráfico 6-3: Series de tiempo dirección del viento estación Tierra Amarilla. ......................... 41
+Gráfico 6-4: Series de tiempo dirección del viento estación Nantoco. ................................... 42
+Gráfico 6-5: Series de tiempo temperatura estación Tierra Amarilla. .................................... 44
+Gráfico 6-6: Ciclos diarios velocidad del viento estación Tierra Amarilla. .............................. 46
+Gráfico 6-7: Ciclos diarios velocidad del viento estación Nantoco. ........................................ 47
+Gráfico 6-8: Ciclos diarios dirección del viento estación Tierra Amarilla. ............................... 48
+
+
+4840-0000-MA-EIA-001_1                                                                                                          Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                                                            Página 4 de 68
+Gráfico 6-9: Ciclos diarios dirección del viento estación Nantoco. ........................................ 49
+Gráfico 6-10: Ciclos diarios temperatura estación Tierra Amarilla. ........................................ 50
+Gráfico 6-11: Rosa de vientos estación Tierra Amarilla 2016. ............................................... 51
+Gráfico 6-12: Rosa de vientos estación Nantoco 2016.......................................................... 52
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                                  Página 5 de 68
+1       INTRODUCCIÓN
+
+El presente informe contiene la evaluación de calidad del aire asociada al Proyecto
+“Continuidad Operacional Mina Alcaparrosa” (en adelante el Proyecto). El Proyecto considera
+la extensión de la vida útil del proyecto minero a partir de la explotación de nuevos recursos
+minerales en Mina Alcaparrosa que actualmente se encuentra en operación, junto con la
+optimización del transporte de mineral que actualmente es transportado desde Mina Santos,
+sin considerar incorporar nuevas obras o instalaciones, ni tampoco actividades distintas a las
+ya aprobadas.
+
+Para la evaluación de impacto se consideran los aportes a la calidad del aire, tanto para
+material particulado como para gases, estimados a partir de los siguientes escenarios de
+emisiones:
+
+          Escenario Actual, que corresponde a la operación de la Mina Alcaparrosa en el año
+           2016. Este escenario considera una tasa de extracción promedio de 4.000 tpd de
+           mineral desde Mina Alcaparrosa y 300 tpd de mineral que es transportado desde Mina
+           Santos hasta Mina Alcaparrosa1. Para el transporte de mineral entre Mina Alcaparrosa
+           y CCMC, se utilizan camiones de 65 t de capacidad, mientras que para el transporte
+           entre Mina Santos y Mina Alcaparrosa se utilizan camiones de 28 t.
+
+           Se han considerado las rutas actualmente utilizadas para el transporte de mineral y
+           estéril, la que tiene su origen en la el pique de Mina Santos y que continua por el camino
+           interno de Mina Santos hasta salir por garita El Escorial seguiendo por Luis Villarroel,
+           cruzando la ruta C-35 dirigiéndose en dirección al Norte hacia garita de Mina
+           Alcaparrosa, vía camino de servicio sin rol. Por su parte el transporte de personal,
+           insumos y residuos, salen del área industrial desde las oficinas de Mina Santos, por
+           calle Los Cóndores, doblando al Sur por calle Pedro Aguirre Cerda y luego al Oeste
+           por calle Luis Villarroel, hasta llegar a la intersección con Margarita Rocco, para luego
+           continuar por un camino de servicio hacia el Norte por aproximadamente 300 m virando
+           hacia el Oeste, hasta llegar al camino que conecta con Mina Alcaparrosa.
+
+           Los detalles de las rutas para el transporte de mineral, estéril, personal, insumos y
+           residuos del escenario actual se encuentran descritos en el Capítulo 1 Descripción de
+           Proyecto, sección 1.4.5 del EIA.
+
+          Escenario de Operación del Proyecto en evaluación (escenario futuro- continuidad
+           operacional). Este escenario contempla un aumento en la tasa de extracción promedio,
+           alcanzando los 4.300 tpd de mineral desde Mina Alcaparrosa y 1.300 tpd de mineral
+           extraído en Mina Santos, el cual se dispondrá en la zona del depósito de estériles norte,
+           al igual que en el escenario Actual. La Operación Proyecto, considera una mejora
+           operacional, cambiando los camiones de 28 t utilizados para transportar el mineral
+           desde Mina Santos por camiones de 45 t, lo que se traduce en una reducción de los
+           viajes necesarios para el transporte. Además, el proyecto considera la aplicación de
+           carpeta asfáltica en un tramo de Luis Villarroel, entre los puntos F-H-M, como se
+           muestra en la Figura 6-4 y Figura 6-5.
+
+
+1
+    Se considera un transporte de mineral parcial, menor a la capacidad aprobada ambientalmente para el mineral proveniente
+    desde Mina Santos.
+
+4840-0000-MA-EIA-001_1                                                                                          Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                                            Página 6 de 68
+          El transporte de mineral se realizará utilizando las mismas rutas que se encuentran
+          aprobadas actualmente, incorporando una optimización operacional para el caso del
+          transporte de mineral que se realiza desde Mina Santos a Mina Alcaparrosa. La
+          optimización considera transportar el mineral directamente desde Mina Santos hasta
+          el sector de descarga de mineral ubicado en el depósito de estériles Norte
+          perteneciente a Compañía Contractual Minera Candelaria (CCMC), para luego ser
+          ingresado al proceso de beneficio en la planta concentradora de CCMC, eliminando
+          con ello el remanejo y el transporte de mineral que se efectúa actualmente entre Mina
+          Santos y Mina Alcaparrosa.
+
+          Los detalles de las rutas para el transporte de mineral, estéril, personal, insumos y
+          residuos del escenario operación del Proyecto se encuentran descritos en el Capítulo
+          1 Descripción de Proyecto, sección 1.7.8 del EIA.
+
+Las emisiones por cada uno de estos escenarios son descritas y evaluadas en el Apéndice 4-
+A.1 – Estimación de Emisiones.
+
+Para determinar la magnitud de los aportes de los escenarios, se realizaron modelaciones de
+dispersión y transporte de contaminantes, empleando el modelo CALPUFF, el cual forma parte
+de la selección de modelos preferidos y recomendados por la Agencia de Protección Ambiental
+de Estados Unidos (EPA).
+
+La modelación de dispersión y transporte de contaminantes sigue los lineamientos y criterios
+definidos por el Servicio de Evaluación Ambiental (SEA) en su Guía para el Uso de Modelos
+de Calidad del Aire, empleando como parte de la información de entrada, una modelación
+meteorológica desarrollada con el modelo Weather Research and Forecasting Model (WRF),
+utilizando la configuración recomendada por la Autoridad Ambiental, con una resolución
+espacial de 1 km, una resolución temporal de 1 hora y 12 capas verticales exportadas para
+CALPUFF, definidas a nivel de suelo, a 20, 40, 80, 160, 320, 640, 1200, 2000, 3000 y 4000 m.
+
+El modelo meteorológico fue sometido a un análisis de desempeño, de manera de comparar
+las principales variables meteorológicas modeladas con los registros disponibles en las
+estaciones de monitoreo meteorológico Tierra Amarilla y Nantoco (situadas dentro del área de
+modelación), evaluación realizada en base a una comparación cualitativa, mediante ciclos
+diarios, series de tiempo y rosas de los vientos; y en base a una comparación cuantitativa, a
+través de la estimación de estadísticos utilizados para determinar el desempeño de modelos.
+
+Los aportes obtenidos en la modelación fueron entregados mediante curvas de
+isoconcentraciones, valores en los puntos que representan a las estaciones de monitoreo de
+calidad del aire y otros puntos de interés, empleando la metodología descrita en la sección 3
+de este documento.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                 Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                   Página 7 de 68
+1.1     OBJETIVOS
+
+La presente evaluación tiene como objetivo determinar los aportes a la calidad del aire
+generados por las emisiones del Proyecto “Continuidad Operacional Mina Alcaparrosa” como
+material particulado (MP10, MP2,5 y MPS) y gases (CO, SO2, NO2) en receptores de interés,
+como puntos ambientalmente sensibles y en las estaciones de monitoreo, de manera de
+estimar los niveles de calidad del aire proyectadas considerando la línea de base medida y los
+aportes de otros proyectos ambientalmente aprobados que aún no se encuentren en
+operación.
+
+
+2     ÁREA DE INFLUENCIA
+
+El área de influencia, tal como se ha señalado en el Capítulo 2 del presente EIA, está
+determinada por el alcance geográfico de los potenciales efectos sobre receptores cercanos,
+causados por las emisiones atmosféricas generadas por el Proyecto. Ésta se determina a
+través de los resultados de la modelación de dispersión atmosférica, para lo cual
+preliminarmente se establece un marco territorial amplio de análisis definido por el dominio del
+modelo. Para la definición del dominio de modelación se consideran las fuentes de emisión,
+los receptores de interés, las estaciones de monitoreo de calidad del aire ubicadas en las
+cercanías del Proyecto y la circulación predominante del viento en la zona, considerando los
+posibles efectos de la topografía, para determinar de manera tentativa, la extensión de la
+pluma de dispersión. En este caso, se consideró la pluma de mayor extensión, tanto de
+material particulado (MP10, MP2,5 y MPS) y gases (SO2, NO2 y CO) que corresponden al
+material particulado, puesto que las mayores emisiones generadas por el Proyecto
+corresponden a MP10.
+
+En la Figura 2-1 se muestra el área de influencia del Proyecto para la componente aire.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                  Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                    Página 8 de 68
+                       Figura 2-1: Área de influencia componente calidad del aire
+
+
+
+
+                                             Fuente: Elaboración propia, ARCADIS 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                     Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                       Página 9 de 68
+3     METODOLOGÍA
+
+Para llevar a cabo la modelación de las emisiones generadas por las actividades relacionadas
+para los escenarios definidos (actual y Proyecto), fue necesario desarrollar los siguientes
+pasos:
+
+     1. Describir las condiciones meteorológicas y de calidad del aire monitoreadas en la zona,
+        para comprender los fenómenos de transporte y dispersión de emisiones. Si bien esta
+        información se presentó en las líneas de base respectivas, el análisis se enfoca en el
+        período 2012-2014 para calidad del aire, correspondiente al trienio correspondiente al
+        período más reciente para el cual se cuenta con información representativa para
+        verificar cumplimiento normativo. Para el análisis meteorológico, se utilizó como
+        referencia el año del modelo meteorológico 2016, que corresponde al más reciente
+        respecto a la fecha de ingreso del EIA.
+
+     2. Definir el dominio de modelación. Esta definición se basó en que los límites escogidos
+        deben abarcar la totalidad de las fuentes emisoras, las estaciones meteorológicas
+        cercanas y los puntos de interés como estaciones de monitoreo o poblados cercanos.
+
+     3. Desarrollar una modelación meteorológica con WRF, la cual contiene al dominio
+        previamente definido. Este modelo permite representar la variabilidad de las
+        condiciones meteorológicas de manera espacial y temporal, considerando distintos
+        niveles de altura. Esta modelación presenta una resolución horaria y está determinada
+        por una grilla de 1 km, la cual representa a la distancia entre los distintos puntos donde
+        se espera estimar las concentraciones de los contaminantes modelados.
+
+          La topografía de la zona en estudio y los usos de suelo presentes también se
+          encuentran procesados en el archivo meteorológico, por lo que se estiman elevaciones
+          promedio entre todas las cotas que sean encontradas por cada celda. Los efectos de
+          la topografía son fundamentales en la dispersión de contaminantes, ya que influyen en
+          el comportamiento de los campos meteorológicos, así como también afecta el
+          comportamiento de la pluma. Para el uso de suelo se elige el tipo de suelo
+          predominante en dicha superficie. Estos determinan los procesos de transferencia de
+          calor, afectando los balances de energía superficial, elemento fundamental para poder
+          estimar la altura de mezclado en los distintos períodos en evaluación. Además de esto,
+          tienen efectos sobre el viento a nivel de superficie, ya que según el tipo de cobertura
+          que se tenga, la resistencia que se ejerce sobre las corrientes de aire.
+
+     4. Caracterizar las fuentes emisoras. Para las fuentes emisoras se ingresaron las
+        características de la descarga, como diámetro y altura de la chimenea, en caso de
+        fuentes puntuales, velocidad y temperatura de salida del gas, ubicación, tamaño inicial
+        de los puffs, altura de salida, entre otras. Para representar la variabilidad de las
+        emisiones se aplicó un perfil de emisiones a algunas fuentes, debido a que ciertas
+        actividades relacionadas a los distintos escenarios no se realizarán de manera
+        continua, sino que dependiendo de la hora del día.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                    Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                     Página 10 de 68
+     5. Estimar las concentraciones en distintos puntos de interés, mediante el ingreso de
+        receptores puntuales que representan a las estaciones de monitoreo de calidad del
+        aire, puntos ambientalmente sensibles, asentamientos humanos, entre otros, utilizando
+        una grilla de receptores para obtener mapas de isoconcentración.
+
+Una vez ejecutadas las modelaciones, se obtuvieron resultados a nivel puntual, para poder
+comparar con el monitoreo y evaluar la situación con y sin Proyecto, así como mapas de
+isoconcentraciones (Apéndice 4-A.2 Figuras Isoconcentraciones), que permiten identificar los
+sectores de mayores concentraciones y las zonas de saturación o latencia en caso que
+corresponda.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                               Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                Página 11 de 68
+4       METEOROLOGÍA
+
+La meteorología es uno de los principales factores que influye sobre el transporte y la
+dispersión de contaminantes, por lo que su caracterización permite comprender y
+contextualizar la distribución y la magnitud de los aportes a la calidad del aire generados por
+las emisiones asociadas al Proyecto.
+
+Para realizar el análisis meteorológico se utilizó la información recopilada en 3 estaciones de
+monitoreo, Tierra Amarilla, Mina y Nantoco. Las coordenadas y parámetros medidos en cada
+una de las estaciones antes mencionadas se entregan en la Tabla 4-1, mientras que la
+ubicación de éstas se muestra en la Figura 4-1. Cabe señalar que a mediados de septiembre
+del 2016, la estación Mina fue reubicada y renombrada, razón por la cual se cuenta con
+mediciones sólo hasta dicho mes y no para el año completo.
+
+             Tabla 4-1: Ubicación y variables disponibles por estación meteorológica.
+                         Coordenadas
+       Nombre              UTM (m)
+    ID                                                  Variables Disponibles                  Período Disponible
+       Estación            (WGS84)
+                         Norte   Este
+                                        Temperatura,          humedad
+                                        relativa,   radiación     solar,
+    1      Mina       6.955.299 371.850                                  Enero 2012- septiembre 20162
+                                        velocidad de viento y dirección
+                                        de viento
+                                        Temperatura,          humedad
+          Tierra                        relativa,   radiación     solar,
+    2                 6.960.241 374.932                                   Enero 2012- diciembre 2016
+         Amarilla                       velocidad de viento y dirección
+                                        de viento
+                                                     Velocidad de viento y dirección       Septiembre 2014- diciembre
+    3    Nantoco      6.951.835 374.609
+                                                     de viento                                       2016
+                                  Fuente: Capítulo 3.1 - Línea de Base Clima y Meteorología, 2017.
+
+
+La caracterización meteorológica consideró los promedios mensuales de los niveles mínimos,
+medios y máximos de cada una de las variables analizadas en el período disponible, lo que
+permitió dar cuenta de la amplitud registrada y la estacionalidad presente en cada una de las
+estaciones.
+
+
+
+
+2
+    La estación Mina fue reubicada en septiembre del 2016, por lo que para efectos de evaluar tendencias, se considera sólo hasta
+    dicho período.
+
+4840-0000-MA-EIA-001_1                                                                                               Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                                                Página 12 de 68
+                                Tabla 4-2: Promedios mensuales estación Mina.
+ Variable             Est        Ene         Feb      Mar      Abr    May    Jun    Jul    Ago    Sep    Oct    Nov      Dic
+ Velocidad            Mín        0,5         0,4      0,3      0,3    0,3    0,3    0,3    0,4    0,4    0,4     0,4     0,5
+ del Viento         Media        2,1         2,0      1,8      1,7    1,6    1,6    1,6    1,7    1,9    1,9     2,1     2,1
+ (m/s)                Máx        4,7         4,6      4,4      4,3    3,5    3,4    3,5    4,0    4,6    4,7     4,8     4,6
+                      Mín       14,3         15,1     14,0     12,3   11,5   10,3   9,5    9,9    10,5   10,8   11,6    12,5
+ Temperatur
+                    Media       20,0         20,6     19,3     17,0   15,9   15,2   14,5   15,0   16,1   16,6   17,3    18,6
+ a (°C)
+                      Máx       28,4         28,5     27,0     23,9   21,9   21,4   20,8   21,6   23,5   24,5   25,6    27,4
+               Mín              30,0         30,9     33,5     37,4   34,7   25,6   26,0   28,6   27,4   27,5   27,6    29,1
+ Humedad
+              Media             59,9         58,5     61,1     63,0   57,5   48,2   48,4   52,1   52,9   55,4   57,4    59,9
+ Relativa (%)
+               Máx              83,5         80,3     82,9     83,4   79,0   73,1   74,7   76,9   76,7   80,0   81,8    84,6
+ Presión              Mín        690         690      690      691    691    692    692    692    691    691    691      690
+ Atmosférica        Media        691         691      691      692    693    693    693    693    692    692    692      691
+ (mbar)               Máx        693         692      692      693    694    694    694    694    694    693    693      693
+ Radiación            Mín          0          0        0        0      0      0      0      0      0      0       0       0
+ Solar              Media        328         297      254      193    145    137    155    187    240    289    319      329
+ (W/m²)               Máx       1009         943      870      727    569    543    600    697    840    963    1013 1008
+                                                           Fuente: ARCADIS, 2017.
+
+
+
+                       Tabla 4-3: Promedios mensuales estación Tierra Amarilla.
+ Variable                 Est       Ene       Feb      Mar      Abr    May Jun      Jul    Ago Sep       Oct    Nov     Dic
+                         Mín           0,7     0,6      0,4     0,4    0,5    0,5   0,5    0,5    0,5    0,5    0,6     0,7
+ Velocidad del
+                        Media          2,7     2,6      2,4     2,1    1,8    1,8   1,8    2,0    2,3    2,5    2,7     2,8
+ Viento (m/s)
+                         Máx           4,5     4,4      4,4     4,0    3,8    3,7   3,8    4,0    4,3    4,6    4,6     4,7
+                         Mín        14,8 14,9 13,2 11,0                9,0    6,8   5,9    7,5    8,8    9,9    11,4 13,2
+ Temperatura
+                        Media       21,7 21,8 19,6 17,3 15,3 13,6 13,0 14,5 15,9 17,1 18,5 20,0
+ (°C)
+                         Máx        31,6 31,7 28,8 26,5 23,7 23,2 22,6 23,9 25,8 27,0 28,4 29,9
+                         Mín        27,0 27,8 32,1 34,6 34,3 27,1 26,8 28,3 27,2 27,5 27,9 28,6
+ Humedad
+                        Media       57,6 57,6 63,3 65,5 65,2 59,0 59,7 59,7 58,6 58,4 58,5 59,2
+ Relativa (%)
+                         Máx        82,6 82,7 88,7 88,9 89,1 85,8 87,6 86,3 84,8 85,0 85,3 84,8
+ Presión                 Mín        716        716     716      717    718    718   718    718    718    717    717     716
+ Atmosférica            Media       718        717     718      719    720    720   720    720    720    719    719     718
+ (mbar)                  Máx        719        719     719      720    721    721   722    721    721    721    720     719
+                         Mín           0          0        0     0      2      0     0      0      0      0      0       0
+ Radiación
+                        Media       302        281     243      183    140    119   135    174    216    255    297     307
+ Solar (W/m²)
+                         Máx        969        933     870      721    566    493   543    673    787    880    974     981
+                                                           Fuente: ARCADIS, 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                             Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                                              Página 13 de 68
+                            Tabla 4-4: Promedios mensuales estación Nantoco.
+ Variable                 Est       Ene      Feb     Mar   Abr    May Jun      Jul   Ago Sep     Oct   Nov     Dic
+                         Mín         0,6     0,4     0,4   0,3    0,3    0,2   0,3   0,3   0,3   0,4   0,4     0,6
+ Velocidad del
+                        Media        3,0     2,7     2,5   2,2    1,8    1,6   1,6   2,1   2,4   2,7   2,9     3,1
+ Viento (m/s)
+                         Máx         5,0     4,7     4,7   4,5    4,3    4,3   4,2   4,6   4,9   5,1   5,2     5,2
+                                                      Fuente: ARCADIS, 2017.
+
+
+Con respecto al viento, al comparar las velocidades de las estaciones Tierra Amarilla, Mina y
+Nantoco, se puede notar que esta última presenta una mayor amplitud, seguida por la estación
+Mina, con promedios mínimos más bajos y promedios máximos más altos. A pesar de esto,
+las medias registradas en la estación Mina indican que existe una mayor incidencia de vientos
+débiles, lo que representa condiciones de ventilación más desfavorables.
+
+Para las velocidades medias, la estación Tierra Amarilla muestra una estacionalidad más
+marcada, con vientos más intensos durante el verano, los que se debilitan por el invierno.
+
+Al analizar la temperatura, se puede notar que se produce un comportamiento inverso al
+registrado en la velocidad del viento, donde la estación Tierra Amarilla presenta mayor
+amplitud térmica. A pesar de esto, las diferencias son menores, mostrando un comportamiento
+consistente con las estaciones del año, con valores más altos entre noviembre y marzo,
+alcanzando los niveles mínimos entre junio y agosto.
+
+Al comparar los valores de humedad relativa, es posible notar que si bien las estaciones
+presentan condiciones similares, la estación Tierra Amarilla muestra niveles más altos que los
+registrados en la estación Mina. En este caso, como las estaciones están localizadas en zonas
+que no presentan cuerpos de agua mayores en sus inmediaciones y se encuentran a una
+distancia menor de 6 km, las diferencias presentadas se pueden explicar en parte, por la
+elevación, debido a que a mayor elevación, menor presión, menor temperatura y menor
+humedad.
+
+Las diferencias de elevación se pueden notar también en los registros de presión atmosférica
+y de radiación solar, donde la estación Mina presenta una mayor incidencia de los rayos
+solares que la estación Tierra Amarilla. Esta variable tiene un comportamiento similar al de la
+temperatura, con niveles máximos durante el verano y mínimos por el invierno. Con respecto
+a la presión, la estación Mina, ubicada a mayor altura, presenta niveles más bajos que la
+estación Tierra Amarilla.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                    Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                                     Página 14 de 68
+                              Figura 4-1: Ubicación estaciones meteorológicas.
+
+
+
+
+                                                     Fuente: ARCADIS, 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                              Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                               Página 15 de 68
+5      CALIDAD DEL AIRE
+
+Para desarrollar la evaluación de calidad del aire es necesario disponer de monitoreo para
+poder determinar las condiciones base del área de influencia. Para esto, se utilizaron los
+registros medidos por 3 estaciones de calidad del aire, cuyas coordenadas y parámetros
+monitoreados se muestran a continuación:
+
+ Tabla 5-1: Periodo de monitoreo considerado para la línea de base de calidad del aire.
+           Estación      Contaminante                     Periodo Considerado Línea de Base Calidad del Aire
+                            MP10                              01 de enero de 2012 a 31 de diciembre de 2016
+                            MP2,5                          01 de septiembre de 2012 a 31 de diciembre de 2016
+      Tierra Amarilla
+                             MPS                                    enero de 2012 a diciembre de 2016
+                             NO2                               01 de agosto de 2014 a 31 de marzo de 2016
+                            MP10                           01 de septiembre de 2014 a 31 de diciembre de 2016
+         Nantoco            MP2,5                          01 de septiembre de 2014 a 31 de diciembre de 2016
+                             MPS                                    Enero de 2012 a diciembre de 2016
+ Tierra Amarilla (ENAMI)     SO2                              01 de enero de 2013 a 31 de diciembre de 2016
+                                     Fuente: Capítulo 3.2 - Línea de Base Calidad del Aire, 2017.
+
+
+
+                            Tabla 5-2: Coordenadas estaciones calidad del aire.
+                                      Coordenadas UTM, Datum WGS 84 Huso 19
+            Estación                                                                                     Variable
+                                            Este (m)           Norte (m)
+         Tierra Amarilla                    374.932            6.960.241                            MP10-MP2,5-MPS-NO2
+            Nantoco                         374.609            6.951.835                             MP10-MP2,5-MPS
+    Tierra Amarilla (ENAMI)                 374.922            6.960.229                                   SO2
+                                     Fuente: Capítulo 3.2 - Línea de Base Calidad del Aire, 2016.
+
+
+Es importante señalar que si bien se cuenta con información de monitoreo de material
+particulado como MP10, MP2,5 y MPS para el año 2015, este período no se consideró como
+representativo, debido a que los niveles registrados se vieron afectados por el aluvión ocurrido
+en marzo de dicho año, el cual provocó un arrastre de material, que derivó en mayores niveles
+de resuspensión de partículas. Esto, sumado al hecho de que la verificación del cumplimiento
+normativo requiere del promedio de 3 años calendario sucesivos para el caso de la norma
+anual, hace necesario usar como período más reciente el comprendido entre los años 2012-
+2014. Por otro lado, en el caso de los gases, como no se ven afectados por el aluvión, se
+considera el período más reciente.
+
+A continuación se presentan las concentraciones obtenidas para los estadísticos establecidos
+en cada una de las normas, información analizada con mayor detalle en el Capítulo 3.2 del
+presente EIA.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                           Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                                            Página 16 de 68
+                    Tabla 5-3: Resumen de concentración de MP10 - D.S. N°59/98
+                                                                     Línea de                                 % de la
+                                Estación             Periodo                           Norma        Unidad
+                                                                       Base                                    Norma
+                                                       2012              146                                      97
+                                                       2013              149                                     100
+                                                       2014              114                                      76
+                                  TAMA
+                                                       2015              318                                     212
+        Percentil 98                                   2016              131                                      87
+      (concentración                                                                     150        µg/m³N
+          diaria)                                    Promedio            172                                     114
+                                                      20143               74                                      50
+                                                       2015              103                                      68
+                                Nantoco
+                                                       2016               75                                      50
+                                                     Promedio             84                                      56
+                                                       2012               74                                     147
+                                                       2013               79                                     158
+                                                       2014               64                                     127
+                                  TAMA
+                                                       2015              100                                     200
+  +Media Aritmética                                    2016               63                                     127
+                                                                                          50        µg/m³N
+       Anual                                         Promedio             76                                     152
+                                                      2014   4
+                                                                          50                                     100
+                                                       2015               59                                     119
+                                Nantoco
+                                                       2016               48                                      95
+                                                     Promedio             52                                     105
+                                     Fuente: Capítulo 3.2 - Línea de Base Calidad del Aire, 2017.
+
+
+
+
+3 3
+  El monitoreo de MP10 en la estación Nantoco comenzó en septiembre del 2014, por lo que dicho período se presenta sólo a
+  modo de referencia debido a que no cumple con el criterio de validación.
+
+
+4840-0000-MA-EIA-001_1                                                                                          Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                                           Página 17 de 68
+                    Tabla 5-4: Resumen de concentración de MP2,5 - D.S. N°12/11
+                                                                     Línea de                                  % de la
+                           Estación                  Periodo                           Norma        Unidad
+                                                                       Base                                    Norma
+                                                   20125                 34                                      67
+                                                   2013                  54                                     108
+                                                   2014                  39                                      77
+                             TAMA
+                                                   2015                  40                                      80
+    Percentil 98                                   2016                  32                                      64
+  (concentración                                                                          50        µg/m³N
+      diaria)                                    Promedio                40                                      79
+                                                   20146                 19                                      38
+                                                   2015                  64                                     128
+                            Nantoco
+                                                   2016                  19                                      39
+                                                 Promedio                34                                      68
+                                                   20127                 21                                     107
+                                                   2013                  26                                     130
+                                                   2014                  20                                     102
+                             TAMA
+                                                   2015                  22                                     110
+        Media                                      2016                  17                                      87
+      Aritmética                                                                          20        µg/m³N
+        Anual                                    Promedio                21                                     107
+                                                   20148                 12                                      62
+                                                   2015                  17                                      84
+                            Nantoco
+                                                   2016                  12                                      59
+                                                 Promedio                14                                      68
+                                     Fuente: Capítulo 3.2 - Línea de Base Calidad del Aire, 2017.
+
+
+
+
+5 5
+   El monitoreo de MP2,5 en la estación TAMA en el 2012 no cumple con el criterio de validación, por lo que se presenta sólo
+  como referencia.
+6 6
+   El monitoreo de MP2,5 en la estación Nantoco comenzó en septiembre del 2014, por lo que dicho período se presenta sólo a
+  modo de referencia debido a que no cumple con el criterio de validación.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                           Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                                            Página 18 de 68
+        Tabla 5-5: Resumen de concentración de MPS - D.S. N°4/91 MINAGRI y Decreto
+                          N°3395/96 de la República de Argentina
+                                                     Línea          Norma                             % de la Norma
+                                                                                        Unidad
+                   Estación       Periodo             de      D.S.   Decreto                        D.S.   Decreto
+                                                                                        Norma
+                                                     Base    N°4/91 N°3395/96                      N°4/91 N°3395/96
+                                    2012             342                                           228%           103%
+                                    2013             548                                           366%           165%
+                    Tierra
+                                    2014             350                                           234%           105%
+                   Amarilla
+                                    2015             694                                           463%           208%
+     Máximo                         2016             328                                           219%            99%
+                                                                                         mg/m²/
+    Promedio                                                  150           333
+                                    2012             277                                  día      185%            83%
+    Mensual
+                                    2013             282                                           188%            85%
+                   Nantoco          2014             307                                           204%            92%
+                                    2015             210                                           140%            63%
+                                    2016             219                                           146%            66%
+                                    2012             269                                           269%
+                                    2013             327                                           327%
+                    Tierra
+                                    2014             240                                           240%
+                   Amarilla
+                                    2015             422                                           422%
+      Media                         2016             174                                           174%
+                                                                                         mg/m²/
+    Aritmética                                                100            -                                       -
+                                    2012             189                                  día      189%
+      Anual
+                                    2013             172                                           172%
+                   Nantoco          2014             162                                           162%
+                                    2015             161                                           161%
+                                    2016             154                                           154%
+                                    Fuente: Capítulo 3.2 – Línea de Base Calidad del Aire, 2017.
+
+
+
+         Tabla 5-6: Resumen de concentración de NO2 (D.S. N° 114/02, MINSEGPRES)9
+                            Período         Tierra Amarilla Valor según Norma (µg/m3N)                  % de la norma
+                             2014                 105                                                         26
+       P99 (Conc.            2015                  90                                                         23
+                                                                        400
+         diaria)             2016                  22                                                          6
+                           Promedio                72                                                         18
+                             2014                  20                                                         20
+         Media               2015                  16                                                         16
+                                                                        100
+    Aritmética Anual         2016                   4                                                          4
+                           Promedio                10                                                         10
+                                    Fuente: Capítulo 3.2 – Línea de Base Calidad del Aire, 2017.
+
+
+
+
+9
+    Cabe señalar que le monitoreo de NO2 para el año 2014 cuenta con sólo 4 meses de registros y para el 2016 cuenta con sólo 3
+    meses de registros, por lo que se presentan sólo a modo de referencia.
+
+4840-0000-MA-EIA-001_1                                                                                              Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                                               Página 19 de 68
+       Tabla 5-7: Resumen de concentración de SO2 (D.S. N° 113/02, del MINSEGPRES)10
+                                                                                                             % de la norma
+                                                                                                       3
+                       Período       Tierra Amarilla (ENAMI) Valor según Norma (µg/m N)
+
+                         2013                        358                                                            143
+                         2014                        232                                                            93
+     P99
+                         2015                        147                             250                            59
+ (Conc.diaria)
+                         2016                        55                                                             22
+                      Promedio                       198                                                            79
+                         2013                        72                                                             90
+                         2014                        60                                                             75
+        Media
+      Aritmética         2015                        35                               80                            44
+        Anual
+                         2016                        11                                                             14
+                      Promedio                       46                                                             57
+                                    Fuente: Capítulo 3.2 – Línea de Base Calidad del Aire, 2017.
+
+
+
+
+10
+     El monitoreo de SO2 para el año 2014 no cumple con el criterio de completitud del 75% de los datos para ser representativos,
+     por lo que se muestran sólo a modo de referencia.
+
+4840-0000-MA-EIA-001_1                                                                                                Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                                                 Página 20 de 68
+                            Figura 5-1: Ubicación estaciones de calidad del aire
+
+
+
+
+                                                     Fuente: ARCADIS, 2017.
+
+
+Cabe destacar que los estadísticos fueron estimados considerando el año 2014 como período
+más reciente para el MPS, MP10 y MP2,5, debido a las alteraciones provocadas por el aluvión
+en el 2015. Teniendo en cuenta estas condiciones y considerando la definición de las normas
+para cada uno de los contaminantes evaluados, se obtienen las siguientes concentraciones:
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                 Página 21 de 68
+Tabla 5-8: Resumen de concentraciones monitoreadas en área de influencia Proyecto.
+                                            %                %      Tierra     %
+                                 Tierra                                                                      Norma de
+Cont.       Estadístico                  respecto Nantoco respecto Amarilla respecto
+                                Amarilla                                                                     Referencia
+                                          norma            norma    ENAMI    norma
+              Media
+                                    72           144%              48          95%           -     -              50
+              anual1
+MP10
+             P98 en 24
+                                   114               76%           75          50%           -     -             150
+              horas2
+              Media
+                                    23           116%              12          59%           -     -              20
+              anual1
+MP2,5
+             P98 en 24
+                                    39               77%           19          39%           -     -              50
+              horas2
+              Media
+                                    16               15%            -            -           -     -             100
+              anual2
+ NO2
+            P99 Máximo
+                                    90               23%            -            -           -     -             400
+              diario2
+              Media
+                                      -               -             -            -           23   29%             80
+              anual3
+ SO2
+             P99 en 24
+                                      -               -             -            -           55   22%            250
+              horas3
+              Media
+                                   240           240%             154         154%                               100
+              anual1
+ MPS           Max
+             Promedio              350           234%             219         146%                               150
+             Mensual1
+                                          1
+                                          Promedio 2012-2014; 22014; 3Promedio 2013-2014.
+                                                     Fuente: ARCADIS, 2017. .
+
+
+De acuerdo a lo mencionado en las tablas anteriores, el monitoreo para algunos años no
+cuenta con la cantidad suficiente de datos para ser considerado como un período válido. A lo
+anterior se suma que el año 2015 no fue representativo para el material particulado (MP10,
+MP2,5 y MPS) por incluir los efectos del aluvión, por lo que la estimación de estadísticos se
+realizó con los períodos validos indicados en la Tabla 5-9.
+
+              Tabla 5-9: Períodos considerados para la estimación de estadísticos.
+                                                                                                  Tierra Amarilla
+      Cont.                   Estadístico                  Tierra Amarilla           Nantoco
+                                                                                                      ENAMI
+                              Media anual                    2012 – 2014              2016               -
+      MP10
+                           P98 en 24 horas                       2014                 2016               -
+                              Media anual                    2013 - 2014              2016               -
+      MP2,5
+                           P98 en 24 horas                       2014                 2016               -
+                              Media anual                        2015                   -                -
+       NO2
+                          P99 Máximo diario                      2015                   -                -
+                              Media anual                          -                    -          2015 – 2016
+        SO2
+                           P99 en 24 horas                         -                    -               2016
+                              Media anual                        2014                 2016               -
+       MPS
+                      Max Promedio Mensual                       2014                 2016               -
+                                                          Fuente: ARCADIS, 2017. .
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                          Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                                           Página 22 de 68
+6     MODELACIÓN DE EMISIONES
+
+6.1     DESCRIPCIÓN Y JUSTIFICACIÓN DE LA ELECCIÓN DEL MODELO
+
+Los lineamientos entregados por la Guía para el Uso de Modelos de Calidad de Aire en el
+SEIA, indican que para los contaminantes primarios y los dominios de modelación de más de
+5 kilómetros de extensión, lo adecuado es utilizar un modelo que permita simular meteorología
+heterogénea, donde los vectores de viento sean representados adecuadamente frente a
+terreno complejo que permita en definitiva representar la trayectoria de las emisiones y
+posteriores concentraciones adecuadamente.
+
+De acuerdo a esto, el modelo recomendado para este tipo de proyectos es el modelo
+CALPUFF, el cual tiene la capacidad de representar escenarios de topografía compleja y usos
+de suelo heterogéneos, con zonas de interés en la evaluación de impactos que se encuentren
+alejadas de las fuentes emisoras.
+
+El modelo CALPUFF utilizado, se enmarca dentro de los modelos tipo puff los cuales se
+derivan de una combinación de los modelos gaussianos y lagrangeanos, debido a que calculan
+la dispersión de un contaminante a través de trayectorias con un tratamiento de las emisiones
+en forma continua como un saco de contaminantes en cada punto de una trayectoria. Esta
+estimación de la dispersión la hacen a través de una aproximación gaussiana, por lo cual a
+diferencia de un modelo netamente lagrangeano necesitan solo una trayectoria por emisión
+(por puff) haciendo la resolución de los algoritmos y por ende los cálculos mucho más rápido.
+
+El sistema de modelación CALPUFF es un modelo regulatorio no estacionario, de dispersión
+tipo puff, que es capaz de simular la distribución en el espacio de uno o varios contaminantes
+simultáneamente, y a medida que van interactuando con la atmósfera y radiación simula
+interacciones químicas básicas mediante la adecuación de librerías respaldadas. De esto se
+desprende que necesariamente para esta interacción es necesario adecuar de forma correcta
+variables termodinámicas en altura.
+
+
+6.1.1      Base teórica del modelo utilizado
+
+Los modelos tipo puff, también son conocidos como modelos de trayectorias, aunque los
+modelos de trayectoria propiamente tales, en teoría y práctica, son más complejos y robustos.
+Su funcionamiento consiste en tratar de representar la emisión de cada fuente puntual como
+un conjunto discreto de paquetes de emisiones, o “puffs”. Estos calculan la contribución de un
+conjunto de puffs a la concentración en un receptor mediante un enfoque de detención en
+instantes de tiempo t discretos, siendo t generalmente definido como 1 hora.
+
+A través del campo medio de viento estas emisiones se expanden y mezclan con la atmósfera
+considerando reacciones químicas básicas en caso que corresponda. La expresión que
+relaciona la concentración aportada por los puff está dada por las ecuaciones 1 y 2.
+
+                                      Q           d2           d2 
+                             C            g exp   a2  exp   c2    Ecuación 1
+                                  2 x y         x           x 
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                  Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                   Página 23 de 68
+                                                        H  2nh2 
+                                                  
+                                          2
+                               g                   exp  e 2                          Ecuación 2
+                                       2  z n         2 z    
+
+Donde,
+C: Concentración del contaminante a nivel de suelo,  g3 
+                                                                                  m 
+Q: Masa de contaminante en el puff, [μg]
+ x : Desviación estándar de la distribución gaussiana en la dirección del viento, [m]
+ y : Desviación estándar de la distribución gaussiana en dirección perpendicular a la del
+viento, [m]
+ z : Desviación estándar de la distribución gaussiana en la dirección vertical, [m]
+da: Distancia desde el centro del puff al receptor en la dirección del viento, [m]
+dc: Distancia desde el centro del puff al receptor en dirección perpendicular a la del viento, [m]
+g: Término vertical de la ecuación gaussiana
+He: Altura efectiva desde el suelo hasta el centro del puff, [m]
+h: Altura de capa de mezclado, [m]
+
+El término de la sumatoria en la ecuación 2 está referido a las múltiples reflexiones del puff
+entre el suelo y el tope de la altura de mezcla (h). Al hacer un elemento completamente
+simétrico en x e y, la ecuación 1 se reduce a:
+
+                                      Qs                   R 2 s  
+                               C                g s  exp                           Ecuación 3
+                                     2 y2 s              2 y2 s  
+                                                                        
+
+Tal que R, indica la distancia desde el centro del puff al receptor X y ‘s’ es la distancia recorrida.
+
+Integrando sobre la distancia ds en el periodo dt definido se obtiene la concentración promedio.
+
+                                              Qs                  R 2 s  
+                                    s0 ds
+
+                         C 
+                              1
+                                                       g s  exp             ds
+                                             2 y2 s             2 y2 s          Ecuación 4
+                             ds      s0                                        
+
+
+La solución a través de una distancia recorrida s, se obtiene de asumir trayectorias rectilíneas
+de tal modo que la ecuación resulta en:
+
+                         C 
+                                 g
+                                      Qs0  I1  Qs0  ds  Qs0  I 2            Ecuación 5
+                               2 y2
+
+
+Donde I1 e I2 son funciones que involucran el error Gaussiano. El término vertical dado por g y
+la desviación estándar horizontal σx se mantienen constantes durante la integración,
+evaluándose una sola vez por paso de muestreo.
+
+                                                                          
+                                    b2 c   a  b            
+                                 1
+                            2                                   b 
+                     I1    exp       erf             erf         1              Ecuación 6
+                           2a     2a 2    2a 2        
+                                                                         
+                                                      1
+                                                                   2a   2 
+                                                                            
+
+4840-0000-MA-EIA-001_1                                                                              Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                               Página 24 de 68
+                   bI1 1    b2 c    b2        1           b 2  
+           I2          exp     exp     exp  a  2b       
+                                                                                    Ecuación 7
+                    a   a    2a 2  
+                                        2a        2          a  
+                                                                          
+
+
+                                          a
+                                                dx  dy 
+                                                         2               2
+
+
+                                                                2                   Ecuación 8
+                                                                 y
+
+
+
+
+                                 b
+                                       dxx1  xr   dy y1  y r 
+                                                              y2
+                                                                                     Ecuación 9
+
+
+                                    c
+                                         x  x   y  y  
+                                            1        r
+                                                         2
+                                                                     1       r
+                                                                                 2
+
+
+                                                          y2                        Ecuación 10
+
+
+
+6.1.1.1 Dispersión de los puffs en la atmósfera
+
+Una de las características principales del modelo radica en la especificación de los coeficientes
+de dispersión turbulenta en la horizontal y en la vertical (dados por σy y σz) al comienzo y al
+final de un paso de muestreo (y para cada uno de los receptores con contribución de emisión).
+
+Los coeficientes de dispersión experimentan crecimiento (deformación) producto de la
+turbulencia local, de manera que en cada momento el valor total de la varianza horizontal o
+vertical está dado por la suma de las contribuciones de la turbulencia atmosférica y de las
+características del flujo de salida de emisión.
+
+
+6.1.1.2 Parámetros mínimos requeridos por los modelos
+
+El modelo requiere como datos de entrada los siguientes parámetros:
+
+          Ubicación y características de las fuentes emisoras incluyendo su tasa de emisión.
+          Ubicación de los receptores sensibles y estaciones de monitoreo.
+          Datos meteorológicos del sector (mediciones superficiales horarias de velocidad del
+           viento, dirección del viento, temperatura ambiente, radiación solar y cobertura nubosa
+           o salida de un modelo meteorológico). Para la modelación en específico, estas
+           variables se obtiene por medio del modelo WRF.
+          Datos referentes a las características topográficas y características del suelo donde se
+           realiza la modelación.
+          Datos de elevación de terreno.
+          Usos de suelo.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                           Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                            Página 25 de 68
+6.2     CONFIGURACIÓN DEL MODELO
+
+6.2.1      Dominio de modelación
+
+Uno de los elementos principales del modelo corresponde al dominio de modelación, cuya
+definición, como se indicó anteriormente, se basa en la identificación de las distintas zonas y
+elementos de interés, como los sectores poblados ubicados en las cercanías del Proyecto, las
+fuentes de emisión consideradas en el inventario, los puntos de monitoreo de meteorología y
+calidad del aire, entre otros. El dominio considerado en la evaluación se presenta en la Figura
+6-1.
+
+                               Tabla 6-1: Definición de dominio de modelación.
+                                                          Vértice SW
+                                                       X (km)          -36
+                                                       Y (km)          -36
+                                                             Origen
+                                                       Latitud        27,522
+                                                      Longitud        70,292
+                                                      Paralelos Estándar
+                                                      Latitud 1       20,04
+                                                      Latitud 2       35,04
+                                                  Fuente: Elaboración propia, 2017.
+                                                Nota: Proyección LCC, Datum NWS84.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                   Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                    Página 26 de 68
+                                         Figura 6-1: Dominio de modelación.
+
+
+
+
+                                                     Fuente: ARCADIS, 2017.
+
+
+
+6.2.2      Caracterización meteorológica
+
+Para la modelación se empleó un archivo meteorológico WRF con una resolución espacial de
+1 km y una resolución temporal de 1 hora. El dominio se compone por 72 celdas de ancho y
+72 celdas de alto, con 11 niveles verticales a 0, 20, 40, 80, 160, 320, 640, 1200, 2000, 3000 y
+4000 m. El período evaluado corresponde al año 2016, desde el 1 de enero hasta el 31 de
+diciembre de dicho año.
+
+
+4840-0000-MA-EIA-001_1                                                                 Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                  Página 27 de 68
+6.2.3      Topografía y usos de suelo
+
+Para la topografía, se empleó la información obtenida de la Misión de Radar Topográfico del
+Transbordador Espacial de la NASA (SRTM en inglés), que consiste en un modelo digital de
+elevación de alta resolución que describe la altimetría de una zona mediante un conjunto de
+cotas para una ubicación dada con una precisión de 3 arcos de segundo, que corresponde
+aproximadamente a 90 metros. En base a esta información, el modelo estima elevaciones
+promedio para cada centroide de las celdas de la grilla, como se muestra en la Figura 6-2.
+
+La información de cobertura y uso de suelos se obtuvo de la base de datos de “MODIS land-
+cover” de la NASA de EEUU., la cual tiene una resolución de 500m.
+
+En la zona de estudio se pueden encontrar 6 tipos de suelo (ver Figura 6-3), con 2 clases
+predominantes, matorrales (shrublands) y zonas desprovistas de vegetación o con vegetación
+escasa (barren or sparsely vegetated).
+
+
+
+
+4840-0000-MA-EIA-001_1                                                             Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                              Página 28 de 68
+                    Figura 6-2: Elevaciones de terreno en dominio de modelación.
+
+
+
+
+                                                     Fuente: ARCADIS, 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                 Página 29 de 68
+                                    Figura 6-3: Distribución de usos de suelo.
+
+
+
+
+                                                     Fuente: ARCADIS, 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                              Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                               Página 30 de 68
+6.2.4      Fuentes de emisión
+
+Para la modelación de las emisiones asociadas a los distintos escenarios del Proyecto las
+fuentes fueron representadas como de tipo areal, las cuales consideran los procesos de
+resuspensión de material particulado por tránsito de vehículos, combustión de maquinarias y
+motores, carga y descarga de material, erosión eólica, entre otros. Para tener una modelación
+más representativa, se consideró que las emisiones variaban según la hora del día, en base a
+información proporcionada por el Titular. La distribución de estas fuentes se presenta en la
+Figura 6-4 y Figura 6-5.
+
+Además de estas fuentes, se considera el uso de un grupo electrógeno de emergencia, el cual
+es modelado como una fuente puntual.
+
+El resumen de las emisiones modeladas para cada uno de los escenarios se muestra a
+continuación:
+
+                        Tabla 6-2: Resumen emisiones Operación Actual (kg/día)
+                 Fuente                          MPS         MP10         MP2,5          NOX    CO          SO2
+ Carga / descarga                                    35        17           3
+ Erosión eólica                                      0,0       0            0
+ Caminos no pavimentados                             415      123           12
+ Caminos pavimentados                                 1        0            0
+ Motores vehículos                                    0        0            0              2        0         0
+ Maquinaria                                           1        1            1              8        2         0
+ Grupos electrógenos                                  0        0            0              0        0         0
+
+                   Total                             452      140           15            10        2         0
+                                      Fuente: Apéndice 4-A.1 – Estimación de Emisiones, 2017
+
+
+                      Tabla 6-3: Resumen emisiones Operación Proyecto (kg/día)
+ Fuente                                       MPS             MP10          MP2,5       NOX     CO         SO2
+ Carga descarga                                35              17              3
+ Erosión eólica                                0,0              0              0
+ Caminos no pavimentados                       469             138            14
+ Caminos pavimentados                           6               1              0
+ Motores vehículos                              0               0              0          3     0            0
+ Maquinaria                                     1               1              1          9     2            0
+ Generador eléctrico                            0               0              0          0     0            0
+
+ Total                                         511             157            17         11     2            0
+                                      Fuente: Apéndice 4-A.1 – Estimación de Emisiones, 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                     Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                                      Página 31 de 68
+Al comparar los escenarios, se puede notar que la Operación Proyecto presenta emisiones,
+mayores a la Operación Actual, lo que está dado principalmente a que la operación actual no
+está transportando toda la capacidad aprobada ambientalmente para el mineral proveniente
+desde Mina Santos. Cabe señalar que esto no implica que represente al escenario de mayores
+concentraciones, debido a que esto depende de la distribución de las emisiones, tanto en el
+tiempo como en el espacio.
+
+Al comparar la Figura 6-4 con la Figura 6-5 se posible notar que el escenario Operación Actual
+considera el tránsito de vehículos de personal, insumos y residuos por la calle Pedro Aguirre
+Cerda, que corresponde a un camino de uso público. En el caso de la Operación Proyecto,
+dicho transporte se realiza por el camino interno de Mina Santos, el cual presenta un mejor
+estándar y se encuentra más alejado de la zona urbana de Tierra Amarilla.
+
+Por otro lado, en el escenario de Operación Actual los tramos F-H y H-M son considerados
+como no pavimentados. Si bien el camino F-H presenta carpeta asfáltica, esta se encuentra
+en mal estado, por lo que para que sea más representativa de su condición real, la estimación
+de emisiones de dicho tramo considera que el camino es no pavimentado con un 85% de
+eficiencia. El escenario Operación Proyecto, presenta una mejora con respecto a los caminos
+utilizados, debido a que los tramos F-H y H-M presentan carpeta asfáltica, lo cual reduce las
+emisiones generadas por el tránsito vehicular en dichos tramos.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                 Página 32 de 68
+     Figura 6-4: Distribución de fuentes consideradas en la modelación de Operación
+                                          Actual.
+
+
+
+
+                                                     Fuente: ARCADIS, 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                           Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                            Página 33 de 68
+     Figura 6-5: Distribución de fuentes consideradas en la modelación de Operación
+                                         Proyecto.
+
+
+
+
+                                                     Fuente: ARCADIS, 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                           Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                            Página 34 de 68
+6.2.5      Receptores de interés
+
+Para poder estimar aportes en distintas zonas del área de influencia, se definieron algunos
+receptores de interés, los cuales están representados tanto por la grilla, determinada por el
+modelo meteorológico WRF como puntos de interés ambiental, los cuales corresponden a
+viviendas cercanas al Proyecto más representativas tanto del área rural como urbana zonas
+de vegetación, estaciones de monitoreo de calidad del aire. En la Figura 6-6 se muestra la
+ubicación de los puntos de interés considerados.
+
+                              Figura 6-6: Distribución de receptores de interés.
+
+
+
+
+                                                     Fuente: ARCADIS, 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                 Página 35 de 68
+                               Tabla 6-4: Descripción de receptores de interés.
+                                                                      Coordenadas WGS84 Huso 19S
+                    Id     Nombre
+                                                                        Este (m)     Norte (m)
+                   1       Área Densamente Poblada                      375.304      6.961.214
+                   2       Receptor Vivienda 1                          374.518      6.960.655
+                   3       Receptor Vivienda 2                          374.857      6.961.636
+                   4       Receptor Vivienda 3                          374.704      6.961.113
+                   5       Receptor Vivienda 4                          374.652      6.960.762
+                   6       Receptor Vivienda 5                          374.700      6.960.231
+                   7       Receptor Vivienda 6                          374.405      6.959.965
+                   8       Receptor Vivienda 7                          374.155      6.958.838
+                   9       Vegetación 2(1)                              374.139      6.961.717
+                   10      Vegetación 1(1)                              373.546      6.961.298
+                   11      Receptor Vivienda 8                          375.117      6.960.212
+                                     (1)   Receptores solo de vegetación, definidos para evaluar MPS.
+                                                      Fuente: ARCADIS, 2017.
+
+
+
+6.3     ANÁLISIS DE DESEMPEÑO
+
+La estimación de los aportes a la calidad del aire generados por las actividades asociadas al
+Proyecto presenta incertidumbre, la cual puede estar asociada a distintos factores, como los
+inventarios de emisiones, la topografía, las opciones escogidas en la modelación, la
+meteorología, entre otras.
+
+Para hacer una evaluación del desempeño del modelo se debe contrastar la información
+observada con la estimada o modelada (según corresponda) y en base a los factores indicados
+previamente, el único elemento que permite este análisis es la meteorología. De estos
+parámetros uno de los que más influyen es el viento, seguido por la temperatura, variables que
+de acuerdo a lo señalado en la Guía para el Uso de Modelos de Calidad del Aire en el SEIA
+(Ministerio del Medio Ambiente, 2013) deben ser evaluadas tanto de manera cuantitativa como
+cualitativa.
+
+La evaluación se basó en los registros monitoreados en las estaciones Tierra Amarilla y
+Nantoco, los cuales corresponden a mediciones horarias entre el 1 de enero y el 31 de
+diciembre del año 2016. Cabe señalar que debido a que la estación Nantoco mide sólo viento,
+por lo que el análisis del comportamiento de la temperatura se muestra sólo para la estación
+Tierra Amarilla.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                     Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                                      Página 36 de 68
+6.3.1      Análisis Cualitativo
+
+6.3.1.1 Series de Tiempo
+
+Las series de tiempo permiten identificar la información faltante, reconocer la presencia de
+valores extremos y verificar el comportamiento general de una variable determinada.
+
+     a) Velocidad del viento
+
+Al comparar el viento observado con el modelado presentado en el Gráfico 6-4, se puede notar
+que el WRF tiende a sobreestimar los niveles y presenta una mayor dispersión entre los
+registros horarios, comportamiento que se acentúa en la estación Nantoco. Cabe destacar que
+en la estación Tierra Amarilla, punto que presenta mayor incidencia en la dispersión y
+transporte de contaminantes debido a que se ubica más cerca de las fuentes de emisión, si
+bien el modelo tiende a sobreestimar los niveles máximos, también subestima los mínimos, lo
+que en cierta forma podría compensar las diferencias entre lo observado y lo modelado.
+
+Por otro lado, las series de tiempo muestran que los vientos modelados si bien presentan
+mayor amplitud en los datos, presentan también mayor dispersión, a diferencia de los registros
+observados, donde los valores se concentran principalmente en un rango más acotado.
+
+Es importante señalar que tanto para la estación Tierra Amarilla como para la estación
+Nantoco, el modelo es capaz de representar el comportamiento estacional de la velocidad del
+viento, con una circulación más intensa en los meses más cálidos y vientos más débiles en el
+invierno. En particular, el modelo presenta algunos valores extremos en ambas estaciones de
+mayo, junio y julio, pero esto representa una situación puntual y no una tendencia.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                 Página 37 de 68
+         Gráfico 6-1: Series de tiempo velocidad del viento estación Tierra Amarilla.
+
+
+
+
+                                                     Fuente: ARCADIS, 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                              Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                               Página 38 de 68
+               Gráfico 6-2: Series de tiempo velocidad del viento estación Nantoco.
+
+
+
+
+                                                     Fuente: ARCADIS, 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                               Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                Página 39 de 68
+     b) Dirección del viento
+
+En la comparación de la dirección del viento se observa que los datos medidos presentan una
+predominancia más clara en la circulación de la zona, a diferencia del modelo, que presenta
+mayores problemas en la representación del comportamiento de esta variable, especialmente
+en la estación Nantoco.
+
+Las observaciones indican que los vientos medidos en la estación Tierra Amarilla se
+encuentran principalmente en el rango entre 0° y 30° como componente principal, presentando
+una aumento en la frecuencia de vientos entre 150° y 220° durante el invierno, lo que
+corresponde a vientos provenientes desde en N y NNE; y desde el sur, entre SSE y SSW. Por
+su parte, la estación Nantoco registra vientos que se producen con mayor frecuencia entre el
+rango de 0° y 60°, mostrando además, al igual que la estación Tierra Amarilla, una circulación
+proveniente desde el sur en los meses de invierno, entre los 180° y 250°.
+
+La dirección del viento modelada en las dos estaciones muestra una mayor dispersión en los
+valores, lo que indica una gama más amplia de direcciones. La estación Tierra Amarilla,
+presenta vientos provenientes del norte durante todo el año, con valores que se encuentran
+en el rango entre 0° y 20° y además, se pueden apreciar vientos que se dirigen de sur a norte,
+entre 100° y 220°. La estación Nantoco muestra una predominancia más difusa, con una mayor
+incidencia de vientos que se encuentran entre los 100° y 180°, seguidos por vientos entre 240°
+y 20°.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                 Página 40 de 68
+          Gráfico 6-3: Series de tiempo dirección del viento estación Tierra Amarilla.
+
+
+
+
+                                                     Fuente: ARCADIS, 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                               Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                Página 41 de 68
+               Gráfico 6-4: Series de tiempo dirección del viento estación Nantoco.
+
+
+
+
+                                                     Fuente: ARCADIS, 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                               Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                Página 42 de 68
+     c) Temperatura
+
+Las series de tiempo de temperatura muestran un comportamiento opuesto al registrado en el
+caso de la velocidad del viento, donde el modelo presenta menor amplitud de registros,
+subestimando los niveles máximos y sobreestimando los mínimos. Con respecto a la
+estacionalidad, el modelo meteorológico tiende a presentar un comportamiento menos
+marcado, con una tendencia general que se mantiene a lo largo del año, presentando en
+algunos casos en los meses de invierno, temperaturas más bajas, característico de esta
+estación.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                            Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                             Página 43 de 68
+                Gráfico 6-5: Series de tiempo temperatura estación Tierra Amarilla.
+
+
+
+
+                                                     Fuente: ARCADIS, 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                   Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                    Página 44 de 68
+6.3.1.2 Ciclos Diarios
+
+Los ciclos diarios permiten ver la evolución de las variables según la hora del día. Los gráficos
+de velocidad del viento y temperatura muestran las curvas correspondientes al percentil 5, a
+la mediana y al percentil 95 de los datos, donde el área presentada corresponde al rango en
+el que se encuentran el 90% de los registros.
+
+
+     a) Velocidad del viento
+
+De manera similar a lo indicado en las series de tiempo, la velocidad del viento modelada
+muestra niveles más altos que los registrados en la estación meteorológica, situación que se
+produce tanto para el percentil 5, como para la mediana y el percentil 95. Si bien esta
+sobreestimación se intensifica en la estación Tierra Amarilla, la cual cómo se indicó
+anteriormente, tiene mayor influencia sobre la dispersión de las emisiones generadas por el
+Proyecto. Además, es importante señalar que el modelo presenta vientos más débiles entre la
+noche y la madrugada, lo que podría representar un escenario más conservador con respecto
+a la dispersión.
+
+La estación Nantoco, presenta una sobreestimación de los vientos correspondientes al
+percentil 50 durante la mayor parte del día, situación que se invierte entre las 19 y las 2 hrs, lo
+cual podría generar mayores concentraciones.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                    Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                     Página 45 de 68
+            Gráfico 6-6: Ciclos diarios velocidad del viento estación Tierra Amarilla.
+
+
+
+
+                                                     Fuente: ARCADIS, 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                 Página 46 de 68
+                 Gráfico 6-7: Ciclos diarios velocidad del viento estación Nantoco.
+
+
+
+
+                                                     Fuente: ARCADIS, 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                   Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                    Página 47 de 68
+     b) Dirección del viento
+
+Con respecto a la dirección del viento, en la estación Tierra Amarilla, el modelo presenta un
+mejor desempeño entre las 18 y las 22 hrs, mostrando una mayor cantidad de componentes
+que no son registradas en el monitoreo, especialmente en las primeras horas del día, donde
+las observaciones tienen vientos entre 120° y 150°, equivalentes a vientos SSE y ESE.
+
+            Gráfico 6-8: Ciclos diarios dirección del viento estación Tierra Amarilla.
+
+
+
+
+                                                     Fuente: ARCADIS, 2017.
+
+
+La estación Nantoco presenta un mejor desempeño a nivel de tendencia para las primeras
+horas del día, donde si bien no es capaz de representar con precisión las direcciones del viento
+presenta vientos provenientes del norte y del sur. Para el caso de los vientos sur, el modelo
+presenta componentes tanto del oeste como del este, donde esta última no es percibida en el
+monitoreo.
+pe
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                  Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                   Página 48 de 68
+                 Gráfico 6-9: Ciclos diarios dirección del viento estación Nantoco.
+
+
+
+
+                                                     Fuente: ARCADIS, 2017.
+
+
+
+     c) Temperatura
+
+En el caso de la temperatura, si bien los ciclos diarios también presentan una subestimación
+de los niveles máximos y una sobrestimación de los mínimos el modelo es capaz de
+representar la variabilidad diaria de la temperatura.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                   Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                    Página 49 de 68
+                 Gráfico 6-10: Ciclos diarios temperatura estación Tierra Amarilla.
+
+
+
+
+                                                     Fuente: ARCADIS, 2016.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                   Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                    Página 50 de 68
+6.3.1.3 Rosas de Viento
+
+Las rosas de viento indican que en la estación Tierra Amarilla, el modelo tiende a sobreestimar
+la velocidad del viento y presenta una mayor frecuencia de vientos provenientes del sur,
+situación que no se refleja de igual manera en el caso observado. A pesar de esto, si bien el
+modelo presenta una rotación en la circulación, esta continúa siendo en el eje norte-sur, con
+componentes menores que provienen del oeste.
+
+                      Gráfico 6-11: Rosa de vientos estación Tierra Amarilla 2016.
+                        Observado                                    Modelado
+
+
+
+
+                                                     Fuente: ARCADIS, 2016.
+
+
+En la estación Nantoco, presenta problemas en representar el viento predominante, mostrando
+una mayor incidencia de vientos N, a diferencia del caso observado, donde el viento
+predominante de NNE. Además, el modelo muestra una mayor cantidad de vientos
+provenientes del sur, es especialmente desde el ESE y WSW. En este caso, al igual que en
+Tierra Amarilla, el modelo presenta una sobreestimación en las velocidades.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                  Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                   Página 51 de 68
+                          Gráfico 6-12: Rosa de vientos estación Nantoco 2016.
+                          Observado                                  Modelado
+
+
+
+
+                                                             Fuente: ARCADIS, 2016.
+
+
+
+6.3.2      Análisis cuantitativo
+
+Como se mencionó anteriormente, para fines de la evaluación, la estación Tierra Amarilla tiene
+mayor relevancia para la dispersión y el transporte de contaminantes, por lo que se considera
+como referencia para el desarrollo del análisis.
+
+Para la evaluación cuantitativa del desempeño del modelo, se utiliza el índice estadístico
+denominado Índice de Concordancia (d) o también es conocido como Índice de Evaluación o
+Análisis (IA) y su fórmula se presenta en la Ecuación 11. Este estadístico se considera
+adecuado para la evaluación de los modelos, ya que realiza un análisis punto a punto. Éste
+entrega valores acotados entre cero y uno, siendo así más fácil de analizar. Si su valor es uno,
+indica que existe una perfecta concordancia de las concentraciones observadas ( Oi ) con las
+predichas ( Pi ), teniéndose un modelo con un comportamiento muy bueno, en cambio sí su
+valor es cero, aquello indica una nula concordancia entre los valores observados y predichos,
+teniéndose en este caso un modelo de comportamiento deficiente.
+
+                                                          n              2
+
+                                                          Pi  Oi 
+                                      IA  1            i 1
+                                                                             2        Ecuación 11
+                                                  P  O  O  O 
+                                                     n
+
+                                                         i           i
+                                                 i 1
+
+
+
+Donde:
+
+Oi = Concentración observada.
+Pi = Concentración modelada.
+O = Concentración promedio observada.
+
+4840-0000-MA-EIA-001_1                                                                                 Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                                  Página 52 de 68
+De acuerdo a lo anterior, considerando las variables meteorológicas modeladas y las
+observadas, en la Tabla 6-5 se presenta el nivel de ajuste (índice de evaluación o análisis)
+asociado al periodo de análisis, correspondiendo éste al año 2016.
+
+Cabe señalar que este estadístico no es un indicador de sobreestimación o subestimación,
+sino hace referencia a la concordancia de los datos, es decir, que tan bien se ajusta lo
+modelado respecto a lo observado.
+
+                          Tabla 6-5. Determinación nivel de ajuste periodo 2016.
+                                                Variable       IA Tierra Amarilla
+                                          Velocidad del Viento       73,99%
+                                             Temperatura             86,27%
+                                                         Fuente: ARCADIS, 2016.
+
+
+Los resultados obtenidos indican que la velocidad del viento, presenta una mayor
+concordancia entre lo observado y lo modelado que la temperatura, comportamiento que
+queda en evidencia en menor grado al evaluar el ciclo diario de dicha variable.
+
+La dirección del viento no fue incorporada en la estimación del índice de concordancia, debido
+a que es un ángulo de un vector, por lo que dicho estadístico no es aplicable.
+
+Como el índice de concordancia no permite establecer si existe una sobreestimación o
+subestimación de los valores modelados, se estima además, el sesgo promedio normalizado,
+cuya ecuación se muestra a continuación:
+
+                                                   Pi  Oi                           Ecuación 12
+                                               n             
+                                                   Oi        
+                                       MNB  
+                                             i 1       n
+
+
+                   Tabla 6-6. Determinación de sesgo promedio normalizado 2016.
+                                                                      Sesgo Promedio
+                                                     Variable           Normalizado
+                                                                       Tierra Amarilla
+                                          Velocidad del Viento              47%
+                                             Temperatura                    22%
+                                                         Fuente: ARCADIS, 2016.
+
+
+De la aplicación de la Ecuación 12 se desprende que tanto para la velocidad del viento como
+para la temperatura se produce una sobreestimación de los valores modelados. Es importante
+señalar que el efecto de la velocidad del viento sobre la dispersión es mayor que el de la
+temperatura, por lo que no tienen el mismo peso en la incertidumbre del modelo. Por otro lado,
+si bien a nivel promedio el viento se encuentra sobreestimado, es importante señalar que como
+se vio en el análisis cualitativo, el modelo tiende a subestimar los vientos más débiles, lo cual
+podría representar una condición más desfavorable desde el punto de vista de la dispersión.
+Para la evaluación de la dirección del viento, se utiliza el sesgo, el cual está dado por la
+siguiente expresión:
+
+
+
+4840-0000-MA-EIA-001_1                                                                                    Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                                     Página 53 de 68
+                        Sesgo  360  (Pi  Oi )                si (Pi  Oi )  180     Ecuación 13
+                       180  (Pi  Oi )                         si (Pi  Oi )  180
+                        (Pi  Oi )                              en otro caso
+
+En base a lo anterior, se contabilizan aquellos registros en los cuales el sesgo es mayor que
+60°, lo cual se considera como una rotación mayor, con respecto al total, con lo cual se obtiene
+el siguiente resultado:
+
+                                     Tabla 6-7. Determinación de sesgo 2016.
+                                                                         Sesgo Tierra
+                                                     Variable
+                                                                           Amarilla
+                                          Dirección del Viento              39%
+                                                         Fuente: ARCADIS, 2017.
+
+
+En el caso de la dirección del viento, se obtiene que el modelo en un 39% de los casos presenta
+una desviación de más de 60° con respecto al monitoreo. A pesar de esto, no es posible
+determinar si esta derivaría en una sobreestimación o subestimación de concentraciones,
+debido a que estas diferencias pueden desplazar la pluma en otra dirección o también pueden
+generar una recirculación en las cercanías del receptor.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                   Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                                    Página 54 de 68
+7          RESULTADOS DE LA MODELACIÓN
+
+Para la evaluación de los resultados de la modelación de cada escenario, se analizaron 4
+elementos principales:
+
+     i.      los puntos de máxima concentración;
+    ii.      la calidad del aire proyectada, sumando la línea de base monitoreada ajustada por las
+             concentraciones resultantes de la modelación del Escenario Operación Actual, el
+             aporte del Escenario Operación Proyecto y los aportes de los otros proyectos, que
+             cuentan con calificación ambiental favorable pero no todavía no se encuentran en
+             operación; y
+    iii.     las isoconcentraciones, que permiten determinar la distribución de los aportes y la
+             extensión de la pluma correspondiente a cada escenario.
+
+
+7.1         PUNTOS DE MÁXIMA CONCENTRACIÓN
+
+En la Tabla 7-1 y Tabla 7-2 se presentan los puntos de máxima concentración para los 2
+escenarios evaluados, donde se puede notar que los puntos son consistentes con las
+descargas realizadas por el proyecto.
+
+En el escenario Operación Actual los puntos de máxima concentración se obtienen en las
+cercanías de las fuentes principales, las cuales son la maquinaria en el caso de los gases y el
+tránsito vehicular que circula por la calle Pedro Aguirre Cerda, la cual corresponde a un camino
+no pavimentado. Cabe señalar que en el caso del SO2, las emisiones son mínimas y si bien
+se desarrollan principalmente en el sector Mina Alcaparrosa, también son generadas por el
+tránsito de vehículos, el cual se desarrolla viento arriba respecto de la circulación del viento
+modelado en las horas de condiciones más desfavorables con respecto a la dispersión.
+
+
+                   Tabla 7-1: Puntos de máxima concentración Operación Actual.
+ Estadístico                        Unidad              Este (m)               Norte (m)   Máximo
+ PM10 P98 24 hrs                     µg/m³              375.114                6.960.799     189
+ PM10 Promedio Anual                 µg/m³              375.114                6.960.799     107
+ PM2,5 P98 24 hrs                    µg/m³              375.114                6.960.799     19
+ PM2,5 Promedio Anual                µg/m³              375.114                6.960.799     11
+ NO2 P99 Max Diario                  µg/m³              374.139                6.961.717     90
+ NO2 Promedio Anual                  µg/m³              375.114                6.960.799      2
+ CO P99 Max Diario                   µg/m³              374.139                6.961.717     19
+ CO P99 8 hrs                        µg/m³              374.139                6.961.717      4
+ SO2 P99 24 hrs                      µg/m³              374.139                6.961.717      0
+ SO2 Promedio Anual                  µg/m³              375.114                6.960.799      0
+ MPS Max Mensual                  mg/m²/día             375.114                6.960.799      3
+ MPS Promedio Anual               mg/m²/día             375.114                6.960.799      3
+                                                     Fuente: A.RCADIS, 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                         Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                          Página 55 de 68
+En el escenario Operación Proyecto, los puntos de máxima concentración son consistentes
+con el aumento de flujos de camiones presentados por el Proyecto (transporte de mineral
+proveniente de Alcaparrosa) y los caminos utilizados. Cabe señalar que de igual manera, estos
+aportes son coherentes con el tipo de camino considerado, que corresponde a pavimentado
+(carpeta asfáltica) en el caso de Luis Villarroel y bischofitado en el caso del camino que se
+dirige a Mina Candelaria (C-397).
+
+                 Tabla 7-2: Puntos de máxima concentración Operación Proyecto.
+ Estadístico                                          Unidad           Este (m)   Norte (m)   Máximo
+ PM10 P98 24 hrs                                      µg/m³            375.173    6.960.198     76
+ PM10 Promedio Anual                                  µg/m³            374.333    6.960.468     37
+ PM2,5 P98 24 hrs                                     µg/m³            375.173    6.960.198      9
+ PM2,5 Promedio Anual                                 µg/m³            374.333    6.960.468      4
+ NO2 P99 Max Diario                                   µg/m³            375.173    6.960.198     76
+ NO2 Promedio Anual                                   µg/m³            374.139    6.961.717     89
+ CO P99 Max Diario                                    µg/m³            374.139    6.961.717     19
+ CO P99 8 hrs                                         µg/m³            374.139    6.961.717      4
+ SO2 P99 24 hrs                                       µg/m³            374.139    6.961.717      0
+ SO2 Promedio Anual                                   µg/m³            374.133    6.960.068      0
+ MPS Max Mensual                                     mg/m²/día         374.333    6.960.468      1
+ MPS Promedio Anual                                  mg/m²/día         375.173    6.960.198      1
+                                                         Fuente: ARCADIS, 2017.
+
+
+Cabe señalar que debido a los bajos niveles obtenidos para SO2, no se evalúa el cumplimiento
+de la norma secundaria.
+
+
+7.2     CONCENTRACIONES EN RECEPTORES DE INTERÉS
+
+Para el análisis de las concentraciones obtenidas en los receptores de interés indicados en la
+Tabla 6-4 y presentados en la Figura 6-6 se consideraron sólo los aportes para material
+particulado, dado que los niveles resultantes en los puntos de máxima concentración para
+gases son considerablemente menores que los estándares de las normas, lo que también se
+explica por la magnitud de sus emisiones.
+
+De los resultados se obtiene que las concentraciones del Escenario Operación Actual no
+presentan mayores diferencias con el Escenario Operación Proyecto, lo que da cuenta de las
+optimizaciones que se incorporan en el transporte de 1.400 tpd de mineral que actualmente se
+lleva a Mina Alcaparrosa, el cual en el escenario de operación este es transportado en su
+totalidad desde Mina Santos hasta el sector de descarga de mineral ubicado en el depósito de
+estériles Norte perteneciente a Compañía Contractual Minera Candelaria (CCMC), eliminando
+con ello el remanejo y el transporte de mineral que se efectúa actualmente entre Mina Santos
+y Mina Alcaparrosa
+
+Junto con lo anterior se considera el cambio de camiones de 28 ton utilizados para transportar
+el mineral desde Mina Santos por camiones de 45 t, lo que conlleva una reducción de los viajes
+necesarios para el transporte.
+
+4840-0000-MA-EIA-001_1                                                                            Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                             Página 56 de 68
+       Tabla 7-3: Concentraciones obtenidas en receptores de interés para Escenario
+                                    Operación Actual.
+                                                                                          MPS
+                                           PM10     PM10           PM2,5          PM2,5   Max              MPS
+                                           P98 24 Promedio         P98 24       Promedio Mensua          Promedio
+ ID Receptor
+                                            hrs     Anual           hrs           Anual     l              Anual
+                                           µg/m³    µg/m³          µg/m³          µg/m³  mg/m²/d         mg/m²/día
+                                                                                           ía
+    Área Densamente
+  1                                            30        12           3            1         0,2            0,2
+    Poblada
+  2 Receptor Vivienda 1                       46        21            5            2         0,4            0,3
+  3 Receptor Vivienda 2                       11         5            1            1         0,1            0,1
+  4 Receptor Vivienda 3                       34        15            3            2         0,3            0,2
+  5 Receptor Vivienda 4                       32        15            3            2         0,3            0,2
+  6 Receptor Vivienda 5                       37        14            4            2         0,3            0,2
+  7 Receptor Vivienda 6                       31        16            3            2         0,3            0,3
+  8 Receptor Vivienda 7                       16         8            2            1         0,1            0,1
+  9 Vegetación 2                              N/A       N/A          N/A          N/A        0,4            0,2
+ 10 Vegetación 1                              N/A       N/A          N/A          N/A        0,0            0,0
+ 11 Receptor Vivienda 8                       43        18            4            2         0,4            0,3
+                                                     Fuente: ARCADIS, 2017
+
+       Tabla 7-4: Concentraciones obtenidas en receptores de interés para Escenario
+                                   Operación Proyecto.
+                                                                                            MPS
+                                                      PM10            PM2,5        PM2,5              MPS
+                                           PM10 P98                                         Max
+                                                    Promedio          P98 24      Promedio          Promedio
+  ID     Receptor                           24 hrs                                         Mensual
+                                                      Anual            hrs          Anual             Anual
+                                            µg/m³                                          mg/m²/dí
+                                                      µg/m³           µg/m³         µg/m³           mg/m²/día
+                                                                                              a
+         Área Densamente
+   1                                            24            10           3            1          0,2            0,1
+         Poblada
+   2     Receptor Vivienda 1                   46          21              5            2          0,4            0,3
+   3     Receptor Vivienda 2                   10           5              1            1          0,1            0,1
+   4     Receptor Vivienda 3                   28          13              3            1          0,2            0,2
+   5     Receptor Vivienda 4                   33          15              3            2          0,3            0,2
+   6     Receptor Vivienda 5                   35          15              4            2          0,3            0,2
+   7     Receptor Vivienda 6                   32          17              3            2          0,3            0,3
+   8     Receptor Vivienda 7                   17           9              2            1          0,2            0,1
+   9     Vegetación 2                          N/A         N/A            N/A          N/A         0,4            0,2
+  10     Vegetación 1                          N/A         N/A            N/A          N/A         0,0            0,0
+  11     Receptor Vivienda 8                   46          17              6            2          0,4            0,4
+                                                     Fuente: ARCADIS, 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                         Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                                          Página 57 de 68
+7.3       CALIDAD DEL AIRE PROYECTADA
+
+Para estimar la calidad del aire proyectada, se debe considerar la línea de base medida, los
+aportes a la calidad del aire generados por las emisiones del escenario de operación actual,
+de la fase de operación del Proyecto, y las concentraciones resultantes de las evaluaciones
+de calidad del aire de otros proyectos con RCA que aún no se encuentran ejecutados.
+
+En términos prácticos, para estimar la calidad del aire proyectada, primero fueron modeladas
+las emisiones de material particulado del escenario actual de operación, con lo cual se estimó
+el aporte, en términos de calidad del aire para material particulado y gases, de todas las
+fuentes que considera la operación actual. El aporte estimado fue restado a la línea de base
+de calidad del aire medida11, obteniéndose una línea de base ajustada, que representa una
+estimación de la calidad del aire sin la operación actual del Proyecto. Posteriormente, fueron
+modeladas las emisiones de material particulado de la fase de operación del Proyecto,
+obteniéndose el aporte estimado, en términos de calidad del aire para esta fase. Finalmente,
+la calidad del aire proyectada considera el aporte estimado para la fase de operación sumado
+a la línea de base ajustada, junto con otros proyectos con RCA que aún no se encuentran
+ejecutados. Esto se representa en la siguiente expresión.
+
+                                        CAP = LBCA – EACT + OPRCA + FOP
+
+Donde:
+    CAP: Calidad del aire proyectada
+    LBCA: Línea de base de calidad del aire medida.
+    EACT: Aporte de concentraciones generadas por las emisiones estimadas para el
+       escenario actual de operación (2016)
+    OPRCA: Aporte de otros proyectos con RCA que aún no se encuentran ejecutados.
+    FOP: Aporte en calidad del aire de Fase de Operación del Proyecto.
+
+De los resultados obtenidos, es importante señalar que el Proyecto considera para el
+transporte de insumos, mineral y personal la utilización de un tramo de la calle Luis Villarroel,
+la cual corresponde a un camino público que se encuentra aproximadamente a 40 metros de
+la estación de monitoreo Tierra Amarilla. Por lo tanto las emisiones generadas por el tránsito
+de vehículos por este camino, podrían tener un efecto importante en las concentraciones de
+material particulado registradas. Este comportamiento no se aprecia en el caso de la estación
+de monitoreo Nantoco, debido a que se encuentra a mayor distancia de las fuentes de emisión,
+y por lo tanto los niveles de aporte en términos de material particulado disminuyen
+drásticamente, respecto de lo obtenido en la estación Tierra Amarilla.
+
+
+
+
+11
+     Ver Tabla 5-8.
+
+4840-0000-MA-EIA-001_1                                                                   Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                    Página 58 de 68
+                                     Tabla 7-5: Calidad del aire proyectada material particulado (valores en µg/m³12).
+                                                                    LBCA-                                             FOP-
+                                     LBCA             EACT                           OPRCA             FOP                              CAP       LN       FOP/LN        CAP/LN
+                                                                    EACT                                              EACT
+Estación                                                                                                                                                     % de
+                  Parámetro                                                                                                                                          % del total
+Monitora                            Línea          Aporte            Línea          Aporte   Aporte                  Aporte        Calidad del            aporte del
+                                                                                                                                                 Límite              Proyectado
+                                     Base         escenario          Base         Proyectos    del                  Neto del           Aire               Proyecto
+                                                                                                                                                 Norma               respecto a
+                                    Medida          actual         ajustada       Aprobados Proyecto                Proyecto       Proyectada              respecto
+                                                                                                                                                                       Norma
+                                                                                                                                                           a Norma
+ Tierra           MP10 P98
+                                       114             50              64                -5              25             -25             84        150       17%             56%
+Amarilla           de 24h
+ Tierra          MP10 media
+                                       72              21              51              -1,6              11             -10             60        50        22%            121%
+Amarilla           anual
+ Tierra          MP2,5 P98
+                                       39              5               34              -1,4               3              -2             36        50         6%             71%
+Amarilla           de 24h
+ Tierra            MP2,5
+                                       23              2               21              -0,4               1              -1             22        20         7%            110%
+Amarilla         media anual
+                  MP10 P98
+Nantoco                                75              3               72              -7,5               3              0              67        150        2%             45%
+                   de 24h
+                 MP10 media
+Nantoco                                48              1               47              -3,5               1              0              44        50         2%             89%
+                    anual
+                 MP2,5 P98
+Nantoco                                19              0               19              -1,4               0              0              18        50         1%             36%
+                   de 24h
+                   MP2,5
+Nantoco                                12              0               12              -0,7               0              0              11        20         1%             57%
+                 media anual
+                                                             S/I: Sin información N/A: No aplica, derivado de la falta de información
+                                                                                    Fuente: ARCADIS, 2017.
+
+
+
+
+ 12
+      Se excluyen de esta unidad los porcentajes mostrados en las últimas dos columnas de la tabla
+
+ 4840-0000-MA-EIA-001_1                                                                                                                                                Marzo, 2017
+ Anexo 4-A – Evaluación de Impacto Calidad del Aire                                                                                                                 Página 59 de 68
+Tal como se puede apreciar en las tablas anteriores, los parámetros en los cuales el total proyectado excede la norma corresponden
+a MP10 media tri-anual y MP2,5 media tri-anual ambos en la estación Tierra Amarilla (TAMA), superando en los valores de las norma
+en 21% y 10% respectivamente. En tales situaciones, el aporte del Proyecto en relación al límite establecido en la norma es de 22%
+(11 µg/m³) y 7% (1 µg/m³) respectivamente. El resto de los parámetros se encuentran dentro de la norma y sus aportes son presentados
+en las tablas previamente indicadas. Cabe destacar que la Línea de Base en la estación Tierra Amarilla (TAMA) está sobre los límites
+establecidos por norma para los parámetros MP10 media tri-anual y MP2,5 media tri-anual.
+
+En el caso de Estación Nantoco, posee una Línea Base con un valor de 48 µg/m³, que se encuentra bajo de la norma promedio anual
+para MP10, que es de 50 µg/m³. En la Línea de Base proyectada, este valor cambia a 44 µg/m³, que si bien es un valor que se
+encuentra por debajo de la norma de promedio anual para MP10, representa el 88% de esta norma, lo que correspondería a un valor
+de latencia. A pesar de lo anterior, es importante señalar la magnitud del aporte del Proyecto, en su condición más desfavorable,
+alcanza un 2% de lo establecido en la norma.
+
+                      Tabla 7-6: Calidad del aire proyectada Material Particulado Sedimentable (valores en mg/m²/día13).
+                                                     LBCA-                          FOP-
+                                LBCA      EACT
+                                                     EACT     OPRCA         FOP
+                                                                                    EACT
+                                                                                               CAP        LN    FOP/LN                                           CAP/LN
+                                                                                                                                                       % de
+ Estación                                                                                                                                                      % del total
+                  Parámetro         Línea  Aporte                 Línea          Aporte   Aporte   Aporte Calidad del                               aporte del
+ Monitora                                                                                                                                                      Proyectado
+                                     Base escenario               Base         Proyectos    del   Neto del    Aire                          Norma   Proyecto
+                                                                                                                                                               respecto a
+                                    Medida  actual              ajustada       Aprobados Proyecto Proyecto Proyectada                                respecto
+                                                                                                                                                                 Norma
+                                                                                                                                                     a Norma
+                     MPS
+      Tierra
+                   promedio
+     Amarilla                          350           0,4            350             0,01             0,2            -0,2              350   150,0       0          233%
+                     máx
+     (TAMA)
+                   mensual
+      Tierra         MPS
+     Amarilla      promedio            240           0,4            240             0,01             0,2            -0,2              240   100,0       0          240%
+     (TAMA)          anual
+                     MPS
+                   promedio
+     Nantoco                           219           0,0            219               0              0,0            0,0               219   150,0       0          146%
+                     máx
+                   mensual
+                     MPS
+     Nantoco       promedio            154           0,0            154               0              0,0            0,0               154   100,0       0          154%
+                     anual
+                                                           S/I: Sin información N/A: No aplica, derivado de la falta de información
+                                                                                  Fuente: ARCADIS, 2017.
+
+
+
+13
+     Se excluyen de esta unidad los porcentajes mostrados en las últimas dos columnas de la tabla
+
+4840-0000-MA-EIA-001_1                                                                                                                                            Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                                                                                             Página 60 de 68
+Los valores presentados en la Tabla 7-6: Calidad del aire proyectada Material Particulado Sedimentable (valores en mg/m²/día).Tabla
+7-6, muestran en primer término que la línea de base de este parámetro supera el valor de la norma utilizada como referencia (D.S.
+N°4/91 MINAGRI.) para MPS promedio anual en la estación Tierra Amarilla y Nantoco. No obstante, el aporte del proyecto en
+concentraciones de MPS es bajo, respecto de la norma de referencia utilizada, para las mismas estaciones, donde los valores
+modelados representan porcentajes inferiores al 1% de la norma. Es importante señalar que la norma de referencia utilizada (D.S.
+N°4/91 MINAGRI.), corresponde a la única normativa existente para MPS a nivel nacional, teniendo aplicación exclusivamente en el
+valle de Huasco, y tiene como objetivo la protección de cultivos agrícolas.
+
+Por otra parte, respecto de la norma internacional de referencia presentada, la cual corresponde al Decreto N°3395/96 de la República
+de Argentina, esta establece un límite de 1 mg/cm²/mes o su cantidad equivalente de 333 mg/m²/día como promedio mensual. Si se
+comparasen los aportes del Proyecto respecto a dichos límites, estos también representan porcentajes inferiores al 1% de la norma.
+Además, la norma de referencia mencionada no sería superada en la estación Nantoco, no así en la estación Tierra Amarilla (TAMA)
+donde excede en un 5% .
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                                       Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                                                        Página 61 de 68
+                                                 Tabla 7-7: Calidad del aire proyectada gases (valores en µg/m³14).
+                                                                  LBCA-
+                                     LBCA              EACT
+                                                                  EACT
+                                                                                 OPRCA               FOP         FOP-EACT                CAP     LN       FOP/LN           CAP/LN
+                                                                                                                                                            % de
+                                                                                                                                                                        % del total
+                                     Línea        Aporte     Línea    Aporte                      Aporte           Aporte                       Límite   aporte del
+Estación                                                                                                                             Total                              Proyectado
+                 Parámetro           Base        escenario   Base   Proyectos                       del           Neto del                     Norma     Proyecto
+Monitora                                                                                                                          Proyectado                            respecto a
+                                    Medida         actual  ajustada Aprobados                    Proyecto         Proyecto                     (µg/m³)    respecto
+                                                                                                                                                                          Norma
+                                                                                                                                                          a Norma
+ Tierra
+                P99 Máximo
+Amarilla                               S/I             3,2          N/A             1,0                3               0                 N/A   30000        0,0               N/A
+                 diario CO
+(TAMA)
+ Tierra
+                P99 Máximo
+Amarilla                               S/I             0,9          N/A             0,3                1               0                 N/A   10000        0,0               N/A
+                diario 8h CO
+(TAMA)
+ Tierra
+                P99 Máximo
+Amarilla                               90              13,5        76,6            -29,5              13               -1                60     400         0,0              15%
+                 diario NO2
+(TAMA)
+ Tierra
+                  Promedio
+Amarilla                               16              0,7         14,7             -1,1               1               0                 14     100         0,0              14%
+                  anual NO2
+(TAMA)
+ Tierra
+Amarilla        P99 24h SO2            S/I             0,0          N/A             0,0                0               0                 N/A    250         0,0               N/A
+(TAMA)
+ Tierra
+                  Promedio
+Amarilla                               S/I             0,0          N/A             0,0                0               0                 N/A     80         0,0               N/A
+                  anual SO2
+(TAMA)
+ Tierra
+Amarilla        P99 24h SO2            55              0,0         54,5              S/I               0               0                 55     250         0,0              22%
+ Enami
+ Tierra
+                  Promedio
+Amarilla                               23              0,0         23,2              S/I               0               0                 23      80         0,0              29%
+                  anual SO2
+ Enami
+                                                              S/I: Sin información N/A: No aplica, derivado de la falta de información
+                                                                                     Fuente: ARCADIS, 2017.
+
+
+
+
+  14
+       Se excluyen de esta unidad los porcentajes mostrados en las últimas dos columnas de la tabla
+
+  4840-0000-MA-EIA-001_1                                                                                                                                                 Marzo, 2017
+  Anexo 4-A – Evaluación de Impacto Calidad del Aire                                                                                                                  Página 62 de 68
+En el caso del aporte a la calidad del aire en la estación Nantoco, no se cuenta con línea de base para gases en la estación, además
+de no existir referencia de proyectos aprobados que aporten a la calidad del aire de gases en esta estación, razón por la cual solo se
+compararon los aportes del Proyecto de forma referencial con los límites de las normas, lo que dado los bajos aportes modelados,
+entrega valores respecto a los límites de la norma muy bajos cercanos a 0%. Esto se presenta en la Tabla 7-8.
+
+                                         Tabla 7-8: Aporte de gases (µg/m3) Fase de Operación Estación Nantoco
+                                                                                              FOP                        Norma                 FOP/Norma
+           Estación                                                                                                                      % de aporte del Proyecto
+                                                     Parámetro                           Aporte del
+           Monitora                                                                                                Norma (µg/m³)            respecto a Norma
+                                                                                      Proyecto (µg/m³)
+
+                               P99 Máximo diario CO (1)                                        0,7                     30.000 (1)                   0
+
+                               P99 Máximo diario 8h CO (1)                                     0,2                     10.000 (1)                   0
+
+                               P99 Máximo diario NO2 (2)                                       2,8                       400 (2)                    0
+           Nantoco
+                               Promedio anual NO2 (2)                                          0,1                       100 (2)                    0
+
+                               P99 24h SO2 (3)                                                 0,0                       250 (3)                    0
+
+                               Promedio anual SO2 (3)                                          0,0                        80 (3)                    0
+                                                        (1)
+                                                            Decreto Supremo Nº115/02 Ministerio Secretaria General de la Presidencia.
+                                                        (2)
+                                                            Decreto Supremo Nº 114/02 Ministerio Secretaria General de la Presidencia.
+                                                        (3)
+                                                            Decreto Supremo Nº 113/02 Ministerio Secretaria General de la Presidencia.
+                                                                                    S/I: Sin información.
+                                                                Fuente: Anexo 4-A Evaluación de Impacto en la Calidad del Aire.
+
+
+
+Si bien no se cuenta con información de calidad del aire para todos los gases, el aporte de gases del Proyecto en las estaciones Tierra
+Amarilla, Tierra Amarilla ENAMI y Nantoco es inferior al 0,7% de las normas primarias de calidad del aire que lo regulan para casi la
+totalidad de los gases. Los mayores aportes modelados corresponden a la comparación con la norma de percentil 99 máximo diario
+de NO2, el que alcanza valores del orden del 3% en la estación Tierra Amarilla.
+
+Para el SO2 se obtienen aportes muy inferiores al 0,0002% de las normativas que lo regulan.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                                                                         Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                                                                                          Página 63 de 68
+7.4     ISOCONCENTRACIONES
+
+Para identificar la distribución de las concentraciones resultantes de la modelación, con la
+respectiva extensión y distribución de los aportes se generaron curvas de isoconcentraciones,
+las cuales se presentan en el Apéndice A.2 Figuras Isoconcentraciones. Estas son
+consistentes con el tipo de fuente modelado, puesto que las fuentes de área generan mayores
+aportes en las inmediaciones de las descargas, las que se reducen a medida que se alejan de
+ellas.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                               Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                Página 64 de 68
+8       ESTIMACIÓN DE COMPENSACIÓN DE APORTES EN CALIDAD DEL AIRE
+
+En consideración de la evaluación de impacto para calidad de aire, particularmente el Impacto
+a la Calidad del Aire ICAOP1 “Alteración de la calidad del aire debido al aporte en las
+concentraciones de material particulado respirable en la localidad de Tierra Amarilla, durante
+la fase de operación del Proyecto” se ha determinado la necesidad de implementar una medida
+de compensación de emisiones en función de la evaluación y calificación del impacto
+mencionado.
+
+La medida de compensación de emisiones consiste en la mejora de la condición actual de la
+carpeta asfáltica de la calle Luis Villarroel, entre Avenida Miguel Lemeür y la garita de acceso
+de Minera Santos (170m aproximadamente), la cual corresponde a un camino de uso público.
+
+Para evaluar el efecto de esta medida en términos de aporte en calidad del aire para material
+particulado, fue estimada la disminución de emisiones de polvo resuspendido, debido a la
+medida de compensación, y que son generadas por los vehículos que no forman parte del
+Proyecto, y que circulan por el tramo de la calle Luis Villarroel en donde se analiza la medida
+de compensación. Los flujos fueron obtenidos de los conteos vehiculares realizados para el
+Estudio de Impacto Vial (Anexo 4-E Anexo Estudio Impacto Vial), mediciones realizadas en el
+periodo 7:00 a 21:00 horas15, y posteriormente fue modelada la variación en los aportes en
+calidad del aire generados por estas emisiones en la estación Tierra Amarilla. El modelo
+Calpuff fue utilizado con las mismas parametrizaciones y meteorología utilizada para la
+evaluación de calidad del aire del presente Proyecto. Bajo estas consideraciones, la
+disminución de emisiones estimadas y la disminución en las concentraciones resultantes, se
+presentan a continuación.
+
+       Tabla 8-1: Reducción de emisiones producto de flujos del proyecto por calle Luis
+                            Villarroel, y aporte en calidad del aire.
+                                                                Reducción en aportes Calidad del aire - Tierra
+                                  Reducción de                                   Amarilla
+                                emisiones (kg/día)
+                                                                     P98 (µg/m³)                 Media anual (µg/m³)
+
+           MP10                            11                              44                                18
+          MP2,5                             1                               4                                2
+                                                     Fuente: ARCADIS, 2016.
+
+
+Cabe señalar que las emisiones evitadas por esta medida son producidas en el área urbana
+de Tierra Amarilla, por lo tanto la disminución de emisiones tiene un efecto directo sobre la
+calidad del aire medida en la estación Tierra Amarilla (TAMA), por encontrarse a 40 metros del
+tramo de calle Luis Villarroel donde se ha considerado la medida de compensación.
+
+En base a los resultados obtenidos, se puede afirmar que la medida propuesta compensa la
+totalidad de los aportes en términos de Calidad del Aire que genera el Proyecto en fase de
+operación, para MP10 y MP2,5 en la estación Tierra Amarilla (TAMA) tanto en percentil 98 de
+24 horas como para el promedio anual.
+
+
+
+15
+     Según medición realizada en la intersección de Ruta C-35 (Avenida Monseñor Miguel Lemeür) con Luis Villarroel, ejecutada el
+     día Jueves 3 de diciembre de 2015 por AMYT por encargo de Arcadis Chile.
+
+4840-0000-MA-EIA-001_1                                                                                               Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                                                Página 65 de 68
+En el Apéndice 4-A 3 Cálculo de Medida de Compensación, se muestran los resultados de la
+disminución de aportes en términos de calidad del aire, debido a la implementación de esta
+medida como figuras de isoconcentraciones.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                            Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                             Página 66 de 68
+9     SÍNTESIS
+
+La evaluación desarrollada indica que a pesar de presentar mayores niveles de actividad, el
+Escenario Operación Proyecto representa una condición más favorable con respecto a los
+niveles de calidad del aire para material particulado que el Escenario Operación Actual, debido
+a que incluye optimizaciones operacionales y mejoras en las medidas de control de emisiones.
+A pesar de que en el caso de los gases se produce un aumento en las concentraciones, los
+niveles resultantes son poco significativos.
+
+El aporte de material particulado del Proyecto en el Escenario Operación Proyecto, los
+parámetros en los cuales el total proyectado excede la norma corresponden a MP10 media tri-
+anual y MP2,5 media tri-anual ambos en la estación Tierra Amarilla, En ambas situaciones, el
+aporte del Proyecto respecto del límite establecido en la norma es de 22% (11 µg/m³) y 7% (1
+µg/m³) respectivamente. El resto de los parámetros se encuentran dentro de la norma y sus
+aportes son presentados en el numeral 7.3. Cabe destacar que la Línea de Base en la estación
+Tierra Amarilla (TAMA) está sobre los límites establecidos por norma para los parámetros
+MP10 media tri-anual y MP2,5 media tri-anual.
+
+En el caso de Estación Nantoco, posee una Línea Base con un valor de 48 µg/m³, que se
+encuentra cercana al límite de la norma promedio anual para MP10, que es de 50 µg/m³. En
+la Línea de Base proyectada, este valor cambia a 44 µg/m³, que si bien es un valor que se
+encuentra por debajo de la norma de promedio anual para MP10, representa el 88% de esta
+norma, lo que correspondería a un valor de latencia. A pesar de lo anterior, es importante
+señalar la magnitud del aporte del Proyecto, el cual en su condición más desfavorable, alcanza
+un 2% de lo establecido en la norma.
+
+Es del caso señalar, que el Proyecto considera la utilización de un camino público para el
+transporte de insumos, mineral y trabajadores, que se encuentra a aproximadamente 40
+metros de la estación de monitoreo Tierra Amarilla, por lo tanto las emisiones generadas por
+el tránsito de vehículos por este camino, podrían tener un efecto importante en las
+concentraciones de material particulado registradas. La estación de monitoreo Nantoco se
+encuentra a mayor distancia y por lo tanto los niveles de aporte en términos de material
+particulado disminuyen drásticamente, respecto de la estación Tierra Amarilla.
+
+Con respecto a las concentraciones obtenidas en los receptores de interés, se obtiene que las
+concentraciones del Escenario Operación Actual no presentan mayores diferencias con el
+Escenario Operación Proyecto, lo que da cuenta de las optimizaciones que se incorporan en
+el transporte del mineral.
+
+Es importante señalar que la evaluación realizada puede presentar errores o incertidumbres,
+los que pueden atribuirse a la estimación de emisiones, a la modelación meteorológica, la
+topografía, entre otros, para lo cual se llevó a cabo un análisis de desempeño, el cual permitió
+estimar y caracterizar las diferencias entre variables meteorológicas observadas y modeladas.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                  Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                                   Página 67 de 68
+10 REFERENCIAS
+
+Ministerio del Medio Ambiente. 2013. Guía para el Uso de Modelos de Calidad del Aire en el
+SEIA. Servicio de Evaluación Ambiental.
+
+Ministerio del Medio Ambiente. 2012. Guía de Evaluación de Impacto Ambiental Riesgo para
+la Salud de la Población en el SEIA. Servicio de Evaluación Ambiental.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                            Marzo, 2017
+Anexo 4-A – Evaluación de Impacto Calidad del Aire                             Página 68 de 68
+

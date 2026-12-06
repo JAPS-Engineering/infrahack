@@ -1,0 +1,1262 @@
+{
+  "proyecto": "Cierre Operacional Mina Cardenilla",
+  "expediente": "2149563100",
+  "ronda_evaluada": 1,
+  "metricas": {
+    "claude": {
+      "cobertura_r1": {
+        "completas": 9,
+        "parciales": 6,
+        "no": 0,
+        "ponderada": 0.8
+      },
+      "n_items": 66,
+      "por_clase": {
+        "acierto_r1": 18,
+        "anticipa_posterior": 11,
+        "valida_no_levantada": 34,
+        "fuera_de_competencia": 2,
+        "dudosa": 1
+      },
+      "pct_por_clase": {
+        "acierto_r1": 27.3,
+        "anticipa_posterior": 16.7,
+        "valida_no_levantada": 51.5,
+        "fuera_de_competencia": 3.0,
+        "dudosa": 1.5
+      },
+      "utiles": 63,
+      "pct_utiles": 95.5,
+      "obs_por_clase": {
+        "acierto_r1": 37,
+        "anticipa_posterior": 32,
+        "valida_no_levantada": 63,
+        "fuera_de_competencia": 2,
+        "dudosa": 1
+      },
+      "pct_obs_por_clase": {
+        "acierto_r1": 27.4,
+        "anticipa_posterior": 23.7,
+        "valida_no_levantada": 46.7,
+        "fuera_de_competencia": 1.5,
+        "dudosa": 0.7
+      },
+      "n_observaciones": 135,
+      "n_temas": 66,
+      "cobertura_r1_11_solicitudes_unicas": 0.773
+    },
+    "inkling": {
+      "cobertura_r1": {
+        "completas": 0,
+        "parciales": 8,
+        "no": 7,
+        "ponderada": 0.267
+      },
+      "n_items": 14,
+      "por_clase": {
+        "acierto_r1": 7,
+        "anticipa_posterior": 1,
+        "valida_no_levantada": 2,
+        "fuera_de_competencia": 1,
+        "dudosa": 3
+      },
+      "pct_por_clase": {
+        "acierto_r1": 50.0,
+        "anticipa_posterior": 7.1,
+        "valida_no_levantada": 14.3,
+        "fuera_de_competencia": 7.1,
+        "dudosa": 21.4
+      },
+      "utiles": 10,
+      "pct_utiles": 71.4,
+      "n_temas": 14,
+      "n_observaciones": 14,
+      "cobertura_r1_11_solicitudes_unicas": 0.227
+    }
+  },
+  "observaciones_reales_r1": [
+    {
+      "id": "R1",
+      "capitulo": "descripcion_proyecto",
+      "componente": "general",
+      "subtema": "descripción confusa e imprecisa de obras y acciones",
+      "resumen": "EIA carece de información relevante: confusa e imprecisa sobre obras y acciones; tabla 1-2 señala modificaciones respecto a fase de operación y construcción.",
+      "claude": {
+        "estado": "parcial",
+        "ids": [
+          "G1-4",
+          "G1-1",
+          "G1-3",
+          "G2-14"
+        ],
+        "justificacion": "Detecta que la descripción es confusa (superficies incompatibles; RCA 242/2008 vs lo existente), pero no que la Tabla 1-2 modifica la operación y la construcción en vez del cierre."
+      },
+      "inkling": {
+        "estado": "no",
+        "ids": [],
+        "justificacion": "No hay observación sobre la descripción del proyecto ni sobre su relación con la RCA."
+      }
+    },
+    {
+      "id": "R2",
+      "capitulo": "descripcion_proyecto",
+      "componente": "general",
+      "subtema": "coherencia con PdC y reparación de bosque de preservación",
+      "resumen": "EIA debe ser coherente con PdC (RE N° 12/2019 SMA) y explicar relación con él; falta información de reparación de daños sobre ecosistema de bosque de preservación intervenido.",
+      "claude": {
+        "estado": "parcial",
+        "ids": [
+          "G1-4"
+        ],
+        "justificacion": "G1-4 pide declarar la vegetación intervenida sin RCA y las medidas de reparación sobre esas superficies; no menciona el PdC de la SMA (RE 12/2019), que no aparece en el material entregado."
+      },
+      "inkling": {
+        "estado": "no",
+        "ids": [],
+        "justificacion": "Sin mención de reparación ni del PdC."
+      }
+    },
+    {
+      "id": "R3",
+      "capitulo": "descripcion_proyecto",
+      "componente": "general",
+      "subtema": "modificación a fase de cierre RCA 242/2008",
+      "resumen": "Titular debe señalar claramente cómo el proyecto modifica la fase de cierre aprobada mediante la RCA 242/2008.",
+      "claude": {
+        "estado": "parcial",
+        "ids": [
+          "G1-4",
+          "G1-28"
+        ],
+        "justificacion": "Compara lo aprobado en la RCA 242/2008 con lo existente y pregunta qué compromisos de la RCA se mantienen; no pide explicar cómo se modifica la fase de cierre aprobada."
+      },
+      "inkling": {
+        "estado": "no",
+        "ids": [],
+        "justificacion": "Sin observación."
+      }
+    },
+    {
+      "id": "R4",
+      "capitulo": "descripcion_proyecto",
+      "componente": "general",
+      "subtema": "alcance de la fase de operación",
+      "resumen": "Aclaración: la fase de operación comprende todas las obras y acciones asociadas al cierre y el seguimiento de medidas ambientales comprometidas.",
+      "claude": {
+        "estado": "parcial",
+        "ids": [
+          "G1-14",
+          "G4-1",
+          "G4-19"
+        ],
+        "justificacion": "Advierte que las obras de cierre (12 meses, canales permanentes, riego de 3 años) no se tratan como fase con impactos; no reencuadra las fases como lo hace el SAG."
+      },
+      "inkling": {
+        "estado": "no",
+        "ids": [],
+        "justificacion": "I-1 menciona 'todas las fases' solo para medidas de fauna."
+      }
+    },
+    {
+      "id": "R5",
+      "capitulo": "area_influencia",
+      "componente": "suelo",
+      "subtema": "área de influencia suelo",
+      "resumen": "No define área de influencia para suelo; debe identificarse área asociada al cierre y respaldarse en KMZ/Shape con metadata.",
+      "claude": {
+        "estado": "completa",
+        "ids": [
+          "G2-5",
+          "G1-1",
+          "G1-14"
+        ],
+        "justificacion": "Pide justificar el AI de suelo con las obras efectivas y entregar el polígono SIG y las superficies por UHS."
+      },
+      "inkling": {
+        "estado": "parcial",
+        "ids": [
+          "I-3"
+        ],
+        "justificacion": "Pide justificar el AI por componente y la metadata SHP/KMZ, pero en general; da por definida el AI de suelo (80 ha)."
+      }
+    },
+    {
+      "id": "R6",
+      "capitulo": "area_influencia",
+      "componente": "flora_vegetacion",
+      "subtema": "área de influencia flora y vegetación",
+      "resumen": "No define área de influencia para flora y vegetación; debe identificarse área asociada al cierre y respaldarse en KMZ/Shape con metadata.",
+      "claude": {
+        "estado": "completa",
+        "ids": [
+          "G1-16",
+          "G3-14",
+          "G3-16"
+        ],
+        "justificacion": "Pide el criterio de delimitación del AI de flora, la superficie por formación y obra, y cartografía SIG."
+      },
+      "inkling": {
+        "estado": "parcial",
+        "ids": [
+          "I-3"
+        ],
+        "justificacion": "Genérica por componente; no detecta la falta de criterio de flora."
+      }
+    },
+    {
+      "id": "R7",
+      "capitulo": "area_influencia",
+      "componente": "fauna",
+      "subtema": "área de influencia fauna",
+      "resumen": "No define área de influencia para fauna; debe identificarse área asociada al cierre y respaldarse en KMZ/Shape con metadata.",
+      "claude": {
+        "estado": "completa",
+        "ids": [
+          "G1-15",
+          "G3-14"
+        ],
+        "justificacion": "Detecta que el AI de fauna es solo 'el espacio que ocupa el proyecto'; pide justificación por vagilidad y SIG."
+      },
+      "inkling": {
+        "estado": "parcial",
+        "ids": [
+          "I-3"
+        ],
+        "justificacion": "Genérica; su evidencia cita 25 m de ruido como AI de fauna sin cuestionarla."
+      }
+    },
+    {
+      "id": "R8",
+      "capitulo": "linea_base",
+      "componente": "suelo",
+      "subtema": "mapa SIG unidades homogéneas de suelo",
+      "resumen": "No presenta mapa digital SIG de unidades homogéneas de suelo con representatividad de muestreo, CCU, obras temporales/permanentes y metadata.",
+      "claude": {
+        "estado": "completa",
+        "ids": [
+          "G2-3",
+          "G2-1",
+          "G2-5"
+        ],
+        "justificacion": "Pide una cobertura SIG de puntos, UHS y obras con metadatos, la representatividad de las calicatas y la CCU por UHS."
+      },
+      "inkling": {
+        "estado": "no",
+        "ids": [],
+        "justificacion": "I-5 e I-9 tratan el suelo, pero no piden el mapa de UHS/CCU."
+      }
+    },
+    {
+      "id": "R9",
+      "capitulo": "linea_base",
+      "componente": "flora_vegetacion",
+      "subtema": "puntos de monitoreo flora y vegetación en formato digital",
+      "resumen": "No entrega en formato digital (shape/kmz) los puntos de monitoreo de flora y vegetación con metadata (georreferenciación, ambiente, fecha, riqueza y abundancia).",
+      "claude": {
+        "estado": "completa",
+        "ids": [
+          "G3-35"
+        ],
+        "justificacion": "Pide shape/KMZ con metadatos de los puntos de flora, las formaciones y las bases de datos."
+      },
+      "inkling": {
+        "estado": "parcial",
+        "ids": [
+          "I-10"
+        ],
+        "justificacion": "Pide transectos monumentados, planillas y ubicación de especies, pero no el formato digital ni la representatividad."
+      }
+    },
+    {
+      "id": "R10",
+      "capitulo": "linea_base",
+      "componente": "fauna",
+      "subtema": "puntos de monitoreo fauna en formato digital",
+      "resumen": "No entrega en formato digital (shape/kmz) los puntos de monitoreo de fauna con metadata (georreferenciación, ambiente, fecha, riqueza y abundancia).",
+      "claude": {
+        "estado": "completa",
+        "ids": [
+          "G3-35",
+          "G3-3",
+          "G4-17"
+        ],
+        "justificacion": "Pide shape/KMZ de los transectos de fauna y una cartografía de transectos sobre formaciones y obras para juzgar la representatividad."
+      },
+      "inkling": {
+        "estado": "parcial",
+        "ids": [
+          "I-4"
+        ],
+        "justificacion": "Pide diseño muestral (réplicas, superficie, hábitat por sectores), pero no los puntos en formato digital."
+      }
+    },
+    {
+      "id": "R11",
+      "capitulo": "linea_base",
+      "componente": "fauna",
+      "subtema": "campañas en temporadas no representativas",
+      "resumen": "Campañas de fauna realizadas en temporadas no representativas (primavera y verano tardío); no favorecen detección de fauna.",
+      "claude": {
+        "estado": "completa",
+        "ids": [
+          "G3-2",
+          "G3-8",
+          "G4-17"
+        ],
+        "justificacion": "No hay campaña de primavera; no se detectaron anfibios y hay pocos reptiles por la época; pide una campaña en época de actividad."
+      },
+      "inkling": {
+        "estado": "parcial",
+        "ids": [
+          "I-4"
+        ],
+        "justificacion": "Pide 'cubrir todas las temporadas' con la frase del perfil; su evidencia dice que solo hubo campaña de invierno, lo que es falso, y no vincula la época con la detección."
+      }
+    },
+    {
+      "id": "R12",
+      "capitulo": "art11",
+      "componente": "general",
+      "subtema": "evaluación de modificaciones respecto a RCA aprobada",
+      "resumen": "Evaluación debe considerar para cada componente las modificaciones respecto a lo ya aprobado en la RCA 242/2008, incluyendo exigencias producto de la operación.",
+      "claude": {
+        "estado": "parcial",
+        "ids": [
+          "G1-4",
+          "G4-18"
+        ],
+        "justificacion": "Pide evaluar las partes no autorizadas y la acumulación con las intervenciones mineras históricas; no pide la evaluación por componente frente a lo aprobado."
+      },
+      "inkling": {
+        "estado": "no",
+        "ids": [],
+        "justificacion": "Sin observación."
+      }
+    },
+    {
+      "id": "R13",
+      "capitulo": "art11",
+      "componente": "fauna",
+      "subtema": "nueva evaluación de impacto fauna",
+      "resumen": "Realizar nueva evaluación de impacto para el componente fauna, sobre antecedentes de línea base deficiente.",
+      "claude": {
+        "estado": "completa",
+        "ids": [
+          "G3-30",
+          "G4-12",
+          "G5-6"
+        ],
+        "justificacion": "Pide reevaluar C-FA-1 porque se apoya en una LB parcial (solo verano), sin escenario más desfavorable ni mortalidad."
+      },
+      "inkling": {
+        "estado": "parcial",
+        "ids": [
+          "I-8"
+        ],
+        "justificacion": "Pide rehacer la predicción con escenario más desfavorable y máximas densidades, pero no la vincula con una LB deficiente."
+      }
+    },
+    {
+      "id": "R14",
+      "capitulo": "art11",
+      "componente": "fauna",
+      "subtema": "pérdida de bosque como hábitat para fauna",
+      "resumen": "La evaluación de flora y vegetación no evalúa la pérdida de bosque de preservación y ejemplares en categoría como impacto sobre el hábitat de fauna.",
+      "claude": {
+        "estado": "parcial",
+        "ids": [
+          "G5-6",
+          "G4-18",
+          "G4-12"
+        ],
+        "justificacion": "Señala que C-FA-1 ignora la coincidencia con la pérdida de bosque de preservación (sinergia) y el hábitat por especie; no lo formula como 'el bosque como hábitat de fauna'."
+      },
+      "inkling": {
+        "estado": "no",
+        "ids": [],
+        "justificacion": "Sin observación."
+      }
+    },
+    {
+      "id": "R15",
+      "capitulo": "seguimiento",
+      "componente": "suelo",
+      "subtema": "seguimiento suelo y fauna",
+      "resumen": "No define medidas ni seguimiento para suelo y fauna para evaluar recuperación/restauración, ni seguimiento de prevención de procesos erosivos.",
+      "claude": {
+        "estado": "completa",
+        "ids": [
+          "G2-19",
+          "G3-34",
+          "G5-28",
+          "G4-13",
+          "G2-12",
+          "G5-22",
+          "G3-27",
+          "G5-20",
+          "G2-11"
+        ],
+        "justificacion": "Faltan medidas y seguimiento de suelo y fauna; incluye el seguimiento de la erosión (G2-19)."
+      },
+      "inkling": {
+        "estado": "parcial",
+        "ids": [
+          "I-1",
+          "I-6",
+          "I-5"
+        ],
+        "justificacion": "Pide medidas de fauna y restitución de suelo, pero no seguimiento de suelo, de fauna ni de la erosión."
+      }
+    }
+  ],
+  "temas_claude": [
+    {
+      "id": "T1",
+      "resumen": "Superficies del proyecto y por obra incompatibles entre capítulos (43,65 / ~128 / 131 / 68,91 / 80 ha; botaderos, campamento); pedir tabla única y SIG",
+      "ids": [
+        "G1-1",
+        "G1-3",
+        "G2-14"
+      ],
+      "n_obs": 3,
+      "clase": "acierto_r1",
+      "referencia": "R1 (parcial), apoya R5"
+    },
+    {
+      "id": "T2",
+      "resumen": "Ancho, longitud y superficie de intervención de los canales incompatibles (2 m vs 8 m; 3.234 vs 3.393 m; 0,65 / 2,45 / 2,70 ha) y recálculo de C-SU-1, flora y compensación",
+      "ids": [
+        "G1-2",
+        "G2-8",
+        "G4-3",
+        "G5-3",
+        "G5-4",
+        "G4-10"
+      ],
+      "n_obs": 6,
+      "clase": "valida_no_levantada",
+      "referencia": "Verificado: Tabla 4-31 vs tabla vegetación nativa Cap. 5"
+    },
+    {
+      "id": "T3",
+      "resumen": "Relación con la RCA 242/2008: obras existentes no autorizadas (botadero 1,23 ha aprobado vs 20,7 ha; cantera Lumbrera), superficie intervenida sin RCA y su reparación",
+      "ids": [
+        "G1-4"
+      ],
+      "n_obs": 1,
+      "clase": "acierto_r1",
+      "referencia": "R1, R2, R3, R12 (parcial)"
+    },
+    {
+      "id": "T4",
+      "resumen": "Caminos de tránsito y accesos a los canales no descritos (longitud, ancho, nuevos vs existentes, SIG)",
+      "ids": [
+        "G1-5",
+        "G1-21"
+      ],
+      "n_obs": 2,
+      "clase": "valida_no_levantada",
+      "referencia": "Relacionado con R3 (camino de 1.470 m en Adenda), pero objeto distinto"
+    },
+    {
+      "id": "T5",
+      "resumen": "Origen, volumen y área de extracción del material de cobertura (tierra vegetal, arcilla, empréstito) y suficiencia de 15 cm de cobertura",
+      "ids": [
+        "G1-6",
+        "G2-13",
+        "G4-4"
+      ],
+      "n_obs": 3,
+      "clase": "valida_no_levantada",
+      "referencia": "Verificado: Cap. 1 menciona empréstito y arcilla sin origen"
+    },
+    {
+      "id": "T6",
+      "resumen": "Manejo del suelo escarpado (separar, acopiar y reutilizar el horizonte superficial) y medidas de restitución del suelo",
+      "ids": [
+        "G1-7",
+        "G2-12",
+        "G5-22"
+      ],
+      "n_obs": 3,
+      "clase": "acierto_r1",
+      "referencia": "R15 (medidas para suelo)"
+    },
+    {
+      "id": "T7",
+      "resumen": "Plan de revegetación del cierre: diseño y densidades, extensión a todas las superficies, criterios cuantitativos de éxito, calendario, riego e inclusión en el seguimiento",
+      "ids": [
+        "G1-8",
+        "G1-9",
+        "G1-10",
+        "G1-11",
+        "G4-21",
+        "G5-27"
+      ],
+      "n_obs": 6,
+      "clase": "anticipa_posterior",
+      "referencia": "R2: indicadores ecosistémicos de revegetación, plazos de contingencia, independencia del riego"
+    },
+    {
+      "id": "T8",
+      "resumen": "Especies exóticas, plagas y sanidad del material vegetal e importado (art. 6 h RSEIA)",
+      "ids": [
+        "G3-36",
+        "G5-10"
+      ],
+      "n_obs": 2,
+      "clase": "valida_no_levantada",
+      "referencia": "Competencia SAG (exóticas/plagas)"
+    },
+    {
+      "id": "T9",
+      "resumen": "Medidas de manejo de fauna en despeje y obras: ahuyentamiento, rescate de reptiles y micromamíferos, restricción por época reproductiva",
+      "ids": [
+        "G1-12",
+        "G3-27",
+        "G4-13",
+        "G5-20"
+      ],
+      "n_obs": 4,
+      "clase": "acierto_r1",
+      "referencia": "R15 (no define medidas para fauna)"
+    },
+    {
+      "id": "T10",
+      "resumen": "PAS 146 ausente: justificar o presentar captura/relocalización",
+      "ids": [
+        "G1-13",
+        "G3-28",
+        "G5-21"
+      ],
+      "n_obs": 3,
+      "clase": "anticipa_posterior",
+      "referencia": "R2 y R3: PAS 146 no cumple requisitos"
+    },
+    {
+      "id": "T11",
+      "resumen": "Impactos de la fase de cierre y de todas las obras (no solo canales) sobre suelo, flora y fauna no evaluados; AI limitada a construcción",
+      "ids": [
+        "G1-14",
+        "G1-23",
+        "G2-9",
+        "G3-31",
+        "G4-1",
+        "G5-11"
+      ],
+      "n_obs": 6,
+      "clase": "acierto_r1",
+      "referencia": "R4 y R12 (parcial), apoya R5"
+    },
+    {
+      "id": "T12",
+      "resumen": "Área de influencia de flora y de fauna sin criterio de delimitación (fauna = 'espacio que ocupa el proyecto'), superficies distintas y sin cartografía SIG",
+      "ids": [
+        "G1-15",
+        "G1-16",
+        "G3-14"
+      ],
+      "n_obs": 3,
+      "clase": "acierto_r1",
+      "referencia": "R6, R7"
+    },
+    {
+      "id": "T13",
+      "resumen": "Área de influencia de suelo: justificar el límite con las obras efectivas, polígono SIG y superficie por UHS/CCU",
+      "ids": [
+        "G2-5"
+      ],
+      "n_obs": 1,
+      "clase": "acierto_r1",
+      "referencia": "R5, apoya R8"
+    },
+    {
+      "id": "T14",
+      "resumen": "Ruido sobre fauna: AI de 25 m, umbral único de 85 dB, receptores sin vínculo con la LB, Guía SEA, frase 'superan los máximos' contradictoria",
+      "ids": [
+        "G1-17",
+        "G3-33",
+        "G4-14",
+        "G5-9"
+      ],
+      "n_obs": 4,
+      "clase": "valida_no_levantada",
+      "referencia": "Verificado: Cap. 5 'los niveles de ruido superan los máximos indicados'"
+    },
+    {
+      "id": "T15",
+      "resumen": "Material particulado sedimentable sobre la vegetación y los guayacanes (depositación, criticidad)",
+      "ids": [
+        "G1-18",
+        "G4-20"
+      ],
+      "n_obs": 2,
+      "clase": "anticipa_posterior",
+      "referencia": "R3 pide LB de calidad del aire y MPS (coincidencia débil: otro objeto)"
+    },
+    {
+      "id": "T16",
+      "resumen": "Sitio Prioritario Cordillera El Melón: localización contradictoria (dentro / límite / inmediato), argumento de 'área intervenida' con RCA ajenas, conectividad",
+      "ids": [
+        "G1-19",
+        "G3-15",
+        "G4-11"
+      ],
+      "n_obs": 3,
+      "clase": "valida_no_levantada",
+      "referencia": "Verificado: Cap. 2 cita RCA 867/2006, 352/2016, 36/2018 y 43/2018"
+    },
+    {
+      "id": "T17",
+      "resumen": "Art. 8 / art. 11 d): el EIA ingresa por el sitio prioritario pero concluye que el literal d) no aplica; reanalizar con cifras",
+      "ids": [
+        "G3-32",
+        "G5-1"
+      ],
+      "n_obs": 2,
+      "clase": "valida_no_levantada",
+      "referencia": ""
+    },
+    {
+      "id": "T18",
+      "resumen": "Obras temporales: Cap. 1 dice que no hay, Cap. 2 y 4 mencionan frentes e instalación de faenas",
+      "ids": [
+        "G1-20"
+      ],
+      "n_obs": 1,
+      "clase": "valida_no_levantada",
+      "referencia": ""
+    },
+    {
+      "id": "T19",
+      "resumen": "Riesgo de erosión: suelos altamente erosionables, descargas concentradas de los canales en quebradas, disipación y mantención post-cierre",
+      "ids": [
+        "G1-22",
+        "G2-11",
+        "G4-19"
+      ],
+      "n_obs": 3,
+      "clase": "anticipa_posterior",
+      "referencia": "R3: cuantificar riesgo de erosión, umbrales y acciones; apoya R15 y R4"
+    },
+    {
+      "id": "T20",
+      "resumen": "Significancia de C-SU-1: efectos art. 6 a), 'no provee servicios ecosistémicos', evaluación por UHS",
+      "ids": [
+        "G2-10",
+        "G4-2",
+        "G5-5"
+      ],
+      "n_obs": 3,
+      "clase": "anticipa_posterior",
+      "referencia": "R2: reevaluar respuesta 47 sobre servicios ecosistémicos"
+    },
+    {
+      "id": "T21",
+      "resumen": "Cercos, pretiles y excavaciones: permeabilidad y atrapamiento de fauna (incluido el cerco de exclusión M-C-FV-01 con púas)",
+      "ids": [
+        "G1-24",
+        "G3-26",
+        "G5-19"
+      ],
+      "n_obs": 3,
+      "clase": "valida_no_levantada",
+      "referencia": ""
+    },
+    {
+      "id": "T22",
+      "resumen": "PAS 160: alcance de la superficie (patio de RISES omitido; 454,5 vs 467 m²; características constructivas distintas)",
+      "ids": [
+        "G1-25",
+        "G2-15"
+      ],
+      "n_obs": 2,
+      "clase": "valida_no_levantada",
+      "referencia": "El SAG en R3 se declaró conforme con 55 m²; inconsistencia verificable"
+    },
+    {
+      "id": "T23",
+      "resumen": "PAS 160: suelo del emplazamiento caracterizado con la calicata 6 (a ~120 m, pendiente >60 %); pedir calicata en el sitio",
+      "ids": [
+        "G1-26",
+        "G2-17",
+        "G5-29"
+      ],
+      "n_obs": 3,
+      "clase": "anticipa_posterior",
+      "referencia": "R2: contradicción de pendiente de la calicata 6, posterga PAS 160"
+    },
+    {
+      "id": "T24",
+      "resumen": "PAS 160: coordenadas de las bodegas no calzan con la superficie declarada; huso",
+      "ids": [
+        "G2-16"
+      ],
+      "n_obs": 1,
+      "clase": "valida_no_levantada",
+      "referencia": ""
+    },
+    {
+      "id": "T25",
+      "resumen": "PAS 160: rol del predio, planos firmados y compatibilidad con el instrumento de planificación territorial",
+      "ids": [
+        "G2-18"
+      ],
+      "n_obs": 1,
+      "clase": "fuera_de_competencia",
+      "referencia": "Requisito urbanístico de SEREMI MINVU"
+    },
+    {
+      "id": "T26",
+      "resumen": "Textos ajenos al proyecto o erróneos (fotovoltaico, tronaduras, mina subterránea, 'fase de operación', remisión a Cap. 3)",
+      "ids": [
+        "G1-27",
+        "G5-30"
+      ],
+      "n_obs": 2,
+      "clase": "valida_no_levantada",
+      "referencia": "Verificado: Cap. 2 'captar la energía del Sol'"
+    },
+    {
+      "id": "T27",
+      "resumen": "Compromisos del cierre no formalizados (Cap. 13 'sin compromisos' vs plantación y riego del Cap. 1); qué compromisos de la RCA 242/2008 se mantienen",
+      "ids": [
+        "G1-28"
+      ],
+      "n_obs": 1,
+      "clase": "acierto_r1",
+      "referencia": "R3 (parcial), apoya R15"
+    },
+    {
+      "id": "T28",
+      "resumen": "Estructuras remanentes y período de mantención post-cierre (estabilidad, responsable, guía de cierre)",
+      "ids": [
+        "G1-29"
+      ],
+      "n_obs": 1,
+      "clase": "fuera_de_competencia",
+      "referencia": "Plan de cierre minero: SERNAGEOMIN (Ley 20.551)"
+    },
+    {
+      "id": "T29",
+      "resumen": "LB suelo: calicatas 7 a 20 solo 'estrato rocoso' sin horizontes ni dimensiones; representatividad respecto de las obras",
+      "ids": [
+        "G2-1"
+      ],
+      "n_obs": 1,
+      "clase": "acierto_r1",
+      "referencia": "R8 (representatividad del muestreo)"
+    },
+    {
+      "id": "T30",
+      "resumen": "LB suelo: clase de pendiente y CCU mal asignadas (Tabla 3-14: calicatas de 15-30 % clasificadas 'escarpado')",
+      "ids": [
+        "G2-2"
+      ],
+      "n_obs": 1,
+      "clase": "anticipa_posterior",
+      "referencia": "R2: mapa de pendientes con rangos de la Pauta SAG, corregir tabla 48; R3"
+    },
+    {
+      "id": "T31",
+      "resumen": "LB suelo: asignación de puntos a UHS, coordenadas duplicadas, fichas mal rotuladas; cobertura SIG de puntos, UHS y obras con metadatos",
+      "ids": [
+        "G2-3"
+      ],
+      "n_obs": 1,
+      "clase": "acierto_r1",
+      "referencia": "R8"
+    },
+    {
+      "id": "T32",
+      "resumen": "LB suelo: análisis de laboratorio sin muestras, método ni certificados (MO 7,4 % en unidad rocosa)",
+      "ids": [
+        "G2-4"
+      ],
+      "n_obs": 1,
+      "clase": "valida_no_levantada",
+      "referencia": ""
+    },
+    {
+      "id": "T33",
+      "resumen": "LB suelo: bibliografía CIREN no vinculada a las UHS; 'Millisoles' no verificados",
+      "ids": [
+        "G2-6"
+      ],
+      "n_obs": 1,
+      "clase": "valida_no_levantada",
+      "referencia": ""
+    },
+    {
+      "id": "T34",
+      "resumen": "LB suelo: clases de erosión incoherentes entre tablas y texto",
+      "ids": [
+        "G2-7"
+      ],
+      "n_obs": 1,
+      "clase": "valida_no_levantada",
+      "referencia": "Se relaciona con el argumento del SAG en R3 (erosión moderada y severa)"
+    },
+    {
+      "id": "T35",
+      "resumen": "Fauna: estado de conservación inconsistente o desactualizado y campaña de invierno no integrada en los capítulos (cóndor, culpeo, especies 'S' de la Ley de Caza)",
+      "ids": [
+        "G3-1",
+        "G3-9",
+        "G3-10",
+        "G4-16",
+        "G5-8"
+      ],
+      "n_obs": 5,
+      "clase": "valida_no_levantada",
+      "referencia": "Verificado: Cap. 2/4/5 'No se registraron especies en categoría'; anexo verano 'no así para la quinta región'"
+    },
+    {
+      "id": "T36",
+      "resumen": "Fauna: representatividad temporal y detectabilidad (sin campaña de primavera, cero anfibios, pocos reptiles, datos antiguos)",
+      "ids": [
+        "G3-2",
+        "G3-8",
+        "G4-17"
+      ],
+      "n_obs": 3,
+      "clase": "acierto_r1",
+      "referencia": "R11"
+    },
+    {
+      "id": "T37",
+      "resumen": "Fauna: diseño muestral (transectos distintos entre campañas, sin réplicas, no asignados por ambiente); cartografía de transectos sobre formaciones y obras",
+      "ids": [
+        "G3-3"
+      ],
+      "n_obs": 1,
+      "clase": "acierto_r1",
+      "referencia": "R10 (representatividad); anticipa R2 (mapa de ambientes)"
+    },
+    {
+      "id": "T38",
+      "resumen": "Fauna: sectores altos del poniente no prospectados y 'homologados'",
+      "ids": [
+        "G3-4"
+      ],
+      "n_obs": 1,
+      "clase": "valida_no_levantada",
+      "referencia": "Verificado: anexo verano 'impidieron acceder a las zonas más altas'"
+    },
+    {
+      "id": "T39",
+      "resumen": "Fauna: densidades y cifras inconsistentes (anchos de banda, totales, 33/34 especies, porcentajes)",
+      "ids": [
+        "G3-5",
+        "G3-6",
+        "G5-7"
+      ],
+      "n_obs": 3,
+      "clase": "valida_no_levantada",
+      "referencia": ""
+    },
+    {
+      "id": "T40",
+      "resumen": "Fauna: sin cámaras trampa para carnívoros medianos ni detección de quirópteros",
+      "ids": [
+        "G3-7"
+      ],
+      "n_obs": 1,
+      "clase": "valida_no_levantada",
+      "referencia": ""
+    },
+    {
+      "id": "T41",
+      "resumen": "Fauna: lista potencial sin filtrar por hábitat (aves acuáticas)",
+      "ids": [
+        "G3-11"
+      ],
+      "n_obs": 1,
+      "clase": "valida_no_levantada",
+      "referencia": "Bajo valor"
+    },
+    {
+      "id": "T42",
+      "resumen": "Fauna: conclusiones ecológicas sin respaldo; índices por grupo y curvas de acumulación de especies",
+      "ids": [
+        "G3-12"
+      ],
+      "n_obs": 1,
+      "clase": "anticipa_posterior",
+      "referencia": "R2: la curva de acumulación no llega a la asíntota"
+    },
+    {
+      "id": "T43",
+      "resumen": "Fauna: antecedentes formales de los informes (resolución SAG de captura, profesionales)",
+      "ids": [
+        "G3-13"
+      ],
+      "n_obs": 1,
+      "clase": "valida_no_levantada",
+      "referencia": "Bajo valor"
+    },
+    {
+      "id": "T44",
+      "resumen": "Respaldo digital (shape/KMZ con metadatos) de las LB de flora y fauna: puntos, transectos, formaciones, bases crudas",
+      "ids": [
+        "G3-35"
+      ],
+      "n_obs": 1,
+      "clase": "acierto_r1",
+      "referencia": "R9, R10"
+    },
+    {
+      "id": "T45",
+      "resumen": "Superficie de cada formación vegetal intervenida por obra y fase",
+      "ids": [
+        "G3-16"
+      ],
+      "n_obs": 1,
+      "clase": "acierto_r1",
+      "referencia": "R6 (AI flora por obras)"
+    },
+    {
+      "id": "T46",
+      "resumen": "Flora: muestreo por observación directa y Braun-Blanquet, sin parcelas cuantitativas",
+      "ids": [
+        "G3-17"
+      ],
+      "n_obs": 1,
+      "clase": "anticipa_posterior",
+      "referencia": "R2 y R3: método semicuantitativo insuficiente"
+    },
+    {
+      "id": "T47",
+      "resumen": "Flora: inconsistencias del informe (formaciones, puntos, superficies, porcentajes)",
+      "ids": [
+        "G3-18"
+      ],
+      "n_obs": 1,
+      "clase": "valida_no_levantada",
+      "referencia": ""
+    },
+    {
+      "id": "T48",
+      "resumen": "Flora: una sola campaña de primavera y datos de 2017-2019",
+      "ids": [
+        "G3-19"
+      ],
+      "n_obs": 1,
+      "clase": "valida_no_levantada",
+      "referencia": ""
+    },
+    {
+      "id": "T49",
+      "resumen": "Flora: exclusión de 4 especies del listado sin respaldo",
+      "ids": [
+        "G3-20"
+      ],
+      "n_obs": 1,
+      "clase": "valida_no_levantada",
+      "referencia": "Bajo valor"
+    },
+    {
+      "id": "T50",
+      "resumen": "Flora: otras especies en categoría (Eriosyce aurata VU, Pellaea myrtillifolia NT) y cactáceas no evaluadas ni con medidas",
+      "ids": [
+        "G3-21",
+        "G3-23",
+        "G4-7",
+        "G5-2"
+      ],
+      "n_obs": 4,
+      "clase": "anticipa_posterior",
+      "referencia": "R3: 7 especies en categoría sin cuantificar ejemplares"
+    },
+    {
+      "id": "T51",
+      "resumen": "Censo de Porlieria chilensis con coordenadas repetidas (9 ejemplares en 6 posiciones)",
+      "ids": [
+        "G3-22",
+        "G4-8"
+      ],
+      "n_obs": 2,
+      "clase": "valida_no_levantada",
+      "referencia": "Verificado: Tabla 24 del anexo 3-8"
+    },
+    {
+      "id": "T52",
+      "resumen": "Jerarquía de mitigación: micro-ruteo de canales para evitar guayacanes, franja de 8 m",
+      "ids": [
+        "G5-13"
+      ],
+      "n_obs": 1,
+      "clase": "valida_no_levantada",
+      "referencia": ""
+    },
+    {
+      "id": "T53",
+      "resumen": "C-FA-1: reevaluar la pérdida de hábitat de fauna (LB incompleta, mortalidad directa, escenario más desfavorable, sinergia con la pérdida de bosque)",
+      "ids": [
+        "G3-30",
+        "G4-12",
+        "G5-6"
+      ],
+      "n_obs": 3,
+      "clase": "acierto_r1",
+      "referencia": "R13, R14 (parcial); anticipa R2 (superficie total)"
+    },
+    {
+      "id": "T54",
+      "resumen": "Metodología de valoración: umbral de significancia (345) y atributos incoherentes en la matriz",
+      "ids": [
+        "G4-5",
+        "G4-6"
+      ],
+      "n_obs": 2,
+      "clase": "valida_no_levantada",
+      "referencia": "Verificado: Tabla 4-6 'Entre 345 y 512'"
+    },
+    {
+      "id": "T55",
+      "resumen": "C-FV-3 (alteración de hábitat de guayacán) no significativo y sin medidas",
+      "ids": [
+        "G4-9",
+        "G5-12"
+      ],
+      "n_obs": 2,
+      "clase": "valida_no_levantada",
+      "referencia": ""
+    },
+    {
+      "id": "T56",
+      "resumen": "Efectos acumulativos y sinérgicos con las intervenciones mineras históricas y el sitio prioritario",
+      "ids": [
+        "G4-18"
+      ],
+      "n_obs": 1,
+      "clase": "acierto_r1",
+      "referencia": "R12 y R14 (parcial)"
+    },
+    {
+      "id": "T57",
+      "resumen": "Atropello de fauna y luminosidad nocturna",
+      "ids": [
+        "G4-15"
+      ],
+      "n_obs": 1,
+      "clase": "valida_no_levantada",
+      "referencia": "Bajo valor"
+    },
+    {
+      "id": "T58",
+      "resumen": "Trasplante de guayacán M-M-FV-01: sitio receptor, indicador 'en lo posible 100 %', profesionales, propagación",
+      "ids": [
+        "G3-24",
+        "G5-14"
+      ],
+      "n_obs": 2,
+      "clase": "valida_no_levantada",
+      "referencia": ""
+    },
+    {
+      "id": "T59",
+      "resumen": "Compensación de flora: cifras (1.580 / 900 / 675), sitios 'a definir', adicionalidad respecto de la revegetación de cierre y equivalencia",
+      "ids": [
+        "G3-25",
+        "G5-15",
+        "G5-16",
+        "G5-17",
+        "G5-18"
+      ],
+      "n_obs": 5,
+      "clase": "anticipa_posterior",
+      "referencia": "R2: capacidad de acogida del sitio de enriquecimiento; criterios de la Guía de compensación"
+    },
+    {
+      "id": "T60",
+      "resumen": "M-C-FV-02: guano y fungicidas (sanidad) e indicadores de ejecución en vez de efectividad",
+      "ids": [
+        "G5-23"
+      ],
+      "n_obs": 1,
+      "clase": "valida_no_levantada",
+      "referencia": ""
+    },
+    {
+      "id": "T61",
+      "resumen": "Seguimiento del suelo y de la erosión",
+      "ids": [
+        "G2-19"
+      ],
+      "n_obs": 1,
+      "clase": "acierto_r1",
+      "referencia": "R15"
+    },
+    {
+      "id": "T62",
+      "resumen": "Seguimiento de fauna",
+      "ids": [
+        "G3-34",
+        "G5-28"
+      ],
+      "n_obs": 2,
+      "clase": "acierto_r1",
+      "referencia": "R15; anticipa R2 (indicador de fauna en tabla 119)"
+    },
+    {
+      "id": "T63",
+      "resumen": "Seguimiento del trasplante con parámetros cualitativos y sin frecuencia",
+      "ids": [
+        "G5-25"
+      ],
+      "n_obs": 1,
+      "clase": "valida_no_levantada",
+      "referencia": ""
+    },
+    {
+      "id": "T64",
+      "resumen": "Seguimiento de la regeneración natural: diseño de 120 parcelas de 1 m²",
+      "ids": [
+        "G5-26"
+      ],
+      "n_obs": 1,
+      "clase": "valida_no_levantada",
+      "referencia": ""
+    },
+    {
+      "id": "T65",
+      "resumen": "Códigos de medidas distintos entre Cap. 7 y Cap. 9",
+      "ids": [
+        "G5-24"
+      ],
+      "n_obs": 1,
+      "clase": "valida_no_levantada",
+      "referencia": "Verificado"
+    },
+    {
+      "id": "T66",
+      "resumen": "Plan de contingencias de fauna",
+      "ids": [
+        "G3-29"
+      ],
+      "n_obs": 1,
+      "clase": "dudosa",
+      "referencia": "El Cap. 8 de contingencias no estaba en el material; la omisión no se verificó"
+    }
+  ],
+  "clasificacion_inkling": [
+    {
+      "id": "I-1",
+      "observacion": "Se solicita al titular presentar medidas de mitigación de fauna cuantitativas y medibles (disuasores, perturbación controlada, rescate/relocalización, dispositivos anticolisión, vallado), que cubran todas las fases del proyecto (construcción y cierre) y que consideren las especies en categoría y la época reproductiva.",
+      "clase": "acierto_r1",
+      "justificacion": "R15 (parcial): medidas de fauna en todas las fases."
+    },
+    {
+      "id": "I-2",
+      "observacion": "Se solicita al titular presentar el plan de contingencias de fauna, contemplando fauna lesionada, colisiones, barotrauma y rescate, con notificación a la autoridad ambiental, responsabilidad del titular, coordinación con centros autorizados y coordenadas UTM.",
+      "clase": "dudosa",
+      "justificacion": "Plantilla del perfil (barotrauma, colisiones: propio de eólicos); el Cap. 8 de contingencias no se revisó."
+    },
+    {
+      "id": "I-3",
+      "observacion": "Se solicita al titular justificar el buffer del área de influencia por componente, verificar la consistencia de superficies entre texto, tablas y shapefiles, y entregar metadata de shapefiles/Kmz de la cartografía SIG.",
+      "clase": "acierto_r1",
+      "justificacion": "R5-R7 (parcial): AI por componente con metadata SHP/KMZ, en términos genéricos."
+    },
+    {
+      "id": "I-4",
+      "observacion": "Se solicita al titular actualizar la línea base de fauna, cubriendo todas las temporadas, y presentar el diseño muestral completo (réplicas, superficie, horas-hombre, hábitat por sectores y esfuerzo de muestreo acorde al proyecto).",
+      "clase": "acierto_r1",
+      "justificacion": "R11 y R10 (parcial). La evidencia malinterpreta el EIA: dice que solo hubo campaña de invierno, pero hubo dos de verano."
+    },
+    {
+      "id": "I-5",
+      "observacion": "Se solicita al titular presentar el destino final de los excedentes de suelo (escarpe) conforme a la ordenanza municipal, las medidas de lavado de camiones con áridos autorizados y la restitución de suelo vegetal, además de la evaluación diferenciada por ambientes.",
+      "clase": "acierto_r1",
+      "justificacion": "R15 (parcial): restitución del suelo vegetal y destino del escarpe; arrastra plantilla irrelevante (ordenanza municipal, lavado de camiones)."
+    },
+    {
+      "id": "I-6",
+      "observacion": "Se solicita al titular presentar el plan de rescate/relocalización de fauna con profesionales, duración, coordenadas efectivas, horario/temporada, tiempo máximo de mantención, transporte, distancia de sitios y sitios caracterizados y georreferenciados, con indicador de éxito medible.",
+      "clase": "acierto_r1",
+      "justificacion": "R15 (parcial): plan de rescate y relocalización; anticipa además el PAS 146 de R2/R3."
+    },
+    {
+      "id": "I-7",
+      "observacion": "Se solicita al titular presentar mapas SIG de isolíneas de ruido y PPV para el escenario más desfavorable, modelación con receptores de fauna, horarios, barreras acústicas georreferenciadas y evaluación de vibraciones de tronaduras en sector terrestre y marino.",
+      "clase": "dudosa",
+      "justificacion": "Pide evaluar tronaduras y el sector marino, que no existen en el proyecto; la parte de receptores de fauna es válida."
+    },
+    {
+      "id": "I-8",
+      "observacion": "Se solicita al titular presentar la predicción de impactos sobre fauna que refleje el escenario más desfavorable, use máxima densidad/abundancia, cubra todas las especies, ambientes y fases, y defina umbrales.",
+      "clase": "acierto_r1",
+      "justificacion": "R13 (parcial): rehacer la predicción de fauna con escenario más desfavorable."
+    },
+    {
+      "id": "I-9",
+      "observacion": "Se solicita al titular presentar las medidas de compensación de suelo que cubran toda la pérdida en clases II y III, con medidas permanentes, verificables y acordes a la superficie afectada.",
+      "clase": "dudosa",
+      "justificacion": "Pide compensar suelos de clase II y III; el área es clase VII-VIII y el PAS 160 cubre 55 m² de clase VIII."
+    },
+    {
+      "id": "I-10",
+      "observacion": "Se solicita al titular presentar transectos monumentados, planillas, estaciones evaluadas, estado fisiológico de ejemplares, listado de especies con densidad/ubicación y ejemplares singulares, así como el seguimiento post construcción.",
+      "clase": "acierto_r1",
+      "justificacion": "R9 (parcial): transectos, planillas y ubicación de las especies; anticipa la crítica al método semicuantitativo (R2/R3)."
+    },
+    {
+      "id": "I-11",
+      "observacion": "Se solicita al titular presentar los valores de caso base consistentes con los monitoreos y evaluar las medidas de mitigación de MPS considerando el aumento progresivo de emisiones.",
+      "clase": "anticipa_posterior",
+      "justificacion": "R3 pide la LB de calidad del aire y MPS (coincidencia débil); el caso base de MPS por sí solo es más de SEREMI Salud."
+    },
+    {
+      "id": "I-12",
+      "observacion": "Se solicita al titular presentar la metodología de semillas/germinación/sobrevivencia justificada, el trasplante por profesionales capacitados y el resguardo de especies en categoría con lugar georreferenciado y fotográfico.",
+      "clase": "valida_no_levantada",
+      "justificacion": "El trasplante de guayacán no tiene metodología de germinación ni profesionales (coincide con T58 de Claude)."
+    },
+    {
+      "id": "I-13",
+      "observacion": "Se solicita al titular presentar medidas de exclusión de fauna excavadora/trepadora en instalaciones y residuos, cierre hermético, contención de tanques, destinos finales y revalorización de residuos.",
+      "clase": "valida_no_levantada",
+      "justificacion": "Exclusión de fauna en bodegas de residuos (débil); mezcla residuos y revalorización, que no son del SAG."
+    },
+    {
+      "id": "I-14",
+      "observacion": "Se solicita al titular indicar el medio verificable para controlar la velocidad máxima en caminos internos y las coordenadas UTM de los puntos donde se instalarán los letreros.",
+      "clase": "fuera_de_competencia",
+      "justificacion": "Control de velocidad presentado como medida de emisiones y vialidad, sin vínculo con fauna."
+    }
+  ],
+  "notas_filas_reales": [
+    "R5, R6 y R7 vienen de un mismo párrafo (AI de suelo, flora y fauna) y R9-R10 de dos párrafos paralelos: la lista de 15 da más peso a la cartografía SIG.",
+    "R1 y R3 se solapan: el párrafo introductorio (R1) ya dice que no se identifica cómo se modifica la fase de cierre de la RCA 242/2008, y R3 lo repite como solicitud.",
+    "R4 es una aclaración al titular sobre cómo entender las fases, no una solicitud.",
+    "R2 junta dos asuntos (coherencia con el PdC de la SMA y reparación del bosque de preservación). Su pregunta_chequeo lee 'PdC' como 'Plan de Cierre', pero es el Programa de Cumplimiento aprobado por la RE N° 12/2019 de la SMA.",
+    "R15 une tres asuntos: medidas/seguimiento de suelo, de fauna y seguimiento de la erosión; se clasificó como componente 'suelo'.",
+    "Por la redacción del oficio, el párrafo inicial de 'Efectos del art. 11' (R12) también funciona como marco de R13 y R14."
+  ],
+  "verificacion_evidencia_claude": [
+    "G1-4",
+    "G1-15",
+    "G1-19",
+    "G1-27",
+    "G2-2",
+    "G2-3",
+    "G2-10",
+    "G3-4",
+    "G3-9",
+    "G3-22",
+    "G3-33",
+    "G3-35",
+    "G4-5",
+    "G4-7",
+    "G5-2",
+    "G5-8",
+    "G5-15",
+    "G5-24"
+  ],
+  "verificacion_evidencia_inkling": [
+    "I-4 (falso: hubo campañas de verano)",
+    "I-7 (tronaduras y sector marino inexistentes)",
+    "I-9 (no hay clases II-III)"
+  ]
+}

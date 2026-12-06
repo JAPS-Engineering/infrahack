@@ -1,0 +1,676 @@
+{
+ "entidad": "SEREMI Agricultura",
+ "estadisticas": {
+  "observaciones": 235,
+  "proyectos_con_observaciones": 21,
+  "proyectos_analizados": 30,
+  "obs_por_proyecto": 11.2,
+  "por_ronda": {
+   "1": 147,
+   "2": 53,
+   "3": 32,
+   "4": 3
+  },
+  "gravedad": {
+   "media": 161,
+   "alta": 44,
+   "baja": 30
+  },
+  "pct_reiteracion": 6,
+  "componentes": [
+   [
+    "suelo",
+    72
+   ],
+   [
+    "general",
+    30
+   ],
+   [
+    "calidad_aire",
+    29
+   ],
+   [
+    "flora_vegetacion",
+    27
+   ],
+   [
+    "medio_humano",
+    23
+   ],
+   [
+    "fauna",
+    14
+   ],
+   [
+    "aguas_superficiales",
+    10
+   ],
+   [
+    "residuos_sustancias",
+    9
+   ]
+  ],
+  "capitulos": [
+   [
+    "descripcion_proyecto",
+    63
+   ],
+   [
+    "linea_base",
+    31
+   ],
+   [
+    "medidas",
+    31
+   ],
+   [
+    "art11",
+    25
+   ],
+   [
+    "prediccion_impactos",
+    23
+   ],
+   [
+    "area_influencia",
+    16
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    235
+   ]
+  ],
+  "normas": [
+   [
+    "Ley 19.300 art. 11",
+    9
+   ],
+   [
+    "Norma de la Confederación Suiza para MPS",
+    3
+   ],
+   [
+    "Pauta de suelos SAG",
+    3
+   ],
+   [
+    "DS 40/2012 art. 102, 103 y 104",
+    3
+   ],
+   [
+    "Ord. 011 de 09/01/2023",
+    2
+   ],
+   [
+    "DS 40/2012 art. 18 letra c.7",
+    2
+   ],
+   [
+    "Guía de evaluación ambiental: Recurso natural suelo (SAG)",
+    1
+   ],
+   [
+    "Guía para la Compensación en el SEIA",
+    1
+   ],
+   [
+    "Resolución Exenta N° 242/2008",
+    1
+   ],
+   [
+    "RSEIA art. 6",
+    1
+   ],
+   [
+    "DS 40/2012 art. 11",
+    1
+   ],
+   [
+    "Normativa Suiza",
+    1
+   ]
+  ],
+  "obras": [
+   [
+    "área de influencia",
+    13
+   ],
+   [
+    "proyecto",
+    7
+   ],
+   [
+    "proyecto general",
+    6
+   ],
+   [
+    "fase de cierre",
+    6
+   ],
+   [
+    "obras mineras",
+    5
+   ],
+   [
+    "emisiones de MPS",
+    4
+   ],
+   [
+    "capítulo 4",
+    4
+   ],
+   [
+    "plan de contingencias",
+    4
+   ],
+   [
+    "línea de base suelo",
+    3
+   ],
+   [
+    "CO-SLO-001 y OP-SLO-001",
+    3
+   ],
+   [
+    "biodiversidad del suelo",
+    3
+   ],
+   [
+    "mina subterránea",
+    3
+   ]
+  ],
+  "pas": [
+   [
+    "160",
+    10
+   ]
+  ]
+ },
+ "cobertura_pct": 100,
+ "checklist": [
+  {
+   "titulo": "Flora, vegetación y fauna",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿La línea base y las medidas de flora/vegetación/fauna cubren formaciones normadas, azonales y protegidas, especies en peligro de extinción, rutas de desplazamiento, hábitat y continuidad del ecosistema, con indicadores de éxito y seguimiento?",
+   "que_revisar": "Línea base completa de flora, vegetación y fauna; pérdida de hábitat y continuidad; especies en categoría; medidas de exclusión, control de mascotas y seguimiento; sinergia con otros proyectos.",
+   "senales_de_alerta": "Ausencia de línea base de fauna; especies protegidas sin medidas; hábitat afectado sin exclusión ni seguimiento.",
+   "normas": "Ley 19.300; DS 40/2012; normativa de especies protegidas.",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería y obras en zonas de bosque nativo y fauna sensible",
+   "observaciones": 37,
+   "proyectos": 12,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar medidas de mitigación, compensación o reparación para sistemas vegetacionales azonales dependientes de nivel y flujo desconocido, con rangos de aguante y medidas para fauna asociada.",
+     "cita": "Debiera presentar medidas de mitigación, compensación y/o reparación de estos sistemas vegetacionales azonales dependientes de un nivel y flujo determinado, el cual aún se desconoce, incluyendo los rangos de aguante de soportar para su supe"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "4",
+     "resumen": "Deficiencias en formaciones vegetacionales normadas por legislación forestal; no se otorga conformidad.",
+     "cita": "aún existen deficiencias respecto a ésta sobre formaciones vegetacionales normadas por la legislación forestal, por lo que esta SEREMI no puede otorgar conformidad a este proyecto"
+    },
+    {
+     "proyecto": "Adecuación Operacional Faena Minera Caserones",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar medidas de mitigación frente a afectación de recursos naturales con categoría de conservación",
+     "cita": "se solicita que presente medidas de mitigación frente a la posible afectación sobre los recursos naturales que cuenten con alguna Categoría de Conservación"
+    }
+   ]
+  },
+  {
+   "titulo": "Calidad del aire y material particulado sedimentable",
+   "componente": "calidad_aire",
+   "pregunta": "¿La estimación de MPS y emisiones de gases cubre todas las etapas y receptores (humanos, vegetación, cultivos), compara con normas de referencia y justifica medidas de mitigación y monitoreo?",
+   "que_revisar": "Metodología de cálculo de MPS por actividad (hornos, tránsito, acopio); línea de base; comparación con normas de referencia; monitoreo diario y medidas de mitigación.",
+   "senales_de_alerta": "Estimaciones sin metodología; receptores omitidos; ausencia de monitoreo o comparación normativa.",
+   "normas": "Ley 19.300; DS 40/2012; normas de calidad del aire (D.S. 90/1999 y actualizaciones).",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería y obras con actividades emisoras",
+   "observaciones": 31,
+   "proyectos": 12,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar estimación de MPS en el área del Sitio Prioritario Desierto Florido, puntos de máxima concentración e impacto.",
+     "cita": "presente la estimación de MPS en el área afecta al Sitio Prioritario, los puntos de máxima concentración y los puntos identificados de máximo impacto"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar estimación de MPS con sumatoria de proyectos operando, efecto sinérgico sobre recursos naturales y actividad agrícola.",
+     "cita": "presente la estimación de MPS con la sumatoria de proyectos operando en el área del proyecto, efecto sinérgico sobre Recursos naturales y actividad agrícola del sector"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Explicar cómo se asegura que el polvo no sea trasladado a cultivos silvoagrícolas adyacentes.",
+     "cita": "como se asegura que el polvo no será trasladado hacia los cultivos silvoagrícolas adyacentes, pues en la línea de chancado indico que su sistema supresor de polvo contaba con una efectividad del 70 %."
+    }
+   ]
+  },
+  {
+   "titulo": "Suelo: línea base, área de influencia, clasificación y cierre",
+   "componente": "suelo",
+   "pregunta": "¿La línea base caracteriza dimensión biológica, biodiversidad, servicios ecosistémicos y capacidad de sustentación; el área de influencia está delimitada, cuantificada y justificada; la clasificación (clase VI y parámetros limitantes) está justificada; y el plan de cierre/restauración incluye actividades, escarpes, suelo fértil, revegetación e indicadores de éxito?",
+   "que_revisar": "Línea base de suelo con escala espacial y temporal; área de influencia con nuevas obras y superficies adicionales; clase de suelo y parámetros limitantes (pendientes, calicatas); plan de cierre con recuperación de geoforma, estructura y conservación.",
+   "senales_de_alerta": "Área de influencia no cuantificada; ausencia de línea base biológica; cierre sin indicadores de éxito; clase de suelo sin justificación técnica.",
+   "normas": "Ley 19.300 (LOE); DS 40/2012 (EIA); art. 11 de la normativa de evaluación ambiental.",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, obras viales y temporales, botaderos y excavaciones",
+   "observaciones": 68,
+   "proyectos": 8,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Realizar actividad de terreno sobre condición biológica del suelo y capacidad de sustentar biodiversidad y servicios ecosistémicos.",
+     "cita": "se solicita una actividad de terreno desde la dimensión espacial del suelo determinando su condición biológica, su capacidad de sustentar biodiversidad y la entrega de servicios ecosistémicos."
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Nuevo estudio de suelo considerando erosión, compactación, contaminación, materia orgánica, biodiversidad y alteración",
+     "cita": "se solicita que en su análisis considere al menos la erosión, compactación, contaminación por sustancias químicas, pérdida de materia orgánica, capacidad de sustentar biodiversidad y alteración de las características biológicas, físicas y q"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Realizar actividad de campo con perspectiva espacial y temporal: paisaje, área de uso de suelo y parcela de muestreo.",
+     "cita": "es necesario que utilice una perspectiva espacial y temporal para evaluar el suelo como contenedor de vida"
+    }
+   ]
+  },
+  {
+   "titulo": "Medio humano y agricultura local",
+   "componente": "medio_humano",
+   "pregunta": "¿La línea base y la predicción de impactos consideran agricultura, ganadería, riego, distancias a obras, productores/recolectores, servicios ecosistémicos y efectos sinérgicos sobre agricultores?",
+   "que_revisar": "Actividad agrícola ancestral y productores del área de influencia; riego, ganadería y servicios ecosistémicos; efectos sinérgicos; distancias a obras.",
+   "senales_de_alerta": "Impactos sobre productores sin cuantificar; sin consideración de riego o efectos sinérgicos.",
+   "normas": "Ley 19.300; DS 40/2012.",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería y obras en zonas agrícolas/silvoagropecuarias",
+   "observaciones": 27,
+   "proyectos": 7,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Analizar dispersión de MPS sobre cultivos agrícolas, formaciones vegetales y suelo; caracterizar área de influencia e impactos sobre agricultores",
+     "cita": "Se solicita al titular que analice la dispersión del material particulado sedimentable (MPS) sobre los cultivos agrícolas, formaciones vegetales y suelo, para poder caracterizar el área de influencia y por los posibles impactos sobre los ag"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir capítulo/anexo de Medio Humano con superficie cultivada, especies, riego, fuente de agua, N° agricultores y distancia a proyecto.",
+     "cita": "Revisado el Capítulo 3: Línea Base no fue posible visualizar algún capítulo o anexo que describiera la componente ambiental Medio Humano"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Detallar especies, superficie cultivada, ganadería, cantidad de agricultores, métodos de riego, fuente de agua y susceptibilidad a material particulado.",
+     "cita": "Detalle de los cultivos que se encuentran en el área de influencia, tales como, especies, superficie cultivada, ganadería (especie y número), cantidad de agricultores/as, métodos de riego, fuente de agua de riego, susceptibilidad de los cul"
+    }
+   ]
+  },
+  {
+   "titulo": "Adendas y subsanación de observaciones sectoriales",
+   "componente": "general",
+   "pregunta": "¿Los nuevos antecedentes de adendas responden satisfactoriamente a las observaciones de los organismos, con línea base actualizada y coherencia con el EIA original, y se han subsanado íntegramente las observaciones de rondas anteriores?",
+   "que_revisar": "Respuestas a observaciones sectoriales; actualización de línea base; coherencia con el EIA original; subsanación íntegra.",
+   "senales_de_alerta": "Adendas sin respuesta; línea base desactualizada; incoherencia con el EIA original.",
+   "normas": "Ley 19.300; DS 40/2012.",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con adendas y en evaluación",
+   "observaciones": 15,
+   "proyectos": 7,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Entregar antecedentes y comparación de red de canales, obras hidráulicas y reconfiguración del botadero para evaluar impactos art. 11",
+     "cita": "aumenta la red de canales de contorno, reemplazándolos por un nuevo sistema de obras hidráulicas... no quedando claro si considera la evaluación de la línea base de todas las componentes ambientales involucradas"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Clarificar, caracterizar y analizar todas las obras incorporadas y entregar resumen de cambios e impactos",
+     "cita": "El titular debe clarificar, caracterizar y analizar todas y cada una de las obras que incorpora, y sus impactos sobre en esta etapa del proceso de evaluación"
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Acreditar cumplimiento PAS 160: SAG explicitar si se cumple o no con los requisitos para su otorgamiento.",
+     "cita": "De acuerdo a la evaluación del impacto que generen las acciones y obras del proyecto sobre el recurso natural suelo que se encuentre sujeto al permiso ambiental sectorial a que hace referencia el artículo 160 del D.S. Nº 40 de 2012... el SA"
+    }
+   ]
+  },
+  {
+   "titulo": "Hidrogeología y aguas superficiales",
+   "componente": "hidrogeologia",
+   "pregunta": "¿El EIA evalúa efectos sobre niveles freáticos, aguas superficiales y subterráneas, manejo de aguas lluvias, descargas y disponibilidad de agua para riego y bebederos aguas abajo, con relación a cultivos y vegetación/fauna protegida?",
+   "que_revisar": "Niveles freáticos y aguas superficiales/subterráneas; manejo de aguas lluvias y descargas; disponibilidad para riego y bebederos aguas abajo.",
+   "senales_de_alerta": "Ausencia de análisis de aguas subterráneas; descargas sin control; riego/bebederos afectados sin mitigación.",
+   "normas": "Ley 19.300; DS 40/2012; normativa de aguas.",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería y obras en zonas hídricas/cuencas",
+   "observaciones": 14,
+   "proyectos": 7,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar proyecto bajo art. 11 d) e incluir análisis cuantitativo de impactos por descenso de niveles freáticos sobre vegetación y fauna en áreas protegidas.",
+     "cita": "el proyecto debe ser evaluado incluyendo la letra d) del Artic 11° de la Ley y presentar un análisis concreto cuantitativo de los impactos producidos por el descenso de los niveles freáticos..."
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Identificar fuentes de aguas superficiales y subterráneas que podrían contaminarse por el relave y afectar cultivos.",
+     "cita": "se solicita al titular que identifique claramente las posibles fuentes de aguas superficiales y subterráneas que pueden ser eventualmente contaminadas con el relave depositado y que puedan afectar los cultivos que se encuentran alrededor de"
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar corte de suministro si canal y aviso a Asociación de canalistas/regantes ante derrame de cianuro a cursos de agua.",
+     "cita": "se solicita incorporar en caso de derrame a cursos de aguas el corte del suministro (si es canal) y dar aviso a la Asociación de canalistas y/o regantes."
+    }
+   ]
+  },
+  {
+   "titulo": "Cartografía, ordenamiento territorial y áreas protegidas",
+   "componente": "general",
+   "pregunta": "¿El EIA presenta layout georreferenciado, COT editable, obras existentes, volúmenes de piscinas (construidas/no construidas), área de influencia georreferenciada con zonificaciones del plan regulador y cobertura de áreas protegidas (trazado y buffer de botaderos)?",
+   "que_revisar": "Layout georreferenciado y COT editable; obras existentes y piscinas; zonificaciones del plan regulador; área de influencia de áreas protegidas con buffer.",
+   "senales_de_alerta": "Cartografía no georreferenciada; zonificaciones omitidas; áreas protegidas sin buffer.",
+   "normas": "Ley 19.300; DS 40/2012; normativa de ordenamiento territorial.",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los proyectos; zonas urbanas o reguladas y áreas protegidas",
+   "observaciones": 13,
+   "proyectos": 7,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar mecanismos de control para contingencias de rotura del sistema de lechada y incorporar caudalímetro permanente",
+     "cita": "se señala la re-apertura de acondicionadores de cal con instalación de una tubería entre el silo de cal viva y el sistema de lechada. Se solicita indicar mecanismos de control para prevenir acciones frente a contingencias como la rotura d e"
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar descripción de obras y construcciones existentes en V región y plan de desarme, demolición o traslado",
+     "cita": "En relación a la expansión a la V región, se solicita presentar la descripción de las obras y construcciones existentes en ese lugar actualmente y presentar el plan de desarme y/o demolición o traslado."
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar factibilidad de explotación de cacerones no explotados y de expansión en superficie subterránea",
+     "cita": "En relación a la mina subterránea, se solicita indicar la factibilidad de explotación de los cacerones que no fueron explotados en esta primera fase. Se solicita indicar la factibilidad de expansión en superficie subterránea de esta explota"
+    }
+   ]
+  },
+  {
+   "titulo": "Geología, geomorfología y botaderos",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿El proyecto presenta volúmenes de estériles por destino, autorización de intervención de cerros, sistema de impermeabilización de piscinas, botaderos, relaves y cierre de instalaciones con medidas de contingencia y retiro de estructuras?",
+   "que_revisar": "Volúmenes de estériles; intervención de cerros; impermeabilización de piscinas; botaderos/relaves; cierre con contingencia y retiro de estructuras.",
+   "senales_de_alerta": "Volúmenes sin destino; botaderos sin cierre ni contingencia.",
+   "normas": "Ley 19.300; DS 40/2012.",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería y obras con botaderos",
+   "observaciones": 7,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar autorización de intervención del cerro aguas abajo del botadero utilizado para estabilización de caminos.",
+     "cita": "Se solicita presentar la autorización de intervención del cerro aguas abajo del botadero aparentemente utilizado para estabilización de caminos..."
+    },
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar antecedentes de la unidad de depósito de relaves filtrados (dimensiones, impermeabilización, volumen, vida útil) y medidas frente a contingencias.",
+     "cita": "se solicita presentar los antecedentes de esta unidad (dimensiones, impermeabilización, volumen de acopio, vida útil) y las medidas ambientales frente a contingencias"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar el sistema de detección de fugas y el parámetro/medición correspondiente.",
+     "cita": "no queda claro con base a que sistema de detección se utilizara esta bomba, pues se indica que es manual, y no automática, frente a una fuga."
+    }
+   ]
+  },
+  {
+   "titulo": "Residuos y sustancias",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El proyecto define mecanismos de control, caracterización, destino final y monitoreo de residuos y sustancias (PTAS, ril, cañerías, aguas tratadas)?",
+   "que_revisar": "Control y caracterización de residuos; destino final; monitoreo de PTAS, ril, cañerías y aguas tratadas.",
+   "senales_de_alerta": "Destino final no definido; ausencia de monitoreo; sustancias sin caracterización.",
+   "normas": "Ley 19.300; DS 40/2012; normativa de residuos.",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería y obras con residuos y PTAS",
+   "observaciones": 9,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar mecanismos de control de fuga y detección del segmento fallado de la cañería de aguas de descarte",
+     "cita": "Se solicita indicar los mecanismos de control de fuga y de detección del segmento que falla de la cañería encargada de transportar las aguas de descarte desde la mina subterránea."
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar caracterización físico-química del ril antes y después del acondicionamiento",
+     "cita": "-presentar la caracterización físico-química del ril antes del acondicionamiento y posterior a este"
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar frecuencia de monitoreo, parámetros, punto de medición, volúmenes de producción/acumulación/almacenamiento, área de emplaza, impermeabilización y destino de aguas tratadas.",
+     "cita": "Se solicita presentar la frecuencia de monitoreo, parámetros de medición y punto de medición de las aguas tratadas de la PTAS..."
+    }
+   ]
+  },
+  {
+   "titulo": "Riesgos naturales y plan de contingencias",
+   "componente": "riesgos_naturales",
+   "pregunta": "¿El proyecto define riesgos sísmicos, deslizamientos, avalanchas, caídas de rocas, erosión y eventos climáticos, con plan de contingencia detallado (procedimientos, responsables y medidas)?",
+   "que_revisar": "Identificación de riesgos; plan de contingencias con procedimientos y responsables; seguridad de campamentos y faenas.",
+   "senales_de_alerta": "Plan de contingencias genérico o sin responsables; riesgos no identificados.",
+   "normas": "Ley 19.300; DS 40/2012.",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, campamentos, faenas y obras en zonas de riesgo",
+   "observaciones": 6,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Precisar dimensiones, ubicación y medidas de seguridad del polvorín y plan de contingencia frente a terremoto",
+     "cita": "En relación al polvorín dentro de la mina subterrànea, se solicita precisar dimensión de este, ubicación, medidas de seguridad. Indicar plan de contingencia frente a riesgo de terremoto."
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar en la evaluación riesgos por deslizamiento, avalanchas y caídas de rocas en campamentos y faenas",
+     "cita": "En relación a la sismicidad propia del territorio, se solicita incorporar en la evaluación los riegos por deslizamiento, avalanchas y caídas de rocas en la zona de campamentos y faenas donde permanecerán personas en tiempo prolongados."
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Desarrollar procedimiento detallado de medidas ante deslizamiento de tierra (zonas seguras, rutas de evacuación, control de taludes).",
+     "cita": "Se solicita desarrollar un procedimiento detallado que considere cada una de ellas (emplazamiento de zonas seguras y rutas de evacuación de los trabajadores, control y estabilización de taludes, etc)."
+    }
+   ]
+  },
+  {
+   "titulo": "Monitoreo y seguimiento ambiental",
+   "componente": "general",
+   "pregunta": "¿El plan de monitoreo define punto de muestreo, metodología, frecuencia, indicadores y período de seguimiento post cierre?",
+   "que_revisar": "Punto de muestreo; metodología y frecuencia; indicadores; seguimiento post cierre.",
+   "senales_de_alerta": "Monitoreo sin metodología o frecuencia; ausencia de seguimiento post cierre.",
+   "normas": "Ley 19.300; DS 40/2012.",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con fase de operación y cierre",
+   "observaciones": 4,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Justificar técnicamente criterios para clasificar un evento climático como importante y definir rangos y fuentes meteorológicas",
+     "cita": "Justificación técnica de la clasificación de un evento climático como “importante”. Indicar que criterios técnicos se utilizarán..."
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Justificar el período de seguimiento de 3 años considerando historial de eventos en comunas similares y evaluar ampliación",
+     "cita": "Justificación del período de seguimiento de 3 años, considerar historial de eventos ocurridos en la provincia de Concepción..."
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Definir anomalías, diseñar protocolo de inspección visual con drones/cámaras, oportunidad, frecuencia, cobertura, acciones, responsables y plazos",
+     "cita": "Definir técnicamente, qué considerará como anomalías, diseñar un Protocolo de inspección visual e incorporar tecnología como drones o cámaras..."
+    }
+   ]
+  },
+  {
+   "titulo": "Cronograma, capacitaciones y vialidad",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El cronograma, las capacitaciones y el manejo de accesos están definidos y detallados?",
+   "que_revisar": "Cronograma de faenas; plan de capacitaciones; manejo de accesos y vialidad.",
+   "senales_de_alerta": "Cronograma o capacitaciones no definidos; accesos sin manejo.",
+   "normas": "Ley 19.300; DS 40/2012.",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Proyectos con transporte y accesos",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir información territorial con áreas sensibles (bosque, fauna) y consecuencias para flora/fauna en capacitaciones a transportistas.",
+     "cita": "considerar dentro de las capacitaciones a los transportistas, entregar información territorial donde se especifique las áreas más sensibles..."
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Reiterar cómo se realizarán mantenciones e inspecciones de tubería HDPE: caminos, huellas, accesos e intervención de suelo y bosque; cartografía kmz/shape",
+     "cita": "Se reitera la consulta 2.12 respecto de como se realizarán las mantenciones e inspecciones de la tubería HDPE"
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Comprometer hitos y plazos del cronograma de trabajo (sin plazos señalados).",
+     "cita": "Respecto del cronograma de trabajo, dado que no se señalan plazos, se solicita comprometer hitos y plazos de estos..."
+    }
+   ]
+  },
+  {
+   "titulo": "Infraestructura existente y titular",
+   "componente": "general",
+   "pregunta": "¿El titular cuenta con respaldo de propietario y autorización para intervenir infraestructuras existentes?",
+   "que_revisar": "Respaldo de propietario; autorización de intervención de infraestructuras existentes.",
+   "senales_de_alerta": "Titular sin respaldo de propietario; intervención sin autorización.",
+   "normas": "Ley 19.300; DS 40/2012.",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con trazado sobre infraestructuras existentes",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar propietario, responsable y titular de la modificación del oleoducto y respaldo de autorización.",
+     "cita": "Se solicita al titular aclarar quien es el propietario del tramo del oleoducto que se contempla intervenir, quien será el responsable de la construcción de estas obras y quien será el titular de esta modificación"
+    }
+   ]
+  }
+ ]
+}

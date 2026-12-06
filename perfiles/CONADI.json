@@ -1,0 +1,895 @@
+{
+ "entidad": "CONADI",
+ "estadisticas": {
+  "observaciones": 160,
+  "proyectos_con_observaciones": 7,
+  "proyectos_analizados": 11,
+  "obs_por_proyecto": 22.9,
+  "por_ronda": {
+   "1": 69,
+   "2": 45,
+   "3": 46
+  },
+  "gravedad": {
+   "alta": 60,
+   "media": 86,
+   "baja": 14
+  },
+  "pct_reiteracion": 15,
+  "componentes": [
+   [
+    "pueblos_indigenas",
+    136
+   ],
+   [
+    "medio_humano",
+    11
+   ],
+   [
+    "hidrogeologia",
+    6
+   ],
+   [
+    "paisaje",
+    3
+   ],
+   [
+    "suelo",
+    2
+   ],
+   [
+    "general",
+    1
+   ],
+   [
+    "arqueologia_patrimonio",
+    1
+   ]
+  ],
+  "capitulos": [
+   [
+    "linea_base",
+    39
+   ],
+   [
+    "medidas",
+    31
+   ],
+   [
+    "area_influencia",
+    24
+   ],
+   [
+    "prediccion_impactos",
+    21
+   ],
+   [
+    "art11",
+    19
+   ],
+   [
+    "compromisos_voluntarios",
+    15
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    65
+   ],
+   [
+    "Energia",
+    54
+   ],
+   [
+    "Portuaria",
+    37
+   ],
+   [
+    "Hidraulica",
+    4
+   ]
+  ],
+  "normas": [
+   [
+    "Ley 19.300 art. 11",
+    9
+   ],
+   [
+    "art. 7 RSEIA",
+    6
+   ],
+   [
+    "RSEIA art. 18 e.10",
+    4
+   ],
+   [
+    "Ley 19.300 art. 11 c)",
+    4
+   ],
+   [
+    "RSEIA art. 7",
+    4
+   ],
+   [
+    "Guía AI-SVCGH 2020",
+    3
+   ],
+   [
+    "ICSARA puntos 53-56",
+    3
+   ],
+   [
+    "ICSARA puntos 256-260",
+    3
+   ],
+   [
+    "art. 7 DS 40/2012",
+    2
+   ],
+   [
+    "art. 18 e) DS 40/2012",
+    2
+   ],
+   [
+    "Guía de Área de Influencia de los Sistemas de Vida y Costumbres de Grupos Humanos en el SEIA",
+    2
+   ],
+   [
+    "D.S. 40/2012 art. 7",
+    2
+   ]
+  ],
+  "obras": [
+   [
+    "línea de transmisión",
+    30
+   ],
+   [
+    "suministro de agua de transición",
+    17
+   ],
+   [
+    "proyecto general",
+    17
+   ],
+   [
+    "obras marítimas",
+    10
+   ],
+   [
+    "área de influencia",
+    6
+   ],
+   [
+    "obras del proyecto",
+    5
+   ],
+   [
+    "cierre operacional",
+    4
+   ],
+   [
+    "vegas de Tilopozo",
+    4
+   ],
+   [
+    "obras lineales",
+    3
+   ],
+   [
+    "mejoramiento de suelos",
+    3
+   ],
+   [
+    "clínica veterinaria",
+    3
+   ],
+   [
+    "botadero y ruta de excedentes",
+    3
+   ]
+  ],
+  "pas": []
+ },
+ "cobertura_pct": 100,
+ "checklist": [
+  {
+   "titulo": "Análisis de impactos y ponderación (art. 7/11)",
+   "componente": "pueblos_indigenas",
+   "pregunta": "¿El análisis de impactos sobre los GHPPI considera la totalidad de variables ambientales, el área de influencia completa, la cosmovisión, los sistemas de vida, la extensión, intensidad, desarrollo y la reversibilidad, y descarta adecuadamente los efectos del art. 11?",
+   "que_revisar": "Evaluación de extensión, intensidad, desarrollo y reversibilidad con fuentes primarias; consideración de cosmovisión, arraigo, cohesión social, demandas territoriales, impedimento de acceso a recursos, y coherencia entre literales a) y d) del art. 7.",
+   "senales_de_alerta": "Impactos calificados como no significativos sin justificación; análisis solo de superficie de obras; ignorar usos tradicionales y cosmovisión; incoherencia entre capítulos.",
+   "normas": "RSEIA art. 7 y 11",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Todos los proyectos con GHPPI",
+   "observaciones": 38,
+   "proyectos": 6,
+   "sectores": [
+    "Energia",
+    "Hidraulica",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Reanalizar el impacto IMH-14 (alteración de condiciones productivas no indígenas) considerando GHPPI y su irreversibilidad a largo plazo",
+     "cita": "se solicita analizar este impacto nuevamente considerando los GHPPI que hacen uso de estos sectores."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Reanalizar el impacto IMH-15 (alteración de condiciones productivas indígenas sin adscripción) y su ponderación considerando GHPPI",
+     "cita": "se solicita analizar este impacto nuevamente considerando los GHPPI que hacen uso de estos sectores y analizar nuevamente la ponderación de este impacto y como se hará cargo de él."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Incorporar análisis de rutas de trashumancia afectadas (Sector Las Quebradas Las Leñas) con cartografía e interacción de obras",
+     "cita": "se solicita al Titular, incorporar información relativa a las rutas de trashumancia que se verían afectadas... Dicho análisis deberá contemplar una cartografía, e interacción de las obras, efectos del proyecto sobre estos sitios y sus usos."
+    }
+   ]
+  },
+  {
+   "titulo": "Área de influencia: alcance, exclusión y superposición",
+   "componente": "pueblos_indigenas",
+   "pregunta": "¿El área de influencia del proyecto justifica fehacientemente qué pueblos indígenas la integran y por qué se excluyen los demás, considerando fuentes primarias, distancias y superposición de elementos de interés?",
+   "que_revisar": "Justificación de inclusión/exclusión de comunidades con fuentes primarias, cartografía KMZ de distancias, y consideración de usos territoriales, vialidad, recursos marinos y desplazamientos.",
+   "senales_de_alerta": "Exclusión de comunidades sin evidencia; superposición de elementos de interés no analizada; área de influencia sin justificación espacial.",
+   "normas": "RSEIA art. 7; guía de área de influencia",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los proyectos",
+   "observaciones": 25,
+   "proyectos": 6,
+   "sectores": [
+    "Energia",
+    "Hidraulica",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ilustrar alcances del AIMH, calcular distancia a la Asociación Indígena Paillacar, adjuntar cartografía KMZ y descartar afectación a GHPPI.",
+     "cita": "se solicita al Titular ilustrar los alcances del AIMH sobre la base de la cartografía ya presentada"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Robustecer fundamentos de exclusión de GHPPI Changos del AI y presentar cartografía con ubicación y distancia al proyecto.",
+     "cita": "se solicita robustecer los fundamentos de exclusión de estos GHPPI del área de influencia... se presente una cartografía que represente la ubicación de los grupos humanos consultados y la distancia de estos con el proyecto"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Presentar análisis que descarte impactos significativos sobre los elementos de interés de la Comunidad Atacameña de Talabre.",
+     "cita": "se solicita presentar un análisis que descarte impactos significativos sobre estos elementos de interés para la comunidad, producto de las partes, obras y acciones del Proyecto"
+    }
+   ]
+  },
+  {
+   "titulo": "Compromisos voluntarios",
+   "componente": "pueblos_indigenas",
+   "pregunta": "¿Los compromisos voluntarios tienen objetivos, resultados, métricas, plazos, medios verificadores y son validados por la comunidad antes del RCA?",
+   "que_revisar": "Definición de objeto, instancias, fechas, participantes, metodología, plazo de entrega, cantidad de beneficiarios, mecanismos de denuncia y verificación, y aprobación de la comunidad.",
+   "senales_de_alerta": "Compromisos sin métricas; sin plazos; sin validación comunitaria; sin mecanismos de verificación.",
+   "normas": "RSEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con compromisos voluntarios",
+   "observaciones": 17,
+   "proyectos": 5,
+   "sectores": [
+    "Energia",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Redefinir CAV-12 y CAV-13 con objetos, instancias, fechas, participantes y metodología para seguimiento",
+     "cita": "el Titular deberá re definir estos compromisos... definirlos de manera precisa, indicando los objetos del mismo, las instancias de reunión, fechas, participantes, metodología de trabajo"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Explicar origen del CAV 24 ETFA y entregar respaldo y detalles de implementación con la comunidad de Peine",
+     "cita": "se consulta al titular cómo se originó este CAV, si tiene relación con las motivaciones manifestadas por la Comunidad de Peine... Se solicita entregar el respaldo que origina la inclusión de este compromiso, así como definir los detalles de"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Detallar origen y motivación del CAV 24 (correcto: CAV 28), respaldo, detalles de implementación y validación por la comunidad de Peine.",
+     "cita": "se solicita detallar como se originó este CAV... entregar el respaldo que origina la inclusión de este compromiso, así como definir los detalles de implementación en forma, plazos y mecanismos de control y fiscalización"
+    }
+   ]
+  },
+  {
+   "titulo": "Medios de verificación del levantamiento de información",
+   "componente": "pueblos_indigenas",
+   "pregunta": "¿El EIA acredita con medios de verificación (pautas, fechas, transcripciones, notas de campo, actas) las entrevistas y el trabajo en terreno con las comunidades indígenas?",
+   "que_revisar": "Pautas de entrevista, fechas, transcripciones o notas de campo, y evidencia de esfuerzos de contacto realizados, respetando tiempos y mecanismos de comunicación de las comunidades.",
+   "senales_de_alerta": "Afirmaciones de contacto sin evidencia; entrevistas sin pauta ni fecha; ausencia de transcripciones o de acreditación de esfuerzos de reunión.",
+   "normas": "RSEIA; guía de participación",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con levantamiento de información primaria",
+   "observaciones": 12,
+   "proyectos": 4,
+   "sectores": [
+    "Hidraulica",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Presentar medios de verificación (fotografías, entrevistas, cartografía) de hornos de carbón y sitio arqueológico Marai para descartar afectación",
+     "cita": "se le solicita al Titular, presentar los medios de verificación indicados para descartar afectación a estos sitios de significación cultural"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Acompañar medios de verificación del trabajo en terreno y pauta de entrevista para corroborar descarte de afectación a rutas de trashumancia",
+     "cita": "se solicita al Titular acompañar estos medios de verificación que permitan corroborar la información presentada y que confirmen las conclusiones planteadas, acerca del descarte de afectación a estas rutas de trashumancia"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Complementar información y medios de verificación de entrevistas a miembros de la C.I.D. Chipasse Tanay Co",
+     "cita": "no se observa registro de nuevos esfuerzos de acercamiento... Se está a la espera de la complementación de información."
+    }
+   ]
+  },
+  {
+   "titulo": "Identificación y caracterización de GHPPI",
+   "componente": "pueblos_indigenas",
+   "pregunta": "¿El EIA identifica, caracteriza y cartografía a todos los grupos humanos indígenas (GHPPI) presentes en el área de influencia, incluyendo familias, rutas de trashumancia, sitios de significación cultural y organizaciones?",
+   "que_revisar": "Listado completo de GHPPI con caracterización antropológica, geolocalización, distancias al proyecto, predios intervenidos y análisis de sus sistemas de vida y costumbres.",
+   "senales_de_alerta": "Solo se mencionan comunidades 'cercanas' o de referencia; ausencia de familias, rutas o sitios específicos; inconsistencias entre capítulos y anexos.",
+   "normas": "RSEIA art. 7 y 11; guía de pueblos indígenas",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Todos los proyectos con GHPPI en área de influencia",
+   "observaciones": 11,
+   "proyectos": 3,
+   "sectores": [
+    "Energia",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Aclarar ubicación del predio asignado en 2010 y presentar cartografía KMZ que verifique que está fuera del área de influencia",
+     "cita": "no menciona en que sector se encuentra este predio... se solicita aclarar esta afirmación y presentar además, una cartografía adecuada –en formato KMZ-"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Presentar cartografía adecuada de rutas de trashumancia con distancias e hitos y análisis de afectaciones",
+     "cita": "se le solicita al Titular presentar una cartografía adecuada que permita visualizar y calcular la distancia de estos GHPPI con respecto al Proyecto..."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Identificar y caracterizar sitios sagrados/significativos (bosque Chañar, Paso San Francisco, cementerios, cerro Isla, horno de carbón) en cartografía KMZ y justificar inexistencia de efectos art. 11",
+     "cita": "se solicita al Titular, identificar y caracterizar estos sitios, incorporándolos en una cartografía en formato KMZ... justificar fundadamente... la inexistencia de efectos... del artículo 11"
+    }
+   ]
+  },
+  {
+   "titulo": "Trashumancia y actividades tradicionales",
+   "componente": "pueblos_indigenas",
+   "pregunta": "¿El EIA analiza y descarta adecuadamente la afectación a rutas de trashumancia, criancería y actividades pesqueras/extractivas tradicionales?",
+   "que_revisar": "Cartografía de rutas con distancias e hitos, interacción con obras lineales, horarios de uso, y acciones para evitar interferencia en trashumancia.",
+   "senales_de_alerta": "Obras lineales cruzando rutas sin análisis; descarte de afectación sin justificación; ausencia de horarios de uso.",
+   "normas": "RSEIA art. 11",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos lineales, portuarios, energéticos",
+   "observaciones": 4,
+   "proyectos": 3,
+   "sectores": [
+    "Energia",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Evaluar y descartar afectación distinta a pescadores de la Comunidad Diaguita Chipasse Ta Nay Co",
+     "cita": "no presenta información que permita evaluar y descartar que a los integrantes de la Comunidad que realizan actividades pesqueras... no tengan una afectación distinta al resto de los pescadores"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Aclarar la intervención de las rutas de criancería de la C.I. Serranía Poblete por la Línea de transmisión (Sector Las Quebradas Las Leñas)",
+     "cita": "el Titular no presenta información ni hace un análisis de descarte de afectación sobre éstas a raíz de las obras del Proyecto. Por lo que se solicita aclarar esta intervención en este sector."
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "2",
+     "resumen": "Describir horarios de uso de rutas por titular y GHPPI; aclarar acciones para evitar interferir en trashumancia; plantear CAV homologable al CAV N°9.",
+     "cita": "descartar que la actividad trashumante realizada por el GHPPI Familia Aymara Choque-Castro y Asociación Indígena Campesina Aymara Pampa del Tamarugal no se verá perjudicada... detallando específicamente cuáles serán los horarios de uso de l"
+    }
+   ]
+  },
+  {
+   "titulo": "Medidas de mitigación, reparación y compensación",
+   "componente": "pueblos_indigenas",
+   "pregunta": "¿Las medidas de mitigación, reparación y compensación tienen plazos concretos, alcance, metas, indicadores y cubren la duración del impacto (no solo construcción)?",
+   "que_revisar": "Plazo máximo de ejecución, infraestructura o no, cobertura de impacto permanente, cantidades, criterios de emergencia, proveedores locales, cronograma y actualización tras observaciones.",
+   "senales_de_alerta": "Medidas sin plazo; solo etapa de construcción; sin indicadores cuantitativos; sin actualización tras observaciones.",
+   "normas": "RSEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con impactos sobre comunidades",
+   "observaciones": 16,
+   "proyectos": 2,
+   "sectores": [
+    "Energia",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Parque Fotovoltaico Cristaria Solar",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Exponer circunstancias de imposibilidad de medidas de mitigación/reparación y claridad de idoneidad de compensación.",
+     "cita": "se requiere al titular, que exponga las circunstancias de la imposibilidad de establecer medidas de mitigación y reparación respecto de los impactos identificados, en especial los relativos a la práctica de trashumancia..."
+    },
+    {
+     "proyecto": "Parque Fotovoltaico Cristaria Solar",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Fijar plazo para concretar la medida MC-02 (adquisición de predio).",
+     "cita": "esta Corporación requiere que el titular fije un plazo, teniendo como referencia para su concreción la fecha de inicio de las obras..."
+    },
+    {
+     "proyecto": "Parque Fotovoltaico Cristaria Solar",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Fijar plazo y aclarar que MC-03 no contempla construcción del centro de rescate.",
+     "cita": "esta Corporación requiere que el titular fije un plazo para concretar el cumplimiento de esta medida. También se requiere que aclare y/o sea explícito en indicar que la medida no contempla la construcción..."
+    }
+   ]
+  },
+  {
+   "titulo": "Paisaje y sentido de pertenencia",
+   "componente": "paisaje",
+   "pregunta": "¿El análisis de paisaje integra el sentido de pertenencia, arraigo y valores culturales de la comunidad, considerando efectos sinérgicos y fotomontajes?",
+   "que_revisar": "Caracterización de usos y valores del paisaje, fotomontajes, reevaluación de efectos acumulativos y sinergias con otros proyectos lineales.",
+   "senales_de_alerta": "Paisaje evaluado solo como estético; sin integración cultural; sin fotomontajes.",
+   "normas": "RSEIA art. 7",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos lineales y energéticos",
+   "observaciones": 6,
+   "proyectos": 2,
+   "sectores": [
+    "Energia"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "2",
+     "resumen": "Analizar y justificar alteración significativa del valor paisajístico y turístico del Valle de los Meteoritos, con efectos sinérgicos con otros proyectos lineales y patrimonio cultural de Quillagua.",
+     "cita": "analizar y justificar si el proyecto o actividad, en cualquiera de sus fases, genera o presenta alteración significativa del valor paisajístico y turístico del valle de los Meteoritos, considerando a su vez los efectos sinérgicos con otros "
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "2",
+     "resumen": "Analizar susceptibilidad de afectación del paisaje e incidencia en dimensión cultural (arraigo, cohesión social) según art. 7 RSEIA d) e inciso final; analizar cerro ceremonial.",
+     "cita": "solicitar presentar un análisis sobre susceptibilidad de afectación a partir de la intervención que el proyecto hará del paisaje y cómo ello incide en la dimensión cultural relativo a la apropiación del territorio... según lo indica el artí"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "2",
+     "resumen": "Reevaluar impacto O-MH-1 (alteración por elementos artificiales en paisaje valorado) considerando sinergias con otros proyectos lineales y participación del GHPPI afectado; fotomontaje desde cerro ceremonial orientación Este.",
+     "cita": "se debe Reevaluar la alteración al patrimonio cultural según lo indicado en artículo 10 letra c) del RSEIA del impacto O-MH-1... considerando a su vez las sinergias con otros proyectos lineales en el sector... con la participación del GHPPI"
+    }
+   ]
+  },
+  {
+   "titulo": "Línea de base y información primaria",
+   "componente": "pueblos_indigenas",
+   "pregunta": "¿La línea de base incluye información primaria y caracterización antropológica de los integrantes indígenas, usos actuales y procesos productivos de la comunidad?",
+   "que_revisar": "Levantamiento previo a RCA de actividades agrícolas, ganaderas y extractivas; caracterización de usos actuales (vegas, trashumancia, pesca) y de la dinámica cultural.",
+   "senales_de_alerta": "Línea de base solo documental; ausencia de datos primarios; uso de fuentes secundarias para sustentar descartes.",
+   "normas": "RSEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con afectación a comunidades",
+   "observaciones": 4,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Presentar elementos de caracterización antropológica para justificar que actividades con artes no tradicionales se apartan de formas de vida",
+     "cita": "se discrepa de lo sostenido por el titular de que la circunstancia que los miembros... accedan a dichos recursos mediante artes no 'tradicionales', implique que dichas actividades sean desarrolladas apartándose de las particulares formas de"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Levantar, validar con fuentes primarias y presentar antes de la RCA la información del proceso productivo agrícola y ganadero de la comunidad.",
+     "cita": "se reitera al Titular que... es necesario que la información relacionada con el proceso productivo agrícola y ganadero de la comunidad, sea levantada y entregada previo a la Resolución de Calificación Ambiental (RCA)"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Presentar elementos de caracterización antropológica que fundamenten que actividades extractivas con artes no tradicionales se apartan de las formas de vida de los GHPPI.",
+     "cita": "las culturas son dinámicas, y debe presentar elementos de caracterización antropológica que fundamenten su afirmación"
+    }
+   ]
+  },
+  {
+   "titulo": "Monitoreo participativo y seguimiento",
+   "componente": "pueblos_indigenas",
+   "pregunta": "¿El plan de seguimiento incluye monitoreo participativo con metas, indicadores cuantitativos y consecuencias ante resultados no esperados?",
+   "que_revisar": "Monitoreo participativo con metas e indicadores por etapa, instancias de diálogo con comunidades y consecuencias ante resultados no esperados.",
+   "senales_de_alerta": "Monitoreo sin metas; sin indicadores; sin consecuencias; sin instancias de diálogo.",
+   "normas": "RSEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con impactos sobre comunidades",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Energia",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Incorporar expresamente el monitoreo participativo mensual con consecuencias o mecanismos de acción ante resultados no esperados.",
+     "cita": "se releva la importancia del monitoreo participativo mensual, que permita además incidir en la evaluación de la medida... se pide incorporar expresamente, generando consecuencias o mecanismos de acción en caso de reportarse un resultado no "
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Establecer metas e indicadores cuantitativos para cada etapa del monitoreo participativo.",
+     "cita": "no se establecen metas e indicadores de tipo cuantitativo para cada etapa considerara en su ejecución, por lo que se reitera la solicitud de establecer estos"
+    },
+    {
+     "proyecto": "Parque Fotovoltaico Cristaria Solar",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Aclarar si el monitoreo participativo incluye diálogo y acuerdos con las comunidades.",
+     "cita": "Se solicita al titular que aclare si esta instancia comprende instancia de diálogo con los representantes de las comunidades indígenas..."
+    }
+   ]
+  },
+  {
+   "titulo": "Consulta y participación",
+   "componente": "pueblos_indigenas",
+   "pregunta": "¿El titular mantiene intentos de contacto con comunidades indígenas respetando sus tiempos, y las observaciones de los GHPPI se incorporan en la actualización de análisis de impacto?",
+   "que_revisar": "Registro de intentos de contacto, reuniones art. 86, incorporación de observaciones de GHPPI en actualización de análisis.",
+   "senales_de_alerta": "Contacto no acreditado; observaciones ignoradas; ausencia de actualización.",
+   "normas": "RSEIA; convenio 169 OIT",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con consulta indígena",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Energia",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Parque Fotovoltaico Cristaria Solar",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Incluir observaciones de las CID en reuniones art. 86 en la actualización de impacto de la Adenda.",
+     "cita": "se deberá incluir estas observaciones planteadas por las CID en las reuniones del Art. 86 del RSEIA, en la actualización de análisis de impacto que presente en su Adenda."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Mantener intentos de acercamiento con la comunidad de Peine respetando tiempos y mecanismos internos",
+     "cita": "se solicita al titular que mantenga los intentos por establecer acercamientos o contactos con la comunidad, lo cual deberá realizar respetando los tiempos internos de la Comunidad"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Mantener intentos de acercamiento con la Comunidad Atacameña de Peine respetando tiempos internos y mecanismos de comunicación.",
+     "cita": "se solicitó mantener los intentos por establecer acercamientos o contactos con la comunidad, lo cual deberá realizar respetando los tiempos internos de la comunidad, así como sus mecanismos de comunicación y deliberación interna"
+    }
+   ]
+  },
+  {
+   "titulo": "Otros",
+   "componente": "general",
+   "pregunta": "¿Se justifican las consideraciones espaciales y operativas del área de influencia y del proyecto?",
+   "que_revisar": "Justificación de relación espacial entre centro urbano y área de influencia; predicción y evaluación de todos los impactos sobre medio humano en todas las áreas y fases; análisis de festividades locales y tráfico vehicular.",
+   "senales_de_alerta": "Justificación espacial insuficiente; impactos no evaluados en todas las fases; festividades ignoradas.",
+   "normas": "RSEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los proyectos",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Energia",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Fundamentar el análisis de no afectación del medio humano a partir de las acciones e interacciones del proyecto.",
+     "cita": "el Titular en base a estas acciones e interacciones, debe fundamentar su análisis de no afectación"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "2",
+     "resumen": "Ampliar información sobre festividades locales y su impacto; considerar compromiso ambiental para limitar tráfico vehicular durante eventos.",
+     "cita": "se solicitó al Titular ampliar la información sobre festividades y su impacto, así como considerar un compromiso ambiental para limitar el tráfico vehicular durante esos eventos"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Rectificar y/o aclarar la relación entre el centro urbano de Catemu y el área de influencia.",
+     "cita": "se puede establecer la relación del centro urbano de Catemu y el área de influencia. Se requiere rectificar y/o aclarar la solicitada relación."
+    }
+   ]
+  },
+  {
+   "titulo": "Cartografía y georreferenciación de GHPPI",
+   "componente": "pueblos_indigenas",
+   "pregunta": "¿El EIA georreferencia con precisión a los GHPPI (predios, rutas, sitios, familias) y su relación con las obras del proyecto?",
+   "que_revisar": "Cartografía KMZ/GIS de GHPPI, distancias al proyecto y a las obras lineales, e interacción de obras con rutas de trashumancia y sitios de significación cultural.",
+   "senales_de_alerta": "Ausencia de cartografía; GHPPI solo descritos textualmente; distancias no cuantificadas.",
+   "normas": "RSEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos lineales y portuarios",
+   "observaciones": 2,
+   "proyectos": 2,
+   "sectores": [
+    "Energia",
+    "Hidraulica"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Parque Fotovoltaico Cristaria Solar",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Complementar caracterización con cartografía y antecedentes de interferencias y dinámicas territoriales.",
+     "cita": "se solicita al titular que complemente su caracterización incorporando una cartografía y antecedentes que permitan comprender las interferencias, interacciones y en general las dinámicas territoriales..."
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Complementar información del punto II y georreferenciar lugares de reuniones de GHPPI respecto de rutas y obras",
+     "cita": "Se solicita al Titular complementar la información solicitada en el punto II del presente documento, y sobre ello, robustecer su análisis de impacto... se solicita además, georreferenciar el lugar de reuniones de los GHPPI de Puente Alto en"
+    }
+   ]
+  },
+  {
+   "titulo": "Hidrogeología: reinyección y acuífero",
+   "componente": "hidrogeologia",
+   "pregunta": "¿El plan de medidas distingue escenarios con y sin proyecto, con caudales confirmados, plazos y participación de las comunidades en la reinyección y compensación hídrica?",
+   "que_revisar": "Sistemas lagunares, extracciones previas, reinyección con caudales confirmados, plazos, indicador claro y medible, y participación de organizaciones indígenas.",
+   "senales_de_alerta": "Reinyección sin distinción de escenarios; caudales no confirmados; indicador no medible.",
+   "normas": "RSEIA; normativa de aguas",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros y de extracción hídrica",
+   "observaciones": 7,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Complementar Tabla 5.1 con sistemas lagunares, extracciones previas y reinyección; aclarar caudales; cuadro consolidado de medidas; consensuar MC-OHM-1 con comunidad.",
+     "cita": "se requiere una descripción exhaustiva que incluya las extracciones previas de agua y aquellas relacionadas con la medida de reinyección... aclarar y confirmar los caudales de reinyección comprometidos"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Aclarar cómo se sostendrán actividades agrícolas; implementar medidas adicionales de reparación/compensación; considerar parecer de organizaciones; confirmar caudal de reinyección (15 vs 14 l/s).",
+     "cita": "se solicita aclarar de qué forma se sostendrán las actividades agrícolas... se solicita implementar medidas adicionales al respecto... confirmar cual será el caudal para reinyectar comprometido"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Aportar medidas de reparación y compensación para el sistema Monturaqui Negrillar Tilopozo, insuficientes en reinyección.",
+     "cita": "se requieren medidas de reparación y compensación, que no han sido aportadas por el Titular, y que se consideran relevantes y esenciales para la evaluación del proyecto"
+    }
+   ]
+  },
+  {
+   "titulo": "Medio humano general: convivencia y reclamos",
+   "componente": "medio_humano",
+   "pregunta": "¿El protocolo de convivencia y el sistema de reclamos comunitarios incluyen a todos los trabajadores y a las localidades cercanas, con metas e indicadores de capacitación?",
+   "que_revisar": "Protocolo de convivencia con metas e indicadores de capacitación; sistema de reclamos con meta de reclamos resueltos e interacción con localidades cercanas.",
+   "senales_de_alerta": "Protocolo sin metas; reclamos solo para comunidades directas; sin meta de resolución.",
+   "normas": "RSEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con presencia de trabajadores",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Incluir a todos los trabajadores (no sólo contratistas) en el protocolo; indicador con número de capacitaciones, mínimo de trabajadores y periodo ≥20 días.",
+     "cita": "Considerar a todos los trabajadores que tengan relación con el proyecto (no sólo a los contratistas) en el \"Protocolo de Convivencia y Comportamiento Social Responsable\""
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Extender el alcance y plan de difusión del sistema de reclamos comunitarios para considerar interacción con población de otras localidades.",
+     "cita": "Extender el alcance y el plan de difusión del \"Sistema de Reclamos Comunitarios de AMSA\"... eventualmente también tendrán interacción con la población de otras localidades de la región"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Establecer meta relacionada al número de reclamos comunitarios efectivamente resueltos.",
+     "cita": "se solicita establecer alguna meta a cumplir, relacionada al número de reclamos que efectivamente hayan sido resueltos mediante el Sistema de Reclamos Comunitarios de AMSA"
+    }
+   ]
+  },
+  {
+   "titulo": "Recalificación de impactos no significativos",
+   "componente": "pueblos_indigenas",
+   "pregunta": "¿Los impactos reconocidos pero calificados como no significativos son recalificados adecuadamente considerando fuentes primarias y condiciones de cambio?",
+   "que_revisar": "Justificación de ponderación con fuentes primarias, considerando cambios en desplazamientos, usos del territorio y aumentos en desplazamientos.",
+   "senales_de_alerta": "Impactos irreversibles o de largo plazo calificados como no significativos sin sustento.",
+   "normas": "RSEIA art. 7",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con impactos reconocidos",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Reiterar que impactos reconocidos pero calificados no significativos podrían ser recalificados",
+     "cita": "respecto de impactos que el titular reconoce, pero califica de no significativos, dicha cuantificación ha sido observada por esta Corporación... por lo que, podrían ser recalificados y constituir impactos significativos"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Recalificar los impactos reconocidos por el titular pero calificados como no significativos, que podrían constituir impactos significativos.",
+     "cita": "respecto de impactos que el titular reconoce, pero califica de no significativos, dicha cuantificación ha sido observada... podrían ser recalificados y constituir impactos significativos"
+    }
+   ]
+  },
+  {
+   "titulo": "Reubicación, traslado y consentimiento",
+   "componente": "pueblos_indigenas",
+   "pregunta": "¿El EIA descarta adecuadamente la reubicación o traslado de personas de GHPPI y recaba el consentimiento de los afectados?",
+   "que_revisar": "Análisis de reubicación/traslado con consentimiento de los afectados y justificación de descarte.",
+   "senales_de_alerta": "Traslado implícito sin consentimiento; ausencia de análisis de reubicación.",
+   "normas": "RSEIA art. 11",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con obras que afecten viviendas o territorios",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Recabar consentimiento de afectados ante impactos que impliquen reubicación o traslado de personas de GHPPI",
+     "cita": "al existir impactos que impliquen la reubicación o traslado de personas de GHPPI... es necesario recabar el consentimiento de los afectados... el Titular no ha proporcionado los elementos de análisis suficientes para descartar esta hipótesi"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Recabar el consentimiento de los afectados ante impactos que impliquen reubicación o traslado de personas de GHPPI.",
+     "cita": "al existir impactos que impliquen la reubicación o traslado de personas de GHPPI... es necesario recabar el consentimiento de los afectados"
+    }
+   ]
+  },
+  {
+   "titulo": "Suelo: mejoramiento y compensación",
+   "componente": "suelo",
+   "pregunta": "¿Las medidas de mejoramiento de suelos incluyen mediciones, variables e indicadores cuantitativos para verificar el mejoramiento efectivo?",
+   "que_revisar": "Mediciones de suelos, superficie mejorada, producción de forraje, y participación de destinatarios en compensación agrícola.",
+   "senales_de_alerta": "Medida sin indicadores; sin mediciones; sin participación de destinatarios.",
+   "normas": "RSEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos mineros y agrícolas",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Especificar cómo se verificará el mejoramiento efectivo de la condición actual de los suelos contemplados en el plan.",
+     "cita": "Se reitera al Titular la solicitud de especificar cómo se verificará el mejoramiento efectivo de la condición actual de los suelos contemplados en su plan"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Incorporar indicador cuantitativo de superficie de suelos agrícolas mejorados o cantidad de forraje producido por proveedores locales.",
+     "cita": "se solicita incorporar algún indicador que haga referencia a la superficie de suelos agrícolas que efectivamente han sido mejorados mediante esta acción, u otro indicador de tipo cuantitativo"
+    }
+   ]
+  },
+  {
+   "titulo": "Arqueología y patrimonio",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿Se justifica la inclusión o exclusión de sitios culturales y naturales relevantes (cementerios, quebradas) en el área de influencia?",
+   "que_revisar": "Justificación de sitios culturales y naturales relevantes en el área de influencia con cartografía y análisis de afectación.",
+   "senales_de_alerta": "Sitios culturales sin justificación de exclusión; ausencia de análisis.",
+   "normas": "RSEIA; normativa de patrimonio",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos en zonas con patrimonio cultural",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Energia"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "2",
+     "resumen": "Justificar la ausencia de Cementerio Indígena Aymara y Quebrada Chuncahuaico; evaluar afectaciones a sistemas de vida y costumbres.",
+     "cita": "justificar la ausencia de ciertos puntos relevantes en su análisis, como el Cementerio Indígena Aymara y la Quebrada Chuncahuaico, evaluando potenciales afectaciones a los sistemas de vida y costumbres"
+    }
+   ]
+  }
+ ]
+}

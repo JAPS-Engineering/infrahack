@@ -1,0 +1,1023 @@
+{
+ "entidad": "SEREMI Desarrollo Social",
+ "estadisticas": {
+  "observaciones": 86,
+  "proyectos_con_observaciones": 5,
+  "proyectos_analizados": 11,
+  "obs_por_proyecto": 17.2,
+  "por_ronda": {
+   "1": 36,
+   "2": 34,
+   "3": 16
+  },
+  "gravedad": {
+   "media": 55,
+   "baja": 10,
+   "alta": 21
+  },
+  "pct_reiteracion": 8,
+  "componentes": [
+   [
+    "medio_humano",
+    60
+   ],
+   [
+    "pueblos_indigenas",
+    8
+   ],
+   [
+    "general",
+    5
+   ],
+   [
+    "medio_marino",
+    5
+   ],
+   [
+    "vialidad_transporte",
+    3
+   ],
+   [
+    "calidad_aire",
+    2
+   ],
+   [
+    "residuos_sustancias",
+    1
+   ],
+   [
+    "ruido_vibraciones",
+    1
+   ]
+  ],
+  "capitulos": [
+   [
+    "compromisos_voluntarios",
+    17
+   ],
+   [
+    "medidas",
+    15
+   ],
+   [
+    "linea_base",
+    14
+   ],
+   [
+    "prediccion_impactos",
+    12
+   ],
+   [
+    "descripcion_proyecto",
+    10
+   ],
+   [
+    "art11",
+    10
+   ]
+  ],
+  "sectores": [
+   [
+    "Saneamiento",
+    33
+   ],
+   [
+    "Mineria",
+    25
+   ],
+   [
+    "Portuaria",
+    21
+   ],
+   [
+    "Energia",
+    7
+   ]
+  ],
+  "normas": [
+   [
+    "RSEIA art. 7",
+    2
+   ],
+   [
+    "Art. 7° D.S. 40/12 letras a), b), c) y d)",
+    2
+   ],
+   [
+    "Ley 19.300 art. 11",
+    2
+   ],
+   [
+    "D.S. 40/2012",
+    2
+   ],
+   [
+    "Ley 18.778",
+    2
+   ],
+   [
+    "Ley 19.949",
+    2
+   ],
+   [
+    "DS N° 40 art. 7 letra e)",
+    2
+   ],
+   [
+    "DS N° 40 art. 5°, 6° y 7°",
+    2
+   ],
+   [
+    "Ley 19.300 art. 11 letra e)",
+    2
+   ],
+   [
+    "RSEIA art. 7 literal a) y d)",
+    2
+   ],
+   [
+    "Nueva norma de calidad del aire (Zona Saturada)",
+    1
+   ],
+   [
+    "Plan de descontaminación",
+    1
+   ]
+  ],
+  "obras": [
+   [
+    "planta desalinizadora",
+    10
+   ],
+   [
+    "mano de obra",
+    9
+   ],
+   [
+    "proyecto",
+    8
+   ],
+   [
+    "descarga de salmuera",
+    8
+   ],
+   [
+    "vehículos y equipos",
+    5
+   ],
+   [
+    "planta desaladora",
+    5
+   ],
+   [
+    "compromisos voluntarios",
+    3
+   ],
+   [
+    "reasentamiento de viviendas",
+    3
+   ],
+   [
+    "frente de obras costero",
+    3
+   ],
+   [
+    "medidas de mitigación",
+    2
+   ],
+   [
+    "corredor biológico",
+    2
+   ],
+   [
+    "área de mina y puerto",
+    1
+   ]
+  ],
+  "pas": []
+ },
+ "cobertura_pct": 98,
+ "checklist": [
+  {
+   "titulo": "Contratación mano de obra local",
+   "componente": "medio_humano",
+   "pregunta": "¿El proyecto contempla un porcentaje mínimo de contratación de mano de obra local, metodología de contratación, paridad de género y medio de verificación?",
+   "que_revisar": "Plan de contratación con porcentaje mínimo local, metodología, paridad de género, priorización local de servicios y verificación.",
+   "senales_de_alerta": "Falta de porcentaje mínimo; ausencia de metodología o de mecanismo de verificación; inconsistencia entre capítulos.",
+   "normas": "Compromisos voluntarios; normativa de contratación local",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, portuarias, infraestructura",
+   "observaciones": 4,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Especificar porcentaje mínimo de personal contratado de comunas Caldera y Copiapó y entregar planilla de personal",
+     "cita": "se solicita especificar cuál será el porcentaje mínimo del personal a contratar en la etapa construcción y operación del proyecto de las Comunas cercana de Caldera y Copiapó. Además, entregar como medio de verificación la planilla con el pe"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Compromiso de contratación de mano de obra local en todas las etapas con paridad de género e informar metodología de contratación",
+     "cita": "Compromiso de contratación de mano de obra local en todas las etapas, adoptando las medidas con el fin de considerar paridad de género. Informar metodología de contratación."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Contratar servicios de preferencia local e incluir medio de verificación",
+     "cita": "los servicios que se contraten sean de preferencia de manera local. Incluir medio de verificación que se utilizará."
+    }
+   ]
+  },
+  {
+   "titulo": "Capacitaciones y convenios locales",
+   "componente": "medio_humano",
+   "pregunta": "¿El plan de compromisos voluntarios contempla capacitaciones técnicas a la población local y convenios con instituciones educativas/locales para la mano de obra?",
+   "que_revisar": "Compromisos voluntarios con capacitaciones técnicas, contacto regular con instituciones educativas locales y convenios para mano de obra y pasivos ambientales.",
+   "senales_de_alerta": "Compromisos genéricos sin instituciones ni plazos; ausencia de convenios o de contacto regular.",
+   "normas": "Compromisos voluntarios",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Minería, portuarias",
+   "observaciones": 6,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Realizar capacitaciones técnicas e incluir habitantes y estudiantes; generar convenios con CFT, IP y universidades locales.",
+     "cita": "se requiere que el titular realice capacitaciones técnicas e incluya a los habitantes ... Se solicita al Proponente generar convenios con los Centros de Formación Técnica..."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Realizar capacitaciones a habitantes y estudiantes y generar convenios con CFT, IP y Universidades locales",
+     "cita": "se requiere que el titular realice capacitaciones técnicas e incluya a los habitantes de las comunas de Copiapó y Caldera, como a los estudiantes... Se solicita al Proponente generar convenios con los Centros de Formación Técnica – CFT. Ins"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Realizar capacitaciones e incluir habitantes de Copiapó y Caldera; generar convenios con CFT, IP y Universidades locales",
+     "cita": "se requiere que el titular realice capacitaciones técnicas e incluya a los habitantes de las comunas de Copiapó y Caldera..."
+    }
+   ]
+  },
+  {
+   "titulo": "Señalética de vehículos y equipos",
+   "componente": "general",
+   "pregunta": "¿Todos los vehículos y equipos del proyecto y sus contratistas cuentan con señalética que identifica al titular, el proyecto y los servicios?",
+   "que_revisar": "Compromiso de señalética identificatoria para vehículos y equipos propios y contratistas.",
+   "senales_de_alerta": "Señalética solo de titular; omisión de contratistas o de identificación del proyecto.",
+   "normas": "Compromisos voluntarios",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Minería, portuarias, infraestructura",
+   "observaciones": 5,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Exigir señalética identificando titular, proyecto y servicios en todos los vehículos y equipos",
+     "cita": "Todos los Vehículos, Los Buses, Equipos, Camiones, Camionetas y equipos en general deberán contar con señalética que identifique al titular y al proyecto al que pertenece"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Señalizar todos los vehículos y equipos del titular y contratistas",
+     "cita": "Todos los Vehículos, Los Buses, Equipos, Camiones, Camionetas y equipos en general deberán contar con señalética que identifique al titular y al proyecto..."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Todos los vehículos y equipos cuenten con señalética que identifique al titular y al proyecto, y a los servicios contratados",
+     "cita": "Todos los vehículos (buses, camionetas, camiones, etc.) y equipos en general, que participen en todas las etapas del proyecto, cuenten con señalética que identifique al titular y al proyecto..."
+    }
+   ]
+  },
+  {
+   "titulo": "Línea base grupos humanos",
+   "componente": "medio_humano",
+   "pregunta": "¿La línea base caracteriza a todos los grupos humanos, usos del territorio y actividades productivas en el área de influencia directa?",
+   "que_revisar": "Línea base con caracterización de grupos humanos, usos del territorio, actividades productivas y relación con el proyecto, con anexos estructurados y muestra representativa.",
+   "senales_de_alerta": "Línea base incompleta o no representativa; anexos sin análisis estructurado o sin vulnerabilidades.",
+   "normas": "Guía de línea base de medio humano",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Saneamiento, portuarias, energía",
+   "observaciones": 5,
+   "proyectos": 2,
+   "sectores": [
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Complementar línea base y caracterización del medio humano: sindicatos, formalidad de ingresos, accesos a playa, usos informales, magnitud e intensidad de impactos.",
+     "cita": "falta información respecto a los grupos humanos y un análisis más detallado del uso del territorio... se solicita al titular, complementar la línea base y caracterización del medio humano"
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "2",
+     "resumen": "Complementar línea base de medio humano: sindicatos, formalidad, accesos a playa, campamentos, caracterización esquemática",
+     "cita": "falta información respecto a los grupos humanos y un análisis más detallado del uso del territorio"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Caracterizar las dos familias de Caleta Maldonado que participaron en reunión art. 86 (16 enero 2021) y que se dedican a la pesca artesanal, sin relacionamiento del titular.",
+     "cita": "se solicita al Titular la caracterización de las dos familias que se encuentran en Caleta Maldonado según el RSEIA, las cuales participaron en reunión de Art N°86 el 16 de enero del 2021..."
+    }
+   ]
+  },
+  {
+   "titulo": "Impacto económico tarifas y subsidios",
+   "componente": "medio_humano",
+   "pregunta": "¿El proyecto evalúa el impacto del aumento de tarifas/costos sobre la población vulnerable y los subsidios, y propone medidas de mitigación?",
+   "que_revisar": "Evaluación cuantificada del impacto de tarifas en hogares vulnerables y beneficiarios de subsidios, justificación de atribuibilidad al proyecto, medidas de mitigación y evaluación de riesgo de desplazamiento.",
+   "senales_de_alerta": "Impacto no cuantificado; ausencia de medidas de mitigación; no se evalúa riesgo de reasentamiento por incapacidad de pago.",
+   "normas": "Guía de medio humano",
+   "gravedad_tipica": "media",
+   "aplica_a": "Saneamiento, infraestructura",
+   "observaciones": 9,
+   "proyectos": 1,
+   "sectores": [
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "3",
+     "resumen": "Presentar medidas para disminuir el impacto del alza tarifaria en la población vulnerable",
+     "cita": "se vislumbra un impacto significativo en la población y se solicita que se presenten medidas para disminuir este impacto"
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "3",
+     "resumen": "Evaluar si la carga económica genera reasentamiento/desplazamiento por incapacidad de pago y, de verificarse, evaluar bajo art. 11 letra c)",
+     "cita": "el titular deberá evaluar de manera fundada si esta carga económica constituye un factor que pudiere generar el reasentamiento o desplazamiento de grupos humanos por incapacidad de pago"
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Evaluar valor y variación de tarifa, población beneficiaria del SAP y afectada, y gasto eléctrico de plantas elevadoras.",
+     "cita": "Se requiere realizar una evaluación económica, en la cual se determine el valor y la variación en la tarifa del agua... la población que se pudiera ver afectada por el eventual incremento de las tarifas"
+    }
+   ]
+  },
+  {
+   "titulo": "Impacto de descarga en biota y recursos bentónicos",
+   "componente": "medio_marino",
+   "pregunta": "¿El EIA evalúa el impacto de la descarga de rechazo/salmuera en la biota y los recursos bentónicos del área de evacuación, con validación empírica y efectos acumulativos?",
+   "que_revisar": "Modelo de pluma de salinidad validado en terreno, efectos acumulativos y sinérgicos con otros efluentes, estudios de campo de comunidades bentónicas y medidas de monitoreo comunitario.",
+   "senales_de_alerta": "Modelo sin validación empírica; omisión de efectos acumulativos; falta de estudios de campo o de monitoreo comunitario.",
+   "normas": "Normativa de descarga de efluentes; guía de medio marino",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Saneamiento, portuarias",
+   "observaciones": 7,
+   "proyectos": 1,
+   "sectores": [
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Analizar impacto del agua de rechazo (300 L/s salmuera) en biota y recursos bentónicos, superficie y cuantía, y especies comercializadas por pesqueros.",
+     "cita": "es necesario visualizar el posible impacto que tendría el agua de rechazo, 300 litros por segundo de salmuera con alta conductividad, en la biota y los recursos bentónicos"
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "2",
+     "resumen": "Evaluar impacto de 300 L/s de salmuera en biota y recursos bentónicos; bancos y especies comerciales",
+     "cita": "es necesario profundizar el posible impacto que tendría el agua de rechazo, 300 litros por segundo de salmuera"
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "2",
+     "resumen": "Modelo de pluma de salinidad sin validación empírica ni campañas de medición",
+     "cita": "El modelo se construyó sin verificación empírica de condiciones reales"
+    }
+   ]
+  },
+  {
+   "titulo": "Actividades tradicionales y caminos",
+   "componente": "pueblos_indigenas",
+   "pregunta": "¿El proyecto considera las actividades tradicionales (rutas de trashumancia, pastoreo, festividades) y caracteriza todos los caminos existentes?",
+   "que_revisar": "Identificación de caminos existentes (origen, destino, uso, frecuencia), medidas de corredor biológico considerando actividades tradicionales, monitoreo permanente y justificación de no restricción de circulación con información primaria de movilidad local.",
+   "senales_de_alerta": "Caminos no caracterizados; corredor biológico sin actividades tradicionales; falta de justificación de circulación.",
+   "normas": "Convenio 169 OIT; Ley Indígena",
+   "gravedad_tipica": "media",
+   "aplica_a": "Energía, minería",
+   "observaciones": 7,
+   "proyectos": 1,
+   "sectores": [
+    "Energia"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Parque Fotovoltaico Cristaria Solar",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Aclarar si la medida MM-02 corredor biológico relaciona con actividades de comunidades indígenas (rutas de trashumancia y pastoreo).",
+     "cita": "se solicita al Proponente aclarar si esta medida tendrá relación con las actividades propias de las comunidades indígenas del área de influencia, como por ejemplo rutas de trashumancia y pastoreo"
+    },
+    {
+     "proyecto": "Parque Fotovoltaico Cristaria Solar",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Implementar personal como puntos fijos de monitoreo en el corredor biológico en construcción para prevenir interacciones con pastoreo.",
+     "cita": "se solicita al Proponente implementar personal como puntos fijos de monitoreo en este corredor en la etapa de construcción, con el fin de poder coordinar medidas y prevenir interacciones con actividades de pastoreo"
+    },
+    {
+     "proyecto": "Parque Fotovoltaico Cristaria Solar",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Entregar cartografía WGS 84/UTM ZONA19 S de caminos existentes y caracterización (origen, destino, uso y frecuencia).",
+     "cita": "se solicita al titular una cartografía (WGS 84/UTM ZONA19 S) que identifique todos los caminos existentes dentro del área de influencia"
+    }
+   ]
+  },
+  {
+   "titulo": "Capacitación del personal del proyecto",
+   "componente": "medio_humano",
+   "pregunta": "¿El personal del proyecto recibe capacitación sobre historia, dinámica social, expectativas, respeto al entorno y equidad de género, con participación de habitantes locales?",
+   "que_revisar": "Capacitación del personal en historia/dinámica social local (dictada por habitantes), respeto al entorno, equidad de género y ubicación de servicios básicos de localidades por las que transita.",
+   "senales_de_alerta": "Capacitación genérica sin contenido específico; ausencia de participación local; falta de información de servicios.",
+   "normas": "Compromisos voluntarios",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, portuarias",
+   "observaciones": 6,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Capacitación al personal sobre historia de la localidad, dinámica social y expectativas de la población local, dictada por habitante de la zona",
+     "cita": "Capacitación 1: Deberá realizar una capacitación al personal, que incluya la historia de la localidad, su dinámica social y uso de los espacios públicos... Se solicita considerar a un/a ciudadano/a que sea habitante de la zona..."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Capacitación en respeto al entorno y buenas prácticas sociales y culturales; indicar ubicación de servicios básicos, centros médicos y tiendas de las localidades por las rutas",
+     "cita": "Capacitación 2: Respeto con el entorno y el cuidado medio ambiental, considerando buenas prácticas sociales y culturales. Adicionalmente, indicar la ubicación de servicios básicos, centros médicos y/o asistenciales, tiendas de alimentos..."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Capacitación en Política de Equidad de Género sobre conductas de hombres en grupo y exclusión de acoso callejero, piropos y ocupación de espacios públicos para beber alcohol",
+     "cita": "Capacitación 3: Capacitación en temáticas vinculadas a la Política de Equidad de Género, respecto de las conductas de los hombres en grupo... tales como: acoso callejero y piropos, ocupación de espacios públicos para beber alcohol..."
+    }
+   ]
+  },
+  {
+   "titulo": "Reasentamiento de viviendas",
+   "componente": "medio_humano",
+   "pregunta": "¿El reasentamiento contempla todas las viviendas, sectores y trabajadores del asentamiento afectado, con justificación?",
+   "que_revisar": "Identificación y justificación de viviendas y asentamientos reaseentados, incluyendo trabajadores y sectores afectados, con registro completo.",
+   "senales_de_alerta": "Reasentamiento limitado a quienes tienen registro formal; omisión de sectores o trabajadores; falta de justificación.",
+   "normas": "Normativa de reasentamiento; guía de medio humano",
+   "gravedad_tipica": "media",
+   "aplica_a": "Portuarias, infraestructura",
+   "observaciones": 5,
+   "proyectos": 1,
+   "sectores": [
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Aclarar si el reasentamiento considera a todos los trabajadores del Asentamiento Pesquero Chascos o solo a quienes tienen RPA",
+     "cita": "Si el reasentamiento hacia el sector donde serán desplazadas las viviendas el Titular considerará a todos los trabajadores del Asentamiento Pesquero chascos o solamente aquellos que tienen el Registro Pesquero Artesanal – RPA"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Aclarar si las 6 viviendas del Asentamiento Pesquero de San Pedro también serán reasentadas",
+     "cita": "El Asentamiento Pesquero de San Pedro donde existen 6 viviendas, también serán reasentados"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Aclarar si el sector Los Concha también será reasentado",
+     "cita": "El sector Los Concha, también serán reasentados"
+    }
+   ]
+  },
+  {
+   "titulo": "Trabajadores y actividades productivas afectadas",
+   "componente": "medio_humano",
+   "pregunta": "¿El estudio aclara la situación de los trabajadores de empresas afectadas y detalla las actividades productivas y pérdidas de activos asociadas?",
+   "que_revisar": "Línea base socioeconómica que detalle actividades productivas, pérdidas de activos y situación de trabajadores de empresas afectadas.",
+   "senales_de_alerta": "Línea base incompleta; omisión de trabajadores o de pérdidas de activos; ausencia de detalle de actividades productivas.",
+   "normas": "Guía de línea base de medio humano",
+   "gravedad_tipica": "media",
+   "aplica_a": "Portuarias, minería",
+   "observaciones": 4,
+   "proyectos": 1,
+   "sectores": [
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Ampliar la LBMH con actividades económicas productivas y pérdidas de activos productivos en Bahía Chascos",
+     "cita": "Se solicita el Titular ampliar la LBMH, en donde aclare a nivel local en Bahía Chascos de la Dimensión Socioeconómica..."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Aclarar la figura que presenta el proyecto respecto a los 12 trabajadores de Cultivo Carrizal S.A.",
+     "cita": "No queda claro la figura que presenta el proyecto en referencia a los 12 trabajadores de Cultivo Carrizal. S.A."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Ampliar la LBMH con actividades económicas locales y pérdidas de activos productivos en Bahía Chascos",
+     "cita": "Se solicita el Titular ampliar la LBMH, en donde aclare a nivel local en Bahía Chascos de la Dimensión Socioeconómica de todas las actividades económicas de desarrollo productivo, como de aquellas pérdidas de activos productivos"
+    }
+   ]
+  },
+  {
+   "titulo": "Descarte efectos art. 11",
+   "componente": "medio_humano",
+   "pregunta": "¿La información del EIA permite descartar efectos, características o circunstancias del art. 11 sobre grupos humanos en el área de influencia directa?",
+   "que_revisar": "Descarte técnico de efectos art. 11 sobre grupos humanos, incluyendo restricciones de acceso, efectos acumulativos y duración efectiva.",
+   "senales_de_alerta": "Descarte insuficiente; omisión de efectos acumulativos o de duración efectiva de restricciones de acceso.",
+   "normas": "D.S. N°40/2012 (art. 11)",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Saneamiento, infraestructura",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Falta información esencial para evaluar efectos sobre población/grupos humanos; no subsanable por aclaraciones.",
+     "cita": "se considera que falta información relevante y esencial para poder evaluar los efectos producto de las obras futuras sobre la población... lo cual no puede ser subsanado mediante aclaraciones"
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "2",
+     "resumen": "Falta información esencial para descartar efectos del art. 11 sobre población y grupos humanos",
+     "cita": "falta información relevante y esencial para poder evaluar los efectos producto de las obras futuras"
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "3",
+     "resumen": "Reevaluar los impactos de las restricciones de acceso incorporando totalidad, efectos acumulativos y temporalidad efectiva",
+     "cita": "resulta necesario que el titular reevalúe los impactos identificados, incorporando la totalidad de las restricciones proyectadas, sus efectos acumulativos y su temporalidad efectiva"
+    }
+   ]
+  },
+  {
+   "titulo": "Mitigación consensuada con comunidades",
+   "componente": "pueblos_indigenas",
+   "pregunta": "¿Las medidas de mitigación por afectación a sistemas de vida y costumbres han sido consensuadas con las comunidades, con alternativas ante falta de acuerdo?",
+   "que_revisar": "Medidas consensuadas con comunidades, alternativas propuestas ante falta de acuerdo sin afectar el tejido social, y manejo comunitario que incorpore autoridades tradicionales y sus lógicas organizacionales.",
+   "senales_de_alerta": "Medidas no consensuadas; ausencia de alternativas ante desacuerdo; omisión de autoridades tradicionales.",
+   "normas": "Convenio 169 OIT; Ley Indígena",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, portuarias",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Consensuar las medidas de mitigación con los involucrados y presentar su parecer.",
+     "cita": "es necesario que todas las medidas presentadas sean consensuadas por los involucrados quienes deben presentar su parecer de estas"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Si no se logra acuerdo, el titular debe proponer medidas alternativas que no intervengan el tejido social.",
+     "cita": "ante el escenario que no se logre dicho acuerdo con las organizaciones el titular debe proponer medidas alternativas que permitan su ejecución de estas, procurando que no intervengan el tejido social"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Implementar manejo comunitario que incorpore autoridades tradicionales y sus lógicas organizacionales.",
+     "cita": "Se sugiere implementar un manejo comunitario pertinente que incorpore a las autoridades tradicionales y sus propias lógicas organizacionales"
+    }
+   ]
+  },
+  {
+   "titulo": "Material particulado fugitivo",
+   "componente": "calidad_aire",
+   "pregunta": "¿El plan de medidas incluye controles de material particulado fugitivo en construcción y operación que protejan a la población cercana?",
+   "que_revisar": "Plan de manejo de polvo con medidas de control (riego, estabilización, cobertura), responsables y monitoreo, considerando grupos humanos cercanos.",
+   "senales_de_alerta": "Falta de medidas específicas de polvo; mención genérica de 'control de emisiones' sin acciones concretas ni población protegida.",
+   "normas": "D.S. N°40/2012 (calidad del aire); guías de manejo de polvo",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, obras de movimiento de tierra",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Instalar cortinas de malla raschel para contener material particulado en etapas de construcción y operación.",
+     "cita": "se solicita al Titular que se instalen cortinas de malla rascheel, a modo de contención del material particulado en las etapas de Construcción y Operación del proyecto"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Indicar medidas para material particulado fugitivo y instalar cortinas de malla raschel en construcción y operación.",
+     "cita": "se requiere que el Titular indique la Medidas a desarrollar en relación al Material Particulado fugitivo ... Se solicita al Titular que se instalen cortinas de malla raschel..."
+    }
+   ]
+  },
+  {
+   "titulo": "Plan de comunicación comunitaria",
+   "componente": "medio_humano",
+   "pregunta": "¿El proyecto contempla un plan de comunicación previo a cada fase con las comunidades locales sobre obras, horarios, ruidos y cortes de caminos?",
+   "que_revisar": "Plan de comunicación previo a cada fase con horarios, ruidos, cortes de caminos y canales de difusión a comunidades.",
+   "senales_de_alerta": "Falta de plan previo; comunicación solo reactiva; ausencia de detalle de horarios y eventos de ruido.",
+   "normas": "Guía de participación ciudadana",
+   "gravedad_tipica": "media",
+   "aplica_a": "Portuarias, minería, infraestructura",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Establecer plan de comunicación con comunidades locales sobre obra, horarios, ruidos, cortes de caminos y fono reclamos",
+     "cita": "No se establece por el Titular un Plan de Comunicación con las comunidades locales mediante el cual se deberá informar el tipo de obra que se realizará, el horario de trabajo, el horario que se producirán las mayores emisiones de ruido, cor"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Establecer plan de comunicación con comunidades locales sobre tipo de obra, horarios, ruido y cortes de caminos",
+     "cita": "Falta establecer por el Titular un Plan de Comunicación con las comunidades locales mediante el cual se deberá informar el tipo de obra..."
+    }
+   ]
+  },
+  {
+   "titulo": "Mesas de trabajo indígenas",
+   "componente": "pueblos_indigenas",
+   "pregunta": "¿El proyecto contempla mesas de trabajo con las organizaciones indígenas y evidencia de trabajos en terreno que descarte afectación a sus Sistemas de Vida y Costumbres?",
+   "que_revisar": "Mesas de trabajo con organizaciones indígenas, evidencia de trabajo en terreno y fuentes primarias que descarten afectación a Sistemas de Vida y Costumbres.",
+   "senales_de_alerta": "Ausencia de mesas de trabajo; evidencia de terreno insuficiente; falta de descarte de afectación a sistemas de vida.",
+   "normas": "Convenio 169 OIT; Ley Indígena",
+   "gravedad_tipica": "media",
+   "aplica_a": "Portuarias, minería, energía",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Realizar mesas de trabajo con todas las Organizaciones Indígenas del A.I.",
+     "cita": "Realizar mesas de trabajo con todas las Organizaciones Indígenas que realizan actividades Socioeconómicas, Antropológicas y que se despliegan en el A.I."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Incorporar medios de verificación de trabajos en terreno con comunero de Comunidad Indígena Serranía Poblete y levantamiento de fuentes primarias para descartar afectación a Sistemas de Vida y Costumbres.",
+     "cita": "se solicita al Titular incorporar los medios de verificación que demuestren los trabajos en terreno en conjunto con el comunero de la Comunidad Indígena Serranía Poblete y el levantamiento de fuentes primarias..."
+    }
+   ]
+  },
+  {
+   "titulo": "Demandas ambientales preexistentes",
+   "componente": "medio_humano",
+   "pregunta": "¿El proyecto considera las demandas y afectaciones ambientales preexistentes al área de influencia en los sistemas de vida y recursos naturales de las comunidades?",
+   "que_revisar": "Identificación de demandas ambientales pendientes y afectaciones preexistentes, con medidas de mitigación asociadas (p.ej. extracción de recursos hídricos).",
+   "senales_de_alerta": "No se abordan demandas preexistentes; medidas de mitigación inexistentes o no asociadas a la transición.",
+   "normas": "Guía de medio humano; normativa de participación",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, portuarias",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Tener presente demanda por daño ambiental Rol D-12-2022 y D-15-2022 por extracción de recursos hídricos y deterioro de Tilopozo",
+     "cita": "Existe Demanda por daño ambiental Rol D-12-2022 y D-15-2022... en contra de Minera Escondida Limitada, Compañía Minera Zaldívar y Albemarle..."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Informar estado de demandas por daño ambiental Rol D-12-2022 y D-15-2022 y medidas de mitigación a adoptar durante la transición hídrica.",
+     "cita": "se solicita al Titular, informar estado de estas demandas debido a que se seguirá extrayendo agua hasta el periodo de transición hídrica, junto con las medidas de mitigación a adoptar."
+    }
+   ]
+  },
+  {
+   "titulo": "Objetivo del proyecto y etapa evaluada",
+   "componente": "general",
+   "pregunta": "¿El EIA define claramente el objetivo del proyecto y si la distribución del producto forma parte de la etapa evaluada?",
+   "que_revisar": "Definición clara del objetivo, problemática a resolver, uso final de la infraestructura y alcance de la etapa evaluada (incluida distribución).",
+   "senales_de_alerta": "Objetivo ambiguo; alcance de distribución no definido; inconsistencia entre capítulos.",
+   "normas": "D.S. N°40/2012; guía de EIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Saneamiento, infraestructura",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Aclara objetivo del proyecto, problemática que resuelve y si la distribución del agua forma parte del proyecto (proyecto por etapas).",
+     "cita": "no existe claridad respecto al objetivo del proyecto... no se identifica la problemática que se pretende resolver con el proyecto"
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "2",
+     "resumen": "Clarificar objetivo, problemática y uso del agua desalada; definir si es proyecto por etapas",
+     "cita": "no se identifica la problemática que se pretende resolver con el proyecto"
+    }
+   ]
+  },
+  {
+   "titulo": "Área de influencia y etapas futuras",
+   "componente": "general",
+   "pregunta": "¿El área de influencia considera todas las etapas del proyecto, incluyendo la red de distribución?",
+   "que_revisar": "Área de influencia que cubra todas las etapas, incluyendo distribución e infraestructura futura.",
+   "senales_de_alerta": "Área de influencia limitada a construcción; omisión de etapa de distribución.",
+   "normas": "D.S. N°40/2012",
+   "gravedad_tipica": "media",
+   "aplica_a": "Saneamiento, infraestructura",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Redefine el área de influencia considerando el paso de la red de distribución si es proyecto por etapas.",
+     "cita": "se observa una posible redefinición del área de influencia del proyecto... en el caso de ser un proyecto por etapas, el área de influencia por donde pasara la red de distribución"
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "2",
+     "resumen": "Redefinir área de influencia considerando nueva red de distribución si es proyecto por etapas",
+     "cita": "se observa una posible redefinición del área de influencia del proyecto"
+    }
+   ]
+  },
+  {
+   "titulo": "Medidas de mitigación, reparación y compensación",
+   "componente": "medio_humano",
+   "pregunta": "¿El proyecto incluye un plan de medidas de mitigación, reparación y compensación para los impactos sobre grupos humanos vulnerables, con caracterización suficiente?",
+   "que_revisar": "Plan de mitigación/reparación/compensación para grupos humanos vulnerables, con caracterización socioeconómica suficiente para recalcular impactos.",
+   "senales_de_alerta": "Medidas genéricas; caracterización insuficiente; ausencia de compensación.",
+   "normas": "Guía de medio humano",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Saneamiento, infraestructura",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "3",
+     "resumen": "Presentar Plan de Medidas de Mitigación, Reparación y Compensación para los impactos sobre grupos humanos",
+     "cita": "esta Secretaría Regional Ministerial estima indispensable que el titular presente un Plan de Medidas de Mitigación, Reparación y Compensación"
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "3",
+     "resumen": "Fortalecer la caracterización socioeconómica de la población afectada, recalcular impactos y entregar medidas",
+     "cita": "esta Secretaría Regional Ministerial hace presente la necesidad de fortalecer la caracterización socioeconómica de la población afectada, además de recalcular los impactos sobre ella y entregar las medidas correspondientes"
+    }
+   ]
+  },
+  {
+   "titulo": "Cruces y accesos viales seguros",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿Los cruces y accesos viales del proyecto consideran medidas definitivas de seguridad ante el aumento de tránsito vehicular?",
+   "que_revisar": "Estudio de tráfico, cruces y accesos con señalización, defensas y medidas definitivas de seguridad, no solo provisionales.",
+   "senales_de_alerta": "Solo medidas provisionales; ausencia de estudio de tráfico o de tratamiento de accesos críticos.",
+   "normas": "Normativa de tránsito; estudios de tráfico",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, portuarias, infraestructura",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Plantear solución definitiva de infraestructura (paso sobre nivel) en el cruce rutas C-314 y C-354 con Obras Públicas y Municipalidad de Caldera.",
+     "cita": "se solicita al proponente un nuevo planteamiento con Obras Públicas y la I. Municipalidad de Caldera en exponer una solución robusta y definitiva de infraestructura, como la instalación de un paso sobre nivel en este cruce"
+    }
+   ]
+  },
+  {
+   "titulo": "Alarmas de retroceso en sectores residenciales",
+   "componente": "ruido_vibraciones",
+   "pregunta": "¿Los equipos cuentan con sistema de bloqueo de alarmas de retroceso en sectores residenciales y capacitación de conductores?",
+   "que_revisar": "Sistemas de bloqueo de alarmas de retroceso en sectores residenciales y capacitación de conductores.",
+   "senales_de_alerta": "Ausencia de bloqueo de alarmas o de capacitación de conductores.",
+   "normas": "Normativa de seguridad vial/maquinaria",
+   "gravedad_tipica": "media",
+   "aplica_a": "Portuarias, minería",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Bloquear alarmas de retroceso en sectores residenciales y capacitar conductores",
+     "cita": "Se requiere atenuación a los ruidos molestos que generan los vehículos livianos, al activar la marcha de retroceso... estos sistemas de seguridad tengan un bloqueo (switch) y se puedan desactivar"
+    }
+   ]
+  },
+  {
+   "titulo": "Subsanación observaciones CONADI",
+   "componente": "pueblos_indigenas",
+   "pregunta": "¿Se han subsanado las observaciones emitidas por CONADI?",
+   "que_revisar": "Respuesta y subsanación de observaciones de CONADI, con evidencia de gestión.",
+   "senales_de_alerta": "Observaciones de CONADI sin respuesta o sin evidencia de subsanación.",
+   "normas": "Normativa de pueblos indígenas",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, portuarias",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Subsanar las observaciones emitidas por CONADI.",
+     "cita": "solicita al titular subsanar las observaciones emitidas por la Corporación Nacional de Desarrollo Indígena (CONADI)"
+    }
+   ]
+  },
+  {
+   "titulo": "Cortes de vías y plan de contingencia",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El EIA evalúa los cortes de vías y genera plan de contingencia por accesos con perfil angosto o pendiente?",
+   "que_revisar": "Evaluación de cortes de vías y plan de contingencia para accesos angostas o con pendiente.",
+   "senales_de_alerta": "Ausencia de evaluación de cortes; plan de contingencia inexistente o genérico.",
+   "normas": "Normativa de vialidad",
+   "gravedad_tipica": "media",
+   "aplica_a": "Saneamiento, infraestructura",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Analizar cortes de Av. San Martín y Vía Camino a las Pesqueras-San Ignacio de Loyola y generar plan de contingencia por perfil angosto y pendiente.",
+     "cita": "se solicita un análisis más detallado respecto a los cortes que tendrán las vías... así como la construcción y accesos al terreno... pues la vía de acceso tiene un perfil angosto y con una alta pendiente"
+    }
+   ]
+  },
+  {
+   "titulo": "Programa de monitoreo participativo",
+   "componente": "medio_humano",
+   "pregunta": "¿El programa de monitoreo participativo define universo, canales de comunicación y datos de contacto de la población?",
+   "que_revisar": "Programa de monitoreo participativo con universo definido, canales de comunicación y datos de contacto de la población.",
+   "senales_de_alerta": "Monitoreo sin universo ni canales; falta de datos de contacto.",
+   "normas": "Guía de monitoreo",
+   "gravedad_tipica": "media",
+   "aplica_a": "Saneamiento, infraestructura",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "2",
+     "resumen": "Detallar universo de población, plataforma online, canales alternativos y datos de contacto",
+     "cita": "se debe detallar cuál será el universo de la población a analizar"
+    }
+   ]
+  },
+  {
+   "titulo": "Variables de impacto justificadas",
+   "componente": "general",
+   "pregunta": "¿Las variables de Intensidad, Extensión, Duración y Reversibilidad están justificadas técnicamente?",
+   "que_revisar": "Justificación técnica de las variables de impacto (intensidad, extensión, duración, reversibilidad).",
+   "senales_de_alerta": "Variables asignadas sin justificación técnica; inconsistencia entre capítulos.",
+   "normas": "D.S. N°40/2012",
+   "gravedad_tipica": "media",
+   "aplica_a": "Saneamiento, infraestructura",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "2",
+     "resumen": "Reevaluar y justificar Intensidad, Extensión, Duración y Reversibilidad que afectan CAI",
+     "cita": "se debiesen reevaluar y justificar con un sustento técnico los valores determinados para las variables"
+    }
+   ]
+  }
+ ]
+}

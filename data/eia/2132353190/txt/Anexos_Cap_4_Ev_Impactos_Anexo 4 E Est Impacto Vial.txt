@@ -1,0 +1,2521 @@
+                                        ANEXO 4-E
+                                   ESTUDIO IMPACTO VIAL
+
+
+
+
+4840-0000-MA-EIA-001_1                                    Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial
+           EIA CONTINUIDAD OPERACIONAL MINA ALCAPARROSA
+
+                               ANEXO 4-E - ESTUDIO IMPACTO VIAL
+
+                                                              ÍNDICE
+1       INTRODUCCIÓN ........................................................................................................... 6
+2       OBJETIVOS .................................................................................................................. 7
+3       ASPECTOS METODOLÓGICOS .................................................................................. 7
+4       ANTECEDENTES DEL PROYECTO............................................................................. 9
+        4.1           UBICACIÓN Y DESCRIPCIÓN DEL PROYECTO............................................ 9
+        4.2           CAMINOS DE ACCESO ................................................................................ 11
+        4.3           RUTAS Y FLUJOS ......................................................................................... 11
+                      4.3.1        Escenario Actual (Transporte operación actual): ........................ 11
+                      4.3.2        Escenario con Proyecto (Transporte operación Proyecto): ........ 12
+        4.4           FLUJO GENERADO POR EL PROYECTO.................................................... 16
+5       DEFINICIONES BÁSICAS .......................................................................................... 17
+        5.1           PERIODIZACIÓN ........................................................................................... 17
+        5.2           CORTES TEMPORALES ............................................................................... 23
+        5.3           TASAS DE CRECIMIENTOS VEHICULAR .................................................... 23
+6       ANÁLISIS DEL ESCENARIO BASE Y CON PROYECTO .......................................... 24
+        6.1           OFERTA VIAL FUTURA ................................................................................ 24
+                      6.1.1        Mejoramiento Pasada Urbana por Paipote, Región Atacama...... 24
+                      6.1.2        Variante C-35 .................................................................................. 25
+        6.2           DEMANDA VEHICULAR DEL PROYECTO ................................................... 28
+        6.3           DIAGNÓSTICO ESCENARIO CON PROYECTO........................................... 30
+7       MODELACIÓN MICROSCÓPICA ............................................................................... 31
+        7.1           ASPECTOS GENERALES ............................................................................. 31
+        7.2           INDICADORES DE MODELACIÓN ............................................................... 33
+        7.3           MODELACIÓN ............................................................................................... 33
+                      7.3.1        Intersecciones de Modelación ....................................................... 33
+                      7.3.2        Flujos Vehiculares .......................................................................... 35
+        7.4           RESULTADOS ESCENARIO ACTUAL, BASE Y CON PROYECTO .............. 41
+        7.5           SÍNTESIS MODELACIÓN TÁCTICA .............................................................. 47
+8       NIVELES DE SERVICIO ............................................................................................. 48
+        8.1           ASPECTOS GENERALES ............................................................................. 48
+
+
+4840-0000-MA-EIA-001_1                                                                                                    Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                                                        Página 2 de 65
+                      8.1.1        Consideraciones para el Cálculo de la Capacidad y Niveles de
+                                   Servicio en Tramos de Vías de interés ......................................... 48
+                      8.1.2        Escenarios evaluados .................................................................... 50
+                      8.1.3        Caminos multicarril (unidireccional) ............................................. 51
+                      8.1.4        Caminos con calzada única bidireccional (CUB) ......................... 51
+                      8.1.5        Demanda Vehicular ........................................................................ 51
+                      8.1.6        Cálculo de Capacidad y Nivel de Servicio .................................... 54
+                      8.1.7        Resumen Niveles de Servicio ........................................................ 62
+9       SÍNTESIS .................................................................................................................... 64
+10      REFERENCIAS BIBLIOGRÁFICAS............................................................................ 65
+
+
+LISTADO DE APÉNDICES
+
+Apéndice 4-E.1: Salidas SIDRA (archivo en digital)
+Apéndice 4-E. 2: Periodización Niveles de Servicio
+Apéndice 4-E. 3: Factores de Ajuste para Niveles de Servicio
+
+
+LISTADO DE ACÁPITES
+
+Acápite 4-E.1.1: Corridas SIDRA (archivo en digital)
+
+
+LISTADO DE TABLAS
+
+Tabla 4-1: Resumen Flujos operación actual y generado por el Proyecto (sólo ida) ............. 16
+Tabla 4-2: Resumen Flujo del Proyecto ................................................................................ 16
+Tabla 5-1: Factores de equivalencia ..................................................................................... 19
+Tabla 5-2: Periodos de mayor demanda ............................................................................... 23
+Tabla 5-3: Tasa de Crecimiento por Tipo de Vehículo .......................................................... 23
+Tabla 6-1: Flujo Estimado Fase de Operación del Proyecto.................................................. 29
+Tabla 7-1: Indicadores globales por situación (2015, 2019 y 2022)....................................... 41
+Tabla 7-2: Resultados por acceso Margarita Rocco con Acceso 3 a Mina Alcaparrosa ........ 42
+Tabla 7-3: Resultados por acceso Ruta C-35 (Av. Miguel Lemeür) con Luis Villarroel. ......... 43
+Tabla 7-4: Resultados por acceso Ruta C-397 con Camino sin rol (Camino interno) ............ 44
+Tabla 7-5: Capacidad de Reserva por Arco, Año 2019. ........................................................ 45
+Tabla 7-6: Capacidad de Reserva por Arco, Año 2022. ........................................................ 46
+Tabla 8-1: Sub-tramos del Tramo 2 ...................................................................................... 50
+
+
+
+4840-0000-MA-EIA-001_1                                                                                                      Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                                                          Página 3 de 65
+Tabla 8-2: Flujo vehicular en camino unidireccional, escenarios actual, base y con proyecto
+(vehículos livianos) ............................................................................................................... 52
+Tabla 8-3: Flujo vehicular en camino unidireccional, escenarios actual, base y con proyecto
+(camiones) ............................................................................................................................ 52
+Tabla 8-4: Flujo vehicular en camino unidireccional, escenarios actual, base y con proyecto
+(buses) ................................................................................................................................. 52
+Tabla 8-5: Flujo vehicular en camino bidireccional, escenarios actual, base y con proyecto
+(vehículos livianos) ............................................................................................................... 52
+Tabla 8-6: Flujo vehicular en camino bidireccional, escenarios actual, base y con proyecto
+(camiones) ............................................................................................................................ 53
+Tabla 8-7: Flujo vehicular en camino bidireccional, escenarios actual, base y con proyecto
+(buses) ................................................................................................................................. 53
+Tabla 8-8: Capacidad vial en condiciones ideales (veh/hora)................................................ 55
+Tabla 8-9 Datos para determinar nivel de servicio, Tramo 1 ................................................. 57
+Tabla 8-10 Cálculo de capacidad y nivel de servicio Tramo 1, situación actual año 2015 ..... 58
+Tabla 8-11 Cálculo de capacidad y nivel de servicio, Tramo 1, situación base año 2019 ...... 58
+Tabla 8-12 Cálculo de capacidad y nivel de servicio, Tramo 1, situación base año 2022...... 58
+Tabla 8-13 Cálculo de capacidad y nivel de servicio, Tramo 1, situación con proyecto año 2019
+............................................................................................................................................. 59
+Tabla 8-14 Cálculo de capacidad y nivel de servicio, Tramo 1, situación con proyecto año 2022
+............................................................................................................................................. 59
+Tabla 8-15 Datos para determinar nivel de servicio, Tramo 2 ............................................... 60
+Tabla 8-16 Cálculo de capacidad y nivel de servicio, Tramo 2, situación actual año 2015 .... 60
+Tabla 8-17 Cálculo de capacidad y nivel de servicio, Tramo 2, situación base año 2019...... 61
+Tabla 8-18 Cálculo de capacidad y nivel de servicio, Tramo 2, situación base año 2022 ...... 61
+Tabla 8-19 Cálculo de capacidad y nivel de servicio, Tramo 2, situación con proyecto año 2019
+............................................................................................................................................. 61
+Tabla 8-20 Cálculo de capacidad y nivel de servicio, Tramo 2, situación con proyecto año 2022
+............................................................................................................................................. 62
+Tabla 8.1-21: Resumen capacidad y nivel de servicio de las vías en Tramos analizados ..... 63
+
+
+LISTADO DE FIGURAS
+
+Figura 4-1: Ubicación MIna Alcaparrosa y sus accesos ........................................................ 10
+Figura 4-2: Caminos de acceso y rutas vehiculares actuales ................................................ 14
+Figura 4-3: Rutas vehiculares con Proyecto .......................................................................... 15
+Figura 5-1: Puntos de periodización ...................................................................................... 18
+
+
+4840-0000-MA-EIA-001_1                                                                                                             Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                                                                 Página 4 de 65
+Figura 5-2: Diagrama de los movimientos vehiculares utilizados para periodizar intersección
+de Ruta C-35 con Luis Villarroel ........................................................................................... 19
+Figura 5-3: Histograma de Flujos Ruta C-35 (Veq / H). ......................................................... 20
+Figura 5-4: Periodización de flujos Ruta C-35 (Veq / H). ....................................................... 20
+Figura 5-5: Diagrama de los movimientos vehiculares utilizados para periodizar intersección
+de Ruta C-397 con Camino sin rol ........................................................................................ 21
+Figura 5-6: Histograma de Flujos Ruta C-397 (Veq / Hora). .................................................. 22
+Figura 5-7: Periodización de flujo de Ruta C-397 (Veq/Hora)................................................ 22
+Figura 6-1: Planteamiento Conceptual del Proyecto ............................................................. 25
+Figura 6-2: Paso Superior Alcaparrosa ................................................................................. 27
+Figura 6-3: Paso Superior Eladio Rojas ................................................................................ 27
+Figura 7-1: Emplazamiento Puntos de Modelación. .............................................................. 31
+Figura 7-2: Esquema Intersección Modelada de Margarita Rocco con acceso 3 a Mina
+Alcaparrosa. ......................................................................................................................... 34
+Figura 7-3: Esquema Intersección Modelada Ruta C-35 (Avenida Monseñor Miguel Lemeür)
+con Luis Villarroel. ................................................................................................................ 34
+Figura 7-4: Esquema Empalme Modelado a Ruta C-397 con Camino sin rol. ....................... 35
+Figura 7-5: Flujos Margarita Rocco con acceso 3 a Mina Alcaparrosa años 2015, 2019 y 2022
+(veh/h) .................................................................................................................................. 36
+Figura 7-6: Flujos Vehiculares Ruta C-35 con Luis Villarroel años 2015, 2019 y 2022 (veh/h)
+............................................................................................................................................. 37
+Figura 7-7: Flujos Vehiculares Modelados Ruta C-397 con Camino interno sin rol años 2015,
+2019 y 2022 (veh/h). ............................................................................................................. 39
+Figura 8-1: Tramos Utilizados Para Calcular los Niveles de Servicio .................................... 49
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                                             Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                                                                 Página 5 de 65
+1     INTRODUCCIÓN
+
+El presente documento corresponde al Estudio de Impacto Vial (EIV) que se ha elaborado para
+la implementación del Proyecto Continuidad Operacional Mina Alcaparrosa (en adelante el
+Proyecto), el cual analiza las potenciales externalidades negativas de la ejecución de este
+Proyecto en la red vial relevante.
+
+El Proyecto busca extender la vida útil del yacimiento en cinco (5) años (2018-2022), con el
+objetivo de continuar con la explotación subterránea del mismo, en virtud de la identificación
+de nuevos recursos mineros encontrados dentro de la misma propiedad minera que ampara
+el proyecto aprobado ambientalmente, dando así continuidad operativa a la faena hasta el año
+2022. Esta extensión de vida útil contempla a su vez dar continuidad operacional al transporte
+de 1.400 tpd de mineral proveniente de Mina Santos el que irá en su totalidad a Mina
+Candelaria, considerando para esto una optimización en el transporte de mineral que
+actualmente se lleva a Mina Alcaparrosa. El transporte de mineral se realizará por las rutas
+que se encuentran aprobadas ambientalmente, según tramitaciones realizadas con
+anterioridad al ingreso del presente Proyecto.
+
+Dentro del marco de un EIA, es importante señalar que la infraestructura vial es una variable
+relevante como parte de lo indicado en el Decreto Supremo N°40/13 Reglamento del Sistema
+de Evaluación Ambiental (Párrafo 2°, Artículo Nº 18, literal e.9), respecto al uso del territorio y
+su relación con la planificación territorial. En este contexto, el presente informe contiene un
+análisis descriptivo global dentro del área de influencia del Proyecto, a fin de disponer de
+suficiente información para describir las condiciones físico-operativas prevalecientes en la red
+vial relevante que se desarrollan en el entorno cercano al Proyecto.
+
+En este sentido, el objetivo de este trabajo es presentar las rutas públicas que serán utilizadas
+por el Proyecto, exponer el flujo que generará el Proyecto hacia éstas y cuantificar el
+incremento en las demoras que podría generar la operación del mismo sobre la vialidad pública
+adyacente, y proponer alguna medida tendiente a minimizar su impacto en caso de verificarse
+algún detrimento significativo de los indicadores de rendimiento en dichas vías.
+
+Cabe señalar que para abordar los posibles impactos viales de este Proyecto se utilizaron los
+criterios normados en el Manual de Carreteras (Dirección de Vialidad, 2016) y el Manual de
+Procedimientos y Metodología de los Estudios de Impacto sobre el Sistema de Transporte
+Urbano EISTU (MINVU, 2003). Ello debido a que los alcances estipulados en ambas
+normativas incorporan en su análisis aspectos relacionados con la seguridad de tránsito,
+catastro físico y operativo de rutas, diseño de accesos y modelación, entre otros. Permitiendo
+de esta forma, cuantificar, caracterizar y evaluar los posibles impactos sobre la red de
+transporte a utilizar por el presente Proyecto.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                    Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                        Página 6 de 65
+2       OBJETIVOS
+
+El objetivo general de este estudio es identificar y cuantificar el impacto vial que podría generar
+la implementación del Proyecto “Continuidad Operacional Mina Alcaparrosa”.
+
+Asimismo, se han considerado los siguientes objetivos específicos:
+
+           Modelar el sistema de transporte del área de influencia, de acuerdo a las vías de interés
+            identificadas.
+           Determinar los impactos viales que potencialmente podría generar el presente
+            Proyecto.
+
+
+3       ASPECTOS METODOLÓGICOS
+
+La metodología para la realización de este estudio contempló las siguientes etapas:
+
+       o    Definiciones Iniciales1
+       o    Estimación de la Demanda de Transporte
+       o    Definición de la Oferta Vial
+       o    Modelación y Simulación
+       o    Niveles de Servicio
+
+       1) Las definiciones iniciales incluyeron aspectos como la periodización, los cortes
+          temporales y tasas de crecimiento vehicular.
+
+            Para periodizar, se realizó una medición de flujo vehicular continua durante 14
+            horas/día (entre 7:00 y 21:00 horas) en una intersección cercana al Proyecto y dentro
+            del área de influencia2. Para periodizar se consideraron los movimientos de mayor
+            relevancia dentro de la intersección, es decir, los movimientos directos por la vía
+            principal. A partir de esta medición se identificaron diferentes períodos, es decir, uno o
+            varios horarios puntas y uno o varios horarios valles. En este caso, atendiendo a la
+            naturaleza del estudio, el análisis se centró en el período punta, siendo la mañana el
+            horario más cargado de la medición de flujo.
+
+            Se consideró como corte temporal al año siguiente a aquel en que se estima que el
+            Proyecto se encontrará terminado y operando plenamente, y el último año de operación
+            de éste.
+
+            Finalmente, se utilizaron las tasas de crecimiento vehicular recomendadas por
+            SECTRA (1998) en el Manual Metodología Normalizada para los Estudios de Impacto
+            sobre el Sistema de Transporte (EI/ST).
+
+
+
+
+1
+    La definición del Área de Influencia Vial se presentó en el Anexo 3.17-A Caracterización Vial
+2
+    Tal como indica el Manual de Carreteras en su Volumen 6 (MOP, 2016), las mediciones de flujo continuas deben ejecutarse
+    durante las 8 horas de mayor demanda. No obstante a falta de mayores antecedentes, el Manual propone realizar conteos de
+    tránsito durante 12 horas comprendidas entre las 7:30 y 19:30 hrs.
+
+4840-0000-MA-EIA-001_1                                                                                           Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                                               Página 7 de 65
+     2) La estimación de la demanda de transporte corresponde a la variable fundamental
+        para determinar los efectos del Proyecto, por ello ha sido debidamente fundada. En
+        este caso la demanda de transporte se estimó para dos escenarios: base y con
+        proyecto. La demanda de transporte para el Escenario Base se estimó proyectando al
+        año de corte el flujo vehicular observado en la situación actual. Para esto se utilizaron
+        tasas de crecimiento vehicular. La demanda de transporte del Escenario con Proyecto
+        se obtuvo al incorporar al Escenario Base, para el mismo año de corte, la demanda
+        correspondiente al Proyecto.
+
+     3) La definición de la oferta vial, consideró el escenario base. La oferta vial para la
+        situación base corresponde a la existente, más la infraestructura proporcionada por
+        otras fuentes y que se encontró en operación al año de simulación.
+
+     4) Se desarrolló una modelación y posterior simulación del escenario actual, base y
+        con proyecto para aquellas intersecciones de relevancia dentro de la red de transporte
+        (área de influencia). Para ello se requirió la calibración y ajuste de los modelos a utilizar;
+        para este estudio se utilizó el software SIDRA.
+
+     5) Niveles de Servicio. Con el objeto de analizar la calidad del servicio para el conjunto
+        de vehículos que operen cuando el Proyecto se encuentre en marcha se calcularon los
+        niveles de servicio según la Metolodogía establecida en el Manual de Carreteras
+        (2016). Cabe señalar que el cálculo de niveles de servicio para caminos rurales
+        pavimentados es aplicable a carreteras o secciones de ellas que presenten tránsito
+        ininterrumpido, libre de interferencias tales como semáforos, cruces a nivel de mayor
+        prioridad, etc. Considerando lo anterior y de acuerdo al área de influencia vial definida
+        para el Proyecto en Anexo 3.17-A Caracterización Vial, las rutas que cumplen con las
+        condiciones definidas para la aplicación de niveles de servicio son: Ruta C-35 y la calle
+        Margarita Rocco.
+
+Finalmente cabe señalar, que el presente informe estuvo basado principalmente en los criterios
+establecidos en el Manual de Carreteras (Volumen 6). Se dio énfasis al análisis de los diseños
+geométricos de las intersecciones, según las recomendaciones vertidas en el Manual de
+Señalización y Demarcación (CONASET, 2012), y en el Manual de Vialidad Urbana (REDEVU,
+2009) y en el Manual de Carretera (Dirección de Vialidad, 2016), para el caso urbano e
+interurbano respectivamente.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                       Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                           Página 8 de 65
+4     ANTECEDENTES DEL PROYECTO
+
+4.1     UBICACIÓN Y DESCRIPCIÓN DEL PROYECTO
+
+El Proyecto “Continuidad Operacional Mina Alcaparrosa” contempla extender la vida útil del
+yacimiento hasta el año 2022, mediante la explotación de nuevas reservas de mineral,
+correspondientes a 10 millones de toneladas aproximadamente, mediante las cuales se podrá
+alcanzar una tasa promedio anual de 4.300 tpd, con un máximo puntual de 5.000 tpd, durante
+la vida útil del Proyecto.
+
+La continuidad operacional considera incorporar una optimización en el transporte de los 1.400
+tpd mineral, que actualmente se realiza desde Mina Santos a Mina Alcaparrosa. La
+optimización considera transportar el mineral directamente desde Mina Santos hasta el sector
+de descarga de mineral ubicado en el depósito de estériles Norte perteneciente a Compañía
+Contractual Minera Candelaria (CCMC), para luego ser ingresado al proceso de beneficio en
+la planta concentradora de CCMC, eliminando el remanejo de mineral de Santos en Mina
+Alcaparrosa y con ello se optimiza su transporte. El transporte de mineral desde Mina Santos
+a Mina Alcaparrosa considera una mejora operacional, cambiando los camiones de 28 ton
+utilizados para transportar el mineral desde Mina Santos por camiones de 45 ton, lo que se
+traduce en una reducción de los viajes necesarios para el transporte.
+
+El transporte del mineral que actualmente se realiza desde Mina Alcaparrosa a Mina
+Candelaria continuará realizándose por el mismo camino y transportándose en camiones de
+65 ton, de acuerdo a lo aprobado ambientalmente.
+
+El Proyecto no incorpora nuevas obras o instalaciones, ni tampoco actividades distintas a las
+ya aprobadas ambientalmente.
+
+El Proyecto se ubicará en la Región de Atacama, Provincia de Copiapó en la comuna de Tierra
+Amarilla, aproximadamente a 900 m al Noroeste de la zona urbana de la localidad del mismo
+nombre y a 20 km de la ciudad de Copiapó. En la Figura 4-1 se muestra la ubicación de éste:
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                    Página 9 de 65
+                          Figura 4-1: Ubicación MIna Alcaparrosa y sus accesos
+
+
+
+
+               Fuente: Ingeniar, 2016 a partir de antecedentes descritos en el Capítulo 1 Descripción del Proyecto.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                               Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                                                  Página 10 de 65
+4.2       CAMINOS DE ACCESO
+
+Los actuales accesos a la Mina Alcaparrosa son:
+
+          Desde Copiapó, el acceso más utilizado para acceder a Mina Alcaparrosa corresponde
+           a aquel que se ubica aproximadamente en el km 5 de la ruta C-35, el cual es compartido
+           con usuarios que se dirigen a su vez por esta misma vía a la Planta San José.
+           Posteriormente, se sigue hacia el Sur por un camino de servicio sin rol, que es paralelo
+           a la ruta C-35 por aproximadamente 800 m, para luego tomar viraje hacia el Oeste
+           llegando directamente a la garita de Mina Alcaparrosa.
+          Los otros 2 accesos ubicados en Calle Margarita Rocco, se encuentran entre la ruta C-
+           35 (bifurcación Costanera) y antes de llegar al cruce de la ruta C-397 (Rotonda
+           Ojancos).
+
+Por otro lado, las principales rutas y caminos públicos a utilizar por el Proyecto durante la fase
+de operación que han sido descritas en el Capítulo 1 Descripción de Proyecto se han
+diferenciado en rutas de trasporte de mineral y en ruta de transporte de personal, residuos e
+insumos, las que se indican a continuación, tanto para el caso escenario base (operación
+actual) y para el escenario con Proyecto (operación Proyecto).
+
+4.3       RUTAS Y FLUJOS
+
+4.3.1      Escenario Actual (Transporte operación actual):
+
+La operación actual de Mina Alcaparrosa requiere del transporte de mineral, estéril, personal,
+insumos y residuos, utilizando para ello vehículos pesados (buses y camiones) y vehículos
+livianos (automóviles, camionetas y furgones).
+
+A continuación, se describen las principales rutas y caminos utilizados y los flujos vehiculares
+que se realizan en el escenario base (operación actual de Mina Alcaparrosa), las que para
+mayor entendimiento se han separado en:
+
+          Rutas y caminos transporte externo mineral
+          Rutas y caminos transporte personal, residuos e insumos
+
+     Rutas y transporte externo mineral
+
+El transporte de mineral externo se realizará utilizando las mismas rutas que se encuentran
+aprobadas actualmente, incorporando una optimización operacional para el caso del
+transporte de mineral que se realiza desde Mina Santos a Mina Alcaparrosa. La optimización
+considera transportar el mineral directamente desde Mina Santos hasta el sector de descarga
+de mineral ubicado en el depósito de estériles Norte perteneciente a Compañía Contractual
+Minera Candelaria (CCMC), para luego ser ingresado al proceso de beneficio en la planta
+concentradora de CCMC, eliminando con ello el remanejo y el transporte de mineral que se
+efectúa actualmente entre Mina Santos y Mina Alcaparrosa. El detalle de los tramos se
+describe a continuación.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                     Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                        Página 11 de 65
+Tal como fue descrito en el Capítulo 1 Descripción de Proyecto actualmente el transporte de
+mineral desde Mina Alcaparrosa a Mina Candelaria se realiza en camiones con capacidad de
+carga de 65 t. Mientras que el transporte de mineral desde Mina Santos a Mina Alcaparrosa
+se realiza en camiones de 28 t.
+
+A continuación se decriben los tramos que se utilizan actualmente:
+
+Tramo Mina Alcaparrosa – Mina Candelaria. Los camiones salen desde la garita Alcaparrosa,
+hacia el Sur por camino de servicio, dirigiéndose hacia el Oeste en dirección hacia la ruta C-
+397, para llegar al sector de descarga de mineral ubicado en el depósito de estériles Norte de
+CCMC.
+
+Tramo Mina Santos – Mina Alcaparrosa. Los camiones salen desde la garita en Sector
+Escorial, para salir de las instalaciones mineras por la calle Luis Villarroel, cruzando la ruta C-
+35 dirigiéndose en dirección al Norte hacia garita de Mina Alcaparrosa, vía camino de servicio
+sin rol.
+
+     Rutas y transporte externo personal, residuos e insumos
+
+Tramo Mina Alcaparrosa – Mina Candelaria: No se considera transporte de personal, residuos
+e insumos entre Mina Alcaparrosa y Mina Candelaria, ya que como se señaló en la sección
+anterior solamente este tramo es utilizado para el transporte de mineral.
+
+Tramo Oficinas Mina Santos – Mina Alcaparrosa: Los vehículos salen del área industrial desde
+las oficinas de Mina Santos, por calle Los Cóndores, doblando al Sur por calle Pedro Aguirre
+Cerda y luego al Oeste por calle Luis Villarroel, hasta llegar a la intersección con Margarita
+Rocco, para luego continuar por un camino de servicio hacia el Norte por aproximadamente
+300 m virando hacia el Oeste, hasta llegar al camino que conecta con Mina Alcaparrosa.
+
+4.3.2      Escenario con Proyecto (Transporte operación Proyecto):
+
+En el escenario con proyecto (fase operación) la continuidad operacional de Mina Alcaparrosa
+requiere transportar principalmente mineral, estéril, personal residuos e insumos, utilizando
+para ello vehículos pesados (buses y camiones), vehículos livianos (automóviles, camionetas
+y furgones).
+
+El transporte de mineral desde Mina Santos a Mina Alcaparrosa considera una mejora
+operacional, cambiando los camiones de 28 ton utilizados para transportar el mineral desde
+Mina Santos por camiones de 45 ton, lo que se traduce en una reducción de los viajes
+necesarios para el transporte.
+
+A continuación, se describen las principales rutas utilizadas y los flujos vehiculares que se
+realizarán en la operación del Proyecto Mina Alcaparrosa:
+    Rutas y transporte externo mineral
+
+El transporte de mineral externo se realizará utilizando las mismas rutas que se encuentran
+aprobadas actualmente, incorporando una optimización operacional para el caso del
+transporte de mineral que se realiza desde Mina Santos a Mina Alcaparrosa.
+
+4840-0000-MA-EIA-001_1                                                                    Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                       Página 12 de 65
+Tramo Mina Alcaparrosa – Mina Candelaria. Para el transporte de mineral en este tramo se
+utilizarán las mismas rutas señaladas en la operación actual, de acuerdo a lo descrito en la
+sección 1.4.5 del presente capítulo, desde el área de traspaso de Mina Alcaparrosa, hasta el
+sector de descarga de mineral ubicado en el depósito de estériles Norte de CCMC.
+
+Tramo Mina Santos – Mina Alcaparrosa. Tal como se señaló precedentemente el Proyecto
+(continuidad operacional) no considera realizar transporte de mineral entre Mina Santos y Mina
+Alcaparrosa.
+
+Tramo Mina Santos – Mina Candelaria. El transporte de mineral en este tramo, corresponde
+a la optimización del Proyecto, la cual considera que los camiones salgan desde el pique
+minero de Mina Santos, siguiendo el camino interno hasta la garita en sector Escorial saliendo
+del área industrial de Mina Santos, para seguir hacia el Oeste por calle Luis Villarroel cruzando
+la ruta C-35, dirigiéndose hacia intersección del camino de servicio que conduce a la ruta C-
+397, para posteriormente dirigirse por esta ruta al sector de descarga de mineral en el depósito
+de estériles Norte de CCMC.
+
+     Rutas y transporte externo personal, residuos e insumos
+
+A continuación se presenta el detalle de los caminos considerados para el transporte de
+personal, residuos e insumos, tanto al interior y fuera de Mina Alcaparrosa.
+
+Tramo Mina Alcaparrosa – Mina Candelaria. Tal como fue descrito en la operación actual no
+se considera transporte externo de personal, residuos e insumos entre Mina Alcaparrosa y
+Mina Candelaria.
+
+Tramo Oficinas Mina Santos – Mina Alcaparrosa. Durante la fase de operación del Proyecto el
+transporte de personal, residuos e insumos que actualmente se realiza desde las oficinas de
+Mina Santos (punto de origen) hacia Calle Pedro Aguirre Cerda se continúa desde su mismo
+punto de origen, recorriendo posteriormente el camino interno que conduce a la garita en
+Sector Escorial, para salir de las instalaciones mineras por la calle Luis Villarroel, cruzando la
+ruta C-35 dirigiéndose en dirección al Norte hacia garita de Mina Alcaparrosa vía camino de
+servicio sin rol.
+
+En la Figura 4-2 y Figura 4-3 se grafican los caminos de acceso y rutas actuales y con el
+Proyecto, respectivamente.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                    Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                       Página 13 de 65
+                      Figura 4-2: Caminos de acceso y rutas vehiculares actuales
+
+
+
+
+               Fuente: Ingeniar, 2017 a partir de antecedentes descritos en el Capítulo 1 Descripción del Proyecto.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                               Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                                                  Página 14 de 65
+                                   Figura 4-3: Rutas vehiculares con Proyecto
+
+
+
+
+               Fuente: Ingeniar, 2017 a partir de antecedentes descritos en el Capítulo 1 Descripción del Proyecto.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                               Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                                                  Página 15 de 65
+4.4         FLUJO GENERADO POR EL PROYECTO
+
+En esta sección se presenta el flujo vehicular generado por el Proyecto, para la fase de
+operación, de acuerdo a los antecedentes proporcionados por el Titular. En la siguiente tabla
+se detalla el flujo actual de la Mina Alcaparrosa y el flujo esperado con la operación del
+Proyecto.
+
+      Tabla 4-1: Resumen Flujos operación actual y generado por el Proyecto (sólo ida)
+                                                       Operación Actual                        Operación Proyecto
+                     Flujos
+                                                    Viajes/día         Viajes/hr          Viajes/día               Viajes/hr
+    Transporte de mineral
+       Tramo Mina Alcaparrosa – Mina
+                                              67                           3                   70                     3
+        Candelaria
+       Tramo Mina Santos – Mina
+                                              11                           1                  323                     3
+        Alcaparrosa
+    Transporte de personal, residuos e insumos
+       Tramo Oficinas Mina Santos – Mina Alcaparrosa                                                         
+        -    Camiones (agua potable,
+             humectación, insumos y             24                         2                   24                     2
+             residuos)
+        -    Buses (transporte personal)        14                         5                   15                     54
+        -    Vehículos livianos
+             (automóviles, camionetas y        150                         6                  152                     6
+             furgones)
+    Total Flujos operación actual              266                                            293
+                                          Fuente: Capítulo 1 Descripción del Proyecto.
+
+
+Es importante señalar, que el flujo evaluado y aprobado ambientalmente para transporte de
+mineral desde Mina Santos a Mina Alcaparrosa corresponde a 50 viajes/día, pero en la
+situación actual para 300 tpd se está realizan en forma parcial 11 viajes/día. Este último valor
+es el que se utilizará para evaluar la condición base de este proyecto y no la condición
+ambientalmente aprobada.
+
+A partir de la tabla anterior se resumen los flujos totales esperados con la fase operación del
+Proyecto. Ccabe señalar que en la columna Incremento, se presenta el diferencial que aportará
+la operación del Proyecto.
+
+                                    Tabla 4-2: Resumen Flujo del Proyecto
+                                           Flujo/día                       Flujo/día                       Flujo/día
+        Tipo de Vehículo
+                                      Situación Actual               Situación Proyecto                   Incremento
+    Camiones                                  102                              126                             24
+    Buses                                      14                              15                               1
+    Vehículos Livianos                        150                              152                              2
+    Total                                     266                              293                             27
+               Fuente: Ingeniar, 2016 a partir de antecedentes descritos en el Capítulo 1 Descripción del Proyecto.
+
+3
+  Este flujo fue producto de la optimización, que consistió en el aumento de la capacidad de los camiones para transporte de
+  mineral desde 28 a 45 ton. lo anterior permitió disminuir los viajes desde 50 viajes/día a 32 viajes/día.
+4
+  Considerando que sería el flujo máximo horario que se pudiera dar.
+
+4840-0000-MA-EIA-001_1                                                                                                 Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                                                    Página 16 de 65
+5       DEFINICIONES BÁSICAS
+
+5.1       PERIODIZACIÓN
+
+El concepto de periodización está directamente ligado al concepto de congestión. La
+congestión produce, como efecto principal, que los consumos de recursos en la operación de
+vehículos y la utilidad de viaje percibida por los usuarios varíen en función del flujo.
+
+En vías en que los vehículos pueden circular en condiciones de flujo libre el costo de operación
+de ellos es directamente proporcional al volumen de tránsito. Sin embargo, cuando el volumen
+vehicular (en términos de nivel, composición y reparto por sentido de tránsito) comienza a
+afectar la velocidad de desplazamiento de los vehículos se denomina congestión, se pierde la
+linealidad existente entre los costos de operación y el volumen de tránsito. En consecuencia,
+surge la necesidad de trabajar con un enfoque diferente, incorporando como herramienta de
+análisis la definición de períodos representativos del total de horas del año.
+
+Con el objeto de obtener una adecuada periodización y atendiendo a la naturaleza del Proyecto
+el análisis se centró en el período punta.
+
+Por otro lado, debido a que los flujos del Proyecto se movilizaran por sectores urbanos e
+interurbanos, para periodizar se utilizó como fuente una medición de flujo en cada sector
+(urbano e interurbano). Las mediciones utilizadas para este fin fueron ejecutadas en
+intersecciones cercanas al Proyecto y dentro del área de influencia.
+
+Considerando lo anterior, para efectos de la periodización, se utilizó la medición realizada en
+la intersección de Ruta C-35 (Avenida Monseñor Miguel Lemeür) con Luis Villarroel, ejecutada
+el día Jueves 3 de diciembre de 2015; y la medición realizada en la intersección de Ruta C-
+397 con Camino interno sin rol, el día martes 8 de septiembre de 2015, ambas mediciones se
+realizaron entre 7:00 y 21:00 horas.5
+
+La ubicación de los puntos para periodizar se expone a continuación en la Figura 5-1.
+
+
+
+
+5
+    Cabe señalar que el registro de las mediciones realizadas en el contexto de este estudio se presentan en el numeral 5.2.2 del
+    Anexo 3.17-A Caracterización Vial.
+
+4840-0000-MA-EIA-001_1                                                                                               Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                                                  Página 17 de 65
+                                   Figura 5-1: Puntos de periodización
+
+
+
+
+                                            Fuente: Ingeniar, 2016.
+
+
+Para el análisis, se consideró la transformación del flujo vehicular medido a “Vehículos
+Equivalentes” utilizando para tales fines la siguiente tabla.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                            Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                               Página 18 de 65
+                                        Tabla 5-1: Factores de equivalencia
+                                                                            Factor de
+                                       Tipo de Vehículos
+                                                                           Equivalencia
+                                   Vehículos Livianos y Taxis                    1,00
+                                   Taxi Colectivo                                1,35
+                                   Taxi buses                                    1,65
+                                   Buses                                         2,00
+                                   Camiones 2 ejes                               2,00
+                                   Camiones de más de 2 ejes                     2,50
+                         Coeymans y Neely (1984; Gibson Saavedra y Spoerer (1982) en SECTRA (1988).
+
+
+En la siguiente figura se exponen los movimientos utilizados para la periodización de la
+intersección de Ruta C-35 con Luis Villarroel.
+
+      Figura 5-2: Diagrama de los movimientos vehiculares utilizados para periodizar
+                        intersección de Ruta C-35 con Luis Villarroel
+
+
+
+
+                                       Fuente: Ingeniar, 2016 sobre la base de Google Earth.
+
+
+El histograma que se presenta a continuación muestra la distribución del flujo vehicular medido
+para los movimientos directos registrados en la intersección de Ruta C-35 con Luis Villarroel.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                   Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                                      Página 19 de 65
+                                                Figura 5-3: Histograma de Flujos Ruta C-35 (Veq / H).
+
+                                                    900
+
+                                                    800
+
+                                                    700
+
+
+
+
+                       Vehìculos Equivalentes
+                                                    600
+
+                                                    500
+
+                                                    400
+
+                                                    300
+
+                                                    200
+
+                                                    100
+
+                                                      0
+
+
+
+
+                                                                                     Hora
+                                                Fuente: Ingeniar, 2016 a partir de datos recopiladas por AMYT (2015).
+
+Conforme a lo esquematizado en la figura anterior, el período más relevante para la
+intersección en términos de flujo vehicular corresponde al período punta mañana, el que se
+desarrolla en torno a las 08:00 horas.
+
+Complementario a lo anterior, y para determinar con mayor grado de detalle la hora punta, se
+presenta la siguiente tabla que detalla los flujos máximos por hora.
+
+                                                Figura 5-4: Periodización de flujos Ruta C-35 (Veq / H).
+                                                                       Hora                       Veq/h
+                                                                   07:00 - 08:00                   625
+                                                                   07:15 - 08:15                   776
+                                                                   07:30 - 08:30                   788
+                                                                   07:45 - 08:45                   828
+                                                                   08:00 - 09:00                   791
+                                                                   08:15 - 09:15                   713
+                                                                   08:30 - 09:30                   674
+                                                                   08:45 - 09:45                   580
+                                                                   09:00 - 10:00                   556
+                                                                   09:15 - 10:15                   556
+                                                                        Figura: Ingeniar, 2016.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                                     Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                                                        Página 20 de 65
+Conforme a la tabla anterior se concluye que la hora más cargada para la intersección de Ruta
+C-35 (Av. Monseñor Miguel Lemeur) con Luis Villarroel se registra entre las 7:45 a 8:45 horas.
+
+En la siguiente figura se expone el diagrama de los movimientos utilizados para la
+periodización del empalme de las Ruta C-397 con Camino sin rol.
+
+      Figura 5-5: Diagrama de los movimientos vehiculares utilizados para periodizar
+                       intersección de Ruta C-397 con Camino sin rol
+
+
+
+
+                                   Fuente: Ingeniar, 2016 sobre la base de Google Earth.
+
+
+A continuación se muestra el histograma de flujos del empalme de Ruta C-397 con Camino
+interno sin rol.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                        Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                           Página 21 de 65
+                                 Figura 5-6: Histograma de Flujos Ruta C-397 (Veq / Hora).
+
+
+                                                350
+
+
+                                                300
+
+
+                                                250
+
+
+
+
+                       Vehìculos Equivalentes
+                                                200
+
+
+                                                150
+
+
+                                                100
+
+
+                                                 50
+
+
+                                                  0
+
+
+
+
+                                                                                    Hora
+                                                Fuente: Ingeniar, 2016 a partir de datos recopilados por AMYT (2015).
+
+
+Conforme a lo esquematizado en la figura anterior, el período más relevante para el empalme
+en términos de flujo vehicular corresponde al período punta mañana, el que se desarrolla en
+torno a las 07:00 horas.
+
+De manera complementaria, y para determinar con mayor grado de detalle la hora punta, se
+presenta la siguiente tabla que detalla los flujos máximos por hora.
+
+                       Figura 5-7: Periodización de flujo de Ruta C-397 (Veq/Hora)
+                                                                    Hora                          Veq/h
+                                                                07:00 - 08:00                      312
+                                                                07:15 - 08:15                      278
+                                                                07:30 - 08:30                      274
+                                                                07:45 - 08:45                      224
+                                                                08:00 - 09:00                      227
+                                                                08:15 - 09:15                      229
+                                                                08:30 - 09:30                      219
+                                                                08:45 - 09:45                      228
+                                                                09:00 - 10:00                      234
+                                                                09:15 - 10:15                      232
+                                                                       Fuente: Ingeniar, 2016.
+
+
+Se concluye que la hora de mayor demanda para el periodo punta mañana se desarrolla entre
+las 07:00 a 08:00 horas.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                                     Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                                                        Página 22 de 65
+A modo de resumen se presenta la siguiente tabla con los periodos más cargados6 para cada
+punto analizado.
+
+                                     Tabla 5-2: Periodos de mayor demanda
+       PC                              Intersección o Empalme                                          Hora Punta
+        1        Ruta C-35 (Av. Monseñor Miguel Lemeur) con Luis Villarroel                       7:45        a       8:45
+        2                           Ruta C-397 con Camino sin rol                                 7:00        a       8:00
+                                                    Fuente: Ingeniar, 2016.
+
+
+
+5.2         CORTES TEMPORALES
+
+El Proyecto, que considera continuar con la operación actual, contempla la puesta en marcha
+para el primer semestre del año 2018, una vez obtenida la aprobación ambiental y los permisos
+sectoriales pertinentes. El término de la fase de operación se estima para fines del año 2022.
+
+De este modo, se han considerado establecer dos cortes temporales en los que se evaluará
+el impacto del Proyecto. El primer corte temporal será el año 2019, correspondiente a un año
+después que el Proyecto se encuentre operando completamente y el segundo corte temporal
+será al finalizar la fase de operación, es decir, el año 2022.
+
+
+5.3         TASAS DE CRECIMIENTOS VEHICULAR
+
+Para efectos de proyección del flujo vehicular se utilizaron las tasas de crecimiento
+recomendadas por SECTRA (1998)7, las que se presentan en la siguiente tabla:
+
+                            Tabla 5-3: Tasa de Crecimiento por Tipo de Vehículo
+                                    Tipo de Vehículo                          Tasa Crecimiento Anual
+                                                                                        (%)
+                   Vehículos Livianos                                                   6.5
+                   Transporte Público (buses y taxis colectivos)                        2.5
+                   Camiones de 2 ejes                                                    2
+                   Camiones de + 2 ejes                                                 5.5
+                                                 Fuente: SECTRA (1998).
+
+
+
+
+6
+    Se presenta y analiza el período de mayor demanda vehicular del entorno, es decir, el período Punta Mañana, toda vez que ello
+    permite asegurar que si en dicho período (Punta Mañana) no se verifica impacto, en los períodos de menor demanda tampoco
+    ocurrirá éste.
+7
+    SECTRA (1998) Metodología Normalizada para EI/ST
+
+4840-0000-MA-EIA-001_1                                                                                               Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                                                  Página 23 de 65
+6     ANÁLISIS DEL ESCENARIO BASE Y CON PROYECTO
+
+En los apartados siguientes se analiza el Escenario Base, en términos de su Oferta Vial, y
+asimismo, se presenta un Diagnóstico para el Escenario con Proyecto.
+
+Se entenderá como Escenario Base, al flujo vial y oferta vial presente en el área de influencia
+del Proyecto, proyectado al año de modelación, definido con anterioridad en el apartado 5.2.
+Cabe señalar, que el flujo vial esperable en éste escenario corresponde al flujo vial medido y
+presentado en Anexo 3.17-A Caracterización Vial, proyectado al año de corte a partir de las
+tasas de crecimiento vehicular enunciadas en el numeral 5.3. La oferta vial del escenario base
+(futura), por su parte, estará dado por las condiciones de la infraestructura vial al año de corte.
+En el caso de proyectarse obras o cambios de operación en alguno de los puntos modelados,
+y que éstos se encuentren operativos en alguno de los años de corte, deberán ser
+considerados como parte de la oferta vial del escenario base.
+
+
+6.1     OFERTA VIAL FUTURA
+
+A fin de evaluar el comportamiento vehicular futuro, se deben considerar los proyectos
+aprobados que consideran intervenciones en la infraestructura vial existente, y que deberán
+ser analizados en la evaluación de impactos viales del Proyecto.
+
+Dentro de los principales proyectos que consideran cambios en la operación vial se considera:
+
+
+6.1.1      Mejoramiento Pasada Urbana por Paipote, Región Atacama
+
+El Proyecto se encuentra en la etapa de estudio de pre-inversión. El principal objetivo de este
+proyecto es mejorar las condiciones de transitabilidad y conectividad de la Ruta 31-CH en su
+paso por la localidad de Paipote y su intersección con la ruta C-35.
+
+El proyecto considera la implementación de un enlace a desnivel tipo trompeta, en el cruce de
+la Av. Copayapu con la Ruta 31-CH. Además, se proyectan futuras pasarelas u otras medidas
+de resguardo para los peatones.
+
+La estructura tiene una longitud de 56 metros y contempla dos estribos de muros TEM y una
+cepa central del tipo columna de 1 metro de diámetro. El diseño del enlace se proyectó con
+una pista por sentido.
+
+Cabe señalar que como se trata de un proyecto en etapa de pre-inversión, aún no se tiene una
+fecha estimada de inicios de las obras.
+
+En la siguiente figura se presenta el planteamiento conceptual de dicho Proyecto.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                    Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                       Página 24 de 65
+                             Figura 6-1: Planteamiento Conceptual del Proyecto
+
+
+
+
+                                      Fuente: Dirección de Vialidad, MOP 2015.
+
+
+
+6.1.2      Variante C-35
+
+Conforme a lo informado por la Dirección Regional de Vialidad, está en desarrollo el proyecto
+de un by-pass la Ruta C-35 por el poniente del Valle, desde el Enlace Quebrada Meléndez,
+con esta misma al final del área urbana de Tierra Amarilla, en el sector denominado Algarrobo.
+El proyecto vial ya cuenta con Ingeniería definitiva, y a continuación se detallan mayores
+antecedentes respecto de las obras consideradas.
+
+El trazado inicia en el sector del Enlace de Quebrada Meléndez y aprovecha en gran medida
+los ramales existentes que permiten el ingreso al sector urbano de Tierra Amarilla. Además se
+consideran dos nuevos ramales, de modo tal de permitir todos los cruces y virajes, en sentido
+norte-sur.
+
+El trazado cruza el cauce del Río Copiapó, a través de un puente (Puente Tierra Amarilla)
+diseñado acorde a las condiciones de suelo e hidráulicas y de la geometría del camino,
+considerando un alineamiento en la posición más favorable para atravesar los árboles de la
+ribera izquierda de la caja del río, con el mínimo posible de afectación. Posteriormente el
+trazado del By-Pass se desarrolla por el lado poniente del valle del Copiapó, cercano al cordón
+montañoso que delimita dicho valle.
+
+En el Dm 0.980 se genera una salida que comunica con la Mina Alcaparrosa, para aquellos
+vehículos que vienen desde Copiapó.
+
+
+4840-0000-MA-EIA-001_1                                                                 Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                    Página 25 de 65
+A unos 2.000 metros el inicio de la variante, el trazado se eleva para generar el Paso Superior
+Alcaparrosa, con el objeto de permitir la interconexión de toda la vialidad interior existente,
+evitando así que el nuevo by-pass deje sin conexión con los caminos existentes, ya que ellos
+dan tránsito a actividades mineras ubicadas en el sector.
+
+En el Dm. 3.300 se genera un paso superior, denominado Paso Superior Eladio Rojas, debido
+a la cercanía con el Estadio del mismo nombre. Este paso superior cumple funciones similares
+a las descritas en el paso superior anterior, ya que se genera una conexión con la Ruta C-397,
+al interior de Tierra Amarilla. En este mismo paso superior se presenta una salida (Salida
+Candelaria) que permite el acceso a las instalaciones de la Minera Candelaria.
+
+Entre los Dm. 4.200 y 4.760 se proyecta una calle de servicio que permite dar continuidad a la
+calle existente. Además, en el primer punto (Dm 4.200) se considera una incorporación a la
+variante desde una calle aledaña al cementerio de Tierra Amarilla. Y en el segundo punto (Dm.
+4.760) se proyecta un paso superior (Paso Superior Mina Carola) que permite el tránsito desde
+Tierra Amarilla a las instalaciones de la Minera Atacama-Kozan y desde la Ruta C-397 hacia
+Tierra Amarilla y la Mina Carola. Las instalaciones de esta última se encuentran a la vera del
+cerro, lo que hace necesario llevar el trazado hacia el oriente cruzando los predios agrícolas,
+para unirse finalmente a la Ruta C-35 en el sector de Algarrobo en el Dm 7.698,852. Previo a
+esto, el trazado cruza el Rio Copiapó por un puente de una luz aproximada de 40 metros
+(Puente Algarrobo), en los Dm. 7.180 y 7.200 respectivamente.
+
+Al unirse con la ruta existente se proyecta el Paso Inferior Ruta C-35, en donde esta última
+eleva su pista derecha (tránsito norte-sur) incorporándose a la variante por la izquierda a través
+de una pista de aceleración. Ahora bien, viniendo del sur, la variante incorpora una salida hacia
+Tierra Amarilla, manteniendo las dos pistas por calzada. Además se consideran dos retornos,
+tanto al norte como al sur del enlace Algarrobo, por la Ruta C-35.
+
+Dentro del contexto del área de influencia definida para el presente Proyecto, y considerando
+las intersecciones y empalmes analizados, se considera como relevante presentar las obras
+consideradas en los siguientes puntos:
+
+          P.S. Alcaparrosa, Dm. 1.964,51: El paso superior permite la conectividad desde Tierra
+           Amarilla a las instalaciones mineras ubicadas al poniente de la ciudad.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                    Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                       Página 26 de 65
+                                      Figura 6-2: Paso Superior Alcaparrosa
+
+
+
+
+                                   Fuente: Estudio de Ingeniería Variante C-35, MOP (2016).
+
+          P.S. Eladio Rojas, Dm. 3.610,000: este paso permite la conexión entre Tierra Amarilla
+           y las instalaciones de la Minera Atacama-Kozan y Candelaria. Además permite acceder
+           a la Ruta C-397 que va de Tierra Amarilla a la Ruta 5. Junto con lo anterior y debido al
+           alto flujo que transita de Copiapó a las instalaciones de la Mina Candelaria se
+           contempla un acceso.
+
+                                      Figura 6-3: Paso Superior Eladio Rojas
+
+
+
+
+                                   Fuente: Estudio de Ingeniería Variante C-35, MOP (2016).
+
+
+
+4840-0000-MA-EIA-001_1                                                                           Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                              Página 27 de 65
+Respecto a los plazos involucrados en el proyecto vial en comento, la construcción se estima
+iniciar el 2017 (expropiaciones). Estimándose su entrada en operación para el año 2020.
+
+Finalmente, cabe señalar que el proyecto correspondiente a la Variante C-35, no modifica la
+geometría de las intersecciones que serán modeladas en la sección 7 del presente documento.
+
+
+6.2     DEMANDA VEHICULAR DEL PROYECTO
+
+La estimación de viajes para la fase de operación se realizó con base en los antecedentes
+aportados por el titular.
+
+Cabe señalar que la estimación se realizó considerando escenarios pesimistas tanto de
+generación/atracción, distribución y aprovechamiento del recurso de transporte, con el
+propósito de establecer un escenario de análisis exigente.
+
+A partir de la información presentada en la sección 5.3 se estimó el flujo vehicular hora del
+Proyecto. A continuación se expone el flujo estimado para la fase de operación del Proyecto.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                               Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                  Página 28 de 65
+                                                  Tabla 6-1: Flujo Estimado Fase de Operación del Proyecto
+                                                     ACTUAL                                     ACTUAL + PROYECTO                                   INCREMENTO
+             Flujos
+                                   Viajes/mes       Viajes/día        Viajes/hr      Viajes/mes       Viajes/día        Viajes/hr      Viajes/mes    Viajes/día    Viajes/hr
+
+ Transporte de mineral
+ Tramo Mina Alcaparrosa –
+                                     2.010              67                3             2.100             70                 3              90           3              1
+ Mina Candelaria
+ Tramo Mina Santos – Mina
+                                      330               11                1               -                -                 -               -           -              -
+ Alcaparrosa
+ Tramo Mina Santos – Mina
+                                       -                 -                -             1.200             32                 3               -          32              3
+ Candelaria
+ Transporte de personal, residuos e insumos
+ Camiones (agua potable,
+ humectación, insumos y               720               24                2              720              24                 2               -           -              -
+ residuos)
+ Buses           (transporte
+                                      420               14                5              450              15                 5              30           1              1
+ personal)
+ Vehículos           livianos
+ (automóviles, camionetas y          4.500             150                6             4.560             152                6              60           2              1
+ furgones)
+ Total Flujos Proyecto                                 266                                                293                                           27              6
+                                           Fuente: Ingeniar, 2017 a partir de antecedentes descritos en el Capítulo 1 Descripción del Proyecto.
+
+
+De acuerdo a la tabla anterior, el Proyecto incrementará un total de 6 veh/hr a la red de transporte actual.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                                                                                Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                                                                                                  Página 29 de 65
+6.3     DIAGNÓSTICO ESCENARIO CON PROYECTO
+
+El Proyecto Continuidad Operacional Mina Alcaparrosa considera continuar con la operación
+actual, contempla la puesta en marcha para el primer semestre del año 2018, una vez obtenida
+la aprobación ambiental y los permisos sectoriales pertinentes. El término de la fase de
+operación se estima para fines del año 2022.
+
+De este modo, se establecieron dos cortes temporales en los que se evaluó el impacto del
+Proyecto. El primer corte temporal fue el año 2019, correspondiente a un año después que
+el proyecto se encuentre operando completamente y el segundo corte temporal se definió
+al finalizar la fase de operación, es decir, el año 2022.
+
+De acuerdo a la estimación de la demanda, el Proyecto generará para el período de la
+operación un total de 27 viajes/día y con un máximo de 6 viajes/hora.
+
+Se espera que los puntos que concentren mayor número de viajes desde o hacia el Proyecto
+sean las intersecciones de Margarita Rocco con acceso 3 a Mina Alcaparrosa, Ruta C-35
+(Avenida Monseñor Miguel Lémur) con Luis Villarroel y el empalme de Ruta C-397 con Camino
+sin rol denominado para efecto de este proyecto como “Camino Interno”, por lo tanto, en el
+capítulo siguiente se cuantificará el incremento en las demoras en dichas intersecciones o
+empalmes y se analizará alguna medida tendiente a minimizar su impacto en caso de
+verificarse algún detrimento significativo de los indicadores de rendimiento en dichos puntos.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                   Página 30 de 65
+7     MODELACIÓN MICROSCÓPICA
+
+7.1     ASPECTOS GENERALES
+
+Se modelaron tres intersecciones con la vialidad pública que serán utilizadas por el proyecto
+durante la fase de la operación de éste, correspondientes a Margarita Rocco con acceso 3 a
+Mina Alcaparrosa (1), Ruta C-35 (Avenida Monseñor Miguel Lemeür) con Luis Villarroel (2) y
+el empalme de Ruta C-397 con Camino sin rol (3), en términos gráficos, las intersecciones
+modeladas pueden ser apreciadas en la siguiente figura.
+
+                              Figura 7-1: Emplazamiento Puntos de Modelación.
+
+
+
+
+                                              Fuente: Ingeniar, 2017.
+
+
+
+4840-0000-MA-EIA-001_1                                                               Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                  Página 31 de 65
+Las 3 intersecciones corresponden a cruces de prioridad y se encuentran regulados por señal
+Pare.
+
+La modelación se llevó a cabo a través de SIDRA INTERSECTION 6.0, considerando que las
+intersecciones señaladas son aisladas. En el Apéndice 4-E.1 se encuentran las salidas y en el
+Acápite 4-E.1.1 se presentan las corridas del respectivo modelo.
+
+Se modelaron tres escenarios, a saber:
+
+          Escenario Actual (2015) (SA 2015). Esta situación considera modelar el flujo actual
+           (mediciones realizadas en terreno).
+          Escenario Base (2019 y 2022) (SB 2019 y SB 2022). Esta situación considera modelar
+           el flujo actual proyectado según las tasas de crecimiento vehicular definidas
+           previamente, al corte temporal año 2019 correspondiente al segundo año de operación
+           del proyecto y corte temporal año 2022 asociado a la fase de operación del proyecto.
+          Escenario con Proyecto (2019 y 2022) (SCP 2019 y SCP 2022). Esta situación es
+           similar al escenario base (2019 y 2022), pero contempla modelar el sistema incluyendo
+           el flujo generado y atraído por la operación del proyecto, considerando las proyecciones
+           de flujo informadas por el Titular. Los viajes se asignaron conforme a la distribución de
+           rutas expuesta en la estimación de la demanda.
+
+Finalmente, se modeló el período con mayor concentración vehicular en cada punto de interés,
+para el empalme de Ruta C-397 con Camino interno sin rol, el horario más cargado se definió
+entre las 07:00 y 08:00 horas y para la intersecciones de Margarita Rocco con acceso 3 a Mina
+Alcaparrosa y Ruta C-35 (Avenida Monseñor Miguel Lemeür) con Luis Villarroel, el horario más
+cargado se definió entre las 07:45 a 08:45 horas, estas dos últimas intersecciones tienen el
+mismo periodo de análisis, debido a que se encuentran a una distancia muy cercana. Todo lo
+anterior, conforme a lo definido en el apartado 5.1 del presente informe.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                      Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                         Página 32 de 65
+7.2       INDICADORES DE MODELACIÓN
+
+Los indicadores de tránsito obtenidos de la modelación SIDRA fueron:
+      •    Grado de Saturación, X (%): Equivale al flujo vehicular (veh/h) que pasa por una pista,
+           dividido por su capacidad (veh/h). Cabe mencionar que una pista que presenta un
+           grado de saturación superior al 90% se califica como saturada.
+      •    Longitud de Cola Promedio, LC (veh): Equivale al promedio de las colas formadas en
+           una pista.
+      •    Demora Promedio, DP (seg): Equivale al tiempo promedio que demoran los vehículos
+           en pasar por una intersección.
+      •    Capacidad de Reserva, QR (veh/h): Es igual al 90% de la capacidad de una pista
+           menos el flujo que circula por ésta.
+      •    Índice de Rendimiento, IR (UM/h): Es una medida que combina el tiempo de viaje, las
+           paradas y las colas en un solo indicador.
+La capacidad de reserva se calculó conforme a la siguiente expresión:
+                      Qri = 0,9 Qoi – qoi
+Dónde:
+Qri : capacidad de reserva del acceso i (veh/h o veq/h)
+Qoi : capacidad del acceso i (veh/h o veq/h)
+qoi : flujo del acceso i (veh/h o veq/h)
+
+
+7.3       MODELACIÓN
+
+7.3.1      Intersecciones de Modelación
+
+Tal como se ha señalado, se modelaron las intersecciones de Margarita Rocco con acceso 3
+a Mina Alcaparrosa, Ruta C-35 (Avenida Monseñor Miguel Lemeür) con Luis Villarroel y el
+empalme de Ruta C-397 con Camino interno sin rol denominado para efecto de este Proyecto
+como “Camino Interno”, cuyos esquemas arrojados por SIDRA se presentan a continuación:
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                    Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                       Página 33 de 65
+ Figura 7-2: Esquema Intersección Modelada de Margarita Rocco con acceso 3 a Mina
+                                   Alcaparrosa.
+
+
+
+
+                                   Fuente: Ingeniar, 2016. A partir de Modelación SIDRA.
+
+
+    Figura 7-3: Esquema Intersección Modelada Ruta C-35 (Avenida Monseñor Miguel
+                              Lemeür) con Luis Villarroel.
+
+
+
+
+                                   Fuente: Ingeniar, 2016. A partir de Modelación SIDRA.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                        Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                           Página 34 de 65
+           Figura 7-4: Esquema Empalme Modelado a Ruta C-397 con Camino sin rol.
+
+
+
+
+                                      Fuente: Ingeniar, 2016. A partir de Modelación SIDRA.
+
+
+
+7.3.2       Flujos Vehiculares
+
+A partir de los supuestos anteriores, los viajes (veh/hora) para los escenarios actual (SA 2015),
+base (SB 2019, SB 2022) y con proyecto (SCP 2019, SCP 2022), desagregados por
+movimiento, intersección y escenario, se presentan en la siguiente figura. Debajo de cada valor
+de flujo, se incluye el porcentaje de vehículos pesados. Cabe mencionar que los viajes del
+escenario actual se obtuvieron a partir de las mediciones de flujos, mientras que los flujos del
+escenario base se obtuvieron aplicando tasas de crecimiento anual sobre el escenario actual8.
+
+
+
+
+8
+    Se utilizaron las tasas de crecimiento de SECTRA (1998).
+
+4840-0000-MA-EIA-001_1                                                                           Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                              Página 35 de 65
+Figura 7-5: Flujos Margarita Rocco con acceso 3 a Mina Alcaparrosa años 2015, 2019 y
+                                     2022 (veh/h)
+                                             Situación Actual
+
+
+
+
+                     Situación Base (2019)                      Situación con Proyecto (2019)
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                         Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                            Página 36 de 65
+                    Situación Base (2022)                                 Situación Con Proyecto (2022)
+
+
+
+
+                                   Fuente: Ingeniar, 2016. A partir de Modelación SIDRA.
+
+
+   Figura 7-6: Flujos Vehiculares Ruta C-35 con Luis Villarroel años 2015, 2019 y 2022
+                                         (veh/h)
+                                               Situación Actual (2015)
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                       Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                                          Página 37 de 65
+                     Situación Base (2019)                                Situación con Proyecto (2019)
+
+
+
+
+                     Situación Base (2022)                                Situación Con Proyecto (2022)
+
+
+
+
+                                   Fuente: Ingeniar, 2016. A partir de Modelación SIDRA.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                       Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                                          Página 38 de 65
+ Figura 7-7: Flujos Vehiculares Modelados Ruta C-397 con Camino interno sin rol años
+                               2015, 2019 y 2022 (veh/h).
+                                             Situación Actual (2015)
+
+
+
+
+                     Situación Base (2019)                         Situación con Proyecto (2019)
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                                   Página 39 de 65
+                     Situación Base (2022)                                Situación Con Proyecto (2022)
+
+
+
+
+                                   Fuente: Ingeniar, 2016. A partir de Modelación SIDRA.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                   Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                                      Página 40 de 65
+7.4     RESULTADOS ESCENARIO ACTUAL, BASE Y CON PROYECTO
+
+Para cada intersección se calculó el índice de rendimiento (IR), la demora máxima promedio
+(DP), la longitud de cola máxima promedio (LC), el grado de saturación (X) y la capacidad de
+reserva (QR).
+
+                 Tabla 7-1: Indicadores globales por situación (2015, 2019 y 2022).
+                                   Margarita Rocco con Acceso 3 a Mina Alcaparrosa
+                                               Punta Mañana 07:45 - 08:45
+            Parámetro              SA (2015)    SB (2019) SCP (2019) SB (2022)         SCP (2022)
+            IR (UM/h)                 9,7          14,0        14,6          16,4        17,0
+             DP (seg)                 2,0           3,1         3,4           3,6         3,9
+             LC (veh)                  1             2           2             3           3
+              X (%)                  21%           29%         29%           34%         34%
+             Q (veh/h)              1.701          1.541      1.523         1.416        1.403
+                                   Ruta C-35 (Av. Miguel Lemeür) con Luis Villarroel
+                                               Punta Mañana 07:45 - 08:45
+            Parámetro              SA (2015)    SB (2019) SCP (2019) SB (2022)         SCP (2022)
+            IR (UM/h)                18,6          28,3        29,6          37,3        40,1
+             DP (seg)                 3,6           6,2         6,7           9,1        10,3
+             LC (veh)                  2             4           4             6           6
+              X (%)                  27%           37%         42%           60%         69%
+             Q (veh/h)              2.156          1.808      1.446          729          459
+                                          Ruta C-397 con Camino interno sin rol
+                                               Punta Mañana 07:00 - 08:00
+            Parámetro              SA (2015)    SB (2019) SCP (2019) SB (2022)         SCP (2022)
+            IR (UM/h)                 5,2           7,7         7,9           8,7         8,9
+             DP (seg)                 3,0           3,2         3,3           3,2         3,3
+             LC (veh)                  0             0           0             1           1
+              X (%)                   8%           11%         12%           13%         14%
+             Q (veh/h)              2.563          2.486      2.426         2.344        2.291
+                                                   Fuente: Ingeniar, 2016.
+
+
+De acuerdo al cálculo de los índices globales para la intersección Margarita Rocco con Acceso
+3 a Mina Alcaparrosa, los resultados muestran niveles bajos de congestión para situación
+actual, base y con Proyecto, tanto para el corte temporal 2019 como para 2022, para este
+último se diagnostica el mayor grado de saturación llegando a 34% para los escenarios base
+y con proyecto año 2022, sin embargo se encuentra muy por debajo del nivel que indica
+congestión (90%), y con tiempos de demora promedio muy bajos que casi no cambian para la
+situación con proyecto en los dos cortes temporales.
+
+La intersección de Ruta C-35 (Av. Miguel Lemeür) con Luis Villarroel muestra un grado de
+saturación del 69% en el escenario con Proyecto año 2022, este grado de saturación se
+encuentra en un rango de flujo estable, permitiendo que el tráfico circule de forma fluida
+generando una demora promedio de 10,3 segundos, la cual se considera como un tiempo de
+demora aceptable.
+
+
+
+4840-0000-MA-EIA-001_1                                                                            Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                               Página 41 de 65
+Para el empalme de Ruta C-397 con Camino interno sin rol, los índices muestran una situación
+altamente favorable en todos los escenarios modelados, donde se muestra en el escenario
+con proyecto 2022 con un grado de saturación de 14% y una capacidad de reserva de 2.291
+veh/hr. Además, presenta tiempos de demora muy bajos que casi no cambian para la situación
+con Proyecto en los dos cortes temporales analizados.
+
+A continuación se presenta la demora promedio, la longitud de cola promedio, el grado de
+saturación y la capacidad de reserva de manera desagregada por pistas. La nomenclatura de
+movimientos reportada por el modelo SIDRA proviene del inglés donde T=Thru (Movimiento
+directo), R = Right (a la derecha) y L = Left (izquierda), para cada pista se indica el o los
+movimientos permitidos.
+
+  Tabla 7-2: Resultados por acceso Margarita Rocco con Acceso 3 a Mina Alcaparrosa
+                         Margarita Rocco con Acceso 3 a Mina Alcaparrosa
+                                            SA (2015)
+             Calle                Acceso    Mov DP (seg) LC (veh) X (%)        QR (veh / h)
+       Margarita Rocco               Sur    TRL        1,5       1       12%     1.047
+  Acceso 3 a Mina Alcaparrosa     Poniente  TRL       11,5       0        2%       539
+       Margarita Rocco              Norte   TRL        1,3       1       21%     1.064
+         Luis Villarroel           Oriente  TRL       12,6       0        3%       478
+                                            SB (2019)
+             Calle                Acceso    Mov DP (seg) LC (veh) X (%)        QR (veh / h)
+       Margarita Rocco               Sur    TRL        2,4       1       17%       997
+  Acceso 3 a Mina Alcaparrosa     Poniente  TRL       14,0       0        5%       389
+       Margarita Rocco              Norte   TRL        2,0       2       29%       942
+         Luis Villarroel           Oriente  TRL       15,5       0        8%       332
+                                           SCP (2019)
+             Calle                Acceso    Mov DP (seg) LC (veh) X (%)        QR (veh / h)
+       Margarita Rocco               Sur    TRL        2,4       1       17%       997
+  Acceso 3 a Mina Alcaparrosa     Poniente  TRL       15,9       0        7%       328
+       Margarita Rocco              Norte   TRL        2,0       2       29%       942
+         Luis Villarroel           Oriente  TRL       16,9       0       10%       297
+                                            SB (2022)
+             Calle                Acceso    Mov DP (seg) LC (veh) X (%)        QR (veh / h)
+       Margarita Rocco               Sur    TRL        3,1       1       19%       992
+  Acceso 3 a Mina Alcaparrosa     Poniente  TRL       15,8       0        6%       317
+       Margarita Rocco              Norte   TRL        2,4       3       34%       885
+         Luis Villarroel           Oriente  TRL       17,6       0       10%       269
+                                           SCP (2022)
+             Calle                Acceso    Mov DP (seg) LC (veh) X (%)        QR (veh / h)
+       Margarita Rocco               Sur    TRL        3,1       1       19%       992
+  Acceso 3 a Mina Alcaparrosa     Poniente  TRL       18,2       0        9%       262
+       Margarita Rocco              Norte   TRL        2,4       3       34%       885
+         Luis Villarroel           Oriente  TRL       19,1       0       13%       236
+                                      Fuente: Ingeniar, 2016.
+
+
+
+4840-0000-MA-EIA-001_1                                                               Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                  Página 42 de 65
+La Tabla 7-2 expone los resultados obtenidos por cada acceso de la intersección de Margarita
+Rocco con Acceso 3 a Mina Alcaparrosa, a partir de esta se diagnostica un bajo nivel de
+congestión para los accesos de la intersección en todos los escenarios modelados. Para el
+escenario con proyecto año 2022 los accesos Sur y Norte de la intersección expuesta en la
+Tabla 7-2 son los que presentan un mayor flujo vehicular y alcanzan un grado de congestión
+de 19% y 34% respectivamente; el acceso Oriente es el que tiene un mayor tamaño de demora
+promedio con una extensión de 19,1 segundos, mientras que los accesos Sur y Norte muestran
+demoras inferiores a los 4 segundos, en general los indicadores muestran que la intersección
+mantendrá un nivel operacional óptimo en los escenarios analizados.
+
+  Tabla 7-3: Resultados por acceso Ruta C-35 (Av. Miguel Lemeür) con Luis Villarroel.
+                                   Ruta C-35 (Av. Miguel Lemeür) con Luis Villarroel
+                                                      SA (2015)
+          Calle                       Acceso      Mov     DP (seg)    LC (veh)     X (%)   QR (veh/h)
+    Av. Miguel Lemeür                   Sur       TRL        2,2         2         21%       1.123
+      Luis Villarroel                Poniente     TRL       16,8         0           6%       284
+    Av. Miguel Lemeür                  Norte      TRL        2,3         2         27%       1.091
+      Luis Villarroel                 Oriente     TRL       13,2         1         16%        410
+                                                      SB (2019)
+          Calle                       Acceso      Mov     DP (seg)    LC (veh)     X (%)   QR (veh/h)
+    Av. Miguel Lemeür                   Sur       TRL        3,9         3         28%       1.014
+      Luis Villarroel                Poniente     TRL       25,5         1         17%        143
+    Av. Miguel Lemeür                  Norte      TRL        3,9         4         37%        906
+      Luis Villarroel                 Oriente     TRL       20,2         2         37%        186
+                                                     SCP (2019)
+          Calle                       Acceso      Mov     DP (seg)    LC (veh)     X (%)   QR (veh/h)
+    Av. Miguel Lemeür                   Sur       TRL        3,9         3         28%       1.014
+      Luis Villarroel                Poniente     TRL       29,3         1         22%        120
+    Av. Miguel Lemeür                  Norte      TRL        3,9         4         37%        906
+      Luis Villarroel                 Oriente     TRL       22,5         2         42%        154
+                                                      SB (2022)
+          Calle                       Acceso      Mov     DP (seg)    LC (veh)     X (%)   QR (veh/h)
+    Av. Miguel Lemeür                   Sur       TRL        5,6         4         32%        965
+      Luis Villarroel                Poniente     TRL       39,1         1         29%         78
+    Av. Miguel Lemeür                  Norte      TRL        5,4         6         43%        793
+      Luis Villarroel                 Oriente     TRL       31,9         3         60%         76
+                                                     SCP (2022)
+          Calle                       Acceso      Mov     DP (seg)    LC (veh)     X (%)   QR (veh/h)
+    Av. Miguel Lemeür                   Sur       TRL        5,6         4         32%        965
+      Luis Villarroel                Poniente     TRL       46,4         1         37%         60
+    Av. Miguel Lemeür                  Norte      TRL        5,4         6         43%        793
+      Luis Villarroel                 Oriente     TRL       39,1         4         69%         49
+                                                  Fuente: Ingeniar, 2016.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                           Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                              Página 43 de 65
+Para la intersección de Ruta C-35 (Av. Miguel Lemeür) con Luis Villarroel, los indicadores
+confirman lo ya expuesto en los indicadores globales, mostrando un buen nivel de operación
+en todos los accesos para las situaciones actual, base y con Proyecto, en ambos cortes
+temporales revisados. El acceso Oriente del escenario con Proyecto (2022), es el acceso que
+muestra un mayor grado de saturación, llegando a 69%, sin embargo se encuentra por debajo
+del nivel que determina congestión (90%).
+
+    Tabla 7-4: Resultados por acceso Ruta C-397 con Camino sin rol (Camino interno)
+                                   Ruta C-397 con Camino interno sin rol
+                                                SA (2015)
+              Calle                   Acceso     Mov DP (seg) LC (veh)     X (%)   QR (veh/h)
+             C-397                    Oriente     TL       0,2         0    8%       1.069
+       Camino interno sin rol          Norte     RL        6,2         0    8%       1.062
+             C-397                   Poniente    TR        2,3         0    4%       1.092
+                                                SB (2019)
+              Calle                   Acceso     Mov DP (seg) LC (veh)     X (%)   QR (veh/h)
+             C-397                    Oriente     TL       0,3         0   11%       1.037
+       Camino interno sin rol          Norte     RL        6,5         0   11%        947
+             C-397                   Poniente    TR        2,6         0    6%       1.043
+                                                SCP (2019)
+              Calle                   Acceso     Mov DP (seg) LC (veh)     X (%)   QR (veh/h)
+             C-397                    Oriente     TL       0,3         0   11%       1.037
+       Camino interno sin rol          Norte     RL        6,6         0   12%        930
+             C-397                   Poniente    TR        2,9         0    7%       1.000
+                                                SB (2022)
+              Calle                   Acceso     Mov DP (seg) LC (veh)     X (%)   QR (veh/h)
+             C-397                    Oriente     TL       0,3         0   12%       1.045
+       Camino interno sin rol          Norte     RL        6,6         1   13%        915
+             C-397                   Poniente    TR        2,6         0    7%       1.047
+                                                SCP (2022)
+              Calle                   Acceso     Mov DP (seg) LC (veh)     X (%)   QR (veh/h)
+             C-397                    Oriente     TL       0,3         0   12%       1.045
+       Camino interno sin rol          Norte     RL        6,6         1   14%        899
+             C-397                   Poniente    TR        2,9         0    7%       1.003
+                                            Fuente: Ingeniar, 2016.
+
+
+En cuanto el empalme de Ruta C-397 con Camino sin rol (Camino interno) los indicadores por
+acceso muestran un buen nivel de operación en todos los escenarios modelados, los mayores
+niveles de saturación de colas y demoras se muestran en el Escenario con Proyecto (2022)
+alcanzando el 14%, como antes se mencionó estos niveles se encuentra muy por debajo del
+nivel que indica congestión (90%).
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                  Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                     Página 44 de 65
+Para complementar el análisis, la siguiente tabla presenta el análisis de capacidad de reserva,
+donde se expone la capacidad de reserva del Escenario Base (QR EB), el diferencial de flujo
+entre el Escenario con Proyecto y Base (qECP - qEB), el cuociente entre el diferencial de flujo y
+la capacidad de reserva ((qECP – qEB) / QR) y los grados de saturación asociados a los
+Escenarios Base y con Proyecto.
+
+                           Tabla 7-5: Capacidad de Reserva por Arco, Año 2019.
+                          Margarita Rocco con Acceso 3 a Mina Alcaparrosa
+                                                     QR SB      qSCP– qsb        (qSCP– qSB)/QR
+              Calle                 Acceso    Mov
+                                                     (veh/h)      (veh/h)             (%)
+        Margarita Rocco               Sur     TRL      997            0              0,00%
+    Acceso 3 Mina Alcaparrosa      Poniente   TRL      389            5              1,29%
+        Margarita Rocco              Norte    TRL      942            0              0,00%
+          Luis Villarroel           Oriente   TRL      332            5              1,50%
+                          Ruta C-35 (Av. Miguel Lemeür) con Luis Villarroel
+                                                     QR SB      qSCP– qsb        (qSCP– qSB)/QR
+              Calle                 Acceso    Mov
+                                                     (veh/h)      (veh/h)             (%)
+       Av. Miguel Lemeür              Sur     TRL     1.014           0              0,00%
+          Luis Villarroel          Poniente   TRL      143            5              3,49%
+       Av. Miguel Lemeür             Norte    TRL      906            0              0,00%
+          Luis Villarroel           Oriente   TRL      186            5              2,68%
+                               Ruta C-397 con Camino interno sin rol
+                                                     QR SB      qSCP– qsb        (qSCP– qSB)/QR
+              Calle                 Acceso    Mov
+                                                     (veh/h)      (veh/h)             (%)
+              C-397                 Oriente    TL     1.037           0              0,00%
+      Camino interno sin rol         Norte     RL      947            5              0,53%
+              C-397                Poniente    TR     1.043           4              0,38%
+                                            Fuente: Ingeniar, 2016.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                    Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                       Página 45 de 65
+                           Tabla 7-6: Capacidad de Reserva por Arco, Año 2022.
+                         Margarita Rocco con Acceso 3 a Mina Alcaparrosa
+                                                    QR SB      qSCP– qsb         (qSCP– qSB)/QR
+             Calle                Acceso     Mov
+                                                    (veh/h)      (veh/h)              (%)
+       Margarita Rocco               Sur     TRL      992            0               0,00%
+   Acceso 3 Mina Alcaparrosa      Poniente   TRL      317            5               1,58%
+       Margarita Rocco              Norte    TRL      885            0               0,00%
+         Luis Villarroel           Oriente   TRL      269            5               1,86%
+                         Ruta C-35 (Av. Miguel Lemeür) con Luis Villarroel
+                                                    QR SB      qSCP– qsb         (qSCP– qSB)/QR
+             Calle                Acceso     Mov
+                                                    (veh/h)      (veh/h)              (%)
+      Av. Miguel Lemeür              Sur     TRL      965            0               0,00%
+         Luis Villarroel          Poniente   TRL       78            6               7,71%
+      Av. Miguel Lemeür             Norte    TRL      793            0               0,00%
+         Luis Villarroel           Oriente   TRL       76            5               6,62%
+                              Ruta C-397 con Camino interno sin rol
+                                                    QR SB      qSCP– qsb         (qSCP– qSB)/QR
+             Calle                Acceso     Mov
+                                                    (veh/h)      (veh/h)              (%)
+             C-397                 Oriente    TL     1.045           0               0,00%
+     Camino interno sin rol         Norte     RL      915            5               0,55%
+             C-397                Poniente    TR     1.047           4               0,38%
+                                            Fuente: Ingeniar, 2016.
+
+
+La Tabla 7-5 y Tabla 7-6 grafican la diferencia de la capacidad de reserva entre el escenario
+base, con los flujos proyectados y el escenario con proyecto para los cortes temporales 2019
+y 2022 respectivamente.
+
+Según la metodología para la realización de estos estudios, si el aumento de flujo vehicular en
+un acceso entre el escenario base y el escenario con proyecto representa más del 20% de la
+capacidad de reserva base, es posible hablar de impactos efectivos en los casos donde esta
+condición se cumple.
+
+De esta manera, las intersecciones analizadas muestran que dicha condición no se cumple,
+dado que el mayor consumo de capacidad de reserva entre los escenarios base y con proyecto
+se da en el corte temporal del año 2022 en el acceso poniente de la intersección Ruta C-35
+(Av. Miguel Lemeür) con Luis Villarroel alcanza solo un 7,7%, estando muy por debajo del 20%
+indicado como límite para hablar de impactos efectivos sobre los flujos vehiculares.
+
+Finalmente cabe señalar que las salidas del Modelo y las corridas de éste se exponen en
+Apéndice 4-E.1: Salidas SIDRA y Acápite 4-E.1.1: Corridas SIDRA (archivo digital).
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                    Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                       Página 46 de 65
+7.5     SÍNTESIS MODELACIÓN TÁCTICA
+
+Como conclusión de la modelación táctica, sobre la base de la modelación SIDRA se establece
+que actualmente las intersecciones de Margarita Rocco con Acceso 3 a Mina Alcaparrosa,
+Ruta C-35 (Av. Miguel Lemeür) con Luis Villarroel y el empalme de Ruta C-397 con Camino
+interno sin rol, presentan buenos niveles de operación, con todos sus accesos en buenas
+condiciones para todos los escenarios modelados, en donde ninguno sobrepasa el grado
+práctico de saturación (90%).
+
+El cálculo de las diferencias de flujo entre el escenario base y el escenario con Proyecto
+expresado como porcentaje de la capacidad de reserva base para el año 2019 y 2022,
+muestran que en ningún acceso se supera el 20%, umbral indicativo de impactos.
+
+Por lo antes expuesto, se concluye que el Proyecto no generará impacto sobre las
+intersecciones analizadas. Dado el buen nivel de operación actual de éstas, se espera que
+puedan absorber sin problemas el flujo adicional que generará el Proyecto.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                             Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                Página 47 de 65
+8     NIVELES DE SERVICIO
+
+8.1     ASPECTOS GENERALES
+
+Para la determinación de los niveles de servicio de los tramos de vía pavimentados
+involucrados en el Proyecto, se utilizó la metodología recomendada por el Manual de
+Carreteras (MOP, 2016). Esta metodología está destinada a entregar un método de cálculo de
+capacidad vial en segmentos de vía. El Manual de Carreteras aplica una adaptación de la
+metodología del Highway Capacity Manual (HCM; TRL, 2000), utilizada en Estados Unidos
+para los mismos propósitos.
+
+Se define a la capacidad vial de un camino como la medida de la efectividad que se brinda al
+tránsito que lo utiliza. En términos específicos, corresponde al “número máximo de vehículos
+por unidad de tiempo que tiene la probabilidad de pasar por una sección de una carretera o
+camino, bajo las condiciones prevalecientes del tránsito”. Normalmente se expresa como un
+volumen horario, cuyo valor no se puede sobrepasar, salvo que las condiciones prevalecientes
+cambien.
+
+Las condiciones prevalecientes de una carretera o camino son aquellas establecidas por sus
+elementos físicos (alineaciones en planta y alzado, anchos de calzada y bermas, distancias
+libres laterales, visibilidad adecuada para adelantar, entre otros). Por otra parte, las
+condiciones prevalecientes del tránsito son aquellas establecidas por la naturaleza y
+composición del tránsito que circula por la determinada vía.
+
+El nivel de servicio de un segmento de vía debe entenderse como una combinación de
+condiciones de operación que se produce en un camino, debido a los volúmenes de tránsito
+que por él circula. Se trata de una medida cualitativa del efecto producido por una serie de
+factores, que incluye fundamentalmente la velocidad, la libertad para maniobrar, la seguridad,
+la comodidad para el manejo, los anchos de pista, las obstrucciones laterales y los costos de
+operación.
+
+La metodología a utilizar, por tanto, recomienda determinar las condiciones físico-operativas
+de la vía (parámetros de diseño), para aplicar los factores de corrección correspondientes a la
+capacidad nominal, asociada a las condiciones ideales. A partir de los parámetros de diseño
+estimados de cada vía (vistos en la próxima sección), y en conjunto con los antecedentes de
+la demanda se determina la capacidad de las vías.
+
+
+8.1.1      Consideraciones para el Cálculo de la Capacidad y Niveles de Servicio en Tramos
+           de Vías de interés
+
+Se analizó el nivel de servicio para los tramos 1 y 2 definidos en la Anexo 3.17-A
+Caracterización Vial, utilizando como base la metodología propuesta en el Volumen 6,
+Capítulo 6.1202.1, del Manual de Carreteras del Ministerio de Obras Públicas, que permite
+estimar la capacidad de las rutas en las condiciones prevalecientes. Los flujos vehiculares que
+se utilizan en la estimación de los niveles de servicio, se obtienen, en cada ruta pavimentada,
+de la hora punta máxima que en ellas se produce. La definición de la hora punta máxima para
+los tramos señalados se exponen en el Apéndice 4-E.2 del presente estudio. En la siguiente
+figura se grafican los tramos analizados.
+
+
+4840-0000-MA-EIA-001_1                                                                 Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                    Página 48 de 65
+                Figura 8-1: Tramos Utilizados Para Calcular los Niveles de Servicio
+
+
+
+
+                                         Fuente: Ingeniar, 2016.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                   Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                      Página 49 de 65
+El Tramo 1 corresponderá a la Ruta C-35, la cual se constituye como un camino público de
+doble calzada y operación unidireccional. Cuenta con un alto estándar a nivel de
+infraestructura.
+
+El Tramo 2, corresponderá a Margarita Rocco, vía de calzada simple, de operación
+bidireccional. Cabe señalar que esta vía en su extensión presenta una variación de la demanda
+vehicular debido a la presencia de accesos a la Mina Alcaparrosa. Por tal motivo se ha dividido
+en Sub-tramos, los que se exponen en la Tabla 8-1.
+
+                                          Tabla 8-1: Sub-tramos del Tramo 2
+                                                                  Acceso 1 Mina   Acceso 2 Mina
+     Tramo Nº2-ST1                 Calle Margarita Rocco
+                                                                   Alcaparrosa     Alcaparrosa
+                                                                  Acceso 2 Mina   Acceso 3 Mina
+     Tramo Nº2-ST2                 Calle Margarita Rocco
+                                                                   Alcaparrosa     Alcaparrosa
+                                                    Fuente: Ingeniar, 2016.
+
+
+Dado que el cálculo de los Niveles de servicio se distingue entre caminos con calzada única
+bidireccional y caminos tipo autopistas (unidireccionales), donde esta última está formada por
+calzadas de dos o tres pistas de circulación la presente evaluación será realizada según la
+configuración de las vías de interés.
+
+Considerando lo anterior, se tiene que las vías a revisar responden a tipologías distintas, por
+lo que su análisis fue realizado de manera separada considerando la metodología establecida
+para cada una de ellas. Lo anterior, será presentado más adelante en las secciones 8.1.6.1 y
+8.1.6.2.
+
+
+8.1.2      Escenarios evaluados
+
+Se evaluaron 3 escenarios, estos corresponden a:
+
+          Escenario Actual (2015) (SA 2015). Esta situación considera modelar el flujo actual
+           (mediciones realizadas en terreno).
+          Escenario Base (2019 y 2022) (SB 2019 y SB 2022). Esta situación considera modelar
+           el flujo actual proyectado según las tasas de crecimiento vehicular definidas
+           previamente, al corte temporal año 2019 correspondiente al segundo año de operación
+           del proyecto y corte temporal año 2022 asociado a la fase de operación del proyecto.
+          Escenario con Proyecto (2019 y 2022) (SCP 2019 y SCP 2022). Esta situación es
+           similar al escenario base (2019 y 2022), pero contempla modelar el sistema incluyendo
+           el flujo generado y atraído por la operación del proyecto, considerando las proyecciones
+           de flujo informadas por el Titular. Los viajes se asignaron conforme a la distribución de
+           rutas expuesta en la estimación de la demanda, específicamente en el apartado 6.2.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                         Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                            Página 50 de 65
+8.1.3       Caminos multicarril (unidireccional)
+
+Una autopista corresponde a una infraestructura vial diseñada para la circulación exclusiva de
+vehículos, provista de calzadas separadas para cada sentido de circulación, con dos o más
+pistas por calzada y control total de accesos a la misma.
+
+De acuerdo a la configuración física de la Ruta C-35, tramo comprendido entre Paipote y el
+acceso 1 a Mina Alcaparrosa corresponde a un camino unidireccional, con 2 pistas por cada
+sentido de circulación y una mediana central que separa ambas calzadas.
+
+
+8.1.4       Caminos con calzada única bidireccional (CUB)
+
+Los tramos que cuentan con calzada única bidireccional y que serán analizados corresponden
+a:
+
+        Tramo 2, Calle Margarita Rocco
+
+                                  Tramo 2 ST1, Margarita Rocco entre Inicio Acceso 1 Mina Alcaparrosa
+                                   y Acceso 2 Mina Alcaparrosa.
+                                  Tramo 2 ST2, Calle Margarita Rocco entre acceso 2 Mina Alcaparrosa
+                                   y Acceso 3 Mina Alcaparrosa.
+
+
+8.1.5       Demanda Vehicular
+
+A continuación se presenta la demanda vehicular para todos los escenarios analizados. Cabe
+destacar que el flujo mostrado para el año 2015 corresponde al flujo medido en la hora de
+máxima demanda, mientras que los escenarios base 2019 y 2022 corresponden al flujo actual
+proyectado con tasas de crecimiento definidas en el apartado 5.3. Con respecto al flujo de los
+escenarios con Proyecto, estos son definidos en el apartado 6 del presente documento.
+
+Para el Tramo 1 se consideró la medición de flujo realizada en la intersección Ruta C-35 con
+Acceso 1 Mina Alcaparrosa, mientras que para el Tramo 2 ST-1 se consideró la medición
+realizada en la intersección de Margarita Rocco con Acceso 2 Mina Alcaparrosa y para el
+Tramo 2 ST-2 se consideró la medición realizada en la intersección de Margarita Rocco con
+Acceso 3 Mina Alcaparrosa9.
+
+Conforme al Volumen Nº6 del Manual de Carretera, se considera vía unidireccional a un
+camino rural o urbano cuando posee sentido único de circulación de tránsito para cada calzada
+o cuenta con una calzada única que opera en un solo sentido. Por otro lado una vía
+bidireccional corresponde a una vía de calzada simple que posee circulación en ambos
+sentidos.
+
+
+
+
+9
+    Cabe señalar que el registro de las mediciones realizadas en el contexto de este estudio se presentan en el numeral 5.2.2 del
+    Anexo 3.17-A Caracterización Vial.
+
+4840-0000-MA-EIA-001_1                                                                                               Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                                                  Página 51 de 65
+Cabe destacar que el cálculo de niveles de servicio se debe realizar para cada calzada, es por
+ello que para las vías bidireccionales se debe considerar la sumatoria del flujo vehicular en
+ambos sentidos. Mientras que para el caso de vías unidireccionales el cálculo se realiza por
+calzada considerando el sentido de tránsito.
+
+    Tabla 8-2: Flujo vehicular en camino unidireccional, escenarios actual, base y con
+                                proyecto (vehículos livianos)
+                                       Horario peak                              Vehículos Livianos
+  Tramo         Dirección           Período de Máxima
+                                    Demanda Vehicular                     Base     Operació     Base   Operación
+                                                               Actual
+                                                                          2019      n 2019      2022     2022
+  Tramo
+                     SN                  7:45 - 8:45            488        628        629       759       760
+    1
+  Tramo
+                     NS                  7:45 - 8:45            474        610        611       737       738
+    1
+                                                      Fuente: Ingeniar, 2016.
+
+    Tabla 8-3: Flujo vehicular en camino unidireccional, escenarios actual, base y con
+                                    proyecto (camiones)
+                                       Horario peak                                  Camiones
+  Tramo         Dirección           Período de Máxima
+                                    Demanda Vehicular                     Base     Operació     Base   Operación
+                                                               Actual
+                                                                          2019      n 2019      2022     2022
+  Tramo
+                    N-S                  7:45 - 8:45             55        60         65         64        69
+    1
+  Tramo
+                    S-N                  7:45 - 8:45             42        46         51         49        54
+    1
+                                                      Fuente: Ingeniar, 2016.
+
+    Tabla 8-4: Flujo vehicular en camino unidireccional, escenarios actual, base y con
+                                     proyecto (buses)
+
+                                   Horario peak Período                                Buses
+               Direcció
+  Tramo                            de Máxima Demanda
+                   n                                                      Base     Operació     Base   Operación
+                                         Vehicular             Actual
+                                                                          2019      n 2019      2022     2022
+  Tramo
+                   N-S                  7:45 - 8:45              85        94         94        102       102
+    1
+  Tramo
+                   S-N                  7:45 - 8:45              25        28         28         30        30
+    1
+                                                      Fuente: Ingeniar, 2016.
+
+     Tabla 8-5: Flujo vehicular en camino bidireccional, escenarios actual, base y con
+                                proyecto (vehículos livianos)
+                            Horario peak Período                                 Vehículos Livianos
+     Tramo                       de máxima                                Base     Operació     Base   Operación
+                                                               Actual
+                             demanda vehicular                            2019       n 2019     2022     2022
+   Tramo 2 -
+                                     7:15 - 8:15                           456        458       551       553
+      ST1                                                       354
+   Tramo 2 -
+                                     7:30 - 8:30                440        567        569       684       686
+      ST2
+                                                      Fuente: Ingeniar, 2016.
+
+4840-0000-MA-EIA-001_1                                                                                    Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                                       Página 52 de 65
+     Tabla 8-6: Flujo vehicular en camino bidireccional, escenarios actual, base y con
+                                    proyecto (camiones)
+                                                                                  Camiones
+                        Horario peak Período de
+     Tramo                                                           Base        Operació  Base      Operación
+                       máxima demanda vehicular           Actual
+                                                                     2019         n 2019   2022        2022
+   Tramo 2 -
+                                   7:15 - 8:15                        37           47           40        50
+      ST1                                                   34
+   Tramo 2 -
+                                   7:30 - 8:30              46        50           60           53        63
+      ST2
+                                                 Fuente: Ingeniar, 2016.
+
+     Tabla 8-7: Flujo vehicular en camino bidireccional, escenarios actual, base y con
+                                     proyecto (buses)
+                      Horario peak Período                                       Buses
+     Tramo                 de máxima                       Base                          Base
+                       demanda vehicular Actual            2019
+                                                                   Operación 2019
+                                                                                         2022
+                                                                                                 Operación 2022
+
+ Tramo 2 -ST1                 7:15 - 8:15          51       57              57            61           61
+ Tramo 2 -ST2                 7:30 - 8:30          52       58              58            62           62
+                                                 Fuente: Ingeniar, 2016.
+
+
+
+8.1.5.1 Características de los Tramos Analizados
+
+A continuación, se presentan los parámetros de diseño y características relevantes de las vías
+a analizar, que son los predominantes dentro de la extensión de cada tramo vial.
+
+      Tramo 1: Ruta C-35, desde Paipote hasta acceso 1 Mina Alcaparrosa.
+
+               Tipo de vía                                       : Calzada unidireccional
+               Número de pistas                                  : 2 (por sentido)
+               Ancho de pista                                    : 3,5 m.
+               Bermas                                            : 1,5 m a ambos lados (ancho promedio)
+               Distancia a obstrucciones laterales               : >1,8 m.
+               Condiciones de adelantamiento                     : 100% adecuada
+               Tipo de terreno                                   : Plano
+
+
+      Tramo 2 ST-1: entre Acceso 1 Mina Alcaparrosa y Acceso 2 Mina Alcaparrosa
+
+               Tipo de vía                                        : Calzada bidireccional
+               Número de pistas                                   : 1 (por sentido)
+               Ancho de pista                                     : 3,6 m.
+               Bermas                                             : sin berma
+               Distancia a obstrucciones laterales               : 0 m.
+               Condiciones de adelantamiento                     : no se permite adelantar
+               Tipo de terreno                                    : ondulado
+
+
+
+4840-0000-MA-EIA-001_1                                                                                   Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                                      Página 53 de 65
+        Tramo 2 ST-2: Margarita Rocco entre Acceso 2 Mina Alcaparrosa y Acceso 3 Mina
+         Alcaparrosa.
+
+               Tipo de vía                                         : Calzada bidireccional
+               Número de pistas                                    : 1 (por sentido)
+               Ancho de pista                                      : 3,6 m.
+               Bermas                                              : sin berma
+               Distancia a obstrucciones laterales                : 0 m.
+               Condiciones de adelantamiento                       : no se permite adelantar
+               Tipo de terreno                                     : ondulado
+
+Los tramos fueron analizados de acuerdo a sus actuales condiciones geométricas y de
+operación, considerando tres situaciones de trazado diferentes, que permiten determinar el
+efecto de los vehículos comerciales sobre la capacidad de un camino. Estas son:
+
+           Terreno Plano: Es aquel cuya alineación horizontal y vertical permite a los vehículos
+            comerciales mantener velocidades de operación similares a las de los vehículos de
+            pasajeros.
+
+           Terreno Ondulado: Es aquel cuya alineación horizontal y vertical obliga a los vehículos
+            comerciales a mantener en algunos sectores velocidades de operación reducidas,
+            menor que la de los vehículos de pasajeros. Los camiones pueden llegar a operar a
+            velocidades de régimen en cortos sectores.
+
+           Terreno Montañoso: Es aquel cuya alineación horizontal y vertical obliga a los vehículos
+            comerciales a operar a velocidad de régimen continuamente. Al mismo tiempo la
+            alineación horizontal impone tales restricciones que los vehículos de pasajeros se ven
+            obligados a reducir la velocidad por este hecho.
+
+
+8.1.6       Cálculo de Capacidad y Nivel de Servicio
+
+El cálculo de los Niveles de servicio se distingue entre caminos con calzada única bidireccional
+y caminos tipo autopistas (unidireccionales), donde esta última está formada por calzadas de
+dos o tres pistas de circulación.
+
+El proceso de cálculo se basa en asignar una capacidad genérica, definida para determinadas
+condiciones ideales de circulación y que se verán modificadas por una serie de coeficientes
+de reducción en función de la desviación de las características particulares de la vía sometida
+a estudio con respecto a las ideales.
+
+Como valores de referencia máximos absolutos, en la Tabla 8-8 se indica la capacidad en
+condiciones ideales, que corresponde a caminos para tránsito unidireccional o bidireccional10.
+
+
+
+
+10
+     MOP (2016) 3.102.804: Capacidad de una carretera o camino, Volumen 3: Instrucciones de Diseño, Manual de Carreteras,
+     Dirección de Vialidad, Ministerio de Obras Públicas.
+
+4840-0000-MA-EIA-001_1                                                                                        Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                                           Página 54 de 65
+                      Tabla 8-8: Capacidad vial en condiciones ideales (veh/hora)
+                                                                    Capacidad
+            Camino                  Pistas          Sentidos                                 Condición
+                                                                     máxima
+        Unidireccional             al menos 2         Único           2.200                 Por cada pista
+        Bidireccional                  2            Cualquiera        2.800               Total ambas pistas
+                                    Fuente: Manual de Carreteras Volumen 3 (MOP, 2016).
+
+
+
+8.1.6.1 Cálculo de Capacidad y Nivel de Servicio para Caminos Unidireccionales
+
+Los niveles de servicio para caminos unidireccionales son los siguientes:
+
+ Nivel de servicio A: Se asocia con una velocidad de operación de 112 km/h, o superior. Los
+  volúmenes de tránsito alcanzan un 32% de la capacidad. Bajo condiciones ideales, puede
+  obtenerse un volumen de servicio de 700 vehículos livianos por hora y por pista.
+
+ Nivel de servicio B: Se presenta una condición de flujo razonablemente estable. Las
+  velocidades de operación son de 112 km/h o más y los volúmenes pueden alcanzar un 51%
+  de la capacidad. Se obtienen volúmenes de 1.120 vehículos livianos por hora y por pista,
+  bajo condiciones ideales.
+
+ Nivel de servicio C: Los volúmenes de tránsito tienen un efecto directo sobre las velocidades
+  de operación, aún con flujo estable, las velocidades de operación son de 110 km/h o más, y
+  el volumen alcanza un 75% de la capacidad si la distancia de visibilidad es continua. Se
+  obtienen volúmenes de 1.640 vehículos livianos por hora y por pista, bajo condiciones
+  ideales.
+
+ Nivel de servicio D: Se tienen velocidades por debajo de las típicas del flujo estable, la
+  velocidad de operación llega a los 101 km/h. Los volúmenes pueden alcanzar el 92% de la
+  capacidad, o bien 2.015 vehículos livianos por hora y por pista, bajo condiciones ideales.
+
+ Nivel de servicio E: Se presenta un flujo inestable. Las velocidades de operación fluctúan
+  alrededor de los 96 km/h, pero pueden variar considerablemente. Los volúmenes bajo
+  condiciones ideales son de 2.200 vehículos livianos por hora y por pista. Cualquier incidente
+  en la ruta causa congestión.
+
+ Nivel de servicio F: Representa un flujo forzado, con características impredecibles. Las
+  velocidades de operación son menores que 50 km/h con continuas detenciones y partidas.
+
+La fórmula general que define el funcionamiento de la circulación en tramos de vías
+bidireccionales es la siguiente:
+
+                                                C  2200 * N * f w * f HV
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                    Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                                       Página 55 de 65
+Donde C es la capacidad del tramo de vía, en vehículo/hora, N el número de pistas que
+presenta la vía y f HV , f w y f d son factores de ajuste por presencia de vehículos pesados
+(camiones y buses), restricción de ancho de carril y obstáculos laterales, respectivamente.
+
+Cada uno tiene un valor distinto, dependiendo del nivel de servicio en análisis, el valor de estos
+parámetros se muestran en el Apéndice 4-E.3.
+
+Por otra parte, el cálculo del nivel de servicio implica determinar un volumen de servicio, que
+surge de multiplicar la razón volumen/capacidad asociada a dicho nivel (v/c) por la capacidad
+calculada en el punto anterior:
+
+                                      VS j  C v c i
+
+
+8.1.6.2 Cálculo de Capacidad y Nivel de Servicio para Caminos Bidireccionales
+
+Los niveles de servicio para caminos bidireccionales son los siguientes:
+
+ Nivel de servicio A: Se asocia con una velocidad de operación de 93 km/h, o superior.
+  Continuamente se cuenta con una distancia de visibilidad para adelantar; los volúmenes de
+  tránsito alcanzan un 15% de la capacidad. Bajo condiciones ideales, puede obtenerse un
+  volumen de servicio de 420 vehículos livianos por hora, total en ambas direcciones. La
+  mayoría de las maniobras de adelantamiento deseadas pueden realizarse con poco o nada
+  de demora, siendo el mayor obstáculo los vehículos que viajan en dirección opuesta.
+
+ Nivel de servicio B: En el límite máximo de volumen vehicular de este nivel, muchos
+  conductores deben controlar sus velocidades de acuerdo a las condiciones de volumen. La
+  mayoría de los conductores están afectados por otros vehículos en el flujo de tránsito, aunque
+  este efecto es aún tolerable. Las velocidades de operación son de 88 km/h o más y los
+  volúmenes pueden alcanzar un 27% de la capacidad si la distancia de visibilidad es continua.
+  Se obtienen volúmenes de 750 vehículos livianos por hora, totales en ambas direcciones,
+  bajo condiciones ideales.
+
+ Nivel de servicio C: Los volúmenes de tránsito tienen un efecto directo sobre las velocidades
+  de operación, independientemente de la alineación del camino, en el límite de este nivel de
+  servicio, aún con flujo estable, las velocidades de operación son de 84 km/h o más, y el
+  volumen alcanza un 43% de la capacidad si la distancia de visibilidad es continua. Se
+  obtienen volúmenes de 1.200 vehículos livianos por hora, total en ambas direcciones, bajo
+  condiciones ideales.
+
+ Nivel de servicio D: Se tiene flujo inestable cuando la velocidad de operación llega a los 80
+  km/h. Los volúmenes pueden alcanzar el 64% de la capacidad con distancia de velocidad
+  continua, o bien 1.800 vehículos livianos por hora, total en ambas direcciones bajo
+  condiciones ideales.
+
+ Nivel de servicio E: Corresponde a la capacidad del camino. Las velocidades de operación
+  fluctúan alrededor de los 72 km/h, pero pueden variar considerablemente. Los volúmenes
+  bajo condiciones ideales son de 2.800 vehículos livianos por hora.
+
+4840-0000-MA-EIA-001_1                                                                    Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                       Página 56 de 65
+ Nivel de servicio F: Representa un flujo forzado, con características impredecibles. Las
+  velocidades de operación son menores que 72 km/h, y los volúmenes están bajo los 2.000
+  vehículos livianos por hora.
+
+La fórmula general que define el funcionamiento de la circulación en tramos de vías
+bidireccionales es la siguiente:
+
+                                       C  2800 * f d * f w * f HV
+Donde C es la capacidad del tramo de vía, en vehículo/hora y f HV , f w y f d son factores de
+ajuste por presencia de vehículos pesados (camiones y buses), restricción de ancho de carril
+y obstáculos laterales y distribución direccional del tránsito, respectivamente. Cada uno tiene
+un valor distinto, dependiendo de las características de la vía, en el Apéndice 4-E.3 se
+presentan los valores de éstos parámetros.
+
+Por otra parte, el cálculo del nivel de servicio implica determinar un volumen de servicio, que
+surge de multiplicar la razón volumen/capacidad asociada a dicho nivel (v/c) por la capacidad
+calculada en el punto anterior:
+
+                                            VS j  C v c i
+
+
+8.1.6.3 Resultados Niveles de Servicio Tramo 1 (unidireccional)
+
+A continuación se presentan los datos utilizados para calcular los niveles de servicio para el
+Tramo 1, correspondiente a camino unidireccional.
+
+                       Tabla 8-9 Datos para determinar nivel de servicio, Tramo 1
+                                                      q
+    Tramo 1            Sentido      Período                     Pt    Pb    N   Etb   Fhv        Fw
+                                                   (veh/h)
+                          S-N      7:45 - 8:45       628        9%    14%   2   1,5   0,900     0.95
+      SA15
+                          N-S      7:45 - 8:45       541        8%     5%   2   1,5   0,942     0.95
+                          S-N      7:45 - 8:45       782        8%    12%   2   1,5   0,910     0.95
+      SB19
+                          N-S      7:45 - 8:45       684        7%     4%   2   1,5   0,949     0.95
+                          S-N      7:45 - 8:45       925        7%    11%   2   1,5   0,918     0.95
+      SB22
+                          N-S      7:45 - 8:45       816        6%     4%   2   1,5   0,954     0.95
+                          S-N      7:45 - 8:45       788        8%    12%   2   1,5   0,908     0.95
+     SCP19
+                          N-S      7:45 - 8:45       690        7%     4%   2   1,5   0,946     0.95
+                          S-N      7:45 - 8:45       931        7%    11%   2   1,5   0,916     0.95
+     SCP22
+                          N-S      7:45 - 8:45       822        7%     4%   2   1,5   0,951     0.95
+                                            Fuente: Ingeniar, 2016.
+
+Las tablas que se muestran a continuación detallan los resultados obtenidos en el cálculo de
+capacidad y nivel de servicio para los distintos escenarios, correspondientes al Tramo 1.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                       Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                          Página 57 de 65
+Tabla 8-10 Cálculo de capacidad y nivel de servicio Tramo 1, situación actual año 2015
+                                                      Tramo 1
+        Sentido                    NS   (V/C)            Fw                Fhv     VS        NS
+                                    A    0,32           0,95              0,900   1.203       A
+                                    B    0,51           0,95              0,900   1.918
+           S-N                     C     0,75           0,95              0,900   2.821
+                                   D     0,92           0,95              0,900   3.460
+                                    E    1,00           0,95              0,900   3.761
+        Sentido                    NS   (V/C)            Fw                Fhv     VS        NS
+                                    A    0,32           0,95              0,942   1.260       A
+                                    B    0,51           0,95              0,942   2.007
+           N-S                     C     0,75           0,95              0,942   2.952
+                                   D     0,92           0,95              0,942   3.621
+                                    E    1,00           0,95              0,942   3.936
+                                                Fuente: Ingeniar, 2016.
+
+ Tabla 8-11 Cálculo de capacidad y nivel de servicio, Tramo 1, situación base año 2019
+                                                      Tramo 1
+        Sentido                    NS   (V/C)            Fc                Fhv     VS        NS
+                                    A    0,32           0,95              0,910   1.218       A
+                                    B    0,51           0,95              0,910   1.941
+          S-N                      C     0,75           0,95              0,910   2.854
+                                   D     0,92           0,95              0,910   3.501
+                                    E    1,00           0,95              0,910   3.805
+        Sentido                    NS   (V/C)            Fc                Fhv     VS        NS
+                                    A    0,32           0,95              0,949   1.269       A
+                                    B    0,51           0,95              0,949   2.022
+           N-S                     C     0,75           0,95              0,949   2.974
+                                   D     0,92           0,95              0,949   3.648
+                                    E    1,00           0,95              0,949   3.965
+                                                Fuente: Ingeniar, 2016.
+
+ Tabla 8-12 Cálculo de capacidad y nivel de servicio, Tramo 1, situación base año 2022
+                                                      Tramo 1
+        Sentido                    NS   (V/C)            Fw                Fhv     VS        NS
+                                    A    0,32           0,95              0,918   1.227       A
+                                    B    0,51           0,95              0,918   1.956
+           S-N                     C     0,75           0,95              0,918   2.877
+                                   D     0,92           0,95              0,918   3.529
+                                    E    1,00           0,95              0,918   3.836
+        Sentido                    NS   (V/C)            Fw                Fhv     VS        NS
+                                    A    0,32           0,95              0,954   1.276       A
+                                    B    0,51           0,95              0,954   2.033
+           N-S                     C     0,75           0,95              0,954   2.990
+                                   D     0,92           0,95              0,954   3.668
+                                    E    1,00           0,95              0,954   3.987
+                                                Fuente: Ingeniar, 2016.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                       Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                          Página 58 de 65
+  Tabla 8-13 Cálculo de capacidad y nivel de servicio, Tramo 1, situación con proyecto
+                                       año 2019
+                                                      Tramo 1
+        Sentido                    NS   (V/C)            Fw                Fhv     VS        NS
+                                    A    0,32           0,95              0,908   1.215       A
+                                    B    0,51           0,95              0,908   1.936
+           S-N                     C     0,75           0,95              0,908   2.848
+                                   D     0,92           0,95              0,908   3.493
+                                    E    1,00           0,95              0,908   3.797
+        Sentido                    NS   (V/C)            Fw                Fhv     VS        NS
+                                    A    0,32           0,95              0,946   1.265       A
+                                    B    0,51           0,95              0,946   2.016
+           N-S                     C     0,75           0,95              0,946   2.965
+                                   D     0,92           0,95              0,946   3.637
+                                    E    1,00           0,95              0,946   3.954
+                                                Fuente: Ingeniar, 2016.
+
+  Tabla 8-14 Cálculo de capacidad y nivel de servicio, Tramo 1, situación con proyecto
+                                       año 2022
+                                                      Tramo 1
+        Sentido                    NS   (V/C)            Fw                Fhv     VS        NS
+                                    A    0,32           0,95              0,916   1.225       A
+                                    B    0,51           0,95              0,916   1.952
+           S-N                     C     0,75           0,95              0,916   2.871
+                                   D     0,92           0,95              0,916   3.522
+                                    E    1,00           0,95              0,916   3.828
+        Sentido                    NS   (V/C)            Fw                Fhv     VS        NS
+                                    A    0,32           0,95              0,951   1.273       A
+                                    B    0,51           0,95              0,951   2.028
+           N-S                     C     0,75           0,95              0,951   2.983
+                                   D     0,92           0,95              0,951   3.659
+                                    E    1,00           0,95              0,951   3.977
+                                                Fuente: Ingeniar, 2016.
+
+Según los cálculos realizados en hora punta se concluye que para el Tramo 1, correspondiente
+a la Ruta C-35 presenta un buen nivel de servicio en todos los escenarios analizados,
+mostrando un nivel de servicio A, lo que indica una condición de flujo libre, con bajos
+volúmenes de tránsito y altas velocidades a elección del conductor, siendo la única restricción
+las limitaciones legales impuestas por las condiciones físicas del camino.
+
+
+8.1.6.4 Resultados Niveles de Servicio Tramo 2, (caminos bidireccionales)
+
+A continuación se presentan los datos utilizados para calcular los niveles de servicio para
+caminos bidireccionales y posteriormente los resultados obtenidos. Las variables a revisar en
+las siguientes tablas corresponden a :
+
+q: Flujo vehicular /hora.
+Pt: Proporción de camiones en la vía.
+Pb: Proporción de buses en la vía.
+DD: Porcentaje de tránsito en el sentido de mayor flujo.
+
+4840-0000-MA-EIA-001_1                                                                       Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                          Página 59 de 65
+Fd: Factor de ajuste por distribución direccional.
+Etb: Factor de equivalencia de vehículos pesados (camiones y buses).
+fhv: Factor de ajuste por presencia de vehículos pesados.
+Fw: Factor de ajuste por Ancho de carril y berma.
+V/C: Razón volumen – capacidad.
+VS: Volumen de Servicio.
+NS: Nivel de Servicio.
+
+Resultados Niveles de Servicio Tramo 2, subtramos ST1 y ST2 :
+A continuación se presentan los datos utilizados para calcular los niveles de servicio para el
+Tramo 2, considerando los dos subtramos definidos. Cabe señalar que éstos corresponden a
+caminos bidireccionales.
+
+                      Tabla 8-15 Datos para determinar nivel de servicio, Tramo 2
+                                                    q
+       Tramo 2                     Período                     Pt     Pb       DD      Fd     Etb    fhv      Fw
+                                                 (veh/h)
+                  ST1          7:15 - 8:15         439        8%     12%       78%     84%    2,5   0,775    0,86
+    SA15
+                  ST2          7:30 - 8:30         538        9%     10%       71%     88%    2,5   0,785    0,86
+                  ST1          7:15 - 8:15         550        7%     10%       78%     84%    2,5   0,796    0,86
+    SB19
+                  ST2          7:30 - 8:30         675        7%      9%       71%     88%    2,5   0,806    0,86
+                  ST1          7:15 - 8:15         652        6%      9%       78%     84%    2,5   0,811    0,86
+    SB22
+                  ST2          7:30 - 8:30         799        7%      8%       71%     88%    2,5   0,822    0,86
+                  ST1          7:15 - 8:15         562        8%     10%       78%     84%    2,5   0,783    0,86
+   SCP19
+                  ST2          7:30 - 8:30         687        9%      8%       71%     88%    2,5   0,795    0,86
+                  ST1          7:15 - 8:15         664        8%      9%       78%     84%    2,5   0,800    0,86
+   SCP22
+                  ST2          7:30 - 8:30         811        8%      8%       71%     88%    2,5   0,812    0,86
+                                                     Fuente: Ingeniar, 2016.
+
+Las tablas que se muestran a continuación detallan los resultados obtenidos en el cálculo de
+capacidad y nivel de servicio para los distintos escenarios, correspondientes al Tramo 2.
+
+Tabla 8-16 Cálculo de capacidad y nivel de servicio, Tramo 2, situación actual año 2015
+                                                           Tramo 2
+         Subtramo                   NS       (V/C)        Fw       Fhv            DD          Fd     VS        NS
+                                     A        0,15       0,86     0,775          78%         84%     235
+                                     B        0,27       0,86     0,775          78%         84%     423
+             ST1                    C         0,43       0,86     0,775          78%         84%     674        C
+                                    D         0,64       0,86     0,775          78%         84%    1.003
+                                     E        1,00       0,86     0,775          78%         84%    1.568
+         Subtramo                   NS       (V/C)        Fw       Fhv            DD          Fd     VS
+                                     A        0,15       0,86     0,785          71%         88%     250
+                                     B        0,27       0,86     0,785          71%         88%     449
+             ST2                    C         0,43       0,86     0,785          71%         88%     716        C
+                                    D         0,64       0,86     0,785          71%         88%    1.065
+                                     E        1,00       0,86     0,785          71%         88%    1.664
+                                                     Fuente: Ingeniar, 2016.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                    Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                                       Página 60 de 65
+ Tabla 8-17 Cálculo de capacidad y nivel de servicio, Tramo 2, situación base año 2019
+                                                      Tramo 2
+         Subtramo                  NS   (V/C)        Fw       Fhv          DD    Fd    VS        NS
+                                    A    0,15       0,86     0,796        78%   84%    242
+                                    B    0,27       0,86     0,796        78%   84%    435
+             ST1                   C     0,43       0,86     0,796        78%   84%    692        C
+                                   D     0,64       0,86     0,796        78%   84%   1.031
+                                    E    1,00       0,86     0,796        78%   84%   1.610
+         Subtramo                  NS   (V/C)        Fw       Fhv          DD    Fd    VS        NS
+                                    A    0,15       0,86     0,806        71%   88%    256
+                                    B    0,27       0,86     0,806        71%   88%    461
+             ST2                   C     0,43       0,86     0,806        71%   88%    735        C
+                                   D     0,64       0,86     0,806        71%   88%   1.094
+                                    E    1,00       0,86     0,806        71%   88%   1.709
+                                                Fuente: Ingeniar, 2016.
+
+ Tabla 8-18 Cálculo de capacidad y nivel de servicio, Tramo 2, situación base año 2022
+                                                      Tramo 2
+         Subtramo                  NS   (V/C)        Fw       Fhv          DD    Fd    VS        NS
+                                    A    0,15       0,86     0,811        78%   84%    246
+                                    B    0,27       0,86     0,811        78%   84%    443
+             ST1                   C     0,43       0,86     0,811        78%   84%    706        C
+                                   D     0,64       0,86     0,811        78%   84%   1.051
+                                    E    1,00       0,86     0,811        78%   84%   1.642
+         Subtramo                  NS   (V/C)        Fw       Fhv          DD    Fd    VS        NS
+                                    A    0,15       0,86     0,822        71%   88%    261
+                                    B    0,27       0,86     0,822        71%   88%    471
+             ST2                   C     0,43       0,86     0,822        71%   88%    749
+                                   D     0,64       0,86     0,822        71%   88%   1.115       D
+                                    E    1,00       0,86     0,822        71%   88%   1.743
+                                                Fuente: Ingeniar, 2016.
+
+  Tabla 8-19 Cálculo de capacidad y nivel de servicio, Tramo 2, situación con proyecto
+                                       año 2019
+                                                      Tramo 2
+         Subtramo                  NS   (V/C)        Fw       Fhv          DD    Fd    VS        NS
+                                    A    0,15       0,86     0,783        78%   84%    238
+                                    B    0,27       0,86     0,783        78%   84%    428
+             ST1                   C     0,43       0,86     0,783        78%   84%    681        C
+                                   D     0,64       0,86     0,783        78%   84%   1.013
+                                    E    1,00       0,86     0,783        78%   84%   1.583
+         Subtramo                  NS   (V/C)        Fw       Fhv          DD    Fd    VS        NS
+                                    A    0,15       0,86     0,795        71%   88%    253
+                                    B    0,27       0,86     0,795        71%   88%    455
+             ST2                   C     0,43       0,86     0,795        71%   88%    725        C
+                                   D     0,64       0,86     0,795        71%   88%   1.078
+                                    E    1,00       0,86     0,795        71%   88%   1.685
+                                                Fuente: Ingeniar, 2016.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                      Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                         Página 61 de 65
+  Tabla 8-20 Cálculo de capacidad y nivel de servicio, Tramo 2, situación con proyecto
+                                       año 2022
+                                                      Tramo 2
+         Subtramo                  NS   (V/C)        Fw       Fhv          DD    Fd    VS        NS
+                                    A    0,15       0,86     0,800        78%   84%    243
+                                    B    0,27       0,86     0,800        78%   84%    437
+             ST1                   C     0,43       0,86     0,800        78%   84%    695        C
+                                   D     0,64       0,86     0,800        78%   84%   1.035
+                                    E    1,00       0,86     0,800        78%   84%   1.617
+         Subtramo                  NS   (V/C)        Fw       Fhv          DD    Fd    VS        NS
+                                    A    0,15       0,86     0,812        71%   88%    258
+                                    B    0,27       0,86     0,812        71%   88%    465
+             ST2                   C     0,43       0,86     0,812        71%   88%    740
+                                   D     0,64       0,86     0,812        71%   88%   1.102       D
+                                    E    1,00       0,86     0,812        71%   88%   1.721
+                                                Fuente: Ingeniar, 2016.
+
+De acuerdo a los cálculos realizados en hora punta se observa que el Tramo 2 ST-1 presenta
+un nivel de servicio C, en todos los escenarios analizados.
+
+Para el caso del Tramo 2 ST-2, se observa un nivel de servicio C en los escenarios actual (año
+2015), base y con proyecto (año 2019), mientras que en el escenario base año 2022 el nivel
+de servicio es D, sin embargo la misma situación se presenta en el escenario con proyecto
+año 2022, por lo que se concluye que esto se debe al aumento natural del parque vehicular.
+
+Para ambos subtramos se tiene una condición de flujo estable, pero las velocidades y la
+maniobrabilidad están íntimamente controladas por los volúmenes de tránsito, cabe destacar
+que el Tramo 2 en la mayor parte de su extensión no permite adelantamiento y no posee
+bermas lo que dificulta la maniobrabilidad de los conductores.
+
+
+8.1.7      Resumen Niveles de Servicio
+
+Conforme a los análisis realizados en los numerales anteriores, se concluye que el Proyecto
+no genera cambio en los niveles de servicio. Manteniendo en los escenarios con Proyecto
+(2019 y 2022) los mismos niveles observados en la condición basal.
+
+De manera complementaria, la tabla siguiente resume la capacidad y nivel de servicio
+estimada por escenario y tramo.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                      Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                         Página 62 de 65
+Tabla 8.1-21: Resumen capacidad y nivel de servicio de las vías en Tramos analizados
+                                                                                Volumen    Nivel de
+                                                                    Flujo
+                Escenarios                       Tramos                         Servicio   Servicio
+                                                                  (Veh/h)11
+                                                                                  (VS)       (NS)
+                                                Tramo 1
+                                                                     628         1.203        A
+                                              (Sentido S-N)
+                                                Tramo 1
+       Situación actual año 2015                                     541         1.260        A
+                                              (Sentido N-S)
+                                              Tramo 2 ST1            439          674         C
+                                              Tramo 2 ST2            538          716         C
+                                                Tramo 1
+                                                                     782         1.218        A
+                                              (Sentido S-N)
+                                                Tramo 1
+        Situación base año 2019                                      684         1.269        A
+                                              (Sentido N-S)
+                                              Tramo 2 ST1            550          692         C
+                                              Tramo 2 ST2            675          735         C
+                                                Tramo 1
+                                                                     925         1.227        A
+                                              (Sentido S-N)
+                                                Tramo 1
+        Situación base año 2022                                      816         1.276        A
+                                              (Sentido N-S)
+                                              Tramo 2 ST1            652          706         C
+                                              Tramo 2 ST2            799         1.115        D
+                                                Tramo 1
+                                                                     788         1.215        A
+                                              (Sentido S-N)
+       Situación con proyecto año               Tramo 1
+                                                                     690         1.265        A
+                  2019                        (Sentido N-S)
+                                              Tramo 2 ST1            562          681         C
+                                              Tramo 2 ST2            687          725         C
+                                                Tramo 1
+                                                                     931         1.225        A
+                                              (Sentido S-N)
+
+       Situación con proyecto año               Tramo 1
+                                                                     822         1.273        A
+                  2022                        (Sentido N-S)
+                                              Tramo 2 ST1            664          695         C
+                                              Tramo 2 ST2            811         1.102        D
+                                                      Fuente: Ingeniar, 2016.
+
+
+
+
+11
+     Información obtenida de la Tabla 8-9 y Tabla 8-15.
+
+4840-0000-MA-EIA-001_1                                                                          Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                             Página 63 de 65
+9     SÍNTESIS
+
+A partir de los resultados en el presente estudio se concluye que el efecto del Proyecto sobre
+la vialidad pública del área de influencia es mínimo, puesto que no existen importantes
+aumentos de flujo vehicular entre los escenarios base y con proyecto, analizados para cada
+año de corte.
+
+De acuerdo a la estimación de la demanda presentada en el numeral 6.2, el Proyecto generará
+para el período de la operación un total de 27 viajes/día y con un máximo de 6 viajes/hora, lo
+que corresponde a un flujo vehicular bajo12.
+
+Se analizó el impacto que podría ocasionar el Proyecto en términos de alteración de flujo en
+vías públicas. En particular se revisaron las intersecciones de Margarita Rocco con acceso 3
+a Mina Alcaparrosa, Ruta C-35 (Avenida Monseñor Miguel Lemeür) con Luis Villarroel y el
+empalme de Ruta C-397 con Camino interno sin rol denominado para efecto de este Proyecto
+como “Camino Interno”, constatándose que éstas presentan un buen nivel de operación, con
+todos sus accesos en buenas condiciones para todos los escenarios modelados, en donde
+ninguno sobrepasa el grado práctico de saturación (90%).
+
+El cálculo de las diferencias de flujo entre el escenario base y el escenario con Proyecto
+expresado como porcentaje de la capacidad de reserva base para el año 2019 y 2022
+modelados, muestran que en ningún acceso se supera el 20%, umbral indicativo de efectos.
+
+Por otro lado, se realizó la estimación de Niveles de Servicio para los tramos de las vías C-35
+y Margarita Rocco, presentadas anteriormente en el numeral 8.1.6. Constatándose que en el
+Escenario con Proyecto las vías analizadas mantienen el mismo nivel de servicio observado
+en el Escenario Base. Esto es, Niveles de Servicio A para la Ruta C-35 Tramo 1, C para
+Margarita Rocco Tramo 2 (subtramo 1), C para Margarita Rocco Tramo 2 (subtramo 2) en el
+corte temporal 2019 y D para el mismo subtramo en el corte temporal 2022.
+
+Por lo antes expuesto, se concluye que el Proyecto no generará impacto sobre las
+intersecciones y tramos analizados. Dado el buen nivel de operación actual de éstos, se espera
+que puedan absorber sin problemas el flujo adicional que generará el Proyecto sin variar las
+condiciones basales de operación.
+
+
+
+
+12
+   Cabe señalar, que el escenario actual considerado para el presente Estudio de Impacto Vial corresponde a un flujo parcial del
+total aprobado ambientalmente para el transporte de mineral de Mina Santos a Mina Alcaparrosa.
+
+4840-0000-MA-EIA-001_1                                                                                              Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                                                 Página 64 de 65
+10 REFERENCIAS BIBLIOGRÁFICAS
+
+1. Antecedentes del Proyecto proporcionados por el Titular.
+2. Visita a terreno de especialistas (septiembre, octubre, diciembre 2015 y abril 2016).
+3. MINISTERIO DE OBRAS PÚBLICAS. 2013. Cartas Camineras de la Dirección de Vialidad.
+4. MINISTERIO DE OBRAS PÚBLICAS. 2012. Plan de Censos de Tránsito de la Dirección
+   de Vialidad.
+5. MINISTERIO DE TRANSPORTE Y TELECOMUNICACIONES, 2012. Manual de
+   Señalización de Tránsito.
+6. MINISTERIO DE OBRAS PÚBLICAS. 2016. Manual de Carreteras (Volumen 3 y 6).
+7. MINISTERIO DE OBRAS PÚBLICAS. 2015. Estudio de Ingeniería Variante C-35.
+8. SECRETARÍA DE PLANIFICACIÓN DE TRANSPORTE (SECTRA) 1988. Manual de
+   Diseño y Evaluación Social de Proyectos de Vialidad Urbana (MESPIVU).
+
+9. SECRETARÍA DE PLANIFICACIÓN DE TRANSPORTE (SECTRA) 1998 Manual
+   Metodología Normalizada para los Estudios de Impacto sobre el Sistema de Transporte
+   (EI/ST).
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                Marzo, 2017
+Anexo 4-E - Estudio Impacto Vial                                                   Página 65 de 65
+

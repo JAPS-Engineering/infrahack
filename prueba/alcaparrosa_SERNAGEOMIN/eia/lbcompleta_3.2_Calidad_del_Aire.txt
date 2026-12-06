@@ -1,0 +1,1777 @@
+           EIA CONTINUIDAD OPERACIONAL MINA ALCAPARROSA
+
+                            3.2 - LÍNEA DE BASE CALIDAD DEL AIRE
+                                                               ÍNDICE
+
+         3.2          CALIDAD DEL AIRE ........................................................................................ 1
+         3.2.1        Introducción ................................................................................................... 1
+         3.2.2        Objetivos ........................................................................................................ 1
+         3.2.3        Metodología ................................................................................................... 1
+         3.2.4        Resultados ................................................................................................... 10
+         3.2.4.1      Concentración de MP10 .............................................................................. 10
+         3.2.4.2      Concentración de MP2,5 ............................................................................. 21
+         3.2.4.3      Material Particulado Sedimentable (MPS) .................................................. 30
+         3.2.4.4      Gases ........................................................................................................... 34
+         3.2.5        Síntesis......................................................................................................... 46
+         3.2.6        Referencias Bibliográficas .......................................................................... 48
+
+
+LISTADO DE TABLAS
+
+Tabla 3.2-1: Equipo de Monitoreo Calidad del Aire................................................................. 2
+Tabla 3.2-2: Disponibilidad de información de calidad del aire. .............................................. 3
+Tabla 3.2-3: Periodo de monitoreo considerado para la línea de base de calidad del aire...... 3
+Tabla 3.2-4: Coordenadas geográficas estaciones calidad del aire ........................................ 3
+Tabla 3.2-5: Normativa que regula las concentraciones de MP10 y MP2,5 ............................ 9
+Tabla 3.2-6: Normativa que regula las concentraciones de MPS ............................................ 9
+Tabla 3.2-7: Normativa que regula las concentraciones de SO2 y NO2................................. 10
+Tabla 3.2-8: Detalles de registros de MP10 .......................................................................... 10
+Tabla 3.2-9: Resumen de concentración de MP10 - D.S. N°59/98 ....................................... 20
+Tabla 3.2-10: Detalles de registros de MP2,5 ....................................................................... 21
+Tabla 3.2-11: Resumen de concentración de MP2,5 - D.S. N°12/11 .................................... 30
+Tabla 3.2-12: Detalles de registros de MPS ......................................................................... 31
+Tabla 3.2-13: Detalles de registros de NO2 .......................................................................... 34
+Tabla 3.2-14: Resumen de concentración de NO2 (D.S. N° 114/02, MINSEGPRES) ........... 40
+Tabla 3.2-15: Detalles de registros de SO2 ........................................................................... 41
+Tabla 3.2-16: Resumen de concentración de SO2 (D.S. N° 113/02, del MINSEGPRES) ...... 46
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                                        Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                                                                         Página i de iii
+LISTADO DE FIGURAS
+
+Figura 3.2-1: Ubicación estaciones de calidad del aire ........................................................... 5
+Figura 3.2-2: Ciclos diarios velocidad del viento. .................................................................... 7
+Figura 3.2-3: Ciclos diarios Promedio Dirección del Viento .................................................... 8
+Figura 3.2-4: Concentraciones medias de 24 horas de MP10 estación TAMA Periodo 2012-
+2016. .................................................................................................................................... 11
+Figura 3.2-5: Concentraciones medias de 24 horas de MP10 estación Nantoco Periodo 2014-
+2016 ..................................................................................................................................... 12
+Figura 3.2-6: Concentración media mensual de MP10 estación TAMA ................................ 13
+Figura 3.2-7: Concentración media mensual de MP10 estación Nantoco ............................. 14
+Figura 3.2-8: Variabilidad de promedios diarios MP10 - Estación TAMA .............................. 15
+Figura 3.2-9: Variabilidad de promedios diarios MP10 - Estación Nantoco ........................... 15
+Figura 3.2-10: Ciclo diario de concentraciones MP10 – Estación Nantoco ........................... 16
+Figura 3.2-11: Ciclos diarios estacionales MP10- Estación Nantoco .................................... 17
+Figura 3.2-12: Percentil 98 de concentraciones de 24 Horas de MP10 – Estación TAMA .... 18
+Figura 3.2-13: Percentil 98 de concentraciones de 24 Horas de MP10 – Estación Nantoco . 18
+Figura 3.2-14: Concentraciones promedio anual de MP10 – Estación TAMA ....................... 19
+Figura 3.2-15: Concentraciones promedio anual de MP10 – Estación Nantoco ................... 19
+Figura 3.2-16: Concentraciones medias de 24 horas de MP2,5 estación TAMA Periodo 2012-
+2016 ..................................................................................................................................... 22
+Figura 3.2-17: Concentraciones medias de 24 horas de MP2,5 estación Nantoco Periodo 2014-
+2016 ..................................................................................................................................... 23
+Figura 3.2-18: Concentración media mensual de MP2,5 – Estación TAMA .......................... 24
+Figura 3.2-19: Concentración media mensual de MP2,5 – Estación Nantoco....................... 24
+Figura 3.2-20: Variabilidad de promedios diarios MP2,5 - Estación TAMA ........................... 25
+Figura 3.2-21: Variabilidad de promedios diarios MP2,5 - Estación Nantoco ........................ 26
+Figura 3.2-22: Ciclo diario de concentraciones MP2,5 – Estación Nantoco .......................... 26
+Figura 3.2-23: Ciclos diarios estacionales MP2,5- Estación Nantoco ................................... 27
+Figura 3.2-24: Percentil 98 de concentraciones de 24 horas de MP2,5 – estación TAMA .... 28
+Figura 3.2-25: Percentil 98 de concentraciones de 24 horas de MP2,5 – estación Nantoco . 28
+Figura 3.2-26: Concentraciones promedio anual de MP2,5 – estación TAMA ...................... 29
+Figura 3.2-27: Concentraciones promedio anual de MP2,5 – estación Nantoco ................... 29
+Figura 3.2-28: Concentración mensual de MPS – Estación TAMA ....................................... 32
+Figura 3.2-29: Concentración mensual de MPS – Estación Nantoco .................................... 32
+Figura 3.2-30: Concentración anual de MPS – Estación TAMA ............................................ 33
+Figura 3.2-31: Concentración anual de MPS – Estación Nantoco ........................................ 34
+Figura 3.2-32: Concentraciones horarias de NO2 ................................................................. 35
+Figura 3.2-33: Concentraciones mensuales de NO2 ............................................................. 36
+
+4840-0000-MA-EIA-001_1                                                                                                          Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                                                                           Página ii de iii
+Figura 3.2-34: Variabilidad de promedios diarios NO2 - Estación TAMA ............................... 37
+Figura 3.2-35: Ciclo diario promedio de concentraciones NO2.............................................. 37
+Figura 3.2-36: Ciclos estacionales NO2 ................................................................................ 38
+Figura 3.2-37: Percentil 99 de concentraciones máximas de 24 horas de NO2 – estación TAMA
+............................................................................................................................................. 39
+Figura 3.2-38: Concentraciones promedio anual de NO2 – estación TAMA .......................... 40
+Figura 3.2-39: Concentraciones diarias de SO2 .................................................................... 41
+Figura 3.2-40: Concentraciones mensuales de SO2 ............................................................. 42
+Figura 3.2-41: Variabilidad de promedios diarios SO2 - Estación TAMA ............................... 43
+Figura 3.2-42: Ciclo diario promedio de concentraciones SO2 .............................................. 43
+Figura 3.2-43: Ciclos estacionales SO2 ................................................................................ 44
+Figura 3.2-44: Percentil 99 de concentraciones de 24 horas de SO2 – estación TAMA ........ 45
+Figura 3.2-45: Concentraciones promedio anual de SO2 – estación TAMA .......................... 45
+
+LISTADO DE FOTOGRAFÍAS
+
+Fotografía 3.2-1: Estaciones de calidad del aire TAMA .......................................................... 4
+Fotografía 3.2-2: Estaciones de calidad del aire Nantoco ....................................................... 4
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                                            Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                                                                             Página iii de iii
+3.2      CALIDAD DEL AIRE
+
+3.2.1      Introducción
+
+De acuerdo a lo establecido en la Ley N° 19.300 y en el Decreto Supremo Nº 40/12
+“Reglamento del Sistema de Evaluación de Impacto Ambiental” del Ministerio del Medio
+Ambiente (Párrafo 2º, Artículo 18, literal e.1), la presente sección da cuenta de los
+antecedentes que caracterizan la línea de base de calidad del aire del Proyecto “Continuidad
+Operacional Mina Alcaparrosa” (en adelante el Proyecto), de Compañía Contractual Minera
+Ojos del Salado (CCMO).
+
+Esta caracterización se ha realizado para material particulado respirable en su fracción gruesa
+(MP10), material particulado respirable en su fracción fina (MP2,5), polvo sedimentable (MPS)
+y gases, parámetros que constituyen las emisiones más características del Proyecto. Para
+realizar el análisis de línea de base se identificaron las tendencias temporales de las
+concentraciones, sus comportamientos diarios, mensuales y anuales, y los máximos
+registrados para cada uno de los parámetros mencionados, en función de los datos obtenidos
+de la estación de calidad del aire de Tierra Amarilla (TAMA), Nantoco y Tierra Amarilla
+(ENAMI), situada en la comuna de Tierra Amarilla.
+
+En el Capítulo 2 “Justificación y Determinación del Área de Influencia” del EIA, se detallan los
+criterios para determinar y justificar el área de influencia del componente ambiental calidad del
+aire, el que se define a partir de los resultados de la modelación de dispersión atmosférica
+(Capítulo 4 Evaluación de Impacto Ambiental de este EIA).
+
+
+3.2.2      Objetivos
+
+El presente informe tiene por objetivo dar a conocer los niveles basales de concentración de
+material particulado (MP10 y MP2,5), material particulado sedimentable (MPS) y gases (NO2
+y SO2), asociadas a la estación situada en el entorno del Proyecto y además realizar un análisis
+de los registros, a fin de determinar tendencias temporales y estacionales de las
+concentraciones analizadas.
+
+
+3.2.3      Metodología
+
+Para el análisis de calidad del aire, se consideraron los registros recopilados en la estación
+TAMA (MP10, MP2,5, MPS) más una campaña acotada de NO2, estación Nantoco (MP10,
+MP2,5 y MPS) y estación Tierra Amarilla- ENAMI (SO2) donde se miden los niveles de
+concentración de sus contaminantes, cuyos datos fueron proporcionados por CCMO y la
+Superintendencia del Medio Ambiente (SMA).
+
+La estación TAMA se encuentra clasificada como Estación de Monitoreo con
+Representatividad Poblacional (EMRP) para MP10, aprobada a través de la Resolución N°
+533/03, del Servicio de Salud Atacama.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                  Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                                  Página 1 de 48
+El equipo de monitoreo de MP10 y MP2,5 de la estación TAMA corresponde a un muestreador
+que mide discretamente cada tres días, cuyos datos son administrados por el laboratorio
+SERPRAM S.A. Esta estación se sitúa en la localidad del mismo nombre, en un sector aledaño
+a la ruta C-35, vía que cruza dicha localidad de norte a sur. En relación al MPS se ha mantenido
+una campaña en el tiempo, administrada por el mismo laboratorio, en el mismo lugar donde se
+encuentra la estación de monitoreo de MP10.
+
+Por su parte, la estación Nantoco se encuentra ubicada en la localidad homónima situado a
+unos 500 metros al Oeste de la ruta C-35, su entorno directo es agrícola, conformado por
+cultivos de parronales. Entre las actividades mineras identificadas más importantes y
+cercanas, se encuentra la Planta Cerrillos, situada a unos 3 km al Sureste del punto de
+monitoreo y de Minera Candelaria la que también se ubica a unos 3 km del punto de monitoreo.
+La estación registra las concentraciones de material particulado como MP10, MP2,5 y MPS,
+donde el MP10 y el MP2,5 corresponden a un monitoreo de tipo continuo, es decir, con
+resolución horaria.
+
+La estación TAMA Enami se encuentra a escasos metros al SW de la estación TAMA.
+
+En la Tabla 3.2-1 se presenta el equipo utilizado para el monitoreo en cada uno de los puntos
+que se presentan para el análisis de esta componente.
+
+                               Tabla 3.2-1: Equipo de Monitoreo Calidad del Aire
+ Parámetro                      Nantoco                 Tama                  Tama (Enami)
+ MP10                 Thermo, modelo 1405A          Teom (Hi-Vol)                   -
+ MP2.5                Thermo, modelo 1405A         Teom (Low-Vol)                    -
+                                                                       Thermo Electron 43A,43C-TLE,
+ SO2                                   -                   -
+                                                                                    43i
+ NO2                                   -             Thermo 42i                     -
+                                               Fuente: ARCADIS 2017.
+
+
+La Tabla 3.2-2, muestra el porcentaje (%) de data disponible para material particulado en su
+fracción gruesa (MP10), material particulado en su fracción fina (MP2,5), material particulado
+sedimentable (MPS), dióxido de azufre (SO2) y dióxido de nitrógeno (NO2).
+
+Para evaluar la disponibilidad de información en los casos en los que se cuenta con monitoreo
+discreto, como se tienen mediciones cada 3 días, los porcentajes presentados están asociados
+al total de mediciones que es posible realizar en un año bajo dicha modalidad, sin considerar
+los 365 días del año. Por su parte, para el caso de los parámetros que presentan monitoreo
+continuo, el resumen se refiere a la disponibilidad de concentraciones medias diarias,
+considerando sólo aquellos días en los cuales se cuenta con 18 o más datos horarios.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                         Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                                         Página 2 de 48
+                     Tabla 3.2-2: Disponibilidad de información de calidad del aire.
+                                                                                                Tierra
+                                        TAMA                               Nantoco             Amarilla
+    Año                                                                                        (ENAMI)
+                   MP10            MP2,5     MPS         NO2        MP10   MP2,5      MPS        SO2
+                    (%)             (%)       (%)        (%)         (%)    (%)        (%)       (%)
+    2012            98%             33%      100%          -          -       -       100%         -
+    2013           100%             99%      100%          -           -     -        100%       99%
+    2014           100%             90%      100%        36%        31%     31%       100%       41%
+    2015            92%             94%      100%        85%        85%     59%       100%       91%
+    2016            97%             98%      100%        21%        85%     85%       100%       80%
+                                                 Fuente: ARCADIS 2017.
+
+
+A continuación, en la Tabla 3.2-3, se presenta el período de monitoreo considerado para la
+presente línea de base y en la Tabla 3.2-4 se indican las coordenadas de las estaciones TAMA,
+Nantoco y Tierra Amarilla (ENAMI).
+
+   Tabla 3.2-3: Periodo de monitoreo considerado para la línea de base de calidad del
+                                         aire.
+           Estación      Contaminante               Periodo Considerado Línea de Base Calidad del Aire
+                            MP10                        01 de enero de 2012 a 01 de diciembre de 2016
+                            MP2,5                    01 de septiembre de 2012 a 01 de diciembre de 2016
+          TAMA
+                             MPS                              enero de 2012 a diciembre de 2016
+                             NO2                         01 de agosto de 2014 a 31 de marzo de 2016
+                            MP10                     01 de septiembre de 2014 a 31 de diciembre de 2016
+         Nantoco            MP2,5                    01 de septiembre de 2014 a 31 de diciembre de 2016
+                             MPS                              Enero de 2012 a diciembre de 2016
+ Tierra Amarilla (ENAMI)     SO2                        01 de enero de 2013 a 31 de diciembre de 2016
+                                                 Fuente: ARCADIS 2017.
+
+
+                  Tabla 3.2-4: Coordenadas geográficas estaciones calidad del aire
+                                       Coordenadas UTM, Datum WGS 84 Huso 19
+            Estación                                                                    Variable
+                                             Este (m)           Norte (m)
+           TAMA                              374.932            6.960.241          MP10-MP2,5-MPS-NO2
+          Nantoco                            374.609            6.951.835           MP10-MP2,5-MPS
+  Tierra Amarilla (ENAMI)                    374.922            6.960.229                 SO2
+                                                 Fuente: ARCADIS 2016.
+
+
+En la Fotografía 3.2-1 y Fotografía 3.2-2 se observan las estaciones de calidad del aire TAMA
+y Nantoco.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                           Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                                           Página 3 de 48
+                            Fotografía 3.2-1: Estaciones de calidad del aire TAMA
+                                                Estación TAMA
+
+
+
+
+                                  Estación de
+                                Monitoreo TAMA
+
+
+                                                 Fuente: ARCADIS 2016.
+
+
+                          Fotografía 3.2-2: Estaciones de calidad del aire Nantoco
+                                              Estación Nantoco
+
+
+
+
+                                                                    Estación de Monitoreo
+                                                                           Nantoco
+
+
+
+
+                                                 Fuente: ARCADIS 2016.
+
+
+En la Figura 3.2-1 se presenta la ubicación de las estaciones de monitoreo consideradas para
+la línea de base de Calidad del Aire.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                        Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                                        Página 4 de 48
+                            Figura 3.2-1: Ubicación estaciones de calidad del aire
+
+
+
+
+       Datos: Coordenadas UTM, WGS 84, Huso 19. Nota: La información complementaria ha sido incluida por ARCADIS.
+                             Fuente: Valor de coordenadas proporcionadas por CCMO, 2017.
+
+
+A modo describir el entorno y considerando lo que establece la “Guía para la Descripción del
+Área de Influencia”, en la zona en la cual se sitúa el Proyecto, las direcciones predominantes
+del viento corresponden a aquellas que provienen principalmente del norte y en menor medida
+del sur, por lo que el aporte de las fuentes ubicadas en dichas ubicaciones, incidirían en la
+contribución de los registros de las estaciones de monitoreo.
+
+
+
+4840-0000-MA-EIA-001_1                                                                                      Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                                                      Página 5 de 48
+A continuación se presenta un breve análisis del comportamiento diario promedio de la
+velocidad y dirección del viento para las estaciones TAMA y Nantoco, a fin de entender la
+dinámica de la calidad del aire en la zona.
+
+La Figura 3.2-2 muestra el comportamiento diario de la velocidad del viento en las estaciones
+TAMA y Nantoco. Al comparar el ciclo diario registrado en los puntos de medición, se observa
+que en Nantoco se generan condiciones de ventilación más favorables, especialmente durante
+el día.
+
+Durante la noche y la madrugada, la estación TAMA presenta velocidades del viento promedio
+que no superan los 2 m/s, las cuales aumentan entre las 9 y las 18 alcanzando valores
+cercanos a los 4 m/s.
+
+Por su parte, la estación Nantoco presenta mayores velocidades entre las 8 y las 18 horas,
+con vientos promedio superiores a los 4 m/s para luego comenzar a disminuir al finalizar el día,
+presentando valores menores que 2 m/s.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                  Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                                  Página 6 de 48
+                                Figura 3.2-2: Ciclos diarios velocidad del viento.
+       Estación                           Ciclos Diarios Promedio de Velocidad del Viento
+
+
+
+
+         TAMA
+
+
+
+
+       Nantoco
+
+
+
+
+                                                Fuente: ARCADIS 2017.
+
+
+En base a lo anterior se desprende que las horas de menor capacidad de ventilación en la
+zona se registran entre las 24 horas y hasta las 8 de la mañana.
+
+En la Figura 3.2-3 se aprecia la distribución de frecuencias diarias de la dirección del viento de
+las estaciones TAMA y Nantoco. Se observa que la dirección del viento predominante para
+ambas estaciones durante el periodo horario comprendido entre la 1 y 8 horas son vientos
+provenientes del Sur (S) y Sur suroeste (SSW), para continuar la mayor parte de las horas
+restantes del día con vientos predominantes del Nornoreste (NNE).
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                        Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                                        Página 7 de 48
+                        Figura 3.2-3: Ciclos diarios Promedio Dirección del Viento
+   Estación                            Ciclos diarios Promedio Dirección del Viento
+
+
+
+
+     TAMA
+
+
+
+
+    Nantoco
+
+
+
+
+                                             Fuente: ARCADIS, 2017.
+
+De acuerdo a lo anterior, en términos de dirección del viento y en términos de frecuencia, se
+resaltan aquellas que provienen del norte en horas del mediodía y hasta avanzada la tarde
+(entre 11 y 18 hrs), por lo que se esperaría que en el área del Proyecto se produjese una
+tendencia a la dispersión hacia el sur en dichas horas.
+
+En términos de concentración, en base a los registros de material particulado respirable (MP10
+y MP2,5), de material particulado sedimentable (MPS) y gases (SO2 y NO2), se construyeron
+series tendenciales para analizar el comportamiento diario de las concentraciones en el sector
+de Tierra Amarilla.
+
+Se procesaron los registros diarios de los contaminantes, para así obtener los distintos tiempos
+de exposición que establece la normativa (cuando existe), sus estadígrafos en Percentil 98,
+99 y concentración promedio del período.
+
+Las concentraciones de MP10 fueron contrastadas con los límites establecidos por el D.S.
+N°59/98 del Ministerio Secretaría General de la Presidencia (MINSEGPRES). En el caso del
+MP2,5, este parámetro fue contrastado con el D.S. N°12/11 del MMA; por último para el MPS
+la normativa utilizada en el análisis corresponde al D.S. N°4/92 del Ministerio de Agricultura
+(MINAGRI) y el Decreto N°3395/96 de la República de Argentina. Estas normativas se
+
+
+4840-0000-MA-EIA-001_1                                                                  Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                                  Página 8 de 48
+utilizaron como referencia, debido a que en la actualidad no existe una legislación nacional
+vigente para este parámetro.
+
+En la Tabla 3.2-5 se presenta un resumen de la normativa primaria de calidad del aire utilizada
+para el análisis de la presente línea de base.
+
+            Tabla 3.2-5: Normativa que regula las concentraciones de MP10 y MP2,5
+              Parámetro                  Periodo        Cumplimiento                Límite (µg/m³N / µg/m³)
+                                                       P98 Concentración
+                                          Diaria                                               150
+         MP10 (DS N°59/98                                    diaria
+          MINSEGPRES)                                   Media Aritmética
+                                          Anual                                                 50
+                                                             Anual
+                                                       P98 Concentración
+                                          Diaria                                                50
+                                                             diaria
+   MP2,5 (DS N°12/11 MMA)
+                                                        Media Aritmética
+                                          Anual                                                 20
+                                                             Anual
+                      Fuente: ARCADIS 2016, en base al D.S N°59/98 MINSEGPRES y el D.S. N°12/11 MMA.
+
+
+La Tabla 3.2-6, presenta las normativas secundarias de calidad del aire utilizadas como
+referencia en el análisis de material particulado sedimentable (MPS), correspondiente al D.S.
+N°4/92, que es aplicable sólo a la Cuenca del Río Huasco III Región y el Decreto N°3395/96
+de la República de Argentina.
+
+                    Tabla 3.2-6: Normativa que regula las concentraciones de MPS
+                        Normativa                      Periodo             Cumplimiento        Límite (mg/m²/día)
+                                                       Mensual Max. Promedio Mensual                   150
+                D.S. N°4/91 MINAGRI
+                                                         Anual         Media Aritmética                100
+ Decreto N°3395/96 República de Argentina Mensual Max. Promedio Mensual                                333
+                                                   Fuente: ARCADIS 2016.
+
+
+La Tabla 3.2-6, presenta las normativas de calidad del aire para gases (SO2 y NO2) para ser
+contrastadas con los límites establecidos por el D.S. N°113/02 y D.S. N°114/02 del
+MINSEGPRES.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                    Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                                                    Página 9 de 48
+               Tabla 3.2-7: Normativa que regula las concentraciones de SO2 y NO2
+                                                                                                       Límite
+                                            Tiempo de
+ Parámetro                 Norma                               Condiciones de Superación             Permisible
+                                            Exposición
+                                                                                                      (µg/m3N)
+                                                         Promedio aritmético de tres años
+                                                         sucesivos, del percentil 99 de las
+                        Decreto              24 horas                                                   250
+                                                         concentraciones de 24 horas registradas
+                       Supremo
+      SO2                                                durante 1 año calendario.
+                       Nº 113/02
+                     MINSEGPRES                          Promedio aritmético de los valores de
+                                               Anual     concentración anual de tres años                80
+                                                         calendarios sucesivos.
+                                                         Promedio aritmético de tres años
+                        Decreto                          sucesivos del percentil 99 de los máximos
+                                              1 hora                                                    400
+                       Supremo                           diarios de concentración de 1 hora
+      NO2
+                       Nº 114/02                         registrados durante un año calendario.
+                     MINSEGPRES                          Promedio aritmético de los valores de
+                                               Anual                                                    100
+                                                         concentración anual de tres años.
+                                                   Fuente: ARCADIS 2016.
+
+
+
+3.2.4      Resultados
+
+3.2.4.1 Concentración de MP10
+
+a)    Concentraciones diarias de MP10
+
+En la Tabla 3.2-8 se presenta una estadística de los registros de MP10 que se han obtenido
+en las distintas estaciones que se sitúan en el sector.
+
+                                       Tabla 3.2-8: Detalles de registros de MP10
+                                           N° Excedencia          Valor            Valor
+        Estación                 Año                                                             N° Registros
+                                           > 150 µg/m³N        Max (µg/m³N)     Min (µg/m³N)
+                                2012              2                194               21                120
+                                2013              2                173                7                122
+          TAMA                  2014              0                144               20                118
+                                2015             19                340               23                112
+                                2016              2                187               21                118
+                                2014              0                 95               19                112
+        Nantoco                 2015              3                295               18                310
+                                2016              1                283               19                309
+                                                   Fuente: ARCADIS, 2017.
+
+
+En la Figura 3.2-4, se presentan las concentraciones medias de 24 horas de material
+particulado respirable (MP10) registradas en la estación TAMA, para los 5 periodos en
+evaluación, los que corresponden a los años 2012, 2013, 2014, 2015 y 2016. Las muestras de
+concentración fueron registradas cada 3 días entre el 2012-2016.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                  Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                                                 Página 10 de 48
+Durante los años 2012 y 2013 se presentaron algunas concentraciones puntuales que
+superaron los 150 µg/m³N, alcanzando valores de 153 µg/m³N en julio y 194 µg/m³N en agosto
+del año 2012, para el año 2013 se registró un valor de 173 µg/m³N en el mes septiembre y un
+valor de 152 µg/m³N en octubre. Durante el año 2014 en cambio no se registraron excedencias.
+
+Desde principios de marzo del año 2015 las concentraciones comenzaron a registrar un alza
+en los valores, con máximos cercanos a los 350 µg/m³N, superando en varias oportunidades
+el límite diario de la norma entre el periodo abril a julio, y posteriormente alcanzándose un
+máximo puntual de 140 µg/m³N durante el mes de septiembre del 2015 y para posteriormente
+disminuir a partir del mes de agosto. Cabe destacar que este aumento de las concentraciones
+coincide con el periodo post aluvión que afectó a la Región de Atacama a fines del mes de
+marzo de 2015, siendo la causa más probable la posterior resuspensión del sedimento que
+queda depositado en caminos, por el tránsito de vehículos y la acción eólica.
+
+En el año 2016 el estándar de la norma se vio superado 2 oportunidades entre junio y julio,
+llegando a su máximo en el mes de junio, con un valor de 187 µg/m³N.
+
+   Figura 3.2-4: Concentraciones medias de 24 horas de MP10 estación TAMA Periodo
+                                      2012-2016.
+
+
+
+
+                                       Fuente: ARCADIS 2017.
+
+
+En la Figura 3.2-5 se presentan las concentraciones medias de 24 horas de material
+particulado respirable (MP10) registradas en la estación Nantoco para el periodo en evaluación
+(septiembre 2014 a diciembre 2016).
+
+Se identifica claramente que durante el año 2014 las concentraciones de MP10 se mantienen
+bajo los 100 µg/m³N alcanzando un máximo puntual de 95 µg/m³N durante el mes de
+noviembre. Luego durante el año 2015 se aprecia que las concentraciones de MP10 aumentan
+durante el periodo de abril a junio con valores que superan los 100 µg/m³N, coincidiendo esta
+alza con el aluvión ocurrido en la Región de Atacama, siendo la resuspensión del material
+sedimentado tanto por la circulación de vehículos como por la acción eólica, la causa más
+probable.
+
+4840-0000-MA-EIA-001_1                                                                Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                               Página 11 de 48
+Durante algunos días del mes de septiembre del 2015, se registran valores puntuales mayores
+a 150 µg/m³N, con un máximo que bordea los 300 µg/m³N. Estos valores son factibles de
+considerar como un evento particular, pues no se registra otro periodo con los mismos niveles
+de concentración en dicha estación.
+
+El año 2016 presenta sólo una excedencia, con un valor de 283 µg/m³N.
+
+ Figura 3.2-5: Concentraciones medias de 24 horas de MP10 estación Nantoco Periodo
+                                     2014-2016
+
+
+
+
+                                       Fuente: ARCADIS 2017.
+
+
+
+b)    Análisis Mensual
+
+La Figura 3.2-6 y la Figura 3.2-7, muestran la concentración promedio mensual por años de
+las estaciones TAMA y Nantoco, donde es factible observar que durante los meses de otoño
+e invierno se presentan los mayores valores de concentraciones, debido probablemente a
+condiciones de ventilación más deficientes. Se observa un máximo promedio mensual en la
+estación TAMA durante julio 2012, septiembre 2013, julio 2014, mayo 2015 y junio 2016. Si
+bien el año 2015 coincide con los meses de mayor concentración, en particular este año se
+encuentra con la presencia de la situación post aluvión de fines de marzo de dicho año y la
+consecuente resuspensión de dicho material depositados en calles.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                               Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                              Página 12 de 48
+               Figura 3.2-6: Concentración media mensual de MP10 estación TAMA
+
+
+
+
+                                       Fuente: ARCADIS, 2017.
+
+
+Al igual que la estación TAMA, la estación Nantoco presenta mayor concentración de MP10
+durante los meses invernales y otoñales, con un valor máximo de 88 µg/m3N durante
+septiembre 2015.
+
+Por otra parte, los promedios mensuales de concentraciones de MP10 más bajos, se producen
+durante de los meses estivales, presentando medias mensuales que bordean los 50 a 60
+µg/m³N.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                            Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                           Página 13 de 48
+               Figura 3.2-7: Concentración media mensual de MP10 estación Nantoco
+
+
+
+
+                                                          Fuente: ARCADIS, 2017.
+
+
+
+c)      Concentración Media del Parámetro
+
+En base a lo propuesto en la guía de área de influencia de calidad del aire, a continuación se
+analiza la variabilidad presentada por los promedios diarios de las concentraciones de MP10
+para el periodo 2012 - 2016 para la estación TAMA y 2014 - 2016 en la estación Nantoco.
+
+Al comparar ambos gráficos, se puede notar que la estación Nantoco presenta un
+comportamiento más homogéneo, lo que aprecia en que el gráfico correspondiente es más
+simétrico que el de la estación TAMA, donde esta última presenta además, una mayor cantidad
+de valores extremos.
+
+La estación TAMA presenta un promedio global en torno a los 76 µg/m³N, con una mediana
+cercana a 67 µg/m³N y un rango intercuartílico1 de 34 µg/m³N. Por su parte, la estación Nantoco
+presenta un promedio global en torno a los 51 µg/m³N, con una mediana cercana a 46 µg/m³N
+y un rango intercuartílico de 22 µg/m³N. Al comparar los estadísticos de ambas estaciones se
+puede notar que el valor de las medianas y la magnitud de los rangos intercuartílicos son un
+indicador de la distribución de los datos, donde en el caso de la estación TAMA se puede notar
+que como dicho rango es mayor, los datos presentan mayor amplitud, con valores mínimos
+más bajos y máximos más altos.
+
+
+
+
+1
+    Corresponde a la diferencia entre el tercer cuartil (percentil 75) y el primer cuartil (percentil 25).
+
+4840-0000-MA-EIA-001_1                                                                                          Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                                                         Página 14 de 48
+              Figura 3.2-8: Variabilidad de promedios diarios MP10 - Estación TAMA
+
+
+
+
+                                       Fuente: ARCADIS 2017.
+
+
+            Figura 3.2-9: Variabilidad de promedios diarios MP10 - Estación Nantoco
+
+
+
+
+                                       Fuente: ARCADIS 2017.
+
+
+
+La Figura 3.2-10 muestra el comportamiento diario promedio de las concentraciones de MP10
+observadas en la estación Nantoco. Se observa un aumento en las concentraciones de MP10
+entre las 8 y 14 horas, para comenzar a disminuir a partir de las 15 horas. Los aumentos de
+las concentraciones de MP10 producidos, como promedio no superan los 50 µg/m³N, no
+obstante el rango máximo del 90% alcanza los 130 µg/m³N, respectivamente.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                             Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                            Página 15 de 48
+            Figura 3.2-10: Ciclo diario de concentraciones MP10 – Estación Nantoco
+
+
+
+
+                                       Fuente: ARCADIS, 2017.
+
+
+La Figura 3.2-11 muestra la variación estacional de los ciclos diarios de la concentración de
+MP10 para los años 2014-2016. La estación Nantoco presenta mayores concentraciones a las
+15 hrs, durante el mes de septiembre, llegando a alcanzar concentraciones entre 33 y 133
+µg/m³N.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                               Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                              Página 16 de 48
+                 Figura 3.2-11: Ciclos diarios estacionales MP10- Estación Nantoco
+
+
+
+
+                                         Fuente: ARCADIS 2017.
+
+
+
+d)    Análisis Comparativo Respecto de la Normativa
+
+A continuación, se presenta un análisis de las concentraciones de MP10 respecto de la
+normativa que las regula para la estación TAMA, durante el periodo en estudio 2012 - 2016 y
+Nantoco septiembre 2014 - diciembre 2016.
+
+Percentil 98 MP10
+
+En la Figura 3.2-12, se presentan los percentiles 98 (P98) de las concentraciones de 24 horas
+de MP10 registrados durante el período de monitoreo analizado para las estaciones TAMA y
+Nantoco.
+
+Se observa que la estación TAMA presenta los mayores P98, sin embargo, estos no
+sobrepasan el valor límite diario de la normativa que la regula al MP10 (correspondiente a 150
+µg/m³N), a excepción del año 2015 donde se supera la normativa con un valor de 318 µg/m³N,
+coincidiendo este con el periodo del evento de aluvión y sus consecuencias posteriores
+(resuspensión del sedimento). Con respecto a la estación Nantoco, no se observa superación
+de la normativa (150 µg/m³N).
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                  Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                                 Página 17 de 48
+ Figura 3.2-12: Percentil 98 de concentraciones de 24 Horas de MP10 – Estación TAMA
+
+
+
+
+                                       Fuente: ARCADIS 2017.
+
+
+      Figura 3.2-13: Percentil 98 de concentraciones de 24 Horas de MP10 – Estación
+                                          Nantoco
+
+
+
+
+                                       Fuente: ARCADIS 2017.
+
+
+
+Concentración Anual MP10
+
+A continuación, en la Figura 3.2-14, se presentan las medias aritméticas de las
+concentraciones promedio anuales de MP10, registradas durante el período de monitoreo
+analizado para las estaciones TAMA y Nantoco.
+
+
+4840-0000-MA-EIA-001_1                                                          Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                         Página 18 de 48
+Como se observa en la figura, todos los promedios de concentraciones anuales obtenidos para
+los años del 2012 al 2016, sobrepasan el límite anual permisible del D.S. N°59/98 del
+MINSEGPRES, el cual fija un valor de 50 µg/m³N. La mayor media aritmética anual se presenta
+durante el año 2015 con un registro de 100 µg/m³N en la estación TAMA. Por otra parte, la
+menor concentración promedio anual se registró durante el año 2016, con un valor de 47
+µg/m³N en la estación Nantoco.
+
+          Figura 3.2-14: Concentraciones promedio anual de MP10 – Estación TAMA
+
+
+
+
+                                       Fuente: ARCADIS 2017.
+
+
+        Figura 3.2-15: Concentraciones promedio anual de MP10 – Estación Nantoco
+
+
+
+
+                                       Fuente: ARCADIS 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                             Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                            Página 19 de 48
+Resumen de concentración de MP10
+
+En la Tabla 3.2-9 se entrega el resumen de la concentración de MP10 con respecto a la norma
+D.S. Nº 59/98 del MINSEGPRES, para las estaciones TAMA y Nantoco durante el periodo
+analizado (2012-2016). Se observa que la estación TAMA presenta superación del valor límite
+diario (percentil 98) establecido en la normativa, que corresponde a 150 µg/m³N durante el año
+2015 con un valor de 318 µg/m³N, esto se considera que se debe principalmente a la situación
+post aluvión que sufrió la Región de Atacama y que se basa principalmente en la resuspensión
+del sedimento de calles por el tránsito de vehículos y por efectos eólicos. Por su parte, la
+estación Nantoco no presenta superación de la norma diaria (150 µg/m³N).
+
+Con respecto a media aritmética anual de MP10 para la estación TAMA se observa superación
+de la normativa (50 µg/m³N) durante el periodo analizado (2012 a 2016), mientras que para la
+estación Nantoco, el estándar se ve superado en los años 2014 y 2015 con un porcentaje
+máximo de 119%.
+
+                    Tabla 3.2-9: Resumen de concentración de MP10 - D.S. N°59/98
+                                                           Línea de                     % de la
+                                 Estación   Periodo                   Norma   Unidad
+                                                             Base                        Norma
+                                              2012           146                            97
+                                              2013           149                           100
+                                              2014           114                            76
+                                   TAMA
+                                              2015           318                           212
+      Percentil 98                            2016           131                            87
+    (concentración                                                     150    µg/m³N
+        diaria)                             Promedio         172                           114
+                                              2014            74                            50
+                                              2015           103                            68
+                                  Nantoco
+                                              2016            75                            50
+                                            Promedio          84                            56
+                                              2012            74                           147
+                                              2013            79                           158
+                                              2014            64                           127
+                                   TAMA
+                                              2015           100                           200
+  +Media Aritmética                           2016            63                           127
+                                                                       50     µg/m³N
+       Anual                                Promedio          76                           152
+                                              2014            50                           100
+                                              2015            59                           119
+                                  Nantoco
+                                              2016            48                            95
+                                            Promedio          52                           105
+                                              Fuente: ARCADIS 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                    Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                                   Página 20 de 48
+3.2.4.2 Concentración de MP2,5
+
+a)    Concentraciones diaria de MP2,5
+
+En la Tabla 3.2-10 se presenta una estadística de los registros de MP2,5 que se han obtenido
+en las distintas estaciones que se sitúan en el sector.
+
+                                       Tabla 3.2-10: Detalles de registros de MP2,5
+                                            N° Excedencia           Valor          Valor
+        Estación                 Año                                                          N° Registros
+                                              > 50 µg/m³          Max (µg/m³)   Min (µg/m³)
+                                2012               0                  36            14             40
+                                2013              3                    68             9           121
+          TAMA                  2014              2                    86             8           110
+                                2015              1                    55             8           114
+                                2016              1                    53             5           120
+                                2014              0                    23             7           112
+        Nantoco                 2015              8                    106            6           308
+                                2016              0                    30             4           310
+                                                      Fuente: ARCADIS 2017.
+
+
+La Figura 3.2-16, presenta las concentraciones diarias de MP2,5 registradas en la estación
+TAMA cada 3 días, para el período 2012-2016. Se observa que las concentraciones de MP2,5
+para el mes de septiembre del 2012, fluctúan entre 15 y 40 µg/m³. Posteriormente, para el
+período comprendido entre los meses de octubre 2012 y principios del mes de enero del año
+2013, se evidencia un descenso de las concentraciones, registrándose en general, valores en
+torno a los 15 µg/m³ y 20 µg/m³.
+
+A partir de mediados del mes de enero de 2013, las concentraciones registradas comienzan a
+experimentar un aumento, alcanzando durante los meses de febrero y marzo, máximos valores
+de 41 µg/m³ (18 de febrero) y de 54 µg/m³ (05 de marzo), para luego en el mes de abril de
+2013, sobrepasar los 60 µg/m³.
+
+Posteriormente a partir de octubre del año 2013 se registra nuevamente una baja, donde los
+valores fluctúan entre 10 y 30 µg/m³, manteniéndose dicha tendencia hasta abril del año 2014.
+A partir de este mes y hacia los meses invernales del año 2014, se registra un leve incremento
+de los registros. Se observa en este periodo un valor máximo puntual de 86 µg/m³ durante el
+mes de julio, posteriormente las concentraciones van disminuyendo hacia primavera del 2014,
+manteniéndose bajo los 30 µg/m³.
+
+Se observa que durante el año 2015, por lo general, las concentraciones de MP2,5 registran
+valores bajo la normativa (50 µg/m³) a excepción de un valor puntual registrado durante el mes
+de octubre, el cual supera dicho umbral.
+
+Se observa en general que este parámetro guarda poca relación con el evento del aluvión del
+año 2015, lo que se debe principalmente a que este parámetro debe su origen principalmente
+a procesos químicos de combustión.
+
+
+
+4840-0000-MA-EIA-001_1                                                                             Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                                            Página 21 de 48
+En el año 2016 se registra una disminución en las concentraciones respecto de los años
+anteriores, especialmente durante los meses de invierno, mostrando una leve disminución en
+el mes de abril, presentando su máximo en mayo, alcanzando 53,2 µg/m³N.
+
+ Figura 3.2-16: Concentraciones medias de 24 horas de MP2,5 estación TAMA Periodo
+                                     2012-2016
+
+
+
+
+                                       Fuente: ARCADIS 2017.
+
+
+En la Figura 3.2-17, se presentan las concentraciones medias de 24 horas de material
+particulado respirable fino (MP2,5) registradas en la estación Nantoco para el periodo en
+evaluación, septiembre 2014 a diciembre 2016. Para el monitoreo realizado entre los años
+2014 y 2016 se cuenta con monitoreo continuo.
+
+Se identifica claramente que durante el año 2014 las concentraciones de MP2,5 se mantienen
+bajo los 25 µg/m³ alcanzando un máximo de 23 µg/m³ durante el mes de septiembre. Luego
+durante el 2015 se aprecia que las concentraciones de MP2,5 se mantienen durante el periodo
+de enero a agosto con valores que no superan los 25 µg/m³. En especial se observa un evento
+aproximadamente entre el 10 y 22 de septiembre del 2015, donde los niveles de concentración
+no guardan relación con los valores registrados del resto del periodo monitoreado, sin
+embargo, alcanza en dicho periodo un valor máximo de 106 µg/m³. Posteriormente, a partir
+del mes de octubre los valores vuelven a disminuir las concentraciones bajo los 25 µg/m³.
+
+Durante el año 2016, los niveles presentados muestran un comportamiento más homogéneo,
+sin registrar valores extremos, alcanzando un máximo de 29 µg/m³.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                             Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                            Página 22 de 48
+      Figura 3.2-17: Concentraciones medias de 24 horas de MP2,5 estación Nantoco
+                                   Periodo 2014-2016
+
+
+
+
+                                       Fuente: ARCADIS 2017.
+
+
+
+b)    Análisis Mensual
+
+En la Figura 3.2-18 y en la Figura 3.2-19, se muestran las concentraciones promedio
+mensuales de MP2,5 en las estaciones TAMA y Nantoco. Se observa que en promedio, las
+concentraciones más altas se registraron en la estación TAMA durante el año 2013, sin
+embargo, el máximo promedio mensual se produce en julio del año 2014 con un valor de 37
+µg/m³. Con respecto a la estación Nantoco esta presenta concentraciones de MP2,5 que no
+superan los 25 µg/m³, a excepción del mes de septiembre 2015 donde la concentración de
+MP2,5 alcanza un máximo de 42 µg/m³.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                          Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                         Página 23 de 48
+            Figura 3.2-18: Concentración media mensual de MP2,5 – Estación TAMA
+
+
+
+
+                                       Fuente: ARCADIS 2017.
+
+
+
+          Figura 3.2-19: Concentración media mensual de MP2,5 – Estación Nantoco
+
+
+
+
+                                       Fuente: ARCADIS 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                         Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                        Página 24 de 48
+c)    Estadística de Concentración del Contaminante
+
+La Figura 3.2-20 y la Figura 3.2-21 muestran la variabilidad de las concentraciones diarias
+registradas en las estaciones TAMA y Nantoco, donde al igual que en el monitoreo de MP10,
+el MP2,5 en la estación Nantoco presenta un comportamiento más homogéneo. A pesar de
+esto, en este caso, presenta valores más extremos que los medidos en TAMA.
+
+La media para todos los registros disponibles en la estación TAMA alcanza un valor cercano
+a 23 µg/m³, mientras que en la estación Nantoco, dicho estadístico tiene un valor de 14 µg/m³.
+La mediana estimada para el MP2,5 tiene un valor de 21 µg/m³ y 12 µg/m³, respectivamente.
+El rango intercuartílico en la estación TAMA llega a 11 µg/m³ y en la estación Nantoco a
+6µg/m³.
+
+Al comparar los gráficos de la estación TAMA y Nantoco, se puede apreciar que si bien ésta
+última muestra valores máximos más altos, la distribución de los datos presenta menor
+amplitud y mayor simetría, a diferencia del caso de TAMA donde los datos se tienen mayor
+variabilidad para los registros mayores que la mediana.
+
+            Figura 3.2-20: Variabilidad de promedios diarios MP2,5 - Estación TAMA
+
+
+
+
+                                       Fuente: ARCADIS 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                               Página 25 de 48
+          Figura 3.2-21: Variabilidad de promedios diarios MP2,5 - Estación Nantoco
+
+
+
+
+                                       Fuente: ARCADIS 2017.
+
+
+La Figura 3.2-22 muestra el comportamiento diario promedio de las concentraciones de MP2,5
+observadas la estación Nantoco para el período 2014-2016. Se observa un aumento en las
+concentraciones de MP2,5 entre las 7 y 12 horas, para comenzar a disminuir a partir de las 13
+horas. Las concentraciones medias no superan los 20µg/m³, no obstante el rango máximo del
+90% alcanza los 38 µg/m³, entre las 10 y 15 horas.
+
+Cabe señalar que el percentil 95 del ciclo diario de concentraciones en la estación Nantoco
+muestra una curva con valores considerablemente menores al máximo indicado en la Tabla
+3.2-10. Esto se explica porque los máximos medidos en Nantoco forman parte de una
+condición puntual y representan a valores extremos, no una condición normal de la zona.
+
+            Figura 3.2-22: Ciclo diario de concentraciones MP2,5 – Estación Nantoco
+
+
+
+
+                                       Fuente: ARCADIS, 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                               Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                              Página 26 de 48
+La Figura 3.2-11 muestra la variación estacional de sus ciclos diarios de la concentración de
+MP2,5, donde la estación Nantoco registra las mayores concentraciones de MP2,5 entre las
+15 y 22 horas del día, presentando sus máximos en el mes de septiembre, con valores que
+varían entre 10 µg/m3N y 82 µg/m3N, con dirección del viento provenientes Norte (N) y
+Nornoreste (NNE).
+
+                Figura 3.2-23: Ciclos diarios estacionales MP2,5- Estación Nantoco
+
+
+
+
+                                        Fuente: ARCADIS 2017.
+
+
+
+d)    Análisis Comparativo Respecto de la Normativa
+
+A continuación, se presenta el análisis de la normativa para las estaciones TAMA y Nantoco
+en relación a la información disponible por parámetro (MP2,5).
+
+Percentil 98 MP2,5
+
+En la Figura 3.2-24 y en la Figura 3.2-25, se muestra el P98 de las concentraciones en 24
+horas de MP2,5 registrado en las estaciones TAMA y Nantoco durante el período analizado.
+Se observa que la normativa establecida como valor límite diario (50 µg/m³) es superada en la
+estación TAMA durante el año 2013 con un valor de 54,0 µg/m³. Mientras que la estación
+Nantoco supera este valor de 50 µg/m³ durante el año 2015 con un valor de 64 µg/m³
+respectivamente.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                  Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                                 Página 27 de 48
+ Figura 3.2-24: Percentil 98 de concentraciones de 24 horas de MP2,5 – estación TAMA
+
+
+
+
+                                       Fuente: ARCADIS 2017.
+
+
+      Figura 3.2-25: Percentil 98 de concentraciones de 24 horas de MP2,5 – estación
+                                          Nantoco
+
+
+
+
+                                       Fuente: ARCADIS 2017.
+
+
+
+Concentración Anual MP2,5
+
+A continuación, en la Figura 3.2-26 y en la Figura 3.2-27, se presentan las medias aritméticas
+de las concentraciones anuales de MP2,5. Se aprecia que todas las concentraciones medias
+anuales de MP2,5 se encuentran sobre el valor límite de la norma (20 µg/m³) para la estación
+TAMA donde el valor más alto fue registrado durante el año 2013, siendo este de 26 µg/m³.
+
+4840-0000-MA-EIA-001_1                                                                Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                               Página 28 de 48
+La estación Nantoco no presenta superación del valor límite establecido por la normativa (20
+µg/m³), sin embargo, durante el año 2015 presenta el mayor P98 con un valor de 17 µg/m³.
+
+          Figura 3.2-26: Concentraciones promedio anual de MP2,5 – estación TAMA
+
+
+
+
+                                       Fuente: ARCADIS 2017.
+
+
+        Figura 3.2-27: Concentraciones promedio anual de MP2,5 – estación Nantoco
+
+
+
+
+                                       Fuente: ARCADIS 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                              Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                             Página 29 de 48
+Resumen de concentración de MP2,5
+
+En la Tabla 3.2-11, se presenta un resumen de los estadígrafos determinados según el D.S.
+N°12/11 del MMA, realizados por medio de los registros de MP2,5 obtenidos en las estaciones
+TAMA y Nantoco.
+
+                  Tabla 3.2-11: Resumen de concentración de MP2,5 - D.S. N°12/11
+                                                        Línea de                     % de la
+                            Estación   Periodo                     Norma   Unidad
+                                                          Base                       Norma
+                                         2012              34                          67
+                                         2013              54                         108
+                                         2014              39                          77
+                              TAMA
+                                         2015              40                          80
+    Percentil 98                         2016              32                          64
+  (concentración                                                    50     µg/m³
+      diaria)                          Promedio            40                          79
+                                         2014              19                          38
+                                         2015              64                         128
+                             Nantoco
+                                         2016              19                          39
+                                       Promedio            34                          68
+                                         2012              21                         107
+                                         2013              26                         130
+                                         2014              20                         102
+                              TAMA
+                                         2015              22                         110
+       Media                             2016              17                          87
+     Aritmética                                                     20     µg/m³
+       Anual                           Promedio            21                         107
+                                         2014              12                          62
+                                         2015              17                          84
+                             Nantoco
+                                         2016              12                          59
+                                       Promedio            14                          68
+                                           Fuente: ARCADIS 2017.
+
+
+
+3.2.4.3 Material Particulado Sedimentable (MPS)
+
+En la Tabla 3.2-12 se presenta una estadística de los registros de MPS que se han obtenido
+en las estaciones que se sitúan en el sector.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                 Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                                Página 30 de 48
+                                       Tabla 3.2-12: Detalles de registros de MPS
+                                       N° Excedencias    N° Excedencias Valor Max    Valor Min      N°
+ Estación             Año
+                                       > 150 mg/m²/día   > 333 mg/m²/día mg/m²/día   mg/m²/día   Registros
+                     2012                    12                 2          342          217         12
+                     2013                    12                 5          548          233         12
+   TAMA              2014                    11                 2          350          106         12
+                     2015                    12                 8          694          211         12
+                     2016                     8                 0          328            8         12
+                     2012                     9                 0          277           76         12
+                     2013                     7                 0          282          108         12
+ Nantoco             2014                     6                 0          307           93         12
+                     2015                     7                 0          210           78         12
+                     2016                     6                 0          219           96         12
+                                                    Fuente: ARCADIS 2017.
+
+
+a) Análisis Concentración Mensual
+
+El análisis del material particulado sedimentable (MPS), se realiza utilizando como referencia
+el D.S. N°3395/96 de la República Argentina, ante la ausencia de normativa nacional que lo
+regule en la zona, según la última actualización de las normas de calidad del aire, del Servicio
+de Evaluación Ambiental. No obstante, se analizan también como referencia los límites
+establecidos en el Decreto N°4 del MINAGRI. La Figura 3.2-29, muestra las concentraciones
+promedios mensuales de MPS, obtenidas a partir de los registros de las estaciones TAMA y
+Nantoco para el período comprendido entre enero del año 2012 a diciembre del año 2016.
+
+Se observa que las mayores concentraciones promedio de MPS corresponden al año 2015
+para ambas estaciones con máximos cercanos a los 700 mg/m²/día, superando el valor límite
+referencial establecido por el que D.S. N°3395/96 República Argentina, el que establece un
+valor de 333 mg/m²/día. Este valor es considerado como no representativo de un año normal,
+esto debido al evento de aluvión provocado durante el mes de marzo de 2015.
+
+Durante el 2016 se observa una disminución importante en las concentraciones monitoreadas,
+comportamiento que no es percibido para el resto de los años, lo cual puede ser explicado por
+una anomalía en la toma de muestra durante los meses de mayo, junio, agosto y octubre.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                              Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                                             Página 31 de 48
+                   Figura 3.2-28: Concentración mensual de MPS – Estación TAMA
+
+
+
+
+                                         Fuente: ARCADIS 2017.
+
+
+
+                 Figura 3.2-29: Concentración mensual de MPS – Estación Nantoco
+
+
+
+
+                                         Fuente: ARCADIS 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                               Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                              Página 32 de 48
+b) Análisis Concentración Anual
+
+La Figura 3.2-30 y Figura 3.2-31, presentan las medias aritméticas anuales de MPS para el
+periodo analizado (enero del año 2012 a diciembre del año 2016), monitoreado en las
+estaciones TAMA y Nantoco. Como se observa en la figura, las medias anuales de
+concentración de MPS en la estación TAMA fluctuaron entre los 240 mg/m²/día y los 422
+mg/m²/día, registrándose su mayor valor durante el año 2015. Esta alza en la estación TAMA
+coincide con el periodo del evento de aluvión y sus consecuencias posteriores (resuspensión
+del sedimento), siendo este valor considerado como no representativo de un año normal.
+
+Cabe señalar que de igual manera para el año 2016 se registraron valores anómalos, los
+cuales inciden de manera importante en la reducción presentada entre los registros del año
+2015 y 2016.
+
+Por su parte, en las estación Nantoco fluctúa entre los 161 y 189 mg/m²/día, este último
+producido en el año 2012.
+
+                     Figura 3.2-30: Concentración anual de MPS – Estación TAMA
+
+
+
+
+                                         Fuente: ARCADIS 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                              Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                             Página 33 de 48
+                   Figura 3.2-31: Concentración anual de MPS – Estación Nantoco
+
+
+
+
+                                                   Fuente: ARCADIS 2017.
+
+
+
+3.2.4.4 Gases
+
+Dióxido de Nitrógeno (NO2)
+
+En la Tabla 3.2-13 se presenta una estadística de los registros de NO2 que se han obtenido
+en la estación que se sitúa en la localidad de Tierra Amarilla.
+
+                                       Tabla 3.2-13: Detalles de registros de NO2
+                                              N° Excedencia        Valor       Valor
+     Estación                    Año                                                      N° Registros
+                                              > 400 µg/m³N      Max µg/m³N   Min µg/m³N
+                                2014                0               278         0,0          3213
+       TAMA                     2015                0               278         0,0          7508
+                                2016                0                33         0,0          1841
+                                                   Fuente: ARCADIS 2017.
+
+
+a) Análisis Concentración Horaria NO2
+
+La Figura 3.2-32 muestra las concentraciones horarias de dióxido de nitrógeno (NO2) en la
+estación TAMA, donde se observan que dichas concentraciones de NO2 al principio del periodo
+analizado (agosto 2014) superan los 120 µg/m³N, valores que van descendiendo
+posteriormente para octubre de dicho año, situándose bajo los 50 µg/m³N, exceptuando un
+evento en particular de un día (8 de noviembre 2014) donde las concentraciones alcanzaron
+los 278 µg/m³N. Este nivel de concentraciones bajo los 100 µg/m³N se registró hasta el mes
+de agosto del 2015.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                          Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                                         Página 34 de 48
+En septiembre del 2015 se registró otro evento particular en los cuales las concentraciones
+horarias, en algunos días, sobrepasaron los 200 µg/m³N (alcanzando los 278 µg/m³N), este
+corresponde al periodo entre el 2 y 22 de dicho mes (septiembre), donde se produjeron valores
+por sobre los 250 µg/m³N. Posterior a este periodo se vuelven a registrar valores de
+concentración debajo de los 100 μg/m³N.
+
+Para el 2016 se registraron concentraciones más bajas que las medidas en los años anteriores,
+alcanzando un máximo de 33 µg/m³N el 22 de marzo de dicho año.
+
+                                 Figura 3.2-32: Concentraciones horarias de NO2
+
+
+
+
+                                               Fuente: ARCADIS 2017.
+
+
+b) Análisis Concentración Mensual NO2
+
+Las concentraciones promedio mensuales de NO2 obtenidas para la estación de monitoreo
+TAMA, se presentan en la Figura 3.2-33. Se observa en general, que para el periodo analizado,
+existe una tendencia al incremento de los valores de concentración hacia los meses invernales,
+donde se obtiene el máximo valor promedio mensual cercano a los 45 µg/m³N,
+específicamente durante el mes de julio de 2015.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                               Página 35 de 48
+                              Figura 3.2-33: Concentraciones mensuales de NO2
+
+
+
+
+                                             Fuente: ARCADIS 2017.
+
+
+
+c) Estadística de Concentración del Contaminante
+
+La Figura 3.2-34 muestra la variabilidad de las concentraciones diarias registradas en la
+estación TAMA, donde la media para todos los registros disponibles en la estación TAMA
+alcanza un valor cercano a 15 µg/m³N y la mediana estimada para el NO2 tiene un valor de
+7µg/m³N. Cabe resaltar que en este caso, el rango intercuartílico llega a 17 µg/m³, donde la
+distribución de los datos presenta valores extremos que afectan la tendencia de los datos. Esto
+se refuerza con las diferencias presentadas entre la mediana y la media, las cuales indican
+que los registros tienen una mayor variabilidad en los datos que se encuentran sobre la
+mediana.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                 Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                                Página 36 de 48
+              Figura 3.2-34: Variabilidad de promedios diarios NO2 - Estación TAMA
+
+
+
+
+                                           Fuente: ARCADIS 2017.
+
+
+La Figura 3.2-35 muestra el comportamiento diario promedio de las concentraciones de NO2
+observadas en la estación TAMA para el período 2014 - 2016, donde se observa un aumento
+puntual de concentración de NO2 durante el transcurso del día, específicamente durante las
+primeras horas del día (6 y 7 horas), las cuales no superan los 30 µg/m3N. A partir de las 8
+horas, las concentraciones comienzan a disminuir durante el resto del día alcanzando valores
+bajo los 15 µg/m3N.
+
+                      Figura 3.2-35: Ciclo diario promedio de concentraciones NO2
+
+
+
+
+                                           Fuente: ARCADIS 2017.
+
+
+
+La Figura 3.2-36 muestra la variación estacional de su ciclo diario de la concentración de NO2.
+En la estación TAMA se observan las mayores concentraciones de NO2 durante la mañana (7
+
+4840-0000-MA-EIA-001_1                                                                 Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                                Página 37 de 48
+y 10 hrs) y septiembre alcanzan 60 y 82 µg/m³N. De manera similar a lo observado en los
+casos anteriores, la circulación predominante es de componentes N y NNE.
+
+                                       Figura 3.2-36: Ciclos estacionales NO2
+
+
+
+
+                                                 Fuente: ARCADIS 2017
+
+
+
+d) Análisis Comparativo Respecto de la Normativa
+
+A continuación, se presenta el análisis de la normativa para la estación TAMA en relación a la
+información disponible por parámetro (NO2). Cabe destacar que para el año 2016 se cuenta
+con mediciones sólo entre enero y marzo, los cuales presentan mejores condiciones de
+ventilación, por lo que los estadísticos estimados para dicho año deben ser considerados sólo
+a modo de referencia.
+
+Percentil 99 NO2
+
+En la Figura 3.2-24, se muestra el P99 de las concentraciones máximas en 24 horas de NO2
+registrado en la estaciones TAMA durante el período analizado. Se observa que la normativa
+establecida como valor límite diario (400 µg/m³) no es superada en la estación de monitoreo.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                               Página 38 de 48
+Figura 3.2-37: Percentil 99 de concentraciones máximas de 24 horas de NO2 – estación
+                                        TAMA
+
+
+
+
+                                       Fuente: ARCADIS 2017.
+
+
+
+Concentración Anual NO2
+
+A continuación, en la Figura 3.2-26, se presentan las medias aritméticas de las
+concentraciones anuales de NO2. Se aprecia que las concentraciones medias se encuentran
+bajo el valor límite de la norma (100 µg/m³) para la estación TAMA donde el valor más alto fue
+registrado durante el año 2014, siendo este de 20 µg/m³.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                               Página 39 de 48
+            Figura 3.2-38: Concentraciones promedio anual de NO2 – estación TAMA
+
+
+
+
+                                              Fuente: ARCADIS 2017.
+
+
+
+Resumen de concentración de NO2
+
+En la Tabla 3.2-14, se presentan los estadígrafos de NO2 obtenidos de acuerdo a la
+metodología establecida por la normativa que regula este parámetro (D.S. N° 114/02,
+MINSEGPRES). En dicha tabla se observa que el percentil 99 registrado en la estación TAMA,
+para el periodo analizado (agosto de 2014 a marzo de 2016), no superó el valor límite
+establecido por la norma, al igual que la media aritmética anual. Cabe destacar, que como se
+indicó anteriormente, el 2016 presenta sólo 3 meses de monitoreo, por lo que se muestra sólo
+a modo referencial.
+
+      Tabla 3.2-14: Resumen de concentración de NO2 (D.S. N° 114/02, MINSEGPRES)
+                             Período   Tierra Amarilla Valor según Norma (µg/m3N)   % de la norma
+                              2014           105                                          26
+     P99 (Conc.               2015            90                                          23
+                                                                   400
+       diaria)                2016            22                                           6
+                            Promedio          72                                          18
+                              2014            20                                          20
+      Media                   2015            16                                          16
+                                                                   100
+ Aritmética Anual             2016             4                                           4
+                            Promedio          10                                          10
+                                              Fuente: ARCADIS 2017
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                      Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                                     Página 40 de 48
+Dióxido de Azufre (SO2)
+
+En la Tabla 3.2-15 se presenta una estadística de los promedios diarios de registros de SO2
+que se han obtenido en la estación que se sitúa en el sector de Tierra Amarilla. Es importante
+señalar que como se indicó en la Tabla 3.2-2, el año 2014 no cuenta con el 75% de los
+registros, por lo que se presenta sólo a modo de referencia.
+
+                                       Tabla 3.2-15: Detalles de registros de SO2
+                                              N° Excedencia          Valor      Valor
+      Estación                     Año                                                     N° Registros
+                                                   > 250         Max µg/m³N   Min µg/m³N
+                                  2013              14              517           0,5          363
+ Tierra Amarilla                  2014               1              260           1,4          150
+    (ENAMI)                       2015               0                226           0,0        332
+                                  2016               0                 58           0,8        293
+                                                   Fuente: ARCADIS 2017
+
+
+a) Concentraciones Diarias de SO2
+
+Las concentraciones diarias de SO2 registradas en la estación Tierra Amarilla, de la Red de
+Monitoreo de ENAMI, se presenta en la Figura 3.2-39, en donde se observa que en general
+éstas se sitúan por debajo de los 400 μg/m³N, aunque es factible identificar valores puntuales
+de concentraciones cercanas a los 500 µg/m³N, registrándose estos principalmente durante
+marzo y julio de 2013. Además, se observa una notoria disminución de las concentraciones de
+SO2 a partir del mes de julio de 2014 no superando el valor establecido en la normativa que
+regula el parámetro (250 μg/m³N).
+
+                                  Figura 3.2-39: Concentraciones diarias de SO2
+
+
+
+
+                                                   Fuente: ARCADIS, 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                           Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                                          Página 41 de 48
+b) Análisis Mensual de SO2
+
+En la Figura 3.2-40 se presentan las concentraciones promedio mensuales de SO2 obtenidas
+para la estación Tierra Amarilla (ENAMI). Se observa que la estación monitora durante el año
+2013 registra las mayores concentraciones de SO2 con medias mensuales que sobrepasan los
+140 μg/m³N. Por otra parte, se puede distinguir después de abril de 2013 una tendencia al
+descenso de las concentraciones hasta alcanzar medias mensuales bajo los 60 µg/m³N.
+
+                               Figura 3.2-40: Concentraciones mensuales de SO2
+
+
+
+
+                                              Fuente: ARCADIS, 2017,
+
+
+
+e) Estadística de Concentración del Contaminante
+
+La Figura 3.2-34 muestra la variabilidad de las concentraciones diarias registradas en la
+estación TAMA, donde la media para todos los registros disponibles en la estación TAMA
+alcanza un valor cercano a 42 µg/m³N y la mediana estimada para el SO2 tiene un valor de
+17µg/m³N. Cabe resaltar que en este caso, al igual que en el caso del NO2, el rango
+intercuartílico llega a 47 µg/m³, donde la distribución de los registros presenta valores extremos
+que afectan la tendencia de los datos, presentando mayor variabilidad en las mediciones que
+superan el valor de la mediana.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                    Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                                   Página 42 de 48
+              Figura 3.2-41: Variabilidad de promedios diarios SO2 - Estación TAMA
+
+
+
+
+                                           Fuente: ARCADIS 2017.
+
+
+La Figura 3.2-42 muestra el comportamiento diario promedio de las concentraciones de SO2
+de la estación Tierra Amarilla (ENAMI) para el período 2013 - 2016, donde se observa que las
+concentraciones medias van aumentando durante las primeras horas del día (7 y 10 horas),
+registrando un valor máximo cercano a los 200 µg/m3N, producido entre las 9 y 10 de la
+mañana.
+
+                      Figura 3.2-42: Ciclo diario promedio de concentraciones SO2
+
+
+
+
+                                           Fuente: ARCADIS 2017
+
+
+La Figura 3.2-36 muestra la variación estacional de su ciclo diario de la concentración de SO2.
+En la estación TAMA se observan las mayores concentraciones de SO2 durante la mañana (9
+y 12 horas) y durante los meses de marzo y abril, alcanzando concentraciones entre 260 y 461
+µg/m³.
+
+4840-0000-MA-EIA-001_1                                                                 Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                                Página 43 de 48
+                                       Figura 3.2-43: Ciclos estacionales SO2
+
+
+
+
+                                                 Fuente: ARCADIS 2017
+
+
+
+f)   Análisis Comparativo Respecto de la Normativa
+
+A continuación, se presenta el análisis de la normativa para la estación TAMA en relación a la
+información disponible por parámetro (SO2).
+
+Percentil 99 SO2
+
+En la Figura 3.2-24, se muestra el P99 de las concentraciones promedio en 24 horas de SO2
+registrado en la estaciones TAMA durante el período analizado. Se observa que la normativa
+establecida como valor límite diario (250 µg/m³) se ve superada sólo durante el año 2013, las
+cuales descienden posteriormente hasta llegar a sus mínimos niveles en el 2016.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                               Página 44 de 48
+  Figura 3.2-44: Percentil 99 de concentraciones de 24 horas de SO2 – estación TAMA
+
+
+
+
+                                       Fuente: ARCADIS 2017.
+
+
+
+Concentración Anual SO2
+
+A continuación, en la Figura 3.2-26, se presentan las medias aritméticas de las
+concentraciones anuales de SO2. Se aprecia que las concentraciones medias se encuentran
+bajo el valor límite de la norma (80 µg/m³) para la estación TAMA donde el valor más alto fue
+registrado durante el año 2013, siendo este de 72 µg/m³.
+
+            Figura 3.2-45: Concentraciones promedio anual de SO2 – estación TAMA
+
+
+
+
+                                       Fuente: ARCADIS 2017.
+
+
+
+4840-0000-MA-EIA-001_1                                                               Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                              Página 45 de 48
+Resumen de concentración de SO2
+
+En la Tabla 3.2-16, se presentan los estadígrafos de SO2 obtenidos de acuerdo a la
+metodología establecida por la normativa que regula este parámetro (D.S. N° 113/02, del
+MINSEGPRES). Se observa que el percentil 99 para el año 2013 excede el valor establecido
+por la normativa (250 µg/m³Ng/m³N), siendo el único valor que se encuentra en dicha situación.
+
+    Tabla 3.2-16: Resumen de concentración de SO2 (D.S. N° 113/02, del MINSEGPRES)
+                       Período         Tierra Amarilla (ENAMI) Valor según Norma (µg/m3N) % de la norma
+                         2013                   358                                            143
+                         2014                   232                                            93
+     P99
+                         2015                   147                          250               59
+ (Conc.diaria)
+                         2016                   55                                             22
+                     Promedio                   198                                            79
+                         2013                   72                                             90
+                         2014                   60                                             75
+      Media
+    Aritmética           2015                   35                           80                44
+      Anual
+                         2016                   11                                             14
+                     Promedio                   46                                             57
+                                                     Fuente: ARCADIS 2017.
+
+
+
+3.2.5      Síntesis
+
+De acuerdo al análisis de MP10, MP2,5, MPS y gases (SO2 y NO2) elaborado según los
+registros de datos provenientes de las estaciones TAMA, Nantoco y Tierra Amarilla (ENAMI)
+se obtiene que:
+
+Material Particulado Respirable MP10
+
+    Respecto a las concentraciones diarias de MP10 de las estaciones TAMA y Nantoco, se
+     establece que éstas se encuentran bajo el valor de la norma (150 µg/m³N). Sin embargo,
+     se observaron algunos meses que presentan máximos que superan los 150 µg/m³N. Se
+     observa que existe un aumento importante en las concentraciones durante el periodo de
+     abril y julio del 2015, cuya causa se atribuye a la resuspensión de sedimentos que
+     provinieron del aluvión que afectó a la Región de Atacama, esto se evidencia
+     principalmente en los registros de la estación TAMA y en menor medida en la estación
+     Nantoco.
+
+    Respecto a la tendencia estacional de los registros analizados, es factible establecer que
+     durante los meses de invierno se registran los mayores valores de concentración de
+     material particulado respirable (MP10). Esto es posible de atribuir a las bajas condiciones
+     de ventilación y dispersión, propias de la zona, registradas en las estaciones TAMA y
+     Nantoco (menores velocidades del viento y menores temperaturas).
+
+
+4840-0000-MA-EIA-001_1                                                                           Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                                          Página 46 de 48
+    Al utilizar como base la normativa primaria que regula al material particulado respirable
+     (MP10) para las estaciones TAMA y Nantoco, se observa que los valores de P98 para cada
+     uno de los años del periodo analizado, no superan el valor límite diario establecido por el
+     D.S. N°59/98 del MINSEGPRES (150 µg/m³N), a excepción del año 2015 para la estación
+     TAMA con un valor de 318 µg/m³N, lo cual representa el 212% del valor de la norma el que
+     se podría atribuir al evento del aluvión ocurrido en dicho año.
+
+    Respecto al límite anual señalado por el D.S. Nº59/98 del MINSEGPRES, se observa que
+     las medias aritméticas anuales de todos los años analizados para la estación TAMA
+     superan al límite establecido por dicha normativa (50 µg/m³N) con un valor máximo de
+     100µg/m³N para el año 2015. Por otra parte la estación Nantoco durante el periodo
+     analizado supera el valor límite establecido por la norma en los años 2014 y 2015 (50
+     µg/m³N).
+
+Material Particulado Fino Respirable (MP2,5)
+
+    De acuerdo a los registros analizados de las concentraciones diarias de MP2,5 de las
+     estaciones TAMA y Nantoco, se observó una máxima puntual que alcanzó los 86 µg/m³
+     (julio 2014) respectivamente. En general las concentraciones se encuentran bajo el valor
+     límite permisible por la normativa (50 µg/m³) a excepción de la detección de un evento en
+     particular ocurrido durante el mes de septiembre 2015 (aproximadamente entre el 12 y 14)
+     en el cual se registran concentraciones que sobrepasan los 100 µg/m³.
+
+    Respecto al comportamiento tendencial de los registros de MP2,5, es factible establecer
+     que las concentraciones mayores de este parámetro se producen durante los meses de
+     invierno y primavera.
+
+    Respecto de la normativa que regula a este parámetro (D.S. Nº 12/11 del MMA), el valor
+     de Percentil 98 se mantiene bajo el valor límite permisible (50 µg/m³), a excepción del año
+     2013 que fue de 54 µg/m³ en la estación TAMA. La estación Nantoco durante el año 2015
+     excedió el valor límite de 50 µg/m³N con un valor de 64 µg/m³N, el 2014 y 2016 se sitúa
+     por debajo de dicho valor.
+
+    Respecto a la concentración promedio anual del periodo analizado para la estación TAMA
+     se obtuvieron durante los años 2012 - 2016 valores por sobre lo establecido por el límite
+     anual de la norma (20 µg/m³), a diferencia de la estación Nantoco que se mantiene bajo el
+     valor límite establecido por la normativa (20 µg/m³).
+
+Material Particulado Sedimentable
+
+    En cuanto al MPS, para el periodo analizado en las estaciones TAMA y Nantoco (enero de
+     2012 a diciembre de 2016), en general se observan valores que se encuentran bajo los
+     400 mg/m²/día. Sin embargo, es factible encontrar en la estación TAMA valores promedios
+     mensuales máximos que pueden alcanzar valores cercanos a los 700 mg/m²/día durante
+     el año 2015, siendo este valor considerado como no representativo de un año normal, ya
+     que se debería al evento de aluvión provocado en marzo de dicho año.
+
+    En general las medias aritméticas mensuales de la estación TAMA se encuentran bajo el
+     límite diario establecido por el Decreto N°3395/96 República de Argentina, como
+
+4840-0000-MA-EIA-001_1                                                                  Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                                 Página 47 de 48
+     concentración media aritmética mensual, pero por sobre los establecido por el D.S. N°4/92
+     del MINAGRI. Se exceptúa de lo anterior los registros de la campaña de monitoreo de la
+     estación TAMA, quien durante el 2015 alcanza un promedio anual de 422 mg/m²/día
+     (asociado a la resuspensión de sedimentos debido a la situación posterior del aluvión).
+
+Gases
+
+    De acuerdo a los registros analizados de las concentraciones horarias de NO2 de la
+     estación TAMA, se observó que las concentraciones se mantienen bajo los 100 µg/m³N.
+     Sin embargo, existen valores máximos en donde las concentraciones de NO2 bordean los
+     300 µg/m³N.
+
+    Todos los estadígrafos de los años analizados para NO2 en la estación de monitoreo de
+     TAMA se sitúan por debajo de los valores establecidos por la normativa que regula este
+     parámetro (D.S. N° 114/02, el MINSEGPRES).
+
+    En relación al SO2 se observa para la estación de monitoreo Tierra Amarilla (ENAMI), las
+     concentraciones se consideran por debajo del valor límite de la norma, a excepción del
+     P99 del año 2013, donde dicho estadígrafo alcanza los 358 µg/m³N, valor que alcanza un
+     143% respecto de la norma (D.S. N°113/02 MINSEGPRES).
+
+
+3.2.6      Referencias Bibliográficas
+
+    D.S. N°59/1998, “Establece Norma de Calidad Primaria para Material Particulado
+     Respirable MP10”, Ministerio Secretaría General de la Presidencia de la República.
+
+    D.S. Nº12/2011 del Ministerio del Medio Ambiente, “Establece Norma Primaria de Calidad
+     Ambiental para Material Particulado Fino Respirable MP2.5”.
+
+    Decreto N°3395/96 República de Argentina, Reglamento de la Ley Nº 5965.
+
+    D.S. N°113/2002 del Ministerio Secretaría General de la Presidencia de la República,
+     “Norma Primaria de Calidad del Aire para Dióxido de Azufre SO2”.
+
+    D.S. N°114/2002 del Ministerio Secretaría General de la Presidencia de la República,
+     “Norma Primaria de Calidad del Aire para Dióxido de Nitrógeno NO2”.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                Marzo, 2017
+3.2 - Línea de Base Calidad del Aire                                               Página 48 de 48
+

@@ -1,0 +1,638 @@
+{
+ "entidad": "SEREMI Transportes",
+ "estadisticas": {
+  "observaciones": 246,
+  "proyectos_con_observaciones": 22,
+  "proyectos_analizados": 30,
+  "obs_por_proyecto": 11.2,
+  "por_ronda": {
+   "1": 226,
+   "2": 14,
+   "3": 6
+  },
+  "gravedad": {
+   "media": 178,
+   "baja": 65,
+   "alta": 3
+  },
+  "pct_reiteracion": 2,
+  "componentes": [
+   [
+    "vialidad_transporte",
+    214
+   ],
+   [
+    "residuos_sustancias",
+    14
+   ],
+   [
+    "calidad_aire",
+    11
+   ],
+   [
+    "general",
+    5
+   ],
+   [
+    "aguas_superficiales",
+    1
+   ],
+   [
+    "geologia_geomorfologia",
+    1
+   ]
+  ],
+  "capitulos": [
+   [
+    "descripcion_proyecto",
+    134
+   ],
+   [
+    "medidas",
+    53
+   ],
+   [
+    "normativa",
+    26
+   ],
+   [
+    "contingencias",
+    9
+   ],
+   [
+    "prediccion_impactos",
+    6
+   ],
+   [
+    "ppdr",
+    6
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    246
+   ]
+  ],
+  "normas": [
+   [
+    "D.S. 80/2004",
+    4
+   ],
+   [
+    "NCh 382 Of. 2013",
+    4
+   ],
+   [
+    "D.S. 129/2002",
+    3
+   ],
+   [
+    "D.S. 149/2007",
+    3
+   ],
+   [
+    "D.S. 211/1991",
+    3
+   ],
+   [
+    "D.S. 4/1994",
+    3
+   ],
+   [
+    "D.S. 54/1994",
+    3
+   ],
+   [
+    "D.S. 55/1994",
+    3
+   ],
+   [
+    "Reglamento Sanitario sobre Manejo de Residuos Peligrosos",
+    3
+   ],
+   [
+    "DS 298/95",
+    2
+   ],
+   [
+    "DS 75/1987",
+    2
+   ],
+   [
+    "DS 18/2001",
+    2
+   ]
+  ],
+  "obras": [
+   [
+    "transporte de materiales",
+    20
+   ],
+   [
+    "fase de construcción",
+    19
+   ],
+   [
+    "transporte de carga",
+    19
+   ],
+   [
+    "transporte de sustancias peligrosas",
+    11
+   ],
+   [
+    "transporte de camiones",
+    9
+   ],
+   [
+    "transporte de cargas",
+    6
+   ],
+   [
+    "transporte de personal",
+    5
+   ],
+   [
+    "rutas de acceso",
+    5
+   ],
+   [
+    "componente transporte",
+    4
+   ],
+   [
+    "rutas públicas",
+    3
+   ],
+   [
+    "vías de acceso",
+    3
+   ],
+   [
+    "ruta G-21",
+    3
+   ]
+  ],
+  "pas": []
+ },
+ "cobertura_pct": 100,
+ "checklist": [
+  {
+   "titulo": "Ingreso a ciudades y normativa MTT",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El transporte cumple la normativa de ingreso a ciudades y localidades urbanas, el transporte privado remunerado de pasajeros, las normas de emisión del MTT, DS N°298, el sistema de evaluación de impacto en movilidad y los permisos de estacionamiento?",
+   "que_revisar": "Ingreso a zonas urbanas, cumplimiento DS N°298, registro en sistema de evaluación de impacto en movilidad, permisos de estacionamiento y normas de emisión del MTT.",
+   "senales_de_alerta": "Camiones sin permiso de ingreso, ausencia de evaluación de impacto en movilidad, incumplimiento de DS N°298.",
+   "normas": "DS N°298; normativa MTT de ingreso a ciudades",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con tránsito por radios urbanos o transporte de personal",
+   "observaciones": 16,
+   "proyectos": 13,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar si se cumple la normativa de ingreso a ciudades y localidades urbanas por donde transitan los camiones.",
+     "cita": "Indicar si se cumple con la normativa de ingreso a las ciudades y localidades urbanas por donde transitan los camiones."
+    },
+    {
+     "proyecto": "Actualización Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar normas de emisión del MTT (D.S. 129/2002, 149/2007, 211/1991, 4/1994, 54/1994, 55/1994, 80/2004).",
+     "cita": "Deben considerarse las siguientes normas de emisión del Ministerio de Transportes y Telecomunicaciones (MTT): D.S. 129/2002... D.S. 80/2004..."
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar cumplimiento de normativa regional de ingreso a ciudades para transporte de sustancias peligrosas y tránsito de camiones",
+     "cita": "Indicar si para el transporte de sustancias peligrosas y para el tránsito de camiones, estacionamiento, carga y descarga se cumple con la normativa regional de ingreso a las ciudades y localidades urbanas"
+    }
+   ]
+  },
+  {
+   "titulo": "Descripción integral del transporte y plan logístico",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El EIA describe de forma integral el transporte (tipo/modo, rutas origen-destino, materialidad, volumen, frecuencia, fases de construcción y operación), incluyendo tablas de rutas, horarios, alternativas ante restricciones, trazado georreferenciado, análisis de traslados y plan logístico para carga e insumos?",
+   "que_revisar": "Tablas de transporte por fase, rutas completas con origen/destino, frecuencias ida/vuelta, tiempos y capacidades de traslado de personal/abastecimiento, trazado georreferenciado y alternativas ante restricciones.",
+   "senales_de_alerta": "Rutas incompletas o sin georreferenciación, frecuencias sin justificar, ausencia de plan logístico o de alternativas ante restricciones.",
+   "normas": "EIA/SEIA; normativa de transporte terrestre",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con transporte de insumos/materiales, personal y abastecimiento",
+   "observaciones": 47,
+   "proyectos": 12,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Desarrollar componente transporte integral en construcción y operación",
+     "cita": "Se solicita desarrollar la componente \"Transporte\" en forma integral, para las fases de construcción y fase de operación, indicando detalladamente, el de flujo de vehículos asociados, el origen - destino, rutas a usarse, volumen a transport"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Entregar tabla con detalle de materiales transportados por rutas públicas, rutas de paso, modo de transporte, cantidad, frecuencia, horario y flujo de camiones.",
+     "cita": "se solicita entregar tabla con el detalle de los materiales asociados al proyecto transportados por rutas publicas desde el origen al destino final, considerando las rutas de paso, modo de transporte, cantidad (ton/día/semana/mes), frecuenc"
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Desarrollar la componente Transporte: volumen, flujo de vehículos, origen/destino, frecuencia y pasadas por carretera; incluir medidas mitigatorias de titular.",
+     "cita": "No se desarrolla la componente Transporte en forma integral... Los vehículos/día que se indiquen, debe expresarlo en Nº de pasadas por la carretera"
+    }
+   ]
+  },
+  {
+   "titulo": "Rutas: estado, conservación, señalización y aprobación",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿Las rutas asociadas al proyecto cuentan con estado de conservación, señalización, demarcación, mejoramiento, compromisos RCA y aprobación de la autoridad vial, y las obras en vía pública consideran señalización transitoria y medidas de seguridad?",
+   "que_revisar": "Estado de conservación y señalización de rutas, compromisos RCA, aprobación de la Dirección de Vialidad del MOP, señalización transitoria de obras en vía pública.",
+   "senales_de_alerta": "Rutas sin señalización o sin aprobación vial, obras en vía pública sin señalización transitoria.",
+   "normas": "Dirección de Vialidad MOP; manuales de señalización de obras",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con acceso vial público o privado",
+   "observaciones": 41,
+   "proyectos": 10,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar Guía Área de Influencia Sistemas de Vida (2020) sobre pérdida/menoscabo de infraestructura vial y transporte para analizar obstrucción/restricción a la libre circulación y tiempos de desplazamiento en caminos públicos; evaluar mejoramientos en D-205 y D-215.",
+     "cita": "Se solicita considerar lo dispuesto en la 'Guía Área de Influencia de los Sistemas de Vida y Costumbres de Grupos Humanos en el SEIA (2020)'..."
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Complementar información sobre rutas públicas y privadas del proyecto: estado de conservación, flujo vehicular, señalización y demarcación.",
+     "cita": "Se solicita complementar la información relacionada con rutas publicas y/o privadas relacionadas al proyecto señalando estado de conservación, flujo vehicular, estado de la señalización y demarcación."
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar medidas y plan de mitigación para paralelismos y atraviesos del acueducto que afecten la libre circulación de rutas.",
+     "cita": "Se solicita al Proponente informar qué medidas durante la construcción del acueducto, especialmente para paralelismos y atraviesos..."
+    }
+   ]
+  },
+  {
+   "titulo": "Sustancias peligrosas, cargas peligrosas y residuos",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El proyecto identifica las cargas peligrosas y residuos peligrosos a transportar (sustancias, clase según NCh 382 o Reglamento Sanitario, cantidad, frecuencia y hoja de datos de seguridad), garantiza rutas autorizadas, choferes capacitados, protocolo de accidentes y cobertura de materiales sueltos, y define rutas/periodicidad de combustible y residuos, incluyendo fase de cierre y desmantelamiento?",
+   "que_revisar": "Identificación de sustancias peligrosas y residuos, clase según NCh 382/Reglamento Sanitario, rutas autorizadas, capacitación de choferes, protocolos de accidentes, hojas de datos de seguridad, traslado de combustible/residuos y retiro en fase de cierre.",
+   "senales_de_alerta": "Sustancias sin clasificación, rutas no autorizadas, choferes sin capacitación, ausencia de hojas de datos de seguridad o de plan de retiro en cierre.",
+   "normas": "NCh 382; Reglamento Sanitario; normativa de transporte de sustancias peligrosas",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con transporte de químicos, residuos peligrosos, combustible o explosivos",
+   "observaciones": 39,
+   "proyectos": 10,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Continuidad Operacional Distrito Pleito Fase 3",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar origen de traslado de explosivos al polvorín y métodos de seguridad",
+     "cita": "No está señalado el origen desde donde se trasladarán los explosivos hasta el polvorín de la faena, además debe indicar los métodos de seguridad para este tipo de material a trasladar"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Cumplir DS 298/95 sobre transporte de cargas peligrosas",
+     "cita": "El Titular deberá dar cumplimiento al Decreto Supremo 298/95, del Ministerio de Transporte y Telecomunicaciones el cual regula los procedimientos para el transporte de cargas de sustancias que por sus características sean peligrosas"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Cumplir DS 75/1987 sobre vehículos que transporten materiales sueltos",
+     "cita": "Cumplir el Decreto Supremo N° 75 de 1987 Ministerio de Transportes que establece que los vehículos que transporten desperdicios, arena, tierra, ripio u otros materiales... estarán construidos de forma que ello no ocurra"
+    }
+   ]
+  },
+  {
+   "titulo": "Modelación de tráfico y control de flujo vehicular",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El estudio de tráfico presenta mediciones representativas, factores de viraje y saturación con fuente, modelación de flujos por fase, tablas de flujo desagregadas por tipo de vehículo y etapa, y plan de control de tráfico con mitigación en horarios punta y humectación?",
+   "que_revisar": "Mediciones de tráfico, factores de viraje/saturación, flujos por fase, coherencia entre adenda y estudio de movilidad, frecuencia ida/vuelta y plan de control de tráfico.",
+   "senales_de_alerta": "Mediciones no representativas, tablas incoherentes entre estudios, ausencia de mitigación en punta o de control de tráfico.",
+   "normas": "Estudios de movilidad; normativa de tráfico",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con tráfico vehicular significativo",
+   "observaciones": 20,
+   "proyectos": 9,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Agregar movimientos de salidas del modelo SIDRA en diagramas de flujo vehicular y tabla con detalle de determinación del flujo de cada movimiento.",
+     "cita": "En la Evaluación de Impacto Vial, agregar los movimientos de las salidas del modelo SIDRA en los diagramas de flujo vehicular. Además, indicar en una tabla el detalle de la determinación del flujo de cada movimiento en las intersecciones an"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar si el aumento de camiones es dentro del área del proyecto o incluye movimiento fuera de ella.",
+     "cita": "se solicita indicar que de haber aumento en el flujo de camiones, se solicita indicar si éste es dentro del área del proyecto, o en su defecto también incluye movimiento fuera del mismo"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Complementar el estudio vial indicando flujos que impactarán en las vialidades de las comunas o aclarar si el flujo es constante.",
+     "cita": "se realiza cortes a 2 y 3 años, cuando la vida útil del proyecto es a 14 años. Por lo que se solicita complementar indicando los flujos que impactarán en la vialidades de las comunas"
+    }
+   ]
+  },
+  {
+   "titulo": "Material particulado y calidad de aire",
+   "componente": "calidad_aire",
+   "pregunta": "¿El proyecto detalla las emisiones atmosféricas por tránsito vehicular, medidas de mitigación de material particulado (frecuencia, control y verificación), cantidades de agua/insumos, longitud de vías con control, distancia/localización de puntos de extracción, planos y cumplimiento de normas de emisión de vehículos?",
+   "que_revisar": "Emisiones por tránsito vehicular, mitigación de material particulado, agua/insumos, puntos de extracción y planos, cumplimiento de normas de emisión.",
+   "senales_de_alerta": "Ausencia de control de material particulado, vías sin humectación, puntos de extracción sin localizar.",
+   "normas": "Normas de emisión de vehículos; normativa de calidad de aire",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con tránsito vehicular en caminos no pavimentados",
+   "observaciones": 20,
+   "proyectos": 9,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Mejorar carpeta de caminos (bischofita o humectación) para mitigar material particulado",
+     "cita": "En relación con \"Caminos de acceso\", se solicita un mejoramiento más eficiente de la carpeta, con bischofita u otro material o en su defecto humectar el camino a utilizar, con el objetivo que se permita mitigar el efecto de las emisiones at"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Detalle de emisiones por tránsito vehicular, humectación/bischofita y control de verificación",
+     "cita": "Con relación a las emisiones a la atmósfera, producto del tránsito vehicular, se solicita el detalle de estas (frecuencia de humectación o aplicación de bischofita de los caminos), y del control, registro y medios de verificación, que se ll"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar normas de emisión del MTT (ruidos y vehículos)",
+     "cita": "Deben considerarse las siguientes normas de emisión del Ministerio de Transportes y Telecomunicaciones (MTT): D.S. 129/2002 (Norma emisiones de ruidos para buses); D.S. 149/2007 (Establece Norma de Emisión de No, Hc Y Co); D.S. 211/1991 (No"
+    }
+   ]
+  },
+  {
+   "titulo": "Peso por ejes y dimensiones de carga",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿Los vehículos de carga cumplen los límites de peso por ejes, dimensiones máximas y permisos para cargas sobredimensionadas?",
+   "que_revisar": "Límites de peso por ejes, dimensiones máximas de carga y permisos para cargas sobredimensionadas.",
+   "senales_de_alerta": "Vehículos que exceden límites de ejes/dimensiones o cargas sobredimensionadas sin permiso.",
+   "normas": "Reglamento de tránsito y normativa de transporte de carga",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con transporte de carga pesada o sobredimensionada",
+   "observaciones": 10,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar capacidad de camiones según límites de peso por ejes DS 158/80",
+     "cita": "Se deberá considerar para el traslado de materiales de los camiones, el operar con camiones cuya capacidad respete los límites de peso por ejes establecidos en el Decreto N° 158/80 del MOP"
+    },
+    {
+     "proyecto": "Actualización Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Contar con autorización de Dirección de Vialidad para traslado de maquinarias/equipos sobre-dimensionados.",
+     "cita": "Para el traslado maquinarias o equipos asociados a la línea de Alta Tensión... deberá contar con la autorización correspondiente de la Dirección de Vialidad."
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Cumplir DS 158/1980 del MOP que fija el peso máximo de vehículos en caminos públicos.",
+     "cita": "Se debe dar cumplimiento al Decreto Supremo Nº158/1980 y sus modificaciones, del MOP que fija el Peso Máximo de los Vehículos que pueden circular por Caminos Públicos."
+    }
+   ]
+  },
+  {
+   "titulo": "Plan de emergencias y accidentes",
+   "componente": "general",
+   "pregunta": "¿El plan de emergencias contempla comunicación a organismos del Estado durante la emergencia, coordinación preventiva, reporte de accidentes y plan de contingencia con rutas alternativas?",
+   "que_revisar": "Comunicación a organismos del Estado, coordinación preventiva, reporte de accidentes y rutas alternativas de contingencia.",
+   "senales_de_alerta": "Plan sin rutas alternativas, ausencia de reporte de accidentes o de coordinación con organismos del Estado.",
+   "normas": "Plan de emergencias; normativa de transporte por vías públicas",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con transporte de carga por vías públicas",
+   "observaciones": 14,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Conocer el plan de emergencia ante accidentes en rutas o vías urbanas por donde transitará la carga peligrosa.",
+     "cita": "Se requiere conocer el Plan de Emergencia en caso la ocurrencia de un accidente en las rutas o vías urbanas"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Comunicar a organismos del Estado durante la emergencia, no después, según niveles del punto 7.8.2.2.",
+     "cita": "De acuerdo a los niveles de emergencias establecidos en el punto 7.8.2.2 se debería realizar la comunicación a los organismos del Estado (Dirección Regional de la ONEMI, Seremi de Salud, DGA, SMA, entre otros) durante la emergencia y no des"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Tener plan preventivo de coordinación con oficinas provinciales de Vialidad MOP",
+     "cita": "El Titular deberá tener un Plan o Programa Preventivo que mantenga una coordinación efectiva entre el titular/transportistas y las Oficinas Provinciales de Vialidad del MOP de Santiago"
+    }
+   ]
+  },
+  {
+   "titulo": "Impacto vial, efectos art. 11 y accesibilidad",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El análisis de efectos del art. 11 considera obstrucción/restricción a la libre circulación y aumento de tiempos de desplazamiento, el estudio de impacto vial cubre todo el período de operación y la zona interurbana de construcción, y se consideran iluminación, rutas de retorno/ingreso y accesibilidad peatonal/ciclista?",
+   "que_revisar": "Efectos art. 11, impacto vial interurbano (construcción y operación), Manual de Carreteras, iluminación, medidas de seguridad en rutas de retorno y accesibilidad peatonal/ciclista.",
+   "senales_de_alerta": "Impacto vial solo parcial o sin período completo, ausencia de análisis interurbano, rutas de retorno sin medidas de seguridad o sin accesibilidad.",
+   "normas": "Art. 11 Ley 19.300; Manual de Carreteras; normativa de impacto vial",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con operación de largo plazo y acceso vial interurbano",
+   "observaciones": 8,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Continuidad Operacional Distrito Pleito Fase 3",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir art. 7º RSEIA lit. b) en análisis de efectos art. 11",
+     "cita": "Considerar en el punto 8.4.3.2, literal b) del “Capítulo 8. Descripción de efectos, características o circunstancias del art. 11° de la Ley N° 19.300…”, lo dispuesto en el artículo 7º del RSEIA, literal b), es decir “la obstrucción o restri"
+    },
+    {
+     "proyecto": "Continuidad Operacional Distrito Pleito Fase 3",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Actualizar estudio de impacto vial para 7 años adicionales e incluir viajes de agua industrial",
+     "cita": "Actualizar el estudio de impacto vial para la etapa de operación, extendiendo el periodo de análisis a los 7 años adicionales del proyecto, el cual deberá incluir los viajes de camiones que trasladan el agua industrial."
+    },
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir en anexo 4.3 estudio de Impacto Vial con análisis de zona interurbana para etapa de construcción usando Manual de Carreteras",
+     "cita": "Se solicita incluir en el anexo 4.3 estudio de Impacto Vial, el análisis en la zona interurbana para la etapa de construcción, utilizando Manual de Carreteras."
+    }
+   ]
+  },
+  {
+   "titulo": "Carga/descarga, faenas y construcción sin afectar bien nacional",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El proyecto planifica la carga y descarga de camiones (horarios fuera de punta, revisión técnica, maquinaria en carros de arrastre, acceso en buenas condiciones), cumple la normativa de cobertura/restricciones de vías, y la construcción considera ingreso/permanencia de vehículos sin afectar el bien nacional de uso público, sin acopio en vía pública y con estacionamiento/carga-descarga interior?",
+   "que_revisar": "Planificación de carga/descarga, horarios, revisión técnica, cobertura de vehículos, vías restringidas, acopio en vía pública y afectación del bien nacional de uso público.",
+   "senales_de_alerta": "Carga/descarga en horario punta, vehículos sin cobertura, acopio en vía pública, afectación del bien nacional de uso público.",
+   "normas": "Bienes nacionales de uso público; normativa de construcción y transporte",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos mineros y de extracción con camiones",
+   "observaciones": 21,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Cumplir DS N°75 de 1987: vehículos que transporten desperdicios/arena/tierra/ripio deben evitar escurrimiento y cubrir materiales en zonas urbanas",
+     "cita": "Cumplir el Decreto Supremo Nº 75 de 1987 Ministerio de Transportes que establece que los vehículos que transporten desperdicios, arena, tierra, ripio u otros materiales..."
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Dar cumplimiento al DS N°18 de 2001 y modificaciones: prohibición de circulación de vehículos de carga en el Anillo Américo Vespucio",
+     "cita": "Se deberá dar cumplimiento al Decreto Nº 18 de 2001 y sus modificaciones... prohíbe la circulación de vehículos de carga por las vías al interior del Anillo Américo Vespucio."
+    },
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar ingreso y permanencia de vehículos mayores y menores sin usar Bien Nacional de Uso Público",
+     "cita": "El ingreso y permanencia de vehículos al interior del proyecto, tanto para vehículos mayores como para menores. No se considera utilizar el Bien Nacional de Uso Público para efectuar esta labor."
+    }
+   ]
+  },
+  {
+   "titulo": "Botaderos, caminos interiores y Plan Minero",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El proyecto indica capacidades y periodicidad de botaderos, caminos interiores, rutas de traslados y Plan Minero con rutas, carpeta y resistencia?",
+   "que_revisar": "Capacidades y periodicidad de botaderos, caminos interiores, rutas de traslados y Plan Minero (rutas, carpeta, resistencia).",
+   "senales_de_alerta": "Botaderos sin capacidad/periodicidad definida, caminos interiores sin especificar, Plan Minero incompleto.",
+   "normas": "Plan Minero; normativa de caminos mineros",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos mineros",
+   "observaciones": 10,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Continuidad Operacional Distrito Pleito Fase 3",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar cuadro del Plan Minero con rutas, caminos, carpeta y resistencia",
+     "cita": "Se solicita un cuadro del Plan Minero en lo que se refiere a rutas, caminos y vías públicas de desplazamiento, cuál es su carpeta y su resistencia de esta entre los rajos, botaderos descritos"
+    },
+    {
+     "proyecto": "Continuidad Operacional Distrito Pleito Fase 3",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar si extracción es diaria, mensual o anual y capacidades de botaderos de estéril",
+     "cita": "Se indica la extracción de UNIDAD de MASA, pero no se indica si será diario, mensual o anual, además las capacidades de los botaderos de estéril tampoco están consideradas"
+    },
+    {
+     "proyecto": "Continuidad Operacional Distrito Pleito Fase 3",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar capacidades actuales y máxima de los botaderos",
+     "cita": "Se solicita indicar cuales son las capacidades actuales de los botaderos y cuál es su capacidad que puede llegar a su máximo"
+    }
+   ]
+  },
+  {
+   "titulo": "Control, seguimiento y responsabilidad",
+   "componente": "general",
+   "pregunta": "¿El plan de control y seguimiento incorpora a la autoridad sectorial, y el titular asume responsabilidad y seguros frente a contingencias de transporte?",
+   "que_revisar": "Incorporación de la autoridad sectorial en el plan de control, responsabilidad y seguros del titular frente a contingencias.",
+   "senales_de_alerta": "Plan de control sin autoridad sectorial, ausencia de seguros o de asunción de responsabilidad.",
+   "normas": "Plan de control y seguimiento; normativa de responsabilidad",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con transporte de carga y personal",
+   "observaciones": 7,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Clarificar acciones y efectos si no se implementa la medida de buses de 2 pisos para transporte de personal.",
+     "cita": "es que se solicita clarificar y/o detallar las acciones a seguir e impactos que se generarían en el caso de que esta medida de gestión propuesta no se lleve a cabo su implementación."
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Plan o programa preventivo de coordinación entre titular/transportistas, concesionarias y Vialidad.",
+     "cita": "Se solicita tener un Plan o Programa Preventivo que mantenga una coordinación efectiva entre el titular/transportistas, las Concesionarias de la Autopistas..."
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Envío semestral al Programa de Fiscalización de registro de placas de camiones y portación de RCA.",
+     "cita": "cada 6 meses se envíe al Programa de Fiscalización del Ministerio de Transportes un registro con las placas patentes de los camiones del proyecto..."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,511 @@
+{
+ "entidad": "Vialidad",
+ "estadisticas": {
+  "observaciones": 29,
+  "proyectos_con_observaciones": 3,
+  "proyectos_analizados": 11,
+  "obs_por_proyecto": 9.7,
+  "por_ronda": {
+   "1": 22,
+   "2": 7
+  },
+  "gravedad": {
+   "media": 17,
+   "baja": 4,
+   "alta": 8
+  },
+  "pct_reiteracion": 7,
+  "componentes": [
+   [
+    "vialidad_transporte",
+    28
+   ],
+   [
+    "residuos_sustancias",
+    1
+   ]
+  ],
+  "capitulos": [
+   [
+    "descripcion_proyecto",
+    14
+   ],
+   [
+    "prediccion_impactos",
+    6
+   ],
+   [
+    "medidas",
+    4
+   ],
+   [
+    "normativa",
+    2
+   ],
+   [
+    "linea_base",
+    2
+   ],
+   [
+    "contingencias",
+    1
+   ]
+  ],
+  "sectores": [
+   [
+    "Fabriles",
+    26
+   ],
+   [
+    "Energia",
+    2
+   ],
+   [
+    "Mineria",
+    1
+   ]
+  ],
+  "normas": [
+   [
+    "Manual de Carreteras",
+    1
+   ],
+   [
+    "Instructivos de Accesos, Atraviesos y Paralelismos",
+    1
+   ],
+   [
+    "Resolución DV Exenta N° 2503/2023",
+    1
+   ],
+   [
+    "RES DV Exenta N° 2503/2023",
+    1
+   ],
+   [
+    "RES DV Exenta N° 60/2018",
+    1
+   ],
+   [
+    "Manual de Carreteras Volumen 7, Sección 7.306",
+    1
+   ],
+   [
+    "Manual de Autorizaciones para Cargas Especiales (DV-MOP, 2023)",
+    1
+   ],
+   [
+    "DFL 850",
+    1
+   ],
+   [
+    "RES. DV 232/2002",
+    1
+   ],
+   [
+    "ORD DV 779/2011",
+    1
+   ],
+   [
+    "Manual de Carreteras Volumen 3",
+    1
+   ],
+   [
+    "D.F.L Nº 850/97",
+    1
+   ]
+  ],
+  "obras": [
+   [
+    "transporte de cargas especiales",
+    9
+   ],
+   [
+    "infraestructura vial",
+    3
+   ],
+   [
+    "Ruta 9 Norte",
+    3
+   ],
+   [
+    "transporte de insumos",
+    2
+   ],
+   [
+    "tuberías de agua de mar",
+    1
+   ],
+   [
+    "accesos al proyecto",
+    1
+   ],
+   [
+    "acceso principal",
+    1
+   ],
+   [
+    "campamento",
+    1
+   ],
+   [
+    "sal producto secundario",
+    1
+   ],
+   [
+    "corte de tránsito",
+    1
+   ],
+   [
+    "acceso al campamento",
+    1
+   ],
+   [
+    "accesos a camino público",
+    1
+   ]
+  ],
+  "pas": []
+ },
+ "cobertura_pct": 100,
+ "checklist": [
+  {
+   "titulo": "Accesos a caminos públicos",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El acceso proyectado a caminos públicos justifica su diseño y seguridad y cuenta con la autorización de la Dirección de Vialidad?",
+   "que_revisar": "Descripción de accesos relevantes, justificación de diseño y seguridad, y autorización de la Dirección de Vialidad.",
+   "senales_de_alerta": "Accesos sin descripción; diseño sin justificación; falta de autorización.",
+   "normas": "",
+   "gravedad_tipica": "media",
+   "aplica_a": "Fabriles, energía y proyectos con accesos a caminos públicos",
+   "observaciones": 5,
+   "proyectos": 1,
+   "sectores": [
+    "Fabriles"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Aclarar obras de mejoramiento en accesos (principal, secundario, campamento) y uso de caletera entre campamento y acceso principal, considerando seguridad vial y mantenimiento.",
+     "cita": "se aclare la información sobre obras de mejoramiento en los accesos al proyecto –intersecciones de acceso principal (Cabo Negro), acceso secundario (Bahía Laredo), y acceso campamento-, y se aclare el uso de la caletera entre el campamento "
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Analizar realizar mejoras en el acceso principal al proyecto (Cabo Negro), por restricciones de diseño y velocidad y alto tránsito.",
+     "cita": "se considera prudente que el Titular analice realizar mejoras en el acceso principal al Proyecto"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Aclarar ruta de transporte al campamento, magnitud de uso de Ruta 9 Norte vs caletera, conservación periódica de caletera y magnitud de uso de los accesos.",
+     "cita": "se solicita aclarar cuál será la ruta de transporte a este punto del proyecto, precisando en qué medida o magnitud se utilizará la Ruta 9 Norte en el tramo que separa el campamento con el acceso principal, o si utilizará la caletera existen"
+    }
+   ]
+  },
+  {
+   "titulo": "Transporte de cargas especiales: flujos consistentes",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El flujo de transporte vial y de cargas especiales en la fase de construcción es consistente con el periodo total de transporte indicado?",
+   "que_revisar": "Flujos de transporte vial y de cargas especiales consistentes con el periodo total; resultados de movilidad coherentes con el periodo real.",
+   "senales_de_alerta": "Inconsistencias entre periodos, volúmenes y resultados de movilidad.",
+   "normas": "",
+   "gravedad_tipica": "media",
+   "aplica_a": "Fabriles y proyectos con transporte de cargas especiales",
+   "observaciones": 4,
+   "proyectos": 1,
+   "sectores": [
+    "Fabriles"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Ampliar/aclarar transporte de cargas especiales: cantidad de cortes de Ruta 9 Norte, programación de traslado muelle-acceso, equipos por convoy, tiempos de corte, tipo de camión y modelaciones de diseño.",
+     "cita": "se amplíe y aclare información relativa al transporte de cargas que requieran solicitar autorización de sobrepeso y sobredimensión... especificar la cantidad de veces que se requerirá cortar la ruta"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "2",
+     "resumen": "Rectificar y aclarar el requerimiento de transporte (flujo vial) en etapa de construcción según Tabla I-77, considerando 18 meses y 160 cargas especiales concentradas en el año 1.",
+     "cita": "se solicita rectificar y aclarar el requerimiento de transporte (flujo vial) que necesita la Planta en su etapa de construcción, según lo indicado en la Tabla I-77"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "2",
+     "resumen": "Rectificar y aclarar el requerimiento de transporte (flujo vial) en Tabla VII-1, reiterando que el Año 1 concentra la totalidad de 160 cargas especiales sobredimensionadas.",
+     "cita": "se solicita rectificar y aclarar el requerimiento de transporte (flujo vial) que necesita la Planta en su etapa de construcción, indicado en la Tabla VII-1"
+    }
+   ]
+  },
+  {
+   "titulo": "Sobrepeso y sobredimensión",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El EIA contempla las solicitudes de sobrepeso y sobredimensión según el manual de autorizaciones vigente, con carga, pesos, vehículo, ejes, dimensiones y estudios de ruta?",
+   "que_revisar": "Análisis de cargas con sobrepeso, susceptibilidad de impacto a la vialidad construida, daños o sobre-esfuerzos, y antecedentes requeridos para la solicitud.",
+   "senales_de_alerta": "Ausencia de análisis de sobrepeso; sin estudios de ruta; sin evaluación de daños o sobre-esfuerzos.",
+   "normas": "Manual de autorizaciones de cargas especiales",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Fabriles, minería y proyectos con cargas especiales",
+   "observaciones": 4,
+   "proyectos": 1,
+   "sectores": [
+    "Fabriles"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Considerar Resolución DV Exenta N° 2503/2023 y realizar solicitudes de sobrepeso y sobredimensión (no solo sobredimensión).",
+     "cita": "se solicita se considere la Resolución DV (Exenta) N° 2503 del 21 de Septiembre del 2023, que Aprueba Manual de Autorizaciones para Transportes Especiales"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Incluir antecedentes necesarios para Solicitud de Sobrepeso y Sobredimensión (Punto 7 del Manual): carga, pesos, vehículo, ejes, dimensiones, estudios de ruta/puentes.",
+     "cita": "se solicita ampliar la información referente a Permisos Sectoriales y se incluyan los antecedentes necesarios para realizar Solicitud de Sobrepeso y Sobredimensión"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Ampliar información sobre carga que requiere sobrepeso (generadores 138 ton, estanques 106 ton) e incluir análisis según Manual de Autorizaciones para Cargas Especiales DV-MOP 2023.",
+     "cita": "se requiere ampliar la información referida al tipo de carga que requiere autorizaciones por sobrepeso... es requerimiento ampliar la información del EIA e incluir los análisis correspondientes según Manual de Autorizaciones para Cargas Esp"
+    }
+   ]
+  },
+  {
+   "titulo": "Línea de base vial",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿La línea de base incluye inventario de detalle, estudio de estructuras, auscultación de pavimentos, catastro, estudios básicos de ingeniería y datos de tránsito recientes?",
+   "que_revisar": "Inventario de detalle, estudio de estructuras y auscultación de pavimentos, catastro, ingeniería básica y datos de tránsito más recientes de la ruta en el tramo afecto.",
+   "senales_de_alerta": "Base de datos obsoleta; sin auscultación ni estructuras; sin catastro ni ingeniería básica.",
+   "normas": "",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Fabriles y proyectos con tramos viales afectados",
+   "observaciones": 4,
+   "proyectos": 1,
+   "sectores": [
+    "Fabriles"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Ampliar información sobre pavimentos y estructuras para evaluar situación base de la infraestructura.",
+     "cita": "se amplíe la información del Proyecto sobre pavimentos y estructuras, a modo de evaluar en detalle la situación base de la infraestructura"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Ampliar línea de base de Ruta 9 Norte: inventario de detalle, estudio de estructuras y auscultación de pavimentos en el tramo afecto.",
+     "cita": "esta Dirección Regional solicita se amplíe información de dimensión geográfica por localidad, respecto de la infraestructura vial construida... inventario de detalle y estudio de estructuras, y estudio de auscultación de pavimentos de la Ru"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Rectificar Estudio de Impacto Vial: incluir datos del Plan Nacional de Censos DV-MOP 2022 y reevaluar nivel de servicio por grado de saturación.",
+     "cita": "este Servicio recomienda rectificar el estudio porque no se utilizó los resultados del Plan Nacional de Censos de la DV-MOP año 2022"
+    }
+   ]
+  },
+  {
+   "titulo": "Cortes de tránsito y manejo de convoy",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El EIA detalla la frecuencia de cortes de tránsito, programación de traslados, manejo de cruces, control de accesos particulares y procedimiento de emergencias externas?",
+   "que_revisar": "Frecuencia y programación de cortes, número de equipos por convoy, tiempos de corte, tipo de camión, manejo de cruces y plan de contingencia para emergencias externas.",
+   "senales_de_alerta": "Falta de detalle de cortes; sin procedimiento de contingencia; cruces y accesos particulares no descritos.",
+   "normas": "",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Fabriles y proyectos con convoys de cargas especiales",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Fabriles"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Ampliar plan de contingencias: procedimiento para emergencias externas (ambulancias, bomberos) durante cortes de tránsito.",
+     "cita": "se requiere que se detalle cual será el procedimiento para emergencias externas al transporte, tal como son el tránsito de ambulancias, bomberos, y otras situaciones que revistan características de emergencia"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Ampliar/aclarar lo que sucede con los cruces de Ruta 9 Norte durante el convoy, control de accesos particulares y quién controla la circulación por la pasarela de Río Seco.",
+     "cita": "se solicita ampliar y/o aclarar información con respecto a lo que sucederá con el tránsito los cruces de la Ruta 9 Norte en el trayecto, a medida que avance el convoy con camión/es y escoltas"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Aclarar/ampliar plan de mitigación: indicar cantidad de veces que se transportarán cargas especiales y cuantas veces se cortará el tránsito (6 horas, horario nocturno).",
+     "cita": "se requiere que se detalle y ajuste el plan de mitigación, indicando la cantidad de veces que se requerirá transportar cargas especiales, y cuantas veces se requerirá cortar el tránsito de la ruta durante 6 horas"
+    }
+   ]
+  },
+  {
+   "titulo": "Mitigación vial y mantenimiento",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El plan de mitigación detalla la frecuencia de transporte de cargas especiales y el convenio de mantenimiento o mejoramiento de la vía afectada?",
+   "que_revisar": "Medidas de mitigación definidas y coherentes con el impacto y los flujos reales, incluyendo convenio de mantenimiento o mejoramiento de la vía afectada.",
+   "senales_de_alerta": "Mitigación indefinida o incoherente; ausencia de convenio de mantenimiento.",
+   "normas": "",
+   "gravedad_tipica": "media",
+   "aplica_a": "Fabriles y proyectos con transporte vial",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Fabriles"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Agregar medida de convenio de mantenimiento o mejoramiento de la Ruta 9 Norte entre Titular y DV-MOP.",
+     "cita": "se sugiere que el Titular amplíe el plan de medidas de mitigación y agregue una medida que tenga por alcance realizar convenio de mantenimiento o mejoramiento de la Ruta 9 Norte"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "2",
+     "resumen": "Aclarar si los resultados del Estudio de Movilidad sufren modificaciones al corregir el periodo de transporte a 18 meses en 2 años y rectificar el plan de medidas.",
+     "cita": "se solicita al Titular aclarar si los resultados del Estudio de Movilidad sufren modificaciones al corregir el periodo de transporte de 18 meses en 2 años, y con ello existan cambios que deban ser rectificados el este plan de medidas"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "2",
+     "resumen": "Aclarar si la interpretación de la medida de mitigación (horario nocturno 6h desde 23h, máx 3 noches/semana, convoys máx 3 camiones) es correcta.",
+     "cita": "Se solicita al Titular aclarar si dicha interpretación es correcta"
+    }
+   ]
+  },
+  {
+   "titulo": "Consistencia de tablas de transporte",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿Las tablas de transporte del capítulo de descripción coinciden con las del capítulo de predicción de impactos?",
+   "que_revisar": "Las tablas de transporte de descripción y predicción deben coincidir en volúmenes, frecuencias y periodos.",
+   "senales_de_alerta": "Diferencias de cifras, frecuencias o periodos entre capítulos.",
+   "normas": "",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Todos los sectores",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Fabriles"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Aclarar o rectificar diferencias entre tablas de transporte del Cap. 1 y del Cap. 4.",
+     "cita": "existen diferencias considerables entre tablas de transportes del Cap. 1 y tablas de transporte del Cap. 4, por lo cual se solicita aclarar o rectificar, según corresponda."
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Rectificar información de transporte de insumos entre Cap. 1 y Cap. 4 (381 vs 713 vehículos diarios año 1).",
+     "cita": "Debido a las diferencias advertidas, entre tablas de transportes del Cap. 1 y tablas de transporte del Cap. 4, se solicita aclarar o rectificar, según corresponda la información referida al transporte de insumos"
+    }
+   ]
+  },
+  {
+   "titulo": "Tenencia de suelo y permisos sectoriales",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El titular demuestra la tenencia del suelo y presenta la información requerida para solicitar los permisos sectoriales de atraviesos y paralelismos en caminos públicos?",
+   "que_revisar": "Demostrar tenencia del suelo y presentar antecedentes para factibilidad de acceso y permisos de atraviesos/paralelismos.",
+   "senales_de_alerta": "Sin prueba de tenencia; falta de antecedentes para permisos sectoriales.",
+   "normas": "",
+   "gravedad_tipica": "media",
+   "aplica_a": "Energía y proyectos con atraviesos/paralelismos en caminos públicos",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Energia"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Demostrar tenencia del suelo para solicitar factibilidad de acceso desde un camino público",
+     "cita": "El titular deberá demostrar la tenencia del suelo para solicitar ante la Dirección Regional de Vialidad, la factibilidad de acceso desde un camino público hacia sus instalaciones"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Solicitar permisos sectoriales de atraviesos y paralelismos en caminos públicos con la información requerida",
+     "cita": "el Titular deberá solicitar los Permisos Sectoriales correspondientes a atraviesos y paralelismos en caminos públicos, donde deberá presentar la información indicada en la Sección 7.301.5 Atraviesos en Rutas Viales"
+    }
+   ]
+  },
+  {
+   "titulo": "Regularización de accesos en Red Vial",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El proyecto presenta de manera oficial la regularización de accesos, atraviesos y paralelismos sobre las rutas de la Red Vial administrada?",
+   "que_revisar": "Presentar de forma oficial la regularización de accesos, atraviesos y paralelismos sobre rutas de la Red Vial administrada, con antecedentes de autorización o convenio vigente.",
+   "senales_de_alerta": "Ausencia de antecedentes oficiales de regularización; accesos o paralelismos no declarados sobre rutas administradas.",
+   "normas": "Manual de autorizaciones de cargas especiales; normativa de Red Vial",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería y proyectos con accesos sobre Red Vial",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar oficialmente la regularización de accesos, atraviesos y paralelismos en rutas de la Red Vial administrada.",
+     "cita": "la regularización de Accesos, Atraviesos y Paralelismos que se tienen en cuenta para este proyecto, deberán ser presentados de manera oficial acorde a las exigencias de la normativa vigente."
+    }
+   ]
+  },
+  {
+   "titulo": "Manejo de residuos y producto secundario",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El EIA aclara las características técnicas del producto secundario y el manejo de sobre-stock frente a la capacidad de almacenamiento?",
+   "que_revisar": "Características técnicas del producto secundario y manejo de sobre-stock frente a la capacidad de almacenamiento.",
+   "senales_de_alerta": "Producto secundario sin caracterización técnica; sobre-stock no contemplado.",
+   "normas": "",
+   "gravedad_tipica": "media",
+   "aplica_a": "Fabriles",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Fabriles"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Aclarar/ampliar características técnicas del sal producto secundario (pureza ≥95%, granulometría) y qué ocurrirá en caso de sobre-stock (bodega 500 ton vs 5.000 ton generadas).",
+     "cita": "se hace necesario que el Titular aclare y amplíe la información referente a las características técnicas que tendrá este producto secundario"
+    }
+   ]
+  }
+ ]
+}

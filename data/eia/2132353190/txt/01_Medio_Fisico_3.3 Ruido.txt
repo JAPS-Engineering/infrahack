@@ -1,0 +1,1161 @@
+           EIA CONTINUIDAD OPERACIONAL MINA ALCAPARROSA
+
+                                          3.3 - LÍNEA DE BASE RUIDO
+                                                                  ÍNDICE
+
+         3.3          RUIDO ............................................................................................................. 1
+         3.3.1        Introducción ................................................................................................... 1
+         3.3.2        Objetivos ........................................................................................................ 1
+         3.3.2.1      Objetivo general ............................................................................................. 1
+         3.3.2.2      Objetivos específicos .................................................................................... 1
+         3.3.3        Metodología .................................................................................................... 2
+         3.3.3.1      Normativa ....................................................................................................... 2
+         3.3.3.2      Metodología de medición .............................................................................. 6
+         3.3.4        Resultados...................................................................................................... 7
+         3.3.4.1      Puntos de medición ....................................................................................... 7
+         3.3.4.2      Niveles de ruido de fondo ........................................................................... 16
+         3.3.4.3      Máximos Permitidos .................................................................................... 23
+         3.3.5        Síntesis ......................................................................................................... 25
+         3.3.6        Referencias Bibliográficas .......................................................................... 26
+
+
+LISTADO DE ANEXOS
+
+Anexo 3.3-A: Fichas de medición de ruido
+Anexo 3.3-B: Certificados de calibración
+
+
+LISTADO DE TABLAS
+
+Tabla 3.3-1: Descripción de usos de suelo permitidos para cada tipo de zona. ...................... 2
+Tabla 3.3-2: Niveles máximos permitidos de acuerdo al Decreto Supremo Nº 38/2011 del MMA.
+............................................................................................................................................... 3
+Tabla 3.3-3: Sensibilidad y rango de frecuencia para cada especie animal. ........................... 3
+Tabla 3.3-4: Efectos potenciales del ruido sobre la fauna. ...................................................... 4
+Tabla 3.3-5: Ubicación y descripción de puntos de medición (receptores). ........................... 10
+Tabla 3.3-6: Zonificación de puntos según el D.S. Nº 38/2011 del MMA. .............................. 16
+Tabla 3.3-7: Valores de NPS, en [dB(A)]-Lento y fuentes de ruido presentes en la medición.
+Periodo diurno. ..................................................................................................................... 17
+Tabla 3.3-8: Valores de NPS, en [dB(A)]-Lento y fuentes de ruido presentes en la medición.
+Periodo nocturno. ................................................................................................................. 19
+Tabla 3.3-9: Resumen de niveles de ruido, obtenidos por 1/3 de octava en [dB]. Periodo diurno.
+............................................................................................................................................. 21
+
+
+4840-0000-MA-EIA-001_1                                                                                                              Marzo, 2017
+3.3 – Línea de Base Ruido                                                                                                          Página. i de ii
+Tabla 3.3-10: Resumen de niveles de ruido, obtenidos por 1/3 de octava en [dB]. Periodo
+nocturno................................................................................................................................ 22
+Tabla 3.3-11: Niveles máximos permisibles de NPC según el D.S. Nº 38/2011 del MMA. .... 23
+Tabla 3.3-12: Niveles máximos permisibles de NPS para fauna, según la EPA – Effects of
+noise in wildlife and other animals......................................................................................... 24
+
+
+LISTADO DE FIGURAS
+
+Figura 3.3-1: Umbrales de ruido para determinados efectos en aves. .................................... 6
+Figura 3.3-2: Ubicación de los puntos de medición. Vista general. ......................................... 8
+Figura 3.3-3: Ubicación de los puntos de medición. Vista acercamiento. ................................ 9
+Figura 3.3-4: Ubicación de los puntos de medición. Vista general. ....................................... 15
+
+
+LISTADO DE FOTOGRAFÍAS
+
+Fotografía 3.3-1: Fotografías de los puntos de medición de ruido. ........................................ 11
+
+
+LISTADO DE GRÁFICOS
+
+Grafico 3.3-1: Niveles de Presión Sonora (NPS) registrados en horario diurno..................... 18
+Grafico 3.3-2: Niveles de Presión Sonora (NPS) registrados en horario nocturno................. 20
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                                        Marzo, 2017
+3.3 – Línea de Base Ruido                                                                                                    Página. ii de ii
+3.3       RUIDO
+
+3.3.1      Introducción
+
+El presente documento, elaborado por Gerard Ingeniería Acústica SpA, contiene el estudio de
+línea de base de ruido del Proyecto “EIA Continuidad Operacional Mina Alcaparrosa”, (en
+adelante el Proyecto) de Compañía Contractual Minera Ojos del Salado (CCMO), el cual se
+encuentra ubicado en la Comuna de Tierra Amarilla, Región de Atacama.
+
+La definición de Área de Influencia (AI) para la componente ruido se establece en función de
+la existencia de asentamientos humanos y sectores o hábitats con relevancia de fauna
+cercanos a las áreas de emplazamiento del Proyecto que pudiesen verse afectados por un
+potencial cambio en los niveles de presión sonora a causa de las actividades de operación y
+cierre del Proyecto.
+
+En el Capítulo 2 Justificación y Determinación del área de Influencia de este EIA, se detallan
+los criterios para determinar y justificar el área de influencia del componente ruido.
+
+Las mediciones se realizaron en un total de veintitrés (23) puntos de los cuales veinte (20)
+corresponden a receptores asociados a asentamientos humanos, un (1) punto referencial
+relacionado con el monitoreo ambiental que Minera Candelaria realiza actualmente en la
+Estación Tierra Amarilla y dos (2) puntos para sectores o hábitats de fauna. Para esto se
+realizaron 3 campañas de mediciones, la primera, comprendida entre el 27 y el 29 de mayo,
+la segunda, realizada el 27 de octubre de 2015 y la tercera entre el 13 y 17 de febrero de 2017.
+
+
+3.3.2      Objetivos
+
+3.3.2.1 Objetivo general
+
+Obtener los niveles de presión sonora en los sectores que podrían ser afectados por el
+Proyecto “EIA Continuidad Operacional Mina Alcaparrosa”, en alguna de sus fases.
+
+3.3.2.2 Objetivos específicos
+
+          Identificar los receptores sensibles a las futuras emisiones de ruido producidas por el
+           Proyecto, dentro del área de influencia (receptores sensibles más cercanos).
+
+          Efectuar mediciones de ruido de fondo en los puntos seleccionados, antes de la
+           continuidad operacional del Proyecto.
+
+          Establecer los valores máximos permitidos de acuerdo al Decreto Supremo Nº 38/2011
+           del Ministerio del Medio Ambiente (D.S. N° 38/2011 del MMA).
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                    Marzo, 2017
+3.3 – Línea de Base Ruido                                                               Página 1 de 26
+3.3.3     Metodología
+
+3.3.3.1 Normativa
+
+a)    Decreto Supremo Nº 38/2011 del Ministerio del Medio Ambiente
+
+El D.S. Nº 38/2011 del MMA, fue publicado en el Diario Oficial de la República de Chile el 12
+de junio de 2012. El objetivo de esta normativa es proteger la salud de la comunidad, mediante
+el establecimiento de niveles máximos de emisión de ruido generados por las fuentes emisoras
+tales como actividad productiva, comercial, de esparcimiento y de servicios, faenas
+constructivas y elementos de infraestructura que generen emisiones de ruido hacia los
+receptores sensibles.
+
+Las mediciones de los niveles sonoros, se efectuarán según lo dispuesto en su artículo 16º,
+donde se señala que el equipo de medición se ubicará en caso de ser posible, entre 1,2 y 1,5
+[m] sobre el nivel del piso y a 3,5 [m] o más de cualquier estructura reflectante en caso de
+mediciones exteriores, y a 1 [m] o más de paredes y aproximadamente a 1,5 [m] de ventanas,
+en caso de mediciones interiores.
+
+Los límites máximos permitidos por esta normativa están asociados a la zonificación acorde
+con el Instrumento de Planificación Territorial (IPT) respectivo. La Tabla 3.3-1 presenta las
+definiciones para cada zona:
+
+        Tabla 3.3-1: Descripción de usos de suelo permitidos para cada tipo de zona.
+     Tipo de Zona                                              Descripción
+                             Aquella zona definida en el Instrumento de Planificación Territorial respectivo y
+                             ubicada dentro del límite urbano, que permite exclusivamente uso de suelo
+          Zona I
+                             Residencial o bien este uso de suelo y alguno de los siguientes usos de suelo:
+                             Espacio Público y/o Área Verde.
+                             Aquella zona definida en el Instrumento de Planificación Territorial respectivo y
+         Zona II             ubicada dentro del límite urbano, que permite además los usos de la Zona I,
+                             Equipamiento a cualquier escala.
+                             Aquella zona definida en el Instrumento de Planificación Territorial respectivo y
+         Zona III            ubicada dentro del límite urbano, que permite además de los usos de suelo de
+                             la Zona II, Actividades Productivas y/o de Infraestructura.
+                             Aquella zona definida en el Instrumento de Planificación Territorial respectivo y
+         Zona IV             ubicada dentro del límite urbano, que permite sólo usos de suelo de Actividades
+                             Productivas y/o de Infraestructura.
+                             Aquella ubicada al exterior del límite urbano establecido en el Instrumento de
+       Zona Rural
+                             Planificación respectivo.
+        Fuente: Decreto Supremo Nº 38/2011 del Ministerio del Medio Ambiente (MMA), artículos 28°, 29°, 30°, 31° y 32°.
+
+
+Los Niveles de Presión Corregidos (NPC) que se obtengan de la emisión de una fuente
+emisora de ruido, medidos en el lugar donde se encuentre el receptor, no podrán exceder los
+valores presentados en la siguiente tabla, correspondientes a la zona en que se encuentra el
+receptor:
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                             Marzo, 2017
+3.3 – Línea de Base Ruido                                                                                        Página 2 de 26
+  Tabla 3.3-2: Niveles máximos permitidos de acuerdo al Decreto Supremo Nº 38/2011
+                                      del MMA.
+                                            Nivel de Presión Sonora Corregido (NPC). Máximo permitido
+                                                                         [dB(A)]
+             Tipo de zona
+                                                   Periodo diurno                   Periodo nocturno
+                                                 7:00 a 21:00 horas                 21:00 a 7:00 horas
+                  Zona I                                 55                                 45
+                 Zona II                                 60                                 45
+                 Zona III                                65                                 50
+                 Zona IV                                 70                                 70
+                                            Menor nivel entre el Nivel de Ruido de Fondo + 10 [dB], y el NPC
+                Zona rural
+                                                             máximo permitido para Zona III
+                Fuente: Decreto Supremo Nº 38/2011 del Ministerio del Medio Ambiente (MMA), artículos 7° y 8°.
+
+
+El criterio para zona rural se aplicará en periodo diurno y nocturno de manera independiente.
+
+b)    EPA - Effects of Noise on Wildlife and Other Animals - Evaluación de efectos en la Fauna
+
+EPA - Effects of Noise on Wildlife and Other Animal
+
+En la Guía de Evaluación Ambiental: Componente Fauna Silvestre G-PR-GA-03 publicada por
+el Servicio Agrícola Ganadero (SAG) del Ministerio de Agricultura en 2012, en el punto 5.2,
+letra (g) se recomienda utilizar como referencia la EPA que establece como referencia un
+máximo de 85 dB para no generar efectos sobre fauna silvestre. A continuación, se muestran
+aspectos de este documento.
+
+Si bien el tema del efecto del ruido en la fauna silvestre, y la fauna en general, cuenta con una
+nutrida pero poco accesible bibliografía resultado de numerosas investigaciones y estudios
+elaborados por universidades y centros de estudio tanto de EEUU como de Europa, aún no
+existen normativas que regulen la emisión de fuentes de ruido a partir de la respuesta animal
+ante el ruido, con valores máximos para cada especie y sus características.
+
+En general, un efecto del ruido en la fauna se puede determinar por el grado al cual el ruido
+modifica las características propias del hábitat. El ruido tiene el potencial de afectar la fauna
+de distintas maneras, variando entre diversos tipos de animales. Investigaciones demuestran
+que el grado de reacción al ruido varía a menudo con la edad, el sexo, la estación, la situación,
+la exposición previa al ruido (habituación), el nivel del ruido, y el espectro de frecuencia.
+
+          Tabla 3.3-3: Sensibilidad y rango de frecuencia para cada especie animal.
+           Grupo de fauna                      Rango de frecuencia Hz                          Sensibilidad dB
+             Mamíferos                             < 10 a 150000                                  Desde 20
+               Aves                                100 a 8-10000                                    0 – 10
+              Reptiles                               50 a 2000                                     40 – 50
+              Anfibios                              100 a 2000                                     10 – 60
+Fuente: United States Environmental Protection Agency (EPA); “Effects of Noise on Wildlife and Other Animals”, 1971 (Resumen de
+                                                        antecedentes).
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                              Marzo, 2017
+3.3 – Línea de Base Ruido                                                                                         Página 3 de 26
+Los efectos potenciales del ruido sobre la fauna incluyen: daño auditivo, cambios fisiológicos
+y alteraciones del comportamiento. Estos efectos pueden ser de tipo primarios o secundarios.
+Los efectos primarios son efectos físicos directos al animal, en tanto que los secundarios son
+cambios indirectos que ocurren entre el animal y su ambiente. La Tabla 3.3-4 describe estos
+efectos más detalladamente.
+
+                        Tabla 3.3-4: Efectos potenciales del ruido sobre la fauna.
+    Tipo de efecto                    Primario                                         Secundario
+                            Pérdida de audición                       Cambio en relaciones depredador-presa
+ Auditivo
+                            Corrimiento de umbral                     Reducción en funcionamiento
+                            Tensión                                   Capacidad reproductiva reducida
+ Fisiológico                Cambio metabólico                         Sistema inmunológico debilitado
+                            Cambio hormonal                           Reducción en funcionamiento
+                                                                      Cambio en relaciones depredador-presa
+                            Enmascaramiento de señal
+                                                                      Reducción de población
+ Comportamiento
+                                                                      Migración y pérdida de hábitat
+                            Comportamiento evasivo
+                                                                      Interferencia en apareamiento
+Fuente: United States Environmental Protection Agency (EPA); “Effects of Noise on Wildlife and Other Animals”, 1971 (Resumen de
+                                                        antecedentes).
+
+
+Efectos Auditivos
+
+Los efectos auditivos se asocian a niveles de ruido muy altos (a menudo sobre los 90 dB que
+por lo general sólo existen bajo condiciones de laboratorio. Estos efectos implicarían pérdida
+auditiva o corrimiento de umbral, que son una sensibilidad al sonido reducida, similar a una
+pérdida auditiva parcial. Los corrimientos de umbral interfieren potencialmente con la
+comunicación y reducen la capacidad de funcionamiento de un animal.
+
+Efectos fisiológicos
+
+Los efectos fisiológicos, tales como cambios metabólicos y hormonales, a menudo se asocian
+con la tensión. La tensión en la fauna en su entorno natural es una respuesta difícil de
+cuantificar. Para la fauna, las reacciones de tensión son parte de la supervivencia y de una
+vida cotidiana, e implican lo que se refiere comúnmente como respuesta "lucha o vuela". Se
+comienza a ver efectos cuando esta reacción es inadecuada, como por ejemplo huir de un
+ruido que no representa una amenaza. Las reacciones inadecuadas agotan innecesariamente
+los recursos energéticos del animal, pudiendo aumentar su susceptibilidad, mayor tendencia
+a desarrollar enfermedades y en el caso de los depredadores llega a aumentar el hambre,
+tornándolos más agresivos.
+
+Efectos en el comportamiento
+
+Los cambios en los patrones de comportamiento normal son los efectos más evidentes del
+ruido en la fauna. Cuando el ruido se convierte en una intrusión desagradable en su hábitat,
+estos cambios incluyen alteraciones en la localización de hábitat (sectores de alimentación y
+descanso) y en los patrones de migración, así como en un comportamiento anormal que puede
+causar dificultad en el apareamiento y la supervivencia.
+
+
+4840-0000-MA-EIA-001_1                                                                                              Marzo, 2017
+3.3 – Línea de Base Ruido                                                                                         Página 4 de 26
+En resumen, el ruido tiene el efecto mayor en la fauna que confía en gran medida en las
+señales auditivas para sobrevivir, siendo el contenido de frecuencia del ruido un factor de
+alteración para las especies que utilizan señales específicas para establecer apareamiento o
+territorio. El aumento en los niveles de ruido de fondo podría interferir o enmascarar las señales
+de comunicación utilizadas en el apareamiento o en la supervivencia, lo que a la postre podría
+influenciar la actividad de apareamiento, distribuciones de población y detección de
+depredadores o presa. Los ruidos que asustan o hacen huir a la fauna pueden potencialmente,
+agotar los recursos del animal, resultando en una disminución de su funcionamiento y en una
+posibilidad de daño o lesión.
+
+Es importante, sin embargo, considerar que existen numerosos hábitats de la fauna en
+ambientes de alto nivel de ruido, tales como aeropuertos e instalaciones militares. Estas áreas
+a menudo se convierten en hábitats atractivos debido a que su uso humano es limitado y/o
+prohibido. Para las especies que emigran hacia estas áreas, la exposición al ruido puede ser
+menos significativa que el beneficio de aislamiento y hábitat que estas áreas proporcionan.
+
+Según la información recopilada a través de los estudios científicos disponibles, se pueden ver
+en las siguientes tablas los niveles de ruido en los cuales los animales sufren daños de algún
+tipo.
+                   Mamíferos                                             90 dB
+ Niveles de Ruido sobre los 90 dB es más probable que generen efectos adversos en mamíferos y
+ están asociados a gran número de conductas como retiro de la zona de la fuente de ruido, inmovilidad,
+ o una respuesta fuertemente asustadiza. Niveles de ruido bajo los 90 dB, normalmente causan
+ efectos adversos menores. Estudios de laboratorio en animales domésticos mamíferos han indicado
+ que las respuestas conductuales varían de acuerdo al tipo de ruido y a su nivel, y que los animales
+ parecen aclimatarse a algún tipo de alteraciones.
+              Fuente: Anthony et al. 1959; Bond et al. 1963; Ames y Arehart 1072; Espmark et al. 1974; Ames 1978.
+
+
+                       Roedores                                                         85 - 105 dB
+ Investigaciones efectuadas por Moller (1978) y Borg (1979,1981) demostraron que roedores en
+ ambientes donde estaban expuestos a niveles de presión sonora de entre 85 y 105 dB por 10 horas
+ al día, durante la mayor parte de sus vidas, no mostraban ningún cambio significativo en la presión
+ de sangre, peso corporal, consumo de agua, tiempo de vida o enfermedades. Excediendo estos
+ niveles se podrían presentar efectos adversos.
+             Fuente: Borg E and AR Moller (1978) Noise and blood pressure: Effect on lifelong exposure in the rat.
+
+
+                      Aves                                              85 dB
+ Reporte del comité del “problema del ruido” estableció que para asustar a aves, de forma que
+ abandonan el área, era necesario generar un nivel de ruido de 85 dB medidos en el oído del ave.
+ Por otro lado, en muchas aves que tienen umbrales de audición similares a los de los humanos, se
+ ha demostrado que incurren en pérdida auditiva producto de niveles de ruido de entre 95 a 100 dB.
+     Fuente: Marler, 1973 “Effect of continuous noise on avian hearing and development, proceeding of the National Academy of
+                                                             Sciences”.
+
+
+                      Reptiles                                             95 dB
+ Bondello et al. (1979) experimentó con lagartos en laboratorio, llegando a la conclusión que sobre los
+ 95 [dB(A)] de 510 segundos de exposición se generaba una pérdida auditiva.
+ Fuente: Bondello, 1979 “Effect of dune buggy sound on the telencephalic auditory evokes response in the Mojave fringe-toed lizard”.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                                   Marzo, 2017
+3.3 – Línea de Base Ruido                                                                                              Página 5 de 26
+En atención a lo anterior, se considera que la fauna estará apropiadamente resguardada con
+un nivel igual o inferior a 85 dB, el cual será utilizado como máximo permitido en la evaluación
+de fauna.
+
+               Figura 3.3-1: Umbrales de ruido para determinados efectos en aves.
+
+
+
+
+                            Fuente: Newman, Steven; Beattie Kristy; “Aviation Noise Effects”, 1985.
+
+
+
+3.3.3.2 Metodología de medición
+
+         Se realizaron 3 campañas, la primera entre el 27 y el 29 de mayo de 2015, la segunda
+          el 27 de octubre de 2015 y la tercera entre el 13 y el17 de febrero de 2017. En ellas se
+          midió ruido de fondo en [dB(A)] Lento, en horario diurno y nocturno, en consideración
+          a la normativa aplicable.
+
+         Para definir el área de influencia se consideró la superficie en donde se puedan ver
+          afectados los receptores sensibles por motivo de las futuras emisiones del Proyecto,
+          luego se seleccionaron los puntos más cercanos y se determinó una cantidad suficiente
+          de ellos para abarcar la totalidad del área de influencia. De esta forma se eligieron 20
+          puntos para asentamientos humanos, 1 punto referencial y 2 puntos para hábitats de
+          fauna.
+
+         La duración de cada medición de Ruido de Fondo estuvo sujeta a la diferencia que
+          presentan los valores registrados cada 5 minutos, hasta que se considera la lectura
+          como estable (diferencia menor o igual que 2 [dB(A)] entre cada lectura), de acuerdo
+          al procedimiento de medición establecido en el D.S. Nº 38/2011 del MMA. Para el caso
+          de los puntos relacionados a fauna sensible, la medición se realiza hasta que se
+          considera igualmente estable.
+
+         El sonómetro se ubicó a 1,5 [m] en su eje vertical del suelo y, en lo posible, a 3,5 [m]
+          de cualquier superficie reflectante en su eje horizontal (paredes, muros, ventanas).
+
+
+4840-0000-MA-EIA-001_1                                                                                  Marzo, 2017
+3.3 – Línea de Base Ruido                                                                             Página 6 de 26
+         Los siguientes equipos fueron utilizados en las campañas que se indican:
+             o Campaña Mayo 2015:
+                      Sonómetro marca Svantek, modelo SVAN 985A.
+             o Campaña Octubre 2015:
+                      Sonómetro marca Rion, modelo NL-42.
+             o Campaña Febrero 2017:
+                      Sonómetro marca Rion, modelo NL-42 (mismo equipo Octubre 2015).
+
+Los instrumentos fueron calibrados en terreno por el operador y los certificados de calibración
+de cada equipo se encuentran en el Anexo 3.3-B.
+
+
+3.3.4     Resultados
+
+3.3.4.1 Puntos de medición
+
+a)    Ubicación de puntos de medición
+
+En esta sección se entrega la ubicación y descripción de los puntos de medición de ruido, los
+que fueron seleccionados en función de la distancia que mantienen con las fuentes de ruido
+evaluadas, identificando los más cercanos, por ende, más sensibles a las emisiones del
+Proyecto evaluado.
+
+A continuación se describe la distribución de los puntos de medición que caracterizan las zonas
+sensibles que pudieran ser afectados acústicamente.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                 Marzo, 2017
+3.3 – Línea de Base Ruido                                                            Página 7 de 26
+                            Figura 3.3-2: Ubicación de los puntos de medición. Vista general.
+
+
+
+
+                                            Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+4840-0000-MA-EIA-001_1                                                                            Marzo, 2017
+3.3 – Línea de Base Ruido                                                                       Página 8 de 26
+                            Figura 3.3-3: Ubicación de los puntos de medición. Vista acercamiento.
+
+
+
+
+                                               Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+4840-0000-MA-EIA-001_1                                                                                 Marzo, 2017
+3.3 – Línea de Base Ruido                                                                            Página 9 de 26
+             Tabla 3.3-5: Ubicación y descripción de puntos de medición (receptores).
+                                                                                                   Coordenadas UTM
+    Receptores                         Descripción                           Uso efectivo       Datum WGS 84 Huso 19J
+                                                                                                  Este         Norte
+        1          Vivienda de 1 piso ubicada en fundo Alcaparrosa.           Residencial         374.413          6.960.770
+
+        2          Vivienda de 1 piso ubicado en calle Luis Rivera #
+                                                                              Residencial         374.738          6.960.925
+                   002.
+        3          Vivienda de 1 piso ubicado en Sector Alto
+                                                                              Residencial         374.688          6.961.125
+                   Meléndez, camino a Alcaparrosa.
+        4          Vivienda de 1 piso ubicada en pasaje Mons.
+                                                                              Residencial         374.847          6.961.636
+                   Miguel Lemeür # 01
+        5          Planta de áridos Buitrón "Fundo el Buitrón" 1 piso
+                                                                                Industrial        374.737          6.962.279
+                   a un costado de Ruta C-35.
+        6          Punto Base (Estación Meteorológica de
+                                                                              Referencial         374.905          6.960.233
+                   Candelaria Avda. Lemeür).
+        6’         Vivienda de 1 piso, ubicada en Miguel Lemeür
+                                                                              Habitacional        374.901          6.960.265
+                   #311.
+                   Vivienda de 1 piso, abandonada y deshabitada
+        7          ubicada en Miguel Lemeür #306. Sector con                        *             374.879          6.960.274
+                   pantalla acustica1
+                   Patio de vivienda de 1 piso, abandonada y
+        7'         deshabitada ubicada en Miguel Lemeür #306.                       *             374.860          6.960.275
+                   Sector con pantalla acustica1.
+        8          Vivienda de 1 piso, ubicada en Margarita Rocco
+                                                                              Habitacional        374.828          6.960.275
+                   #305. Sector con pantalla acustica1.
+        8'         Patio de vivienda de 1 piso, ubicada en Margarita
+                                                                              Habitacional        374.843          6.960.274
+                   Rocco #305. Sector con pantalla acustica1.
+        9          Vivienda de 1 piso, ubicada en Gonzalo Zavala
+                                                                              Habitacional        375.173          6.960.198
+                   Guggiana #781. Receptor con pandereta2.
+       10          Vivienda de 1 piso, ubicada en Gonzalo Zavala
+                                                                              Habitacional        375.117          6.960.212
+                   Guggiana #725. Receptor con pandereta2.
+       11          Vivienda de 1 piso, ubicada en Gonzalo Zavala
+                                                                              Habitacional        375.052          6.960.224
+                   Guggiana #657. Receptor con pandereta2.
+       12          Vivienda 2 pisos, ubicada en Pedro Aguirre Cerda
+                                                                              Habitacional        375.077          6.960.517
+                   #641.
+       13          Vivienda 1 piso, ubicada en Pedro Aguirre Cerda
+                                                                              Habitacional        375.114          6.960.799
+                   #137.
+       14          Vivienda y taller de 1 piso, ubicada en Pedro
+                                                                              Habitacional        375.104          6.960.696
+                   Aguirre Cerda S/N.
+       15          Patio de vivienda de 1 piso, abandonada y
+                                                                                    *             374.846          6.960.308
+                   deshabitada ubicada en Luis Villarroel S/N.
+       16          Vivienda de 1 piso, ubicada en Margarita Rocco
+                                                                              Habitacional        374.833          6.960.314
+                   #295.
+       17          Vivienda de 1 piso, ubicada en Chacra Amelia
+                                                                              Habitacional        374.518          6.960.655
+                   S/N.
+       18          Vivienda de 1 piso, ubicada en Parcela Santa
+                                                                              Habitacional        374.649          6.960.267
+                   Clara.
+                                                                                 Fauna,
+       F1          Punto ubicado en las cercanías de ducto de
+                                                                                dentro de         373.546          6.961.298
+                   ventilación Sur, minera Alcaparrosa.
+                                                                             sitio industrial
+                                                                                 Fauna,
+       F2          Punto ubicado en las cercanías de ducto de
+                                                                                dentro de         374.139          6.961.717
+                   ventilación Norte, minera Alcaparrosa.
+                                                                             sitio industrial
+
+1
+  La pantalla acústica en este receptor corresponde a una medida de mitigación de un compromiso asociado a la RCA 006/1999
+  Modificación Proyecto Alcaparrosa, en que el titular construyó una pandereta como barrera física, con el fin de atenuar el ruido
+  al interior de las viviendas localizadas en Av. Miguel Lemeür y Luis Villarroel.
+2
+  Esta pandereta ha sido construida por el Titular del Proyecto y funciona a modo de pantalla acústica.
+
+4840-0000-MA-EIA-001_1                                                                                                Marzo, 2017
+3.3 – Línea de Base Ruido                                                                                          Página 10 de 26
+                             Fuente: Gerard Ingeniería Acústica SpA 2017. * Vivienda abandonada.
+
+
+A continuación se presentan fotografías de los puntos de medición de ruido obtenidas en las
+campañas de terreno.
+
+                 Fotografía 3.3-1: Fotografías de los puntos de medición de ruido.
+
+
+
+
+                            Punto 1                                                     Punto 2
+
+
+
+
+                            Punto 3                                                     Punto 4
+
+
+
+
+                                                                                        Punto 6
+
+4840-0000-MA-EIA-001_1                                                                                Marzo, 2017
+3.3 – Línea de Base Ruido                                                                          Página 11 de 26
+                            Punto 5
+
+
+
+
+                            Punto 6’   Punto 7
+
+
+
+
+                            Punto 7’   Punto 8
+
+
+
+
+                            Punto 8’   Punto 9
+
+
+
+
+4840-0000-MA-EIA-001_1                              Marzo, 2017
+3.3 – Línea de Base Ruido                        Página 12 de 26
+                            Punto 10   Punto 11
+
+
+
+
+                            Punto 12   Punto 13
+
+
+
+
+                            Punto 14   Punto 15
+
+
+
+
+4840-0000-MA-EIA-001_1                               Marzo, 2017
+3.3 – Línea de Base Ruido                         Página 13 de 26
+                            Punto 16                                                  Punto 17
+
+
+
+
+                            Punto 18                                                  Punto F1
+
+
+
+
+                                                       Punto F2
+                                       Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                              Marzo, 2017
+3.3 – Línea de Base Ruido                                                                        Página 14 de 26
+b)    Zonificación puntos de medición
+
+En el presente acápite se muestra la zonificación según el D.S Nº 38/2011 del MMA,
+relacionada a los puntos catalogados como receptores sensibles.
+
+La siguiente figura se representa la ubicación de los puntos y el límite urbano3 definido para la
+comuna de Tierra Amarilla.
+
+                 Figura 3.3-4: Ubicación de los puntos de medición. Vista general.
+
+
+
+
+                                      Fuente: Gerard Ingeniería Acústica SpA 2017.
+
+
+Los puntos 2, 3, 4, y desde el 6 hasta el 16 se encuentran dentro de los límites urbanos de la
+comuna de Tierra Amarilla, que si bien la comuna no cuenta con Plan Regulador Comunal que
+zonifique y regule los usos de suelo de la comuna, existen establecidas viviendas, comercio,
+equipamiento y actividades productivas por lo que para la presente evaluación se homologará
+a una Zona III, según el D.S Nº 38/2011 del MMA.
+
+Los restantes puntos de medición se encuentran fuera de este límite urbano por lo que se
+homologará a Zona Rural, según el D.S Nº 38/2011 del MMA.
+
+En la Tabla 3.3-6 se presenta un resumen de las homologaciones correspondientes a cada
+punto de medición:
+3
+ La comuna de Tierra Amarilla no cuenta con Plan Regulador Comunal que zonifique y regule los usos de suelo de la comuna.
+Tan solo se cuenta con un Límite Urbano aprobado mediante Decreto N° 1952, de Mayo de 1934, que aún se encuentra vigente.
+
+4840-0000-MA-EIA-001_1                                                                                        Marzo, 2017
+3.3 – Línea de Base Ruido                                                                                  Página 15 de 26
+             Tabla 3.3-6: Zonificación de puntos según el D.S. Nº 38/2011 del MMA.
+                                                                         Zonificación según
+              Punto de medición
+                                                                       D.S. Nº 38/2011 del MMA
+                             1                                                Zona Rural
+                             2                                                  Zona III
+                             3                                                  Zona III
+                             4                                                  Zona III
+                             5                                                Zona Rural
+                             6                                                  Zona III
+                            6’                                                  Zona III
+                             7                                                  Zona III
+                            6'                                                  Zona III
+                             7                                                  Zona III
+                            7'                                                  Zona III
+                             8                                                  Zona III
+                            8'                                                  Zona III
+                             9                                                  Zona III
+                            10                                                  Zona III
+                            11                                                  Zona III
+                            12                                                  Zona III
+                            13                                                  Zona III
+                            14                                                  Zona III
+                            15                                                  Zona III
+                            16                                                  Zona III
+                            17                                                Zona Rural
+                            18                                                Zona Rural
+                       Fuente: Gerard Ingeniería Acústica SpA 2017, en base a D.S. N° 38/2011 del MMA.
+
+
+En el capítulo 3.3.4.3.1 se entregan los máximos permitidos para cada uno de los puntos antes
+indicados.
+
+3.3.4.2 Niveles de ruido de fondo
+
+A continuación, se entregan los valores de ruido de fondo para todos los puntos descritos
+anteriormente, en ambos periodos de medición. Estos valores representan plenamente el
+entorno sonoro de cada sector. Es importante mencionar que, en todos los puntos de medición,
+las faenas actuales de la Mina subterránea no son perceptibles, siendo éstas enmascaradas
+por el tránsito vehicular y el viento en el follaje presente en cada punto de medición.
+
+3.3.4.2.1 Mediciones de ruido de fondo según D.S. N°38/2011 MMA
+
+a)    Periodo diurno
+
+La Tabla 3.3-7 y Grafico 3.3-1 muestran los valores de Ruido de Fondo para el periodo diurno
+y las fuentes de ruido asociadas a ellos. En el Anexo 3.3-A se entrega el detalle de cada
+medición realizada y las condiciones meteorológicas registradas en cada uno.
+
+
+
+4840-0000-MA-EIA-001_1                                                                                      Marzo, 2017
+3.3 – Línea de Base Ruido                                                                                Página 16 de 26
+     Tabla 3.3-7: Valores de NPS, en [dB(A)]-Lento y fuentes de ruido presentes en la
+                                medición. Periodo diurno.
+                    Periodo diurno
+                                                                                 Fecha de     Hora de
+ Punto        NPSeq     NPSmín   NPSmáx           Fuentes de Ruido
+                                                                                 Medición     medición
+             [dB(A)]* [dB(A)]    [dB(A)]
+                                           Aves silvestres y tránsito
+    1            41         35,3   48,1                                          27/05/2015      12:01
+                                           vehicular por Ruta C-391.
+                                           Tránsito vehicular por Margarita
+    2            63         36,1   80,5    Rocco y ruido de faenas mineras       16/02/2017      15:19
+                                           cercanas.
+                                           Tránsito vehicular por Margarita
+    3            51         41,9   72,4    Rocco y ruido de faenas mineras       16/02/2017      15:43
+                                           cercanas.
+                                           Tránsito vehicular por Ruta C-
+    4            62         49,8   74,5    35, viento en el follaje y ruido en   27/05/2015      15:58
+                                           viviendas.
+                                           Tránsito vehicular por Ruta C-
+    5            60         51,2   69,3                                          28/05/2015      18:18
+                                           35.
+                                           Tránsito vehicular, aves
+    6            64         49,5   78,9                                          27/10/2015      13:15
+                                           silvestres y de corral.
+    6'           63         46,2   72,9    Tránsito vehicular por Miguel         15/02/2017       9:18
+                                           Lemeür y Luis Villarroel.
+                                           Tránsito vehicular por Luis
+                                           Villarroel, Miguel Lemeür,
+    7            66         47,5   76,7                                          14/02/2017       9:08
+                                           Margarita Rocco y tránsito de
+                                           camiones en minera cercana.
+                                           Tránsito vehicular por Luis
+    7'           63         50,6   74,9    Villarroel, Miguel Lemeür y           14/02/2017       9:34
+                                           Margarita Rocco y tránsito de
+                                           camiones en minera cercana.
+                                           Tránsito vehicular por Luis
+    8            66         43,8   79,5    Villarroel y Margarita Rocco y        14/02/2017      12:01
+                                           ruido de perros lejanos.
+                                           Tránsito vehicular por Luis
+                                           Villarroel y Margarita Rocco y
+    8'           51         40,1   59,7                                          14/02/2017      12:28
+                                           tránsito de camiones en minera
+                                           cercana.
+                                           Tránsito vehicular por Pedro
+    9            40         33,9   60,8    Aguirre Cerda, aves silvestres y      15/02/2017       8:15
+                                           perros lejanos.
+                                           Tránsito vehicular por Pedro
+    10           40         33,0   50,6    Aguirre Cerda, aves silvestres y      16/02/2017       9:38
+                                           perros lejanos.
+                                           Tránsito vehicular por Pedro
+    11           57         46,8   69,7    Aguirre Cerda, Luis Villarroel,       13/02/2017      16:20
+                                           ruido de perros lejanos y ruido
+                                           leve de Aramark.
+                                           Tránsito vehicular por Pedro
+    12           49         37,0   64,4    Aguirre Cerda y ruido de faenas       16/02/2017      11:14
+                                           mineras cercanas.
+
+
+
+4840-0000-MA-EIA-001_1                                                                           Marzo, 2017
+3.3 – Línea de Base Ruido                                                                     Página 17 de 26
+                    Periodo diurno
+                                                                                                Fecha de      Hora de
+ Punto        NPSeq     NPSmín   NPSmáx                      Fuentes de Ruido
+                                                                                                Medición      medición
+             [dB(A)]* [dB(A)]    [dB(A)]
+                                                    Tránsito vehicular por Pedro
+    13           60          40,6         76,4      Aguirre Cerda y ruido de faenas            16/02/2017         9:03
+                                                    mineras cercanas.
+                                                    Tránsito vehicular por Pedro
+    14           63          43,8         83,2      Aguirre Cerda y ruido de faenas            16/02/2017        10:09
+                                                    mineras cercanas.
+                                                    Tránsito vehicular por Luis
+    15           62          41,6         74,9      Villarroel, Margarita Rocco,               15/02/2017        10:12
+                                                    Miguel Lemeür y ruido de
+                                                    vulcanizadora cercana.
+                                                    Tránsito vehicular por Luis
+                                                    Villarroel, Margarita Rocco, ruido
+    16           52          41,1         63,9                                                 13/02/2017        15:40
+                                                    de aves de corral y ruido
+                                                    comunitario.
+                                                    Tránsito vehicular por Margarita
+    17           49          42,1         61,3      Rocco, viento sobre follaje y              16/02/2017        16:56
+                                                    ruido de faenas mineras
+                                                    cercanas.
+                                                    Tránsito vehicular por Margarita
+    18           48          42,5         55,4      Rocco y ruido de faenas mineras            16/02/2017        17:38
+                                                    cercanas.
+                    Fuente: Gerard Ingeniería Acústica SpA, 2017. * Valor aproximado al entero más cercano.
+
+
+         Grafico 3.3-1: Niveles de Presión Sonora (NPS) registrados en horario diurno.
+
+
+
+
+                                        Fuente: Gerard Ingeniería Acústica SpA, 2017.
+
+
+
+4840-0000-MA-EIA-001_1                                                                                           Marzo, 2017
+3.3 – Línea de Base Ruido                                                                                     Página 18 de 26
+b)    Periodo nocturno
+
+La Tabla 3.3-8 y
+Grafico 3.3-2 muestran los valores de ruido de fondo para el periodo nocturno registrados
+durante la campaña de mediciones y las fuentes de ruido asociadas a ellos. En el Anexo 3.3-
+A se entrega el detalle de cada medición realizada.
+
+     Tabla 3.3-8: Valores de NPS, en [dB(A)]-Lento y fuentes de ruido presentes en la
+                               medición. Periodo nocturno.
+                  Periodo Nocturno
+                                                                               Fecha de     Hora de
+ Punto        NPSeq    NPSmín   NPSmáx           Fuentes de Ruido
+                                                                               Medición     medición
+             [dB(A)]* [dB(A)]   [dB(A)]
+                                          Tránsito vehicular leve y perros
+     1           39         31,8   44,3                                        28/05/2015      2:24
+                                          lejanos.
+                                          Tránsito vehicular por Margarita
+     2           41         35,4   51,3   Rocco y ruido de faenas mineras      16/02/2017      1:45
+                                          cercanas.
+                                          Tránsito vehicular por Margarita
+     3           43         38,4   49,6                                        16/02/2017      2:10
+                                          Rocco.
+                                          Tránsito vehicular lejano y
+     4           47         42,8   56,4                                        28/05/2015      3:55
+                                          perros lejanos.
+                                          Tránsito vehicular lejano y viento
+     5           37         30,2   53,4                                        29/05/2015      3:36
+                                          en el follaje.
+                                          Tránsito vehicular y ruido en
+     6           59         37,7   76,8                                        27/10/2015      23:50
+                                          viviendas.
+                                          Tránsito vehicular por Miguel
+     6'          55         40,5   71,8                                        16/02/2017      0:43
+                                          Lemeuü y Luis Villarroel.
+                                          Tránsito vehicular por Luis
+                                          Villarroel, Miguel Lemeür,
+     7           60         47,0   73,2                                        14/02/2017      22:24
+                                          Margarita Rocco y tránsito de
+                                          camiones en minera cercana.
+                                          Tránsito vehicular por Luis
+                                          Villarroel, Miguel Lemeür,
+     7'          57         43,6   68,1                                        14/02/2017      22:47
+                                          Margarita Rocco, y tránsito de
+                                          camiones en minera cercana.
+                                          Tránsito vehicular por Luis
+     8           58         35,7   76,4   Villarroel, Margarita Rocco, y       14/02/2017      23:40
+                                          ruido de perros lejanos.
+                                          Tránsito vehicular por Luis
+                                          Villarroel, Miguel Lemeur,
+     8'          59         41,0   72,1                                        14/02/2017      23:14
+                                          Margarita Rocco y tránsito de
+                                          camiones en minera cercana.
+                                          Ruido de faenas mineras
+     9           37         33,4   46,6   cercanas, ruido comunitario y        17/02/2017      1:35
+                                          perros lejanos.
+                                          Ruido de faenas mineras
+     10          37         34,1   45,6   cercanas, ruido comunitario y        17/02/2017      2:00
+                                          perros lejanos.
+                                          Tránsito vehicular por Pedro
+     11          60         41,8   73,4   Aguirre Cerda y ruido de faenas      15/02/2017      23:07
+                                          mineras cercanas.
+
+
+
+4840-0000-MA-EIA-001_1                                                                         Marzo, 2017
+3.3 – Línea de Base Ruido                                                                   Página 19 de 26
+                  Periodo Nocturno
+                                                                                                Fecha de      Hora de
+ Punto        NPSeq    NPSmín   NPSmáx                       Fuentes de Ruido
+                                                                                                Medición      medición
+             [dB(A)]* [dB(A)]   [dB(A)]
+                                                    Tránsito vehicular por Pedro
+    12           60          35,5         77,2      Aguirre Cerda y ruido de faenas            14/02/2017        0:32
+                                                    mineras cercanas.
+                                                    Tránsito vehicular por Pedro
+    13           59          36,7         78,5      Aguirre Cerda y ruido de faenas            14/02/2017        0:59
+                                                    mineras cercanas.
+                                                    Tránsito vehicular por Pedro
+    14           57          37,3         79,4      Aguirre Cerda y ruido de faenas            15/02/2017        0:13
+                                                    mineras cercanas.
+                                                    Tránsito vehicular por Luis
+    15           59          36,3         73,5      Villarroel, Margarita Rocco, y             15/02/2017        23:38
+                                                    perros lejanos.
+                                                    Tránsito vehicular por Luis
+    16           56          39,5         70,6      Villarroel, Margarita Rocco, y             13/02/2017        21:34
+                                                    ruido comunitario.
+                                                    Tránsito vehicular por Margarita
+                                                    Rocco, ruido de faenas mineras
+    17           44          38,9         50,7                                                 16/02/2017        23:16
+                                                    cercanas, grillos y perros
+                                                    lejanos.
+                                                    Tránsito vehicular por Margarita
+                                                    Rocco, ruido de faenas mineras
+    18           44          38,4         54,4                                                 16/02/2017        23:49
+                                                    cercanas, grillos y perros
+                                                    lejanos.
+                    Fuente: Gerard Ingeniería Acústica SpA, 2017. * Valor aproximado al entero más cercano.
+
+
+     Grafico 3.3-2: Niveles de Presión Sonora (NPS) registrados en horario nocturno.
+
+
+
+
+                                              Fuente: Gerard Ingeniería Acústica SpA, 2017.
+
+4840-0000-MA-EIA-001_1                                                                                           Marzo, 2017
+3.3 – Línea de Base Ruido                                                                                     Página 20 de 26
+3.3.4.2.2 Mediciones de ruido receptores sensibles fauna
+
+En el presente acápite se entregan los valores de Nivel de Presión Sonora Equivalente (NPSeq)
+registrados en bandas de tercio de octavas, sin ponderación de frecuencia, para todos los
+puntos descritos anteriormente.
+
+Las principales fuentes de ruido registradas durante la campaña fueron la interacción del viento
+con el entorno (follaje de los árboles) y fauna silvestre del lugar, como aves, sin percibir alguna
+otra fuente antrópica.
+
+a)             Periodo Diurno
+
+A continuación se entregan los valores de ruido para el periodo diurno registrados durante la
+campaña de mediciones, se muestran los valores registrados en 1/3 de octava y sin
+ponderación de frecuencias [dB], para todos los puntos de medición.
+
+Tabla 3.3-9: Resumen de niveles de ruido, obtenidos por 1/3 de octava en [dB]. Periodo
+                                       diurno.
+                                                F1                              F2
+ Banda de Frecuencia en [Hz]
+                                                 Nivel de Presión Sonora en [dB]
+                     20                        59,8                            69,7
+                     25                        58,5                            67,2
+                   31,5                        55,4                            65,0
+                     40                        53,9                            62,2
+                     50                        52,8                            59,0
+                     63                        52,4                            54,4
+                     80                        57,4                            50,7
+                    100                        55,6                            47,9
+                    125                        51,0                            45,6
+                    160                        54,8                            43,5
+                    200                        53,1                            42,0
+                    250                        51,9                            48,8
+                    315                        44,3                            44,8
+                    400                        45,0                            45,1
+                    500                        47,9                            40,0
+                    630                        45,7                            39,9
+                    800                        46,0                            41,2
+                   1000                        39,4                            40,6
+                   1250                        36,2                            39,7
+                   1600                        35,3                            36,6
+                   2000                        32,6                            34,3
+                   2500                        32,0                            32,3
+                   3150                        29,1                            32,1
+                   4000                        27,6                            29,8
+                   5000                        22,9                            26,7
+
+
+4840-0000-MA-EIA-001_1                                                                    Marzo, 2017
+3.3 – Línea de Base Ruido                                                              Página 21 de 26
+                                                             F1                              F2
+ Banda de Frecuencia en [Hz]
+                                                              Nivel de Presión Sonora en [dB]
+                  6300                                      18,5                            23,2
+                  8000                                      15,9                            21,1
+                 10000                                      14,1                            18,2
+                 12500                                      13,3                            16,2
+                 16000                                      11,6                            12,8
+                 20000                                       8,0                             8,2
+                 NPSeq*                                      67                              73
+                 NPSmáx                                     72,2                            86,4
+                 NPSmín                                     64,7                            59,4
+                    Fuente: Gerard Ingeniería Acústica SpA 2017. * Valor aproximado al entero más cercano.
+
+
+b)             Periodo Nocturno
+
+A continuación se entregan los valores de ruido para el periodo nocturno registrados durante
+la campaña de mediciones, se muestran los valores registrados en 1/3 de octava y sin
+ponderación de frecuencias [dB], para todos los puntos de medición.
+
+     Tabla 3.3-10: Resumen de niveles de ruido, obtenidos por 1/3 de octava en [dB].
+                                  Periodo nocturno.
+                                                             F1                              F2
+ Banda de Frecuencia en [Hz]
+                                                              Nivel de Presión Sonora en [dB]
+                     20                                     58,1                            54,0
+                     25                                     59,0                            54,8
+                   31,5                                     54,1                            53,4
+                     40                                     52,9                            52,4
+                     50                                     52,6                            51,3
+                     63                                     52,8                            47,2
+                     80                                     58,7                            44,2
+                    100                                     56,3                            44,4
+                    125                                     51,2                            41,4
+                    160                                     52,6                            42,4
+                    200                                     54,0                            41,5
+                    250                                     52,0                            51,1
+                    315                                     46,5                            49,4
+                    400                                     44,4                            47,7
+                    500                                     49,4                            41,0
+                    630                                     46,4                            40,8
+                    800                                     48,2                            42,4
+                   1000                                     40,1                            42,2
+                   1250                                     36,6                            40,8
+                   1600                                     35,9                            37,8
+                   2000                                     33,4                            34,3
+                   2500                                     32,8                            32,0
+                   3150                                     30,0                            28,8
+                   4000                                     29,2                            25,9
+                   5000                                     23,6                            21,5
+                   6300                                     17,8                            18,2
+
+
+4840-0000-MA-EIA-001_1                                                                                          Marzo, 2017
+3.3 – Línea de Base Ruido                                                                                    Página 22 de 26
+                                                             F1                              F2
+ Banda de Frecuencia en [Hz]
+                                                              Nivel de Presión Sonora en [dB]
+                  8000                                      14,8                            15,4
+                 10000                                      12,6                            17,3
+                 12500                                      11,3                            12,5
+                 16000                                      10,2                             9,5
+                 20000                                       7,6                             7,4
+                 NPSeq*                                      67                              62
+                 NPSmáx                                     67,7                            66,0
+                 NPSmín                                     65,4                            59,2
+                    Fuente: Gerard Ingeniería Acústica SpA 2017. * Valor aproximado al entero más cercano.
+
+
+
+3.3.4.3 Máximos Permitidos
+
+3.3.4.3.1 Decreto Supremo Nº 38/2011 del Ministerio del Medio Ambiente
+
+En el presente acápite se presentan los límites máximos definidos para cada punto
+muestreado. Estos valores se determinan en función de los límites según el D. S. Nº 38/2011
+del MMA, en relación con la homologación descrita en el acápite 3.3.4.1 b). En la Tabla 3.3-11
+se entregan los máximos permitidos para cada punto muestreado.
+
+ Tabla 3.3-11: Niveles máximos permisibles de NPC según el D.S. Nº 38/2011 del MMA.
+                            Zonificación según             Periodo diurno                    Periodo nocturno
+     Punto de
+                            D.S. Nº 38/2011 del         NPC Máximo permitido               NPC Máximo permitido
+     medición
+                                   MMA                         [dB(A)]                            [dB(A)]
+           1                    Zona Rural                       51                                 49
+           2                      Zona III                       65                                 50
+           3                      Zona III                       65                                 50
+           4                      Zona III                       65                                 50
+           5                    Zona Rural                       65                                 47
+           6                      Zona III                       65                                 50
+          6'                      Zona III                       65                                 50
+           7                      Zona III                       65                                 50
+          7'                      Zona III                       65                                 50
+           8                      Zona III                       65                                 50
+          8'                      Zona III                       65                                 50
+           9                      Zona III                       65                                 50
+          10                      Zona III                       65                                 50
+          11                      Zona III                       65                                 50
+          12                      Zona III                       65                                 50
+          13                      Zona III                       65                                 50
+          14                      Zona III                       65                                 50
+          15                      Zona III                       65                                 50
+          16                      Zona III                       65                                 50
+          17                    Zona Rural                       59                                 50
+          18                    Zona Rural                       58                                 50
+                     Fuente: Gerard Ingeniería Acústica SpA 2017. Valor aproximado al entero más cercano.
+
+
+
+4840-0000-MA-EIA-001_1                                                                                          Marzo, 2017
+3.3 – Línea de Base Ruido                                                                                    Página 23 de 26
+En la Tabla 3.3-11 se aprecia que para el periodo diurno los máximos permitidos varían entre
+58 y 65 [dB(A)], mientras que para el periodo nocturno estos varían entre 47 y 50 [dB(A)].
+
+3.3.4.3.2 EPA - Effects of Noise on Wildlife and Other Animals - Evaluación de efectos en la
+          Fauna
+
+Para los puntos de interés de Fauna aplica la Guía de Evaluación Ambiental: Componente
+Fauna Silvestre G-PR-GA-03 publicada por el Servicio Agrícola Ganadero (SAG) del Ministerio
+de Agricultura en 2012, en donde en el punto 5.2, letra (g) recomienda utilizar como referencia
+la EPA.
+
+A continuación se presenta la Tabla 3.3-12 con los máximos de referencia los puntos
+seleccionados de fauna.
+
+ Tabla 3.3-12: Niveles máximos permisibles de NPS para fauna, según la EPA – Effects
+                         of noise in wildlife and other animals.
+         Punto de medición                                       Máximo permitido [dB]
+
+                     F1                                                       85
+                     F2                                                       85
+                 Fuente: Gerard Ingeniería Acústica SpA 2017. * Valor aproximado al entero más cercano.
+
+
+Tal como se aprecia en la tabla anterior, los puntos de fauna tendrán un máximo de referencia
+de 85 [dB], esto aplicará tanto para el periodo diurno como nocturno.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                       Marzo, 2017
+3.3 – Línea de Base Ruido                                                                                 Página 24 de 26
+3.3.5     Síntesis
+
+Se realizaron mediciones de ruido en receptores sensibles cercanos al emplazamiento del
+Proyecto “EIA Continuidad Mina Alcaparrosa”, ubicado en la comuna de Tierra Amarilla, Región
+de Atacama. Estas fueron ejecutadas en 3 campañas de mediciones, la primera comprendida
+entre el 27 y el 29 de mayo, la segunda realizada el 27 de octubre de 2015 y la tercera entre
+el 13 y 17 de febrero de 2017.
+
+Se realizaron un total de veintitrés (23) puntos de los cuales veinte (20) corresponden a
+receptores asociados a asentamientos humanos, un (1) punto referencial relacionado con el
+monitoreo ambiental que Minera Candelaria realiza actualmente en la Estación Tierra Amarilla
+y dos (2) puntos para sectores o hábitats de fauna.
+
+Se realizaron mediciones de ruido de fondo, obteniendo valores que varían entre 40 y 66
+[dB(A)] para el periodo diurno y entre 37 y 60 [dB(A)] para el periodo nocturno. Las principales
+fuentes de ruido detectadas al momento de las mediciones corresponden al ruido producido
+por tránsito vehicular por la Ruta C-35, la interacción del viento, aves silvestres y perros
+lejanos.
+
+En función a los valores obtenidos de línea de base y a la zonificación interpretada de acuerdo
+al D.S. Nº 38/2011 del MMA para cada punto de evaluación relacionado a asentamientos
+humanos, los niveles máximos permitidos varían entre 58 y 65 [dB(A)] para periodo diurno y
+entre 47 y 50 [dB(A)] para periodo nocturno.
+
+Para el caso de los puntos relacionados a hábitat de fauna los valores oscilaron entre 67 y 73
+[dB] para el periodo diurno y entre 62 y 66 [dB] para el periodo nocturno.
+
+En función a lo señalado en la Guía de Evaluación Ambiental: Componente Fauna Silvestre
+G-PR-GA-03 publicada por el Servicio Agrícola Ganadero (SAG) del Ministerio de Agricultura
+en 2012, se utilizan los máximos de referencia establecidos por el criterio de la EPA, con un
+nivel de 85 [dB], tanto en periodo diurno como nocturno.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                  Marzo, 2017
+3.3 – Línea de Base Ruido                                                            Página 25 de 26
+3.3.6     Referencias Bibliográficas
+
+         IEC 61672-1:2002, Electroacoustic – Sound Level Meters – Part 1: Specifications.
+
+         Decreto Supremo Nº 38/2011 del Ministerio del Medio Ambiente: Establece Norma de
+          Ruido generados para fuentes que indica, elaborada a partir de la revisión del Decreto
+          Nº 146, de 1997, Ministerio Secretaria General de la República.
+
+         Guía de evaluación ambiental: Componente Fauna Silvestre. G-PR-GA-03 publicada
+          por el SAG del Ministerio de Agricultura, Gobierno de Chile en 2012.
+
+
+
+
+           PATRICIO PRIEDE SÁNCHEZ                          MAX GLISSER DONOSO
+     INGENIERO CIVIL EN SONIDO Y ACÚSTICA            INGENIERO CIVIL EN SONIDO Y ACÚSTICA
+              JEFE DE PROYECTO                                GERENTE TÉCNICO
+       GERARD INGENIERÍA ACÚSTICA SPA.                 GERARD INGENIERÍA ACÚSTICA SPA.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                  Marzo, 2017
+3.3 – Línea de Base Ruido                                                            Página 26 de 26
+

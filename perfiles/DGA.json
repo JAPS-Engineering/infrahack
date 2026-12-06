@@ -1,0 +1,1020 @@
+{
+ "entidad": "DGA",
+ "estadisticas": {
+  "observaciones": 979,
+  "proyectos_con_observaciones": 10,
+  "proyectos_analizados": 11,
+  "obs_por_proyecto": 97.9,
+  "por_ronda": {
+   "1": 531,
+   "2": 271,
+   "3": 177
+  },
+  "gravedad": {
+   "baja": 144,
+   "media": 596,
+   "alta": 239
+  },
+  "pct_reiteracion": 6,
+  "componentes": [
+   [
+    "hidrogeologia",
+    638
+   ],
+   [
+    "aguas_superficiales",
+    259
+   ],
+   [
+    "general",
+    24
+   ],
+   [
+    "residuos_sustancias",
+    22
+   ],
+   [
+    "geologia_geomorfologia",
+    20
+   ],
+   [
+    "riesgos_naturales",
+    4
+   ],
+   [
+    "vialidad_transporte",
+    3
+   ],
+   [
+    "areas_protegidas",
+    3
+   ]
+  ],
+  "capitulos": [
+   [
+    "pas",
+    213
+   ],
+   [
+    "seguimiento",
+    207
+   ],
+   [
+    "linea_base",
+    188
+   ],
+   [
+    "descripcion_proyecto",
+    156
+   ],
+   [
+    "prediccion_impactos",
+    80
+   ],
+   [
+    "medidas",
+    49
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    763
+   ],
+   [
+    "Energia",
+    101
+   ],
+   [
+    "Hidraulica",
+    65
+   ],
+   [
+    "Portuaria",
+    38
+   ],
+   [
+    "Fabriles",
+    10
+   ],
+   [
+    "Saneamiento",
+    2
+   ]
+  ],
+  "normas": [
+   [
+    "PAS 156",
+    32
+   ],
+   [
+    "Guía PAS 157",
+    26
+   ],
+   [
+    "Ley 19.300 art. 11",
+    6
+   ],
+   [
+    "Guía PAS 156 del SEA",
+    6
+   ],
+   [
+    "PAS 157",
+    5
+   ],
+   [
+    "Res. Ex. SMA N°223/2015",
+    5
+   ],
+   [
+    "Res. Ex. SMA N°894/2019",
+    5
+   ],
+   [
+    "Res. SMA N° 223/2015",
+    4
+   ],
+   [
+    "RSEIA D.S.N°40/2012 art. 156",
+    3
+   ],
+   [
+    "RSEIA D.S. N°40/2012 art. 156",
+    3
+   ],
+   [
+    "RSEIA D.S. N°40/2012 art. 157",
+    3
+   ],
+   [
+    "RCA 133/2015",
+    3
+   ]
+  ],
+  "obras": [
+   [
+    "proyecto",
+    40
+   ],
+   [
+    "área mina",
+    36
+   ],
+   [
+    "botadero de ripios",
+    24
+   ],
+   [
+    "modelación hidráulica",
+    19
+   ],
+   [
+    "reinyección",
+    17
+   ],
+   [
+    "plan de seguimiento",
+    15
+   ],
+   [
+    "rajo Zaldívar",
+    15
+   ],
+   [
+    "barrera hidráulica",
+    13
+   ],
+   [
+    "seguimiento",
+    12
+   ],
+   [
+    "Canal de Desvío",
+    11
+   ],
+   [
+    "depósito de relaves",
+    11
+   ],
+   [
+    "PAT",
+    11
+   ]
+  ],
+  "pas": [
+   [
+    "156",
+    90
+   ],
+   [
+    "157",
+    69
+   ],
+   [
+    "158",
+    49
+   ],
+   [
+    "155",
+    30
+   ],
+   [
+    "138",
+    3
+   ]
+  ]
+ },
+ "cobertura_pct": 97,
+ "checklist": [
+  {
+   "titulo": "Obras en cauces / PAS y restitución",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿Las obras en cauces naturales presentan los contenidos técnicos y formales exigidos por el Reglamento del SEIA y la Guía PAS 157, con PAS previo a ejecución, y se define la medida de compensación/restitución?",
+   "que_revisar": "PAS 155/156/157, obras de modificación de cauce, compensación/restitución, vialidad y cruces de cauces, obras de defensa/regularización.",
+   "senales_de_alerta": "PAS no previo, obras sin contenidos técnicos, sin compensación.",
+   "normas": "PAS 155/156/157, Reglamento del SEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con obras en cauces",
+   "observaciones": 106,
+   "proyectos": 8,
+   "sectores": [
+    "Energia",
+    "Hidraulica",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Acreditar cumplimiento PAS 155 y 157; presentar contenidos técnicos y formales; indicar contenido común",
+     "cita": "el Titular debe acreditar el cumplimiento de ambos PAS, y presentar los contenidos técnicos y formales del PAS 155 y 157"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Canal de Desvío no puede recibir flujos del DEB; solo aguas desviadas no contactadas",
+     "cita": "la obra denominada Canal de Desvío no puede recibir flujos de aguas provenientes del DEB"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar antecedentes PAS 156/157 para obras en cauce natural",
+     "cita": "el Titular deberá presentar en la más próxima Adenda, los antecedentes técnicos y formales, referidos al PAS 156 o 157"
+    }
+   ]
+  },
+  {
+   "titulo": "Aguas superficiales: estudio hidrológico-hidráulico y modelación",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El proyecto presenta análisis hidrológico e hidráulico a escala adecuada, con modelación sin y con proyecto, caudal variable, grilla con breaklines, inundación (T=100/150) y drenaje/isoyetas?",
+   "que_revisar": "Modelación, cuencas, crecidas, NDWI, lagunas, trasposición, puntos de control.",
+   "senales_de_alerta": "Modelación sin breaklines, crecidas no recalculadas, lagunas omitidas.",
+   "normas": "PAS 156, Guía SEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, portuaria, obras lineales",
+   "observaciones": 64,
+   "proyectos": 7,
+   "sectores": [
+    "Energia",
+    "Hidraulica",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Presentar análisis hidrológico e hidráulico a escala 1:10.000 con planos e inundabilidad",
+     "cita": "presentar en la más próxima Adenda, un análisis hidrológico e hidráulico en base a una fuente cartográfica a escala adecuada (1:10.000)"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Cálculos de áreas de inundación y líneas de drenaje con caudal de retorno 100 años para Botadero 2A, Cantera y Área Fertilizantes",
+     "cita": "los cálculos de las áreas de inundación y líneas de drenaje con un caudal de retorno de 100 años para las siguientes estructuras... a. Botadero 2A b. Cantera c. Área Fertilizantes"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar modelaciones hidráulicas sin y con proyecto de todas las quebradas interceptadas.",
+     "cita": "Incorporar las modelaciones hidráulicas en su condición sin y con proyecto, de todas las quebradas interceptadas"
+    }
+   ]
+  },
+  {
+   "titulo": "Abastecimiento y consumos de agua",
+   "componente": "hidrogeologia",
+   "pregunta": "¿El proyecto registra trazable y fiscalizable el suministro de agua (potable e industrial), con consumos por fase y uso, dotación máxima de trabajadores y protocolo de captación alternativa?",
+   "que_revisar": "Tabla de consumos, proveedores, dotación mínima de campamento, humectación de caminos, volúmenes y frecuencia.",
+   "senales_de_alerta": "Consumos no fiscalizables, sin antecedentes de proveedores, sin dotación de campamento.",
+   "normas": "DS 40/2012",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, portuaria, energía",
+   "observaciones": 31,
+   "proyectos": 7,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Presentar estudio de características del acuífero para evaluar su vulnerabilidad",
+     "cita": "el Titular no aclara si el Proyecto y sus partes corresponden a una fuente emisora y paralelamente no presenta un estudio para determinar las características del acuífero que permita evaluar la vulnerabilidad del mismo"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Precisar cantidad y fuente de agua potable para el campamento en fase de construcción y si es recurso en uso",
+     "cita": "Se solicita al titular precisar la cantidad y fuente de agua potable destinada al campamento durante la fase de construcción"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Incluir memoria de cálculo de balance hídrico para construcción, operación y cierre",
+     "cita": "incluir en la más próxima Adenda memoria de cálculo de balance hídrico, para todas las actividades contempladas en las fases de construcción, operación y cierre"
+    }
+   ]
+  },
+  {
+   "titulo": "Línea de base hidrogeológica y datos de pozos",
+   "componente": "hidrogeologia",
+   "pregunta": "¿La línea de base presenta datos completos y trazables de pozos (niveles, calidad, isotopía, coordenadas, habilitación), consistentes entre tablas, figuras y anexos, con balance iónico y vulnerabilidad del acuífero?",
+   "que_revisar": "Pozos de monitoreo, piezometría, hidroquímica/isotopía, balance iónico (error ≤10%), registros fiscalizables, vulnerabilidad del acuífero, vulnerabilidad y registros de aguas.",
+   "senales_de_alerta": "Datos incompletos o inconsistentes, ausencia de certificados de laboratorio, balance iónico con error alto, registros no fiscalizables.",
+   "normas": "Guía SEIA, DS 40/2012, Res. Ex. SMA N°223/2015 y N°894/2019",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería y proyectos con monitoreo de acuíferos",
+   "observaciones": 72,
+   "proyectos": 6,
+   "sectores": [
+    "Energia",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Complementar antecedentes de niveles freáticos con registros de extracciones y expedientes",
+     "cita": "el titular sólo presenta el registro del pozo DGA Boquerón Chañar... lo que es insuficiente para determinar el nivel freático en el área del proyecto"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar delimitación y justificación del área de influencia para calidad y cantidad de aguas superficiales.",
+     "cita": "se solicita al titular presentar la delimitación y justificación del área de influencia del proyecto para el objeto de protección calidad y cantidad de aguas superficiales."
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar delimitación y justificación del área de influencia para calidad y cantidad de aguas subterráneas.",
+     "cita": "se solicita al titular presentar la delimitación y justificación del área de influencia del proyecto para el objeto de protección calidad y cantidad de aguas subterráneas."
+    }
+   ]
+  },
+  {
+   "titulo": "Riesgos, contingencias, derrames y residuos",
+   "componente": "riesgos_naturales",
+   "pregunta": "¿El plan de contingencias e emergencias identifica carácter y ubicación UTM de obras de contención, cubre todas las obras lineales, distingue aguas subterráneas afloradas de superficiales, y define medidas de derrames/residuos?",
+   "que_revisar": "Obras de contención, derrames menor/mayor, RESPEL, piscinas impermeabilizadas, reporte a autoridad.",
+   "senales_de_alerta": "Contingencias sin UTM, derrames sin contención.",
+   "normas": "Reglamento del SEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Portuaria, minería, obras lineales",
+   "observaciones": 33,
+   "proyectos": 6,
+   "sectores": [
+    "Energia",
+    "Hidraulica",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Contemplar derrames de sustancias y residuos peligrosos, contacto con aguas y transporte fuera de la faena.",
+     "cita": "Se solicita contemplar el derrame de sustancias y residuos peligrosos y su posible contacto con aguas subterráneas y superficiales, no solo incorporando contingencias que se generen al interior de la faena, sino también aquellas mediante la"
+    },
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Entregar plan de medidas de contingencias y emergencias que comprometan calidad y cantidad de recursos hídricos.",
+     "cita": "Se solicita entregar un Plan de Medidas de Contingencias y Emergencias en caso de accidentes que comprometan la calidad del recurso hídrico superficial y subterráneo"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Presentar medidas para evitar derrame de hidrocarburos en almacenamiento y áreas de carga/descarga.",
+     "cita": "se solicita al titular presentar las medidas consideradas para evitar el derrame de hidrocarburos"
+    }
+   ]
+  },
+  {
+   "titulo": "Geología, geomorfología y fundaciones",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿El EIA presenta la configuración geológica/geomorfológica actual y proyectada, perfiles, fallas, excavaciones bajo nivel freático, fundaciones y áridos?",
+   "que_revisar": "Perfiles geológicos, contactos estratigráficos, fallas, cotas finales, fundaciones vs crecidas, certificados de áridos.",
+   "senales_de_alerta": "Cotas incoherentes, fundaciones no protegidas.",
+   "normas": "Guía SEIA, PAS 156",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, portuaria, canteras",
+   "observaciones": 24,
+   "proyectos": 6,
+   "sectores": [
+    "Energia",
+    "Hidraulica",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Comparar profundidad de excavaciones de torres de alta tensión con nivel freático",
+     "cita": "indicar la profundidad de las excavaciones y/o fundaciones de las torres de alta tensión, y comparar con el nivel freático en su peor condición"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir antecedentes del entorno del rajo y rajo Escondida Norte para avalar efectos de profundización.",
+     "cita": "Se solicita incluir antecedentes correspondientes al entorno del rajo con la finalidad de avalar los efectos..."
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Rectificar la relación entre profundidad de obras y nivel freático; piques 7, 8 y 9 se ubican debajo de la cota del agua subterránea.",
+     "cita": "los piques 7, 8 y 9 presentan cotas inferiores de 746,5, 750 y 749,5 m s.n.m.... con lo cual los piques se ubican debajo de la cota del agua subterránea. Se solicita al titular rectificar"
+    }
+   ]
+  },
+  {
+   "titulo": "Calidad de agua y seguimiento",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El proyecto evalúa impactos sobre calidad del agua (cuerpo receptor, efluente tratado, reuso) y define plan de seguimiento con puntos aguas arriba/abajo, parámetros D.S. 53/2013 y reportes?",
+   "que_revisar": "Calidad de aguas, PTAS, reuso, NCh 1333, capacidad de absorción del suelo, Res. Ex. SMA N°223/2015 y N°894/2019.",
+   "senales_de_alerta": "Sin puntos de muestreo, parámetros no definidos.",
+   "normas": "D.S. 53/2013, Res. Ex. SMA N°223/2015, NCh 1333",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, portuaria, energía",
+   "observaciones": 50,
+   "proyectos": 5,
+   "sectores": [
+    "Energia",
+    "Hidraulica",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Identificar y evaluar impactos en recurso hídrico superficial y subterráneo (lista de impactos); revisar guía SEA.",
+     "cita": "El titular debe identificar claramente los impactos que se generarán a partir de la ejecución del proyecto"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar plan de seguimiento acorde al PAS 155 y relacionado con el modelo hidrogeológico, aguas arriba y abajo",
+     "cita": "se solicita al titular presentar un plan acorde a las exigencia de este PAS. Asimismo, se solicita presentar un plan de seguimiento que guarde relación con el modelo hidrogeológico"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Validar metodología de desviación estándar para TP-3; caracterizar cuerpo receptor, cuña salina, DGA-4; explorar antecedentes públicos.",
+     "cita": "El supuesto a partir del cual se sostiene la metodología debe ser validado... Es importante y necesario un mejor conocimiento y caracterización del cuerpo receptor... se requiere identificar una metodología y/o un criterio que resulte conse"
+    }
+   ]
+  },
+  {
+   "titulo": "Derechos de aprovechamiento y extracción",
+   "componente": "hidrogeologia",
+   "pregunta": "¿El proyecto identifica titularidad, origen y ubicación de captaciones, derechos de agua constituidos, y evalúa efectos sobre la disponibilidad subterránea de la población local y de aprovechamiento común?",
+   "que_revisar": "Derechos de aprovechamiento, PAS 156, radio de influencia, área de influencia, art. 11 y art. 6 del DS 40/2012.",
+   "senales_de_alerta": "Extracción sin derechos, sin área de influencia correcta, sin efectos sobre población local.",
+   "normas": "DS 40/2012, PAS 156",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, portuaria, riego, energía",
+   "observaciones": 45,
+   "proyectos": 5,
+   "sectores": [
+    "Energia",
+    "Hidraulica",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Presentar estudio técnico del efecto de la explotación de Pozo N°2 y N°3 (20 l/s) sobre el medio acuífero.",
+     "cita": "Un estudio técnico que evalué si el ritmo de explotación a la cual estarán sujetas las captaciones de aguas subterráneas Pozo N°2 y Pozo N°3 (20 litros por segundo), generará un efecto sobre el medio acuífero subyacente."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Evaluar efectos sobre disponibilidad de agua subterránea de Totoral y sector hidrogeológico Totoral Bajo (área de restricción).",
+     "cita": "Dicho efecto deberá evaluarse en base a un análisis sustentabilidad del recurso hídrico que dé cuenta de los efectos... sobre la disponibilidad de agua subterránea de los habitantes de la localidad de Totoral... sector hidrogeológico de apr"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "Poner énfasis en permanencia del Humedal Costero de Totoral y efectos sinérgicos de otras captaciones.",
+     "cita": "el análisis deberá poner especial énfasis en la permanencia y conservación del Santuario de la Naturaleza Humedal Costero de Totoral... Además del efecto sinérgico a causa de la explotación de otras captaciones..."
+    }
+   ]
+  },
+  {
+   "titulo": "Coherencia documental y general",
+   "componente": "general",
+   "pregunta": "¿El documento presenta localización georreferenciada de obras, coherencia entre descripción, tablas de contingencias y layout, fichas resumen actualizadas, identificación/evaluación de impactos y consistencia de medidas anti-derrames?",
+   "que_revisar": "Fichas resumen, localización UTM, coherencia, impactos, art. 6 RSEIA, antecedentes históricos, capacitaciones.",
+   "senales_de_alerta": "Incoherencias entre documentos, fichas desactualizadas.",
+   "normas": "Reglamento del SEIA, art. 6",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los proyectos",
+   "observaciones": 34,
+   "proyectos": 4,
+   "sectores": [
+    "Energia",
+    "Hidraulica",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Modificar identificación, predicción y evaluación de impactos considerando observaciones anexos C4-7/8/9/10.",
+     "cita": "Se solicita tener presente las observaciones contenidas en el presente oficio... y en consecuencia modificar la identificación, predicción y evaluación de impactos."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Modificar identificación, predicción y evaluación de impactos considerando observaciones.",
+     "cita": "Se solicita tener presente las observaciones contenidas en el presente oficio, y en particular aquellas correspondientes a los Anexos C4-11... C4-15... y en consecuencia modificar la identificación, predicción y evaluación de impactos."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Corregir caso base (sin inyección) y coherencia de caudales 14 vs 10 l/s.",
+     "cita": "el escenario base (sin proyecto) resulta erróneo lo presentado al considerar la inyección de agua de 10 l/s... De lo expuesto anteriormente, indicar como contexto que la situación base corresponde a un acuífero que presenta descensos sosten"
+    }
+   ]
+  },
+  {
+   "titulo": "Infiltración, barreras hidráulicas y depósitos",
+   "componente": "hidrogeologia",
+   "pregunta": "¿El EIA evalúa fundadamente las infiltraciones (depósitos, rajo, mina subterránea, efluentes), barreras hidráulicas/geomembranas y depósitos de relaves/ripios, con monitoreo, regla de operación y cierre?",
+   "que_revisar": "Modelación de infiltración (PMP, 500 años, nieve, capilar), barreras hidráulicas (Circular N°3/2018), depósitos de relaves, infiltración de efluentes.",
+   "senales_de_alerta": "Infiltración no modelada, barreras sin monitoreo, depósitos sin medidas de cierre.",
+   "normas": "Circular N°3/2018, Guía SEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería con depósitos de relaves/estériles",
+   "observaciones": 113,
+   "proyectos": 3,
+   "sectores": [
+    "Fabriles",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Descartar o confirmar fundadamente infiltraciones hacia sur del depósito de relaves Los Diques",
+     "cita": "se solicita al titular descartar o confirmar fundadamente la ocurrencia de infiltraciones hacia el sur del depósito de relaves Los Diques"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Análisis estructural y rol hidrogeológico de fallas en rajo; evolución pit lake volumen y geoquímica",
+     "cita": "el titular deberá acompañar en la más próxima Adenda un análisis estructural y del rol hidrogeológico de las fallas presentes en el rajo"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Respaldar aseveración de no infiltración en depósitos de estériles; justificar ascensos de nivel",
+     "cita": "se solicita presentar los antecedentes concretos que permitan respaldar esta aseveración"
+    }
+   ]
+  },
+  {
+   "titulo": "Modelo hidrogeológico calibrado y validado",
+   "componente": "hidrogeologia",
+   "pregunta": "¿El proyecto presenta modelo conceptual y numérico actualizado, calibrado y validado contra datos observados, con escenarios de extracción máxima, recarga artificial y archivos digitales ejecutables?",
+   "que_revisar": "Calibración, condiciones de borde, fallas, surgencias, niveles impermeables, escenarios de extracción, archivos digitales.",
+   "senales_de_alerta": "Modelo no validado, archivos no ejecutables, escenarios incompletos.",
+   "normas": "Guía SEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería y proyectos con acuíferos",
+   "observaciones": 39,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Presentar modelación del escenario predictivo con peor condición (209 L/s de Agrogénesis)",
+     "cita": "se solicita al Titular, presentar en la próxima Adenda, la modelación del escenario predictivo considerando la peor condición, es decir, la utilización de los 209 L/s que tiene Agrogénesis a su título"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar modelo numérico hidrogeológico de flujo y transporte de contaminantes, calibrado, con balance hídrico y velocidades de escurrimiento.",
+     "cita": "se solicita al titular presentar un modelo numérico hidrogeológico de flujo y transporte de contaminantes, conforme lo establecido en la “Guía para el uso de modelos de aguas subterráneas en el SEIA”"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "No cuenta con información suficiente respecto al plan hidrológico e hidrogeológico 2022-2023",
+     "cita": "este servicio para efectos de esta evaluación, no cuenta con la información suficiente para pronunciarse respecto a este requerimiento"
+    }
+   ]
+  },
+  {
+   "titulo": "Cierre y postcierre",
+   "componente": "general",
+   "pregunta": "¿El EIA describe de forma coherente la etapa de cierre y postcierre, incluyendo continuidad de recolección de infiltraciones, destino de aguas, plan de contingencia extendido y autorización previa?",
+   "que_revisar": "Plan de cierre aprobado, monitoreo post-cierre, reportes anuales, postcierre activo, autorización previa de la autoridad.",
+   "senales_de_alerta": "Cierre sin continuidad de infiltraciones, postcierre sin autorización previa.",
+   "normas": "Guía SEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería y proyectos con cierre",
+   "observaciones": 28,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Extender plan de contingencia y emergencia derrames/infiltraciones hasta post cierre",
+     "cita": "Se solicita al Titular extender el plan de contingencia y emergencia derrames y/o infiltraciones hasta el cierre y post cierre del proyecto."
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Las nuevas obras deben contar con plan de cierre aprobado propio; definir medidas de cierre y post cierre.",
+     "cita": "las nuevas obras presentadas en el Proyecto en evaluación deben contar con un plan de cierre aprobado propio y que, las medidas que tengan relación con actividades de seguimiento y verificación... deben definirse durante el presente proceso"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Presentar plan de monitoreo post-cierre con seguimiento y verificación para asegurar no afectación de aguas superficiales/subterráneas.",
+     "cita": "se reitera al titular que deberá presentar un plan de monitoreo post-cierre que comprenda actividades de seguimiento y verificación para asegurar la no afectación de la calidad de las aguas superficiales y/o subterráneas"
+    }
+   ]
+  },
+  {
+   "titulo": "Socavación, sedimentos y canales",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El proyecto presenta análisis de socavación general y local, transporte de sedimentos, diseño de canales interceptores/contorno, calicatas y lavado de ruedas/canoas?",
+   "que_revisar": "Socavación, sedimentos, canales, calicatas, quebradas IGM, granulometrías justificadas.",
+   "senales_de_alerta": "Socavación no calculada, sedimentos no validados.",
+   "normas": "Guía PAS 157",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, portuaria, obras lineales",
+   "observaciones": 27,
+   "proyectos": 3,
+   "sectores": [
+    "Hidraulica",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Tablas comparativas de socavación general sin/con proyecto (2-100 años y CMP), variación <20%",
+     "cita": "Se solicita agregar tablas comparativas de la socavación general estimada para la condición sin y con proyecto... corroborando que la variación sea menor a 20%"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Calcular socavación local en obras de captación y proyectar obra de estabilidad",
+     "cita": "sólo se entrega el cálculo de socavación local en las obras de descarga... se solicita complementar el análisis, calculando socavación local en las obras de captación"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Adjuntar documento Scour Downstream... y corregir uso de fórmula Bormann y Julien; diseñar diente estable",
+     "cita": "se solicita adjuntar el documento 'Scour Downstream of Grade-Control Structures'... el valor 'D' de la expresión se refiere al diámetro característico del lecho natural... se está dando un uso erróneo a la fórmula"
+    }
+   ]
+  },
+  {
+   "titulo": "Monitoreo hidrogeológico y PAT/RAT/REPE",
+   "componente": "hidrogeologia",
+   "pregunta": "¿El plan de seguimiento define pozos de monitoreo (coordenadas, datum, estratigrafía, habilitación, umbrales, frecuencia), PAT/RAT/REPE con activación por medición directa y acciones post cese?",
+   "que_revisar": "Red de monitoreo, umbrales, transmisión online, medición horaria, línea base previa, formatos kmz/shp.",
+   "senales_de_alerta": "Umbrales no definidos, frecuencia incoherente, sin reportes online.",
+   "normas": "Guía SEIA, Res. Ex. SMA N°223/2015",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería con monitoreo de acuífero",
+   "observaciones": 143,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar umbrales para todos los pozos comprometidos en RCA 133/2015 más pozos solicitados",
+     "cita": "Este Servicio requiere la presentación de umbrales para todos los pozos comprometidos en la RCA N°133/2015"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Entregar compilado con datos utilizados para cálculo de umbrales",
+     "cita": "Se solicita entregar un compilado con los datos utilizados para el cálculo de los umbrales"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar pozos: El Buitre (roca+aluvial), Nantoco (roca+aluvial)+San Gregorio, El Bronce NE, pozo K, La Española",
+     "cita": "Se solicita al titular incorporar los siguientes puntos de monitoreo al plan de seguimiento"
+    }
+   ]
+  },
+  {
+   "titulo": "Balance hídrico y recarga",
+   "componente": "hidrogeologia",
+   "pregunta": "¿El EIA presenta balance hídrico completo (por actividad y etapa, fuentes frescas vs recirculadas, caso base y con proyecto) y cuantifica caudales históricos y proyectados de extracción, afloramiento e infiltración, con estimación de recarga?",
+   "que_revisar": "Memoria de cálculo del balance, demanda potable vs industrial, recarga del sector, monitoreos representativos, cambio climático.",
+   "senales_de_alerta": "Balance sin memoria de cálculo, recarga sin datos del sector, escenarios sin caso base.",
+   "normas": "Guía SEIA, DS 40/2012",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, portuaria, campamentos",
+   "observaciones": 13,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Justificar UH-3 incapaz de recarga y reevaluar cambio climático",
+     "cita": "se solicita, siguiendo las observaciones planteadas sobre la Adenda Item VI, justificar con antecedentes científicos revisados por pares, ensayos de terreno, que la unidad UH-3... es incapaz de generar recarga"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar consumo total de agua industrial por actividad y fuente (fresca/recirculada) por años; extensible a sin proyecto",
+     "cita": "Se solicita presentar detalladamente el consumo total de agua industrial para cada una de las actividades del proyecto"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Detallar caudales de aguas recuperadas/recirculadas, fuentes, obras de control de infiltraciones y pozos/drenes en Caso Base y con Proyecto",
+     "cita": "Detallar y cuantificar los caudales de aguas recuperadas y recirculadas indicando su fuente de generación"
+    }
+   ]
+  },
+  {
+   "titulo": "Cambio climático",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿Las proyecciones de fluctuación de niveles consideran cambio climático, tiempos de recuperación del acuífero, tendencias de temperatura y evapotranspiración, y sinergias negativas?",
+   "que_revisar": "Proyecciones climáticas, evapotranspiración, inundaciones por desbordes, coeficientes de correlación.",
+   "senales_de_alerta": "Proyecciones sin cambio climático, sin coeficientes de correlación.",
+   "normas": "Guía SEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con proyecciones de niveles",
+   "observaciones": 10,
+   "proyectos": 2,
+   "sectores": [
+    "Energia",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar antecedentes de cambios meteorológicos y tiempos de recuperación de niveles TP1-TP2-TP3 (>25 cm).",
+     "cita": "se requiere que la titular aclare si es un incremento o una disminución de las precipitaciones y si se consideran las precipitaciones de nieve... cuándo se recuperaran los niveles en los pozos TP1, TP2 y TP3 por sobre los 25 cm..."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Entregar análisis de detalle del aumento en niveles Sector Norte.",
+     "cita": "se solicita entregar un análisis de detalle que dé cuenta del aumento en los niveles..."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Entregar análisis de detalle del aumento en niveles del pozo SH-4.",
+     "cita": "se solicita entregar un análisis de detalle que dé cuenta del aumento en los niveles del pozo SH-4."
+    }
+   ]
+  },
+  {
+   "titulo": "Reinyección/inyección de aguas",
+   "componente": "hidrogeologia",
+   "pregunta": "¿La medida de reinyección/inyección está configurada, modelada y justificada (caudales, pozos, volúmenes, duración, efectos sobre cantidad y calidad, art. 11), con monitoreo y reportes?",
+   "que_revisar": "Configuración de pozos/punteras, umbrales isotópicos, red de monitoreo, PAS 158, pruebas de infiltración, cierre de pozos.",
+   "senales_de_alerta": "Reinyección sin justificación, sin umbrales, reportes no online.",
+   "normas": "DS 40/2012, art. 11, PAS 158",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería con reinyección",
+   "observaciones": 108,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar pozos de bombeo en sector norte y medidas operacionales para prevenir activación umbrales isotópicos.",
+     "cita": "se solicita justificar la implementación de pozos de bombeo en el sector norte del depósito..."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar criterio de selección de pozos primarios/secundarios/terciarios y justificar excedencias mensuales consecutivas.",
+     "cita": "se solicita aclaración respecto del criterio utilizado para la selección de pozos que activan medidas..."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Identificar y analizar nuevos elementos de reinyección (conducción 23 km, 4 pozos) y PAS asociados.",
+     "cita": "se contempla una medida de mitigación asociada al suministro temporal de agua, correspondiente a la reinyección de aguas de la misma fuente, para lo cual se requiere una conducción del orden de 23 km y 4 nuevos pozos de inyección..."
+    }
+   ]
+  },
+  {
+   "titulo": "Aguas de contacto, cuña salina y cuenca aportante",
+   "componente": "hidrogeologia",
+   "pregunta": "¿Se cuantifican las aguas de contacto/mezcla y el empleo de agua de mar y su destino, se justifican los supuestos de recarga en la cuenca aportante y el modelo de canal de disolución/cuña salina?",
+   "que_revisar": "Aguas de contacto, agua de mar, recarga, cuña salina, fallas, puntos de observación.",
+   "senales_de_alerta": "Supuestos sin antecedentes, cuña salina sin puntos de observación.",
+   "normas": "Guía SEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos en salares/acuíferos costeros",
+   "observaciones": 11,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar resultados de monitoreos, análisis de recurrencia, antecedentes de KCL y aporte nival (a-d).",
+     "cita": "a) Presentar los resultados de los monitoreos que avalarían el supuesto... b) ... analizar cómo ello se condice con los tiempos de los flujos subterráneos... c) ... antecedentes que permitan establecer que la estación meteorológica de KCL s"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Análisis integral y actualizado del comportamiento hidrogeológico y cuña salina en Tilopozo.",
+     "cita": "Lo señalado no corresponde, por cuanto se presenta el estado de situación actual sin considerar los últimos antecedentes... se requiere un análisis integral y actualizado de la situación del comportamiento hidrogeológico en la zona de Tilop"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Explicar modelo conceptual del canal de disolución.",
+     "cita": "Respecto del “canal de disolución”... se requiere explicar el modelo conceptual que describe el comportamiento de este sector..."
+    }
+   ]
+  },
+  {
+   "titulo": "Áreas protegidas y lagunas",
+   "componente": "areas_protegidas",
+   "pregunta": "¿La descripción del impacto en áreas protegidas (OAP-1) incluye extracciones anteriores y reinyección, y el estudio de lagunas incluye todas las relevantes, cauces discontinuos y variables de seguimiento?",
+   "que_revisar": "OAP, lagunas, extracciones previas, reinyección.",
+   "senales_de_alerta": "Lagunas omitidas, áreas protegidas sin extracciones previas.",
+   "normas": "Ley 19.300",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería en zonas de áreas protegidas",
+   "observaciones": 10,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Servicio no comparte criterio de excluir lagunas del área de influencia; subsisten observaciones relacionadas.",
+     "cita": "este Servicio no comparte tal criterio, más aún, toda vez que subsisten observaciones relacionadas con la materia."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Reiterar relación flujo subterráneo MNT con salmuera del salar generando interfase salina en Tilopozo.",
+     "cita": "existe una relación entre el flujo subterráneo en MNT que al llegar al sector de Tilopozo se encuentra con la salmuera del núcleo del salar..."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir sistemas lagunares del sur del salar en descripción de impacto OHG-9.",
+     "cita": "La “Tabla 5.1...” para la componente Hidrogeología (OHG-9), indica como impacto “Alteración del acuífero protegido que alimenta Vegas y Bofedales en sector Tilopozo”, dicha descripción debe incluir los sistemas lagunares del sur del salar."
+    }
+   ]
+  },
+  {
+   "titulo": "Geofísica y monitoreo especial",
+   "componente": "hidrogeologia",
+   "pregunta": "¿Se indica el plazo de estudios geofísica, forma de reportarlo, visación de la autoridad, y los parámetros/rangos que disparan estudios geofísicos con mediciones de referencia al inicio?",
+   "que_revisar": "Geofísica, telemetría, visación de la autoridad.",
+   "senales_de_alerta": "Plazo no indicado, parámetros no justificados.",
+   "normas": "Guía SEIA",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Proyectos con bombeo/monitoreo y geofísica",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Cese definitivo de bombeo y monitoreo sólo con visación de la autoridad ambiental.",
+     "cita": "el cese definitivo del bombeo y del monitoreo se deberá efectuar sólo con visación de la autoridad ambiental."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar plazo de estudios geofísica y forma de reportarlo; informar DGA en 7 días hábiles si hay infiltraciones.",
+     "cita": "se solicita indicar el plazo en que se efectuará dicho estudio, y la forma de reportarlo a la autoridad..."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Justificar parámetros y rangos para iniciar estudios geofísicos; indicar técnicas; considerar mediciones al inicio del proyecto.",
+     "cita": "se solicita justificar técnicamente la elección de parámetros y rangos que se consideran para dar inicio a la ejecución de estudios geofísicos... considerar la ejecución de mediciones durante el inicio del proyecto"
+    }
+   ]
+  }
+ ]
+}

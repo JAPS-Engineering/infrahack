@@ -1,0 +1,110 @@
+                             APÉNDICE 4-E.3
+               FACTORES DE AJUSTE PARA NIVELES DE SERVICIO
+
+
+
+
+4840-0000-MA-EIA-001_1                                         Marzo, 2017
+Apéndice 4-E.3 - Factores de Ajuste para Niveles de Servicio
+           EIA CONTINUIDAD OPERACIONAL MINA ALCAPARROSA
+
+                           APÉNDICE 4-E.3 - FACTORES DE AJUSTE
+                               PARA NIVELES DE SERVICIO
+
+                                                               ÍNDICE
+
+1       FACTORES DE AJUSTES ............................................................................................ 3
+        1.1           FACTOR DE AJUSTE DISTRIBUCIÓN DIRECCIONAL FD ............................. 3
+        1.2           FACTOR DE AJUSTE POR ANCHO DE CARRILES Y BERMAS FW ............. 3
+        1.3           FACTOR DE AJUSTE POR PRESENCIA DE VEHÍCULOS PESADOS, FHV . 4
+
+
+LISTADO DE TABLAS
+
+Tabla 1-1: Factores de ajuste por reducción de anchura de carril y de despeje lateral ........... 3
+Tabla 1-2: Equivalentes en vehículos ligeros en segmentos generales de autopista .............. 4
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                         Marzo, 2017
+Apéndice 4-E.3 - Factores de Ajuste para Niveles de Servicio                                                  Página 2 de 4
+1     FACTORES DE AJUSTES
+
+1.1      FACTOR DE AJUSTE DISTRIBUCIÓN DIRECCIONAL FD
+
+El HCM establece una relación aproximadamente lineal para este valor, la cual se mantendrá
+en el cálculo de la capacidad. Este factor se vuelve más crítico en la medida que aumenta el
+desbalance en el flujo en cada sentido. La variación en fd se puede representar mediante la
+ecuación de una recta de la forma:
+
+                                                   Fd= 1-5,71*10^-3*(DD-50)
+
+Donde DD representa el porcentaje de tránsito en la dirección de mayor flujo.
+
+
+1.2      FACTOR DE AJUSTE POR ANCHO DE CARRILES Y BERMAS FW
+
+El factor fW toma en cuenta la reducción en capacidad debido al efecto restrictivo de los carriles
+angostos, menores de 3.6 m, y de las bermas menores de 1.80 m de ancho.
+
+    Tabla 1-1: Factores de ajuste por reducción de anchura de carril y de despeje lateral
+                                                           Factor de Ajuste
+
+    Distancia de                       Obstáculos a un lado                      Obstáculo en ambos lados
+    la calzada al
+     obstáculo                                                 Anchura del Carril (m)
+         (m)
+                                >=3,6                  3,3          3,0         >=3,6       3,30        3,0
+                                                                                                        0,9
+       >=1,8                       1                  0.95         0.90           1         0.95
+
+        1,20                     0.99                 0.94         0.89         0.98        0.93       0.88
+
+        0,60                     0.97                 0.92         0.88         0.95        0.90       0.86
+
+           0                     0.92                 0.88         0.84         0.86        0.82       0.78
+                                                         Fuente: HCM, 2000.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                 Marzo, 2017
+Apéndice 4-E.3 - Factores de Ajuste para Niveles de Servicio                                          Página 3 de 4
+1.3      FACTOR DE AJUSTE POR PRESENCIA DE VEHÍCULOS PESADOS, FHV
+
+Este factor toma en cuenta el efecto restrictivo de los vehículos pesados (camiones y buses)
+en el flujo de tránsito, debido a su mayor tamaño y menor capacidad de ajuste de velocidad.
+Este efecto depende del tipo de terreno, del porcentaje de vehículos pesados y del nivel de
+servicio o condición de operación de la vía y se expresa como:
+
+                                                fHV = 1/[(1 + (Pt+Pb)(Etb – 1))]
+
+
+Donde
+
+Etb = factor de equivalencia de vehículos pesados (camiones y buses) veq/veh
+Pt = proporción de camiones.
+Pb = proporción de buses.
+
+Los valores de equivalencias para camiones y buses se toman de la Tabla 1-2 del HCM, como
+sigue:
+
+    Tabla 1-2: Equivalentes en vehículos ligeros en segmentos generales de autopista
+                        Categoría           Tipo de Terreno
+                                    LLano Ondulado Montañoso
+                           Etb       1.5         2.5        6
+                           Er        1.2          2         4
+                                                         Fuente: HCM, 2000.
+
+Donde:
+
+Etb = factor de equivalencia de vehículos pesados (camiones y buses) veq/veh
+Er = factor de equivalencia de vehículos pesados (recreacionales)
+
+
+
+
+4840-0000-MA-EIA-001_1                                                              Marzo, 2017
+Apéndice 4-E.3 - Factores de Ajuste para Niveles de Servicio                       Página 4 de 4
+

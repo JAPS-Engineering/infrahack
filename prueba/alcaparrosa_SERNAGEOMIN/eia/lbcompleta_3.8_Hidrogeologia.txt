@@ -1,0 +1,580 @@
+           EIA CONTINUIDAD OPERACIONAL MINA ALCAPARROSA
+
+                              3.8 - LÍNEA DE BASE HIDROGEOLOGÍA
+                                                                  ÍNDICE
+
+         3.8          HIDROGEOLOGÍA........................................................................................... 2
+         3.8.1        Introducción ................................................................................................... 2
+         3.8.2        Objetivos ........................................................................................................ 2
+         3.8.3        Metodología .................................................................................................... 2
+         3.8.4        Caracterización hidrogeológica .................................................................... 3
+         3.8.4.1      Acuífero del río Copiapó................................................................................ 3
+         3.8.4.2      Unidad de rocas ............................................................................................. 9
+         3.8.5        Balance hídrico conceptual del Área del Proyecto .................................... 12
+         3.8.6        Síntesis ......................................................................................................... 14
+         3.8.7        Referencias Bibliográficas .......................................................................... 15
+
+LISTADO DE ANEXOS
+
+ANEXO 3.8-A: Estratigrafía y habilitación de pozos sector Alcaparrosa
+
+LISTADO DE TABLAS
+
+Tabla 3.8-1: Información de pozos con registro de nivel en el sector de Alcaparrosa ............. 4
+Tabla 3.8-2: Nivel de agua subterránea en pozos Sector 4 de la cuenca del río Copiapó ....... 6
+Tabla 3.8-3: Estimación de conductividades para unidad de sedimentos y depósitos aluviales
+............................................................................................................................................... 9
+Tabla 3.8-4: Resultados y observaciones principales de la visita a terreno 2 febrero 2016. .. 10
+Tabla 3.8-5: Balance hídrico aproximado del Área del Proyecto. .......................................... 13
+
+LISTADO DE FIGURAS
+
+Figura 3.8-2: Ubicación de pozos de monitoreo de niveles de agua ....................................... 5
+Figura 3.8-3: Ubicación de los pozos del Sector 4 de la cuenca del río Copiapó .................... 7
+Figura 3.8-4: Nivel de agua subterránea en pozos Sector 4 de la cuenca del río Copiapó ...... 8
+Figura 3.8-5: Nivel de agua subterránea en pozos del acuífero aluvial cercanos al Proyecto. 8
+Figura 3.8-6: Afloramientos de agua interior mina subterránea ............................................. 10
+Figura 3.8-7: Caudales extraídos desde la mina ................................................................... 11
+Figura 3.8-8: Esquema de los flujos en el Área del Proyecto ................................................ 13
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                                              Marzo, 2017
+3.8 - Línea de Base Hidrogeología                                                                                                 Página 1 de 16
+3.8       HIDROGEOLOGÍA
+
+3.8.1      Introducción
+
+En este informe se presenta una caracterización de la componente hidrogeológica del área de
+influencia del Proyecto “Continuidad Operacional Mina Alcaparrosa” (en adelante, el Proyecto),
+de propiedad de Compañía Contractual Minera Ojos del Salado (CCMO).
+
+Mina Alcaparrosa es un yacimiento de cobre, que forma parte de CCMO, y que se explota en
+forma subterránea. Sus instalaciones se encuentran ubicadas en la comuna de Tierra Amarilla,
+provincia de Copiapó, Región de Atacama, aproximadamente a 800 m al noroeste de la zona
+urbana de la localidad de Tierra Amarilla y a 20 km de la ciudad de Copiapó.
+
+En el Capítulo 2 Justificación y Determinación del Área de Influencia de este EIA, se detallan
+los criterios considerados para determinar y justificar el área de influencia del componente
+ambiental hidrogeología, el que se define a partir de los resultados de la modelación de
+hidrogeología (Capítulo 4 Evaluación de Impacto Ambiental de este EIA) y está restringida a
+la parte central del valle del Río Copiapó, desde el sector de la mina hasta poco antes de la
+confluencia con la quebrada Paipote.
+
+Los antecedentes hidrogeológicos de ésta línea de base, si bien se centran en el área de
+influencia del Proyecto, incluyen información que ha estado disponible tanto aguas arriba como
+aguas abajo del Proyecto para mejorar la caracterización del sector.
+
+
+3.8.2      Objetivos
+
+El objetivo de la presente sección es generar una caracterización hidrogeológica de línea de
+base del área de influencia del Proyecto sobre la componente hidrogeología, con especial
+énfasis en el entorno de la mina Alcaparrosa, que constituya la línea de base de este
+componente ambiental.
+
+
+3.8.3      Metodología
+
+La presente línea de base hidrogeológica ha sido elaborada a partir de una serie de
+antecedentes bibliográficos locales y regionales obtenidos de la literatura pública y de estudios
+proporcionados por CCMO. A partir de estos antecedentes se elaboró una caracterización que
+describe el funcionamiento del sistema hidrogeológico. Para ello el informe se divide en los
+siguientes apartados:
+
+      -    Unidades hidrogeológicas
+      -    Niveles del agua subterránea y direcciones de flujo
+      -    Balance hídrico
+
+A continuación se listan los principales antecedentes revisados, interpretados y resumidos
+para la construcción de la conceptualización:
+
+     Ingeroc SpA– Artois Consulting: “Estudio Hidrogeológico Mina Alcaparrosa”, Julio 2015.
+
+4840-0000-MA-EIA-001_1                                                                  Marzo, 2017
+3.8 - Línea de Base Hidrogeología                                                     Página 2 de 16
+    Arcadis: “Minera Candelaria: Estudio de Impacto Ambiental, Capitulo 2: Línea base,
+     Recursos Hídricos”, Septiembre 2013.
+    Golder Associates: “Diagnostico de los recursos hídricos de la cuenca del río Copiapó y
+     Proposición de un modelo de explotación sustentable”, Informe Final, Julio 2006.
+    Karzulovic y Busch Ltda.: “Alcaparrosa Project: Hydrogeological study”, Noviembre 1994.
+    MWH: “Hidrogeología - Candelaria 2030”, Informe Actualizado, Abril 2014.
+    SERNAGEOMIN (2012) Evaluación Hidrogeológica de la Cuenca del Río Copiapó, con
+     Énfasis en Cuantificación, Dinámica y Calidad Química de los Recursos Hídricos
+     Superficiales y Subterráneos.
+    Xterrae Geología. Estudio hidrogeológico del área del proyecto Alcaparrosa. 2016
+
+
+3.8.4      Caracterización hidrogeológica
+
+A partir de la información existente además de la estratigrafía de los pozos 8, 12 y 14 (que se
+muestra en Anexo 3.8-A) el área de estudio se puede conceptualizar hidrogeológicamente en
+base a dos unidades principales: unidad de depósitos no consolidados (acuífero del río
+Copiapó) y unidad de roca. Siendo la primera unidad, la de mayor importancia hidrogeológica.
+
+
+3.8.4.1 Acuífero del río Copiapó
+
+Esta unidad está compuesta principalmente por los Suelos Fluvio-Aluviales (Qf) y las Gravas
+de Atacama (Mga). Localmente, se incluyen en esta unidad, por sus características litológicas,
+a los Suelos Coluvio-Aluviales (Qc-al) y a los Suelos Antrópicos (Qant)1.
+
+A nivel de la cuenca, el flujo subterráneo ocurre principalmente a través de los depósitos no
+consolidados asociados al río Copiapó, siguiendo la forma del río desde las cabeceras de la
+cuenca hacia el mar (DICTUC, 2010; SERNAGEOMIN, 2012; HIDROMAS, 2013). Por lo que
+el flujo en el sector de estudio tiene una dirección principal de sur a norte, y ocurre a través del
+Acuífero del río Copiapó, mientras que el escurrimiento a través de la roca tiene una
+importancia menor. El gradiente hidráulico referencial a través del acuífero Copiapó es de
+0,007 (Xterrae, 2016).
+
+Por otra parte, dentro y cerca del área de estudio existen algunos pozos con información de
+niveles. En la Figura 3.8-3 se muestran distintos pozos del Sector 4 de la cuenca del río
+Copiapó (Mal Paso-Copiapó), donde se observa que entre los años 1985 y 1991 los pozos
+alcanzan un nivel máximo, luego comienzan a descender, y desde el año 2004 a 2013 se
+observa un importante aumento en la tasa de descenso. En la Tabla 3.8-1 se muestran los
+hidrogramas de los pozos 8, 12 y 14 habilitados en el acuífero del río Copiapó, cercanos a la
+mina Alcaparrosa como se aprecia en la Figura 3.8-1. El registro de estos pozos que se inicia
+en enero de 2010, con datos hasta febrero de 2015, muestra el mismo descenso indicado para
+todos los pozos de la Zona 4, que llega hasta mayo de 2013, para luego comenzar con una
+recuperación hasta fines de 2014. Desde esa fecha los niveles muestran una tendencia más
+estable.
+
+
+1 Las Unidades Geológicas determinadas en la línea base de este Proyecto, Arcadis, 2017, se correlacionan con las unidades
+definidas por Xterrae, 2016, de la siguiente forma: Qf=PlHf+PlHaf; Mga=Msg; Qc-al=PlHca y Qant=Ha+ Unidades cubiertas por
+cultivos.
+
+4840-0000-MA-EIA-001_1                                                                                         Marzo, 2017
+3.8 - Línea de Base Hidrogeología                                                                            Página 3 de 16
+   Tabla 3.8-1: Información de pozos con registro de nivel en el sector de Alcaparrosa
+                                                Prof.                       Prof. Nivel freático (m)
+                         Coordenadas2                     Cota
+      Pozo                                      pozo                 Primer               Último
+                                                                              Fecha                  Fecha
+                      Este            Norte       m     m.s.n.m.      dato                 dato
+    Pozo 8           374.561        6.961.094    117      480         103,3   04-01-10    122,1   30-09-14
+    Pozo 12          374.528        6.961.289    182      477         102,3   04-01-10    122,2   01-06-16
+    Pozo 14          374.630        6.960.815    164      477         105,1   04-01-10    123,5   01-07-16
+                                                 Fuente: ARCADIS, 2016.
+
+
+
+
+2 Datum WGS 84 Huso 19
+
+
+4840-0000-MA-EIA-001_1                                                                              Marzo, 2017
+3.8 - Línea de Base Hidrogeología                                                                 Página 4 de 16
+                 Figura 3.8-1: Ubicación de pozos de monitoreo de niveles de agua
+
+
+
+
+                                        Fuente: ARCADIS, 2016.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                Marzo, 2017
+3.8 - Línea de Base Hidrogeología                                                   Página 5 de 16
+Tabla 3.8-2: Nivel de agua subterránea en pozos Sector 4 de la cuenca del río Copiapó
+                                                                            Prof. Nivel freático (m)
+                                    Coordenadas3          Cota
+          Pozo                                                       Primer               Último
+                                                                              Fecha                  Fecha
+                              Este          Norte       m.s.n.m.      dato                 dato
+     Alcaparrosa             374.703      6.962.322       468        15,13   09-10-74     18,65    28-09-00
+   Fundo Palermo             374.637      6.958.930       496         9,09   14-10-66      14,8    08-02-94
+   Planta Castellón          368.046      6.970.092       402        10,63   09-06-87      14,8    21-11-01
+   Plazuela Sierra
+                             370.146      6.970.207        405        20,79   14-11-80    14,38   28-09-00
+         Alta
+     Pueblo San
+      Fernando               371.412      6.968.565        421        19,48   15-11-66    37,97   09-09-04
+        A - 18
+     Pueblo San
+    Fernando las             372.277      6.968.006       432,3       29,14   21-10-61    57,17   29-09-08
+        Cañas
+     Punta Negra             374.491      6.965.730        443        30,48   09-10-74    27,27   07-07-94
+   Recinto Endesa            367.894      6.969.986        384         5,75   11-10-74    11,26   30-12-88
+    Cruce Paipote            373.877      6.967.925        439        15,75   13-01-73     10     06-09-85
+     Pueblo San
+      Fernando
+                             372.702      6.967.297        435        29,97   15-11-66    29,16   26-07-01
+      (Fundo el
+        Sauce)
+        Buitrón              374.871      6.962.492       468,1      94,83    20-05-10    96,2    07-09-10
+        Carola               375.004      6.956.455       513,3      77,95    20-05-10    105,2   23-01-15
+     Pucobre (8)             374.672      6.958.608       497,5      112,44   20-05-10
+      Quebrada
+                             375.038      6.955.346       512,3       49,9    19-05-10    98,88   22-05-14
+      Infiernillo
+   Sali Hochschild           367.533      6.971.996       376,4       38,98   20-05-10    59,38   31-07-12
+                                                   Fuente: ARCADIS, 2017.
+
+
+
+
+3 Datum WGS 84 Huso 19
+
+
+4840-0000-MA-EIA-001_1                                                                                Marzo, 2017
+3.8 - Línea de Base Hidrogeología                                                                   Página 6 de 16
+       Figura 3.8-2: Ubicación de los pozos del Sector 4 de la cuenca del río Copiapó
+
+
+
+
+                                     Fuente: ARCADIS, 2017.
+
+
+
+4840-0000-MA-EIA-001_1                                                            Marzo, 2017
+3.8 - Línea de Base Hidrogeología                                               Página 7 de 16
+Figura 3.8-3: Nivel de agua subterránea en pozos Sector 4 de la cuenca del río Copiapó
+                                                ALCAPARROSA                                       FUNDO PALERMO
+                                                PLANTA CASTELLON                                  PLAZUELA SIERRA ALTA
+                                                PUEBLO SAN FERNANDO A - 18                        PUEBLO SAN FERNANDO LAS CAÑAS
+                                                PUNTA NEGRA                                       RECINTO ENDESA
+                                                CRUCE PAIPOTE                                     PUEBLO SAN FERNANDO (FUNDO EL SAUCE)
+                                                BUITRON                                           CAROLA
+                                                PUCOBRE (8)                                       QUEBRADA INFIERNILLO
+                                                SALI HOCHSCHILD
+                                     600
+
+
+                                     550
+
+
+
+
+         Nivel piezométrico (msnm)
+                                     500
+
+
+                                     450
+
+
+                                     400
+
+
+                                     350
+
+
+                                     300
+
+
+                                     250
+                                        1960   1965     1970      1975       1980   1985   1990    1995      2000      2005      2010    2015
+
+                                                            Fuente: ARCADIS 2016, a partir de registros de CCMO.
+
+
+     Figura 3.8-4: Nivel de agua subterránea en pozos del acuífero aluvial cercanos al
+                                         Proyecto.
+
+
+
+
+                                                            Fuente: ARCADIS 2016, a partir de registros de CCMO.
+
+
+
+Por último, respecto a las propiedades hidráulicas del acuífero, en la Tabla 3.8-3 se muestran
+valores de transmisividad y conductividad hidráulica obtenidos de distintos estudios de la zona,
+así como desde pruebas de bombeo realizadas en los pozos del sector de Alcaparrosa. De
+estos antecedentes se obtienen rangos entre 28 y 100 m/d para el acuífero aluvial.
+
+
+4840-0000-MA-EIA-001_1                                                                                                                     Marzo, 2017
+3.8 - Línea de Base Hidrogeología                                                                                                        Página 8 de 16
+  Tabla 3.8-3: Estimación de conductividades para unidad de sedimentos y depósitos
+                                       aluviales
+            Fuente                       Permeabilidad (m/día)                Metodología de cálculo
+  Álamos y Peralta Ingenieros                                          Recopilación de pruebas de bombeo
+                                                  28 – 41
+  Consultores (1987)                                                   realizadas cerca del Área de Estudio
+                                                                       Prueba bombeo. Transmisividad: 3.600
+  Montgomery (2002). Pozo 8                          50
+                                                                       m2/d
+                                                                       Prueba bombeo. Transmisividad: 9.400
+  Montgomery (2005). Pozo 12                        100
+                                                                       m2/d
+                                                                       Prueba bombeo. Transmisividad: 2.600
+  Montgomery (2006). Pozo 14                         28
+                                                                       m2/d
+                                                                       Prueba de bombeo realizada al norte
+  DICTUC (2010)                                    63,32
+                                                                       del Área de Estudio
+                                                                       Conductividad hidráulica asignada en
+  DICTUC (2010)                                    84,14               el modelo numérico en la sección
+                                                                       ubicada en Mal Paso
+                                    Fuente: ARCADIS 2016, en base a Xterrae (2016).
+
+
+3.8.4.2 Unidad de rocas
+
+Formada por las rocas intrusivas, sedimentaria y metamórficas del área de estudio. En
+términos de la hidrogeología esta unidad se encuentra poco estudiada. Los antecedentes
+disponibles y observaciones de terreno de febrero de 2016 indican que existen aportes de
+agua subterránea en distintos niveles de la mina, siendo los más relevantes los de los niveles
+superiores.
+
+Parte de esta agua aflora directamente desde fracturas a través de flujos de bajo caudal
+focalizados (0,2 L/s) y en forma de goteo desde otros sectores, donde no es posible realizar
+aforos. Otra parte, con mayor relevancia, corresponde a agua que ingresa a través de sondajes
+de exploración realizados en la mina, tal como se muestra en las fotografías de la Figura 3.8-5.
+Este último tipo de aporte predomina en los niveles superiores donde se ejecutaron algunos
+aforos entregando estimaciones cercanas a los 8 L/s como caudal total del nivel 200 al nivel
+290, tal como se indica en la Tabla 3.8-4.
+
+Parte del agua alumbrada en la mina es utilizada en la operación misma y el caudal excedente
+es bombeado hacia afuera. Existe un registro de estos caudales excedentes además del que
+se recupera en el nivel 200 (GE200), los cuales se muestran en la Figura 3.8-6. Considerando
+el período entre julio de 2013 y diciembre de 2016, el promedio del total de agua excedente es
+de 10 L/s y el de la GE200 de 8 L/s.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                              Marzo, 2017
+3.8 - Línea de Base Hidrogeología                                                                 Página 9 de 16
+                    Figura 3.8-5: Afloramientos de agua interior mina subterránea
+
+
+
+
+                                    Fuente: Visita a terreno ARCADIS, Febrero de 2016.
+
+
+   Tabla 3.8-4: Resultados y observaciones principales de la visita a terreno 2 febrero
+                                        2016.
+     Sector               Caudal estimado          Tipo de afloramiento                    Observaciones
+                                                Principalmente desde                 Se afora en sondajes con
+   Nivel 290        1 l/s sólo desde 1 sondaje
+                                                sondajes                             mayor descarga
+                    0,2 l/s desde dos puntos    Desde la roca asociado a
+   Nivel 250
+                    de afloramiento             fracturas-zonas de falla
+   Nivel 200        1 l/s desde llaves abiertas Principalmente desde                 Se afora en sondajes con
+  sección 31        en sección 31 y 32          sondajes                             mayor descarga
+   Nivel 200        6 l/s desde llaves abiertas Principalmente desde                 Se afora en sondajes con
+  sección 29        en sección 28 y 29          sondajes                             mayor descarga
+                                                                                     La medición de parámetros
+                    No es posible aforar, agua                                       se realiza en agua
+                                               Desde la roca asociado a
+   Nivel 120        por goteo desde distintos                                        acumulada en el piso y
+                                               fracturas-zonas de falla
+                    sectores                                                         puede estar influenciada por
+                                                                                     el agua industrial.
+                    No es posible aforar, agua
+                                                   Desde la roca asociado a
+    Nivel 60        por goteo desde distintos
+                                                   fracturas-zonas de falla
+                    sectores
+                    No es posible aforar, agua
+                                                   Desde la roca asociado a
+    Nivel 40        por goteo desde distintos
+                                                   fracturas-zonas de falla
+                    sectores
+                                                 Fuente: ARCADIS 2016.
+
+
+
+4840-0000-MA-EIA-001_1                                                                                     Marzo, 2017
+3.8 - Línea de Base Hidrogeología                                                                       Página 10 de 16
+En cuanto a las propiedades hidráulicas de la unidad de roca, en general se estima una baja
+permeabilidad, la que se ha considerado con un valor de 10-7 m/d para la roca sana. Sin
+embargo, en las zonas de falla, la roca disminuye su calidad, lo cual entrega una mayor
+permeabilidad local y permite la circulación de aguas subterráneas en ciertos sectores
+acotados. Aforos realizados en Enero 2017 en algunos sondajes que atraviesan fracturas en
+la Galería GE 200, se han estimado permeabilidades del orden de 3x103 m/d.
+
+                                    Figura 3.8-6: Caudales extraídos desde la mina
+
+
+
+
+                                                  Fuente: ARCADIS 2016.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                  Marzo, 2017
+3.8 - Línea de Base Hidrogeología                                                    Página 11 de 16
+3.8.5      Balance hídrico conceptual del Área del Proyecto
+
+La mina Alcaparrosa se encuentra emplazada en unidades rocosas de baja permeabilidad
+primaria ubicadas al oeste del relleno sedimentario del acuífero del Río Copiapó. Los
+afloramientos de agua provenientes de la unidad hidrogeológica rocosa, son generados por
+distintos mecanismos. En las galerías superiores se asocia el afloramiento de agua a sondajes
+de exploración perforados en forma de abanico desde la misma galería. Otro mecanismo de
+afloramiento de las aguas se relaciona a fracturas y fallas que presenta el material rocoso
+(permeabilidad secundaria); este tipo de afloramiento se genera principalmente en los niveles
+inferiores.
+
+Las aguas disponibles en los distintos niveles de la mina son encausadas por gravedad a
+piscinas desde donde son drenadas a superficie o a niveles superiores y posteriormente a
+superficie. Los caudales registrados desde el año 2013 a la actualidad han fluctuado entre 4 y
+13 l/s, con un promedio de 10 l/s. Estos caudales corresponden a las aguas alumbradas
+naturalmente producto de la explotación de la mina. De acuerdo a estimaciones operacionales
+de Mina Alcaparrosa indica que el mayor porcentaje del agua disponible en la mina provendría
+de la Galería de Exploración del Nivel 200 (GE200) y niveles superiores.
+
+En función de la caracterización química e isotópica del agua alumbrada en los distintos niveles
+de la mina, se determinó dos flujos principales, un flujo que aflora en niveles superiores con
+composición sulfatada cálcica, similar a las aguas del acuífero aluvial del Río Copiapó y un
+flujo profundo, el cual se caracteriza por presentar mayores concentraciones de cloruros.
+
+La recarga por precipitaciones se determinó como despreciable (0,05 l/s, Xterrae (2016)), dado
+la baja permeabilidad que presenta la unidad hidrogeológica rocosa en que se encuentra la
+mina y a las bajas precipitaciones de la zona en cuestión.
+
+Considerando toda la información, se definió un esquema de los flujos en el área del Proyecto
+(Figura 3.8-7). Cabe señalar, que se asumió que no existe un flujo de agua almacenado en la
+roca. Los caudales de entrada y de salida de agua en el área del proyecto se detallan en la
+Tabla 3.8-5.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                  Marzo, 2017
+3.8 - Línea de Base Hidrogeología                                                    Página 12 de 16
+                      Figura 3.8-7: Esquema de los flujos en el Área del Proyecto
+
+          Roca                                             Drenaje desde
+                                                           la mina
+                Área del Proyecto
+
+
+                    Mina Alcaparrosa
+
+                                                                                  Nivel freático
+
+
+                                                                                          Acuífero
+                                                  Flujo desde el                          aluvial
+                                                  acuífero aluvial
+
+
+
+
+                                                        Escurrimiento regional profundo
+
+
+
+
+                                                Fuente: Xterrae (2016).
+
+
+                   Tabla 3.8-5: Balance hídrico aproximado del Área del Proyecto.
+                                                                                        Importancia relativa
+                Mecanismo de recarga-descarga                         Caudal (l/s)
+                                                                                               (%)
+ Mecanismo de recarga
+                   Flujo desde el acuífero aluvial                        ≥ 7,9                    ≥ 82
+          Aporte del escurrimiento regional profundo                      ≤ 1,8                    ≤ 18
+                              Recarga total                               9,7
+ Mecanismo de descarga
+                        Drenaje desde la mina                             9,7                      100
+                             Descarga total                               9,7
+                                                Fuente: Xterrae (2016).
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                                       Marzo, 2017
+3.8 - Línea de Base Hidrogeología                                                                         Página 13 de 16
+3.8.6      Síntesis
+
+El sector donde se encuentra emplazada la mina Alcaparrosa se caracteriza por la presencia
+de rocas intrusivas, volcánicas y sedimentarias de edades entre el Jurásico Superior a
+Cretácico Inferior. Estas rocas, en conjunto, se han definido como una unidad hidrogeológica
+indiferenciada de baja conductividad hidráulica, sin embargo en algunos sectores ésta se
+encuentra fracturada presentando localmente mayores conductividades
+
+Sobre estas unidades, en la parte central del valle del río Copiapó, se encuentran los depósitos
+aluviales y fluviales de edades recientes que conforman el acuífero principal de la zona y que
+se caracteriza por mayores conductividades hidráulicas.
+
+De los distintos niveles de la mina Alcaparrosa, desde sondajes y fracturas en la unidad de
+rocas, se recuperan aguas que drenan hacia las galerías de exploración. Estas aguas son
+utilizadas en la operación. El agua excedente es bombeada a superficie con un caudal
+promedio de 10 L/s, de los cuales el 80% (8 L/s) provienen de la galería de exploración 200,
+donde se han reconocido los mayores aportes de aguas infiltradas.
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                  Marzo, 2017
+3.8 - Línea de Base Hidrogeología                                                    Página 14 de 16
+3.8.7      Referencias Bibliográficas
+
+    Álamos y Peralta Ingenieros Consultores, 1987. Análisis y evaluación de los recursos
+     hidrogeológicos valle del río Copiapó - III Región, Santiago, Chile: Dirección General de
+     Aguas.
+    Arcadis: “Minera Candelaria: Estudio de Impacto Ambiental, Capitulo 2: Línea base,
+     Recursos Hídricos”, Septiembre 2013.
+    Arévalo, C. 2005 a. Carta Copiapó, Región de Atacama. Servicio Nacional de Geología y
+     Minería. Carta Geológica de Chile, Serie Geología Básica, N° 91, 53 p. 1 mapa escala
+     1:100.000.
+    Arévalo, C. 2005 b, Carta Los Loros, Región de Atacama. Servicio Nacional de Geología y
+     Minería. Carta Geológica de Chile, Serie Geología Básica, N° 92, 53 p. 1 mapa escala
+     1:100.000.
+    Clark y Fritz, 1997. Environmental Isotopes in Hydrogeology, New York: Lewis Publishers.
+    Clark, A; Mortimer, C; Sillitoe, R. 1967. Implications of the Isotopic Ages of Ignimbrite flows,
+     Southern Atacama Desert, Chile. Nature Vol. 215, p. 723-724.
+    Corvalán, J. 1974. Estratigrafía del Neocomiano marino de la región al sur de Copiapó.
+     Revista geológica de Chile, Vol. 1, p. 13-36.
+    DICTUC, 2010. Análisis Integrado de Gestión en Cuenca del Río Copiapó, Santiago: DGA.
+    Errol Montgomery, 2005. Resultados de la prueba de bomeo del pozo Alcaparrosa N° 12
+     Compañía Contractual Minera Candelaria, Copiapó, Chile, Copiapó Chile: Compañía
+     Contractual Minera Candelaria.
+    Errol Montgomery, 2006. Resultados de la prueba de bombeo del pozo Alcaparrosa N° 14
+     Compañía Contractual Minera Candelaria, Copiapó, Chile, Copiapó, Chile: Compañía
+     Contractual Minera Candelaria.
+    Geodatos, 2011. Estudio Geofísico Transiente Electromagnético (TEM) - Evaluación
+     Hidrogeológica de la Cuenca del Río Copiapó, Santiago, Chile: SERNAGEOMIN.
+    Golder Associates: “Diagnostico de los recursos hídricos de la cuenca del río Copiapó y
+     Proposición de un modelo de explotación sustentable”, Informe Final, Julio 2006.
+    HIDROMAS, 2013. Actualización de la Modelación Integrada y Subterránea del Acuífero
+     de la Cuenca del Río Copiapó, Santiago: DGA.
+    Hofstetter, R.; Fuenzalida, H.; Cecioni, G.1957.Lexique Stratigraphique International,
+     Amerique Latine, Vol.5, 444 p.
+    Ingeroc SpA - Artois Consulting, 2015. Estudio Hidrogeológico Mina Alcaparrosa, Santiago,
+     Chile: Lundin Mining.
+    Karzulovic y Busch Ltda.: “Alcaparrosa Project: Hydrogeological study”, Noviembre 1994.
+    Marschick, R.; Singer, B.; Munizaga, F.; Tassinari, C.; Moritz, R.; Fontboté, L. 1997. Age of
+     Cu-(Fe)-Au mineralization and thermal evolution of the Punta del Cobre district, Chile.
+     Mineralium Deposita, Vol. 32, p. 531-546.
+    Mortimer, C. 1973. The Cenozoic history of the Southern Atacama Desert. Journal of
+     Geological Society of London. Vol.129, p. 505-526.
+    Mourgues, F. 2001. Bioestratigrafía y paleontología del grupo Chañarcillo, Cretácico
+     Inferior, III región, Chile (inédito). Servicio nacional de geología y Minería, Informe
+     Paleontológico N° 2000-09, 84 p.
+    MWH: “Hidrogeología - Candelaria 2030”, Informe Actualizado, Abril 2014.
+    Segerstrom, K.1960. Cuadrángulo Quebrada Paipote, provincia de Atacama. Instituto de
+     Investigaciones Geológicas. Carta geológica de Chile, Vol. 2, N°1, 55 p., 1 mapa escala
+     1:50.000.
+
+4840-0000-MA-EIA-001_1                                                                      Marzo, 2017
+3.8 - Línea de Base Hidrogeología                                                        Página 15 de 16
+    Segerstrom, K. y Parker, R. 1959. Cuadrángulo Cerrillos, provincia de Atacama. Instituto
+     de Investigaciones Geológicas. Carta geológica de Chile, Vol. 1, N°2, 33 p., 1 mapa escala
+     1:50.000.
+    Segerstrom, K. y Ruiis, C. 1962. Cuadrángulo Copiapó, provincia de Atacama. Instituto de
+     Investigaciones Geológicas. Carta geológica de Chile, Vol. 3, N°1, 155 p., 1 mapa escala
+     1:50.000.
+    SERNAGEOMIN (2012) Evaluación Hidrogeológica de la Cuenca del Río Copiapó, con
+     Énfasis en Cuantificación, Dinámica y Calidad Química de los Recursos Hídricos
+     Superficiales y Subterráneos.
+    Xterrae, 2016. Estudio hidrogeológico del área del proyecto Alcaparrosa, ubicado en la
+     comuna de tierra Amarilla
+
+
+
+
+4840-0000-MA-EIA-001_1                                                                 Marzo, 2017
+3.8 - Línea de Base Hidrogeología                                                   Página 16 de 16
+

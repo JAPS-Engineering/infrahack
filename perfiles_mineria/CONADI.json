@@ -1,0 +1,797 @@
+{
+ "entidad": "CONADI",
+ "estadisticas": {
+  "observaciones": 485,
+  "proyectos_con_observaciones": 24,
+  "proyectos_analizados": 30,
+  "obs_por_proyecto": 20.2,
+  "por_ronda": {
+   "1": 174,
+   "2": 213,
+   "3": 92,
+   "4": 6
+  },
+  "gravedad": {
+   "media": 266,
+   "alta": 167,
+   "baja": 52
+  },
+  "pct_reiteracion": 15,
+  "componentes": [
+   [
+    "pueblos_indigenas",
+    352
+   ],
+   [
+    "medio_humano",
+    47
+   ],
+   [
+    "hidrogeologia",
+    16
+   ],
+   [
+    "vialidad_transporte",
+    12
+   ],
+   [
+    "aguas_superficiales",
+    11
+   ],
+   [
+    "calidad_aire",
+    10
+   ],
+   [
+    "general",
+    7
+   ],
+   [
+    "arqueologia_patrimonio",
+    7
+   ]
+  ],
+  "capitulos": [
+   [
+    "linea_base",
+    161
+   ],
+   [
+    "compromisos_voluntarios",
+    64
+   ],
+   [
+    "prediccion_impactos",
+    64
+   ],
+   [
+    "medidas",
+    59
+   ],
+   [
+    "area_influencia",
+    49
+   ],
+   [
+    "art11",
+    47
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    485
+   ]
+  ],
+  "normas": [
+   [
+    "Ley 19.300 art. 11",
+    29
+   ],
+   [
+    "RSEIA art. 18 literal e.10",
+    12
+   ],
+   [
+    "RSEIA art. 7",
+    9
+   ],
+   [
+    "Ley 19.300 art. 11 c)",
+    6
+   ],
+   [
+    "art. 11 Ley 19.300",
+    6
+   ],
+   [
+    "RSEIA",
+    5
+   ],
+   [
+    "RSEIA art. 18 literal i)",
+    4
+   ],
+   [
+    "RSEIA art. 18 e.10",
+    4
+   ],
+   [
+    "RSEIA art. 18 literal f)",
+    4
+   ],
+   [
+    "RSEIA art. 18 e)",
+    4
+   ],
+   [
+    "RSEIA art. 100",
+    4
+   ],
+   [
+    "Ley 19.300 art. 11 c) y d)",
+    3
+   ]
+  ],
+  "obras": [
+   [
+    "área de influencia",
+    28
+   ],
+   [
+    "proyecto general",
+    24
+   ],
+   [
+    "obras del proyecto",
+    23
+   ],
+   [
+    "línea de base medio humano",
+    22
+   ],
+   [
+    "GHPPI",
+    20
+   ],
+   [
+    "suministro de agua de transición",
+    17
+   ],
+   [
+    "proyecto",
+    14
+   ],
+   [
+    "proyecto minero",
+    10
+   ],
+   [
+    "compromisos voluntarios",
+    8
+   ],
+   [
+    "CAV",
+    6
+   ],
+   [
+    "área de acceso controlado",
+    6
+   ],
+   [
+    "área de influencia medio humano",
+    5
+   ]
+  ],
+  "pas": [
+   [
+    "138",
+    1
+   ]
+  ]
+ },
+ "cobertura_pct": 100,
+ "checklist": [
+  {
+   "titulo": "Área de influencia y caracterización primaria de GHPPI",
+   "componente": "pueblos_indigenas",
+   "pregunta": "¿El área de influencia de medio humano y de los GHPPI está definida, cartografiada y justificada, y la línea de base se levantó con metodologías participativas y fuentes primarias?",
+   "que_revisar": "Definición y cartografía (KMZ/UTM) del área de influencia; identificación y localización de todos los GHPPI; levantamiento primario (entrevistas, reuniones, campo) sin inducir respuestas; medios de verificación de las entrevistas y validación de informes antropológicos; justificación de exclusión de comunidades cercanas.",
+   "senales_de_alerta": "Área de influencia genérica o sin justificación espacial; línea de base basada solo en fuentes secundarias; GHPPI no identificados o excluidos sin justificación; ausencia de medios de verificación.",
+   "normas": "Ley 19.300 (arts. 7 y 11), D.S. 40/2012, guía de evaluación ambiental CONADI",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros, energéticos y de infraestructura con GHPPI en área de influencia",
+   "observaciones": 154,
+   "proyectos": 23,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ilustrar alcances del AIMH, calcular distancia a la Asociación Indígena Paillacar, adjuntar cartografía KMZ y descartar afectación a GHPPI.",
+     "cita": "se solicita al Titular ilustrar los alcances del AIMH sobre la base de la cartografía ya presentada"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Robustecer fundamentos de exclusión de GHPPI Changos del AI y presentar cartografía con ubicación y distancia al proyecto.",
+     "cita": "se solicita robustecer los fundamentos de exclusión de estos GHPPI del área de influencia... se presente una cartografía que represente la ubicación de los grupos humanos consultados y la distancia de estos con el proyecto"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Presentar análisis que descarte impactos significativos sobre los elementos de interés de la Comunidad Atacameña de Socaire.",
+     "cita": "se solicita presentar un análisis que descarte impactos significativos sobre estos elementos de interés para la comunidad, producto de las partes, obras y acciones del Proyecto"
+    }
+   ]
+  },
+  {
+   "titulo": "Análisis de impactos y significancia sobre GHPPI",
+   "componente": "pueblos_indigenas",
+   "pregunta": "¿El análisis de impactos considera integralmente los efectos del art. 11 de la Ley 19.300 y la susceptibilidad de cada GHPPI, con metodología y verificadores?",
+   "que_revisar": "Evaluación de impactos (art. 7/11); existencia o inexistencia de efectos, características o circunstancias del art. 11; susceptibilidad de cada GHPPI; impactos sobre sistemas de vida y costumbres; percepción comunitaria y cambio climático; efectos acumulativos y en áreas protegidas.",
+   "senales_de_alerta": "Impactos no evaluados o descartados sin fundamento; ausencia de análisis de significancia; omisión de efectos acumulativos; susceptibilidad sin justificación.",
+   "normas": "Ley 19.300 (arts. 7 y 11), D.S. 40/2012",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros y de infraestructura con GHPPI en área de influencia",
+   "observaciones": 88,
+   "proyectos": 20,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Re-evaluar parámetro Extensión del impacto OMH-2, no es puntual por intervención en acuífero",
+     "cita": "el parámetro Extensión... debiese considerar la incidencia que tiene la intervención en el territorio o entorno... el impacto no es puntual, y no puede asignarse la calificación más baja"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Re-evaluar parámetro Desarrollo del impacto OMH-2, daño no imperceptible y Rango muy rápido",
+     "cita": "se observa también que se califique con el mínimo, pues lo que aquí hay es incertezas sobre el comportamiento del acuífero, pero el daño no ha sido imperceptible para los GHPPI... el impacto en la cosmovisión se produce por la sola interven"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Re-evaluar parámetro Intensidad en base a fuentes primarias y relatos de quienes viven la práctica",
+     "cita": "se solicita re evaluar el parámetro de Intensidad en base a fuentes primarias, pues metodológicamente debe contarse con el relato de quienes llevan a cabo la practica o que la tienen integrada a su forma de vida o cosmovisión"
+    }
+   ]
+  },
+  {
+   "titulo": "Compromisos voluntarios, consulta y participación de GHPPI",
+   "componente": "pueblos_indigenas",
+   "pregunta": "¿Los compromisos voluntarios y la consulta indígena están detallados, con origen, plazos, mecanismos de control, validación por las comunidades y acuerdos incorporados en la RCA?",
+   "que_revisar": "Compromisos voluntarios con objeto, periodo, beneficiarios, metodología, indicadores medibles, plazos y medios de verificación; consulta indígena con origen y validación por comunidades; esfuerzos de contacto con todas las comunidades; registro de rechazo/ausencia; justificación de acuerdos CAV y exclusión de grupos; participación ciudadana anticipada y plan de comunicación con derecho de petición; parecer de los GHPPI afectados.",
+   "senales_de_alerta": "Compromisos sin plazo ni indicadores; consulta sin validación comunitaria; comunidades excluidas sin justificación; ausencia de acuerdos en la RCA.",
+   "normas": "Ley 19.300, Ley 19.253, normativa de consulta indígena",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con GHPPI en área de influencia",
+   "observaciones": 82,
+   "proyectos": 15,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Contar con el parecer de los GHPPI sobre la medida de compensación MC10",
+     "cita": "es necesario contar con el parecer de los GHPPI, para saber si esta medida compensa la afectación causada por el Proyecto a un aspecto de la cosmovisión de la ceremonia y del lugar ceremonial que impacta."
+    },
+    {
+     "proyecto": "Fenix Gold",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Complementar las medidas con justificación de elección y explicación de por qué no son mitigables.",
+     "cita": "las medidas presentadas no contienen los elementos señalados en los artículos 100 y siguientes del RSEIA... deben complementarse estos elementos que permiten evaluar su idoneidad."
+    },
+    {
+     "proyecto": "Fenix Gold",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Actualizar determinación de impactos, calificación y Plan de Medidas en razón del PCI.",
+     "cita": "se solicita al Titular actualizar la determinación de impactos, su calificación y el Plan de Medidas en razón de dicho proceso, y contemplar las observaciones efectuadas en el presente documento."
+    }
+   ]
+  },
+  {
+   "titulo": "Usos territoriales, trashumancia y pastoreo",
+   "componente": "pueblos_indigenas",
+   "pregunta": "¿Se identifican y cartografían los usos territoriales, rutas de trashumancia, áreas de pastoreo, recolección y sitios de significación cultural de cada GHPPI, con periodicidad de uso y afectación?",
+   "que_revisar": "Cartografía de usos territoriales por GHPPI; rutas troperas y trashumancia; periodicidad de uso; análisis de afectación por obras; verificación de límites de velocidad y flujos sobre rutas de pastoreo.",
+   "senales_de_alerta": "Ausencia de cartografía de usos territoriales; rutas de trashumancia no consideradas; afectación no cuantificada; límites de velocidad no verificados.",
+   "normas": "Ley 19.300, normativa de pueblos indígenas, instrumentos de uso territorial",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con GHPPI y uso territorial tradicional",
+   "observaciones": 31,
+   "proyectos": 10,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar interacción tramos viales 6 y 7 con pastoreo GHPPI considerando afectación a modos de vida",
+     "cita": "se solicita al Titular evaluar dicha interacción, teniendo en consideración la posible afectación a los modos de vida y costumbres de estos GHPPI, de conformidad al literal d) del artículo 7 del RSEIA"
+    },
+    {
+     "proyecto": "Fenix Gold",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar archivo KMZ con rutas identificadas, usuarios, periodicidad, distancia a obras y análisis de afectaciones",
+     "cita": "se deberá presenta un archivo KMZ con las rutas identificadas, y considerar que varias de estas rutas cruzan o se encuentran muy cercanas al emplazamiento del Proyecto... los caminos principales de relevancia para las comunidades indígenas,"
+    },
+    {
+     "proyecto": "Fenix Gold",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar análisis de impacto sobre trashumancia en fase de operación, considerando otros proyectos y ruido",
+     "cita": "no se hace un análisis en relación a la eventual afectación que podría haber a estas actividades, durante la fase de operación del Proyecto. Debe incorporarse este análisis, considerando además, la presencia de otros proyectos de similares "
+    }
+   ]
+  },
+  {
+   "titulo": "Medidas de mitigación, compensación y plan de medidas",
+   "componente": "general",
+   "pregunta": "¿Las medidas de mitigación/reparación/compensación son cuantificables, incluyen metas, indicadores, plazos y se actualizan tras la línea de base y la consulta indígena?",
+   "que_revisar": "Medidas cuantificables con metas e indicadores; compensación por humedal (impacto al que se refiere y plazo de inicio); mejoramiento de suelos (mediciones, variables e indicador de superficie mejorada o forraje); plan de medidas específico para GHPPI y actualización ante nuevos impactos.",
+   "senales_de_alerta": "Medidas vagas sin metas ni indicadores; compensaciones sin plazo; plan de medidas sin componente GHPPI; medidas no actualizadas tras línea de base.",
+   "normas": "Ley 19.300, D.S. 40/2012, RCA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con impactos reconocidos sobre GHPPI y componentes ambientales",
+   "observaciones": 23,
+   "proyectos": 9,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar cómo se sostendrán las actividades agrícolas considerando afectación de suelos y si se presentó la medida a los destinatarios",
+     "cita": "se solicita aclarar de qué forma se sostendrán las actividades agrícolas, considerando que los suelos serán afectados por la disminución de los flujos de agua subterránea... y si ha presentado la medida a los destinatarios"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Actualizar y proponer el Plan de Medidas una vez que el titular responda el punto IV",
+     "cita": "una vez que el Titular de respuesta a lo solicitado en el punto IV, se solicita una actualización y propuesta sobre el Plan de Medidas que corresponda"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Especificar cantidad de forraje, emergencia, plan de mejoramiento de suelos, proveedores locales, clínica veterinaria, lugares y frecuencia de medidas.",
+     "cita": "se requiere la especificación de varios aspectos... definir cómo se determinará la cantidad de forraje... describir el plan de mejoramiento de suelos... información sobre la financiación y el cronograma de implementación de la clínica"
+    }
+   ]
+  },
+  {
+   "titulo": "Hidrogeología y recurso hídrico",
+   "componente": "hidrogeologia",
+   "pregunta": "¿Las medidas de reinyección y mitigación hídrica distinguen escenarios con/sin proyecto, consideran usos comunitarios indígenas y garantizan los derechos del GHPPI?",
+   "que_revisar": "Reinyección y mitigación hídrica con escenarios con/sin proyecto; usos comunitarios indígenas y captaciones georreferenciadas; afectación del uso hídrico aguas arriba y abajo con medidas y seguimiento; sinergia de fuentes de presión sobre el recurso; derechos hídricos del GHPPI.",
+   "senales_de_alerta": "Escenarios sin proyecto no distinguidos; captaciones indígenas no georreferenciadas; derechos hídricos no garantizados; ausencia de seguimiento.",
+   "normas": "Ley 19.300, Código de Aguas, D.S. 40/2012",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros y de infraestructura con impacto hídrico",
+   "observaciones": 27,
+   "proyectos": 8,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Complementar Tabla 5.1 con sistemas lagunares, extracciones previas y reinyección; aclarar caudales; cuadro consolidado de medidas; consensuar MC-OHM-1 con comunidad.",
+     "cita": "se requiere una descripción exhaustiva que incluya las extracciones previas de agua y aquellas relacionadas con la medida de reinyección... aclarar y confirmar los caudales de reinyección comprometidos"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Aclarar cómo se sostendrán actividades agrícolas; implementar medidas adicionales de reparación/compensación; considerar parecer de organizaciones; confirmar caudal de reinyección (15 vs 14 l/s).",
+     "cita": "se solicita aclarar de qué forma se sostendrán las actividades agrícolas... se solicita implementar medidas adicionales al respecto... confirmar cual será el caudal para reinyectar comprometido"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Aportar medidas de reparación y compensación para el sistema Monturaqui Negrillar Tilopozo, insuficientes en reinyección.",
+     "cita": "se requieren medidas de reparación y compensación, que no han sido aportadas por el Titular, y que se consideran relevantes y esenciales para la evaluación del proyecto"
+    }
+   ]
+  },
+  {
+   "titulo": "Monitoreo participativo, seguimiento y emergencias",
+   "componente": "general",
+   "pregunta": "¿Los compromisos de monitoreo ambiental integran a los GHPPI en diseño, ejecución, control y seguimiento, con indicadores de cumplimiento y medios de verificación?",
+   "que_revisar": "Monitoreo participativo con GHPPI (diseño, ejecución, control, seguimiento); indicadores de cumplimiento; monitoreo de erosión eólica/relaves; sistema de comunicación de emergencias con reporte rápido; respuesta a observaciones específicas de la entidad y medios de verificación.",
+   "senales_de_alerta": "Monitoreo sin participación de GHPPI; ausencia de indicadores; emergencias sin canal de comunicación rápido; medios de verificación no presentados.",
+   "normas": "Ley 19.300, RCA, normativa de monitoreo ambiental",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos mineros y de infraestructura con GHPPI",
+   "observaciones": 11,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Incluir otros GHPPI del sector cordillera en CAV de monitoreo participativo de agua y complementar indicadores de cumplimiento.",
+     "cita": "se solicitó al titular considerar a otros GHPPI —que se encuentren en el sector cordillera y no hayan sido considerados en el CAV— emplazados en cuencas potencialmente afectadas y complementar los indicadores de cumplimiento."
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Incluir a las comunidades en monitoreos/seguimientos ambientales participativos para acceso y lectura de la información.",
+     "cita": "Incluir en los monitoreos y/o seguimientos ambientales participativos a las comunidades a efecto de permitir el acceso a la información y la lectura de la misma"
+    },
+    {
+     "proyecto": "Adecuación Operacional Faena Minera Caserones",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Aclarar compromiso si la DGA no autoriza instalación de instrumentación; considerar charlas informativas para comunidades sin internet.",
+     "cita": "no señala como se hará cargo de este compromiso si la autoridad mencionada (DGA) no entrega los permisos correspondientes"
+    }
+   ]
+  },
+  {
+   "titulo": "Ruido y vibraciones",
+   "componente": "ruido_vibraciones",
+   "pregunta": "¿El EIA analiza las interacciones de ruido y vibraciones con sitios patrimoniales, culturales, festividades y manifestaciones culturales de los GHPPI?",
+   "que_revisar": "Interacción de ruido/vibraciones con sitios culturales y festividades; metodología y resultados que descartan susceptibilidad de afectación; impactos de ruido sobre manifestaciones culturales; justificación de área de influencia de ruido y medio humano.",
+   "senales_de_alerta": "Sitios culturales sin análisis de ruido; manifestaciones culturales no consideradas; área de influencia de ruido no justificada.",
+   "normas": "Ley 19.300, normativa de ruido ambiental, D.S. 40/2012",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con ruido y GHPPI en área de influencia",
+   "observaciones": 8,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "KMZ con ubicación de GHPPI y distancia con obras; modelaciones de ruido, vibraciones y contaminantes",
+     "cita": "se le solicita al Titular acompañar un KMZ con la ubicación de los GHPPI identificados, y su distancia con las obras, partes y acciones del Proyecto; incorporando a su vez las modelaciones de ruido, vibraciones y modelación de contaminantes"
+    },
+    {
+     "proyecto": "Fenix Gold",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Analizar eventuales interacciones entre el proyecto y sitios patrimoniales (Vega Ojos de Maricunga, Portezuelo, Laguna Santa Rosa, Ciénaga Redonda, El Patón, El Bravo, Indaguás, Volcán Copiapó)",
+     "cita": "el Titular no realiza un análisis sobre las eventuales interacciones que pueden existir entre el proyecto y estos sitios, como pudiera ser el acceso a éstos o el impedimento de del ejercicio de tradiciones comunitarias a raíz del ruido"
+    },
+    {
+     "proyecto": "Fenix Gold",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Contemplar efecto sinérgico o acumulativo del ruido de proyectos cercanos en el análisis de impacto",
+     "cita": "Dicho análisis, debe contemplar el efecto sinérgico o acumulativo que puede provocar el ruido de los proyectos cercanos, a efecto de permitir un análisis de impacto conforme lo indicado en al Artículo 7 del RSEIA"
+    }
+   ]
+  },
+  {
+   "titulo": "Sitios de significación cultural, patrimonio y espacios espirituales",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿Se identifican, caracterizan y cartografían los sitios de significación cultural, ceremonias y espacios espirituales, integrando prácticas culturales tradicionales y protegiéndolos?",
+   "que_revisar": "Línea de base y análisis patrimonial; sitios de significación cultural y ceremonias; afectación por proximidad de obras; espacios espirituales y prácticas culturales; medidas de reparación propuestas.",
+   "senales_de_alerta": "Sitios culturales no caracterizados; afectación por proximidad no analizada; espacios espirituales no protegidos; ausencia de medidas de reparación.",
+   "normas": "Ley 19.300, Ley 17.288 (patrimonio), normativa arqueológica",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con sitios culturales o prácticas espirituales en área de influencia",
+   "observaciones": 18,
+   "proyectos": 5,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Analizar interacción de agricultura y ganadería de GHPPI con el proyecto y evaluar art. 10 RSEIA / art. 11 letra d).",
+     "cita": "el Titular no realiza un análisis de la eventual interacción de estas prácticas culturales agrícolas y ganaderas de los GHPPI con el Proyecto"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Justificar la afirmación de no afectación de las Mesas Ceremoniales ante ampliación del rajo Rosario (~1.840 ha).",
+     "cita": "no se identifica como las medidas propuestas van a mitigar la afectación sobre las actividades desarrolladas en las Mesas Ceremoniales... debiendo el Titular que justificar su afirmación de no afectación"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Aclarar contradicción en análisis de impacto del botadero sobre mesas ceremoniales y cerro Tres Tetas",
+     "cita": "Lo anterior, resulta contradictorio con lo destacado más arriba, no quedando claro el análisis de impacto realizado por el Titular."
+    }
+   ]
+  },
+  {
+   "titulo": "Calidad del aire y emisiones",
+   "componente": "calidad_aire",
+   "pregunta": "¿La evaluación de emisiones y material particulado considera normas exigentes en áreas protegidas/habitadas y monitoreo participativo en localidades cercanas?",
+   "que_revisar": "Inventario de emisiones incluyendo erosión eólica de botaderos y tranques; material particulado sedimentable con puntos receptores de flora representativos; susceptibilidad de afectación de GHPPI; monitoreo participativo en localidades cercanas.",
+   "senales_de_alerta": "Emisiones de botaderos/tranques no consideradas; puntos receptores no representativos; susceptibilidad no reevaluada; monitoreo no participativo.",
+   "normas": "Ley 19.300, normativa de calidad del aire, D.S. 40/2012",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con emisiones atmosféricas",
+   "observaciones": 11,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Reevaluar impacto de MPS y SO2 para GHPPI Bellavista y proponer plan de medidas si es necesario; norma Suiza no suficiente en área protegida.",
+     "cita": "la utilización de una norma de calidad de aire en un lugar protegido... debe ser más exigente"
+    },
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar si emisiones del tranque de relaves fueron incluidas en inventario y reevaluar susceptibilidad de afectación directa sobre GHPPI de Chiu Chiu y Lasana.",
+     "cita": "se solicita al titular aclarar si las emisiones de la operación del tranque de relaves fueron o no incluidas en el inventario de emisiones del EIA"
+    },
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Aclarar si las emisiones de la operación del tranque de relaves fueron incluidas en el inventario de emisiones del EIA.",
+     "cita": "Aclarar si las emisiones de la operación del tranque de relaves fueron o no incluidas en el inventario de emisiones del EIA, ya que revisado el Anexo 4-1 del EIA, no se logra evidenciar una fuente emisora..."
+    }
+   ]
+  },
+  {
+   "titulo": "Vialidad, transporte y seguridad vial",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿Se evalúa la interacción de tramos viales y flujos vehiculares con sectores y rutas de pastoreo de GHPPI, con límites de velocidad y verificación?",
+   "que_revisar": "Interacción de vialidad con rutas de pastoreo; flujos vehiculares actuales y retrasos/impactos sobre GHPPI; seguridad vial (cruces comunitarios, fiestas religiosas, validación de flujos por modelo vial); limpieza de rutas utilizadas por el proyecto.",
+   "senales_de_alerta": "Flujos no validados; cruces comunitarios no considerados; rutas no limpiadas; límites de velocidad no verificados.",
+   "normas": "Ley 19.300, normativa de tránsito y transporte",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con obras viales o transporte",
+   "observaciones": 10,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar interacción tramos viales 6 y 7 con pastoreo GHPPI considerando afectación a modos de vida",
+     "cita": "se solicita al Titular evaluar dicha interacción, teniendo en consideración la posible afectación a los modos de vida y costumbres de estos GHPPI, de conformidad al literal d) del artículo 7 del RSEIA"
+    },
+    {
+     "proyecto": "Continuidad Operacional al año 2040 de Compañía Minera Punta de Lobos LTDA.",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Caminos y accesos de usos culturales; cargas peligrosas con camiones de alto tonelaje generan retraso y poca seguridad.",
+     "cita": "observación sobre caminos y accesos de los sitios... cargas peligrosas con los camiones de alto tonelaje..."
+    },
+    {
+     "proyecto": "Actualización Arqueros",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Establecer límite de velocidad y señalética en rutas de acceso, con medios de verificación e indicadores de cumplimiento.",
+     "cita": "se solicita al Titular establecer un límite de velocidad para la circulación de vehículos en las rutas de acceso al Proyecto, e incorporación de señalética al respecto, incluyendo medios de verificación e indicadores de cumplimiento"
+    }
+   ]
+  },
+  {
+   "titulo": "Medio humano: convivencia, reclamos y población flotante",
+   "componente": "medio_humano",
+   "pregunta": "¿El EIA contempla protocolos de convivencia, sistema de reclamos comunitarios, efectos de la población flotante y compromisos de salud e inserción laboral?",
+   "que_revisar": "Protocolos de convivencia; sistema de reclamos comunitarios; efectos de población flotante sobre comunidades cercanas; compromisos de salud e inserción laboral para GHPPI (criterios de acceso, beneficiarios, duración, indicadores, vinculación con servicios públicos).",
+   "senales_de_alerta": "Sin protocolo de convivencia; reclamos sin sistema; población flotante no evaluada; compromisos de salud sin indicadores.",
+   "normas": "Ley 19.300, normativa de medio humano",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con población flotante o GHPPI y población local",
+   "observaciones": 12,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Complementar área de influencia con análisis de elementos eventualmente afectados por la ejecución del proyecto en GHPPI de Colonia Pintados y Bellavista",
+     "cita": "el Titular no ha respondido en forma íntegra la observación... incluye en el área de influencia... limitando su análisis sólo a las emisiones del Proyecto, sin considerar los elementos eventualmente afectados..."
+    },
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Justificar que el MPS no afecta la actividad agrícola y ganadera como patrimonio cultural considerando condiciones particulares del sector",
+     "cita": "la norma internacional de análisis para mediciones de material particulado no considera condiciones particulares al respecto, se advierte que la misma no es suficiente para justificar fundadamente que el MPS no afectará la actividad agrícol"
+    },
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Reevaluar impacto MPS y SO2 sobre familia Choque y proponer plan de medidas de mitigación, reparación o compensación",
+     "cita": "se le solicitó al Titular considerar estos aspectos y reevaluar el impacto para dicho GHPPI del sector de Bellavista, y en el caso de ser necesario deberá proponer un Plan de Medidas de Mitigación, Reparación y/o Compensación"
+    }
+   ]
+  },
+  {
+   "titulo": "Riesgos naturales y plan de contingencias",
+   "componente": "riesgos_naturales",
+   "pregunta": "¿El plan de contingencias incluye alertas comunitarias, canales directos para crianceros e información de riesgos de sustancias peligrosas?",
+   "que_revisar": "Alertas comunitarias; canales directos para crianceros; información de riesgos de sustancias peligrosas; plan de contingencias con GHPPI.",
+   "senales_de_alerta": "Plan de contingencias sin canales comunitarios; crianceros no informados; sustancias peligrosas sin comunicación de riesgos.",
+   "normas": "Ley 19.300, normativa de seguridad y riesgos",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos mineros y de infraestructura en zonas con GHPPI",
+   "observaciones": 6,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar medida especial en Plan de Contingencias para pérdida/atropello de animales de pastoreo de GHPPI (no cubierto por fauna silvestre).",
+     "cita": "Es necesario generar un plan de trabajo para los mismos, por lo que se solicita al Titular presentar una medida especial al respecto dentro del Plan de Contingencias."
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Complementar plan de contingencias: vía de comunicación directa para crianceros reportar accidentes, procedimiento, medidas y requisitos del reporte.",
+     "cita": "se solicita complementar la medida con una vía de comunicación directa mediante la cual los crianceros pueda, reportar al Titular la ocurrencia de algún accidente"
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Informar de forma directa a las comunidades si pueden hacer uso del sector o deben tomar medidas de precaución para tránsito de animales y personas.",
+     "cita": "se debe informar de forma directa a las comunidades, si pueden hacer uso del sector o si deben tomar alguna medida de precaución para el transito de animales y personas"
+    }
+   ]
+  },
+  {
+   "titulo": "Fauna y hábitats",
+   "componente": "fauna",
+   "pregunta": "¿Se evalúa el riesgo de atropello de animales en rutas de acceso y se evitan operaciones nocturnas durante la temporada de anidación?",
+   "que_revisar": "Riesgo de atropello en rutas de acceso y cuantificación de alteración como impacto sobre GHPPI; temporada de anidación y operaciones nocturnas; metodología de mitigación participando el GHPPI en los CAV.",
+   "senales_de_alerta": "Rutas de acceso sin análisis de atropello; operaciones nocturnas en temporada de anidación; mitigación sin participación del GHPPI.",
+   "normas": "Ley 19.300, normativa de fauna y hábitats",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con rutas de acceso o hábitats de fauna",
+   "observaciones": 4,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Actualización Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar como CAV medidas para minimizar riesgo de atropello de animales en rutas de acceso CH-31, C-163, C-173, C-177 y C-269.",
+     "cita": "se le sugiere al Titular incorporar como compromiso ambiental voluntario (CAV) medidas que se hagan cargo de minimizar el riesgo de atropello de animales en las rutas de acceso del Proyecto"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar atropello de animales de pastoreo como impacto sobre GHPPI y cuantificar alteraciones",
+     "cita": "se le solicita al Titular evaluar el atropello de animales de pastoreo como potencial impacto sobre GHPPI"
+    },
+    {
+     "proyecto": "Continuidad Operacional al año 2040 de Compañía Minera Punta de Lobos LTDA.",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "No generar operaciones nocturnas en área mina durante anidación; informar impactos a la Familia Ceballos y mesa de medio ambiente.",
+     "cita": "Solicitud que en tiempo de anidación no se generen operaciones nocturna en el área mina..."
+    }
+   ]
+  },
+  {
+   "titulo": "Paisaje y cerros tutelares",
+   "componente": "paisaje",
+   "pregunta": "¿El EIA levanta información de primera fuente sobre cerros tutelares y sitios patrimoniales, y las medidas de compensación identifican a los GHPPI destinatarios sin interferir con pastoreo?",
+   "que_revisar": "Información de primera fuente sobre cerros tutelares y sitios patrimoniales; medidas de compensación con destinatarios GHPPI identificados; no interferencia con pastoreo.",
+   "senales_de_alerta": "Cerros tutelares no caracterizados; compensaciones sin destinatarios identificados; interferencia con pastoreo.",
+   "normas": "Ley 19.300, normativa de paisaje",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos en zonas con cerros tutelares",
+   "observaciones": 7,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Levantar información de primera fuente sobre Cerros Tutelares mediante estudio etnográfico e informe antropológico.",
+     "cita": "Levantar información de primera fuente en materia de Cerros Tutelares, percepción social y relación con el sentimiento de arraigo de los GHPPI de Calama. Esta información deberá ser elaborada mediante un estudio etnográfico y presentada en "
+    },
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Identificar GHPPI destinatarios de MC-O-2 y verificar si interfiere con la actividad de pastoreo en el Valle de Yalquincha.",
+     "cita": "se solicita al titular que verifique he identifique con claridad cuáles son los GHPPI a quienes va dirigida esta medida y si la mismano interfiere con la actividad de pastoreo actual"
+    },
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Reevaluar la medida de compensación MC-O-2 replanteando objetivo y justificación, explicando cómo compensará el impacto en los GHPPI.",
+     "cita": "Reevaluar la medida de compensación propuesta, esto es, replanteando el objetivo y justificación, de forma que haga cargo del impacto generado sobre los GHPPI, específicamente, la alteración a los sentimientos de arraigo y cohesión social.."
+    }
+   ]
+  },
+  {
+   "titulo": "Otros temas de revisión y predicciones",
+   "componente": "general",
+   "pregunta": "¿Se justifican las consideraciones entre el área de influencia de captación y el área de inicio de obras lineales, y se presentan predicciones en todas las áreas y fases?",
+   "que_revisar": "Justificación entre área de influencia de captación y área de inicio de obras lineales; predicciones en todas las áreas y fases del proyecto.",
+   "senales_de_alerta": "Áreas de influencia no justificadas; predicciones ausentes en alguna fase o área.",
+   "normas": "Ley 19.300, D.S. 40/2012",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Proyectos lineales",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar en mayor detalle la zona donde comienzan las obras lineales y verificar consideraciones entre AI de captación y obras lineales.",
+     "cita": "se solicitó presentar en mayor detalle la zona donde comienzan las obras lineales (cercano al área de captación)... Por ello se reitera la observación ambiental."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Actualizar y presentar predicción y evaluación de todos los impactos sobre medio humano en todas las áreas y fases del proyecto.",
+     "cita": "se deberá actualizar y presentar la predicción y evaluación de todos los impactos sobre el medio humano en todas las áreas y para cada una de las fases del Proyecto"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1019 @@
+{
+ "entidad": "Municipalidad",
+ "estadisticas": {
+  "observaciones": 296,
+  "proyectos_con_observaciones": 9,
+  "proyectos_analizados": 11,
+  "obs_por_proyecto": 32.9,
+  "por_ronda": {
+   "1": 187,
+   "2": 73,
+   "3": 36
+  },
+  "gravedad": {
+   "media": 180,
+   "baja": 57,
+   "alta": 59
+  },
+  "pct_reiteracion": 14,
+  "componentes": [
+   [
+    "vialidad_transporte",
+    63
+   ],
+   [
+    "general",
+    50
+   ],
+   [
+    "calidad_aire",
+    35
+   ],
+   [
+    "medio_humano",
+    30
+   ],
+   [
+    "residuos_sustancias",
+    17
+   ],
+   [
+    "geologia_geomorfologia",
+    15
+   ],
+   [
+    "ruido_vibraciones",
+    14
+   ],
+   [
+    "medio_marino",
+    13
+   ]
+  ],
+  "capitulos": [
+   [
+    "descripcion_proyecto",
+    71
+   ],
+   [
+    "medidas",
+    58
+   ],
+   [
+    "linea_base",
+    36
+   ],
+   [
+    "prediccion_impactos",
+    27
+   ],
+   [
+    "compromisos_voluntarios",
+    26
+   ],
+   [
+    "ppdr",
+    15
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    93
+   ],
+   [
+    "Hidraulica",
+    65
+   ],
+   [
+    "Inmobiliarios",
+    60
+   ],
+   [
+    "Portuaria",
+    36
+   ],
+   [
+    "Saneamiento",
+    23
+   ],
+   [
+    "Fabriles",
+    13
+   ],
+   [
+    "Energia",
+    6
+   ]
+  ],
+  "normas": [
+   [
+    "DS 59/98",
+    4
+   ],
+   [
+    "Ley 18.290",
+    4
+   ],
+   [
+    "RCA N°133/2015",
+    2
+   ],
+   [
+    "Ley 19.300 art. 11",
+    2
+   ],
+   [
+    "DS 31/2017 art. 64",
+    2
+   ],
+   [
+    "Plan de Desarrollo Comunal 2021 – 2030",
+    2
+   ],
+   [
+    "Ley General de Urbanismo y Construcciones art. 41 y ss.",
+    1
+   ],
+   [
+    "art. 46",
+    1
+   ],
+   [
+    "Ley N° 18.695",
+    1
+   ],
+   [
+    "art. 55 L.G.U.C.",
+    1
+   ],
+   [
+    "art. 11 letra d) Ley 19.300",
+    1
+   ],
+   [
+    "Ley de Renta Municipal",
+    1
+   ]
+  ],
+  "obras": [
+   [
+    "proyecto inmobiliario",
+    23
+   ],
+   [
+    "proyecto",
+    13
+   ],
+   [
+    "contratistas",
+    9
+   ],
+   [
+    "botadero",
+    7
+   ],
+   [
+    "calidad del aire",
+    6
+   ],
+   [
+    "planta desalinizadora",
+    6
+   ],
+   [
+    "agua industrial",
+    5
+   ],
+   [
+    "área mina",
+    5
+   ],
+   [
+    "tronaduras",
+    5
+   ],
+   [
+    "aguas servidas",
+    5
+   ],
+   [
+    "PEAM",
+    5
+   ],
+   [
+    "proyecto general",
+    4
+   ]
+  ],
+  "pas": [
+   [
+    "135",
+    1
+   ],
+   [
+    "133/2015",
+    1
+   ]
+  ]
+ },
+ "cobertura_pct": 89,
+ "checklist": [
+  {
+   "titulo": "Documentación, compromisos y seguimiento",
+   "componente": "general",
+   "pregunta": "¿El EIA es completo, consistente y sus compromisos voluntarios son verificables, con participación ciudadana y seguimiento?",
+   "que_revisar": "Subsanación de observaciones previas; consistencia de objetivos y obras; compromisos voluntarios con condiciones y partes involucradas; participación ciudadana; plan de seguimiento con informes al municipio; cronograma verificable.",
+   "senales_de_alerta": "Inconsistencias entre objetivo y obras; compromisos vagos; sin seguimiento; sin subsanación de rondas anteriores.",
+   "normas": "Ley 19.300; guía SEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los sectores",
+   "observaciones": 38,
+   "proyectos": 6,
+   "sectores": [
+    "Energia",
+    "Hidraulica",
+    "Inmobiliarios",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "2",
+     "resumen": "El municipio insiste en la imposibilidad de considerar la ubicación propuesta para el proyecto.",
+     "cita": "Estas condiciones expuestas hacen incompatible la instalación de la actividad propuesta por el Titular. El Municipio de Caldera insiste en la imposibilidad de considerar la ubicación propuesta para la instalación del proyecto presentado por"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "EIA debe evaluar todas las faenas mineras y planta de lixiviación en explotación, incluyendo caminos operacionales.",
+     "cita": "se solicita la ejecución de un Estudio de Impacto Ambiental que evalúe todas las faenas mineras, y planta de lixiviación de Catemu, que se encuentran en explotación y que incluya los caminos operacionales o faeneros"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Someter el Plan de Reparación a PAC para transparencia y participación ciudadana.",
+     "cita": "Se solicita que el Plan de Reparación presentado por EXPLODESA a la SMA... sea sometido a una PAC, a fin de evitar especulaciones respecto de los compromisos adquiridos"
+    }
+   ]
+  },
+  {
+   "titulo": "Vialidad y transporte de carga",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El proyecto evalúa los impactos viales (rutas, horarios, tonelaje, puntos críticos) y contempla medidas de mitigación, IMIV/SEIM y seguridad vial?",
+   "que_revisar": "Estudio de tránsito/movilidad (IMIV si aplica), rutas y horarios, puntos críticos de convergencia, medidas de seguridad vial (demarcación, señalización, reparación), plan de gestión de tránsito y seguimiento.",
+   "senales_de_alerta": "Solo intersecciones aisladas; modelos simples (SIDRA) sin red; sin IMIV; sin medidas de seguridad vial o sin plan de emergencia vial.",
+   "normas": "Ley de Tránsito; Decreto 18/2001; IMIV; ordenanzas municipales de tránsito",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, portuaria, inmobiliarios, hidráulica, fabriles",
+   "observaciones": 55,
+   "proyectos": 4,
+   "sectores": [
+    "Fabriles",
+    "Hidraulica",
+    "Inmobiliarios",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Realizar estudio de impacto al sistema de transporte urbano y definir medidas de compensación por daño vial",
+     "cita": "se solicita al titular realizar un Estudio de Impacto al Sistema de Transporte Urbano de la comuna de Copiapó"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Construcción de bypass (Buitrón a Nantoco) para segregar carga pesada y personal.",
+     "cita": "Se solicita la construcción de un bypass, camino minero, que permita la segregación por paso de carga pesada"
+    },
+    {
+     "proyecto": "Proyecto Inmobiliario Barrio Hacienda Norte Peñalolén",
+     "sector": "Inmobiliarios",
+     "ronda": "1",
+     "resumen": "Presentar estudio de movilidad para descartar efectos art. 7 letra b) DS 40/2012 o proponer medidas de mitigación",
+     "cita": "se solicita al SEA RM que se incorpore en el ICSARA respectivo la necesidad de que se presente un estudio de movilidad a fin de descartar los efectos a que hace alusión el artículo 7 letra b) del DS 40/2012"
+    }
+   ]
+  },
+  {
+   "titulo": "Medio humano y área de influencia",
+   "componente": "medio_humano",
+   "pregunta": "¿La línea base caracteriza adecuadamente al área de influencia, la población, las actividades económicas locales y los grupos vulnerables?",
+   "que_revisar": "Área de influencia explícita y cartografiada; línea base socioeconómica (empleo, salud, educación, turismo, pesca); entrevistas representativas; medidas de mitigación/compensación para medios de vida afectados.",
+   "senales_de_alerta": "Área de influencia mal delimitada; línea base incompleta; sin valoración de actividades económicas; sin compromiso de mano de obra local.",
+   "normas": "Ley 19.300; guía SEIA; plan de desarrollo comunal",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los sectores",
+   "observaciones": 24,
+   "proyectos": 4,
+   "sectores": [
+    "Energia",
+    "Inmobiliarios",
+    "Mineria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Proyecto no compatible territorialmente con zonas residenciales a menos de 400 m; titular omite villas y estadio.",
+     "cita": "este municipio indica que el proyecto No tiene compatibilidad Territorial con el uso permitido de zonas residenciales"
+    },
+    {
+     "proyecto": "Proyecto Inmobiliario Barrio Hacienda Norte Peñalolén",
+     "sector": "Inmobiliarios",
+     "ronda": "1",
+     "resumen": "Incorporar criterio técnico-espacial y replantear análisis de medio humano",
+     "cita": "falta un criterio técnico-espacial que materialice las áreas de influencia... se debe replantear también el análisis de medio humano"
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Acotar línea de base de medio humano al área de influencia y describir actividades económicas (pesca y recolección de orilla).",
+     "cita": "la línea de base de medio humano... en gran parte contiene información a escala comunal no acotada al área de influencia... las fuentes de información respecto actividades económicas relacionadas a la pesca y recolección de orilla no se enc"
+    }
+   ]
+  },
+  {
+   "titulo": "Geología, geomorfología y relaves",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿El proyecto evalúa estabilidad de taludes, depósitos de relaves, botaderos autorizados y plan de cierre verificable?",
+   "que_revisar": "Manual de emergencias de relaves; PAS de depósitos de relaves; estabilidad de taludes; botadero autorizado con planimetría; plan de cierre con fechas y seguimiento.",
+   "senales_de_alerta": "Sin PAS de relaves; botadero sin autorización; plan de cierre sin fechas ni seguimiento.",
+   "normas": "Ley 19.300; normativa de relaves; PAS",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, hidráulica, fabriles",
+   "observaciones": 16,
+   "proyectos": 4,
+   "sectores": [
+    "Fabriles",
+    "Hidraulica",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Integrar Manual de Emergencias del depósito de relaves y darlo a conocer a la municipalidad.",
+     "cita": "Se Solicita integrar en el Manual de Emergencias y estudios técnicos del depósito y características de los relaves"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir impactos de riesgos del Manual de Emergencias en la comuna (<500 m de lugares poblados).",
+     "cita": "Se solicita incluir los impactos de los riesgos, indicados en el Manual de Emergencias, a la comuna de Tierra Amarilla"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar PAS 135, ausente de la información entregada.",
+     "cita": "Se solicita incorporar el PAS 135, ya que no se encuentra presente en la información entregada."
+    }
+   ]
+  },
+  {
+   "titulo": "Calidad del aire",
+   "componente": "calidad_aire",
+   "pregunta": "¿El proyecto evalúa emisiones de MP/NOx, modelación en zona saturada, línea base meteorológica local y medidas de mitigación/compensación?",
+   "que_revisar": "Línea base meteorológica local representativa; modelación en zona saturada; medidas para cumplir límites locales; compensación proporcional a exposición; monitoreo de MP10/MP2.5; registros anuales.",
+   "senales_de_alerta": "Línea base no local; sin modelación de zona saturada; sin compensación; sin registros anuales.",
+   "normas": "Normas de calidad del aire; PPDA; guía SEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, inmobiliarios, hidráulica",
+   "observaciones": 33,
+   "proyectos": 3,
+   "sectores": [
+    "Hidraulica",
+    "Inmobiliarios",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Estudios médicos para la comunidad por exposición prolongada a MP.",
+     "cita": "Se solicita: a) Estudios médicos para la comunidad de Tierra Amarilla"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Medidas de compensación acordes a exposición larga de MP10, MP2.5 y MPS; jerarquía de alto impacto.",
+     "cita": "Se solicita: c) Medidas de compensación acordes a la larga exposición de MP10, MP 2,5 y MPS"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar y modelar en situación de zona saturada.",
+     "cita": "Se solicita: d) Considerar y modelar en situación de Zona Saturada a la comuna de Tierra Amarilla."
+    }
+   ]
+  },
+  {
+   "titulo": "Residuos y sustancias",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El proyecto define sitios de disposición final, manejo de residuos y sustancias peligrosas, y segregación de residuos prioritarios?",
+   "que_revisar": "Sitios de disposición final (escombros, sal, yeso, lodos, aguas servidas); autorizaciones; segregación de residuos prioritarios; manejo de derrames y contratistas.",
+   "senales_de_alerta": "Sitios de disposición no definidos o sin autorización; sin segregación; sin plan de manejo de derrames.",
+   "normas": "Ley de Residuos; responsabilidad extendida del productor; reglamentos de gestión de residuos",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los sectores",
+   "observaciones": 12,
+   "proyectos": 3,
+   "sectores": [
+    "Fabriles",
+    "Hidraulica",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Fiscalizar y exigir manejo de relaves derramados en ruta C-397 y dentro de faena",
+     "cita": "la Ruta C-397, debido a un filtración, sobre derrame de relaves de la entubación Perteneciente a Minera Candelaria y/o Ojos del salado... sin un manejo estando a menos 1 KM de la comunidad"
+    },
+    {
+     "proyecto": "Captación y Conducción Alternativa en el Río Maipo para Incrementar la Seguridad",
+     "sector": "Hidraulica",
+     "ronda": "1",
+     "resumen": "Aclarar si la disposición será entubamiento subterráneo o vaciado directo al terreno",
+     "cita": "Aclarar si esta disposición será entubamiento subterráneo o vaciado directo al terreno, materia que sería denegada."
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar impactos colaterales de contratistas y definir medidas de reparación por retiro de escombros",
+     "cita": "el presente EIA NO evalúa los impactos colaterales de las actividades indirectas de contratista"
+    }
+   ]
+  },
+  {
+   "titulo": "Compatibilidad con planificación comunal",
+   "componente": "ordenamiento_territorial",
+   "pregunta": "¿El proyecto se pronuncia fundadamente sobre su compatibilidad con los instrumentos de planificación territorial vigentes (planes de desarrollo comunal, zonificación, ordenanzas)?",
+   "que_revisar": "Pronunciamiento fundado de compatibilidad; compromisos formales con el plan de desarrollo comunal; cumplimiento de zonificación y ordenanzas; pronunciamiento sobre expropiaciones/utilidad pública.",
+   "senales_de_alerta": "Ausencia de análisis de planes comunales; compromisos vagos o no vinculantes; predio sin pronunciamiento sobre utilidad pública.",
+   "normas": "Ley 19.300; planes de desarrollo comunal; ordenanzas municipales",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los sectores",
+   "observaciones": 9,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria",
+    "Portuaria",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Pronunciarse fundadamente sobre compatibilidad territorial con Plan Regulador Comunal o Plan Seccional",
+     "cita": "tenga a bien pronunciarse sobre la Compatibilidad Territorial, considerando para tales efectos los siguientes instrumentos de planificación territorial"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Modificar el proyecto para considerar la Ordenanza Medio Ambiental Comunal no incluida.",
+     "cita": "no indica, incluye y considera la Ordenanza Medio Ambiente de la Municipalidad de Tierra Amarilla... Se solicita al titular modificar el proyecto, considerando la Ordenanza Medio Ambiental Comunal."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Revisar sentido de los 5 lineamientos del Pladeco vinculados y establecer compromisos formales, y responder cómo se compromete con las medidas del punto IV.3.",
+     "cita": "consideramos que el titular debe revisar el sentido de cada uno de estos con sus iniciativas y establecer compromisos formales en cada uno de ellos..."
+    }
+   ]
+  },
+  {
+   "titulo": "Flora y vegetación",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿El proyecto evalúa impactos sobre flora autóctona, especies endémicas/protegidas y propone medidas de conservación y compensación?",
+   "que_revisar": "Caracterización de flora y especies protegidas; zonas de exclusión; medidas de mitigación/compensación; consideración de latencia de especies en campaña de campo.",
+   "senales_de_alerta": "Sin caracterización de especies endémicas; sin zonas de exclusión; sin medidas de compensación.",
+   "normas": "Ley 19.300; normativa de especies protegidas",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, portuaria, inmobiliarios, fabriles",
+   "observaciones": 9,
+   "proyectos": 3,
+   "sectores": [
+    "Inmobiliarios",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar medidas de mitigación y compensación mediante jardín botánico de especies autóctonas",
+     "cita": "se solicita el titular del proyecto incorporar medidas de mitigación y compensación ambiental mediante la creación de un jardín botánico"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Estudios a plantas y árboles de la comuna por asfixia radicular.",
+     "cita": "Se solicita: b) Estudios a plantas y árboles de la comuna de Tierra Amarilla, ya que la polución generaría asfixia radicular"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Estudios a plantas y árboles de la comuna (asfixia radicular por polución)",
+     "cita": "Solicitamos estudios a plantas y árboles del sector, ya que cercano a faenas y caminos, se ven afectadas especies por polución"
+    }
+   ]
+  },
+  {
+   "titulo": "Ruido y vibraciones",
+   "componente": "ruido_vibraciones",
+   "pregunta": "¿El proyecto evalúa ruido y vibraciones sobre personas y estructuras, con monitoreo independiente y medidas de mitigación?",
+   "que_revisar": "Evaluación de vibraciones sobre personas (ISO-2631); monitoreo independiente y fiscalizable; puntos de monitoreo cerca de viviendas; límites de tonelaje/frecuencia de explosivos; medidas de mitigación del tránsito de carga.",
+   "senales_de_alerta": "Evaluación solo sobre estructuras; sin monitoreo de personas; sin registros anuales; sin puntos cerca de viviendas.",
+   "normas": "Guía SEIA de vibraciones; ISO-2631; límites de RCA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, inmobiliarios, hidráulica",
+   "observaciones": 13,
+   "proyectos": 2,
+   "sectores": [
+    "Inmobiliarios",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Aclarar la superación de tonelaje de explosivos y número de tronaduras por día en proyecto Candelaria 2030",
+     "cita": "durante 124 días la empresa superó el máximo de tonelaje de explosivos establecido en el considerando 4.2.3.4. literal d) de la RCA N°133/2015, que corresponde a 90 Ton/día"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir DIN 4150-2 para efecto de vibraciones en personas.",
+     "cita": "Se solicita incluir el DIN 4150-2 que aborda el efecto de vibraciones en personas en construcciones."
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Complementar estudio de efecto de vibraciones sobre personas según Reiher y Meister.",
+     "cita": "Se solicita complementar con estudio de 'Efecto de las vibraciones sobre las personas según Reiher y Meister'."
+    }
+   ]
+  },
+  {
+   "titulo": "Aguas superficiales y vertimientos",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El proyecto evalúa vertimientos al cauce, coordenadas de descarga, monitoreo de calidad/cantidad y efectos sobre canales y comunidades de agua?",
+   "que_revisar": "Coordenadas de vertimiento; monitoreo de cantidad y calidad; evaluación química/física/biológica; impactos sobre canales de regadío y comunidades de agua; seguimiento de RCA.",
+   "senales_de_alerta": "Sin coordenadas de vertimiento; sin monitoreo; sin evaluación de impactos biológicos/químicos.",
+   "normas": "Ley 19.300; RCA; normativa de vertimientos",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, portuaria, hidráulica",
+   "observaciones": 9,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Subsanar consultas 8.7.1 a) y b): seguimiento de cumplimiento RCA y estudio impacto aguas tratadas",
+     "cita": "Se solicita subsanar las consultas a) y b) del 8.7.1, ya que el compromiso corresponde al titular que lo establece dentro de su RCA N°133/2015"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar si aguas tratadas se incorporan al río Copiapó y coordenadas del punto de vertimiento.",
+     "cita": "Se solicita indicar, en base al uso del 100% de aguas desalinizadas... si las aguas tratadas han sido incorporadas al cauce del río Copiapó"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Monitoreo de cantidad y calidad de agua incorporada al río Copiapó.",
+     "cita": "Se requiere monitoreos de cantidad y calidad de agua que se está siendo incorporada al cauce del Río Copiapó"
+    }
+   ]
+  },
+  {
+   "titulo": "Fauna y ecosistemas acuáticos",
+   "componente": "fauna",
+   "pregunta": "¿El proyecto caracteriza zonas de nidificación, especies móviles y biocorredores/humedales, y propone medidas de preservación?",
+   "que_revisar": "Zonas de nidificación de aves marinas; especies móviles en líneas de transmisión; biocorredores y humedales; relocalización y preservación de especies.",
+   "senales_de_alerta": "Sin caracterización de nidificación; sin consideración de biocorredores.",
+   "normas": "Ley 19.300; normativa de especies protegidas",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Portuaria, inmobiliarios, minería",
+   "observaciones": 6,
+   "proyectos": 2,
+   "sectores": [
+    "Inmobiliarios",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Presentar estudio acabado de Isla Cima Cuadrada e Islote La Pinguinera (flora y fauna terrestre y marina, fitoplancton, zooplancton, intermareal).",
+     "cita": "se pedirá al titular que presente un estudio acabado de dichas Islas sobre la flora y fauna, tanto en la parte terrestre como en la marina..."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Medidas compensatorias/mitigación no alcanzan; no relocalizan ni capacitan a comunidad; desaladora afecta ecosistema marino (salmuera, captura de plancton).",
+     "cita": "Las medidas compensatorias, de mitigación y adaptación (anexo 4) para la flora y fauna, no muestran generar un verdadero alcance..."
+    },
+    {
+     "proyecto": "Proyecto Inmobiliario Barrio Hacienda Norte Peñalolén",
+     "sector": "Inmobiliarios",
+     "ronda": "1",
+     "resumen": "Considerar impacto en biocorredor Peñalolén-Macul eje Quilín en Macul",
+     "cita": "El proyecto tendrá un impacto ambiental en el biocorredor Peñalolén-Macul eje Quilín, generado por el cambio de las corrientes de aire y la pérdida de humedad en el suelo"
+    }
+   ]
+  },
+  {
+   "titulo": "Paisaje",
+   "componente": "paisaje",
+   "pregunta": "¿El proyecto evalúa impactos sobre paisaje y propone mejoramiento de espacios públicos?",
+   "que_revisar": "Matriz causa-efecto de paisaje; impactos del tránsito de naves; mejoramiento de parques, plazas y espacios lineales según estándares municipales.",
+   "senales_de_alerta": "Sin matriz de paisaje; sin mejoramiento de espacios públicos.",
+   "normas": "Ley 19.300; estándares municipales de espacios públicos",
+   "gravedad_tipica": "media",
+   "aplica_a": "Portuaria, inmobiliarios, minería",
+   "observaciones": 6,
+   "proyectos": 2,
+   "sectores": [
+    "Inmobiliarios",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "La matriz causa-efecto de operación debe considerar que el tránsito de naves afecta paisaje, aves costeras, atractivos naturales/culturales, áreas protegidas y uso del territorio.",
+     "cita": "se debe considerar que el tránsito de naves si genera un efecto en el paisaje, en las aves costeras, en los atractivos naturales o culturales..."
+    },
+    {
+     "proyecto": "Proyecto Inmobiliario Barrio Hacienda Norte Peñalolén",
+     "sector": "Inmobiliarios",
+     "ronda": "1",
+     "resumen": "Mejorar Parque Lineal Quilín desde Américo Vespucio hasta Av. Macul según estándar de Macul",
+     "cita": "Mejoramiento Parque Lineal Quilín desde Américo Vespucio hasta Av. Macul, según el estándar de la Comisión Urbana de la Municipalidad de Macul"
+    },
+    {
+     "proyecto": "Proyecto Inmobiliario Barrio Hacienda Norte Peñalolén",
+     "sector": "Inmobiliarios",
+     "ronda": "1",
+     "resumen": "Mejorar Parque Halley primer tramo según estándar de Macul",
+     "cita": "Mejoramiento Parque Halley, primer tramo, según estándar establecido por la Comisión Urbana de Macul."
+    }
+   ]
+  },
+  {
+   "titulo": "Paleontología y arqueología",
+   "componente": "paleontologia",
+   "pregunta": "¿El proyecto evita o justifica intervenciones en patrimonio paleontológico y arqueológico protegido?",
+   "que_revisar": "Unidades geológicas de alto valor paleontológico; sitios históricos de valor; compromisos de protección durante vida útil.",
+   "senales_de_alerta": "Sin evaluación de patrimonio; sin compromisos de protección.",
+   "normas": "Ley 19.300; normativa de patrimonio",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Portuaria, minería, energía",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Energia",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Ductos e intervenciones afectan unidades paleontológicas protegidas (Estratos Caldera y Bahía Inglesa).",
+     "cita": "La instalación de ductos para el transporte de agua afecta negativamente las zonas de alto valor paleontológico... la formación Bahía Inglesa... se encuentra localmente protegida por la Ordenanza Ambiental de Caldera, Títulos XIII y XVI, pr"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "3",
+     "resumen": "Adenda no subsanó las alteraciones sobre el patrimonio paleontológico y el germoplasma de especies del fenómeno del desierto florido, protegidas por instrumentos nacionales y locales.",
+     "cita": "A las alteraciones sobre el patrimonio paleontológico y el germoplasma de las especies correspondientes al fenómeno del desierto florido, expresión de flora nativa que se encuentra protegida por instrumentos de alcance nacional, como de nor"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Incluir impacto a vestigios salitreros y levantamiento con mesa de trabajo municipal",
+     "cita": "el titular debe incluir el impacto a los vestigios salitreros que se encuentran en el emplazamiento del proyecto... debe considerar el levantamiento de información en conjunto con una mesa de trabajo con la municipalidad"
+    }
+   ]
+  },
+  {
+   "titulo": "Energía y cambio climático",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿El proyecto considera saturación de tendidos eléctricos y líneas subterráneas en vías públicas?",
+   "que_revisar": "Evaluación de saturación de tendidos de alta tensión; instalación subterránea de líneas eléctricas en vías públicas según ordenanza.",
+   "senales_de_alerta": "Sin evaluación de saturación; líneas aéreas en vías públicas.",
+   "normas": "Ordenanzas municipales; normativa de líneas eléctricas",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Energía, saneamiento",
+   "observaciones": 2,
+   "proyectos": 2,
+   "sectores": [
+    "Energia",
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Parque Fotovoltaico Cristaria Solar",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Reevaluar los ingresos de nuevos proyectos de energías renovables por saturación de tendidos de alta tensión hacia la subestación.",
+     "cita": "consideramos que es necesario la reevaluación de los ingresos de los nuevos proyectos de energías renovable en la zona, debido que actualmente existe una gran cantidad de tendidos de alta tensión, generando una saturación aérea al momento d"
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Considerar línea eléctrica subterránea en obras colindantes a Av. San Martín.",
+     "cita": "El titular deberá considerar lo dispuesto por la Ordenanza N° 1715... el titular deberá considerar línea eléctrica subterránea en las obras emplazadas colindantes a Av. San Martín."
+    }
+   ]
+  },
+  {
+   "titulo": "Medio marino",
+   "componente": "medio_marino",
+   "pregunta": "¿El proyecto evalúa efectos sobre ecosistemas marinos, bahía, biota y actividades productivas existentes?",
+   "que_revisar": "Efectos sobre bahía y biota; compatibilidad con áreas protegidas marinas; alteraciones físicas/químicas del agua y fondo; monitoreo planctónico; vinculación a estrategias de conservación.",
+   "senales_de_alerta": "Sin evaluación de biota; sin compatibilidad con áreas protegidas; sin monitoreo.",
+   "normas": "Ley 19.300; normativa de áreas marinas protegidas",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Portuaria",
+   "observaciones": 10,
+   "proyectos": 1,
+   "sectores": [
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "El proyecto es incompatible con la solicitud de declaración de Bahía Chasco como AMCP-MU y no considera efectos art. 11 Ley 19.300.",
+     "cita": "se informa que el presente proyecto es incompatible con dicha solicitud y no se hace cargo de los efectos, características o circunstancias establecidas en el artículo 11 de la Ley N°19.300..."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Municipio se declara en contra de la ubicación propuesta por alteraciones subestimadas a la bahía y actividades productivas existentes.",
+     "cita": "La acción de verter salmueras, así como el tránsito de barcos y otras embarcaciones, producirá alteraciones cuya cuantificación parece subestimada y subevaluada en el Estudio presentado."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Condiciones de biota marina (tortugas, pastos marinos, delfines) hacen incompatible la instalación de la actividad propuesta.",
+     "cita": "Bastamente mencionados son los especímenes de tortuga verde Chelonias mydas... y la presencia de mamíferos mayores como delfines grises del género Tursiops. Estas condiciones expuestas hacen incompatible la instalación de la actividad propu"
+    }
+   ]
+  },
+  {
+   "titulo": "Infraestructura sanitaria y producto final",
+   "componente": "general",
+   "pregunta": "¿El proyecto describe completa y consistentemente el manejo del producto final y su distribución?",
+   "que_revisar": "Manejo del producto final (agua desalada/potable); distribución y conexión a red; consistencia entre objetivo y descripción de obras; modificación de actividad existente.",
+   "senales_de_alerta": "Inconsistencia objetivo/obras; sin descripción de distribución; sin evaluación de modificación de actividad existente.",
+   "normas": "Ley 19.300; normativa de infraestructura sanitaria",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Saneamiento",
+   "observaciones": 5,
+   "proyectos": 1,
+   "sectores": [
+    "Saneamiento"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "1",
+     "resumen": "Evaluar si el proyecto es modificación de actividad existente y considerar suma de impactos (art. 12 DS 40/2012).",
+     "cita": "el proyecto correspondería a una modificación de un proyecto o actividad existente... el EIA carece de Información Relevante y Esencial para la Evaluación Ambiental."
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "2",
+     "resumen": "EIA no entrega información relevante sobre manejo del agua producto; solo alusión a obras futuras no descritas.",
+     "cita": "El EIA no entrega información relevante respecto al manejo de agua producto. Solo hace alusión a obras futuras, no descritas en el EIA..."
+    },
+    {
+     "proyecto": "Proyecto Planta Desalinizadora de Agua de Mar para Agua Potable, Ciudad de Arica",
+     "sector": "Saneamiento",
+     "ronda": "2",
+     "resumen": "Proyecto sería modificación de proyecto existente; debe aplicarse art. 12 DS 40/2012 y considerar suma de impactos.",
+     "cita": "a juicio de este municipio el proyecto correspondería a una modificación de un proyecto o actividad existente... artículo 12 del D.S. N°40/2012..."
+    }
+   ]
+  },
+  {
+   "titulo": "Riesgos naturales",
+   "componente": "riesgos_naturales",
+   "pregunta": "¿El proyecto evalúa flujos de detritos, precipitaciones extremas y contempla simulacros y planes preventivos con servicios de emergencia?",
+   "que_revisar": "Modelación de flujos en condiciones extremas; dirección y consecuencias sobre instalaciones y comunidad; simulacros y planes preventivos coordinados con servicios de emergencia comunal.",
+   "senales_de_alerta": "Sin modelación de flujos; sin simulacros; sin coordinación con emergencias.",
+   "normas": "Guía SEIA; planes de emergencia comunal",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, portuaria, hidráulica",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Modelación en condiciones más desfavorables de precipitación (24-48 hrs).",
+     "cita": "Se solicita modelación en condiciones más desfavorable de precipitaciones"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Clarificar dirección de flujos de detritos e impacto en instalaciones y comuna.",
+     "cita": "Se solicita clarificar la dirección de los flujos de detritos, el impacto que abría en las instalaciones de Minera Candelaria"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Trabajar con la municipalidad en planes preventivos y simulacros con Bomberos, Samu y Carabineros.",
+     "cita": "Se solicita trabajar en conjunto con la Ilustre Municipalidad para planes preventivos y simulacros"
+    }
+   ]
+  },
+  {
+   "titulo": "Suelo y sílice",
+   "componente": "suelo",
+   "pregunta": "¿El proyecto evalúa el impacto de sílice sobre trabajadores, comunidad, flora y fauna, y caracteriza química del suelo?",
+   "que_revisar": "Análisis de sílice (FRX, DRX, SEM); caracterización química de suelos en puntos críticos; estabilidad química y física del sitio tras retiro.",
+   "senales_de_alerta": "Sin análisis de sílice; sin caracterización química del suelo; sin estabilidad post-retiro.",
+   "normas": "Guía SEIA; normativa de sílice",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Estudio del impacto del sílice en área mina, botaderos y comunidad.",
+     "cita": "Se solicita incluir un estudio del impacto del Sílice en área mina, botaderos y comunidad de Tierra Amarilla."
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Estudio complementario con cortes, FRX, DRX y SEM para resguardar salud y flora/fauna.",
+     "cita": "Se solicita estudio complementario con cortes transparentes y pulidos, fluorescencia de rayos x (FRX), difracción de rayos x (DRX) y microscopia de barrido electrónico (SEM)"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Tomar muestras de suelo en calles de carga, perímetro de faenas y lugares de desechos mineros",
+     "cita": "la toma de muestras a nivel del suelo en puntos críticos de la comuna, como calles donde circulan vehículos de carga, en el perímetro de alcance de faenas e instalaciones mineras y lugares de desechos mineros"
+    }
+   ]
+  },
+  {
+   "titulo": "Pueblos indígenas",
+   "componente": "pueblos_indigenas",
+   "pregunta": "¿El proyecto considera los derechos individuales de personas indígenas y comunidades, y asegura información y consulta previa?",
+   "que_revisar": "Derechos individuales según Convenio 169 OIT; consulta y participación de comunidades; catastro de pueblos originarios.",
+   "senales_de_alerta": "Solo comunidades, sin personas individuales; sin consulta previa.",
+   "normas": "Convenio 169 OIT; Ley 19.300",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, portuaria, hidráulica",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Estudio de pueblos indígenas individuales y cosmovisión, no solo comunidades, según Tratado 169 OIT.",
+     "cita": "Se solicita: a) Un estudio de los pueblos indígenas presente en la comuna... considerando a estas personas en forma individual"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Requerir información sobre la omisión de asociados indígenas en consultas de proyectos recientes en estudio",
+     "cita": "la omisión de asociados a la consulta indigena realizada en proyectos recientes que estan en estudio"
+    }
+   ]
+  },
+  {
+   "titulo": "Áreas protegidas y biodiversidad",
+   "componente": "areas_protegidas",
+   "pregunta": "¿El proyecto evita o justifica intervenciones en sitios prioritarios de conservación y áreas protegidas?",
+   "que_revisar": "Sitios prioritarios de conservación; justificación de declaratoria de zona protegida; trazado de caminos/ductos que evitan áreas protegidas.",
+   "senales_de_alerta": "Trazado que cruza sitios prioritarios; sin justificación de declaratoria.",
+   "normas": "Ley 19.300; normativa de áreas protegidas",
+   "gravedad_tipica": "media",
+   "aplica_a": "Portuaria, minería, inmobiliarios",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "El trazado de caminos afecta el Sitio Prioritario Desierto Florido (Área Protegida de Atacama), especialmente en construcción.",
+     "cita": "el trazado de los caminos sugeridos, afecta el Área Protegida de Atacama correspondiente al Sitio Prioritario para la Conservación de la Biodiversidad Desierto Florido..."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Declarar Zona Protegida el Área (Bahía Chasco).",
+     "cita": "1. Declarar Zona Protegida el Área."
+    }
+   ]
+  },
+  {
+   "titulo": "Hidrogeología",
+   "componente": "hidrogeologia",
+   "pregunta": "¿El proyecto evalúa captación de agua subterránea sobre acuíferos y humedales protegidos?",
+   "que_revisar": "Impacto de captación sobre acuíferos y humedales; coherencia entre extracción descrita y evaluación de impactos.",
+   "senales_de_alerta": "Sin evaluación de acuíferos; incoherencia entre extracción y evaluación.",
+   "normas": "Ley 19.300; normativa de aguas subterráneas",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Portuaria, minería",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Evaluar impacto en el acuífero de Totoral por retiro de agua en sector alto de la quebrada, daño irreversible al Santuario de la Naturaleza y humedal.",
+     "cita": "se solicita al titular evaluar el impacto en el acuífero de Totoral, el retiro de agua de las napas subterráneas..."
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "El cuadro 4.3.6 indica que el proyecto no considera extracción de aguas subterráneas, contradiciendo la descripción del proyecto (agua de Estancia Castilla).",
+     "cita": "se indica que el proyecto no considera la extracción de aguas subterráneas, lo que se contradice con la descripción del proyecto..."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,941 @@
+{
+ "entidad": "CONAF",
+ "estadisticas": {
+  "observaciones": 439,
+  "proyectos_con_observaciones": 9,
+  "proyectos_analizados": 11,
+  "obs_por_proyecto": 48.8,
+  "por_ronda": {
+   "1": 244,
+   "2": 101,
+   "3": 94
+  },
+  "gravedad": {
+   "media": 250,
+   "baja": 94,
+   "alta": 95
+  },
+  "pct_reiteracion": 10,
+  "componentes": [
+   [
+    "flora_vegetacion",
+    298
+   ],
+   [
+    "areas_protegidas",
+    45
+   ],
+   [
+    "fauna",
+    28
+   ],
+   [
+    "general",
+    20
+   ],
+   [
+    "otro",
+    10
+   ],
+   [
+    "calidad_aire",
+    9
+   ],
+   [
+    "aguas_superficiales",
+    8
+   ],
+   [
+    "suelo",
+    6
+   ]
+  ],
+  "capitulos": [
+   [
+    "pas",
+    115
+   ],
+   [
+    "linea_base",
+    80
+   ],
+   [
+    "medidas",
+    68
+   ],
+   [
+    "descripcion_proyecto",
+    50
+   ],
+   [
+    "prediccion_impactos",
+    28
+   ],
+   [
+    "area_influencia",
+    27
+   ]
+  ],
+  "sectores": [
+   [
+    "Energia",
+    247
+   ],
+   [
+    "Mineria",
+    137
+   ],
+   [
+    "Portuaria",
+    36
+   ],
+   [
+    "Hidraulica",
+    12
+   ],
+   [
+    "Fabriles",
+    7
+   ]
+  ],
+  "normas": [
+   [
+    "CONAF 2020",
+    10
+   ],
+   [
+    "Ley 20.283",
+    7
+   ],
+   [
+    "Guía CONAF (2020)",
+    6
+   ],
+   [
+    "DS 68/2009 MINAGRI",
+    5
+   ],
+   [
+    "Guía CONAF 2020",
+    5
+   ],
+   [
+    "Ley 20.283 art. 19",
+    5
+   ],
+   [
+    "Plan de Manejo RN Pampa del Tamarugal",
+    4
+   ],
+   [
+    "Ley 21.600",
+    4
+   ],
+   [
+    "DS 68/2009",
+    3
+   ],
+   [
+    "DS 93/2008 art. 3",
+    3
+   ],
+   [
+    "Protocolo de requerimientos técnicos para la presentación de cartografía digital georreferenciada ante CONAF",
+    2
+   ],
+   [
+    "DS 41/2011 MMA",
+    2
+   ]
+  ],
+  "obras": [
+   [
+    "proyecto en general",
+    44
+   ],
+   [
+    "PAS 150",
+    22
+   ],
+   [
+    "línea de base flora",
+    15
+   ],
+   [
+    "estudio genético de cactus",
+    15
+   ],
+   [
+    "línea de transmisión",
+    13
+   ],
+   [
+    "proyecto",
+    10
+   ],
+   [
+    "cartografía digital",
+    9
+   ],
+   [
+    "informe experto",
+    9
+   ],
+   [
+    "captación y conducción de agua",
+    8
+   ],
+   [
+    "área de paneles",
+    8
+   ],
+   [
+    "área de influencia",
+    7
+   ],
+   [
+    "reforestación",
+    7
+   ]
+  ],
+  "pas": [
+   [
+    "150",
+    55
+   ],
+   [
+    "151",
+    54
+   ],
+   [
+    "148",
+    8
+   ],
+   [
+    "153",
+    4
+   ],
+   [
+    "149",
+    4
+   ]
+  ]
+ },
+ "cobertura_pct": 99,
+ "checklist": [
+  {
+   "titulo": "Cartografía digital, plan de trabajo y consistencia documental",
+   "componente": "general",
+   "pregunta": "¿El EIA/DIA entrega cartografía digital georreferenciada, plan de trabajo completo y consistente, con superficies, dimensiones y anexos coherentes entre sí?",
+   "que_revisar": "Shapefiles/KMZ, capas de obras y superficies, plan de trabajo georreferenciado, adenda y consistencia entre descripción, anexos y cartografía.",
+   "senales_de_alerta": "Capas faltantes, superficies inconsistentes entre secciones, plan de trabajo sin datos georreferenciados.",
+   "normas": "Ley 19.300; normativa de evaluación ambiental; guías CONAF de cartografía",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los proyectos",
+   "observaciones": 83,
+   "proyectos": 6,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir análisis de impactos sinérgicos sobre el Sitio Prioritario Desierto Florido.",
+     "cita": "se solicita al Proponente mejorar y ampliar su análisis respecto del Sitio Prioritario Desierto Florido, incluyendo una evaluación de impactos sinérgicos"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Revisar/ampliar línea de base: cartografía COT (Figura 5) no detalla vegetación en área de influencia directa",
+     "cita": "la Cartografía COT, contenida en la Figura 5... esta no detalla la caracterización de la vegetación en una superficie importante del área del proyecto"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Actualizar catastro con parcelas de muestreo; entregar cartografía digital kmz/shp de uso de la tierra",
+     "cita": "el experto no aportó los medios cartográficos digitales (kmz y shp) del uso de la tierra"
+    }
+   ]
+  },
+  {
+   "titulo": "Especies en categoría de conservación, singularidades y estudio genético",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿El proyecto identifica, evalúa y gestiona las especies en categoría de conservación, singularidades ambientales y especies protegidas (DS 68/2009), con informe experto y evidencia taxonómica robusta?",
+   "que_revisar": "Listado de ECC y especies protegidas, informe experto conforme a Guía CONAF 2020, singularidades, estudio genético/filogenético cuando hay duda taxonómica.",
+   "senales_de_alerta": "ECC no identificadas, informe experto ausente o no conforme, identidad taxonómica dudosa sin evidencia.",
+   "normas": "DS 68/2009; Guía CONAF 2020; Ley 19.300",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, portuaria, energía, hidráulica y proyectos con bosque nativo o flora endémica",
+   "observaciones": 79,
+   "proyectos": 6,
+   "sectores": [
+    "Energia",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Informe de experto no utiliza Guía CONAF 2020; puntos corresponden a Manual derogado 2010",
+     "cita": "el Informe de Experto presentado, no utiliza la actual 'Guía para la solicitud de excepcionalidad del artículo 19 de la Ley 20.283... (CONAF, 2020)"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Experto debió presentar informe con estructura CONAF 2020 (cuenca, censo, amenazas, medidas, cartografía, formulario)",
+     "cita": "El Experto debió presentar un Informe sobre la continuidad de la especie Porlieria chilensis (Guayacán) en la cuenca, con la siguiente estructura (CONAF, 2020)"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "No desarrolla punto 3 evaluación de amenazas sobre continuidad en cuenca; no puede otorgarse PAS 150",
+     "cita": "al no desarrollar el punto '3. Evaluación de las Amenazas sobre la Continuidad de las especies clasificadas... el Experto no puede determinar si las intervenciones... amenazan la continuidad de las especies"
+    }
+   ]
+  },
+  {
+   "titulo": "Área de influencia, línea de base y muestreo de flora",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿El área de influencia y la línea de base de flora están justificadas, gráficas, actualizadas y representativas, con muestreo consistente y estadísticamente confiable?",
+   "que_revisar": "Justificación del AI, campañas en período de máxima expresión de biodiversidad, diseño de muestreo y caracterización de vegetación.",
+   "senales_de_alerta": "Muestreo no representativo, línea de base desactualizada, AI insuficiente o sin gráfica.",
+   "normas": "Ley 19.300; Guía CONAF de flora; normativa de línea de base",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Todos los sectores con vegetación",
+   "observaciones": 39,
+   "proyectos": 6,
+   "sectores": [
+    "Energia",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Indicar elementos y parámetros técnicos para definir área de influencia de flora, incluyendo efectos más allá de intervención directa y áreas de revegetación/PAS 150",
+     "cita": "se requiere indicar los elementos considerados para la definción del Área de influencia para flora, incluyendo los parámetros técnicos con que se evaluaron los potenciales efectos"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Ampliar línea de base con detalle de datos de muestreo de campañas de terreno (COT), puntos de muestreo y valores de densidad y cobertura de copa",
+     "cita": "debe ampliar los antecedentes, aportando el detalle de los datos de muestreo de las campañas de terreno que permitieron elaborar la COT"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Aclarar/ampliar/rectificar diseño de muestreo: 37 vs 180 parcelas, criterios de estratificación, estadígrafos no coinciden, faltan parámetros 16-18",
+     "cita": "el diseño muestral... presenta inconsistencias... no hay claridad como procesa y une la información de las 37 parcelas... con las 180 parcelas"
+    }
+   ]
+  },
+  {
+   "titulo": "Matriz de impactos, mitigación y compensación de flora y fauna",
+   "componente": "general",
+   "pregunta": "¿La matriz causa-efecto y las medidas de mitigación/compensación consideran MPS, fauna, todas las fases, la criticidad real de la especie y son técnica y legalmente validadas con seguimiento?",
+   "que_revisar": "Matriz de impactos, valoración de criticidad, medidas distintas y complementarias, indicadores, seguimiento y permanencia durante la vida útil.",
+   "senales_de_alerta": "Impactos sin valoración de criticidad, medidas genéricas o sin indicadores, sin seguimiento.",
+   "normas": "Ley 19.300; normativa de mitigación y compensación",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con afectación de flora/fauna",
+   "observaciones": 75,
+   "proyectos": 5,
+   "sectores": [
+    "Energia",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar áreas, representación cartográfica y superficies de medidas de mitigación y compensación de flora",
+     "cita": "las medidas de mitigación y compensación deben quedar expresamente indicadas, con su representación cartográfica y las superficies involucradas"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "No localiza espacialmente medidas; solicitar SEA revisar art. 15 bis por carencia de información esencial",
+     "cita": "y atendido que el titular no ubica espacialmente las medidas contenidas en el capítulo 7, no es posible evaluarlas"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Ampliar/corregir plan de medidas para flora; justificar idoneidad en términos de biodiversidad y compensación (SEA 2021)",
+     "cita": "se solicita al titular ampliar y si corresponde corregir los antecedentes respecto del plan de medidas de mitigación, reparación y compensación"
+    }
+   ]
+  },
+  {
+   "titulo": "PAS y corta de vegetación (formaciones xerofíticas y protegidas)",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿El PAS y el Plan de Trabajo cumplen el formato oficial y la Guía vigente para intervención de formaciones xerofíticas y protegidas, con superficies y georreferenciación correctos?",
+   "que_revisar": "Formato oficial del PAS, superficies de corta, georreferenciación, consistencia con el Plan de Trabajo.",
+   "senales_de_alerta": "PAS incompleto o inconsistente, superficies no georreferenciadas, formatos no oficiales.",
+   "normas": "Guía CONAF vigente; Ley 19.300; normativa de corta de vegetación",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos en formaciones xerofíticas, bosque nativo y obras que cortan vegetación",
+   "observaciones": 30,
+   "proyectos": 5,
+   "sectores": [
+    "Energia",
+    "Hidraulica",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Revisar artículo 3° del Reglamento 93/2008 y presentar plan de trabajo si hay corta/descepado de formaciones xerofíticas.",
+     "cita": "en caso de ejecutar cualquier obra del proyecto, ya sea areal o lineal, que implique corta o descepado de estas especies, debe revisar el artículo 3º del Reglamento General de la Ley sobre Recuperación del Bosque Nativo y Fomento Forestal N"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Responder según Guía actual (CONAF 2020) ítems 2.2.2, 2.2.2.2, 2.2.2.3 y Tabla 1 del PAS 150",
+     "cita": "se solicita al experto responder en función de la actual Guía para a la solicitud de excepcionalidad del artículo 19"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Entregar antecedentes de carácter imprescindible (ítems 2.2.3 y Tablas 2,3,4) y fundamentar imprescindibilidad de las obras",
+     "cita": "el titular no fundamenta la Imprescindibilidad de las obras y actividades del emplazamiento del proyecto"
+    }
+   ]
+  },
+  {
+   "titulo": "Calidad de aire y material particulado",
+   "componente": "calidad_aire",
+   "pregunta": "¿Las estimaciones de emisiones, el monitoreo de material particulado y las medidas de control de polvo en caminos incluyen todas las estaciones, frecuencia, mantenimiento y registro como compromisos?",
+   "que_revisar": "Emisiones atmosféricas, estaciones de monitoreo, humectación de caminos, frecuencia y registro de mantenimiento.",
+   "senales_de_alerta": "Estaciones faltantes, sin registro de humectación, medidas sin frecuencia ni compromiso.",
+   "normas": "Normas de calidad de aire (NCh/DS); Ley 19.300",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, portuaria, energía y fabriles con generación de polvo",
+   "observaciones": 9,
+   "proyectos": 5,
+   "sectores": [
+    "Energia",
+    "Mineria",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar MPS en Tabla 4.8-1 para Áreas Mina y Puerto e informar cumplimiento de norma.",
+     "cita": "se solicita al Proponente que para las Áreas Mina y Puerto, incorporar en esta tabla todas las estaciones correspondientes a Material Particulado Sedimentable (MPS) e informar si los valores informados cumplen o no con la norma de referenci"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Medidas contra depositación de MPS y indicador en seguimiento.",
+     "cita": "Se le solicita al Titular indicar las medidas a implementar para evitar la depositación de MPS, sobre el área de relocalización/repoblación"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Agregar monitoreo de individuos en categoría de conservación en 2-3 puntos de mayor concentración de MPS (sobrevivencia, vigor, color, fitosanitario, copa, altura, fenología).",
+     "cita": "realizar un monitoreo de individuos en categoría de conservación en dos o tres puntos de mayor concentración de MPS"
+    }
+   ]
+  },
+  {
+   "titulo": "Reforestación, restauración y cierre",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿El proyecto define reforestación/restauración con vegetación objetivo, método, plazos, indicadores, cartografía y pérdida neta cero, incluyendo el plan de cierre?",
+   "que_revisar": "Vegetación objetivo, métodos, plazos, indicadores, cartografía de compensación, descepado y plan de restauración al cierre.",
+   "senales_de_alerta": "Sin vegetación objetivo o indicadores, pérdida neta no cero, cierre sin plan de restauración.",
+   "normas": "Ley 19.300; normativa de compensación forestal; Guía CONAF",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, portuaria, energía y forestales con cierre",
+   "observaciones": 19,
+   "proyectos": 4,
+   "sectores": [
+    "Energia",
+    "Hidraulica",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Polígonos de reforestación legal caracterizados como BNP no cumplen art. 33 Reglamento D.L. 701.",
+     "cita": "los polígonos propuestos, están caracterizados como bosque nativos de preservación, por lo cual, no cumplen con los requisitos del artículo 33° del Reglamento General del D.L.N°701/1974."
+    },
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Incorporar reforestación adicional obligatoria de 2,76 ha por fragmentos de menos de 0,5 ha",
+     "cita": "se requiere que el Titular incorpore una reforestación adicional obligatoria con al menos la misma superficie de fragmentos generados, que son 2,76 hectáreas"
+    },
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Incorporar reforestación adicional obligatoria de 2,76 ha por fragmentos <0,5 ha",
+     "cita": "se requiere que el Titular incorpore una reforestación adicional obligatoria con al menos la misma superficie de fragmentos generados, que son 2,76 hectáreas"
+    }
+   ]
+  },
+  {
+   "titulo": "Prevención y emergencias por incendios",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿Los planes de prevención y emergencias por incendios cubren matorrales, herbazales y suculentas, con control y seguimiento?",
+   "que_revisar": "Cobertura de formaciones vegetales, control y seguimiento de incendios.",
+   "senales_de_alerta": "Planes sin cobertura de formaciones, sin control o seguimiento.",
+   "normas": "Ley 19.300; normativa de prevención de incendios",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos fabriles, mineros y energéticos en áreas forestales",
+   "observaciones": 10,
+   "proyectos": 4,
+   "sectores": [
+    "Energia",
+    "Fabriles",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Detallar medidas preventivas y de combate de incendios forestales: detección/alerta, capacitaciones, agua, equipamiento, procedimientos, patrullajes y señalética.",
+     "cita": "No se detallan (a excepción de la medida mencionada en el punto a) medidas preventivas y de combate que se aplicarán ante eventuales Incendios Forestales"
+    },
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Establecer medidas específicas para eventual incendio del bosque nativo cercano a menos de 25 m de instalaciones eléctricas.",
+     "cita": "se considera pertinente incluir, las medidas para enfrentar un eventual incendio del bosque nativo de Nothofagus antártctica, cercano a menos de 25 m de instalaciones eléctricas del Proyecto"
+    },
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Incorporar riesgo potencial de incendios forestales por corta como impacto y desarrollar medidas de prevención",
+     "cita": "Se solicita del Titular incorporarlo como impacto potencial, y desarrollar Medidas de Prevención de Contingencias"
+    }
+   ]
+  },
+  {
+   "titulo": "Riesgos naturales y cambio climático",
+   "componente": "riesgos_naturales",
+   "pregunta": "¿El sitio de relocalización y las obras consideran riesgos naturales (tsunami, erosión, inundación) y el análisis de cambio climático y sus efectos sobre flora, fauna y ecosistemas?",
+   "que_revisar": "Riesgos naturales del sitio y obras, escenarios de cambio climático y su impacto en ecosistemas.",
+   "senales_de_alerta": "Ausencia de análisis de riesgo, relocalización expuesta a inundación/tsunami, sin escenarios climáticos.",
+   "normas": "Ley 19.300; normativa de riesgos naturales; políticas de cambio climático",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos costeros y en zonas sensibles",
+   "observaciones": 5,
+   "proyectos": 3,
+   "sectores": [
+    "Energia",
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Restricción de altura >30 m s.n.m. para sitio de relocalización área Puerto (tsunami).",
+     "cita": "Se solicita tomar en consideración como restricción para el sitio de relocalización del área Puerto, que este se encuentre a una altura superior a 30 metros sobre el nivel del mar (cota 30)"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Incluir análisis de cambio climático sobre especies de la RN Pampa del Tamarugal, con estado de conservación y diferenciación de impactos.",
+     "cita": "no se observa un análisis específico que contemple la variable de cambio climático y su impacto en la biodiversidad existente dentro de la Reserva Nacional Pampa del Tamarugal"
+    },
+    {
+     "proyecto": "Parque Fotovoltaico Cristaria Solar",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Incorporar análisis de cambio climático en la Descripción del Proyecto",
+     "cita": "se solicita la incorporación del análisis de cambio climático detallado en la Descripción del Proyecto"
+    }
+   ]
+  },
+  {
+   "titulo": "Áreas protegidas y MPS: permisos, compatibilidad y área de influencia",
+   "componente": "areas_protegidas",
+   "pregunta": "¿La actividad en áreas protegidas cuenta con acto administrativo, es compatible con el Plan de Manejo y zonificación, y el área de influencia considera las tres fases, la dispersión de MPS y los decretos?",
+   "que_revisar": "Acto administrativo, compatibilidad con Plan de Manejo y zonificación, decretos, lotes, objetos de protección, AI con dispersión de MPS y límites naturales.",
+   "senales_de_alerta": "Sin acto administrativo, incompatibilidad con zonificación, AI sin dispersión de MPS.",
+   "normas": "Ley 19.300; normativa de áreas protegidas; Planes de Manejo",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos de energía y otros que intersectan áreas protegidas",
+   "observaciones": 50,
+   "proyectos": 2,
+   "sectores": [
+    "Energia"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Considerar solo lo establecido en el Plan de Manejo y presentar acto administrativo que habilita instalaciones en la RN Pampa del Tamarugal (MBN o CONAF).",
+     "cita": "se solicita considerar únicamente lo establecido en dicho instrumento de planificación... informe sobre el acto administrativo que le permite ubicar sus instalaciones en esta área protegida"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Establecer compatibilidad de instalación de torre TR_1 (Zona de Uso Primitivo) con el Plan de Manejo y art. 92 Ley 21.600.",
+     "cita": "se solicita al titular que establezca la compatibilidad de la actividad propuesta (instalación de una torre y el resto de las actividades asociadas a estas) con lo establecido en el Plan de Manejo"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Proporcionar permisos para canchas de tendido y camino de acceso a TR_1; fuera de las 12 ha del Plan de Manejo.",
+     "cita": "se solicita al titular que proporcione los permisos asociados a cada una de estas actividades que se desarrollarán en terrenos de la RN Pampa del Tamarugal"
+    }
+   ]
+  },
+  {
+   "titulo": "Fauna: hábitat, fragmentación, corredores y relocalización",
+   "componente": "fauna",
+   "pregunta": "¿La evaluación de fauna considera fragmentación del hábitat, uso compartido del territorio, efectividad del corredor y medidas de rescate/relocalización con cantidad, criterios, capacidad de carga y cartografía?",
+   "que_revisar": "Fragmentación, corredores, uso compartido, rescate y relocalización con criterios y capacidad de carga.",
+   "senales_de_alerta": "Corredores inefectivos, relocalización sin criterios o sin cartografía, hábitat no evaluado.",
+   "normas": "Ley 19.300; normativa de fauna silvestre",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos en hábitats de fauna protegida o alta movilidad",
+   "observaciones": 12,
+   "proyectos": 2,
+   "sectores": [
+    "Energia",
+    "Portuaria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Determinar la cantidad o porcentaje de individuos afectados que efectivamente se relocalizarán.",
+     "cita": "determinar la cantidad efectiva de individuos a relocalizar"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Indicar criterios de selección de áreas de relocalización: cobertura vegetal, densidad inicial, capacidad de carga y densidad final.",
+     "cita": "indicar los criterios de selección de las áreas de relocalización considerando la cobertura vegetal, la densidad inicial"
+    },
+    {
+     "proyecto": "Copiaport-E",
+     "sector": "Portuaria",
+     "ronda": "1",
+     "resumen": "Indicar superficie, estructuras interiores y ubicación del sombreadero/área de acondicionamiento de cactáceas.",
+     "cita": "indicar la superficie que ocupará esta área de acondicionamiento y las estructuras interiores que se instalaran para reguardar las cactáceas rescatadas"
+    }
+   ]
+  },
+  {
+   "titulo": "Otros temas específicos",
+   "componente": "general",
+   "pregunta": "¿Se abordan otros aspectos específicos del proyecto (cierre, suelo, fauna, hidrogeología, fundaciones)?",
+   "que_revisar": "Aspectos específicos: cierre, suelo, fauna, hidrogeología, fundaciones.",
+   "senales_de_alerta": "Aspectos específicos no abordados o sin evidencia.",
+   "normas": "Ley 19.300; normativa sectorial",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Proyectos de energía y otros con aspectos específicos",
+   "observaciones": 6,
+   "proyectos": 2,
+   "sectores": [
+    "Energia"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Aclarar método constructivo y afectación de vegetación por replanteo topográfico de torres.",
+     "cita": "se solicita al titular aclarar el método constructivo, considerando que podría existir afectación de vegetación con un nuevo emplazamiento de torres por replanteo topográfico"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Definir actividades de revegetación, supervisión y seguimiento post-cierre en cruces de caminos públicos.",
+     "cita": "se solicita al titular que defina de manera precisa las actividades de revegetación necesarias, incluyendo detalles sobre la supervisión adecuada y las medidas de seguimiento y control post cierre"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Indicar forma de abastecimiento de agua potable; derechos en áreas protegidas sólo si compatibles con fines de conservación.",
+     "cita": "el titular no indica la forma de abastecimiento de agua potable... artículo 129 bis 2 respecto de los derechos de aprovechamiento ya existentes en las áreas declaradas bajo protección oficial"
+    }
+   ]
+  },
+  {
+   "titulo": "Residuos forestales y biomasa",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El PAS incluye tratamiento de residuos forestales y acreditación del origen legal de la biomasa?",
+   "que_revisar": "Tratamiento de residuos forestales, acreditación de origen legal de la biomasa.",
+   "senales_de_alerta": "Residuos sin tratamiento, biomasa sin acreditación de origen legal.",
+   "normas": "Ley 19.300; normativa de residuos y biomasa",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos fabriles y forestales",
+   "observaciones": 4,
+   "proyectos": 2,
+   "sectores": [
+    "Energia",
+    "Fabriles"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Planta de Combustibles Sintéticos Cabo Negro",
+     "sector": "Fabriles",
+     "ronda": "1",
+     "resumen": "Entregar antecedentes del origen de la biomasa forestal y acreditar su obtención de plan de manejo aprobado por CONAF.",
+     "cita": "se solicita al titular entregar mayores antecedentes sobre el origen de la biomasa forestal, para así acreditar que es obtenida de un plan de manejo aprobado por CONAF"
+    },
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Presentar documento específico de tratamiento de residuos forestales y plan de prevención/presupresión/combate de incendios",
+     "cita": "El Titular deberá presentar un documento específico con el Plan y Programa de tratamiento de Residuos Forestales, y un Plan de prevención, presupresión y combate contra Incendios Forestales"
+    },
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Presentar documento específico de tratamiento de residuos forestales y plan de prevención/presupresión/combate de incendios",
+     "cita": "El Titular deberá presentar un documento específico con el Plan y Programa de tratamiento de Residuos Forestales, y un Plan de prevención, presupresión y combate contra Incendios Forestales"
+    }
+   ]
+  },
+  {
+   "titulo": "Plan de cumplimiento normativo",
+   "componente": "general",
+   "pregunta": "¿El plan de cumplimiento normativo identifica y acredita el cumplimiento de todas las normas forestales y de tutela de la naturaleza?",
+   "que_revisar": "Listado de normas forestales y de tutela, acreditación de cumplimiento.",
+   "senales_de_alerta": "Normas no identificadas o sin acreditación de cumplimiento.",
+   "normas": "Ley 19.300; normas forestales",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Todos los proyectos",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Energia"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Complementar identificación de normativa ambiental aplicable y verificar/ampliar forma de cumplimiento",
+     "cita": "Se requiere al Titular complementar la identificación de la Normativa Ambiental aplicable, verificar y ampliar la forma de cumplimiento y su aplicación respecto del Proyecto"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Incorporar D.S. N°2/2024 MMA (clasificación de especies) al Plan de Cumplimiento.",
+     "cita": "D.S. Nº 2 del Ministerio del Medio Ambiente de 2024. Que aprueba y oficializa clasificación de especies según estado de conservación, decimonoveno proceso."
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Analizar deber de tutela de la naturaleza (art. 19° Constitución; literal p art. 2 Ley 19.300) en contexto de Subestación en área protegida.",
+     "cita": "no se hace mayor análisis respecto del deber del Estado de 'Tutelar la preservación de la naturaleza', considerando la conceptualización de este deber contenido en el literal p) del Artículo 2º de la Ley 19.300"
+    }
+   ]
+  },
+  {
+   "titulo": "Sinergias y efectos acumulativos",
+   "componente": "general",
+   "pregunta": "¿El análisis considera sinergias y efectos acumulativos con otros proyectos similares?",
+   "que_revisar": "Sinergias y efectos acumulativos con proyectos similares en la zona.",
+   "senales_de_alerta": "Sin análisis de acumulación, sin consideración de proyectos vecinos.",
+   "normas": "Ley 19.300; normativa de evaluación ambiental",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos de energía y otros en zonas con múltiples proyectos",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Energia"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "2",
+     "resumen": "Considerar el efecto sinérgico y/o acumulativo con otros proyectos similares, especialmente en paisaje y avifauna.",
+     "cita": "el titular no se hace cargo de la observación de considerar el efecto sinérgico y/o acumulativo del proyecto con otros similares existentes"
+    },
+    {
+     "proyecto": "Parque Eólico Cuatro Vientos",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Incluir en el análisis de sinergia los proyectos de mayor relevancia (líneas AT, parques eólicos y PMGD Villa Alegre)",
+     "cita": "los proyectos de mayor relevancia son las líneas eléctricas de Alta Tensión que cruzan el territorio, además de los proyectos de parques eólicos como Aurora, Lagos del Sur, Llanquihue, y otros cercanos como Loma Verde y Puelche Sur"
+    },
+    {
+     "proyecto": "EIA Nueva S/E seccionadora Nva Lagunas y nueva Linea 2x500 kV Nueva Lagunas - Ki",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Considerar efecto sinérgico/acumulativo con otros proyectos similares; énfasis en paisaje y avifauna.",
+     "cita": "se solicita que el titular considere el efecto sinérgico y/o acumulativo de este proyecto con la presencia de otros proyectos similares en toda su extensión"
+    }
+   ]
+  },
+  {
+   "titulo": "Consistencia con respuestas a interesados",
+   "componente": "general",
+   "pregunta": "¿Las respuestas a los interesados sobre flora y vegetación son consistentes con las observaciones del organismo?",
+   "que_revisar": "Respuestas a interesados vs observaciones del organismo, coherencia de flora/vegetación.",
+   "senales_de_alerta": "Respuestas inconsistentes con observaciones, contradicciones.",
+   "normas": "Ley 19.300; normativa de participación ciudadana",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Proyectos en evaluación ambiental con participación ciudadana",
+   "observaciones": 4,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Rectificar respuesta a interesados sobre ubicación de sectores de reforestación (respuesta 71).",
+     "cita": "En relación a la respuesta 71 de la Adenda complementaria y la respuesta a las observaciones 2 y 7, del Anexo 32, relativas a la ubicación de los sectores de reforestación... se solicita rectificar la respuesta a los interesados."
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Rectificar/complementar respuesta a interesados sobre medidas de mitigación y compensación (respuestas 74 y 96).",
+     "cita": "En relación a las respuestas 74 y 96 de la Adenda complementaria... relativas a las medidas de mitigación y compensación... se solicita rectificar y/o complementar la respuesta a los interesados..."
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Rectificar/complementar respuesta a interesados sobre pertinencia de medidas y técnicas (respuesta 75).",
+     "cita": "En relación a la respuesta 75 de la Adenda complementaria... relativas a la pertinencia de las medidas de mitigación y compensación propuestas, y a las técnicas a emplear... se solicita rectificar y/o complementar la respuesta a los interes"
+    }
+   ]
+  },
+  {
+   "titulo": "Vialidad y caminos",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿Todos los caminos nuevos están contemplados en la descripción y cartografía del proyecto?",
+   "que_revisar": "Caminos nuevos en descripción y cartografía, alineamiento con obras de transporte.",
+   "senales_de_alerta": "Caminos no descritos o no cartografiados, inconsistencias entre descripción y planos.",
+   "normas": "Ley 19.300; normativa de vialidad",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, portuaria y obras viales",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Caminos nuevos en Anexo 14/21 no contemplados en Layout_jun_24.kmz ni figuras Anexo 28.",
+     "cita": "La Cartografía Digital del Anexo_14 APENDICE 3, el Anexo_14_APENDICE_4 y el APÉNDICE 1 Cartografía del Anexo 21, incluyen obras correspondientes a la construcción de caminos nuevos que no están contemplados en el archivo 'Layout_jun_24.kmz'"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Incorporar caminos interiores en evaluación de fragmentación (sector oeste Canal Contorno Bajo Sur).",
+     "cita": "La figura 11 del informe de experto no considera la intervención directa ni la alteración de hábitat causada por los 'caminos internos'. Se solicita incorporar la intervención de los caminos interiores en la evaluación."
+    }
+   ]
+  },
+  {
+   "titulo": "Suelo y erosión",
+   "componente": "suelo",
+   "pregunta": "¿La susceptibilidad del suelo y el estudio de erosión consideran todas las fases y sectores del proyecto?",
+   "que_revisar": "Susceptibilidad del suelo, estudio de erosión por fases y sectores.",
+   "senales_de_alerta": "Estudios incompletos, erosión no evaluada por fases.",
+   "normas": "Ley 19.300; normativa de suelo y erosión",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con movimiento de suelo",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Energia"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Parque Fotovoltaico Cristaria Solar",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Considerar susceptibilidad de suelo en las tres fases",
+     "cita": "se solicita que la susceptibilidad de afectación se considere para las tres fases del Proyecto"
+    },
+    {
+     "proyecto": "Parque Fotovoltaico Cristaria Solar",
+     "sector": "Energia",
+     "ronda": "1",
+     "resumen": "Reconsiderar estudio de erosión y señalar sectores afectados",
+     "cita": "se solicita al proponente reconsiderar un estudio de erosión en terreno"
+    }
+   ]
+  },
+  {
+   "titulo": "Aguas superficiales",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El proyecto detalla por sector los recursos hídricos, procedencia y calidad para riego?",
+   "que_revisar": "Recursos hídricos por sector, procedencia y calidad para riego.",
+   "senales_de_alerta": "Sin detalle por sector, procedencia o calidad no justificadas.",
+   "normas": "Ley 19.300; normativa de aguas",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con riego o uso de agua",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Detallar para cada sector a regar recursos hídricos, procedencia y calidad del agua para establecimiento y mantención",
+     "cita": "se requiere clarificar y complementar, ya que para distintos requerimientos se señalan volúmenes agua, derechos y procedencia distintos"
+    }
+   ]
+  }
+ ]
+}

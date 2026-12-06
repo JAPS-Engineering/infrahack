@@ -1,0 +1,966 @@
+{
+ "entidad": "SEREMI Energia",
+ "estadisticas": {
+  "observaciones": 49,
+  "proyectos_con_observaciones": 14,
+  "proyectos_analizados": 30,
+  "obs_por_proyecto": 3.5,
+  "por_ronda": {
+   "1": 47,
+   "2": 2
+  },
+  "gravedad": {
+   "media": 32,
+   "baja": 17
+  },
+  "pct_reiteracion": 0,
+  "componentes": [
+   [
+    "energia_cambio_climatico",
+    38
+   ],
+   [
+    "general",
+    8
+   ],
+   [
+    "vialidad_transporte",
+    1
+   ],
+   [
+    "residuos_sustancias",
+    1
+   ],
+   [
+    "calidad_aire",
+    1
+   ]
+  ],
+  "capitulos": [
+   [
+    "descripcion_proyecto",
+    41
+   ],
+   [
+    "linea_base",
+    4
+   ],
+   [
+    "ppdr",
+    3
+   ],
+   [
+    "normativa",
+    1
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    49
+   ]
+  ],
+  "normas": [
+   [
+    "DS 298/2005",
+    2
+   ],
+   [
+    "DS 160/2008",
+    1
+   ],
+   [
+    "DS 101/2013",
+    1
+   ],
+   [
+    "DS 138/2016",
+    1
+   ],
+   [
+    "DS 34/2019",
+    1
+   ],
+   [
+    "DS 109",
+    1
+   ],
+   [
+    "DS 08",
+    1
+   ],
+   [
+    "DS 109 art. 13",
+    1
+   ],
+   [
+    "Reglamento del SEIA art. 15",
+    1
+   ],
+   [
+    "Política Energética 2050",
+    1
+   ],
+   [
+    "PRMS art. 8.4.3",
+    1
+   ],
+   [
+    "DS N° 298, de 2005, del Ministerio de Economía, Fomento y Reconstrucción",
+    1
+   ]
+  ],
+  "obras": [
+   [
+    "línea de transmisión 23 kV",
+    8
+   ],
+   [
+    "grupos electrógenos",
+    5
+   ],
+   [
+    "línea de transmisión",
+    4
+   ],
+   [
+    "línea de transmisión 66 kV",
+    4
+   ],
+   [
+    "consumo de electricidad",
+    2
+   ],
+   [
+    "líneas de alta tensión",
+    1
+   ],
+   [
+    "líneas de transmisión",
+    1
+   ],
+   [
+    "suministro de combustible",
+    1
+   ],
+   [
+    "líneas de transmisión eléctrica",
+    1
+   ],
+   [
+    "obras de ampliación instalaciones eléctricas",
+    1
+   ],
+   [
+    "mantenimiento y retiro de líneas de transmisión",
+    1
+   ],
+   [
+    "plan de cumplimiento de normativa",
+    1
+   ]
+  ],
+  "pas": []
+ },
+ "cobertura_pct": 100,
+ "checklist": [
+  {
+   "titulo": "Certificación de Aprobación grupos electrógenos <500 kW",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿Los grupos electrógenos nuevos de potencia inferior a 500 kW cuentan con Certificación de Aprobación vigente?",
+   "que_revisar": "El EIA debe listar los grupos electrógenos nuevos <500 kW y adjuntar o acreditar la Certificación de Aprobación vigente de cada uno.",
+   "senales_de_alerta": "Ausencia de certificación; mención de equipos nuevos sin respaldo normativo; equipos <500 kW no listados.",
+   "normas": "Reglamento de Seguridad de Instalaciones Eléctricas",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con generación propia menor a 500 kW",
+   "observaciones": 4,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Grupos electrógenos <500 kW nuevos deben contar con Certificación de Aprobación",
+     "cita": "Los grupos electrógenos de potencia inferior de 500 Kw, en caso de ser nuevo, deberá contar con su correspondiente Certificación de Aprobación emitida por un Organismo de Certificación autorizado"
+    },
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Grupos electrógenos inferiores a 500 kW nuevos deben contar con Certificación de Aprobación.",
+     "cita": "Los grupos electrógenos de potencia inferior de 500 Kw, en caso de ser nuevo, deberá contar con su correspondiente Certificación de Aprobación"
+    },
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Los grupos electrógenos nuevos de potencia inferior a 500 kW deben contar con Certificación de Aprobación.",
+     "cita": "Los grupos electrógenos de potencia inferior de 500 Kw, en caso de ser nuevo, deberá contar con su correspondiente Certificación de Aprobación emitida por un Organismo de Certificación autorizado por esta Superintendencia"
+    }
+   ]
+  },
+  {
+   "titulo": "Características técnicas de líneas de transmisión",
+   "componente": "general",
+   "pregunta": "¿La descripción del proyecto detalla las características técnicas principales de las líneas de transmisión (tensión, capacidad, longitud, estructuras, franja de seguridad y conexión), de forma consistente entre capítulos?",
+   "que_revisar": "El EIA debe presentar características técnicas completas de las líneas proyectadas (tensión, longitud, estructuras, circuitos, conexión) consistentes en todos los capítulos.",
+   "senales_de_alerta": "Inconsistencias entre capítulos; longitud declarada no uniforme; datos técnicos ausentes.",
+   "normas": "Reglamento de Seguridad de Instalaciones Eléctricas",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con líneas de transmisión",
+   "observaciones": 4,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Detalle de características generales de la Línea de Transmisión Eléctrica (tensión, frecuencia, capacidad, neutro, longitud, estructuras, franja de seguridad, conexión).",
+     "cita": "Se solicita un mayor detalle de las características generales de la Línea de Transmisión Eléctrica, tal como se indica en la siguiente tabla"
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Mayor detalle de características generales de la Línea de transmisión eléctrica 23 kV para estación EB-5A",
+     "cita": "se solicita un mayor detalle de las características generales de la Línea de transmisión eléctrica 23 KV para estación EB-5A"
+    },
+    {
+     "proyecto": "Modernización Fundición HVL - Paipote",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Esclarecer longitud de la línea de transmisión 110 kV y dar antecedentes técnicos de línea y estructuras de soporte",
+     "cita": "se solicita al titular esclarecer la longitud de ésta... proporcionar mayores antecedentes técnicos propios de la línea de transmisión eléctrica y de las estructuras de soporte a utilizar (postes)."
+    }
+   ]
+  },
+  {
+   "titulo": "Seguridad de combustibles e instalaciones eléctricas",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿El suministro y almacenamiento de combustibles y las obras eléctricas (alta, media y baja tensión) cumplen el reglamento de seguridad vigente?",
+   "que_revisar": "El EIA debe demostrar el cumplimiento del reglamento de seguridad para combustibles líquidos, instalaciones de alta/media tensión y consumo en baja tensión.",
+   "senales_de_alerta": "Ausencia de análisis de seguridad de combustibles o instalaciones; mención genérica sin respaldo normativo.",
+   "normas": "Reglamento de Seguridad de Instalaciones Eléctricas",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con almacenamiento de combustible o instalaciones eléctricas",
+   "observaciones": 4,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Suministro de combustible debe cumplir reglamento de seguridad de combustibles",
+     "cita": "debe considerar el cumplimiento de: D.S. Nº160 de 2008... Reglamento de Seguridad para las Instalaciones y Operaciones de Producción y Refinación, Transporte, Almacenamiento, Distribución y Abastecimiento de Combustibles Líquidos"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Construcción de 9 LTE debe cumplir Reglamento de Seguridad de Instalaciones Eléctricas DS 109",
+     "cita": "Reglamento de Seguridad de las Instalaciones Eléctricas -Decreto 109. Este Decreto incluye 17 pliegos técnicos y aplica a redes de Alta, media tensión"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Obras de ampliación deben cumplir Reglamento de Seguridad de Instalaciones de Consumo DS 08",
+     "cita": "Reglamento de Seguridad de las Instalaciones de Consumo de Energía Eléctrica- Decreto 08. Este Decreto incluye 19 pliegos técnicos y aplica a Instalaciones de consumo en baja tensión"
+    }
+   ]
+  },
+  {
+   "titulo": "Compatibilidad con política energética nacional",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿El proyecto es compatible con las políticas públicas nacionales evaluadas estratégicamente y el análisis de la Política Energética Nacional 2050 refleja la versión actualizada y la relación con sus objetivos?",
+   "que_revisar": "El EIA debe analizar la compatibilidad con la política energética nacional vigente (versión actualizada) y con las modificaciones/aclaraciones de la Adenda.",
+   "senales_de_alerta": "Análisis desactualizado; ausencia de relación con objetivos de la política; no considera modificaciones de la Adenda.",
+   "normas": "Política Energética Nacional 2050",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos energéticos",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Analizar compatibilidad del sistema eléctrico propuesto con los pilares de la Política Energética 2050.",
+     "cita": "se solicita al titular analizar la compatibilidad del sistema eléctrico propuesto con los pilares contenidos en la PE 2050"
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Actualizar el análisis de la Política Energética Nacional 2050 a la versión 2022.",
+     "cita": "el análisis de Política Energética Nacional 2050 se encuentra desactualizado... se solicita al Titular realizar análisis sobre la relación del proyecto con los objetivos de la Política Energética Nacional 2050 en su versión actualizada del "
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Actualizar análisis de la Política Energética Nacional 2050 (versión 2022) considerando modificaciones y aclaraciones de la Adenda.",
+     "cita": "Se solicita al Titular actualizar el análisis de la Política Energética Nacional 2050 en su versión 2022, en consideración a las modificaciones y aclaraciones que se realizarán al Proyecto en la ADENDA."
+    }
+   ]
+  },
+  {
+   "titulo": "Línea de base: infraestructura energética",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿La línea de base incorpora la totalidad de la infraestructura energética del área de influencia, distinguiendo claramente la infraestructura de transporte de la energética, y se indica el área de tendido de cables?",
+   "que_revisar": "El EIA debe incorporar toda la infraestructura energética del área de influencia, distinguir transporte vs energética y detallar áreas de tendido de cables (ubicación y superficie).",
+   "senales_de_alerta": "Infraestructura energética omitida; transporte y energía mezclados; áreas de tendido sin detalle.",
+   "normas": "",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Proyectos con infraestructura energética en área de influencia",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Distinguir infraestructura de transporte e infraestructura energética; revisar antecedentes del sistema de transmisión en IDE de Energía",
+     "cita": "se solicita hacer la distinción entre la infraestructura de transporte y la infraestructura energética identificada en el documento"
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ajustar figuras de infraestructura energética incorporando el tramo aéreo de la línea en el área STP",
+     "cita": "se solicita ajustar las figuras incorporando el tramo aéreo de la línea en el área STP"
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar áreas destinadas al tendido de cables eléctricos, ubicación y superficie",
+     "cita": "Respecto del tendido de cables eléctricos, señalar las áreas destinadas para esta actividad, su ubicación y superficie."
+    }
+   ]
+  },
+  {
+   "titulo": "Medidas de eficiencia energética",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿El proyecto evalúa e implementa medidas de eficiencia energética en toda la operación?",
+   "que_revisar": "El EIA debe incluir un programa de eficiencia energética aplicable a toda la operación del proyecto.",
+   "senales_de_alerta": "Ausencia de medidas de eficiencia; mención superficial sin metas ni acciones.",
+   "normas": "Política Energética Nacional",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Todos los proyectos",
+   "observaciones": 2,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar e implementar medidas de eficiencia energética en toda la operación",
+     "cita": "es importante evaluar e implementar medidas que permiten hacer más eficiente el consumo de energía en toda la operación"
+    },
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar e implementar medidas de eficiencia en consumo de energía.",
+     "cita": "se evalúen e implementen medidas que permitan hacer más eficiente el consumo de energía en toda la operación"
+    }
+   ]
+  },
+  {
+   "titulo": "Líneas de transmisión existentes con RCA",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿El proyecto identifica y considera en la línea base las líneas de transmisión existentes con RCA que modificarán su trazado, y describe los procedimientos de coordinación y planes de contingencia asociados?",
+   "que_revisar": "El EIA debe identificar las líneas existentes con RCA afectadas, justificar su inclusión o no en la línea base, y describir coordinación y contingencias para la relocalización.",
+   "senales_de_alerta": "Líneas existentes sin mención en la línea base; ausencia de plan de contingencia para relocalización; trazado modificado no justificado.",
+   "normas": "Reglamento de Seguridad de Instalaciones Eléctricas; RCA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos mineros con líneas de transmisión existentes",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Informar procedimientos de relocalización de líneas AT, coordinaciones y planes de contingencia",
+     "cita": "se solicita informar sobre los procedimientos correspondientes inherentes a este tipo de faenas, como ser coordinaciones entre empresas, y con la Autoridad, y planes de contingencia asociados, entre otros."
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar la no inclusión de la línea 1x110 kV Cardones-Refugio en la línea base",
+     "cita": "se solicita justificar la no inclusión de la Línea 1x110 kV Cardones - Refugio (Maricunga), la cual deberá modificar cierta parte de su actual trazado, ubicado en el sector Mina."
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Informar si las otras dos líneas eléctricas cuentan con RCA y considerarlas si es así",
+     "cita": "se solicita informar si las otras dos líneas eléctricas que modificarán sus trazados cuentan con RCA. De contar con RCA, se debe hacer la misma consideración del punto anterior."
+    }
+   ]
+  },
+  {
+   "titulo": "Torres/postes: número, tipo y UTM",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿El EIA estima el número y tipo de torres/postes, sus características y la localización UTM de los vértices del trazado, distinguiendo tramos subterráneos, en túnel y aéreos?",
+   "que_revisar": "El EIA debe estimar número/tipo de torres o postes, características y coordenadas UTM de los vértices, diferenciando tramos subterráneos, en túnel y aéreos.",
+   "senales_de_alerta": "Ausencia de estimación de torres/postes; vértices sin UTM; tramos sin distinción.",
+   "normas": "",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con líneas de transmisión aéreas/subterráneas",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Estimar número de torres por tipo, características y localización UTM de vértices del trazado 66 kV",
+     "cita": "Estimar el número de torres requeridas según tipo (suspensión y anclaje), las características de las torres, así como la localización geográfica aproximada de los vértices del trazado en coordenadas UTM"
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Estimar número de postes por tipo, características y localización UTM de vértices del trazado 23 kV",
+     "cita": "Estimar el número de postes requeridos según tipo (suspensión y anclaje), las características de los postes, así como la localización geográfica aproximada de los vértices del trazado en coordenadas UTM"
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar coordenadas UTM de vértices, distinguiendo tramo subterráneo/soterrado, túnel y aéreo",
+     "cita": "Indicar las coordenadas UTM de los vértices considerados, haciendo la distinción entre el tramo subterráneo/soterrado, en túnel y aéreo"
+    }
+   ]
+  },
+  {
+   "titulo": "Proyectos interregionales: nivel central",
+   "componente": "general",
+   "pregunta": "¿Para proyectos interregionales, el oficio de respuesta al EIA emana del nivel central del organismo competente?",
+   "que_revisar": "El EIA debe acreditar que, si el proyecto es interregional, la respuesta emana del nivel central del ministerio competente.",
+   "senales_de_alerta": "Proyecto interregional con respuesta de nivel regional; ausencia de acreditación.",
+   "normas": "",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Proyectos interregionales",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Proyecto interregional: la respuesta al EIA emanará desde el nivel central del Ministerio de Energía",
+     "cita": "Por ser un proyecto interregional, el oficio de respuesta a este Estudio de Evaluación Ambiental emanará desde el nivel central del Ministerio de Energía"
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "El oficio de respuesta al proyecto interregional debe emanar desde el nivel central del Ministerio de Energía.",
+     "cita": "Por ser un proyecto interregional, el oficio de respuesta emanará desde el nivel central del Ministerio de Energía."
+    }
+   ]
+  },
+  {
+   "titulo": "Conductor de línea de transmisión",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿El EIA indica las características técnicas del conductor (material, diámetro, tensión de ruptura)?",
+   "que_revisar": "El EIA debe indicar material, diámetro y tensión de ruptura del conductor de la línea de transmisión.",
+   "senales_de_alerta": "Conductor sin especificar; datos técnicos ausentes.",
+   "normas": "",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con líneas de transmisión",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar características del conductor (material, diámetro externo, tensión de ruptura) de la línea 66 kV",
+     "cita": "Indicar las características del conductor, incluyendo material, diámetro externo, y tensión de ruptura, entre otros"
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Precisar características técnicas del conductor de la línea 23 kV entre S/E Confluencia y estación de bombeo",
+     "cita": "Precisar las características técnicas del conductor, incluyendo material, diámetro externo, y tensión de ruptura, entre otros"
+    }
+   ]
+  },
+  {
+   "titulo": "Suministro eléctrico de actividades con generadores propios",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿La descripción del proyecto detalla el suministro eléctrico de todas las actividades que cuentan con equipos generadores propios, incluyendo su consideración en el apartado de combustible?",
+   "que_revisar": "El EIA debe detallar el suministro eléctrico de todas las actividades con equipos generadores propios y verificar que estén contemplados en energía y combustible.",
+   "senales_de_alerta": "Actividades con generadores no consideradas en energía/combustible; suministro no detallado.",
+   "normas": "",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Proyectos con actividades con generación propia",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Modificación Fase de Cierre Pascua Lama",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Complementar información sobre suministro eléctrico de monitoreo y bombeo de líneas de pozos 1, 2 y 4 y confirmar si sus generadores están considerados en el punto 1.7.10.4 Combustible.",
+     "cita": "se solicita al titular complementar y detallar información respecto al suministro eléctrico de las actividades individualizadas como Monitoreo y Bombeo de las Líneas de Pozos 1, 2 y 4"
+    },
+    {
+     "proyecto": "Modificación Fase de Cierre Pascua Lama",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Complementar y detallar el suministro eléctrico de las actividades de monitoreo y bombeo de las líneas de pozos 1, 2 y 4, y confirmar si sus equipos se consideran en el punto 1.7.10.4 Combustible.",
+     "cita": "se solicita al titular complementar y detallar información respecto al suministro eléctrico de las actividades individualizadas como Monitoreo y Bombeo de las Líneas de Pozos 1, 2 y 4, dado que refieren sus propios equipos generadores y con"
+    }
+   ]
+  },
+  {
+   "titulo": "Mantenimiento y retiro de líneas eléctricas",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿El mantenimiento y retiro de líneas eléctricas considera lo dispuesto en el artículo 13 del reglamento de seguridad de instalaciones eléctricas?",
+   "que_revisar": "El EIA debe describir las disposiciones de mantenimiento y retiro de líneas eléctricas conforme al artículo 13 del reglamento.",
+   "senales_de_alerta": "Ausencia de plan de mantenimiento/retiro; incumplimiento del artículo 13.",
+   "normas": "Reglamento de Seguridad de Instalaciones Eléctricas, art. 13",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con líneas eléctricas existentes o nuevas",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Mantenimiento y retiro de líneas de transmisión debe considerar artículo 13 DS 109",
+     "cita": "En relación con lo descrito en punto 7.5.2.1.5 Mantenimiento de líneas eléctricas y lo indicado en correlación al retiro de LTE, tener presente el Artículo 13 del Reglamento de Seguridad de las Instalaciones Eléctricas - DS 109"
+    }
+   ]
+  },
+  {
+   "titulo": "Plan de cumplimiento legislación ambiental",
+   "componente": "general",
+   "pregunta": "¿El titular acredita la respuesta a las observaciones del organismo técnico asociado en el plan de cumplimiento de la legislación ambiental?",
+   "que_revisar": "El EIA debe acreditar la respuesta formal a las observaciones del organismo técnico y su incorporación en el plan de cumplimiento.",
+   "senales_de_alerta": "Ausencia de plan de cumplimiento; respuesta a observaciones no acreditada.",
+   "normas": "Ley N° 19.300",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Proyectos con organismo técnico asociado",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Dar respuesta a lo solicitado por SERNAGEOMIN en plan de cumplimiento de normativa ambiental",
+     "cita": "El titular deberá dar respuesta a lo solicitado por nuestro organismo técnico asociado (SERNAGEOMIN)"
+    }
+   ]
+  },
+  {
+   "titulo": "Descripción de la planta de generación",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿La descripción del proyecto detalla la capacidad, disposición y características de la planta de generación eléctrica?",
+   "que_revisar": "El EIA debe detallar capacidad, disposición y características técnicas de la planta de generación.",
+   "senales_de_alerta": "Descripción incompleta o genérica de la planta; ausencia de capacidad/características.",
+   "normas": "Reglamento de Seguridad de Instalaciones Eléctricas",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con planta de generación",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Proveer información detallada de la planta de generación eléctrica (28 MW) y lámina con disposición general de generadores.",
+     "cita": "se solicita al titular proveer información con mayor detalle respecto a la planta de generación eléctrica que presenta con capacidad máxima de 28 MW y lámina con disposición general de los generadores eléctricos"
+    }
+   ]
+  },
+  {
+   "titulo": "Subestaciones y tap off: coordenadas y superficie",
+   "componente": "general",
+   "pregunta": "¿El proyecto especifica coordenadas, superficie y geolocalización de las subestaciones y tap off existentes?",
+   "que_revisar": "El EIA debe indicar coordenadas, superficie y ubicación geográfica de subestaciones y tap off existentes.",
+   "senales_de_alerta": "Ausencia de coordenadas o superficies; subestaciones sin geolocalización.",
+   "normas": "",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Proyectos con subestaciones/tap off",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Especificar coordenadas, superficie y geolocalización del Tap Off existente",
+     "cita": "se solicita especificar las coordenadas de localización y superficie respectiva. Igualmente indicar la geolocalización del Tap Off existente"
+    }
+   ]
+  },
+  {
+   "titulo": "Relación líneas internas vs propuestas",
+   "componente": "general",
+   "pregunta": "¿El proyecto explica la relación entre líneas internas previamente calificadas y la línea/subestaciones propuestas?",
+   "que_revisar": "El EIA debe explicar cómo se relacionan las líneas internas calificadas con la línea/subestaciones propuestas.",
+   "senales_de_alerta": "Ausencia de explicación de la relación; líneas internas no consideradas.",
+   "normas": "",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con líneas internas calificadas",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Relacionar líneas internas evaluadas con la línea de 66 kV y subestaciones propuestas",
+     "cita": "Señalar cómo se relacionan las líneas internas anteriormente evaluadas en los proyectos que ya cuentan con calificación ambiental, con la línea que se pretende desarrollar de 66 kV y las subestaciones propuestas"
+    }
+   ]
+  },
+  {
+   "titulo": "Resguardo de líneas existentes atravesadas",
+   "componente": "general",
+   "pregunta": "¿El proyecto describe las medidas de resguardo para líneas de transmisión existentes atravesadas?",
+   "que_revisar": "El EIA debe describir medidas de resguardo para líneas existentes atravesadas por el proyecto.",
+   "senales_de_alerta": "Ausencia de medidas de resguardo; líneas atravesadas sin protección.",
+   "normas": "",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos que atraviesan líneas existentes",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Describir medidas para resguardar operación y mantenimiento de línea 220 kV Encuentro-Lagunas",
+     "cita": "Se solicita describir qué medidas contempla el proyecto, que permitan el resguardo para su operación y mantenimiento"
+    }
+   ]
+  },
+  {
+   "titulo": "Archivo geográfico kmz/kml",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿El EIA incluye un archivo geográfico (kmz/kml) que permita visualizar con claridad las obras del proyecto?",
+   "que_revisar": "El EIA debe incluir archivo geográfico kmz/kml con las obras del proyecto claramente visualizables.",
+   "senales_de_alerta": "Ausencia de archivo geográfico; obras no visualizables.",
+   "normas": "",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Proyectos con obras lineales o extensas",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir archivo kmz/kml con las obras, líneas de 66 kV y 23 kV y ampliaciones de subestaciones",
+     "cita": "Se solicita incorporar un archivo en formato kmz/kml que permita visualizar con claridad las obras del Proyecto"
+    }
+   ]
+  },
+  {
+   "titulo": "Faja de seguridad de líneas",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿El EIA indica el ancho de la faja de seguridad de las líneas de transmisión, conforme a la normativa aplicable?",
+   "que_revisar": "El EIA debe indicar el ancho de la faja de seguridad de las líneas conforme a la normativa aplicable.",
+   "senales_de_alerta": "Faja de seguridad no indicada; ancho no conforme.",
+   "normas": "Reglamento de Seguridad de Instalaciones Eléctricas",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con líneas de transmisión",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar ancho de faja de seguridad estimada para la línea 66 kV (PRMS art. 8.4.3: 14 m)",
+     "cita": "Indicar el ancho de la faja de seguridad estimada para esta obra. Como dato de la causa, el artículo 8.4.3 del PRMS establece una faja de protección de 14 m de ancho total para líneas de 66 kV"
+    }
+   ]
+  },
+  {
+   "titulo": "Circuito simple o doble",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿El EIA aclara si la línea de transmisión es de circuito simple o doble?",
+   "que_revisar": "El EIA debe aclarar si la línea es de circuito simple o doble.",
+   "senales_de_alerta": "Circuito no especificado.",
+   "normas": "",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Proyectos con líneas de transmisión",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar si el tramo aéreo 23 kV para área STP es de circuito simple o doble",
+     "cita": "se solicita aclarar si se consideran líneas de circuito simple o doble"
+    }
+   ]
+  },
+  {
+   "titulo": "Huellas de acceso",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El EIA aclara si se requieren huellas de acceso al área de emplazamiento de los postes de la línea de transmisión?",
+   "que_revisar": "El EIA debe aclarar si se requieren huellas de acceso y su trazado/características.",
+   "senales_de_alerta": "Ausencia de aclaración sobre huellas de acceso.",
+   "normas": "",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Proyectos con líneas aéreas en terrenos de difícil acceso",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar si se requieren habilitar huellas de acceso al área de emplazamiento de los postes STP",
+     "cita": "se solicita aclarar si se requieren habilitar huellas de acceso al área de emplazamiento de los postes que se proyecta utilizar"
+    }
+   ]
+  },
+  {
+   "titulo": "Método constructivo tramo subterráneo",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿El EIA precisa el método constructivo y diagrama de zanjas del tramo subterráneo de la línea de transmisión?",
+   "que_revisar": "El EIA debe precisar el método constructivo y el diagrama de zanjas del tramo subterráneo.",
+   "senales_de_alerta": "Ausencia de método constructivo o diagrama de zanjas.",
+   "normas": "",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con tramos subterráneos",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Precisar método constructivo y diagrama de zanjas del tramo subterráneo/soterrado 23 kV STP",
+     "cita": "se solicita precisar el método constructivo, incluyendo diagrama de las zanjas donde se establecerá el conductor"
+    }
+   ]
+  },
+  {
+   "titulo": "Figuras: resolución y emplazamiento",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿Las figuras del EIA presentan resolución suficiente para identificar el emplazamiento de las obras respecto de las existentes?",
+   "que_revisar": "El EIA debe presentar figuras de resolución suficiente que identifiquen el emplazamiento de las obras respecto de las existentes.",
+   "senales_de_alerta": "Figuras de baja resolución; emplazamiento no identificable.",
+   "normas": "",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Todos los proyectos",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar Figura C1-37 con mejor resolución para identificar emplazamiento de obras respecto de obras existentes",
+     "cita": "Se solicita presentar con mejor resolución la Figura C1-37 “Obras suministro eléctrico Los Bronces Subterráneo”"
+    }
+   ]
+  },
+  {
+   "titulo": "Ampliaciones de subestaciones",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿El EIA detalla el área de emplazamiento de las ampliaciones de subestaciones existentes?",
+   "que_revisar": "El EIA debe detallar el área de emplazamiento de las ampliaciones de subestaciones existentes.",
+   "senales_de_alerta": "Ampliaciones sin área de emplazamiento definida.",
+   "normas": "",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con ampliación de subestaciones",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Detalle del área donde se emplazarán los dos nuevos paños de la S/E Confluencia",
+     "cita": "se solicita presentar detalle del área donde se emplazarán los dos nuevos paños de la S/E Confluencia"
+    }
+   ]
+  },
+  {
+   "titulo": "Residuos de infraestructura de apoyo",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El proyecto contempla un plan de mantención, limpieza y tratamiento de los residuos generados por su infraestructura de apoyo a la operación?",
+   "que_revisar": "El EIA debe incluir un plan de mantención, limpieza y tratamiento de residuos de la infraestructura de apoyo a la operación.",
+   "senales_de_alerta": "Ausencia de plan de residuos de infraestructura de apoyo.",
+   "normas": "",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con infraestructura de apoyo",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir plan de mantención, limpieza y tratamiento de residuos del sistema termo solar.",
+     "cita": "se debe contar con un plan de mantención, limpieza y tratamiento de los residuos que pueden generarse de este sistema termo solar."
+    }
+   ]
+  },
+  {
+   "titulo": "Tabla de grupos electrógenos",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿Se detallan en una tabla la cantidad, caracterización técnica y destino de uso de los grupos electrógenos considerados?",
+   "que_revisar": "El EIA debe presentar una tabla con cantidad, caracterización técnica y destino de uso de los grupos electrógenos.",
+   "senales_de_alerta": "Ausencia de tabla; grupos electrógenos sin caracterización o destino.",
+   "normas": "",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con grupos electrógenos",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Modernización Fundición HVL - Paipote",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Consignar en tabla cantidad, caracterización técnica y destino de uso de grupos electrógenos (3,7 MW)",
+     "cita": "consignar información de los equipos generadores antes señalados detallando en una tabla la cantidad, caracterización técnica y destino de uso de dichos grupos electrógenos."
+    }
+   ]
+  },
+  {
+   "titulo": "Emisiones: grupos electrógenos y NH3",
+   "componente": "calidad_aire",
+   "pregunta": "¿Las tablas de emisiones incorporan la cantidad de grupos electrógenos y se fundamenta la diferencia de emisiones (NH3) entre construcción y operación?",
+   "que_revisar": "El EIA debe incorporar la cantidad de grupos electrógenos en las tablas de emisiones y fundamentar las diferencias de emisiones (NH3) entre construcción y operación.",
+   "senales_de_alerta": "Emisiones sin grupos electrógenos; diferencias no fundamentadas.",
+   "normas": "",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con grupos electrógenos",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Modernización Fundición HVL - Paipote",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Consignar cantidad de grupos electrógenos en tablas de emisiones y fundamentar ausencia de NH3 en construcción",
+     "cita": "consignar en tabla 1-21 ... y tabla 1-40 ... la cantidad de grupos electrógenos a utilizar y fundamentar por qué en etapa de construcción dichos equipos no generan NH3 pero si en la fase de operación."
+    }
+   ]
+  },
+  {
+   "titulo": "Obras o acciones de terceros",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿El proyecto en calificación incluye obras o acciones de terceros? ¿Se justifica su inclusión y se aclara su relación con el proyecto?",
+   "que_revisar": "El EIA debe identificar obras/acciones de terceros, justificar su inclusión y aclarar su relación con el proyecto.",
+   "senales_de_alerta": "Obras de terceros sin justificación; relación no aclarada.",
+   "normas": "",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos que incluyen obras de terceros",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Consultar por qué se consideran en el proyecto partes, obras y acciones de un tercero (modificación del Oleoducto Hualpén hasta San Fernando de ENAP).",
+     "cita": "Se consulta al Titular por qué dentro del Proyecto en calificación se consideran partes, obras y acciones que corresponden a un tercero, específicamente se considera una modificación del Oleoducto Hualpén hasta San Fernando de ENAP Refinerí"
+    }
+   ]
+  }
+ ]
+}
