@@ -1,5 +1,7 @@
-import { useEffect, useRef, useState, type KeyboardEvent, type ReactNode } from 'react'
-import type { EnlaceApi, NodoApi } from '../../api/tipos'
+import { useCallback, useEffect, useMemo, useRef, useState, type KeyboardEvent, type ReactNode } from 'react'
+import type { EnlaceApi, NodoApi, Verbo } from '../../api/tipos'
+import { CAPAS_INICIALES } from './agrupacion'
+import { alternarCapa, ContextoCapas } from './capas'
 import type { EscenaGrafo } from './EscenaGrafo'
 import { ControlesGrafo } from './ControlesGrafo'
 import { masCercanoAlCentro, vecinoEnDireccion } from './teclado'
@@ -29,12 +31,16 @@ export function Grafo(p: Props) {
   const { escena, oculto } = useEscenaGrafo(lienzo, { proyecto: p.proyecto, nodos: p.nodos, enlaces: p.enlaces, animar: p.animar, alElegirDoc: p.alElegirDoc })
   const [pausa, setPausa] = useState(false)
   const [anuncio, setAnuncio] = useState('')
+  const [capas, setCapas] = useState<ReadonlySet<Verbo>>(CAPAS_INICIALES)
+  const alternar = useCallback((v: Verbo) => setCapas((c) => alternarCapa(c, v)), [])
+  const control = useMemo(() => ({ capas, alternar }), [capas, alternar])
   const { alEscena } = p
 
   useEffect(() => { alEscena?.(escena) }, [escena, alEscena])
   useEffect(() => { escena?.pausar(pausa || oculto) }, [escena, pausa, oculto])
   useEffect(() => { if (escena) escena.modoRevision = !!p.modoRevision }, [escena, p.modoRevision])
   useEffect(() => { if (escena) escena.recientes = !!p.recientes }, [escena, p.recientes])
+  useEffect(() => { escena?.fijarCapas(capas) }, [escena, capas])
   useEffect(() => {
     if (!escena) return
     escena.resaltar(p.resaltado ?? null)
@@ -46,7 +52,8 @@ export function Grafo(p: Props) {
     if (!n || !escena) return
     const rel = escena.relaciones(id).length
     const prob = p.problemasPorDoc?.get(id) ?? 0
-    const pags = n.faltante ? 'citado y no entregado' : `${n.paginas} ${n.paginas === 1 ? 'página' : 'páginas'}`
+    const pags = n.virtual ? `capítulo en ${n.partes?.length ?? 0} partes, Enter acerca sus partes`
+      : n.faltante ? 'citado y no entregado' : `${n.paginas} ${n.paginas === 1 ? 'página' : 'páginas'}`
     setAnuncio(`${n.nombre}, ${pags}, ${rel} ${rel === 1 ? 'relación' : 'relaciones'}${prob ? `, ${prob} ${prob === 1 ? 'problema' : 'problemas'}` : ''}`)
   }
 
@@ -62,7 +69,7 @@ export function Grafo(p: Props) {
         : masCercanoAlCentro(puntos, (el?.clientWidth ?? 0) / 2, (el?.clientHeight ?? 0) / 2)
       if (sig) { escena.foco = sig; anunciar(sig) }
     } else if (e.key === 'Enter' && escena.foco) {
-      e.preventDefault(); p.alElegirDoc(escena.foco)
+      e.preventDefault(); escena.elegir(escena.foco)
     } else if (e.key === 'Escape') {
       escena.foco = null; escena.encuadrar(); setAnuncio('Encuadre general')
     } else if (e.key === '+' || e.key === '=') escena.acercar(1.3)
@@ -77,7 +84,7 @@ export function Grafo(p: Props) {
       <p id="grafo-ayuda" className="sr">Flechas recorren los documentos por cercanía, Enter abre el documento en el lector,
         Esc vuelve al encuadre general, más y menos hacen zoom, cero encuadra todo.</p>
       <p className="sr" aria-live="polite">{anuncio}</p>
-      {p.children}
+      <ContextoCapas.Provider value={control}>{p.children}</ContextoCapas.Provider>
       <ControlesGrafo pausa={pausa} alPausa={() => setPausa((x) => !x)} alAcercar={() => escena?.acercar(1.3)}
         alAlejar={() => escena?.acercar(1 / 1.3)} alEncuadrar={() => escena?.encuadrar()} />
     </div>

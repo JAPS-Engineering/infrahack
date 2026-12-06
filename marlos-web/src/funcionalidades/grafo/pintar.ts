@@ -1,5 +1,7 @@
 /* Gramática visual del grafo (DESIGN.md 4.1 y 4.2; fuente: bocetos/grafo.js) dibujada en canvas. */
+import { factorCuenta } from './agrupacion'
 import { formaNodo, nodoDe, type EnlaceGrafo, type NodoGrafo } from './modelo'
+import type { Caja, Lado } from './etiquetas'
 import type { Paleta } from './paleta'
 
 export const DUR_NODO = 520
@@ -19,12 +21,23 @@ export function pintarNodo(ctx: CanvasRenderingContext2D, n: NodoGrafo, k: numbe
   ctx.save()
   ctx.globalAlpha = e.opacidad * t
   const forma = formaNodo(n)
-  if (forma === 'capitulo') {
+  if (forma === 'capitulo' || forma === 'centro') {
     ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fillStyle = pal.tinta; ctx.fill()
+    if (forma === 'centro') {
+      // segundo anillo fino: el capítulo viene en partes, que lo rodean como satélites
+      ctx.beginPath(); ctx.arc(x, y, r + 3.2, 0, Math.PI * 2); ctx.lineWidth = grosor(1, k); ctx.strokeStyle = pal.tinta3; ctx.stroke()
+    }
     ctx.fillStyle = pal.lienzo
     ctx.font = `700 ${Math.max(10, r * 0.72)}px ${pal.fuente}`
     ctx.textAlign = 'center'; ctx.textBaseline = 'middle'
     ctx.fillText(String(n.capitulo ?? ''), x, y + r * 0.04)
+  } else if (forma === 'parte') {
+    ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fillStyle = pal.tinta2; ctx.fill()
+    ctx.fillStyle = pal.lienzo
+    const sigla = n.sigla ?? ''
+    ctx.font = `700 ${Math.max(6, r * (sigla.length > 1 ? 0.72 : 0.9))}px ${pal.fuente}`
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle'
+    ctx.fillText(sigla, x, y + r * 0.04)
   } else if (forma === 'anexo' || forma === 'portada') {
     ctx.beginPath(); ctx.roundRect(x - r, y - r, 2 * r, 2 * r, 2.5)
     ctx.fillStyle = pal.superficie; ctx.fill()
@@ -38,9 +51,11 @@ export function pintarNodo(ctx: CanvasRenderingContext2D, n: NodoGrafo, k: numbe
   } else if (forma === 'apendice') {
     ctx.beginPath(); ctx.roundRect(x - r, y - r, 2 * r, 2 * r, 1.5); ctx.fillStyle = pal.tinta3; ctx.fill()
   } else if (forma === 'faltante') {
+    // discreto en su racimo: algo más tenue que un documento, siempre con su "?"
+    ctx.globalAlpha *= 0.85
     ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fillStyle = pal.faltanteSuave; ctx.fill()
-    ctx.setLineDash([3, 2.4]); ctx.lineWidth = grosor(1.5, k); ctx.strokeStyle = pal.faltante; ctx.stroke(); ctx.setLineDash([])
-    ctx.fillStyle = pal.faltante; ctx.font = `700 10px ${pal.fuente}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'
+    ctx.setLineDash([2.4, 2]); ctx.lineWidth = grosor(1.2, k); ctx.strokeStyle = pal.faltante; ctx.stroke(); ctx.setLineDash([])
+    ctx.fillStyle = pal.faltante; ctx.font = `700 ${Math.round(r * 1.3)}px ${pal.fuente}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'
     ctx.fillText('?', x, y + 0.5)
   } else {
     ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fillStyle = pal.superficie; ctx.fill()
@@ -89,21 +104,25 @@ export function pintarEnlace(ctx: CanvasRenderingContext2D, e: EnlaceGrafo, k: n
     return
   }
   const fuerte = est.tocaResaltado || est.reciente
+  // aristas fundidas: el grosor crece con la cantidad de relaciones que resume (DESIGN.md 4.4)
+  const f = factorCuenta(e.cuenta)
   if (e.verbo === 'parte_de') {
+    // estructura en reposo: trazo muy suave; se aviva al resaltar o al llegar
+    ctx.globalAlpha = est.opacidad * (fuerte ? 1 : 0.42)
     ctx.strokeStyle = est.reciente ? pal.tinta2 : pal.tinta3; ctx.lineWidth = grosor(1.1, k)
     ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke()
   } else if (e.verbo === 'trata_tema') {
     const mx = (x1 + x2) / 2 - dy / d * 26, my = (y1 + y2) / 2 + dx / d * 26
-    ctx.strokeStyle = fuerte ? pal.tinta2 : pal.lineaFuerte; ctx.lineWidth = grosor(1.2, k); ctx.lineCap = 'round'
+    ctx.strokeStyle = fuerte ? pal.tinta2 : pal.lineaFuerte; ctx.lineWidth = grosor(1.2 * f, k); ctx.lineCap = 'round'
     ctx.setLineDash([1, 4]); ctx.beginPath(); ctx.moveTo(x1, y1); ctx.quadraticCurveTo(mx, my, x2, y2); ctx.stroke()
   } else if (e.verbo === 'pas') {
-    ctx.strokeStyle = pal.tinta; ctx.lineWidth = grosor(3, k); ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke()
+    ctx.strokeStyle = pal.tinta; ctx.lineWidth = grosor(3 * Math.min(f, 1.6), k); ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke()
     ctx.strokeStyle = pal.lienzo; ctx.lineWidth = grosor(1, k); ctx.stroke()
   } else {
     const aFalt = b.faltante
     const color = aFalt ? pal.faltante : fuerte ? (est.reciente ? pal.tinta2 : pal.tinta) : pal.lineaFuerte
     ctx.globalAlpha = est.opacidad * (fuerte ? 1 : aFalt ? 0.5 : 0.55)
-    ctx.strokeStyle = color; ctx.lineWidth = grosor(est.tocaResaltado ? 1.6 : 1, k)
+    ctx.strokeStyle = color; ctx.lineWidth = grosor((est.tocaResaltado ? 1.6 : 1) * f, k)
     if (aFalt) ctx.setLineDash([4, 3])
     ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke(); ctx.setLineDash([])
     ctx.fillStyle = color; ctx.beginPath(); ctx.arc(x2, y2, grosor(1.9, k), 0, Math.PI * 2); ctx.fill()
@@ -119,18 +138,23 @@ export function areaEnlace(ctx: CanvasRenderingContext2D, e: EnlaceGrafo, color:
   ctx.beginPath(); ctx.moveTo(p.x1, p.y1); ctx.lineTo(p.x2, p.y2); ctx.stroke()
 }
 
-export function pintarEtiqueta(ctx: CanvasRenderingContext2D, n: NodoGrafo, texto: string, k: number, pal: Paleta,
-  izquierda: boolean, opacidad: number): void {
-  const capitulo = n.tipo === 'capitulo' && !n.faltante
-  const tam = (capitulo ? 12.5 : 11) / k
+/** Etiqueta ya ubicada por `ubicarEtiquetas` (caja en unidades del grafo). */
+export function pintarEtiqueta(ctx: CanvasRenderingContext2D, texto: string, caja: Caja, lado: Lado, k: number, pal: Paleta,
+  e: { capitulo: boolean; faltante: boolean; opacidad: number }): void {
+  const tam = (e.capitulo ? 12.5 : 11) / k
   ctx.save()
-  ctx.globalAlpha = opacidad
-  ctx.font = `${capitulo ? 600 : 500} ${tam}px ${pal.fuente}`
-  ctx.textAlign = izquierda ? 'right' : 'left'; ctx.textBaseline = 'middle'
-  const x = (n.x ?? 0) + (izquierda ? -1 : 1) * (n.r + 6 / k), y = n.y ?? 0
+  ctx.globalAlpha = e.opacidad
+  ctx.font = `${e.capitulo ? 600 : 500} ${tam}px ${pal.fuente}`
+  ctx.textBaseline = 'middle'
+  ctx.textAlign = lado === 'der' ? 'left' : lado === 'izq' ? 'right' : 'center'
+  const x = lado === 'der' ? caja.x0 : lado === 'izq' ? caja.x1 : (caja.x0 + caja.x1) / 2
+  const y = (caja.y0 + caja.y1) / 2
   ctx.lineJoin = 'round'; ctx.lineWidth = 4 / k; ctx.strokeStyle = pal.lienzo
   ctx.strokeText(texto, x, y)
-  ctx.fillStyle = n.faltante ? pal.faltante : pal.tinta2
+  ctx.fillStyle = e.faltante ? pal.faltante : pal.tinta2
   ctx.fillText(texto, x, y)
   ctx.restore()
 }
+
+/** Fuente de una etiqueta (para medirla antes de ubicarla). */
+export const fuenteEtiqueta = (capitulo: boolean, k: number, pal: Paleta) => `${capitulo ? 600 : 500} ${(capitulo ? 12.5 : 11) / k}px ${pal.fuente}`
