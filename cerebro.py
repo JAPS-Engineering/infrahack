@@ -223,7 +223,145 @@ def resumen_clases(filas):
     return ", ".join(f"{c} ×{clases.count(c)}" for c in sorted(set(clases)))
 
 
-def pagina_documento(id_exp, fila, archivo, principal, ocr):
+# ---------------------------------------------------------------- relaciones entre documentos del expediente
+
+MESES = {m: i for i, m in enumerate(("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
+                                     "septiembre", "octubre", "noviembre", "diciembre"), 1)}
+REF_OFICIO = re.compile(r"(?:ORD(?:INARIO)?\.?|OFICIO|OF\.)\s*(?:N[°ºo]\.?|N[uú]m(?:ero)?\.?)\s*([0-9][0-9A-Z./\-]*)", re.I)
+FECHA_CERCA = re.compile(r"(\d{1,2})[./\-](\d{1,2})[./\-](\d{2,4})|(\d{1,2})\s+de\s+([a-záéíóú]+)\s+(?:del?\s+)?(\d{4})", re.I)
+
+
+def norm_numero(n):
+    """«N° 0123» y «123» son el mismo oficio; «37-EA/2023» se compara tal cual sin ceros a la izquierda."""
+    m = re.search(r"([0-9][0-9A-Za-z./\-]*)\s*$", n or "")
+    return re.sub(r"[^0-9A-Z/\-]", "", m.group(1).upper().rstrip("./-")).lstrip("0") if m else ""
+
+
+def fecha_en(texto):
+    """Primera fecha de un fragmento («22.08.2018», «22 de agosto de 2018») en ISO, o ''."""
+    m = FECHA_CERCA.search(texto)
+    if not m:
+        return ""
+    try:
+        if m.group(1):
+            d, mes, a = int(m.group(1)), int(m.group(2)), int(m.group(3))
+            a += 2000 if a < 100 else 0
+        else:
+            d, mes, a = int(m.group(4)), MESES.get(m.group(5).lower(), 0), int(m.group(6))
+        return datetime(a, mes, d).date().isoformat()
+    except ValueError:
+        return ""
+
+
+@functools.lru_cache(maxsize=64)
+def patron_organismo(corto):
+    """Regex que reconoce al organismo en un texto: su nombre corto y los patrones que lo normalizan."""
+    patrones = [re.escape(corto)] + [p for p, c in [*EXTRA, *ORGANISMOS] if c == corto]
+    return re.compile("|".join(f"(?:{p})" for p in patrones), re.I)
+
+
+def dias(a, b):
+    """Días de a hasta b (fechas ISO)."""
+    return (datetime.fromisoformat(b) - datetime.fromisoformat(a)).days
+
+
+def fragmento(texto, ini, fin, margen=70):
+    return re.sub(r"\s+", " ", texto[max(0, ini - margen):fin + margen]).replace("[[", "[ [").replace("]]", "] ]").strip()
+
+
+def relaciones_entre_documentos(id_exp, filas=None):
+    """{archivo principal: [(verbo, destino, motivo)]} entre documentos del mismo expediente, sin LLM:
+    - cita: el texto menciona «Ord. N° X» de otro documento del expediente, anterior a él, y lo confirma la fecha
+      citada (±10 días: el SEIA publica días después de la firma; confianza alta), otro organismo nombrado junto a
+      la cita (media) o que sea un oficio anterior del mismo organismo (baja). Descarta el número del propio encabezado;
+    - consolidado_en: oficio con observaciones (no tardío) o anexo PAC -> ICSARA de su ronda;
+    - sigue_a: pronunciamiento del mismo organismo y sede en la ronda siguiente -> el de la ronda anterior."""
+    filas = [f for f in (filas if filas is not None else relevantes(id_exp)) if (f.get("archivos") or "").split()]
+    docs = []
+    for f in filas:
+        corto, sede, _ = organismo_con_regla(f.get("emisor", ""))
+        principal = f["archivos"].split()[0]
+        ronda = int(f["ronda"]) if str(f.get("ronda") or "").isdigit() else 0
+        docs.append({"fila": f, "archivo": principal, "slug": f"documentos/{id_exp}/{slug(principal)}", "corto": corto,
+                     "sede": sede, "ronda": ronda, "fecha": fecha_iso(f.get("fecha")), "num": norm_numero(f.get("numero"))})
+    out = {d["archivo"]: [] for d in docs}
+    icsara = {d["ronda"]: d for d in docs if d["fila"].get("clase") == "ICSARA"}
+
+    for d in docs:
+        clase = d["fila"].get("clase")
+        r = d["ronda"]
+        if clase == "OBSERVACIONES" and r in icsara and not d["fila"].get("tardio"):
+            i = icsara[r]
+            out[d["archivo"]].append(("consolidado_en", i["slug"],
+                f"oficio con observaciones de la ronda {r} ({d['fecha']}), anterior al ICSARA de esa ronda ({i['fecha']}): "
+                "el SEA consolida en el ICSARA las observaciones de los organismos"))
+        elif clase == "PAC" and r in icsara:
+            i = icsara[r]
+            out[d["archivo"]].append(("consolidado_en", i["slug"],
+                f"anexo de participación ciudadana asignado al ICSARA de la ronda {r} ({i['fecha']}), el último emitido antes de él"))
+        if clase in ("OBSERVACIONES", "CONFORME") and r > 1:
+            previos = [x for x in docs if x["corto"] == d["corto"] and x["sede"] == d["sede"] and x is not d
+                       and x["fila"].get("clase") in ("OBSERVACIONES", "CONFORME") and 0 < x["ronda"] < r]
+            if previos:
+                ronda_prev = max(x["ronda"] for x in previos)
+                for x in previos:
+                    if x["ronda"] == ronda_prev:
+                        out[d["archivo"]].append(("sigue_a", x["slug"],
+                            f"mismo organismo ({d['corto']}{', ' + d['sede'] if d['sede'] else ''}): su pronunciamiento de la "
+                            f"ronda {r} ({d['fecha']}, {d['fila'].get('clase')}) sigue al de la ronda {ronda_prev} "
+                            f"({x['fecha']}, {x['fila'].get('clase')}), tras la Adenda del titular"))
+
+    por_num = {}
+    for d in docs:
+        if len(d["num"]) >= 2:
+            por_num.setdefault(d["num"], []).append(d)
+    for d in docs:
+        txt = DATA / "text" / str(id_exp) / (d["archivo"] + ".txt")
+        if not txt.exists():
+            continue
+        texto = txt.read_text(encoding="utf8", errors="replace")
+        citas = {}
+        for m in REF_OFICIO.finditer(texto):
+            num = norm_numero(m.group(1))
+            if num == d["num"]:
+                continue  # el número del propio oficio (encabezado «ORD. N° ...»)
+            for c in por_num.get(num, []):
+                if c is d or (c["fecha"] and d["fecha"] and dias(c["fecha"], d["fecha"]) < -3):
+                    continue  # no se cita un oficio posterior (3 días de holgura por la fecha de publicación)
+                cerca = texto[max(0, m.start() - 250):m.end() + 250]
+                por, confianza = [], None
+                citada = fecha_en(texto[m.end():m.end() + 60])
+                if c["fecha"] and citada and abs(dias(citada, c["fecha"])) <= 10:
+                    confianza = "alta"
+                    por.append(f"la fecha citada ({citada}) coincide con la del oficio ({c['fecha']})"
+                               if citada == c["fecha"] else
+                               f"la fecha citada ({citada}) está a {abs(dias(citada, c['fecha']))} días de su "
+                               f"publicación en el SEIA ({c['fecha']})")
+                otro = c["corto"] != d["corto"]
+                if otro and patron_organismo(c["corto"]).search(cerca):
+                    confianza = confianza or "media"
+                    por.append(f"nombra a {c['corto']} junto a la cita")
+                if not otro and c["corto"] != "Sin emisor":
+                    confianza = confianza or "baja"
+                    por.append("es un oficio anterior del mismo organismo")
+                if not confianza:
+                    continue  # número repetido sin otra señal: probablemente otro oficio
+                pagina = texto.count("\f", 0, m.start()) + 1
+                motivo = (f"cita «…{fragmento(texto, m.start(), m.end())}…» (pág. {pagina}); corresponde al Ord. N° "
+                          f"{c['fila'].get('numero')} de {c['fila'].get('emisor')} ({c['fecha']}): {'; '.join(por)}; "
+                          f"confianza {confianza}")
+                previo = citas.get(c["slug"])
+                orden = {"alta": 0, "media": 1, "baja": 2}
+                if previo is None or orden[confianza] < orden[previo[2]]:
+                    citas[c["slug"]] = [motivo, (previo[1] if previo else 0) + 1, confianza]
+                else:
+                    previo[1] += 1
+        for destino, (motivo, n, _) in citas.items():
+            out[d["archivo"]].append(("cita", destino, motivo + (f"; {n} menciones en total" if n > 1 else "")))
+    return out
+
+
+def pagina_documento(id_exp, fila, archivo, principal, ocr, entre_docs=()):
     txt = DATA / "text" / str(id_exp) / (archivo + ".txt")
     if not txt.exists():
         return None
@@ -246,6 +384,9 @@ def pagina_documento(id_exp, fila, archivo, principal, ocr):
     razones = [("pertenece_a", f"proyectos/{id_exp}", f"el SEIA lista este documento en el expediente {id_exp} ({detalle})"),
                ("emitido_por", f"organismos/{slug(corto)}",
                 f"el SEIA registra como emisor «{fila.get('emisor') or '(vacío)'}»; {regla}")]
+    for verbo, destino, motivo in entre_docs:  # solo el archivo principal: los anexos ya cuelgan de él
+        rel.append(f"- {verbo} [[{destino}]]")
+        razones.append((verbo, destino, motivo))
     if archivo != principal:
         rel.append(f"- anexo_de [[documentos/{id_exp}/{slug(principal)}]]")
         como = ("es un PDF enlazado dentro del documento principal (página de firma electrónica del SEIA)"
@@ -333,10 +474,13 @@ def generar(ids, con_eia=False):
     cambios = 0
     for id_exp in ids:
         ocr, n_docs, n_eia = con_ocr(id_exp), 0, 0
-        for fila in relevantes(id_exp):
+        filas = relevantes(id_exp)
+        entre = relaciones_entre_documentos(id_exp, filas)
+        for fila in filas:
             archivos = (fila.get("archivos") or "").split()
             for archivo in archivos:
-                md = pagina_documento(id_exp, fila, archivo, archivos[0], ocr)
+                md = pagina_documento(id_exp, fila, archivo, archivos[0], ocr,
+                                      entre.get(archivo, ()) if archivo == archivos[0] else ())
                 if md is not None:
                     cambios += escribir(CEREBRO / "documentos" / str(id_exp) / f"{slug(archivo)}.md", md)
                     n_docs += 1
@@ -344,7 +488,12 @@ def generar(ids, con_eia=False):
             for txt in sorted((DATA / "eia" / str(id_exp) / "txt").glob("*.txt")):
                 cambios += escribir(CEREBRO / "eia" / str(id_exp) / f"{slug(titulo_archivo(txt.stem))}.md", pagina_eia(id_exp, txt))
                 n_eia += 1
-        print(f"cerebro {id_exp}: {n_docs} documentos, {n_eia} archivos del EIA", flush=True)
+        conteo = {}
+        for rels in entre.values():
+            for verbo, _, _ in rels:
+                conteo[verbo] = conteo.get(verbo, 0) + 1
+        print(f"cerebro {id_exp}: {n_docs} documentos, {n_eia} archivos del EIA; entre documentos: "
+              + (", ".join(f"{v} {n}" for v, n in sorted(conteo.items())) or "ninguna"), flush=True)
     apariciones, filas_org = {}, {}
     locales = ids_locales()
     for id_exp in locales:
@@ -531,11 +680,17 @@ TIPOS = [  # (tipo, primitiva de gbrain, prefijo, extra)
     ("documento", "temporal", "documentos/", []),
     ("eia", "media", "eia/", []),
 ]
-VERBOS = [  # (verbo, desde, hacia, inverso)
+# (verbo, desde, hacia, inverso). Los verbos documento -> documento van sin tipos: con ellos gbrain infiere el verbo
+# para cualquier enlace entre dos documentos y duplicaba aristas (una consolidado_en y otra anexo_de); su tipo lo da
+# solo la línea «- verbo [[destino]]».
+VERBOS = [
     ("pertenece_a", "documento", "proyecto", None),
     ("emitido_por", "documento", "organismo", None),
-    ("anexo_de", "documento", "documento", None),
+    ("anexo_de", None, None, None),
     ("capitulo_de", "eia", "proyecto", None),
+    ("cita", None, None, None),
+    ("consolidado_en", None, None, None),
+    ("sigue_a", None, None, None),
     ("evaluado_por", "proyecto", "organismo", "se_pronuncio_en"),
     ("se_pronuncio_en", "organismo", "proyecto", "evaluado_por"),
 ]
@@ -599,14 +754,18 @@ def esquema():
         gbrain("schema", "use", PACK)
     pack = json.loads(archivo.read_text(encoding="utf8"))
     tipos = {t.get("name") for t in pack.get("page_types", [])}
-    verbos = {v.get("name") for v in pack.get("link_types", [])}
+    verbos = {v.get("name"): v for v in pack.get("link_types", [])}
     for tipo, primitiva, prefijo, extra in TIPOS:
         if tipo not in tipos:
             gbrain("schema", "add-type", tipo, "--primitive", primitiva, "--prefix", prefijo, *extra)
     for verbo, desde, hacia, inverso in VERBOS:
-        if verbo not in verbos:
-            gbrain("schema", "add-link-type", verbo, "--page-type", desde, "--target-type", hacia,
-                   *(["--inverse", inverso] if inverso else []))
+        inferencia = verbos.get(verbo, {}).get("inference") or {}
+        if verbo in verbos and (inferencia.get("page_type"), inferencia.get("target_type")) == (desde, hacia):
+            continue
+        if verbo in verbos:  # declarado con otra inferencia (versiones anteriores de este esquema)
+            gbrain("schema", "remove-link-type", verbo)
+        gbrain("schema", "add-link-type", verbo, *(["--page-type", desde, "--target-type", hacia] if desde else []),
+               *(["--inverse", inverso] if inverso else []))
 
 
 def importar():

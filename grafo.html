@@ -10,6 +10,7 @@
     --acento: #1f5fbf; --lienzo: #fbfaf7;
     --c-proyecto: #1f5fbf; --c-organismo: #c27803; --c-observaciones: #d1435b; --c-icsara: #7a4fd1;
     --c-conforme: #2f9e5b; --c-documento: #8a8f98; --c-eia: #138a9e;
+    --r-cita: #e0457b; --r-consolidado: #8b6fd6; --r-sigue: #2f9e8f;
   }
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
@@ -17,6 +18,7 @@
       --acento: #6ea4ff; --lienzo: #0f1013;
       --c-proyecto: #6ea4ff; --c-organismo: #f0a73a; --c-observaciones: #f2687e; --c-icsara: #a98af0;
       --c-conforme: #5cc98a; --c-documento: #7d828c; --c-eia: #3cc0d4;
+      --r-cita: #ff7aa8; --r-consolidado: #b49cff; --r-sigue: #4fd1bf;
     }
   }
   :root[data-theme="dark"] {
@@ -24,6 +26,7 @@
     --acento: #6ea4ff; --lienzo: #0f1013;
     --c-proyecto: #6ea4ff; --c-organismo: #f0a73a; --c-observaciones: #f2687e; --c-icsara: #a98af0;
     --c-conforme: #5cc98a; --c-documento: #7d828c; --c-eia: #3cc0d4;
+    --r-cita: #ff7aa8; --r-consolidado: #b49cff; --r-sigue: #4fd1bf;
   }
   * { box-sizing: border-box; }
   html, body { margin: 0; height: 100%; }
@@ -42,6 +45,8 @@
   .tipos label { display: flex; align-items: center; gap: 8px; padding: 4px 2px; cursor: pointer; }
   .tipos .n { margin-left: auto; color: var(--suave); font-variant-numeric: tabular-nums; font-size: 12.5px; }
   .punto { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+  .raya { width: 14px; height: 0; border-top: 2px solid; flex: none; }
+  .raya.punteada { border-top-style: dashed; }
   button { padding: 7px 10px; border: 1px solid var(--borde); border-radius: 8px; background: var(--fondo);
            color: var(--texto); font: inherit; cursor: pointer; }
   button:hover { border-color: var(--acento); }
@@ -96,6 +101,9 @@
   <h2>Tipos</h2>
   <div class="tipos" id="tipos"></div>
 
+  <h2>Relaciones</h2>
+  <div class="tipos" id="relaciones"></div>
+
   <h2><label for="foco-proyecto">Proyecto</label></h2>
   <select id="foco-proyecto"><option value="">Todos los proyectos</option></select>
   <h2><label for="foco-organismo">Organismo</label></h2>
@@ -123,6 +131,20 @@ const TIPOS = [
   { id: "documento", nombre: "Otros documentos", var: "--c-documento" },
   { id: "eia", nombre: "Capítulos y anexos del EIA", var: "--c-eia" },
 ];
+const RELACIONES = [
+  { id: "pertenece_a", nombre: "Documento del proyecto", legible: "pertenece a", inverso: "documentos", fuerza: 0.9 },
+  { id: "emitido_por", nombre: "Emitido por el organismo", legible: "emitido por", inverso: "emitió", fuerza: 0.015 },
+  { id: "evaluado_por", nombre: "Organismo que evaluó", legible: "evaluado por", inverso: "evaluó", fuerza: 0.004 },
+  { id: "anexo_de", nombre: "Anexo", legible: "anexo de", inverso: "anexos", fuerza: 0.9 },
+  { id: "capitulo_de", nombre: "Capítulo del EIA", legible: "capítulo del EIA de", inverso: "capítulos del EIA", fuerza: 0.9 },
+  { id: "cita", nombre: "Cita a otro oficio", legible: "cita a", inverso: "citado por", fuerza: 0.05, var: "--r-cita" },
+  { id: "consolidado_en", nombre: "Consolidado en el ICSARA", legible: "consolidado en", inverso: "consolida", fuerza: 0.03, var: "--r-consolidado" },
+  { id: "sigue_a", nombre: "Siguiente ronda del organismo", legible: "sigue a", inverso: "seguido por", fuerza: 0.05, var: "--r-sigue", raya: true },
+];
+const REL = Object.fromEntries(RELACIONES.map(r => [r.id, r]));
+const LEGIBLE = Object.fromEntries(RELACIONES.map(r => [r.id, r.legible]));
+const INVERSO = Object.fromEntries(RELACIONES.map(r => [r.id, r.inverso]));
+let visiblesRel = new Set(RELACIONES.map(r => r.id));
 const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 const color = {};
 const pintarColores = () => TIPOS.forEach(t => color[t.id] = css(t.var));
@@ -138,12 +160,16 @@ const grafo = ForceGraph()(document.getElementById("lienzo"))
   .nodeLabel(n => `${esc(n.titulo)}`)
   .nodeVal(n => n.tipo === "proyecto" ? 14 : n.tipo === "organismo" ? 4 + Math.sqrt(n.grado) : 1.4)
   .nodeColor(n => color[grupo(n)])
-  .linkColor(l => l === aristaSel ? css("--acento") : css("--borde"))
+  .linkColor(l => l === aristaSel ? css("--acento") : REL[l.verbo]?.var ? css(REL[l.verbo].var) : css("--borde"))
+  .linkLineDash(l => REL[l.verbo]?.raya ? [3, 2] : null)
+  .linkDirectionalArrowLength(l => REL[l.verbo]?.var ? 3 : 0)
+  .linkDirectionalArrowRelPos(0.9)
   .linkLabel(l => `<div class="tip"><b>${esc(porId.get(l.source.id ?? l.source)?.titulo)}</b> <span class="verbo">${esc(LEGIBLE[l.verbo] || l.verbo)}</span>
     <b>${esc(porId.get(l.target.id ?? l.target)?.titulo)}</b><br>${esc(l.motivo || "sin motivo registrado")}</div>`)
   .linkHoverPrecision(6)
   .onLinkClick(l => mostrarConexion(l))
-  .linkWidth(l => l === aristaSel ? 3 : seleccion && (l.source.id === seleccion || l.target.id === seleccion) ? 1.6 : 0.4)
+  .linkWidth(l => l === aristaSel ? 3 : seleccion && (l.source.id === seleccion || l.target.id === seleccion) ? 1.6
+    : REL[l.verbo]?.var ? 0.8 : 0.4)
   .linkDirectionalParticles(l => seleccion && (l.source.id === seleccion || l.target.id === seleccion) ? 2 : 0)
   .linkDirectionalParticleWidth(2)
   .backgroundColor(css("--lienzo"))
@@ -175,13 +201,51 @@ const grafo = ForceGraph()(document.getElementById("lienzo"))
   });
 // Los oficios se agrupan alrededor de su proyecto; los organismos (conectados con casi todo) apenas tiran,
 // si no arrastran todo al centro y los proyectos no se distinguen.
-const FUERZA = { pertenece_a: 0.9, capitulo_de: 0.9, anexo_de: 0.9, emitido_por: 0.015, evaluado_por: 0.004 };
+const FUERZA = Object.fromEntries(RELACIONES.map(r => [r.id, r.fuerza]));
 // force-graph toma por defecto el ancho de la ventana y taparía la ficha: se ajusta a su contenedor.
 const contenedor = document.getElementById("lienzo");
 new ResizeObserver(() => grafo.width(contenedor.clientWidth).height(contenedor.clientHeight)).observe(contenedor);
 grafo.d3Force("charge").strength(n => n.tipo === "proyecto" ? -260 : n.tipo === "organismo" ? -120 : -14);
-grafo.d3Force("link").distance(l => FUERZA[l.verbo] > 0.5 ? 18 : 140).strength(l => FUERZA[l.verbo] ?? 0.1);
+grafo.d3Force("link").distance(l => FUERZA[l.verbo] > 0.5 ? (columnas ? 420 : 18) : 140)
+  .strength(l => columnas && l.verbo === "pertenece_a" ? 0.02 : FUERZA[l.verbo] ?? 0.1);
 let encuadrar = true;
+
+// Con foco en un proyecto, los documentos se ordenan en columnas por ronda (1 → 2 → 3) y el proyecto queda arriba:
+// así se leen las conexiones entre documentos (consolidado en el ICSARA, siguiente ronda del organismo, citas).
+const ANCHO_RONDA = 260;
+let columnas = null;  // {ronda: x} cuando hay foco en un proyecto
+function fuerzaRondas(alpha) {
+  if (!columnas) return;
+  for (const n of grafo.graphData().nodes) {
+    if (n.tipo === "proyecto" || n.tipo === "organismo") continue;
+    const x = columnas[n.ronda] ?? columnas.otros;
+    n.vx += (x - n.x) * 0.35 * alpha;
+  }
+}
+grafo.d3Force("rondas", fuerzaRondas);
+grafo.onRenderFramePre((ctx, escala) => {
+  if (!columnas) return;
+  const nodos = grafo.graphData().nodes.filter(n => n.tipo !== "proyecto" && n.tipo !== "organismo" && n.y !== undefined);
+  if (!nodos.length) return;
+  const arriba = Math.min(...nodos.map(n => n.y)) - 40 / escala;
+  ctx.font = `600 ${12 / escala}px system-ui, sans-serif`; ctx.textAlign = "center"; ctx.fillStyle = css("--suave");
+  for (const [ronda, x] of Object.entries(columnas)) {
+    ctx.fillText(ronda === "otros" ? "Sin ronda" : `Ronda ${ronda}`, x, arriba);
+    ctx.strokeStyle = css("--borde"); ctx.lineWidth = 1 / escala; ctx.setLineDash([4 / escala, 4 / escala]);
+    ctx.beginPath(); ctx.moveTo(x, arriba + 8 / escala); ctx.lineTo(x, arriba + 2000); ctx.stroke(); ctx.setLineDash([]);
+  }
+});
+function prepararColumnas() {
+  for (const n of todo.nodes) if (n.tipo === "proyecto") { n.fx = undefined; n.fy = undefined; }
+  columnas = null;
+  if (!foco || porId.get(foco).tipo !== "proyecto") return;
+  const rondas = [...new Set((vecinos.get(foco) || []).map(v => porId.get(v.id)).filter(m => m && m.tipo === "documento" && m.ronda)
+    .map(m => m.ronda))].sort((a, b) => a - b);
+  columnas = {};
+  rondas.forEach((r, i) => columnas[r] = (i - (rondas.length - 1) / 2) * ANCHO_RONDA);
+  columnas.otros = ((rondas.length + 1) / 2) * ANCHO_RONDA;  // capítulos del EIA y documentos sin ronda, a la derecha
+  const p = porId.get(foco); p.fx = 0; p.fy = -420;
+}
 grafo.onEngineStop(() => { if (encuadrar) { grafo.zoomToFit(500, 30); encuadrar = false; } });
 
 function datosVisibles() {
@@ -197,11 +261,12 @@ function datosVisibles() {
     nodos = nodos.filter(n => dentro.has(n.id));
   }
   const ids = new Set(nodos.map(n => n.id));
-  const links = todo.links.filter(l => ids.has(l.s) && ids.has(l.t)).map(l => ({ source: l.s, target: l.t, verbo: l.verbo, motivo: l.motivo }));
+  const links = todo.links.filter(l => visiblesRel.has(l.verbo) && ids.has(l.s) && ids.has(l.t)).map(l => ({ source: l.s, target: l.t, verbo: l.verbo, motivo: l.motivo }));
   return { nodes: nodos, links };
 }
 
 function redibujar(centrar = true) {
+  prepararColumnas();
   const d = datosVisibles();
   grafo.graphData(d);
   document.getElementById("estado").textContent = `${d.nodes.length.toLocaleString("es")} nodos · ${d.links.length.toLocaleString("es")} relaciones`;
@@ -269,7 +334,8 @@ document.getElementById("ficha").addEventListener("click", e => {
 document.getElementById("foco-proyecto").addEventListener("change", e => enfocar(e.target.value));
 document.getElementById("foco-organismo").addEventListener("change", e => enfocar(e.target.value));
 document.getElementById("reiniciar").addEventListener("click", () => { visibles = new Set(TIPOS.map(t => t.id));
-  document.querySelectorAll("#tipos input").forEach(i => i.checked = true); enfocar(null); });
+  visiblesRel = new Set(RELACIONES.map(r => r.id));
+  document.querySelectorAll("#tipos input, #relaciones input").forEach(i => i.checked = true); enfocar(null); });
 document.getElementById("centrar").addEventListener("click", () => grafo.zoomToFit(600, 40));
 document.getElementById("buscar").addEventListener("input", e => {
   const q = e.target.value.trim().toLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
@@ -290,9 +356,6 @@ document.getElementById("resultados").addEventListener("click", e => {
 matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { pintarColores(); grafo.backgroundColor(css("--lienzo")); });
 
 // ---- datos dinámicos: el servidor rehace el grafo desde el Markdown y la página revisa la versión cada 3 s
-const LEGIBLE = { pertenece_a: "pertenece a", emitido_por: "emitido por", anexo_de: "anexo de",
-  capitulo_de: "capítulo del EIA de", evaluado_por: "evaluado por" };
-const INVERSO = { pertenece_a: "documentos", emitido_por: "emitió", anexo_de: "anexos", capitulo_de: "capítulos del EIA", evaluado_por: "evaluó" };
 let version = null, nuevos = new Map(), primera = true;
 
 function cargar(d) {
@@ -326,6 +389,11 @@ function cargar(d) {
   const cuenta = {}; for (const n of todo.nodes) cuenta[grupo(n)] = (cuenta[grupo(n)] || 0) + 1;
   document.getElementById("tipos").innerHTML = TIPOS.filter(t => cuenta[t.id]).map(t => `
     <label><input type="checkbox" value="${t.id}" ${visibles.has(t.id) ? "checked" : ""}><span class="punto" style="background:${color[t.id]}"></span>${t.nombre}<span class="n">${cuenta[t.id].toLocaleString("es")}</span></label>`).join("");
+  const porVerbo = {}; for (const l of d.links) porVerbo[l.verbo] = (porVerbo[l.verbo] || 0) + 1;
+  document.getElementById("relaciones").innerHTML = RELACIONES.filter(r => porVerbo[r.id]).map(r => `
+    <label><input type="checkbox" value="${r.id}" ${visiblesRel.has(r.id) ? "checked" : ""}>
+    <span class="raya${r.raya ? " punteada" : ""}" style="border-color:${r.var ? css(r.var) : css("--suave")}"></span>${r.nombre}
+    <span class="n">${porVerbo[r.id].toLocaleString("es")}</span></label>`).join("");
   const opciones = (tipo, sel, vacio) => {
     const el = document.getElementById(sel), valor = el.value;
     el.innerHTML = `<option value="">${vacio}</option>` + todo.nodes.filter(n => n.tipo === tipo)
@@ -360,6 +428,7 @@ async function revisar() {
   }
 }
 document.getElementById("tipos").addEventListener("change", e => { e.target.checked ? visibles.add(e.target.value) : visibles.delete(e.target.value); redibujar(false); });
+document.getElementById("relaciones").addEventListener("change", e => { e.target.checked ? visiblesRel.add(e.target.value) : visiblesRel.delete(e.target.value); redibujar(false); });
 // Pulso sobre lo que llegó en la última actualización (10 s).
 setInterval(() => { const t = Date.now(); for (const [id, t0] of nuevos) if (t - t0 > 10000) nuevos.delete(id); }, 1000);
 revisar();

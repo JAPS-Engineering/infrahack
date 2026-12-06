@@ -148,7 +148,14 @@ if sys.argv[1:3] == ["schema", "use"]:
     c = os.path.join(home, "config.json"); cfg = json.load(open(c)); cfg["schema_pack"] = sys.argv[3]
     json.dump(cfg, open(c, "w"))
 if sys.argv[1:3] in (["schema", "add-type"], ["schema", "add-link-type"]):
-    d = json.load(open(pack)); d["page_types" if sys.argv[2] == "add-type" else "link_types"].append({{"name": sys.argv[3]}})
+    d = json.load(open(pack)); item = {{"name": sys.argv[3]}}
+    if "--page-type" in sys.argv:
+        item["inference"] = {{"page_type": sys.argv[sys.argv.index("--page-type") + 1],
+                             "target_type": sys.argv[sys.argv.index("--target-type") + 1]}}
+    d["page_types" if sys.argv[2] == "add-type" else "link_types"].append(item)
+    json.dump(d, open(pack, "w"))
+if sys.argv[1:3] == ["schema", "remove-link-type"]:
+    d = json.load(open(pack)); d["link_types"] = [v for v in d["link_types"] if v["name"] != sys.argv[3]]
     json.dump(d, open(pack, "w"))
 if sys.argv[1] == "dream":
     print(json.dumps({{"status": "ok", "phases": [{{"phase": "lint", "status": "ok", "summary": "0 issues"}}]}}))
@@ -373,3 +380,83 @@ def test_cada_relacion_lleva_su_motivo_en_el_markdown_y_en_el_grafo(datos):
     assert "- evaluado_por organismos/conaf: 1 documento(s) de CONAF en este expediente (OBSERVACIONES ×1); folios 2020-1-10" in proyecto
     d = cerebro.datos_grafo()
     assert d["links"] and all(a.get("motivo") for a in d["links"])
+
+
+@pytest.fixture
+def expediente_rondas(tmp_path, monkeypatch):
+    """Expediente 222: ICSARA en rondas 1 y 2, CONAF en ambas rondas (la 2 cita a la 1), un oficio tardío, un PAC y
+    un oficio de DGA cuyo número choca con una mención sin otra señal."""
+    data = tmp_path / "data"
+    meta, texto = data / "meta" / "222", data / "text" / "222"
+    meta.mkdir(parents=True)
+    texto.mkdir(parents=True)
+    (meta / "meta.json").write_text(json.dumps({"id_expediente": "222", "proyecto": "Rondas"}), encoding="utf8")
+    filas = [
+        ("ICSARA", "1", "Servicio Evaluación Ambiental, III Región", "10", "20/09/2020", "", "r1_ICSARA", "Primer ICSARA."),
+        ("OBSERVACIONES", "1", "CONAF, Región de Atacama", "37", "03/08/2020", "", "r1_OBS_conaf", "ORD. N° 37\nObservaciones de flora."),
+        ("OBSERVACIONES", "1", "SAG, Región de Atacama", "44", "01/10/2020", "si", "r1_OBS_sag", "ORD. N° 44\nTardío."),
+        ("OBSERVACIONES", "1", "DGA, Región de Atacama", "50", "05/08/2020", "", "r1_OBS_dga",
+         "ORD. N° 50\nSegún el Ord. N° 37 se pidió antes otra cosa."),  # 37 sin fecha ni organismo: no es cita
+        ("PAC", "1", "Servicio Evaluación Ambiental, III Región", "", "25/09/2020", "", "r1_PAC", "Observaciones ciudadanas."),
+        ("ICSARA", "2", "Servicio Evaluación Ambiental, III Región", "11", "20/03/2021", "", "r2_ICSARA", "Segundo ICSARA."),
+        ("OBSERVACIONES", "2", "Corporación Nacional Forestal, Región de Atacama", "8", "01/03/2021", "", "r2_OBS_conaf",
+         "ORD. N° 8\nReiteramos lo indicado en nuestro Ord. N° 37 de fecha 01.08.2020 sobre flora.\fY en la página 2 de nuevo Ord. N° 37."),
+    ]
+    with open(meta / "relevantes.csv", "w", newline="", encoding="utf8") as fh:
+        w = csv.DictWriter(fh, fieldnames=["tipo", "folio", "numero", "emisor", "fecha", "url", "clase", "ronda", "tardio", "archivos"])
+        w.writeheader()
+        for clase, ronda, emisor, numero, fecha, tardio, archivo, contenido in filas:
+            w.writerow({"tipo": clase, "folio": f"f-{archivo}", "numero": numero, "emisor": emisor, "fecha": fecha, "url": "",
+                        "clase": clase, "ronda": ronda, "tardio": tardio, "archivos": archivo})
+            (texto / f"{archivo}.txt").write_text(contenido, encoding="utf8")
+    monkeypatch.setattr(cerebro, "DATA", data)
+    monkeypatch.setattr(cerebro, "CEREBRO", tmp_path / "cerebro")
+    return tmp_path / "cerebro"
+
+
+def test_relaciones_entre_documentos_de_un_mismo_proyecto(expediente_rondas):
+    rel = cerebro.relaciones_entre_documentos("222")
+    pares = {(a, v, d.rsplit("/", 1)[1]) for a, rs in rel.items() for v, d, _ in rs}
+    assert ("r1_OBS_conaf", "consolidado_en", "r1-icsara") in pares
+    assert ("r1_OBS_dga", "consolidado_en", "r1-icsara") in pares
+    assert not any(a == "r1_OBS_sag" and v == "consolidado_en" for a, v, _ in pares)  # tardío: no entró al ICSARA
+    assert ("r1_PAC", "consolidado_en", "r1-icsara") in pares
+    assert ("r2_OBS_conaf", "consolidado_en", "r2-icsara") in pares
+    assert ("r2_OBS_conaf", "sigue_a", "r1-obs-conaf") in pares  # CONAF y «Corporación Nacional Forestal» son el mismo
+    assert ("r2_OBS_conaf", "cita", "r1-obs-conaf") in pares
+    assert not any(v == "cita" and a == "r1_OBS_dga" for a, v, _ in pares)  # número repetido sin señal
+    assert not any(v == "cita" and a == "r1_ICSARA" for a, v, _ in pares)
+    motivo = next(m for v, d, m in rel["r2_OBS_conaf"] if v == "cita")
+    assert "(pág. 1)" in motivo and "2 días de su publicación" in motivo and "confianza alta" in motivo
+    assert "2 menciones en total" in motivo
+
+
+def test_relaciones_entre_documentos_quedan_en_el_markdown_y_en_el_grafo(expediente_rondas):
+    cerebro.generar(["222"])
+    doc = (expediente_rondas / "documentos" / "222" / "r2-obs-conaf.md").read_text(encoding="utf8")
+    assert "- cita [[documentos/222/r1-obs-conaf]]" in doc and "- sigue_a [[documentos/222/r1-obs-conaf]]" in doc
+    assert "- consolidado_en documentos/222/r2-icsara: oficio con observaciones de la ronda 2" in doc
+    verbos = {a["verbo"] for a in cerebro.datos_grafo()["links"]}
+    assert {"cita", "consolidado_en", "sigue_a"} <= verbos
+
+
+@pytest.mark.parametrize(("texto", "iso"), [("de fecha 22.08.2018", "2018-08-22"), ("del 07 de agosto de 2023", "2023-08-07"),
+                                            ("del 13 de febrero 2020", "2020-02-13"), ("de 20/11/24", "2024-11-20"), ("sin fecha", "")])
+def test_fecha_en(texto, iso):
+    assert cerebro.fecha_en(texto) == iso
+
+
+def test_esquema_declara_verbos_entre_documentos_sin_inferencia_y_corrige_los_viejos(datos, gbrain_falso, tmp_path):
+    assert cerebro.main(["111", "--gbrain"]) == 0
+    args = [c["args"] for c in gbrain_falso()]
+    assert ["schema", "add-link-type", "cita"] in args and ["schema", "add-link-type", "anexo_de"] in args
+    pack = tmp_path / "gbrain" / ".gbrain" / "schema-packs" / "seia" / "pack.json"
+    d = json.loads(pack.read_text())
+    for v in d["link_types"]:  # un esquema viejo: anexo_de con inferencia documento -> documento
+        if v["name"] == "anexo_de":
+            v["inference"] = {"page_type": "documento", "target_type": "documento"}
+    pack.write_text(json.dumps(d))
+    assert cerebro.main(["111", "--gbrain"]) == 0
+    nuevos = [c["args"] for c in gbrain_falso()][len(args):]
+    assert ["schema", "remove-link-type", "anexo_de"] in nuevos and ["schema", "add-link-type", "anexo_de"] in nuevos
+    assert not any(a[:3] == ["schema", "remove-link-type", "cita"] for a in nuevos)
