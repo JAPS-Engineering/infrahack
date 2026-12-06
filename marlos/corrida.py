@@ -17,7 +17,7 @@ from pathlib import Path
 
 from evaluador import llm
 
-from . import ROOT, SALIDA, grupos, icsara
+from . import ROOT, SALIDA, competencias, grupos, icsara
 from .eventos import Registro
 from .motores import Tarea, obtener
 from .motores.base import faltantes
@@ -99,7 +99,8 @@ def estimar(proyecto: str, motor: str, organismos: list[str] | None = None) -> d
     total = {"agentes": 0, "tokens": 0, "minutos": 0.0}
     for e in entidades:
         stats = por_ent.get(e, {"componentes": {}, "pas": {}})
-        for g, docs in grupos.armar(indice, textos, stats["componentes"], set()).items():
+        lb = competencias.ficha(e, por_ent)["lb"]
+        for g, docs in grupos.armar(indice, textos, stats["componentes"], set(), lb=lb).items():
             est = eng.estimar(Tarea(agente=f"{e}·{g}", entidad=e, grupo=g, docs=docs, perfil={}, contexto="",
                                     carpeta=base, eia=base / "eia"))
             total["agentes"] += 1
@@ -139,14 +140,16 @@ def ejecutar(proyecto: str, motor: str = "inkling", organismos: list[str] | None
     tareas: dict[str, Tarea] = {}
     for e in entidades:
         stats = por_ent.get(e, {"componentes": {}, "pas": {}})
-        gs = grupos.armar(indice, textos, stats["componentes"], {p for p in pas_citados if stats["pas"].get(p)})
+        ficha = competencias.ficha(e, por_ent)  # qué observa y qué no (motor y filtro posterior)
+        gs = grupos.armar(indice, textos, stats["componentes"], {p for p in pas_citados if stats["pas"].get(p)},
+                          lb=ficha["lb"])
         for g, docs in list(gs.items())[:tope_grupos]:
             agente = f"{e}·{g}"
             c = carpeta / "agentes" / slug(e) / g
             (c / "perfil").mkdir(parents=True, exist_ok=True)
             (c / "perfil" / "perfil.json").write_text(json.dumps(perfil[e], ensure_ascii=False), encoding="utf8")
             tareas[agente] = Tarea(agente=agente, entidad=e, grupo=g, docs=docs, perfil=perfil[e], contexto=contexto,
-                                   carpeta=c, eia=base / "eia", indice=indice, faltantes=faltantes(indice))
+                                   carpeta=c, eia=base / "eia", indice=indice, faltantes=faltantes(indice), ficha=ficha)
     estimacion = {k: sum(eng.estimar(t)[k] for t in tareas.values()) for k in ("tokens", "minutos")}
     emitir("corrida_estado", estado="revisando", agentes=len(tareas), estimacion=estimacion)
 
