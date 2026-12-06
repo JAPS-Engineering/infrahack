@@ -24,7 +24,7 @@ package = false
 [tool.ruff]
 line-length = 140
 target-version = "py312"
-include = ["evaluador/**/*.py", "contraste/**/*.py", "tests/**/*.py"]
+include = ["evaluador/**/*.py", "contraste/**/*.py", "tests/**/*.py", "cerebro.py"]
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "B", "UP", "SIM"]
