@@ -11,18 +11,18 @@
     "citas_literales": 11,
     "pct_citas_literales": 91.7,
     "completas": 0,
-    "parciales": 8,
-    "no": 7,
-    "cobertura_ponderada": 0.267,
+    "parciales": 7,
+    "no": 8,
+    "cobertura_ponderada": 0.233,
     "clases": {
      "acierto_r1": 5,
      "anticipa_r2": 1,
-     "valida_no_levantada": 2,
-     "fuera_de_competencia": 3,
-     "dudosa": 3
+     "valida_no_levantada": 1,
+     "fuera_de_competencia": 2,
+     "dudosa": 5
     },
     "sin_clasificar": 0,
-    "precision_util": 0.571
+    "precision_util": 0.5
    },
    "revisor_claude": {
     "letra": "B",
@@ -35,34 +35,81 @@
     "no": 0,
     "cobertura_ponderada": 0.8,
     "clases": {
-     "acierto_r1": 37,
-     "anticipa_r2": 20,
-     "valida_no_levantada": 73,
-     "fuera_de_competencia": 4,
-     "dudosa": 1
+     "acierto_r1": 30,
+     "anticipa_r2": 23,
+     "valida_no_levantada": 79,
+     "fuera_de_competencia": 0,
+     "dudosa": 3
     },
     "sin_clasificar": 0,
-    "precision_util": 0.963
+    "precision_util": 0.978
    },
    "reglas": {
     "letra": "C",
-    "observaciones": 30,
+    "observaciones": 16,
     "citas": 6,
     "citas_literales": 6,
     "pct_citas_literales": 100.0,
-    "completas": 6,
-    "parciales": 1,
-    "no": 8,
-    "cobertura_ponderada": 0.433,
+    "completas": 3,
+    "parciales": 2,
+    "no": 10,
+    "cobertura_ponderada": 0.267,
     "clases": {
-     "acierto_r1": 8,
-     "anticipa_r2": 5,
-     "valida_no_levantada": 3,
-     "fuera_de_competencia": 2,
-     "dudosa": 12
+     "acierto_r1": 6,
+     "anticipa_r2": 1,
+     "valida_no_levantada": 1,
+     "fuera_de_competencia": 1,
+     "dudosa": 7
     },
     "sin_clasificar": 0,
-    "precision_util": 0.533
+    "precision_util": 0.5
+   }
+  }
+ },
+ {
+  "caso": "alcaparrosa",
+  "proyecto": "Continuidad Operacional Mina Alcaparrosa",
+  "n_real_r1": 46,
+  "metodos": {
+   "revisor_claude": {
+    "letra": "A",
+    "observaciones": 39,
+    "citas": 111,
+    "citas_literales": 74,
+    "pct_citas_literales": 66.7,
+    "completas": 13,
+    "parciales": 14,
+    "no": 19,
+    "cobertura_ponderada": 0.435,
+    "clases": {
+     "acierto_r1": 18,
+     "anticipa_r2": 0,
+     "valida_no_levantada": 16,
+     "fuera_de_competencia": 3,
+     "dudosa": 2
+    },
+    "sin_clasificar": 0,
+    "precision_util": 0.872
+   },
+   "reglas": {
+    "letra": "B",
+    "observaciones": 13,
+    "citas": 19,
+    "citas_literales": 19,
+    "pct_citas_literales": 100.0,
+    "completas": 1,
+    "parciales": 2,
+    "no": 43,
+    "cobertura_ponderada": 0.043,
+    "clases": {
+     "acierto_r1": 3,
+     "anticipa_r2": 0,
+     "valida_no_levantada": 0,
+     "fuera_de_competencia": 0,
+     "dudosa": 10
+    },
+    "sin_clasificar": 0,
+    "precision_util": 0.231
    }
   }
  }

@@ -65,6 +65,8 @@ def casos() -> dict[str, Caso]:
             _obs("2161730166", "2", "CONAF", "txt") + _obs("2161730166", "2", "DGA", "txt"),
             [ROOT / "prueba" / "penco" / "eia_CONAF", ROOT / "prueba" / "penco" / "eia_DGA"],
             {"reglas": [met / "penco_CONAF" / "icsara_r1.jsonl", met / "penco_DGA" / "icsara_r1.jsonl"],
+             "reglas_geo": [met / "penco_CONAF" / "icsara_r1.jsonl", met / "penco_DGA" / "icsara_r1.jsonl",
+                            met / "penco_geo" / "icsara_r1.jsonl"],
              "revisor_claude": [ROOT / "prueba" / "penco" / "revisor_CONAF.json",
                                 ROOT / "prueba" / "penco" / "revisor_DGA.json"]}),
     }

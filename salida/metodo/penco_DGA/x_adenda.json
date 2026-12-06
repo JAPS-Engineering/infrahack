@@ -1,0 +1,5226 @@
+{
+ "stats": {
+  "atributos": 26,
+  "paginas": 1257,
+  "trozos": 44,
+  "propuestos": 409,
+  "verificados": 401,
+  "cita_no_literal": 2,
+  "atributo_desconocido": 0
+ },
+ "campos": [
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Shapefile mapa de avance extracción ZE, ZD, ZAV",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 2,
+    "cita": "01-05. Shapefile mapa de avance proyectado extracción ZE, recepción suelo ZD, ZAV y reincorporación de"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "KMZ caminos del proyecto",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 3,
+    "cita": "01-15 KMZ caminos del proyecto"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "KMZ proyectos Cemarc y GNL Penco Lirquen",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 3,
+    "cita": "03-13. KMZ proyectos Cemarc y GNL Penco Lirquen"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Caminos del Proyecto (Anexo 01-16)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 52,
+    "cita": "de esta adenda se presenta un KMZ con la identificación de los caminos del Proyecto"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Obras hidráulicas del PAS 156",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 78,
+    "cita": "todos los archivos vectoriales de las obras hidráulicas presentes en el PAS 156 se encuentran en el Anexo 05-11"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Obras hidráulicas (canales de contorno y de evacuación)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 79,
+    "cita": "los archivos en formato shapefile y archivos en formato KMZ correspondientes de la ubicación de las Obras Hidráulicas"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Cronograma de avance de extracción por ZE (Victoria Norte, Luna, Maite)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 99,
+    "cita": "Se adjunta en el Anexo 01-05 shapefile con la información del cronograma."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Cronograma de reincorporación de arcilla lavada a ZE Luna y Maite",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 106,
+    "cita": "En el Anexo 01-05 se adjunta archivo en formato shapefile con la información del cronograma."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Avance proyectado de ZE, ZD y ZAV (Anexo 01-05)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 139,
+    "cita": "en formato shapefile, el avance proyectado de las ZE y recepción de material en la ZD y ZAV."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "AI componente suelo (Apéndice 03-04.2)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 197,
+    "cita": "los respectivos archivos digitales (KMZ y SHP) en el Apéndice 03-04.2."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "AI componente Plantas (flora y vegetación) (Anexo 02-02)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 204,
+    "cita": "Plantas (flora y vegetación) en formato shape y kmz, el cual considera una superficie total de 681,8"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Red hidrográfica actualizada",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 308,
+    "cita": "en Anexo 03-08 se entrega el archivo kmz correspondiente a esta red actualizada."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Ambientes de fauna silvestre incluyendo red hídrica (Anexo 03-01)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 344,
+    "cita": "En el Anexo 03-01 de la presente Adenda se entrega el archivo digital con la representación de los ambientes"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Ambientes para fauna invertebrada (KMZ y SHP, Anexo 03-11)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 347,
+    "cita": "Se acoge la observación; al respecto, en el Anexo 03-11 se presenta el respaldo digital en formato SIG (KMZ"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Puntos de muestreo de hongos y líquenes",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 387,
+    "cita": "En el Apéndice 03-05.1 se presenta la distribución de los puntos de muestreo en"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Partes y obras de proyectos con RCA vigente (CEMARC, GNL Penco-Lirquén)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 391,
+    "cita": "Los KMZ solicitados de ambos proyectos que muestran la interacción de sus partes y obras con el Proyecto"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Cursos de agua afectados con aplicabilidad D.S. 82 (Apéndice 05-10.3)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 419,
+    "cita": "Apéndice 05-10.3 de la Adenda se entrega en formato kmz y shape, los cursos de agua que potencialmente se verán afectados"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Red hidrográfica del Proyecto (Anexo 05-09 PASM 149)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 463,
+    "cita": "se presenta la extensión digital de la red hidrográfica del"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Obras hidráulicas (Anexo 05-08 Archivos Digitales OO.HH.)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 463,
+    "cita": "Manejo de Aguas lluvias) se encuentran el Apéndice 01-09.3 (Planos) y Anexo 05-08 (Archivos Digitales"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Cartografía PASM 149 (Anexo 05-10)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 464,
+    "cita": "En el Anexo 05-10 se presenta el PASM 149 con los textos, cuadros y figuras actualizadas, y cartografía en"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Obras hidráulicas (canales evacuadores y de contorno)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 599,
+    "cita": "Apéndice 05-10.4 Archivos digitales shapefile y kmz OOHH"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Polígonos de hábitats de relevancia para fauna (ruido)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 636,
+    "cita": "En el Apéndice 07-08.1 Archivos digitales de ruido y vibraciones se presentan los polígonos que delimitan"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Formaciones vegetacionales por etapa de intervención (Apéndice 07-01.1)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 663,
+    "cita": "se adjuntan los archivos en formato shp y kmz, con la información de requerida, diferenciando por etapa de intervención"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Individuos de Asplenium trilobum (Apéndice 03-18.4)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 664,
+    "cita": "en formato shp y kmz, con la ubicación de los individuos de Asplenium trilobum"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Faja de seguridad de bosque nativo de preservación",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 673,
+    "cita": "se adjuntan los archivos digitales, shape y kmz, de la faja de seguridad."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Sitios de recolección utilizados por los GHPPI",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 735,
+    "cita": "se adjunta KMZ los sitios de recolección utilizados por los GHPPI"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Zonas evaluadas de medio humano (actividades agrícolas/ganaderas/silvícolas) y su relación con partes y obras",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 746,
+    "cita": "Se adjunta KMZ con las zonas evaluadas y su relación con las partes, obras y acciones en Anexo 01-12"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Estaciones de muestreo de seguimiento (perturbación controlada, rescate y relocalización de fauna)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 887,
+    "cita": "se presenta en el Apéndice 10-01.1 todo ello en formato shp y kmz."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Cartografía digital del Proyecto (Anexo 1-2)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 8,
+    "cita": "Anexo 1-2 Cartografía digital del Proyecto (formato SHP, KMZ y Planos)"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Layout de obras temporales y permanentes (Anexo 1-12)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 29,
+    "cita": "asociados a las fases de construcción y operación se entrega en formato digital, archivo tipo KMZ en"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Cartas IGM - capas vectoriales de la red hidrográfica",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-13 Informe de Aplicabilidad_Rev.0",
+    "pagina": 9,
+    "cita": "se adjuntan las capas vectoriales correspondientes para su revisión"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "balance_y_consumo_de_agua_por_etapa_actividad_y_fuente",
+   "sujeto": "Balance de agua industrial fase de operación",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 13,
+    "cita": "Figura I-6. Balance de agua industrial fase de operación"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "balance_y_consumo_de_agua_por_etapa_actividad_y_fuente",
+   "sujeto": "Agua industrial por fase (construcción, operación, cierre)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 48,
+    "cita": "La cantidad de agua industrial que se consumirá por fase se explica a continuación."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "balance_y_consumo_de_agua_por_etapa_actividad_y_fuente",
+   "sujeto": "Balance de agua industrial, fase de operación (Figura I-6)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 70,
+    "cita": "Esto es equivalente a 235 t/h de arcilla sólida y un flujo másico"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "balance_y_consumo_de_agua_por_etapa_actividad_y_fuente",
+   "sujeto": "Planta de procesamiento: balance de masas (Tabla I-27), humedad promedio de arcilla 15,3%",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 150,
+    "cita": "Considerando una humedad de 15,3% promedio en la alimentación de arcillas, el balance resultante queda"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "balance_y_consumo_de_agua_por_etapa_actividad_y_fuente",
+   "sujeto": "Sistema de recuperación de agua: recirculación total",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 154,
+    "cita": "un circuito cerrado con un 95% de recirculación total"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "balance_y_consumo_de_agua_por_etapa_actividad_y_fuente",
+   "sujeto": "Consumo de agua por fase y fuente de suministro",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 953,
+    "cita": "De la misma forma, para la fase de operación serán necesarios hasta 36 m3/hora de agua (10 l/s)"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "balance_y_consumo_de_agua_por_etapa_actividad_y_fuente",
+   "sujeto": "Balance de agua industrial, fase de operación",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 6,
+    "cita": "Figura 1-26. Balance agua industrial durante la fase de operación"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "balance_y_consumo_de_agua_por_etapa_actividad_y_fuente",
+   "sujeto": "Agua industrial, fase de operación (Figura 1-26)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 72,
+    "cita": "La Figura 1-26 muestra un balance de este suministro durante la fase de operación."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "balance_y_consumo_de_agua_por_etapa_actividad_y_fuente",
+   "sujeto": "Agua industrial, fase de construcción (fuente Planta Biobío ESSBIO)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 101,
+    "cita": "m3/mes (0,5 l/s), el que será suministrado por medio de camiones aljibe de 10 m3 de capacidad, la"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "balance_y_consumo_de_agua_por_etapa_actividad_y_fuente",
+   "sujeto": "Planta de procesamiento: balance de masas (Tabla 1-42)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 149,
+    "cita": "En la Tabla 1-42 se muestran los resultados correspondientes del balance de masas realizado"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "balance_y_consumo_de_agua_por_etapa_actividad_y_fuente",
+   "sujeto": "Sistema de recuperación de agua: recirculación",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 152,
+    "cita": "Con este sistema en circuito cerrado, se logra aproximadamente un 95% de recirculación del total"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "balance_y_consumo_de_agua_por_etapa_actividad_y_fuente",
+   "sujeto": "Agua industrial: fuente y abastecimiento",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 164,
+    "cita": "será abastecida mediante camiones aljibes desde Planta Biobío de ESSBIO"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "balance_y_consumo_de_agua_por_etapa_actividad_y_fuente",
+   "sujeto": "Agua potable fase de cierre (peak de trabajadores)",
+   "valor": 31.2,
+   "unidad": "m3/día",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 200,
+    "cita": "cantidad diaria estimada de agua para el peak de trabajadores es de aproximadamente 31,2 m3/día"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Demanda máxima de agua industrial de la Planta de Procesamiento",
+   "valor": 10,
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 49,
+    "cita": "la demanda máxima de la Planta de Procesamiento es de 10 l/s"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "ZE Luna F1 - caudal máximo esperado por desconfinamiento",
+   "valor": 1.3,
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 108,
+    "cita": "Luna F1 1,46 0,21 76 111 16 1,3 0,2"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "ZE Luna F2 - caudal máximo esperado por desconfinamiento",
+   "valor": 1.3,
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 108,
+    "cita": "Luna F2 1,46 0,21 78 113 16 1,3 0,2"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "ZE Victoria Norte F2 - caudal máximo esperado por desconfinamiento",
+   "valor": 1.7,
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 108,
+    "cita": "F2 0,66 0,09 219 145 21 1,7 0,2"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "ZE Maite F1 - caudal máximo esperado por desconfinamiento",
+   "valor": 1.9,
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 108,
+    "cita": "Maite F1 1,03 0,15 159 163 23 1,9 0,3"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "ZE Maite F2 - caudal máximo esperado por desconfinamiento",
+   "valor": 2.5,
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 108,
+    "cita": "Maite F2 1,03 0,15 212 218 31 2,5 0,4"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Agua industrial, condición promedio (Tabla I-27)",
+   "valor": 6,
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 150,
+    "cita": "3 Agua industrial 21,52 21,52 6 35 35 9,7"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Agua recirculada, condición promedio (Tabla I-27)",
+   "valor": 179,
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 151,
+    "cita": "6 Agua recirculada 644 644 179 740 740 206"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Sistema de recuperación de agua: caudal de agua reciclada (texto, en m³/h)",
+   "valor": "644 m³/h",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 157,
+    "cita": "Este sistema recibe un en promedio un caudal del orden de 644 m³/h"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Caudal esperado de desconfinamiento, Luna (F2)",
+   "valor": "Qmax 1,3; Qmin 0,2",
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 331,
+    "cita": "Luna F2 6.032 1,3 0,2\nMaite F2 45.017 2,5 0,4"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Caudal esperado de desconfinamiento, Victoria Norte (F2)",
+   "valor": "Qmax 1,7; Qmin 0,2",
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 331,
+    "cita": "Victoria Norte F2 48.098 1,7 0,2"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Caudal esperado de desconfinamiento, Maite (F2)",
+   "valor": "Qmax 2,5; Qmin 0,4",
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 331,
+    "cita": "Maite F2 45.017 2,5 0,4\nVictoria Norte F2 48.098 1,7 0,2"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Caudal promedio mensual estero Penco",
+   "valor": "40 a 300",
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 332,
+    "cita": "importancia en relación con el Proyecto, cuyo promedio mensual varía entre 40 y 300 l/s (1 a 0,1%"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Caudal de diseño atravieso cajón OAT22-9 (TR 100 años) vs OAT22-8, observado por la Autoridad",
+   "valor": "9,807 (OAT22-9, cuenca 7,3090 km2) vs 46,668 (OAT22-8, cuenca 6,6794 km2); la respuesta acoge la observación y redefine los caudales",
+   "unidad": "m3/s",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 468,
+    "cita": "para la obra asociada a la cuenca OAT22-9 el caudal es de 9,807 m3 /s para un periodo de retorno de 100 años"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Agua disponible en sectores donde aflora la UH2 (baja permeabilidad)",
+   "valor": 1,
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 487,
+    "cita": "se estima que el volumen de agua disponible estará en torno a 1 l/s."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Caudales en pruebas de bombeo (cap. 3 EIA)",
+   "valor": "0,2 a 0,4",
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 617,
+    "cita": "incluso con caudales que varían entre 0,2 y 0,4 l/s que en"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Caudales de escurrimiento estero Penco (promedio mensual)",
+   "valor": "40 a 300",
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 618,
+    "cita": "entre 40 y 300 l/s (1 a 0,1% respectivamente para 0,4 l/s)."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Caudales en pruebas de bombeo (afloramientos)",
+   "valor": "0,2 a 0,4",
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 623,
+    "cita": "registraron caudales del orden de 0,2 a 0,4 l/s, que además solo se sostienen por un periodo muy corto de"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Requerimiento de agua industrial, fase de construcción",
+   "valor": 0.5,
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 951,
+    "cita": "m3/mes (0,5 l/s), el que será suministrado por medio de camiones aljibes desde Planta Biobío de ESSBIO"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Requerimiento de agua, fase de operación",
+   "valor": 10,
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 951,
+    "cita": "serán necesarios hasta 36 m3/hora de agua (10 l/s)"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Agua industrial planta de procesamiento, caudal medio (6 l/s) y máximo (10 l/s)",
+   "valor": 6,
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 71,
+    "cita": "de agua (6 l/s), con un máximo de hasta 36 m3/h (10 l/s)."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Requerimiento de agua industrial, fase de construcción (1.181 m3/mes)",
+   "valor": 0.5,
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 101,
+    "cita": "m3/mes (0,5 l/s), el que será suministrado por medio de camiones aljibe de 10 m3 de capacidad, la"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Agua recirculada, caudal promedio (Tabla 1-42)",
+   "valor": 179,
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 149,
+    "cita": "6 Agua recirculada 644 644 179 740 740 206"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Agua recirculada, caudal máximo (Tabla 1-42)",
+   "valor": 206,
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 149,
+    "cita": "6 Agua recirculada 644 644 179 740 740 206"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Agua industrial, caudal promedio (Tabla 1-42)",
+   "valor": 6,
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 149,
+    "cita": "3 Agua industrial 21,52 21,52 6 35 35 9,7"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Agua industrial, caudal máximo (Tabla 1-42)",
+   "valor": 9.7,
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 149,
+    "cita": "3 Agua industrial 21,52 21,52 6 35 35 9,7"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Agua industrial, requerimiento máximo fase de operación (texto)",
+   "valor": 10,
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 164,
+    "cita": "corresponde a un máximo de 36 m3/h de agua (10 l/s)"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Humedad del material extraído",
+   "valor": "15,3% (promedio) en el texto; 15% en la descripción de la Tabla I-11",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 71,
+    "cita": "El detalle de material húmedo estimado a obtener (considerando el 15% de humedad) por cada zona de"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Altura Zona de Acopio Vegetal (ZAV)",
+   "valor": "36 m (texto, pág. 86); 35-40 m (Figura I-15, pág. 89)",
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 86,
+    "cita": "alcanzando una altura máxima de 36 metros una vez construida y una inclinación máxima de 18°"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "ZE Victoria Norte (área, volumen, años inicio-término, duración)",
+   "valor": "23,3 ha; 5,8 Mm3; 2028-2033; 6 años",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 99,
+    "cita": "Victoria Norte 23,3 5,8 2028 2033 6"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "ZD Neptuno (área, volumen, años inicio-término, duración)",
+   "valor": "38,60 ha; 10.121.591 (volumen); 2026-2033; 8 años",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 103,
+    "cita": "Neptuno 38,60 10.121.591 2026 2033 8"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Tabla 1-23 del Capítulo 1 (término «corte» rectificado a «excavación»)",
+   "valor": "Planta: excavación 281.362 m3, relleno 26.500 m3, escarpe 22.714 m3; Caminos: excavación 271.866 m3, relleno 136.148 m3, sub-base granular 63.142 m3",
+   "unidad": "m3",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 113,
+    "cita": "Tabla I-22. Tabla 1-23 del Capítulo 1 rectificada"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Ancho de caminos internos",
+   "valor": "ancho mínimo 7 m; ancho promedio 10 m cuando no hay restricciones",
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 114,
+    "cita": "el ancho mínimo requerido de los caminos internos del Proyecto, de acuerdo con el tamaño de los camiones y equipos a circular, es de 7 metros"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Instalación de faenas (Cap. 1 vs Tabla 2-4 área de influencia hidrología)",
+   "valor": "El titular confirma que sí existirá instalación de faenas, ubicada en el área de intervención de la planta de procesamiento",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 131,
+    "cita": "Se confirma que sí existirá instalación de faenas, la cual está descrita como obra e instalación temporal del"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie de recursos naturales renovables a extraer (Cap. 1 vs Cap. 2)",
+   "valor": "126,6 ha; la autoridad observa diferencias entre Cap. 1 y Cap. 2 (42,45 ha de otras obras no indicadas en Cap. 1); el titular acoge y actualiza en Anexo 01-01",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 132,
+    "cita": "en Capitulo 1 no se indican las 42,45 ha que corresponde a otras"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Cronograma ZE Victoria Norte (Tabla I-25)",
+   "valor": "23,3 ha; 5,8 Mm3; 2028-2033; 6 años",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 139,
+    "cita": "Victoria Norte 23,3 5,8 2028 2033 6"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Cronograma ZE Maite (Tabla I-25)",
+   "valor": "28,1 ha; 3,2 Mm3; 2030-2033; 4 años",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 140,
+    "cita": "Maite 28,1 3,2 2030 2033 4"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Cronograma ZE Luna (Tabla I-25)",
+   "valor": "6,5 ha; 1,5 Mm3; 2028-2029; 2 años (la superficie parcial 1 registra el término como '2,029')",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 140,
+    "cita": "Luna 6,5 1,5 2028 2029 2"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Cronograma ZD Neptuno (Tabla I-26)",
+   "valor": "Neptuno 38,60 ha, 10.121.591 de volumen, 2026-2033, duración 8 años; la superficie parcial 8 figura con término 2034",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 144,
+    "cita": "Neptuno 38,60 10.121.591 2026 2033 8"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "ZE Luna: superficie no destinada a Celda 4",
+   "valor": "4,4 ha (54,5%)",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 171,
+    "cita": "el área que no corresponde a la Celda 4 equivale a 4,4 ha; es decir, aproximadamente el"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "ZE Luna: superficie destinada a Celda 4 de CEMARC",
+   "valor": "45,5% (4 ha)",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 171,
+    "cita": "aproximadamente un 45,5% (4 ha) del área la Zona de Extracción Luna será utilizada para la Celda 4"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie AI hidrología",
+   "valor": 33,
+   "unidad": "km2",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 193,
+    "cita": "hidrológica da como resultado una extensión de 33 km2 (3.300 hectáreas)."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie AI componente suelo (discrepancia entre capítulos del EIA)",
+   "valor": "236,86 ha (Cap. 2.7.2.1); 235,69 ha (Cap. 3.9.3 y Anexo 4-4); 235,38 ha (shape Anexo 3B-16)",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 196,
+    "cita": "111) En el Capítulo 2.7.2.1 del EIA el titular indica que área de influencia del componente suelo corresponde a una superficie de 236,86 ha, mientras que en el Capítulo 3.9.3 y Anexo 4-4"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie AI componente suelo (corregida en Adenda)",
+   "valor": 205.09,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 197,
+    "cita": "Proyecto más un buffer, que corresponden a un total de 205,09 ha."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Buffer del AI de suelo",
+   "valor": 20,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 198,
+    "cita": "Por ello, se considera adecuado un buffer homogéneo de 20 metros para este caso"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie de intervención del Proyecto (actualizada; el EIA indicaba 126,6 ha en construcción y 42,45 ha en operación)",
+   "valor": 153.13,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 201,
+    "cita": "una superficie de 153,13 ha, de las cuales 99,37 ha corresponden a intervención de vegetación, de las"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie AI Plantas (flora y vegetación) y Animales vertebrados",
+   "valor": "673,62 ha en la consulta 115; 681,8 ha en la respuesta 117",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 202,
+    "cita": "componente Animales vertebrados (fauna silvestre) y Plantas (flora y vegetación) abarquen la misma superficie de 673,62 hectáreas?"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie AI Plantas (flora y vegetación) en el polígono adjunto a la Adenda",
+   "valor": 681.8,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 204,
+    "cita": "Plantas (flora y vegetación) en formato shape y kmz, el cual considera una superficie total de 681,8"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie total de caminos internos",
+   "valor": "17,04",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 245,
+    "cita": "De la superficie total de los caminos (17,04 ha) un 49% corresponde a caminos existentes con"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Nomenclatura de unidades hidrogeológicas (Basamento rotulado UH-1 en esta respuesta; UH-3 en la respuesta a la obs. 136)",
+   "valor": "Basamento Hidrogeológico rotulado UH-1",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 264,
+    "cita": "con la Profundidad del Basamento (UH-1), tal como se"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Precipitación media anual (1.136 mm) vs valor adoptado (1.120 mm/año)",
+   "valor": "1.136 mm (media anual); 1.120 mm/año adoptado",
+   "unidad": "mm",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 291,
+    "cita": "media anual resulta en 1.136 mm; valores similares se consignan en Atlas Agroclimático."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Evapotranspiración real: 600 mm (Turc, cap. 3) vs 660 mm usado en Tabla III-12 vs 671 mm Atlas",
+   "valor": "600 mm (Turc); 660 mm (Tabla III-12); 671 mm (Atlas Agroclimático)",
+   "unidad": "mm",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 291,
+    "cita": "el capítulo 3, alcanzan 600 mm; en el caso del Atlas Agroclimático (referido en respuesta 152)"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Número de puntos de interés en cruces de cauce (10 en obs. 149 vs 6 en obs. 150b)",
+   "valor": "10 puntos de interés (obs. 149) y seis (06) puntos de interés (obs. 150 b)",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 300,
+    "cita": "A partir de la red hidrográfica (Anexo 03-08 de la presente Adenda), se detectaron 10 puntos de interés,"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Número de puntos de interés tras actualización de la red hidrográfica",
+   "valor": "seis (06) puntos de interés",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 304,
+    "cita": "147, se identifican seis (06) puntos de interés los cuales corresponden a cruces de la infraestructura del"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Número de calicatas de suelo (22 vs 23 en Anexo 3B-15; 31 finales)",
+   "valor": "Titular reconoce inconsistencia en el número de calicatas; quedan 31 tras eliminar 4 y agregar 13",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 333,
+    "cita": "Efectivamente, hubo una inconsistencia en la presentación de la información con respecto al número de"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie ZD Neptuno",
+   "valor": "45,53 ha (observación de la autoridad) vs 45,57 ha (respuesta del Titular)",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 335,
+    "cita": "asocia a una superficie de 45,57 ha y está representada por un total de 8 calicatas, lo que"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Nomenclatura de calicatas (renombradas)",
+   "valor": "Los nombres de las calicatas fueron modificados para tener una única nomenclatura (Tabla III-29)",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 340,
+    "cita": "el nombre de las calicatas fue modificado para que posean una única nomenclatura."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Número de especies de interés de fauna (12 vs 40 / 12+37)",
+   "valor": "Un pasaje indica 12 especies únicas/escasas/representativas y 37 sensibles; otro indica 40 sensibles y únicas/escasas/representativas, con composición distinta de las 12 (dos aves y seis mamíferos vs cinco aves y cuatro mamíferos)",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 351,
+    "cita": "resultados se identificaron 12 especies únicas, escasas y/o representativas, correspondientes a dos"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Total de especies sensibles y únicas/escasas/representativas",
+   "valor": "40 (con 12 de interés y 37 sensibles)",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 352,
+    "cita": "registradas durante las cinco campañas de muestreo y visitas de terreno complementarias, 40 han sido"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Campañas adicionales monito del monte (texto 3 vs Tabla III-34 con 4)",
+   "valor": "El texto indica 3 campañas adicionales; la Tabla III-34 lista 4 campañas",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 353,
+    "cita": "considerando las indicaciones de la autoridad, se ejecutaron 3 campañas adicionales en las épocas de"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Estaciones PMF01 (monito del monte): altitud y nomenclatura",
+   "valor": "PMF01 en 680.349 / 5.928.142 figura con altitud 181 m (nov 2024) y 233 m (ene 2025); el código PMF01 se reutiliza además para otro sitio (681.900 / 5.930.621) en marzo 2023",
+   "unidad": "m.s.n.m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 354,
+    "cita": "PMF01 Matorral arborescente 680.349 5.928.142 233 13 al 17 de enero de 2025"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie del área de influencia",
+   "valor": 676.62,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 386,
+    "cita": "correcto y representativo muestreo del área de influencia que abarca 676,62 hectáreas,"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Fin de operación ZE Luna (según observación de la autoridad)",
+   "valor": "2029",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 392,
+    "cita": "finalizaría de manera previa a esta fecha, en el año 2029"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie total ZE Luna",
+   "valor": 8.8,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 393,
+    "cita": "La superficie total de la ZE Luna se aproxima a las 8,8 ha, de las cuales aproximadamente, cuatro (04) ha"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Cierre ZE Luna (según respuesta del titular)",
+   "valor": "2030",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 394,
+    "cita": "efectuado el cierre la ZE Luna por el Titular (estimado para el año 2030)"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Duración de la fase de operación y cierre",
+   "valor": "Operación rectificada a 8 años (2028-2033); cierre 12 meses",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 434,
+    "cita": "son ocho (08) años, estimados desde el año 2028 hasta el año 2033"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Residuos de concreto en construcción",
+   "valor": "77 m3/mes (184 ton/mes) en PAS 140, rectificado a aprox. 40 m3/mes",
+   "unidad": "m3/mes",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 444,
+    "cita": "los residuos estimados en la fase de construcción corresponden a 77 m3/mes, equivalente a 184 ton/mes."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie de corta PASM 149 actualizada",
+   "valor": "56,8 ha (32,55 ha construcción y 24,25 ha operación)",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 464,
+    "cita": "ha, de las cuales 32,55 ha se intervendrán en la etapa de construcción y 24,25 ha en la de operación."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie de corta PASM 149 (inconsistencia 103,02 ha vs 102,75 ha de reforestación)",
+   "valor": "La observación señala que la superficie de corta (103,02 ha) no coincide con la de reforestación (102,75 ha)",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 464,
+    "cita": "La superficie de corta (103,02 ha) no coincide con la superficie de reforestación (102.75 has)."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie edificada Instalación de Faenas PAS 160",
+   "valor": "1.561,22",
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 474,
+    "cita": "2-4 del PASM 160, indicando que la superficie real es de 1.561,22 m2."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie edificada total del Proyecto PAS 160",
+   "valor": "13.969,38",
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 474,
+    "cita": "2-4 del PASM 160, indicando que la superficie total es de 13.969,38 m2."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "MR-01 Revegetación: superficie del área de protección privada",
+   "valor": 222.73,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 536,
+    "cita": "La superficie aproximada es de 222,73 hectáreas, a fin de proporcionar un hábitat definitivo y"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Programación de la revegetación en el plan de cierre",
+   "valor": "año 9 del proyecto (2034)",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 540,
+    "cita": "programación de la revegetación está prevista para el año 9 del proyecto (2034) en los sectores"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Receptores de modelación de calidad del aire: Tabla 6-1 del Anexo 4-1 (observación de la autoridad)",
+   "valor": "29 receptores en la Tabla 6-1 vs. alrededor de 131 en el archivo de modelación",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 557,
+    "cita": "se observaron un total de 29 receptores, mientras que, en el"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Receptores de interés definidos en la Tabla 6-1 del Anexo 4-1 (respuesta del titular)",
+   "valor": 36,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 560,
+    "cita": "fueron definidos un total de 36 receptores, para los"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Total de receptores en el archivo de modelación (36 de interés + 102 de grilla anidada)",
+   "valor": 138,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 561,
+    "cita": "receptores más los receptores de interés definidos, totalizan los 138 receptores que se pueden observar"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Coordenadas Acceso Ruta 152 Norte y cruce punto 6",
+   "valor": "Acceso Ruta 152 – Norte figura en 682.264 E / 5.929.567 N (Tabla VII-13); el punto 6 de cruces (Tabla VII-15) figura en 682.263 E / 5.929.567 N",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 590,
+    "cita": "Ruta 152 – Norte 682.264 5.929.567"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Longitud de caminos internos",
+   "valor": "Proyectados 4.955,80 m; existentes con ampliación 4.425,59 m",
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 590,
+    "cita": "Caminos proyectados 4.955,80\nCaminos existentes con ampliación 4.425,59"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie Zonas de Extracción (ZE)",
+   "valor": "ZE Luna 8,8 ha; ZE Victoria Norte 30,2 ha; ZE Maite 34,9 ha; total 73,9 ha",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 592,
+    "cita": "ZE Luna 8,8\nZE Victoria Norte 30,2\nZE Maite 34,9\nTotal 73,9"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Factor Si/AcOp del impacto IH-01 en construcción",
+   "valor": "El texto indica Si/AcOp=1; la Tabla VII-17 muestra Si/AcOp=0",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 595,
+    "cita": "Construcción -1 2 1 1 1 0 0 1 -1,33"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Nomenclatura del impacto sobre calidad de aguas superficiales",
+   "valor": "Se denomina IHA-02 en la observación 269, IH-02 en la respuesta a la 269 y IEA-01 en la respuesta a la 271",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 598,
+    "cita": "1. IH-02 Alteración de la calidad de aguas superficiales"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Datum de la Tabla VII-20 (aforos estero Penco)",
+   "valor": "Rotulada UTM-WGS-94, sin huso explícito; las Tablas VII-13 y VII-15 usan UTM WGS 84 H18S",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 609,
+    "cita": "Tabla VII-20. Coordenadas UTM-WGS-94. Aforos en estero Penco."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Datum de la Tabla VII-21 (piezómetros)",
+   "valor": "Rotulada UTM-WGS-84, sin huso explícito",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 610,
+    "cita": "Tabla VII-21. Coordenadas UTM-WGS-84. Piezómetros."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Datum de la Tabla VII-22 (puntos de calidad de agua superficial)",
+   "valor": "Rotulada UTM-WGS-94, sin huso explícito",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 612,
+    "cita": "Tabla VII-22. Coordenadas UTM-WGS-94. Puntos de monitoreo calidad de agua superficial."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Evapotranspiración real (Turc, cap. 3)",
+   "valor": "600 mm",
+   "unidad": "mm",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 619,
+    "cita": "capítulo 3, alcanzan 600 mm; en el caso del Atlas Agroclimático (referido en respuesta 152) a 671"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Evapotranspiración en Tabla VII-26",
+   "valor": "660 mm/año",
+   "unidad": "mm/año",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 620,
+    "cita": "Evapotranspiración 660 594 726"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Duración de construcción de obras de arte en cruces",
+   "valor": "17 días",
+   "unidad": "días",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 639,
+    "cita": "La construcción de estas obras de arte contempla una duración de 17"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Cruces con PAS 156 (puntos OAT en texto)",
+   "valor": "7 puntos: OAT 1-6, 1-8, 1-15, 1-18, 2-3, 5-10 y 7-6",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 639,
+    "cita": "puntos identificados como: OAT 1-6, OAT 1-8, OAT 1-15, OAT 1-18,"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Nomenclatura de puntos de interacción con cauces",
+   "valor": "Nombres de algunos puntos de interacción modificados respecto del ingreso",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 639,
+    "cita": "se han modificado los nombres de algunos puntos de interacción"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Atraviesos en Tabla VII-31",
+   "valor": "6 puntos (numerados 1 a 6)",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 640,
+    "cita": "Tabla VII-31 Atraviesos del proyecto y sus coordenadas."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie total de obras vs. superficie con corta de vegetación",
+   "valor": "153,13 ha de obras; 99,37 ha con corta de vegetación (68,69 ha construcción y 30,68 ha operación)",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 659,
+    "cita": "las obras del Proyecto contemplan 153,13 ha, las superficies que consideran corta de vegetación son 99,37 ha"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Individuos de Citronella mucronata a intervenir (actualizado; el texto de la observación citaba 20)",
+   "valor": 34,
+   "unidad": "individuos",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 663,
+    "cita": "se actualiza el número de individuos de Citronella mucronata a intervenir por las obras del Proyecto a 34 individuos"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "CAV-06 Protección de ejemplares de Citronella mucronata",
+   "valor": "Actualizado de 9 ejemplares a 2 individuos aislados por cambios de layout, distanciamiento de 30 m a bosques nativos de preservación y censo de ECC",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 682,
+    "cita": "el CAV-06 actualizado considera la protección de 2 individuos aislados de Citronella"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Referencia a tabla de distancias entre rodales de bosque nativo de preservación y obras (nomenclatura de tabla)",
+   "valor": "El texto remite a la Tabla VII-38, y la tabla que sigue se titula Tabla VII-35",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 690,
+    "cita": "Lo anterior, puede verificarse en la Tabla VII-38 y Figura VII-36, donde se detalla la distancia mínima en"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Individuos de queule en el área de influencia",
+   "valor": "EIA cap. 5: 100 individuos; actualizado por microruteo a 88 individuos (Anexo 03-18 de la Adenda)",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 693,
+    "cita": "En el capítulo 5 del EIA se identificaron 100 individuos de queule en el AI, dicha cifra fue actualizada mediante"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Escenario 2A de operación (años definidos en el texto)",
+   "valor": "años 4 y 6",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 760,
+    "cita": "operación en los años 4, y 6 respectivamente, en horario diurno."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Buffer del contorno de 50 dB(A), Escenario 1A (título de figura)",
+   "valor": 180,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 763,
+    "cita": "Figura VII-60. Fase de operación. Escenario 1A. Buffer 180 [m] ZE Victoria Norte."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Buffer del contorno de 50 dB(A), Escenario 1A (texto)",
+   "valor": 188,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 763,
+    "cita": "se generó un buffer de 188 [m] en el Sector Los Queules y el camino de acceso, para contrastarlo con la"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Escenario 2A de operación (año indicado en Tabla VII-68)",
+   "valor": "Año 8",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 765,
+    "cita": "Tabla VII-68: Evaluación criterio de amenidad/calidad acústica. Fase de operación, escenario 2A. Año 8."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Medida MC-02 (aumento en control de emisiones, camino de acceso a CEMARC): longitud del tramo",
+   "valor": "El tramo aumenta de 3,5 km a 4,0 km; la medida pasa de 3,5 km a 4,0 km y su nombre se actualiza a 'Aumento en control de emisiones en 4,0 km para camino de acceso a CEMARC'",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 806,
+    "cita": "aumentando de 3,5 km a 4,0 km), que se incluye en la medida de compensación MC-02"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "MC-02 longitud del tramo de camino de acceso a CEMARC",
+   "valor": "3,5 km en el EIA, actualizado a 4 km en la Adenda",
+   "unidad": "km",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 807,
+    "cita": "que se actualiza a 4 km en la presente Adenda"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Receptores MC-02 (nomenclatura R_30 frente a R_32)",
+   "valor": "R_11, R_28 y R_30 en este párrafo; R_11, R_28 y R_32 en el resto de la medida",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 807,
+    "cita": "R_28 y R_30, en donde el impacto fue definido como significativo en la componente calidad del aire"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Número de individuos de Citronella mucronata a intervenir",
+   "valor": "34 (20 en el EIA)",
+   "unidad": "individuos",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 814,
+    "cita": "se corrige el número de individuos de Citronella mucronata a intervenir, a 34"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Dromiciops gliroides, superficie de intervención en ambiente Pl (Tabla VIII-2)",
+   "valor": "9 (las demás especies usan 87,68 en el mismo ambiente)",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 819,
+    "cita": "0 2 0 2,8 0 1 0 18 25,94 14,53 12,35 9 0 29 0 25"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Buffer de la medida MM-03 Perturbación Controlada en obras lineales",
+   "valor": "20",
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 823,
+    "cita": "el buffer utilizado es 20m a cada lado de las obras lineales."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Desglose de superficie a intervenir (vegetación natural y plantaciones forestales)",
+   "valor": "136,77 ha de vegetación natural y 94,2 ha de plantaciones forestales",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 826,
+    "cita": "de las cuales 136,77 hectáreas corresponden a vegetación natural y 94,2 hectáreas son plantaciones forestales"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie total a intervenir por el Proyecto",
+   "valor": "153,13",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 826,
+    "cita": "la superficie a intervenir por el Proyecto es de 153,13 hectáreas,"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie del área de influencia",
+   "valor": "3.300 ha",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 949,
+    "cita": "alcanzando un total de 3.300 ha totales, en la cual, el Río Andalién queda"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie Lote B en ZEP (Tabla XV-3)",
+   "valor": "571.342,720 m2",
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 961,
+    "cita": "Superficie (m2) 571.342,720 269.867,520 2.064.867,195"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie Lote B en ZEP (Tabla XV-5)",
+   "valor": "571.342,7203 m2",
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 967,
+    "cita": "Superficie (m2) 571.342,7203 269.867,520 2.064.867,195"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "ZE Victoria Norte: superficie por zona PRMC (ZEP / ZD / ZIS, Tabla XV-6)",
+   "valor": "ZEP 159.161,08; ZD 20.075,76; ZIS 123.565,34",
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 968,
+    "cita": "Superficie (m ) 159.161,08 20.075,76 123.565,34"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "ZE Victoria Norte: profundidad de excavaciones",
+   "valor": "promedio 20-30 m; profundidad máxima 40-60 m",
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 968,
+    "cita": "promedio en el rango de los 20 m a 30 m; y un rango de profundidad máxima que va entre los 40"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "ZE Victoria Norte: perímetro de diseño de bancos",
+   "valor": 2519.5,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 969,
+    "cita": "perímetro (azul en la Figura XV-12) de 2.519,5 m aproximadamente"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Zonas de extracción: ancho de berma",
+   "valor": 6,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 969,
+    "cita": "Con respecto al ancho de la berma es de 6 m."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Lote G (Zona de Disposición Neptuno): superficie en ZIS según texto",
+   "valor": "1.044.770 m2 (80%) de 1.305.962 m2 totales",
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 974,
+    "cita": "específicamente 1.044.770 m2 equivalentes al 80%, se encuentran en la zona ZIS"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "CAV-06: número de ejemplares de Citronella mucronata protegidos (actualización)",
+   "valor": "Observación y título del CAV mencionan 9 ejemplares; el CAV-06 actualizado considera 2 individuos",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 984,
+    "cita": "el CAV-06 actualizado considera la protección de 2 individuos aislados de Citronella"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Nomenclatura CAV de Monitoreo participativo (ficha Tabla XVI-3)",
+   "valor": "CAV-15",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 988,
+    "cita": "Tabla XVI-3. CAV-15: Monitoreo participativo"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Nomenclatura CAV de Monitoreo participativo (ficha vs. respuesta)",
+   "valor": "La ficha lo denomina CAV-15; la respuesta a la observación 376 lo cita como CAV-14",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 990,
+    "cita": "al comprometer el CAV-14 Monitoreo Participativo, el cual tiene como objetivo"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Capacidad de la Planta de procesamiento",
+   "valor": "320 toneladas/hora de arcilla húmeda",
+   "unidad": "t/h",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 14,
+    "cita": "capacidad para procesar hasta 320 toneladas/hora de arcilla húmeda y producir del orden de 3.100"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Vida útil total del Proyecto",
+   "valor": "9 años",
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 19,
+    "cita": "es decir, se estima que la vida útil del Proyecto considerando todas las fases, es de 9 años."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Duración de las fases (texto 1.4.6)",
+   "valor": "construcción 25 meses; operación 6 años (72 meses); cierre 12 meses",
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 19,
+    "cita": "de 25 meses, la fase de operación corresponde a 6 años (72 meses) y la fase de cierre comprende"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Fase de construcción (Tabla 1-3)",
+   "valor": "inicio Enero 2026; término Enero 2028",
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 27,
+    "cita": "Fecha estimada de termino Enero 2028"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie total obras permanentes",
+   "valor": "153,13 ha",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 39,
+    "cita": "La superficie total comprendida por las obras permanentes del Proyecto corresponde a 153,13"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie de la Instalación de faenas",
+   "valor": "2,7 ha (texto); la Tabla 1-15 lista las partes de la IdF con superficies individuales en m2",
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 47,
+    "cita": "La superficie de la IdF será de aproximadamente 2,7 ha."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Estacionamiento de Vehículos (planta)",
+   "valor": "Tabla 1-16: 2.626 m2; texto 1.9.3.4: 616 m2",
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 65,
+    "cita": "Cuenta con una superficie de 616 m2 destinada para vehículos del personal de la planta durante la"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Brigada de Emergencia",
+   "valor": "Tabla 1-16: 41,5 m2; texto 1.9.3.4: 60 m2",
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 68,
+    "cita": "Corresponde a un área de 60 m2 en la cual se almacenarán equipos y herramientas junto con"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Edificio Filtros de Presión Tubulares",
+   "valor": "Tabla 1-16: 78,5 m2; texto 1.9.3.4: 78,75 m2",
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 68,
+    "cita": "Corresponde a un edificio de estructura metálica de 78,75 m2 de superficie, donde filtros de alta"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Stockpile temporal",
+   "valor": "Tabla 1-16: 8.905 m2; texto 1.9.3.4: 6.780 m2",
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 68,
+    "cita": "para usos eventuales, dispuestos en 6.780 m2. Esta zona se encuentra al norte de la planta"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Referencia de anexo del PAS 140 (residuos no peligrosos)",
+   "valor": "Anexo 10-7 del PAS 140 (pág. 1-42 y 1-43) vs Anexo 05-06 del PAS 140 (pág. 1-61)",
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 69,
+    "cita": "final de los residuos no peligrosos para cada fase del Proyecto se presentan en el Anexo 05-06 del"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Piscina de emergencia",
+   "valor": "Tabla 1-16: 833 m2; texto 1.9.3.4: 288 m2 de superficie y 864 m3",
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 69,
+    "cita": "Esta piscina con una capacidad de 864 m3 y 288 m2 de superficie, tiene como función almacenar"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Estanque de almacenamiento de agua industrial, planta",
+   "valor": "1.280 m3",
+   "unidad": "m3",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 72,
+    "cita": "El almacenamiento de agua industrial para su uso en Planta será mediante un estanque de 1.280 m3"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Extracción total de material (zonas de extracción)",
+   "valor": 14.27,
+   "unidad": "Mt",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 74,
+    "cita": "El Proyecto considera una extracción total de 14,27 Mt (millones de toneladas métricas) de material"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Capacidad total de disposición ZD Neptuno",
+   "valor": 9.94,
+   "unidad": "millones de m3",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 76,
+    "cita": "La capacidad total de disposición corresponde a 9,94"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Zona de acopio de suelo vegetal (ZAV), superficie 5,5 ha",
+   "valor": "5,5 ha; capacidad 491.000 m3",
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 78,
+    "cita": "presenta en la Figura 1-10 del presente Capítulo. Su superficie utilizada corresponde a 5,5 ha y tiene"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Referencia al anexo PAS 156 (nomenclatura de anexos), versión 05-10",
+   "valor": "Anexo 05-10 Actualización PASM 156",
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 85,
+    "cita": "El detalle de estas obras se presenta en el Anexo 05-10 Actualización PASM 156 de la presente"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Referencia al anexo PAS 156 (nomenclatura de anexos), versión 10-12",
+   "valor": "Anexo 10-12 PAS 156",
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 92,
+    "cita": "camino, cronogramas y otros detalles se encuentran en el Anexo 10-12 PAS 156 adjunto en el"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Inicio y duración fase de construcción",
+   "valor": "enero 2026, 25 meses",
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 97,
+    "cita": "La fecha estimada de inicio de la fase de construcción se considera para enero del 2026 y contempla una duración de 25 meses"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Término fase de construcción",
+   "valor": "enero 2028",
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 98,
+    "cita": "completa de la Instalación de Faenas cuya fecha de término será en enero del 2028."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie a intervenir en fase de construcción",
+   "valor": "118,19 ha",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 110,
+    "cita": "La superficie por intervenir para esta fase corresponde\na 118,19 ha."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Dotación de mano de obra en construcción",
+   "valor": "745 personas contratadas en total; máximo en faena 374 trabajadores",
+   "unidad": "personas",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 127,
+    "cita": "Las 745 personas corresponden al total de mano de obra contratada, sin embargo, la mano de obra máxima"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Duración de la fase de operación",
+   "valor": "6 años",
+   "unidad": "años",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 129,
+    "cita": "La fase de operación del Proyecto tendrá una duración de 6 años"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Referencia cruzada del cronograma de operación (el cronograma anual aparece como Tabla 1-39, pero el texto remite a la Tabla 1-41)",
+   "valor": "el texto remite a la Tabla 1-41 para el detalle anual del avance de la operación",
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 136,
+    "cita": "proyecto no es posible contar con un nivel de detalle mayor al presentado en la Tabla 1-41, la cual"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Cronograma de operación ZE Luna",
+   "valor": "operación entre 2028 y 2029 (2 años consecutivos)",
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 136,
+    "cita": "Con respecto a la ZE Luna, cabe indicar que la operación comenzaría el año 2028"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Inicio fase de operación",
+   "valor": "enero 2028, duración 6 años",
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 158,
+    "cita": "La fecha estimada de inicio de la fase de operación se estima para enero del 2028 y contempla una duración de 6 años."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Término fase de operación",
+   "valor": "finales del año 2033",
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 159,
+    "cita": "La fecha estimada de término de la fase de operación corresponde a finales del año 2033."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Término fase de cierre",
+   "valor": "diciembre 2034 (12 meses)",
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 198,
+    "cita": "12 meses posterior al inicio, es decir, diciembre 2034"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Inicio fase de cierre",
+   "valor": "enero 2034",
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 198,
+    "cita": "cuya fecha de inicio se estima para enero del año 2034"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "OAT 1-8: clasificación (no aplica / aplica a PAS 156)",
+   "valor": "El texto de 4.3 lista OAT 1-8 entre las obras donde se descarta el PAS 156; la sección 4.4 y la Tabla 4-4 la incluyen como aplicable",
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-13 Informe de Aplicabilidad_Rev.0",
+    "pagina": 18,
+    "cita": "se descarta la aplicabilidad del PAS 156 a las obras identificadas como OAT 22-9, OAT 22-8, OAT 22-5, OAT 1-8, OAT 1-17"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "OAT 1-18: presencia en listado textual vs tabla/figura",
+   "valor": "OAT 1-18 figura en el título de la Figura 4-2 y en la Tabla 4-1, pero no en el listado textual de obras descartadas de la sección 4.3",
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-13 Informe de Aplicabilidad_Rev.0",
+    "pagina": 20,
+    "cita": "OAT 1-18 681368 5929241 No Si"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Nomenclatura de obras de atravieso",
+   "valor": "Cambio de nomenclatura OAT a numeración 1-6; el texto habla de nuevas obras 4 y 9, mientras la Tabla 4-4 marca como nuevas (sin nomenclatura anterior) las 2 y 6",
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-13 Informe de Aplicabilidad_Rev.0",
+    "pagina": 24,
+    "cita": "se incorporan dos nuevas obras de atravieso, denominadas 4 y 9."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "OAT 5-10 / nueva nomenclatura 3: coordenadas entre Tabla 4-3 y Tabla 4-4",
+   "valor": "Tabla 4-3: E 679874, N 5930015; Tabla 4-4: E 679.876, N 5.930.016",
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-13 Informe de Aplicabilidad_Rev.0",
+    "pagina": 25,
+    "cita": "OAT 5-10 3 679.876 5.930.016 Cruce caminos internos con red hídrica."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "OAT 1-8 / nueva nomenclatura 5: coordenadas entre Tabla 4-3 y Tabla 4-4",
+   "valor": "Tabla 4-3: E 680454, N 5929082; Tabla 4-4: E 680.451, N 5.929.080",
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-13 Informe de Aplicabilidad_Rev.0",
+    "pagina": 25,
+    "cita": "OAT 1-8 5 680.451 5.929.080 Cruce caminos internos con red hídrica."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "OAT 2-3 / nueva nomenclatura 1: coordenadas entre Tabla 4-3 y Tabla 4-4",
+   "valor": "Tabla 4-3: E 681502, N 5929674; Tabla 4-4: E 681.502, N 5.929.676",
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-13 Informe de Aplicabilidad_Rev.0",
+    "pagina": 25,
+    "cita": "OAT 2-3 1 681.502 5.929.676 Cruce caminos internos con red hídrica."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "contenidos_tecnicos_y_formales_pas_155_156_157_158",
+   "sujeto": "PAS 156",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 4,
+    "cita": "05-10. Actualización PAS 156"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "contenidos_tecnicos_y_formales_pas_155_156_157_158",
+   "sujeto": "PAS 156 (cruces de quebrada, alcantarillas, cajones, badenes)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 421,
+    "cita": "Esta información se detalla en el Anexo 10-12 PAS 156 del EIA, actualizado en el Anexo 05-10 de la presente Adenda."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "contenidos_tecnicos_y_formales_pas_155_156_157_158",
+   "sujeto": "Aplicabilidad PAS 156 y 157",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 462,
+    "cita": "se actualizan las obras a las que les resulta aplicable el PAS 156 (Anexo 05-10)"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "contenidos_tecnicos_y_formales_pas_155_156_157_158",
+   "sujeto": "PAS 157 (canales evacuadores y de contorno)",
+   "valor": false,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 463,
+    "cita": "se determina que el Proyecto no presenta ninguna obra de regularización o defensa de cauces"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "contenidos_tecnicos_y_formales_pas_155_156_157_158",
+   "sujeto": "PAS 156 actualizado (Anexo 05-10 de la Adenda)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 531,
+    "cita": "En el Anexo 05-10 de la Adenda se presenta la actualización del Permiso Sectorial N° 156, donde se detallan"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "contenidos_tecnicos_y_formales_pas_155_156_157_158",
+   "sujeto": "Aplicabilidad PAS 156 por cruce (OAT 22-9, 22-8, 22-5 descartados)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 639,
+    "cita": "descartando la aplicabilidad del PAS 156 a cruces identificados previamente como OAT 22-9, OAT 22-8 y OAT 22-5"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "contenidos_tecnicos_y_formales_pas_155_156_157_158",
+   "sujeto": "Canales de contorno de ZE, ZD y ZAV asociados a PASM 156",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 81,
+    "cita": "Fuente: Permiso Ambiental Sectorial Mixto Art. 156"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "contenidos_tecnicos_y_formales_pas_155_156_157_158",
+   "sujeto": "Obras hidráulicas de zonas de extracción (PASM 156)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 143,
+    "cita": "en el Anexo 05-10 Actualización PASM 156 de la presente Adenda se presenta el"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "contenidos_tecnicos_y_formales_pas_155_156_157_158",
+   "sujeto": "Obras de manejo de aguas de ZD Neptuno (PASM 156)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 158,
+    "cita": "Los detalles y cálculos de diseño de estas obras se presentan en el Anexo 05-10 Actualización PASM"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "contenidos_tecnicos_y_formales_pas_155_156_157_158",
+   "sujeto": "PAS 156 - aplicabilidad por obra de arte",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-13 Informe de Aplicabilidad_Rev.0",
+    "pagina": 5,
+    "cita": "identificando las obras que requieren el PAS 156 y aquellas que no lo requieren"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "contenidos_tecnicos_y_formales_pas_155_156_157_158",
+   "sujeto": "Aplicabilidad PAS 156 por obra",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-13 Informe de Aplicabilidad_Rev.0",
+    "pagina": 29,
+    "cita": "Se justificó la aplicabilidad del PAS 156 conforme a la normativa vigente y los criterios de la Dirección"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Puntos de muestreo en el área de influencia",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 8,
+    "cita": "Puntos de muestreo en el área de influencia del Proyecto (coordenadas UTM WGS84 H18S)"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Piezómetros (Tabla VII-21)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 9,
+    "cita": "Tabla VII-21. Coordenadas UTM-WGS-84. Piezómetros."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Aforos en estero Penco (Tabla VII-20)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 9,
+    "cita": "Tabla VII-20. Coordenadas UTM-WGS-94. Aforos en estero Penco."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Estaciones pluviométricas utilizadas",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 17,
+    "cita": "Figura III-63. Estaciones pluviométricas utilizadas, UTM WGS 84/H18S"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Puntos de control de acceso camino adyacente Estero Penco (Tabla I-6)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 57,
+    "cita": "se indican las coordenadas UTM Datum WGS 84 de ubicación de los puntos de control de"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Descargas de canales de contorno y evacuadores",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 78,
+    "cita": "los cuerpos receptores de las descargas y las coordenadas UTM WGS84 H18 de las descargas"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Receptores humanos 12 a 15 del estudio de impacto acústico (tabla con coordenadas UTM, Datum WGS 84, Huso 18H)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 215,
+    "cita": "12 pisos, ubicadas en Calle Los 1.5 - 4 725 Camino Residencial 678.898 5.930.509"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Puntos de control / cruces de caminos con cauces (Tabla III-17, III-20) y estaciones pluviométricas",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 324,
+    "cita": "Figura III-63. Estaciones pluviométricas utilizadas, UTM WGS 84/H18S"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Puntos de muestreo de hongos y líquenes P01-P42",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 388,
+    "cita": "Tabla III-43. Puntos de muestreo en el área de influencia del Proyecto (coordenadas UTM WGS84 H18S)"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Punto de descarga de RILES CEMARC",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 392,
+    "cita": "punto según coordenadas UTM WGS84 H18 680.634 mE y 5.929.479 mN en un cauce natural"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "PTAS (construcción, operación PTAS 1 y 2, cierre)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 440,
+    "cita": "Coordenadas UTM h 18S, datum WGS84"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Atraviesos de quebrada (Tabla V-13, PAS 156)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 469,
+    "cita": "Tabla V-13 Parámetros Hidráulicos obras atraviesos\nUTM WGS 84/ H18S Caudal m³/s"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Puntos de interacción red hidrográfica-obras",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 582,
+    "cita": "incluyendo su georreferenciación en coordenadas UTM WGS 84 / H18S, con el fin de proporcionar una referencia espacial precisa"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Atraviesos (cruces de caminos internos con red hídrica), Tabla VII-9",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 584,
+    "cita": "Tabla VII-9. Atraviesos del proyecto y sus coordenadas\nUTM WGS 84/ H18S"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Puntos de descarga de canales de contorno, Tabla VII-10",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 584,
+    "cita": "Tabla VII-10. Puntos de descarga de canales de contorno y sus coordenadas\nUTM WGS 84/ H18S"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Accesos 1 y 2 (Rutas 150 y 152)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 590,
+    "cita": "Coordenadas\nAcceso Ruta UTM WGS 84 H18S"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Cruces de quebrada (puntos 1 a 6)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 592,
+    "cita": "Tabla VII-15 Coordenadas de los puntos de cruces de quebradas.\nUTM WGS 84/ H18S"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Receptores de fauna F1–F9 (Tabla VII-29, Datum WGS 84, Huso 18H)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 634,
+    "cita": "F1 Punto de fauna asociado a bosque nativo 1.5 680.920 5.931.032"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Puntos de verificación en terreno OAT (Tabla VII-30, UTM WGS 84/H18S)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 638,
+    "cita": "OAT 1-6 680.495 5.928.930 Si Si"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Atraviesos y puntos de descarga (Tablas VII-31 y VII-32)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 639,
+    "cita": "georreferenciación en coordenadas UTM WGS 84 / H18S, con el fin de proporcionar una referencia"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Cruces de caminos internos con red hídrica (Tabla VII-34, puntos 1 a 6)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 652,
+    "cita": "Punto Nomenclatura Punto Nomenclatura UTM WGS 84/ H18S"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Ejemplares de Citronella mucronata observados por CONAF",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 662,
+    "cita": "localizados en coordenadas Datum WGS84, huso 18 sur, y según consta en la siguiente tabla"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Sitios de recolección de hierbas medicinales (Los Queules, El Pozón, Pozo Jinolu, La Escuela)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 714,
+    "cita": "Tabla VII-53. Sitios de recolección de hierbas medicinales"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Receptores de MPS en sitios de recolección (El Pozón, Pozo Jinolu, La Escuela, Los Queules)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 731,
+    "cita": "Coordenadas UTM (WGS 84 S) Aporte de MPS % respecto norma"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Puntos de evaluación H y E (sitios de recolección de hierbas), Tabla VII-65, Datum WGS 84 Huso 18 H",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 755,
+    "cita": "H hierbas en el sector Los Queules 222 extracción de 681419 5931692"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Puntos de evaluación J y P (sitios de recolección de hierbas), Tabla VII-65, Datum WGS 84 Huso 18 H",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 756,
+    "cita": "J hierbas Pozo Jinolu 280 extracción de 680815 5931351"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Carteles informativos (Letreros 1 a 4) y Casa Penco",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 1000,
+    "cita": "Tabla XVI-5. Ubicación carteles informativos y Casa Penco"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Obras del Proyecto (representación cartográfica, Anexo 01-01)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 2,
+    "cita": "1.8.2 Representación cartográfica en DATUM WGS 84 (Art. 18º c.3.2.)"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Obras del Proyecto (IdF, Planta, ZE, ZD Neptuno, ZAV, LTE, Stockpile)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 29,
+    "cita": "Por su parte, las coordenadas de ubicación de las obras del Proyecto (en Datum WGS 84) se"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Instalación de faenas (IdF), partes y obras",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 47,
+    "cita": "Los vértices y las\ncoordenadas UTM Datum WGS 84 18S de las partes y obras de la IdF se presentan en el plano de obras temporales"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Receptores de ruido humanos (Tabla 1-30), receptores de fauna (Tabla 1-31) y receptores de flujo vehicular (Tabla 1-32)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 114,
+    "cita": "Altura al acción Datum WGS 84\nReceptor Descripción Uso efectivo\nreceptor* [m] Proyecto del Huso 18H"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Obras del proyecto y red hidrográfica inicial",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-13 Informe de Aplicabilidad_Rev.0",
+    "pagina": 7,
+    "cita": "utilizando el sistema de coordenadas WGS84 UTM Zona 18S"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Levantamiento topográfico LiDAR (referencia geodésica)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-13 Informe de Aplicabilidad_Rev.0",
+    "pagina": 11,
+    "cita": "Proyección cartográfica: UTM, Huso 18 Sur."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Puntos OAT de verificación en terreno (Tabla 3-1)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-13 Informe de Aplicabilidad_Rev.0",
+    "pagina": 13,
+    "cita": "Tabla 3-1: Tabla resumen presencia de cauce visita a terreno."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Puntos OAT sin PAS 156 por modificación de layout (Tabla 4-1)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-13 Informe de Aplicabilidad_Rev.0",
+    "pagina": 20,
+    "cita": "UTM WGS 84/ H18S Se identifica Se Registra"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Puntos OAT 5-11, 11-1, 11-3 y 38-1 sin interacción con cauces (Tabla 4-2)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-13 Informe de Aplicabilidad_Rev.0",
+    "pagina": 21,
+    "cita": "UTM WGS 84/ H18S Se identifica Se Registra"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Puntos OAT 2-3, 1-8, 1-11 y 5-10 que aplican a PAS 156 (Tabla 4-3)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-13 Informe de Aplicabilidad_Rev.0",
+    "pagina": 24,
+    "cita": "UTM WGS 84/ H18S Se identifica Se Registra"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Obras de atravieso aplicables a PAS 156 (Tabla 4-4)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-13 Informe de Aplicabilidad_Rev.0",
+    "pagina": 25,
+    "cita": "Tabla 4-4. Ubicación en coordenadas UTM WGS 84/H18S puntos de travieso aplicable a PAS 156."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Puntos de descarga de canales de aguas lluvias (Tabla 4-5)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-13 Informe de Aplicabilidad_Rev.0",
+    "pagina": 26,
+    "cita": "Tabla 4-5. Ubicación puntos de descarga en coordenadas UTM WGS84/ H18S"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "depositos_relaves_botaderos_pilas_impermeabilizacion_e_infiltraciones",
+   "sujeto": "Estanques de ácido sulfúrico (pretiles estancos)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 58,
+    "cita": "Los estanques estarán resguardados por pretiles estancos de contención con capacidad superior a 1,1 veces"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "depositos_relaves_botaderos_pilas_impermeabilizacion_e_infiltraciones",
+   "sujeto": "Bodega de sustancias peligrosas",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 63,
+    "cita": "La bodega contará con contención de derrames en toda su superficie, compuesta por un fondo estanco"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "depositos_relaves_botaderos_pilas_impermeabilizacion_e_infiltraciones",
+   "sujeto": "Piscina de emergencia (aguas contactadas)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 65,
+    "cita": "La piscina se conformará en tierra y tendrá geomembrana de HDPE impermeable termofusionado, geonet"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "depositos_relaves_botaderos_pilas_impermeabilizacion_e_infiltraciones",
+   "sujeto": "ZD: instrumentación para monitoreo de aguas infiltradas",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 161,
+    "cita": "piezómetros y levantamientos topográficos tipo InSar"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "depositos_relaves_botaderos_pilas_impermeabilizacion_e_infiltraciones",
+   "sujeto": "ZD Neptuno, percolación (test SPLP)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 568,
+    "cita": "no hay percolación de elementos químicos que puedan afectar al suelo y/o a las aguas subterráneas"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "depositos_relaves_botaderos_pilas_impermeabilizacion_e_infiltraciones",
+   "sujeto": "ZD Neptuno, estabilidad química de arcillas lavadas (test SPLP)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 77,
+    "cita": "la selección de 20 muestras a las cuales se ejecutó el Test SPLP “Synthetic Precipitation Leaching"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "depositos_relaves_botaderos_pilas_impermeabilizacion_e_infiltraciones",
+   "sujeto": "Estación de combustible, zona de carga y descarga (fase de construcción)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 101,
+    "cita": "encontrará impermeabilizada y contará con un sistema de control de derrames."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "depositos_relaves_botaderos_pilas_impermeabilizacion_e_infiltraciones",
+   "sujeto": "Bodega de residuos peligrosos (RESPEL), fase de construcción",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 126,
+    "cita": "Base continua, impermeable, lavable, resistente al calor y al agua y resistente estructural y"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "depositos_relaves_botaderos_pilas_impermeabilizacion_e_infiltraciones",
+   "sujeto": "ZD Neptuno: instrumentación de aguas infiltradas",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 161,
+    "cita": "Para la ZD se considera la instrumentación necesaria para conocer el comportamiento de las aguas"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "depositos_relaves_botaderos_pilas_impermeabilizacion_e_infiltraciones",
+   "sujeto": "Estación de combustible: zona de carga y descarga",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 163,
+    "cita": "la cual se encontrará impermeabilizada y contará con un sistema de control de derrames"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "depositos_relaves_botaderos_pilas_impermeabilizacion_e_infiltraciones",
+   "sujeto": "Bodega de residuos peligrosos (base impermeable)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 185,
+    "cita": "Base continua, impermeable, lavable, resistente al calor y al agua y resistente estructural y"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "depositos_relaves_botaderos_pilas_impermeabilizacion_e_infiltraciones",
+   "sujeto": "Zona de Disposición (Neptuno): monitoreo de aguas infiltradas con piezómetros",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 195,
+    "cita": "comportamiento del drenaje de las aguas infiltradas monitoreadas mediante los piezómetros"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "derechos_aprovechamiento_fuentes_y_control_de_extracciones",
+   "sujeto": "Derechos concedidos Comuna de Penco",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 7,
+    "cita": "Tabla III-11 Derechos Concedidos Comuna de Penco"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "derechos_aprovechamiento_fuentes_y_control_de_extracciones",
+   "sujeto": "Fuente de agua industrial: Planta Biobío (ESSBIO)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 47,
+    "cita": "construcción, operación y cierre provendrá de Planta Biobío (ESSBIO) Hualpén"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "derechos_aprovechamiento_fuentes_y_control_de_extracciones",
+   "sujeto": "Derechos concedidos Comuna de Penco (DGA)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 289,
+    "cita": "En la Tabla III-11 se presenta los derechos existentes de acuerdo con la información que publica la DGA"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "derechos_aprovechamiento_fuentes_y_control_de_extracciones",
+   "sujeto": "Derechos de agua de terceros cercanos al Proyecto (MDESAL SPA, REE UNO SPA), uso riego",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 745,
+    "cita": "- En un cauce sin nombre, se encuentran los derechos ND-0803-2472 y ND-0803-2471,"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "derechos_aprovechamiento_fuentes_y_control_de_extracciones",
+   "sujeto": "Fuente de agua industrial fase de cierre",
+   "valor": "Planta Biobío de ESSBIO, vía camiones aljibes",
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 200,
+    "cita": "será abastecida mediante camiones aljibes desde Planta Biobío de ESSBIO"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_impactos_significancia_y_medidas_hidricas",
+   "sujeto": "Desconfinamiento de niveles saturados en ZE (flujo subterráneo pasante)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 108,
+    "cita": "el efecto es de segundo orden de magnitud y de poca significancia en términos de evaluación de impacto"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_impactos_significancia_y_medidas_hidricas",
+   "sujeto": "Aporte de sedimento, cuenca del Río Andalién, sin y con Proyecto (USLE)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 196,
+    "cita": "el aporte de sedimento es de 3.103.641 t/año para condición sin Proyecto y de 3.103.977 t/año en"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_impactos_significancia_y_medidas_hidricas",
+   "sujeto": "Significancia del aporte de sedimento del Proyecto",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 196,
+    "cita": "Se observa que la presencia del proyecto no introduce un cambio de significancia en el aporte de sedimento respecto de la condición sin Proyecto."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_impactos_significancia_y_medidas_hidricas",
+   "sujeto": "Impacto IH-02 Alteración de la calidad de las aguas superficiales / desconfinamiento",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 331,
+    "cita": "Como se puede observar, los caudales per se muestran que el efecto es de segundo orden de magnitud y"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_impactos_significancia_y_medidas_hidricas",
+   "sujeto": "Impactos IH-01 e IH-02 (red de drenaje y calidad de aguas superficiales)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 399,
+    "cita": "ambos calificados como No Significativos, producto de la ejecución de las partes y obras que requieren de la intervención de cauces naturales, entre estas, las Zonas"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_impactos_significancia_y_medidas_hidricas",
+   "sujeto": "Recurso hídrico superficial y subterráneo (art. 6 RSEIA)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 483,
+    "cita": "con una intervención que no supera el 2% de la longitud total de los cauces"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_impactos_significancia_y_medidas_hidricas",
+   "sujeto": "Impactos a la hidrología superficial",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 487,
+    "cita": "impactos significativos a la hidrología superficial han sido descartados en el Anexo 07-01"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_impactos_significancia_y_medidas_hidricas",
+   "sujeto": "IH-01 Alteración de la red de drenaje, fase de cierre",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 573,
+    "cita": "el impacto IH-01 Alteración de la red de drenaje de cursos de aguas naturales es\nconsiderado no significativo para la fase de cierre del Proyecto."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_impactos_significancia_y_medidas_hidricas",
+   "sujeto": "Alteración de la calidad de las aguas superficiales, fase de operación",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 577,
+    "cita": "De acuerdo con lo anterior la magnitud de este impacto corresponde a -1,6."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_impactos_significancia_y_medidas_hidricas",
+   "sujeto": "Alteración de la calidad de las aguas superficiales, fase de cierre",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 578,
+    "cita": "la magnitud de este impacto corresponde a -1,9."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_impactos_significancia_y_medidas_hidricas",
+   "sujeto": "IH-01 Cambio o eliminación de un cuerpo de agua superficial (construcción)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 595,
+    "cita": "De acuerdo con lo anterior la magnitud de este impacto corresponde a -1,33."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_impactos_significancia_y_medidas_hidricas",
+   "sujeto": "IH-01 Cambio o eliminación de un cuerpo de agua superficial (construcción y operación)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 597,
+    "cita": "presentan impacto NO\nsignificativo a la construcción y operación del proyecto"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_impactos_significancia_y_medidas_hidricas",
+   "sujeto": "Impactos sobre recursos hídricos",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 626,
+    "cita": "Con todo lo anterior, se mantiene la calificación de no significativo para todos los impactos relacionados"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_impactos_significancia_y_medidas_hidricas",
+   "sujeto": "Afectación a derechos de agua de terceros por descargas de aguas lluvia",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 746,
+    "cita": "se espera que las descargas de aguas lluvia canalizadas no generarán afectaciones en los puntos de extracción de terceros"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_impactos_significancia_y_medidas_hidricas",
+   "sujeto": "Impactos IH-01 e IH-02 sobre la componente hidrológica",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 921,
+    "cita": "identificado y evaluado los impactos que podría generar el Proyecto"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_impactos_significancia_y_medidas_hidricas",
+   "sujeto": "Impacto IH-01 alteración de la red de drenaje",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 950,
+    "cita": "Impacto IH-01: Alteración de la red de drenaje de cursos de agua naturales por la construcción de obras"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "hidrologia_hidraulica_y_diseno_de_obras_en_cauces",
+   "sujeto": "Caudales de verificación Tr=150 años",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 7,
+    "cita": "Resumen de Caudales de verificación (Tr=150 años) para los 4 métodos utilizados"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "hidrologia_hidraulica_y_diseno_de_obras_en_cauces",
+   "sujeto": "Parámetros hidráulicos obras de atravieso",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 8,
+    "cita": "Tabla V-13 Parámetros Hidráulicos obras atraviesos"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "hidrologia_hidraulica_y_diseno_de_obras_en_cauces",
+   "sujeto": "Caudales de verificación (Tr=150 años) en cruces de cauce",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 301,
+    "cita": "Respecto de los principales resultados, en la Tabla III-16 se entrega el resumen de caudales de verificación"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "hidrologia_hidraulica_y_diseno_de_obras_en_cauces",
+   "sujeto": "Canales de drenaje: estudio de arrastre de sedimentos y socavación",
+   "valor": false,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 420,
+    "cita": "ninguno de los canales supera dicha velocidad, por lo que se descarta realizar un estudio de arrastre de sedimentos y socavación."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "hidrologia_hidraulica_y_diseno_de_obras_en_cauces",
+   "sujeto": "Obras de atravieso (alcantarillas y cajones) PAS 156",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 469,
+    "cita": "para evitar efectos de socavación en la obra, se proyectan enrocados en cada obra diseñada."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "hidrologia_hidraulica_y_diseno_de_obras_en_cauces",
+   "sujeto": "Modelaciones de inundación en obras de atravieso y descarga",
+   "valor": false,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 533,
+    "cita": "no se ha considerado la realización de modelaciones de inundación en este proceso de evaluación"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "hidrologia_hidraulica_y_diseno_de_obras_en_cauces",
+   "sujeto": "Sistema de drenaje y canales de contorno en zonas de extracción",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 594,
+    "cita": "Para ello\nse seleccionó la tormenta que es sobrepasada 10 días al año y con una probabilidad de ocurrencia\ndel 5 % de los años."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "hidrologia_hidraulica_y_diseno_de_obras_en_cauces",
+   "sujeto": "Identificación y caracterización de cauces del área de influencia",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 637,
+    "cita": "identificación detallado de todos los cauces naturales, artificiales, permanentes o temporales presentes"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "hidrologia_hidraulica_y_diseno_de_obras_en_cauces",
+   "sujeto": "Estudio de arrastre de sedimentos PAS 156 (derecho ND-0803-2544, canales de aguas lluvia)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 746,
+    "cita": "considerando el estudio de arrastre de sedimentos realizado en el PAS"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "hidrologia_hidraulica_y_diseno_de_obras_en_cauces",
+   "sujeto": "Sistema de drenaje de zonas de extracción, tormenta de diseño",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 78,
+    "cita": "Para ello se seleccionó la tormenta que es sobrepasada 10 días al año y con una probabilidad"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "hidrologia_hidraulica_y_diseno_de_obras_en_cauces",
+   "sujeto": "Criterios de diseño hidráulico de la red de drenaje de zonas de extracción",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 145,
+    "cita": "Para el desarrollo del análisis se ha tomado como límite superior una velocidad de 0,75 m/s"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "hidrologia_hidraulica_y_diseno_de_obras_en_cauces",
+   "sujeto": "Topografía y caracterización de cauces en terreno (fichas de terreno)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-13 Informe de Aplicabilidad_Rev.0",
+    "pagina": 10,
+    "cita": "se llevó a cabo un levantamiento topográfico y fotogramétrico de alta precisión"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "hidrologia_hidraulica_y_diseno_de_obras_en_cauces",
+   "sujeto": "Red hidrográfica ajustada y topografía",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-13 Informe de Aplicabilidad_Rev.0",
+    "pagina": 29,
+    "cita": "levantamientos topográficos de alta precisión y validaciones en terreno."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "linea_base_calidad_de_aguas_laboratorio_y_analitos",
+   "sujeto": "Análisis de laboratorio parámetros TTRR",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 3,
+    "cita": "03-17 Análisis de laboratorio parámetros TTRR"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "linea_base_calidad_de_aguas_laboratorio_y_analitos",
+   "sujeto": "Datos de aguas superficiales y subterráneas (Anexo 03-06)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 264,
+    "cita": "En el Anexo 03-06 se hace entrega informe con todos los datos obtenidos desde aguas superficiales y subterráneas."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "linea_base_calidad_de_aguas_laboratorio_y_analitos",
+   "sujeto": "Análisis isotópico de aguas superficiales y subterráneas",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 266,
+    "cita": "Para ellos fueron tomadas catorce muestras (Tabla III-3), siendo siete de agua subterránea (pozos hidrogeológicos) y siete de aguas superficiales."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "linea_base_calidad_de_aguas_laboratorio_y_analitos",
+   "sujeto": "Tierras raras en agua superficial y sedimentos (muestreo dic. 2024)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 325,
+    "cita": "Los resultados de dicho análisis que se presentan en el Anexo 03-06 de la presente adenda, fueron los"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "linea_base_calidad_de_aguas_laboratorio_y_analitos",
+   "sujeto": "Lantánidos en agua superficial y sedimentos, estaciones P7-P23 (primavera 2024 – verano 2025)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 326,
+    "cita": "Tabla III-25. Concentración de lantánidos cuantificados para su fracción total y disuelta en muestras de agua superficial y sedimentos en las estaciones de"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "linea_base_calidad_de_aguas_laboratorio_y_analitos",
+   "sujeto": "Caracterización isotópica de aguas",
+   "valor": "Caracterización isotópica casi idéntica entre aguas subterráneas y superficiales; origen: agua de lluvia de precipitación local",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 330,
+    "cita": "Más aún, su caracterización isotópica resulta casi idéntica y es determinada como agua de lluvia de"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "linea_base_calidad_de_aguas_laboratorio_y_analitos",
+   "sujeto": "Muestras de agua subterránea y superficial, noviembre 2024 (isótopos)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 330,
+    "cita": "En noviembre de 2024 fueron colectadas catorce muestras, siendo siete de agua subterránea (pozos"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "linea_base_calidad_de_aguas_laboratorio_y_analitos",
+   "sujeto": "Caracterización hidroquímica e isotópica de UH2",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 486,
+    "cita": "Se ha realizado una caracterización hidroquímica e isotópica de aguas procedente de los niveles saturados de la UH2"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "linea_base_hidrogeologica_pozos_niveles_y_bases_de_datos",
+   "sujeto": "Control de niveles y pruebas de bombeo",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 107,
+    "cita": "el control de niveles, que se extiende por un periodo de tiempo que alcanza a 24 meses"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "linea_base_hidrogeologica_pozos_niveles_y_bases_de_datos",
+   "sujeto": "Perforaciones hidrogeológicas y ambientales",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 257,
+    "cita": "Perforaciones de carácter hidrogeológico y ambiental (8 perforaciones)"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "linea_base_hidrogeologica_pozos_niveles_y_bases_de_datos",
+   "sujeto": "Antecedentes y datos de la caracterización hidrogeológica (Anexo 02-04)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 258,
+    "cita": "En el Anexo 02-04 de la presente Adenda se presentan la documentación y los datos utilizados para la caracterización hidrogeológica"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "linea_base_hidrogeologica_pozos_niveles_y_bases_de_datos",
+   "sujeto": "Pruebas de bombeo en pozos hidrogeológicos",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 268,
+    "cita": "las pruebas de bombeo realizadas solo lograron caudales exiguos de entre 0,2 y 0,4 l/s que llevan al agotamiento de los pozos entre 14 y 120 minutos"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "linea_base_hidrogeologica_pozos_niveles_y_bases_de_datos",
+   "sujeto": "Pruebas de bombeo en pozos del área de influencia",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 484,
+    "cita": "Se realizaron pruebas de bombeo en 8 pozos, con características constructivas de estándar hidrogeológico"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "linea_base_hidrogeologica_pozos_niveles_y_bases_de_datos",
+   "sujeto": "Control de niveles (24 meses)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 617,
+    "cita": "vii. Lo anterior se sustenta además en el hecho de que el control de niveles, que se extiende por"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "linea_base_hidrogeologica_pozos_niveles_y_bases_de_datos",
+   "sujeto": "Ensayos hidráulicos pozos MAI-HG-22-2 y AXW-HG-22-2 (transmisividad 1 y 7 m2/día)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 621,
+    "cita": "transmisividades del orden de 1 m2/día, mientras con el segundo"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "modelo_numerico_calibracion_validacion_y_archivos_entregados",
+   "sujeto": "Modelo numérico del acuífero",
+   "valor": false,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 619,
+    "cita": "no existe la necesidad ni es recomendable generar una herramienta numérica para"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_contingencias_y_emergencias_hidricas",
+   "sujeto": "Plan de prevención de contingencias y emergencias",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 5,
+    "cita": "09-01. Actualización Capítulo 8 Plan de Prevención de Contingencias y Emergencias"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_contingencias_y_emergencias_hidricas",
+   "sujeto": "Plan de acción ante afloramiento de agua subterránea en zonas de extracción",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 112,
+    "cita": "se contempla la implementación de un plan de acción que considere lo siguiente"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_contingencias_y_emergencias_hidricas",
+   "sujeto": "Carga de combustible en zonas de extracción, disposición y acopio vegetal: control de derrames",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 163,
+    "cita": "Durante las operaciones de carga de combustible, se dispondrá de una membrana impermeable y/o"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_contingencias_y_emergencias_hidricas",
+   "sujeto": "Derrames de sustancias químicas peligrosas",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 483,
+    "cita": "respuesta ante eventuales derrames de sustancias químicas peligrosas"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_contingencias_y_emergencias_hidricas",
+   "sujeto": "Plan de acción ante afloramiento de aguas subterráneas",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 623,
+    "cita": "la explotación con el nivel piezométrico, se contempla la implementación de un plan de acción que"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_contingencias_y_emergencias_hidricas",
+   "sujeto": "Situaciones de riesgo climático del Plan de Prevención de Contingencias y Emergencias (Cap. 8 EIA)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 870,
+    "cita": "Riesgos por Condiciones climatológicas adversas (fuertes lluvias, vientos intensos)"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_contingencias_y_emergencias_hidricas",
+   "sujeto": "Riesgo de inundación o anegamiento",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 870,
+    "cita": "Riesgo de inundación o anegamiento"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_contingencias_y_emergencias_hidricas",
+   "sujeto": "Aviso a SERNAPESCA ante eventos que afecten el ecosistema acuático (inundación, deslizamiento, derrame de aguas servidas, accidentes con sustancias/residuos peligrosos)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 874,
+    "cita": "se incorpora el aviso al Servicio Nacional de Pesca y Acuicultura como parte de los"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_contingencias_y_emergencias_hidricas",
+   "sujeto": "Plan de Contingencias y Emergencias del Proyecto (Anexo 09-01)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 912,
+    "cita": "contenidos mínimos de un Estudio de Impacto Ambiental, se ha presentado el correspondiente Plan de"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_contingencias_y_emergencias_hidricas",
+   "sujeto": "Derrame de combustible, fase de construcción",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 100,
+    "cita": "En caso de derrame de combustible, se deben seguir las indicaciones establecidas en el"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_seguimiento_monitoreo_hidrico_contenido",
+   "sujeto": "Plan de seguimiento de variables ambientales",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 2,
+    "cita": "X. Plan de seguimiento de las variables ambientales relevantes"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_seguimiento_monitoreo_hidrico_contenido",
+   "sujeto": "Monitoreo del efluente de las PTAS (reporte a la SMA, R.E. 223/2015)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 43,
+    "cita": "se acoge lo solicitado por lo que se considerará un monitoreo y reporte mensual"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_seguimiento_monitoreo_hidrico_contenido",
+   "sujeto": "ZD: registros de escorrentía, arrastre de sólidos y calidad fisicoquímica",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 161,
+    "cita": "la frecuencia de los registros será de forma trimestral"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_seguimiento_monitoreo_hidrico_contenido",
+   "sujeto": "Monitoreo de calidad de aguas restituidas en post cierre, Zona de Disposición",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 437,
+    "cita": "periodo de dos (2) años (post cierre), y se realizará con una frecuencia semestral"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_seguimiento_monitoreo_hidrico_contenido",
+   "sujeto": "Monitoreo ambiental de aguas superficiales",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 485,
+    "cita": "contempla la evaluación periódica de la calidad y cantidad de agua en los cuerpos de agua superficiales"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_seguimiento_monitoreo_hidrico_contenido",
+   "sujeto": "Monitoreo y reporte mensual del efluente de las PTAS a la SMA (R.E. 223/2015)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 489,
+    "cita": "se acoge lo solicitado por lo que se considerará un monitoreo y reporte mensual"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_seguimiento_monitoreo_hidrico_contenido",
+   "sujeto": "Monitoreo de caudales CAV-01 (estero Penco)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 609,
+    "cita": "aforos con una frecuencia mensual en el Estero Penco durante toda la vida útil\ndel proyecto"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_seguimiento_monitoreo_hidrico_contenido",
+   "sujeto": "Monitoreo de niveles (red de piezómetros)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 610,
+    "cita": "el titular\nrealizará un seguimiento mensual de niveles (durante toda la vida útil del proyecto)"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_seguimiento_monitoreo_hidrico_contenido",
+   "sujeto": "Monitoreo hidroquímica CAV-02 (calidad de aguas superficiales y sedimentos)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 611,
+    "cita": "Monitoreo Hidroquímica (CAV-02): Mediante una red de monitoreo, el titular realizará un"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_seguimiento_monitoreo_hidrico_contenido",
+   "sujeto": "Puntos de muestreo de calidad de agua y sedimentos aguas abajo de obras de atravieso y descargas de canales",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 746,
+    "cita": "se han identificado puntos de muestreo de calidad de agua y sedimentos ubicados aguas abajo de cada"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_seguimiento_monitoreo_hidrico_contenido",
+   "sujeto": "CAV-01 y CAV-02 monitoreo de caudales y calidad de aguas superficiales",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 952,
+    "cita": "el Titular se compromete a monitorear la calidad de las aguas en los puntos"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_seguimiento_monitoreo_hidrico_contenido",
+   "sujeto": "Monitoreo de calidad de aguas restituidas aguas abajo de la Zona de Disposición (cámara al pie del depósito), post cierre",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 197,
+    "cita": "el monitoreo se realizará por un periodo de dos (2) años (post cierre), y se realizará con una frecuencia semestral."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_seguimiento_monitoreo_hidrico_contenido",
+   "sujeto": "Informes semestrales de monitoreo post cierre a SMA y DGA",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 197,
+    "cita": "Se entregará un informe semestral, indicando los resultados obtenidos y muestreos realizados en el"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_en_area_con_glaciares",
+   "sujeto": "Área del Proyecto",
+   "valor": false,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 288,
+    "cita": "no existe presencia de glaciares"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Atraviesos del proyecto",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 9,
+    "cita": "Tabla VII-9. Atraviesos del proyecto y sus coordenadas"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "ZD Neptuno y ZAV",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 16,
+    "cita": "Figura III-45 Zonas con intervención de cauces (ZD Neptuno y ZAV)"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "ZE Maite",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 16,
+    "cita": "Figura III-46. Zonas con intervención de cauces (ZE Maite)"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Tramos de cauce a intervenir",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 18,
+    "cita": "Figura VII-6. Tramos de cauce a intervenir"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Atraviesos de caminos, quebradas y descargas a cauces naturales",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 79,
+    "cita": "junto con las intervenciones de quebradas y los puntos de descarga de canales de contorno a cauces naturales"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Cruces de caminos sobre quebradas",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 116,
+    "cita": "tanto los caminos como las obras de atravieso de quebradas serán realizados de forma previa"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Obras de atravieso de cauces para habilitación de caminos",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 200,
+    "cita": "exclusivamente a los que se pudiese generar en los cruces de cauces debido a las obras de atraviesos para la habilitación de caminos."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "ZD Neptuno, ZAV y ZE Maite",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 295,
+    "cita": "Figura III-45 Zonas con intervención de cauces (ZD Neptuno y ZAV)"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Zonas de Extracción, Zona de Disposición y Zona de Acopio Vegetal",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 399,
+    "cita": "producto de la ejecución de las partes y obras que requieren de la intervención de cauces naturales, entre estas, las Zonas"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Quebradas/cursos de agua temporales intersectados por obras",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 419,
+    "cita": "se identificaron cursos de agua menores de carácter temporal asociado a quebradas que intersecan con obras del Proyecto"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Cruces de caminos con red hídrica",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 462,
+    "cita": "Cruces de caminos con red hídrica. Respecto a la cantidad actualizada de cruces"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Red de drenaje natural",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 483,
+    "cita": "Respecto de la red de drenaje natural, el Proyecto contempla la intervención de ciertos sectores"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Botaderos Neptuno, botadero de acopio vegetal y zona Maite",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 531,
+    "cita": "los botaderos Neptuno, botadero de acopio vegetal y la zona Maite, que intervendrán en quebradas intermitentes de la zona"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Cruces de quebradas (atraviesos)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 574,
+    "cita": "resulta necesario intervenir 26 atraviesos"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Zonas de Disposición, Acopio y Extracción",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 579,
+    "cita": "se identifican los cauces que resultan intervenidos por dichas obras."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Obras del Proyecto sobre cauces naturales",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 593,
+    "cita": "existen obras que requieren de la intervención de cauces naturales"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Obras de cruce en esteros Penco y quebradas",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 613,
+    "cita": "cuerpos de agua superficiales donde se contempla la intervención de cauces"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Cruces de caminos con cauces",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 639,
+    "cita": "el nuevo diseño del Proyecto contempla la interacción con cruces asociados a caminos donde aplica la obtención del PAS 156"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Obras de arte en cruces de caminos (OAT 1-6, OAT 2-2, OAT 5-10)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 648,
+    "cita": "el Proyecto contempla la ejecución de obras de arte de cruces de camios"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Obras de atravieso y descarga de canales de aguas lluvia",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 746,
+    "cita": "se han identificado puntos de muestreo de calidad de agua y sedimentos ubicados aguas abajo de cada"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Atraviesos de caminos y obras hidráulicas en cauces",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 950,
+    "cita": "mediante sus obras de atraviesos de caminos y obras hidráulicas"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Estero Penco",
+   "valor": false,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 970,
+    "cita": "no hay intervención alguna del lecho de Estero Penco, lo que incluye la extracción de material del mismo"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Caminos interiores con cauces identificados",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 6,
+    "cita": "Figura 1-20. Puntos de atravieso de caminos interiores con cauces identificados."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Caminos internos con cruces de quebrada",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 45,
+    "cita": "alcantarillas y/o badenes que permitirán el paso del agua en los puntos donde haya interferencia de"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Obras de cruce de caminos sobre quebradas",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 91,
+    "cita": "La construcción de las obras de cruce de caminos sobre quebradas corresponde a una actividad que"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Quebradas que interceptan caminos o áreas de intervención",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-13 Informe de Aplicabilidad_Rev.0",
+    "pagina": 12,
+    "cita": "sectores donde las quebradas interceptan caminos o áreas de intervención del proyecto"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Obras de atravieso y descargas de aguas lluvias",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-13 Informe de Aplicabilidad_Rev.0",
+    "pagina": 22,
+    "cita": "se presentan los puntos donde se genera una interacción con los cauces."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_requiere_pas_hidraulico",
+   "sujeto": "Obras presentadas en PAS 156",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 18,
+    "cita": "Figura VI-12. Red hidrográfica y obras del proyecto presentadas en PAS 156"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_requiere_pas_hidraulico",
+   "sujeto": "Obras en cauces donde aplica PAS 156",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 19,
+    "cita": "Figura VII-28. Ubicación de los puntos en los cauces identificados donde el proyecto contempla la ejecución de obras donde aplica el PAS 156"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_requiere_pas_hidraulico",
+   "sujeto": "PAS 156 (obras de descarga, atraviesos)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 78,
+    "cita": "en el Anexo 05-10 (actualización del PAS 156) se presentan las obras de descarga lo que incluye sus diseños y coordenadas"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_requiere_pas_hidraulico",
+   "sujeto": "Puntos de interés / cruces de cauce",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 301,
+    "cita": "Fuente: Anexo 05-10 Actualización PAS 156"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_requiere_pas_hidraulico",
+   "sujeto": "PAS 156 modificaciones de cauce",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 419,
+    "cita": "y del PAS 156 Permiso para efectuar modificaciones de cauce (Anexo 05-10 de la Adenda)"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_requiere_pas_hidraulico",
+   "sujeto": "PAS 156 (cruces de caminos con red hídrica)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 462,
+    "cita": "se actualizan las obras a las que les resulta aplicable el PAS 156 (Anexo 05-10)"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_requiere_pas_hidraulico",
+   "sujeto": "PAS 156 atraviesos",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 469,
+    "cita": "se definen nuevas obras de atravieso cuyos detalles se pueden revisar en el Anexo 05-10"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_requiere_pas_hidraulico",
+   "sujeto": "PAS 156 (obras que interactúan con la red hidrográfica)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 531,
+    "cita": "En el Anexo 05-10 de la Adenda se presenta la actualización del Permiso Sectorial N° 156, donde se detallan"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_requiere_pas_hidraulico",
+   "sujeto": "PAS 156",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 574,
+    "cita": "las cuales son parte de los antecedentes presentados en el PAS 156 (Anexo 05-10 de la presente Adenda)"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_requiere_pas_hidraulico",
+   "sujeto": "PAS 156 (obras en cauces)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 602,
+    "cita": "no formen parte de la presentación de obras asociadas al PAS 156."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_requiere_pas_hidraulico",
+   "sujeto": "Alcantarillas, cajones y obras de descarga (PAS 156)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 651,
+    "cita": "Cada una de estas obras se encuentran detallas en el Anexo PAS 156, donde se informa el método"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_requiere_pas_hidraulico",
+   "sujeto": "PAS 156 (estudio de arrastre de sedimentos)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 746,
+    "cita": "considerando el estudio de arrastre de sedimentos realizado en el PAS"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_requiere_pas_hidraulico",
+   "sujeto": "PAS 157",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 950,
+    "cita": "con la presentación y aprobación del PAS 157, el Titular garantiza la protección del medio ambiente al no afectar"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_requiere_pas_hidraulico",
+   "sujeto": "Cruces de quebrada de caminos internos (PASM 156)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 59,
+    "cita": "se presenta en el Anexo 10-12 PASM 156 del EIA."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_requiere_pas_hidraulico",
+   "sujeto": "Obras hidráulicas ZE, ZD, ZAV (PAS 156)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 79,
+    "cita": "Cabe indicar que el detalle de las obras hidráulicas consideradas en el Proyecto, así como los criterios"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_requiere_pas_hidraulico",
+   "sujeto": "Proyecto",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 143,
+    "cita": "en el Anexo 05-10 Actualización PASM 156 de la presente Adenda se presenta el"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_requiere_pas_hidraulico",
+   "sujeto": "Obras de arte aplicables a PAS 156 (DGA)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-13 Informe de Aplicabilidad_Rev.0",
+    "pagina": 2,
+    "cita": "4.4 Obras de arte aplicable a PAS 156 de competencia DGA"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_requiere_pas_hidraulico",
+   "sujeto": "PAS 156 (modificación de cauces)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-13 Informe de Aplicabilidad_Rev.0",
+    "pagina": 29,
+    "cita": "Se establecieron las obras que sí requieren evaluación bajo el PAS 156, considerando su interacción"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_depositos_relaves_botaderos_pilas_o_pozas",
+   "sujeto": "ZD Neptuno",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 13,
+    "cita": "Figura I-14. ZD Neptuno: Altura Depósito: 65-70 m"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_depositos_relaves_botaderos_pilas_o_pozas",
+   "sujeto": "Relaves",
+   "valor": false,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 22,
+    "cita": "no utiliza explosivos y no requiere procesos de chancado o molienda, ni generación y/o depositación de relaves"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_depositos_relaves_botaderos_pilas_o_pozas",
+   "sujeto": "ZD Neptuno (zona de disposición de lastre y arcillas lavadas)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 22,
+    "cita": "una (1) zona de disposición (en adelante ZD) para lastre y arcillas lavadas ZD “Neptuno”"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_depositos_relaves_botaderos_pilas_o_pozas",
+   "sujeto": "Zona de disposición Neptuno",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 72,
+    "cita": "será enviado desde las zonas de extracción a la zona de disposición Neptuno"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_depositos_relaves_botaderos_pilas_o_pozas",
+   "sujeto": "ZD Neptuno (zona de disposición)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 103,
+    "cita": "Tabla I-18. Cronograma de avance proyectado por años"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_depositos_relaves_botaderos_pilas_o_pozas",
+   "sujeto": "Zona de Disposición (ZD) Neptuno",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 153,
+    "cita": "representa al residuo final que será depositado en la Zona"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_depositos_relaves_botaderos_pilas_o_pozas",
+   "sujeto": "Zona de Disposición Neptuno",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 190,
+    "cita": "Para el cierre de la Zona de Disposición Neptuno se contempla realizar su revegetación, del mismo modo"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_depositos_relaves_botaderos_pilas_o_pozas",
+   "sujeto": "ZD Neptuno (botadero de material estéril)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 432,
+    "cita": "aplica a la instalación ZD Neptuno, ya que esta constituye un botadero al recibir el material estéril"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_depositos_relaves_botaderos_pilas_o_pozas",
+   "sujeto": "Zona de Disposición (ZD)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 437,
+    "cita": "aguas restituidas aguas abajo de la Zona de Disposición, en la cámara ubicada al pie del depósito"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_depositos_relaves_botaderos_pilas_o_pozas",
+   "sujeto": "Botadero Neptuno y botadero de acopio vegetal",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 531,
+    "cita": "los botaderos Neptuno, botadero de acopio vegetal y la zona Maite, que intervendrán en quebradas intermitentes de la zona"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_depositos_relaves_botaderos_pilas_o_pozas",
+   "sujeto": "ZD Neptuno (zona de disposición de material procesado)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 567,
+    "cita": "Con respecto al material procesado y dispuesto en la Zona de Disposición (ZD) Neptuno, se han realizado"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_depositos_relaves_botaderos_pilas_o_pozas",
+   "sujeto": "Botaderos Neptuno y Acopio Vegetal",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 745,
+    "cita": "Botaderos Neptuno y Acopio Vegetal, con el objetivo de asegurar el correcto escurrimiento hídrico en las"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_depositos_relaves_botaderos_pilas_o_pozas",
+   "sujeto": "ZD Neptuno (lastre y arcillas lavadas)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 17,
+    "cita": "El Proyecto contempla una zona de disposición donde se acumulará el lastre proveniente de las"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_depositos_relaves_botaderos_pilas_o_pozas",
+   "sujeto": "Zona de disposición (ZD) Neptuno",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 45,
+    "cita": "Las arcillas lavadas son trasladadas a la ZD Neptuno, especialmente habilitada para estos fines"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_depositos_relaves_botaderos_pilas_o_pozas",
+   "sujeto": "ZD Neptuno (disposición de lastre y arcillas lavadas)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 76,
+    "cita": "Para la disposición del lastre proveniente de las ZE, y de las arcillas lavadas provenientes de la Planta"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_depositos_relaves_botaderos_pilas_o_pozas",
+   "sujeto": "Zona de Disposición Neptuno (arcillas lavadas y lastre)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 155,
+    "cita": "La zona de disposición Neptuno (ZD) corresponde al área en donde se dispondrá tanto las arcillas"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_depositos_relaves_botaderos_pilas_o_pozas",
+   "sujeto": "Zona de Disposición (Neptuno) de arcillas lavadas",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 195,
+    "cita": "Las acciones asociadas a otorgar estabilidad física de los taludes de la zona de disposición"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_usa_modelo_numerico_hidrogeologico",
+   "sujeto": "Modelación hidrogeológica del área",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 483,
+    "cita": "La modelación hidrogeológica del área ha evidenciado que el sustrato predominante en la zona"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_usa_modelo_numerico_hidrogeologico",
+   "sujeto": "Modelo numérico hidrogeológico",
+   "valor": false,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 619,
+    "cita": "no existe la necesidad ni es recomendable generar una herramienta numérica para"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "recarga_balance_hidrico_escenarios_e_hidrologia_base",
+   "sujeto": "Balance hídrico Estero Penco",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 7,
+    "cita": "Tabla III-12 Balance Hídrico Estero Penco"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "recarga_balance_hidrico_escenarios_e_hidrologia_base",
+   "sujeto": "Balance hídrico Estero Penco (P, ETR, escorrentía, rango ±10%)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 291,
+    "cita": "Tabla III-12 Balance Hídrico Estero Penco"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "recarga_balance_hidrico_escenarios_e_hidrologia_base",
+   "sujeto": "ETP escenario futuro 2050 (cambio climático), Penco",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 311,
+    "cita": "La ETP para el escenario futuro (año 2050), está en el rango 1.201 a 1.250 mm/año."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "recarga_balance_hidrico_escenarios_e_hidrologia_base",
+   "sujeto": "Recarga efectiva de UH2",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 486,
+    "cita": "significativamente menor debido a la alta evapotranspiración (550-600 mm/año) y a la baja permeabilidad"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  }
+ ]
+}

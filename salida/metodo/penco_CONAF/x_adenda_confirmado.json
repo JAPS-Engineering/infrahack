@@ -1,0 +1,5742 @@
+{
+ "stats": {
+  "ausentes": 4,
+  "recuperados": 0,
+  "atributos_recuperados": 0
+ },
+ "campos": [
+  {
+   "atributo": "areas_protegidas_sitios_prioritarios_ai_linea_base_normativa_y_seguimiento",
+   "sujeto": "AAVC Queules de Tomé y Penco (no incluida en el área de influencia del componente Áreas Protegidas)",
+   "valor": false,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 222,
+    "cita": "no se considera dentro del área de influencia del Proyecto para el componente de Áreas Protegidas"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "cartografia_digital_muestreo_individuos_y_medidas_flora",
+   "sujeto": "Microruteo e individuos de Asplenium trilobum",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 496,
+    "cita": "en formato shp y kmz, con la ubicación de los tres individuos registrados"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "cartografia_digital_muestreo_individuos_y_medidas_flora",
+   "sujeto": "Individuos de Asplenium trilobum registrados",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 664,
+    "cita": "en formato shp y kmz, con la ubicación de los individuos de Asplenium trilobum registrados en el área de influencia del Proyecto"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "cartografia_digital_muestreo_individuos_y_medidas_flora",
+   "sujeto": "Microruteo de individuos en categoría de amenaza",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 19,
+    "cita": "archivos digitales en formato KMZ y Shapefile, los cuales se presentan en el Apéndice 03-19. 4."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "cartografia_digital_muestreo_individuos_y_medidas_flora",
+   "sujeto": "puntos de muestreo (estaciones y parcelas) en shapefile y kmz",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 37,
+    "cita": "En Apéndice 03-19. 1 se presentan los archivos digitales de este componente en formato shapefiles y kmz."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "cartografia_digital_shape_kmz_proyecto_area_influencia_pas",
+   "sujeto": "Obras hidráulicas (canales de contorno y evacuación)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 79,
+    "cita": "Se adjunta en el Apéndice 05-10.4 los archivos en formato shapefile y archivos en formato KMZ"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "cartografia_digital_shape_kmz_proyecto_area_influencia_pas",
+   "sujeto": "Polígono AI flora y vegetación",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 204,
+    "cita": "se adjunta el polígono del área de influencia del componente Plantas (flora y vegetación) en formato shape y kmz"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "cartografia_digital_shape_kmz_proyecto_area_influencia_pas",
+   "sujeto": "PASM 149 actualizado (Anexo 05-10)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 464,
+    "cita": "En el Anexo 05-10 se presenta el PASM 149 con los textos, cuadros y figuras actualizadas, y cartografía en"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "cartografia_digital_shape_kmz_proyecto_area_influencia_pas",
+   "sujeto": "Obras hidráulicas (OOHH)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 599,
+    "cita": "Apéndice 05-10.4 Archivos digitales shapefile y kmz OOHH, donde se encuentran todos los detalles y trazados de las obras involucradas."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "cartografia_digital_shape_kmz_proyecto_area_influencia_pas",
+   "sujeto": "Formaciones vegetacionales por etapa, relevancia y valor del impacto",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 663,
+    "cita": "se adjuntan los archivos en formato shp y kmz, con la información de requerida, diferenciando por etapa de intervención"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "cartografia_digital_shape_kmz_proyecto_area_influencia_pas",
+   "sujeto": "Faja de seguridad de bosques nativos de preservación",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 673,
+    "cita": "se adjuntan los archivos digitales, shape y kmz, de la faja de seguridad."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "cartografia_digital_shape_kmz_proyecto_area_influencia_pas",
+   "sujeto": "Layout del Proyecto (obras temporales y permanentes)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 29,
+    "cita": "se entrega en formato digital, archivo tipo KMZ en el Anexo 1-12 “KMZ Layout Actualizado”."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "cartografia_digital_shape_kmz_proyecto_area_influencia_pas",
+   "sujeto": "Área de influencia de flora en formato digital",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 10,
+    "cita": "En el Apéndice 03-19. 1 se presenta"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "cobertura_minima_categoria_bosque_porcentaje",
+   "sujeto": "Definición de bosque (Ley 20.283) usada en el estudio",
+   "valor": 25,
+   "unidad": "%",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 20,
+    "cita": "supere el 10% de dicha superficie total en condiciones áridas y semiáridas y el 25% en circunstancias"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "cobertura_minima_categoria_bosque_porcentaje",
+   "sujeto": "Matorral arborescente (cobertura arbórea que no constituye bosque)",
+   "valor": 25,
+   "unidad": "%",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 70,
+    "cita": "sin embargo, no sobrepasan el 25% de cobertura vegetal; por lo tanto, no"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "cobertura_minima_categoria_bosque_porcentaje",
+   "sujeto": "Bosque nativo de preservación de Aristotelia chilensis",
+   "valor": 30.6,
+   "unidad": "%",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 86,
+    "cita": "en general una cobertura arbórea abierta (30,6%), con ejemplares con una altura promedio de 3,5 metros"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "cobertura_minima_categoria_bosque_porcentaje",
+   "sujeto": "Bosque nativo de Aristotelia chilensis",
+   "valor": 33.1,
+   "unidad": "%",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 97,
+    "cita": "cobertura arbórea abierta (33,1%), con ejemplares de altura promedio de 3,4 metros y una densidad nativa"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "cobertura_minima_categoria_bosque_porcentaje",
+   "sujeto": "Bosque nativo de Aristotelia chilensis - cobertura arbórea nativa",
+   "valor": 33.1,
+   "unidad": "%",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 98,
+    "cita": "los árboles que contribuyen a la cobertura del bosque nativo (33,1%) correspondientes a"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "cobertura_minima_categoria_bosque_porcentaje",
+   "sujeto": "Bosque nativo de Laurelia sempervirens - cobertura arbórea nativa",
+   "valor": 44.2,
+   "unidad": "%",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 99,
+    "cita": "presenta en general una cobertura arbórea abierta (44,2%)"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "cobertura_minima_categoria_bosque_porcentaje",
+   "sujeto": "Bosque nativo de Nothofagus obliqua - cobertura arbórea nativa",
+   "valor": 43.7,
+   "unidad": "%",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 101,
+    "cita": "una cobertura arbórea abierta (43,7%), con ejemplares con altura promedio de 6,3 metros"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "cobertura_minima_categoria_bosque_porcentaje",
+   "sujeto": "Bosque nativo de Peumus boldus - cobertura vegetal nativa",
+   "valor": 38.2,
+   "unidad": "%",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 103,
+    "cita": "cobertura vegetal abierta (38,2%), una densidad arbórea nativa"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "descripcion_insumos_agua_relleno_desechos_y_biomasa",
+   "sujeto": "Fuente de agua industrial del Proyecto (Planta Biobío de ESSBIO; se descarta CEMARC)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 38,
+    "cita": "Por lo tanto, se utilizará únicamente agua industrial"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "descripcion_insumos_agua_relleno_desechos_y_biomasa",
+   "sujeto": "Áridos para estabilización de caminos",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 113,
+    "cita": "a utilizar para la estabilización de caminos del Proyecto será de 72.447 m3, provenientes de un tercero autorizado."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "descripcion_insumos_agua_relleno_desechos_y_biomasa",
+   "sujeto": "Material de relleno y base de caminos (fuente: terceros autorizados)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 117,
+    "cita": "El material requerido para la base de los caminos se obtendrá desde terceros autorizados para la venta de áridos."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "descripcion_insumos_agua_relleno_desechos_y_biomasa",
+   "sujeto": "Destronques y biomasa vegetal",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 118,
+    "cita": "Se indica que el titular no requerirá los destronques como biomasa, ya que las etapas del proceso no requieren su uso."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "descripcion_insumos_agua_relleno_desechos_y_biomasa",
+   "sujeto": "Zona de acopio vegetal (ZAV) - biomasa de las zonas de extracción",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 176,
+    "cita": "recibirá la biomasa superficial y subsuperficial de estas mismas zonas, la que será triturada"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "descripcion_insumos_agua_relleno_desechos_y_biomasa",
+   "sujeto": "Destino de materiales de destronque (desechos vegetales/biomasa)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 96,
+    "cita": "Los materiales de destronque serán acopiados para que puedan ser retirados por un tercero o aprovechados para otros usos (biomasa, chip, etc.)"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "diseno_muestreo_linea_base_flora_metodologia_y_datos",
+   "sujeto": "Muestreo de regeneración en bosque nativo de preservación",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 503,
+    "cita": "El muestreo de regeneración se aplicó utilizando un muestreo aleatorio estratificado, durante el período"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "diseno_muestreo_linea_base_flora_metodologia_y_datos",
+   "sujeto": "Diseño de muestreo y error de muestreo de flora y vegetación",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 15,
+    "cita": "La validación del muestreo se obtiene a partir del cálculo del error de muestreo. Para ello, se tiene que,"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "diseno_muestreo_linea_base_flora_metodologia_y_datos",
+   "sujeto": "error de muestreo y nivel de confianza del inventario",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 37,
+    "cita": "calcula el error de muestreo en 8% con un nivel de confianza del 95%; esto es, considerando 482 parcelas de inventario forestal"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "duracion_seguimiento_y_proteccion_medidas_flora_anios",
+   "sujeto": "Monitoreo de la revegetación (semestral)",
+   "valor": 3,
+   "unidad": "años",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 185,
+    "cita": "La frecuencia de monitoreo será de manera semestral para los 3 primeros años luego del año de cierre."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "duracion_seguimiento_y_proteccion_medidas_flora_anios",
+   "sujeto": "MM-01 seguimiento de relocalización de Citronella mucronata",
+   "valor": 8,
+   "unidad": "años",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 814,
+    "cita": "para luego continuar con un seguimiento anual hasta el octavo año"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "duracion_seguimiento_y_proteccion_medidas_flora_anios",
+   "sujeto": "CAV-05 Conservación de germoplasma (mantención y cuidados del material plantado)",
+   "valor": 11,
+   "unidad": "años",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 981,
+    "cita": "Mantención y cuidados del material viverizado y plantado del año 2 al 11."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "duracion_seguimiento_y_proteccion_medidas_flora_anios",
+   "sujeto": "Monitoreo posterior a la revegetación del cierre",
+   "valor": 3,
+   "unidad": "años",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 194,
+    "cita": "De acuerdo con los resultados de los monitoreos a realizar durante los 3 años siguientes a la"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_efectos_hidricos_mps_luminosidad_sinergia_y_cambio_climatico",
+   "sujeto": "Material particulado sedimentable (MPS) sobre bosques con especies en categoría (impacto ICA-01)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 223,
+    "cita": "Adicionalmente no se considera impacto significativo por el aporte de MPS en los bosques con presencia de las especies"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_efectos_hidricos_mps_luminosidad_sinergia_y_cambio_climatico",
+   "sujeto": "Sinergia y acumulación con proyectos CEMARC y GNL Penco Lirquén",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 403,
+    "cita": "Según lo expuesto en los puntos anteriores, el Proyecto no identifica impactos acumulativos ni sinérgicos."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_efectos_hidricos_mps_luminosidad_sinergia_y_cambio_climatico",
+   "sujeto": "Efecto de la alteración de la red de drenaje (IH-01) sobre bosques nativos",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 573,
+    "cita": "Dado lo anterior, no se verá afectada la biodiversidad vegetal (bosques nativos y/o nativos de"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_efectos_hidricos_mps_luminosidad_sinergia_y_cambio_climatico",
+   "sujeto": "Impacto cambio o eliminación de cuerpo de agua superficial (construcción)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 595,
+    "cita": "El factor de Sinergia Cambio Climático resultó en Sin Sinergismo o simple"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_efectos_hidricos_mps_luminosidad_sinergia_y_cambio_climatico",
+   "sujeto": "Efectos del desconfinamiento y la presencia de agua subterránea sobre flora y fauna",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 617,
+    "cita": "Estos dominios saturados profundos no presentan relación con la sustentación de flora o fauna local."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_efectos_hidricos_mps_luminosidad_sinergia_y_cambio_climatico",
+   "sujeto": "Impactos sobre recursos hídricos (niveles de agua subterránea, infiltración, caudales)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 626,
+    "cita": "Con todo lo anterior, se mantiene la calificación de no significativo para todos los impactos relacionados con los recursos hídricos."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_efectos_hidricos_mps_luminosidad_sinergia_y_cambio_climatico",
+   "sujeto": "Impacto ICA-02 material particulado sedimentable sobre receptores de BNP (evaluación del EIA)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 677,
+    "cita": "La evaluación considera un total de 8 receptores, que corresponden a sitios de bosque nativo de preservación con presencia de Queule y Pitao."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_efectos_hidricos_mps_luminosidad_sinergia_y_cambio_climatico",
+   "sujeto": "MPS sobre especies en categoría de conservación (modelación de calidad del aire, Anexo 07-05)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 679,
+    "cita": "De acuerdo con lo solicitado, se explica que los aportes de MPS sobre especies en estado de conservación"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_efectos_hidricos_mps_luminosidad_sinergia_y_cambio_climatico",
+   "sujeto": "Efectos acumulativos del MPS sobre especies en categoría (informe técnico Anexo 07-03)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 683,
+    "cita": "Respecto de los efectos acumulativos del MPS sobre las especies en categoría de conservación, se indica"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_efectos_hidricos_mps_luminosidad_sinergia_y_cambio_climatico",
+   "sujeto": "MPS en sitios de recolección de hierbas medicinales (receptores de flora)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 715,
+    "cita": "Como se presenta en la Tabla VII-54, los aportes estimados representan un porcentaje máximo equivalente"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_efectos_hidricos_mps_luminosidad_sinergia_y_cambio_climatico",
+   "sujeto": "MPS en camino adyacente al estero Penco, año 6 de operación",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 732,
+    "cita": "Los aportes estimados de material particulado sedimentable en el camino adyacente al estero Penco, y su entorno"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_efectos_hidricos_mps_luminosidad_sinergia_y_cambio_climatico",
+   "sujeto": "Efecto del MPS en Citronella mucronata (Fv/Fm y conductancia estomática)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 985,
+    "cita": "acumulación de MPS genera efectos negativos en especies en categoría de conservación."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_efectos_hidricos_mps_luminosidad_sinergia_y_cambio_climatico",
+   "sujeto": "Susceptibilidad de la flora y vegetación del AI al cambio climático (ARCLIM)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 151,
+    "cita": "De acuerdo con el Atlas de Riesgos Climáticos (ARCLIM-MMA) existe una susceptibilidad al cambio"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_efectos_hidricos_mps_luminosidad_sinergia_y_cambio_climatico",
+   "sujeto": "cambio climático sobre las especies de flora del área de influencia (Atlas de Riesgos Climáticos, ARClim)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 165,
+    "cita": "área de influencia del Proyecto, existe una susceptibilidad a los efectos asociados al cambio"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "humectacion_caminos_frecuencia_y_distancia_fuera_sitio_prioritario",
+   "sujeto": "Aplicación de supresor de polvo en caminos internos (no pavimentados); el texto no da frecuencia diaria",
+   "valor": "frecuencia semanal",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 47,
+    "cita": "el programa de aplicación se realizará con frecuencia semanal"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "impactos_significativos_clasificacion_cobertura_entre_capitulos",
+   "sujeto": "Impactos significativos de la evaluación ambiental actual",
+   "valor": "emisiones, flora, fauna, suelo",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 402,
+    "cita": "Los impactos significativos identificados en la actual evaluación ambiental (emisiones, flora, fauna, suelo), así como los no significativos (agua, riesgos naturales, etc)"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "impactos_significativos_clasificacion_cobertura_entre_capitulos",
+   "sujeto": "Impacto significativo de flora reconocido",
+   "valor": "IFV-02 Pérdida de ejemplares de flora, para Vestia foetida, Gardoquia multiflora y Citronella mucronata",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 689,
+    "cita": "Es así como se reconoció el impacto significativo “IFV-02 Pérdida de ejemplares de flora”, para las especies"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "incendios_forestales_prevencion_contingencias_y_emergencias",
+   "sujeto": "Medidas de prevención de incendios (protocolos, vigilancia, cortafuegos, coordinación)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 694,
+    "cita": "medidas de cuidado y de prevención de incendios, mediante protocolos y equipos de vigilancia que realizan limpiezas permanentes,"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "incendios_forestales_prevencion_contingencias_y_emergencias",
+   "sujeto": "Prevención y control de incendios en sitios de compensación (MC-05)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 828,
+    "cita": "Capacitación a trabajadores en el correcto uso de los elementos de protección y combate contra incendios"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "incendios_forestales_prevencion_contingencias_y_emergencias",
+   "sujeto": "Fuentes de agua: estanques de acumulación para incendios",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 861,
+    "cita": "adicional a las medidas indicadas en dicho Plan, el Titular ha decidido disponer de al menos 5 estanques"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "incendios_forestales_prevencion_contingencias_y_emergencias",
+   "sujeto": "Protocolo de Protección contra Incendios Forestales: sitios críticos y señalética",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 862,
+    "cita": "Identificación de sitios críticos y accesos no autorizados."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "incendios_forestales_prevencion_contingencias_y_emergencias",
+   "sujeto": "Protocolo: instalación de letreros en sitios críticos y accesos",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 862,
+    "cita": "Instalación de letreros en sitios críticos y accesos."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "incendios_forestales_prevencion_contingencias_y_emergencias",
+   "sujeto": "Protocolo: comunicación y aviso a CONAF 130, Bomberos 132 y Carabineros 133",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 862,
+    "cita": "Aviso inmediato (CONAF 130, bomberos 132 o carabineros 133)."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "incendios_forestales_prevencion_contingencias_y_emergencias",
+   "sujeto": "Plan: cortafuegos",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 863,
+    "cita": "Construcción y mantención de fajas corta fuego a evaluar temporada a temporada, libres"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "incendios_forestales_prevencion_contingencias_y_emergencias",
+   "sujeto": "Plan: patrullaje y vigilancia",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 863,
+    "cita": "Patrullaje (diaria y/o semanal en época estival)."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "incendios_forestales_prevencion_contingencias_y_emergencias",
+   "sujeto": "Capacitación a trabajadores en combate de incendios forestales",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 864,
+    "cita": "Capacitación a trabajadores en el correcto uso de los elementos de protección y combate contra"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "incendios_forestales_prevencion_contingencias_y_emergencias",
+   "sujeto": "Medidas por falla eléctrica / instalaciones eléctricas",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 865,
+    "cita": "Medidas ante prevención de incendios forestales producto de falla eléctrica:"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "incendios_forestales_prevencion_contingencias_y_emergencias",
+   "sujeto": "Procedimiento de actuación y coordinación con CONAF/Bomberos",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 866,
+    "cita": "Coordinar con CONAF, bomberos y carabineros si la emergencia lo requiere."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "incendios_forestales_prevencion_contingencias_y_emergencias",
+   "sujeto": "Plan de Prevención de Contingencias y Emergencias (Anexo 8-1, Cap. 8): sectores críticos y medidas de prevención y control",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 914,
+    "cita": "identificando sectores críticos o de alto riesgo de incendio, donde la"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "incendios_forestales_prevencion_contingencias_y_emergencias",
+   "sujeto": "Señalética y números de emergencia en accesos",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 992,
+    "cita": "los siguientes números de emergencias: CONAF 130"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "incendios_forestales_prevencion_contingencias_y_emergencias",
+   "sujeto": "Caminos interiores como cortafuego natural",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 993,
+    "cita": "que cumplan la función de cortafuego natural"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "incendios_forestales_prevencion_contingencias_y_emergencias",
+   "sujeto": "Protocolo de actuación ante incendio forestal con CONAF y Bomberos",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 994,
+    "cita": "Coordinar con CONAF, bomberos y carabineros si la emergencia lo requiere."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "incendios_forestales_prevencion_contingencias_y_emergencias",
+   "sujeto": "Monitoreo final del sector del incendio",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 997,
+    "cita": "Corresponde al monitoreo final del sector del incendio cuya duración dependerá del tipo y dimensiones"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "indicador_exito_prendimiento_relocalizacion_revegetacion_especies_categoria_pct",
+   "sujeto": "Sobrevivencia de especies arbóreas en revegetación",
+   "valor": 75,
+   "unidad": "%",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 186,
+    "cita": "% de sobrevivencia General. 75% de supervivencia de especies arbóreas."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "indicador_exito_prendimiento_relocalizacion_revegetacion_especies_categoria_pct",
+   "sujeto": "MM-01 relocalización de Citronella mucronata",
+   "valor": 100,
+   "unidad": "%",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 814,
+    "cita": "los cuales serán rescatados y relocalizados garantizando un porcentaje de supervivencia del 100%"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "indicadores_plazos_cuadrantes_y_fragmentacion_de_medidas",
+   "sujeto": "MM-01 plazos de seguimiento de relocalización de Citronella mucronata",
+   "valor": "monitoreo semestral los tres primeros años y anual hasta el octavo año",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 814,
+    "cita": "con una frecuencia inicial semestral durante los tres primeros años, para luego continuar con un seguimiento anual hasta el octavo año"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "indicadores_plazos_cuadrantes_y_fragmentacion_de_medidas",
+   "sujeto": "Plazos de monitoreo del rescate y relocalización de fauna",
+   "valor": "Monitoreos a los 14, 90, 180 y 360 días posterior al rescate",
+   "unidad": "días",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 887,
+    "cita": "El tercer, cuarto y quinto monitoreo se efectuará a los 90, 180 y 360 días posterior al rescate"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Citronella mucronata, individuos aislados en plantaciones forestales a menos de 30 m de las obras (CAV-06, Adenda)",
+   "valor": 2,
+   "unidad": "individuos",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 29,
+    "cita": "se identifican únicamente dos (02) individuos aislados de Citronella mucronata en plantaciones forestales, a menos de 30 metros de las obras del Proyecto"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Citronella mucronata, individuos aislados según observación N°372 (coordenadas duplicadas en el EIA)",
+   "valor": 8,
+   "unidad": "individuos",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 29,
+    "cita": "La observación N°372, señala que son ocho (08) individuos dado que en el EIA se presentaron dos coordenadas iguales"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Citronella mucronata, individuos aislados a menos de 30 m de las obras (CAV-06, situación original del EIA)",
+   "valor": 9,
+   "unidad": "individuos",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 29,
+    "cita": "original del EIA donde se identificaban nueve4 individuos en esta condición."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Citronella mucronata (EIA original, categoría vulnerable)",
+   "valor": 20,
+   "unidad": "individuos",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 495,
+    "cita": "20 ejemplares de Citronella mucronata, en categoría vulnerable (D.S. N° 16/2016)"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Vestia foetida (categoría en peligro)",
+   "valor": 248,
+   "unidad": "individuos",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 495,
+    "cita": "248 ejemplares de Vestia foetida, en categoría en peligro (D.S. N° 10/2023)"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Gardoquia multiflora (categoría Casi Amenazada)",
+   "valor": 51,
+   "unidad": "individuos",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 495,
+    "cita": "51 ejemplares de Gardoquia multiflora, en categoría Casi Amenazada (D.S. N° 13/2013)"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Asplenium trilobum (censo de actualización, Adenda)",
+   "valor": 3,
+   "unidad": "individuos",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 496,
+    "cita": "se reportan 3 individuos de Asplenium trilobum"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Citronella mucronata (actualizado en Adenda)",
+   "valor": 40,
+   "unidad": "individuos",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 496,
+    "cita": "los cuales se corrigen a 40 individuos."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Parcelas de regeneración en bosque nativo de preservación",
+   "valor": 46,
+   "unidad": "parcelas",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 503,
+    "cita": "46 parcelas de 1 m2 cada una, insertas en las unidades de bosque"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Citronella mucronata a intervenir (actualizado, incluye 4 hallados por CONAF)",
+   "valor": 34,
+   "unidad": "individuos",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 663,
+    "cita": "se actualiza el número de individuos de Citronella mucronata a intervenir por las obras del Proyecto a 34 individuos"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Asplenium trilobum registrados en el área de influencia (cerca de ZE Victoria Norte)",
+   "valor": 3,
+   "unidad": "individuos",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 664,
+    "cita": "se reportan 3 individuos de Asplenium trilobum en el área de influencia del proyecto"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Especies bajo categoría de conservación en el AI (según observación de la autoridad)",
+   "valor": 19,
+   "unidad": "especies",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 687,
+    "cita": "Se registraron 19 especies bajo categoría de conservación en el área de influencia del Proyecto."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Naranjillo (Citronella mucronata) en BNP",
+   "valor": 100,
+   "unidad": "individuos",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 692,
+    "cita": "Naranjillo 100 36 160,5 179,5 206,3 317 172,7 59,1"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Pitao (Pitavia punctata) en BNP",
+   "valor": 22,
+   "unidad": "individuos",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 692,
+    "cita": "Pitao 22 117 124,3 133 139,3 210 144,7 30,4"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Queule (Gomortega keule), cifra del capítulo 5 del EIA (100 individuos)",
+   "valor": 100,
+   "unidad": "individuos",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 693,
+    "cita": "En el capítulo 5 del EIA se identificaron 100 individuos de queule en el AI"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Queule (Gomortega keule) en BNP, cifra actualizada por microruteo",
+   "valor": 88,
+   "unidad": "individuos",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 693,
+    "cita": "identificaron 100 individuos de queule en el AI, dicha cifra fue actualizada mediante microruteo a 88 individuos"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Especies de plantas medicinales recolectadas por GHPPI identificadas dentro del área de influencia de flora",
+   "valor": 19,
+   "unidad": "especies",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 736,
+    "cita": "del total de especies identificadas y que son recolectadas por los GHPPI, solo 19 fue identificada dentro del área de influencia de la componente Flora."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Especies de plantas medicinales (lawen) recolectadas por los GHPPI que fueron identificadas dentro del área de influencia de flora",
+   "valor": 19,
+   "unidad": "especies",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 775,
+    "cita": "solo 19 fue identificada dentro del área de influencia de la componente Flora"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Citronella mucronata, individuos declarados en el EIA (MM-01)",
+   "valor": 20,
+   "unidad": "individuos",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 813,
+    "cita": "MM-01Rescate y Relocalización de 20 ejemplares de Citronella mucronata"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Citronella mucronata, individuos a compensar en proporción 1:5",
+   "valor": 170,
+   "unidad": "individuos",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 814,
+    "cita": "es decir, se compensarán 170 individuos en total"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Citronella mucronata, individuos a intervenir tras nuevo microruteo",
+   "valor": 34,
+   "unidad": "individuos",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 814,
+    "cita": "se corrige el número de individuos de Citronella mucronata a intervenir, a 34"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Gardoquia multiflora y Vestia foetida (individuos a rescatar antes de la intervención)",
+   "valor": "18 y 35 ejemplares, respectivamente",
+   "unidad": "individuos",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 844,
+    "cita": "y Vestia foetida (búsqueda y rescate de individuos antes de la intervención, 18 y 35 ejemplares,"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Citronella mucronata (cifra citada en la observación, Tabla 9-5)",
+   "valor": 20,
+   "unidad": "individuos",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 887,
+    "cita": "Rescate y relocalización de 20 ejemplares de"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Citronella mucronata a rescatar/relocalizar (cifra actualizada)",
+   "valor": 34,
+   "unidad": "individuos",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 887,
+    "cita": "se actualiza el número de individuos a 34"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Citronella mucronata protegidos en CAV",
+   "valor": 9,
+   "unidad": "individuos",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 905,
+    "cita": "Protección de nueve (9) ejemplares de Citronella mucronata"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Ejemplares protegidos de Citronella mucronata (CAV-06)",
+   "valor": 9,
+   "unidad": "individuos",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 920,
+    "cita": "Protección de nueve (9) ejemplares de Citronella mucronata y Plan"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "parcelas de inventario forestal dentro de los 470 puntos",
+   "valor": 433,
+   "unidad": "parcelas",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 36,
+    "cita": "Del total de puntos de muestreo 433 corresponde a parcelas de inventario forestal y 37 a puntos de observación."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "total de puntos de muestreo en el AI",
+   "valor": 470,
+   "unidad": "puntos de muestreo",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 36,
+    "cita": "se registraron un total de 470 puntos de muestreo, los cuales se pueden ver desglosados por campaña en la Tabla 5-4"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "parcelas de inventario forestal adicionales (Gesforam)",
+   "valor": 49,
+   "unidad": "parcelas",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 36,
+    "cita": "correspondientes a dos (2) punto de observaciones y 49 parcelas de inventario forestal"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "densidad promedio del inventario forestal",
+   "valor": 2047,
+   "unidad": "ind/ha",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 37,
+    "cita": "un promedio de densidad de 2.047 ind/ha, una desviación estándar de 1.751,5 y un coeficiente de variación de 85,6%"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "parcelas de inventario forestal usadas para el cálculo del error de muestreo",
+   "valor": 482,
+   "unidad": "parcelas",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 37,
+    "cita": "considerando 482 parcelas de inventario forestal, un promedio de densidad de 2.047 ind/ha"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Matorral de Fuchsia magellanica",
+   "valor": 1200,
+   "unidad": "ind/ha",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 71,
+    "cita": "media de 1.200 ind/ha entre las especies arbustivas dominantes, presentando en conjunto una cobertura"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Matorral de Rubus ulmifolius",
+   "valor": 1168,
+   "unidad": "ind/ha",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 73,
+    "cita": "densidad media de 1.168 ind/ha entre las especies arbustivas dominantes."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Matorral de Teline monspessulana",
+   "valor": 3203,
+   "unidad": "ind/ha",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 75,
+    "cita": "altura promedio de 1,7 metros y una densidad media de 3.203 ind/ha entre las especies arbustivas"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Matorral arborescente de Fuchsia magellanica",
+   "valor": 1543,
+   "unidad": "ind/ha",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 78,
+    "cita": "estrato arbustivo dominante de altura promedio de 1,5 metros y una densidad media de 1.543 ind/ha"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Matorral arborescente de Rubus ulmifolius",
+   "valor": 1382,
+   "unidad": "ind/ha",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 80,
+    "cita": "estrato arbustivo dominante de altura promedio 1,7 metros y una densidad media de 1.382 ind/ha entre"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Matorral arborescente de Teline monspessulana",
+   "valor": 1475,
+   "unidad": "ind/ha",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 82,
+    "cita": "de altura promedio de 1,9 metros y una densidad media de 1.475 ind/ha entre las especies con este hábito"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Bosque nativo de preservación de Aextoxicon punctatum",
+   "valor": 1518,
+   "unidad": "ind/ha",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 84,
+    "cita": "con ejemplares con una altura promedio de 8,4 metros y una densidad arbórea nativa estimada de 1.518 ind/ha."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Bosque nativo de preservación de Aristotelia chilensis",
+   "valor": 418,
+   "unidad": "ind/ha",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 86,
+    "cita": "y una densidad arbórea nativa estimada de 418 ind/ha. Se puede observar que la especie dominante se"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Bosque nativo de preservación de Cryptocarya alba",
+   "valor": 617,
+   "unidad": "ind/ha",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 88,
+    "cita": "ejemplares de altura promedio de 13,8 metros y una densidad arbórea nativa estimada de 617 ind/ha. Se"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Bosque nativo de preservación de Luma chequen",
+   "valor": 1089,
+   "unidad": "ind/ha",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 91,
+    "cita": "con individuos con una altura promedio de 5,4 metros y una densidad arbórea nativa estimada de 1.089"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Bosque nativo de preservación de Nothofagus obliqua",
+   "valor": 611,
+   "unidad": "ind/ha",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 93,
+    "cita": "una densidad arbórea nativa estimada de 611 ind/ha. Se pudo observar que la especie dominante, en"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Bosque nativo de Aextoxicon punctatum",
+   "valor": 310,
+   "unidad": "ind/ha",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 96,
+    "cita": "arbórea nativa estimada de 310 ind/ha. Se pudo observar que la especie dominante, en ocasiones, se"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Bosque nativo de Aristotelia chilensis",
+   "valor": 523,
+   "unidad": "ind/ha",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 97,
+    "cita": "estimada de 523 ind/ha. Se pudo observar que la especie dominante, en ocasiones, se asocia al árbol"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Bosque nativo de Laurelia sempervirens - densidad arbórea nativa",
+   "valor": 360,
+   "unidad": "ind/ha",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 99,
+    "cita": "una densidad arbórea nativa estimada de 360 ind/ha"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Bosque nativo de Nothofagus obliqua - densidad arbórea nativa",
+   "valor": 520,
+   "unidad": "ind/ha",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 101,
+    "cita": "arbórea nativa estimada de 520 ind/ha"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Bosque nativo de Peumus boldus - densidad arbórea nativa",
+   "valor": 390,
+   "unidad": "ind/ha",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 103,
+    "cita": "cobertura vegetal abierta (38,2%), una densidad arbórea nativa estimada de 390 ind/ha"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Área de influencia - total de especies de plantas vasculares",
+   "valor": 245,
+   "unidad": "especies",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 104,
+    "cita": "En el área de influencia se registraron un total de 245 especies de plantas vasculares."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Área de influencia - taxa bajo categoría de conservación",
+   "valor": 19,
+   "unidad": "taxa",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 133,
+    "cita": "se registraron 19 taxa bajo categoría de conservación en"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Puntos de muestreo (Tabla 5-44)",
+   "valor": 521,
+   "unidad": "puntos de muestreo",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 142,
+    "cita": "considerando los 521 puntos de muestreo ejecutados durante las siete campañas de terreno."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Microruteo: total de individuos de especies en categoría de amenaza en el AI",
+   "valor": 603,
+   "unidad": "individuos",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 143,
+    "cita": "En total se registraron 603 individuos, donde el mayor registro es"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Individuos a intervenir según Tabla 5-46: Citronella mucronata 34, Vestia foetida 35, Gardoquia multiflora 18",
+   "valor": "34 Citronella mucronata; 35 Vestia foetida; 18 Gardoquia multiflora",
+   "unidad": "individuos",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 145,
+    "cita": "se intervendrá un total de 34 individuos de Citronella mucronata, 35 de"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Taxa bajo categoría de conservación en el AI",
+   "valor": 19,
+   "unidad": "especies",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 150,
+    "cita": "se registraron 19 taxa bajo categoría de conservación en"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Especies endémicas en el AI",
+   "valor": 58,
+   "unidad": "especies",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 161,
+    "cita": "En el área de influencia se registró la presencia de 58 especies endémicas, las cuales se detallan en la Tabla"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Puntos de muestreo en toda el AI (síntesis; más 51 adicionales de Gesforam)",
+   "valor": 470,
+   "unidad": "puntos de muestreo",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 163,
+    "cita": "En total se ejecutaron 470 puntos de muestreo distribuidos dentro de toda el AI."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "Especies de flora vascular registradas en el AI",
+   "valor": 245,
+   "unidad": "especies",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 164,
+    "cita": "da cuenta de la presencia de 245 especies, de las cuales"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "especies bajo categoría de conservación en el área de influencia",
+   "valor": 19,
+   "unidad": "especies",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 165,
+    "cita": "Se registraron 19 especies bajo categoría de conservación. Del total de especies registradas, cinco"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "especies reguladas por medidas de protección especial (Gomortega keule, Pitavia punctata y Lapageria rosea)",
+   "valor": 3,
+   "unidad": "especies",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 165,
+    "cita": "Se registró la presencia de tres especies reguladas por medidas de protección especial,"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "individuos_especies_parcelas_densidad_y_categorias_linea_base_flora",
+   "sujeto": "especies endémicas en el área de influencia",
+   "valor": 58,
+   "unidad": "especies",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 165,
+    "cita": "Se registró la presencia de 58 especies endémicas en el área de influencia."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "justificacion_area_influencia_y_metodologia_evaluacion_impactos_flora",
+   "sujeto": "Definición del AI de flora y vegetación",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 202,
+    "cita": "el área de influencia (AI) se definió en función de la superficie donde serán ubicadas las obras del Proyecto, sean temporales o permanentes"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "justificacion_area_influencia_y_metodologia_evaluacion_impactos_flora",
+   "sujeto": "Área de influencia de flora y vegetación (criterios de definición)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 222,
+    "cita": "Superficie donde serán ubicadas las obras del Proyecto y que se genere pérdida de vegetación por"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "justificacion_area_influencia_y_metodologia_evaluacion_impactos_flora",
+   "sujeto": "Justificación del área de influencia de flora",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 10,
+    "cita": "influencia (AI) como la superficie que tendrá afectación directa por la materialización de las obras (sean"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "medidas_compensacion_seguimiento_indicadores_y_compromisos_flora",
+   "sujeto": "Compensación de biodiversidad (Guía SEA 2023) y compromisos voluntarios CAV-05 y CAV-07",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 695,
+    "cita": "se dará protección a 90,66 ha que cumplen con la obtención de una ganancia mayor a la pérdida de biodiversidad del impacto residual"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "medidas_compensacion_seguimiento_indicadores_y_compromisos_flora",
+   "sujeto": "MC-05 Protección de áreas aledañas al Proyecto (figura jurídica)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 847,
+    "cita": "de esta medida como un área de protección privada, mediante un Derecho Real de Conservación."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "medidas_compensacion_seguimiento_indicadores_y_compromisos_flora",
+   "sujeto": "CAV-06 Protección de dos ejemplares de Citronella mucronata",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 998,
+    "cita": "de concentración de CAV-06 ejemplares de Citronella"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "muestreo_minimo_flora_unidades_por_rodal_y_campanas",
+   "sujeto": "Campañas de flora 2022-2025 (otoño, invierno y primavera 2022; verano, invierno y primavera 2023; verano 2025)",
+   "valor": 7,
+   "unidad": "campañas",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 8,
+    "cita": "corresponden a la época de otoño 2022, realizada entre el 30 de mayo y 4 de junio; la campaña de invierno"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "muestreo_minimo_flora_unidades_por_rodal_y_campanas",
+   "sujeto": "campañas de terreno de flora en el área de influencia",
+   "valor": 7,
+   "unidad": "campañas",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 36,
+    "cita": "Se realizaron siete campañas de terreno dentro del área de influencia del Proyecto entre los años 2022, 2023 y 2025."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "muestreo_minimo_flora_unidades_por_rodal_y_campanas",
+   "sujeto": "Campañas de terreno de flora y vegetación (2022, 2023 y 2025)",
+   "valor": 7,
+   "unidad": "campañas",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 163,
+    "cita": "Respecto a los antecedentes recopilados en las siete campañas de terreno ejecutadas entre los años 2022,"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "obras_lineales_y_caminos_representacion_superficial",
+   "sujeto": "Caminos del Proyecto (Tabla I-4: origen, destino, longitud, ancho de calzada, material y medidas constructivas)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 52,
+    "cita": "Se acoge la observación y en la siguiente tabla se presenta los caminos utilizados por el Proyecto en todas sus fases, tanto temporales como permanentes."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "obras_lineales_y_caminos_representacion_superficial",
+   "sujeto": "Caminos internos del Proyecto (ancho declarado)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 114,
+    "cita": "el ancho mínimo requerido de los caminos internos del Proyecto, de acuerdo con el tamaño de los camiones y equipos a circular, es de 7 metros"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "obras_lineales_y_caminos_representacion_superficial",
+   "sujeto": "Caminos internos del Proyecto",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 246,
+    "cita": "El perfil tipo considerando el ancho promedio de caminos Internos del proyecto es el que se muestra en"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "obras_lineales_y_caminos_representacion_superficial",
+   "sujeto": "Caminos proyectados y existentes con modificación (largo y superficie en Tabla III-30)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 333,
+    "cita": "No presenta calicatas dentro de la totalidad de áreas de caminos proyectados de 4.951"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "obras_lineales_y_caminos_representacion_superficial",
+   "sujeto": "Caminos internos y LTE Planta de procesamiento",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 428,
+    "cita": "se informa de un total de 22,4 hectáreas"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "obras_lineales_y_caminos_representacion_superficial",
+   "sujeto": "Caminos internos (ancho de calzada)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 58,
+    "cita": "Ancho de calzada en recta: 10 m"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "obras_lineales_y_caminos_representacion_superficial",
+   "sujeto": "Caminos existentes con ampliación (longitud)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 58,
+    "cita": "Caminos existentes con ampliación 4425,59"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "obras_lineales_y_caminos_representacion_superficial",
+   "sujeto": "Línea eléctrica LTE a Planta de Procesamiento (largo)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 62,
+    "cita": "Se considera la habilitación de una la línea eléctrica (LTE) de baja tensión, de aproximadamente 335"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "obras_lineales_y_caminos_representacion_superficial",
+   "sujeto": "LTE 15 kV (largo y número de postes)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 94,
+    "cita": "Se implementará una línea eléctrica (LTE) de 335 m de longitud aproximadamente, con una tensión"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "pas_forestales_presentacion_formularios_y_predios",
+   "sujeto": "PAS 149 actualizado",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 79,
+    "cita": "PAS 149, Anexo 05-09 de la presente Adenda."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "pas_forestales_presentacion_formularios_y_predios",
+   "sujeto": "PAS 149, formulario con contenidos de la Guía SEIA (predio a reforestar excluido)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 467,
+    "cita": "Por lo cual se incorpora toda la información solicitada (Anexo 05-09+), excluyendo únicamente el predio a reforestar"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_cierre_restauracion_revegetacion_y_reposicion",
+   "sujeto": "ZE Victoria Norte, ZE Maite y ZD Neptuno",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 86,
+    "cita": "ZE Victoria norte 31,1 Revegetación con especies nativas"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_cierre_restauracion_revegetacion_y_reposicion",
+   "sujeto": "Revegetación con nativos en cierre (ZE Victoria Norte, ZE Maite y ZD Neptuno)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 173,
+    "cita": "Se revegetará con especies nativaslas Zonas de extracción (ZE) Victoria Norte y Maite junto con la Zona de Disposición (ZD) Neptuno)."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_cierre_restauracion_revegetacion_y_reposicion",
+   "sujeto": "Plan de revegetación ZE Victoria Norte, ZE Maite y ZD Neptuno",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 190,
+    "cita": "Para el cierre de la Zona de Disposición Neptuno se contempla realizar su revegetación"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_cierre_restauracion_revegetacion_y_reposicion",
+   "sujeto": "Revegetación de zonas de extracción y zona de disposición en fase de cierre",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 540,
+    "cita": "programación de la revegetación está prevista para el año 9 del proyecto (2034) en los sectores"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_cierre_restauracion_revegetacion_y_reposicion",
+   "sujeto": "Revegetación de ZE Victoria Norte, ZE Maite y ZD Neptuno (MR-02/MR-03)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 569,
+    "cita": "se realizará la revegetación mediante siembra y plantación de especies herbáceas, arbustivas y arbóreas nativas en las"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_cierre_restauracion_revegetacion_y_reposicion",
+   "sujeto": "Cierre de faena con revegetación de ZE y ZD con especies nativas",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 694,
+    "cita": "el titular plantea un cierre de faena mediante la revegetación de las superficies a intervenir por las ZE y ZD"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_cierre_restauracion_revegetacion_y_reposicion",
+   "sujeto": "MR-01 Revegetación de áreas intervenidas ZD y ZE con vegetación nativa",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 840,
+    "cita": "se hará con especies nativas, y se realizará en los taludes que permitan realizar esta medida al interior de"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_cierre_restauracion_revegetacion_y_reposicion",
+   "sujeto": "MR-01 revegetación con especies nativas al cierre de Zonas de Extracción y Disposición",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 931,
+    "cita": "vegetación nativa a medida que se vayan cerrando las distintas partes y obras de este. La revegetación se"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_cierre_restauracion_revegetacion_y_reposicion",
+   "sujeto": "Plan de Cierre (ZE, ZD y obras remanentes)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 188,
+    "cita": "en restaurar y rehabilitar mediante la revegetación de la superficie que el proyecto considera"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_cierre_restauracion_revegetacion_y_reposicion",
+   "sujeto": "Revegetación con nativos en Zonas de Extracción (fase de cierre)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 198,
+    "cita": "primera actividad por desarrollar según cronograma corresponde a las plantaciones con vegetación nativa en las Zonas de Extracción, cuya fecha de inicio se estima para enero del año 2034"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_afecta_especie_endemica",
+   "sujeto": "Dromiciops gliroides (monito del monte)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 821,
+    "cita": "corresponde es a un marsupial arbóreo, endémico de los bosques templados lluviosos de Chile"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_afecta_especie_endemica",
+   "sujeto": "Citronella mucronata, Vestia foetida y Gardoquia multiflora (listadas como endémicas en Tabla 5-54)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 145,
+    "cita": "se intervendrá un total de 34 individuos de Citronella mucronata, 35 de"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_cercano_a_area_protegida",
+   "sujeto": "Parque Nacional Nonguén",
+   "valor": false,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 205,
+    "cita": "el Parque no forma parte del área de influencia del proyecto, ya que no se prevén impactos que puedan afectar el área silvestre protegida"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_cercano_a_area_protegida",
+   "sujeto": "Áreas bajo protección oficial",
+   "valor": false,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 150,
+    "cita": "El área de influencia del proyecto no se traslapa, o bien no está dentro de los límites de algún área bajo protección oficial."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_cercano_sitio_prioritario",
+   "sujeto": "Sitios prioritarios para la conservación nacional (Región del Biobío)",
+   "valor": false,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 149,
+    "cita": "influencia del Proyecto no se traslapa, o bien no está dentro de los límites de algún tipo de sitio prioritario"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_contempla_medidas_flora_vegetacion",
+   "sujeto": "Revegetación con especies nativas",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 77,
+    "cita": "El plan de revegetación contempla control de malezas exclusivamente en la"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_contempla_medidas_flora_vegetacion",
+   "sujeto": "MM-01 Rescate y Relocalización de Citronella mucronata",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 496,
+    "cita": "MM-01 Rescate y Relocalización de 20 ejemplares de Citronella mucronata"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_contempla_medidas_flora_vegetacion",
+   "sujeto": "MR-01 Revegetación y Conservación de áreas intervenidas ZD y ZE",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 535,
+    "cita": "la medida de reparación “MR-01 Revegetación y Conservación de áreas intervenidas ZD y ZE con"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_contempla_medidas_flora_vegetacion",
+   "sujeto": "Medidas de revegetación MR-02 y MR-03",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 569,
+    "cita": "Esta medida promoverá el crecimiento de vegetación en las áreas intervenidas y protegerá el suelo de la"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_contempla_medidas_flora_vegetacion",
+   "sujeto": "Medidas de mitigación, reparación y compensación para IFV-02",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 689,
+    "cita": "con las respectivas medidas de mitigación,"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_contempla_medidas_flora_vegetacion",
+   "sujeto": "MM-01 y MC-02 de flora",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 813,
+    "cita": "MM-01Rescate y Relocalización de 20 ejemplares de Citronella mucronata"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_contempla_medidas_flora_vegetacion",
+   "sujeto": "MR-01 Revegetación con especies nativas",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 840,
+    "cita": "se hará con especies nativas, y se realizará en los taludes que permitan realizar esta medida al interior de"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_contempla_medidas_flora_vegetacion",
+   "sujeto": "MR-01 Revegetación de áreas intervenidas ZD y ZE con vegetación nativa",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 911,
+    "cita": "MR-01 Revegetación de áreas intervenidas ZD y ZE con vegetación nativa, busca reemplazar el uso que"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_contempla_medidas_flora_vegetacion",
+   "sujeto": "CAV-05 conservación de germoplasma de especies en categoría",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 979,
+    "cita": "rescate de material genético para llevar a cabo un plan de"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_contempla_medidas_flora_vegetacion",
+   "sujeto": "Revegetación con especies nativas en ZE y ZD tras la operación",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 15,
+    "cita": "serán revegetadas con especies nativas contribuyendo a una ganancia en biodiversidad."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_contempla_medidas_flora_vegetacion",
+   "sujeto": "Revegetación con especies nativas en cierre de ZE y ZD",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 192,
+    "cita": "Finalmente, en cuanto a la revegetación con especies nativas en las Zonas de Extracción (excepto"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_contempla_medidas_flora_vegetacion",
+   "sujeto": "Plantaciones con vegetación nativa en fase de cierre",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 198,
+    "cita": "primera actividad por desarrollar según cronograma corresponde a las plantaciones con vegetación nativa en las Zonas de Extracción, cuya fecha de inicio se estima para enero del año 2034"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_vegetacion",
+   "sujeto": "Proyecto",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 79,
+    "cita": "La intervención de vegetación asociada al área de intervención de las obras del Proyecto, se encuentra detallada en la actualización del"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_vegetacion",
+   "sujeto": "Zonas intervenidas / destronque",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 118,
+    "cita": "vegetal, donde la biomasa superficial y subsuperficial proveniente de las zonas intervenidas será triturada"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_vegetacion",
+   "sujeto": "Zona de disposición (ZD Neptuno)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 143,
+    "cita": "se construirán caminos hasta la base del depósito y se retirará las especies vegetales existentes"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_vegetacion",
+   "sujeto": "Obras del Proyecto (remoción de vegetación)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 222,
+    "cita": "total o parcial de la vegetación y, por consiguiente, la pérdida de flora presente en el lugar."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_vegetacion",
+   "sujeto": "Retiro de capa vegetal y corta de plantaciones forestales",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 419,
+    "cita": "actualización del PASM 149 Permiso para corta de plantaciones forestales en suelo A.P.F"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_vegetacion",
+   "sujeto": "Corta de plantaciones forestales",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 466,
+    "cita": "forestales para implementar el Proyecto será de 56,8 ha."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_vegetacion",
+   "sujeto": "Proyecto (zonas de extracción)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 535,
+    "cita": "Si bien las obras y actividades del Proyecto consideran el retiro de la vegetación de las zonas de extracción,"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_vegetacion",
+   "sujeto": "Extracción de suelo junto con formaciones vegetales (fase de construcción)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 696,
+    "cita": "extraer suelo en una superficie aproximada de 126,6 hectáreas junto con las formaciones vegetales"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_vegetacion",
+   "sujeto": "Fase de construcción del Proyecto",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 792,
+    "cita": "remoción de vegetación y movimientos de tierra en general"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_vegetacion",
+   "sujeto": "Corta de plantaciones forestales por construcción de partes y obras",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 931,
+    "cita": "corta de plantaciones forestales debido a la construcción de las partes y obras del Proyecto en la cual se empleará"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_vegetacion",
+   "sujeto": "Proyecto (afectación de individuos y hábitat de flora)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 18,
+    "cita": "afectación de individuos y hábitat de especies de flora y fauna en estado de conservación"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_vegetacion",
+   "sujeto": "Corta y despeje en fase de construcción",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 89,
+    "cita": "la corta y despeje de vegetación asilvestrada y/o plantaciones forestales que se encuentren en los"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_vegetacion",
+   "sujeto": "Despeje y acondicionamiento de superficies en fase de construcción",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 110,
+    "cita": "las formaciones vegetacionales y el suelo en las actividades de despeje y acondicionamiento de"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_vegetacion",
+   "sujeto": "Despeje y acondicionamiento de superficies en fase de operación",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 182,
+    "cita": "formaciones vegetacionales y el suelo en las actividades de despeje y acondicionamiento de"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_vegetacion",
+   "sujeto": "Formaciones vegetacionales en el área de influencia",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 8,
+    "cita": "se verán intervenidas por las obras del Proyecto (sean permanentes o temporales), tomando como límite"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_vegetacion",
+   "sujeto": "Plantaciones forestales (Eucalyptus globulus y Pinus radiata)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 164,
+    "cita": "Para intervenirlas se debe tramitar el PASM 149."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_vegetacion_nativa",
+   "sujeto": "Bosque nativo y bosque nativo de preservación",
+   "valor": false,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 519,
+    "cita": "el diseño del Proyecto ha considerado no intervenir bosque nativo de preservación como tampoco de bosque nativo"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_vegetacion_nativa",
+   "sujeto": "Proyecto",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 826,
+    "cita": "136,77 hectáreas corresponden a vegetación natural"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_vegetacion_nativa",
+   "sujeto": "Bosque nativo de preservación",
+   "valor": false,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 90,
+    "cita": "A pesar de que las obras o actividades del Proyecto no contemplan la intervención de unidades de bosque nativo de preservación"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_vegetacion_nativa",
+   "sujeto": "Formaciones de bosque nativo y bosque nativo de preservación",
+   "valor": false,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 164,
+    "cita": "influencia, no serán intervenidas por la construcción de las obras del proyecto, ni existirá alteración de su"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_relocaliza_flora",
+   "sujeto": "MM-01 Citronella mucronata",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 496,
+    "cita": "MM-01 Rescate y Relocalización de 20 ejemplares de Citronella mucronata"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_relocaliza_flora",
+   "sujeto": "Proyecto (descepado y relocalización de Citronella mucronata)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 662,
+    "cita": "no se contabilizaron en el descepado y relocalización"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_relocaliza_flora",
+   "sujeto": "Citronella mucronata",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 814,
+    "cita": "los cuales serán rescatados y relocalizados garantizando un porcentaje de supervivencia del 100%"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_requiere_pas_forestal",
+   "sujeto": "Proyecto",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 79,
+    "cita": "PAS 149, Anexo 05-09 de la presente Adenda."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_requiere_pas_forestal",
+   "sujeto": "PASM 149 corta de plantaciones forestales",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 419,
+    "cita": "actualización del PASM 149 Permiso para corta de plantaciones forestales en suelo A.P.F"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_requiere_pas_forestal",
+   "sujeto": "PAS 149 (corta de plantaciones en terrenos APF)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 466,
+    "cita": "fecha 21/08/2012, actualizando el PASM 149 (Anexo 05-09)."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_requiere_pas_forestal",
+   "sujeto": "PAS 149 (corta de formaciones vegetacionales)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 539,
+    "cita": "afectar a la vegetación remanente luego de las cortas de formaciones vegetacionales (PAS 149), cabe"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_requiere_pas_forestal",
+   "sujeto": "Proyecto (PAS 149)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 662,
+    "cita": "la reforestación será de 56,8 ha. Mayor detalle en el Anexo 05-09. Actualización PASM 149."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_requiere_pas_forestal",
+   "sujeto": "PASM 149 corta de plantaciones",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 90,
+    "cita": "En el Anexo 05-09 de la presente Adenda se presenta el PASM 149 referente a la corta de plantaciones en terrenos de aptitud preferentemente forestal"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_requiere_pas_forestal",
+   "sujeto": "Plantaciones forestales reguladas por D.L. 701 (PASM 149)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 164,
+    "cita": "Para intervenirlas se debe tramitar el PASM 149."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_medida_compensacion_flora",
+   "sujeto": "MC-05 Protección de áreas aledañas al proyecto / sitios de compensación",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 225,
+    "cita": "Figura II-11. Ubicación de los sitios de compensación, AAVC Queules de Tomé y Penco y las obras del Proyecto."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_medida_compensacion_flora",
+   "sujeto": "MC-02 Colecta de germoplasma, viverización y replante",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 496,
+    "cita": "MC-02 Colecta de germoplasma, viverización y replante de individuos de Vestia foetida, Gardoquia multiflora y Asplenium trilobum"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_medida_compensacion_flora",
+   "sujeto": "Protección de 90,66 ha como compensación de biodiversidad",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 695,
+    "cita": "se dará protección a 90,66 ha que cumplen con la obtención de una ganancia mayor a la pérdida de biodiversidad del impacto residual"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_obras_lineales",
+   "sujeto": "Línea eléctrica de 15 kV y caminos internos",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 22,
+    "cita": "eléctrica de 15 kV y su conexión a línea existente y la construcción de caminos internos para acceder a las"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_obras_lineales",
+   "sujeto": "Línea eléctrica proyectada y caminos",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 96,
+    "cita": "para la línea eléctrica proyectada será responsabilidad de la empresa CGE S.A."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_obras_lineales",
+   "sujeto": "Área de intervención LTE y caminos",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 342,
+    "cita": "Área de intervención LTE Permanente VIs2 0,17 0,08"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_obras_lineales",
+   "sujeto": "Caminos proyectados y LTE Planta de procesamiento",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 428,
+    "cita": "La obra LTE Planta de procesamiento cuenta con un total de 0,2 hectáreas a intervenir."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_obras_lineales",
+   "sujeto": "Caminos internos",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 590,
+    "cita": "El Proyecto considera caminos internos (proyectados y existentes con ampliación)"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_obras_lineales",
+   "sujeto": "Caminos proyectados y Área de Intervención LTE",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 658,
+    "cita": "caminos proyectados, Planta de Procesamiento, zona de acopio temporal de suelo vegetal (ZAV) y Área de Intervención LTE"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_obras_lineales",
+   "sujeto": "Caminos y línea de transmisión eléctrica (LTE)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 823,
+    "cita": "aplicará para obras de tipo lineal, contemplando caminos existentes o nuevos y el área de intervención de LTE principalmente"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_obras_lineales",
+   "sujeto": "Línea eléctrica y caminos internos",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 14,
+    "cita": "una línea eléctrica y su conexión a línea existente y la construcción de caminos internos para acceder a las distintas áreas."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_obras_lineales",
+   "sujeto": "LTE a Planta de Procesamiento",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 62,
+    "cita": "LTE a Planta de Procesamiento 335 11"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_obras_lineales",
+   "sujeto": "Línea de transmisión eléctrica 15 kV",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 94,
+    "cita": "Se implementará una línea eléctrica (LTE) de 335 m de longitud aproximadamente, con una tensión"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_obras_lineales",
+   "sujeto": "Línea de transmisión eléctrica (LTE) y caminos internos",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 110,
+    "cita": "procesamiento, LTE, Stockpile y ZD Neptuno. La superficie por intervenir para esta fase corresponde"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_obras_lineales",
+   "sujeto": "Nuevo tramo de oleoducto y línea eléctrica",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 173,
+    "cita": "Nuevo tramo Oleoducto Excavadora CAT 347 320 1"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_obras_lineales",
+   "sujeto": "Línea eléctrica (LE/LTE) del proyecto",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 199,
+    "cita": "Retiro de líneas de cables y postes"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "razon_superficie_compensada_o_revegetada_sobre_intervenida",
+   "sujeto": "Reforestación sobre plantaciones forestales cortadas (56,8 ha / 56,8 ha)",
+   "valor": 1,
+   "unidad": "razón",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 202,
+    "cita": "ha en la etapa de construcción y 24,25 en la etapa de operación, y la reforestación será de 56,8 ha."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "razon_superficie_compensada_o_revegetada_sobre_intervenida",
+   "sujeto": "Reforestación sobre plantaciones forestales cortadas (56,8 ha / 56,8 ha)",
+   "valor": 1.0,
+   "unidad": "razón",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 662,
+    "cita": "se cortarán 56,8 ha de plantaciones forestales, 32,55 ha en la etapa de construcción y 24,25 en la etapa de operación, y la reforestación será de 56,8 ha"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "razon_superficie_compensada_o_revegetada_sobre_intervenida",
+   "sujeto": "Revegetación según art. 149 D.S. 40/2012 (mínimo declarado)",
+   "valor": 1,
+   "unidad": "razón",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 908,
+    "cita": "revegetación de una superficie de terreno igual, a lo menos, a la cortada"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "razon_superficie_compensada_o_revegetada_sobre_intervenida",
+   "sujeto": "Revegetación vs. superficie cortada (art. 149 RSEIA); el texto fija un mínimo de igualdad, sin cifra",
+   "valor": 1,
+   "unidad": "razón",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 910,
+    "cita": "mediante de la revegetación de una superficie de terreno igual, a lo menos, a la cortada."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "rescate_relocalizacion_germoplasma_plantacion_y_proteccion_especies_endemicas",
+   "sujeto": "CAV-05 rescate de germoplasma de queule, naranjillo y pitao",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 694,
+    "cita": "contempla el rescate de germoplasma (frutos/semillas y estacas), de las especies en categoría queule, naranjillo y"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "rescate_relocalizacion_germoplasma_plantacion_y_proteccion_especies_endemicas",
+   "sujeto": "MM-01 relocalización de Citronella mucronata",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 814,
+    "cita": "Todos los individuos relocalizados serán georreferenciados, adoptándose medidas para asegurar la sobrevivencia comprometida."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "rescate_relocalizacion_germoplasma_plantacion_y_proteccion_especies_endemicas",
+   "sujeto": "Citronella mucronata (relocalización)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 888,
+    "cita": "La relocalización de los individuos de Citronella mucronata (naranjillo) se llevará a cabo dentro del área de influencia"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "rescate_relocalizacion_germoplasma_plantacion_y_proteccion_especies_endemicas",
+   "sujeto": "CAV-05/06/07: germoplasma de Gomortega keule, Citronella mucronata y Pitavia punctata, protección de ejemplares",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 920,
+    "cita": "Gomortega keule, Citronella mucronata y Pitavia punctata, Protección de nueve (9) ejemplares de Citronella mucronata y Plan"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "rescate_relocalizacion_germoplasma_plantacion_y_proteccion_especies_endemicas",
+   "sujeto": "CAV-05 Gomortega keule, Citronella mucronata y Pitavia punctata",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 979,
+    "cita": "rescate de material genético para llevar a cabo un plan de"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "rescate_relocalizacion_germoplasma_plantacion_y_proteccion_especies_endemicas",
+   "sujeto": "CAV-05 Conservación de Germoplasma de Gomortega keule, Citronella mucronata y Pitavia punctata",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 998,
+    "cita": "No aplica CAV-05 de Gomortega keule, Citronella"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "Distancia entre obras del proyecto y Bosques Nativos de Preservación (título de Figura 0-4)",
+   "valor": 30,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 13,
+    "cita": "Figura 0-4. Obras con distancia de 30 m a Bosques Nativos de Preservación"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "Franja de seguridad mínima entre obras del Proyecto y Bosques Nativos de Preservación (BNP)",
+   "valor": 30,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 26,
+    "cita": "para mantener una franja de seguridad de 30 m como mínimo con Bosques Nativos de Preservación (BNP)"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "Franja de seguridad desde el borde de cada unidad de BNP hacia el exterior",
+   "valor": 30,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 26,
+    "cita": "adicional, una franja de seguridad de 30 m desde el borde de cada unidad de BNP hacia su exterior."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "Franja de seguridad alrededor de todos los BNP",
+   "valor": "al menos 30 metros de ancho",
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 82,
+    "cita": "la franja de seguridad que rodea todos los BNP del área de influencia presenta al menos 30 metros de ancho"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "BNP4 a ZE Victoria Norte",
+   "valor": 30.0,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 83,
+    "cita": "BNP4 C. mucronata 30,0 ZE Victoria Norte"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "BNP7 a ZE Victoria Norte",
+   "valor": 30.0,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 83,
+    "cita": "BNP7 G. keule 30,0 ZE Victoria Norte"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "BNP2 a ZAV",
+   "valor": 30.1,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 83,
+    "cita": "BNP2 C. mucronata 30,1 ZAV_PDMEAPCTR"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "BNP5 a ZE Victoria Norte",
+   "valor": 30.2,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 83,
+    "cita": "BNP5 C. mucronata 30,2 ZE Victoria Norte"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "BNP8 a ZE Maite",
+   "valor": 30.5,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 83,
+    "cita": "BNP8 C. mucronata – G. keule 30,5 ZE Maite"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "BNP6 a Caminos",
+   "valor": 41.6,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 83,
+    "cita": "BNP6 C. mucronata – P. punctata 41,6 Caminos"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "BNP1 a Caminos",
+   "valor": 59.7,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 83,
+    "cita": "BNP1 C. mucronata – G. keule – P. punctata 59,7 Caminos"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "BNP3 a Stockpile",
+   "valor": 87.2,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 83,
+    "cita": "BNP3 C. mucronata – P. punctata 87,2 Stockplie"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "AI hidrología",
+   "valor": 3300,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 193,
+    "cita": "el área de influencia de la componente hidrológica da como resultado una extensión de 33 km2 (3.300 hectáreas)"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "AI suelo, Cap. 3.9.3 y Anexo 4-4 del EIA",
+   "valor": 235.69,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 196,
+    "cita": "indica el área de influencia (AI) del componente suelo corresponde a una superficie de 235,69 hectáreas"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "AI suelo, Cap. 2.7.2.1 del EIA",
+   "valor": 236.86,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 196,
+    "cita": "suelo corresponde a una superficie de 236,86 ha, mientras que en el Capítulo 3.9.3 y Anexo 4-4"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "AI suelo corregida (Adenda)",
+   "valor": 205.09,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 197,
+    "cita": "que corresponden a un total de 205,09 ha"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "AI suelo, shape del Anexo 3B-16",
+   "valor": 235.38,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 197,
+    "cita": "área de influencia para suelo es de 235,38 hectáreas"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "AI flora y fauna según EIA (pregunta de la autoridad)",
+   "valor": 673.62,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 202,
+    "cita": "abarquen la misma superficie de 673,62 hectáreas?"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "AI flora y vegetación (polígono Anexo 02-02)",
+   "valor": 681.8,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 204,
+    "cita": "el cual considera una superficie total de 681,8 hectáreas, emplazadas en las comunas de Penco y Concepción"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "Distancia mínima Proyecto - Parque Nacional Nonguén",
+   "valor": 8,
+   "unidad": "km",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 205,
+    "cita": "la distancia mínima entre el área del Proyecto y el Parque Nonguén es de 8 km"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "Área de influencia del componente hongos y líquenes",
+   "valor": 676.62,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 386,
+    "cita": "garantizar un correcto y representativo muestreo del área de influencia que abarca 676,62 hectáreas"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "Franja de seguridad de bosque nativo de preservación respecto de obras",
+   "valor": 30,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 497,
+    "cita": "establecido una franja de seguridad de 30 metros respecto de las obras y acciones del proyecto"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "Franja de seguridad mínima entre rodales de BNP y obras (layout actualizado)",
+   "valor": 30,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 520,
+    "cita": "se han realizado ajustes del Layout de obras para asegurar una distancia efectiva de al menos 30 metros entre los límites"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "BNP2 a ZAV_PDMEAPCTR",
+   "valor": 30.1,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 521,
+    "cita": "BNP2 C. mucronata 30,1 ZAV_PDMEAPCTR"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "BNP3 a Stockplie",
+   "valor": 87.2,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 521,
+    "cita": "BNP3 C. mucronata – P. punctata 87,2 Stockplie"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "Individuo de naranjillo más próximo a las obras",
+   "valor": 36,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 523,
+    "cita": "36 metros en el caso de Naranjillo"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "Bosque nativo de preservación dentro del área de influencia",
+   "valor": 36.28,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 664,
+    "cita": "Se identificaron 36,28 ha de bosque nativo de preservación dentro del área de influencia"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "Distanciamiento mínimo definido entre obras y bosques nativos de preservación",
+   "valor": 30,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 681,
+    "cita": "La definición del proyecto de mantener un distanciamiento de 30 metros (o superior) a todo"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "Distancia del Parque Nacional Nonguén al Proyecto",
+   "valor": 8,
+   "unidad": "km",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 908,
+    "cita": "que se emplaza a ocho (08) km aproximadamente, al sur del Proyecto"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "Distancia del Proyecto al Parque Nacional Nonguén (área protegida más próxima)",
+   "valor": 8,
+   "unidad": "km",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 932,
+    "cita": "que se emplaza a ocho (08) km aproximadamente, al sur del Proyecto."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "Distancia del Parque Nacional Nonguén al Proyecto (no hay áreas protegidas dentro del área de influencia)",
+   "valor": 8,
+   "unidad": "km",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 947,
+    "cita": "siendo el área más próxima el “Parque Nacional Nonguén”, el cual se encuentra emplazado a 8 km al sur del Proyecto."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "Distancia del Parque Nacional Nonguén al Proyecto (respuesta a obs. 362)",
+   "valor": 8,
+   "unidad": "km",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 948,
+    "cita": "el cual se encuentra emplazado a ocho (08) km al sur del Proyecto."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "Área de influencia del Proyecto sobre cauces naturales (análisis de cambio climático / hidrología)",
+   "valor": 3300,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 949,
+    "cita": "alcanzando un total de 3.300 ha totales, en la cual, el Río Andalién queda"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "Área de influencia del Proyecto sobre cauces naturales (respuesta a obs. 365)",
+   "valor": 3300,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 953,
+    "cita": "alcanza un total de 3.300 ha totales, en la cual el Río Andalién queda"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "Distanciamiento entre obras y bosques nativos de preservación",
+   "valor": "30 m (o superior)",
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 984,
+    "cita": "mantener un distanciamiento de 30 metros (o superior) a todo"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "Franja de seguridad entre bosque nativo de preservación y obras",
+   "valor": 30,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 90,
+    "cita": "franja de seguridad desde el límite de la unidad de bosque nativo de preservación de 30 metros hacia el exterior"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "Franja de seguridad alrededor de bosque nativo de preservación e individuos en categoría de conservación",
+   "valor": 30,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 131,
+    "cita": "de seguridad desde el límite de la unidad de bosque nativo de preservación 30 metros hacia el"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "Franja de seguridad alrededor del bosque nativo de preservación",
+   "valor": 30,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 189,
+    "cita": "de la unidad de bosque nativo de preservación 30 metros hacia el exterior, que mantendrá una"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "Área de influencia componente flora y vegetación",
+   "valor": 673.66,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 8,
+    "cita": "El área de influencia tiene una superficie de 673,66 ha y corresponde a las formaciones vegetacionales que"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "Área de influencia componente flora y vegetación (sección 3)",
+   "valor": 673.66,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 10,
+    "cita": "De esta manera la superficie del AI es de 673,66 hectáreas y se emplaza en las comunas de Penco y"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "área de influencia de flora y vegetación",
+   "valor": 673.66,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 40,
+    "cita": "el AI del Proyecto se definió en una superficie de 673,66 ha de área de influencia"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "Ambientes naturales en el área de influencia (texto)",
+   "valor": "118,92 ha (17,7%)",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 63,
+    "cita": "En el área de influencia del Proyecto se registró la presencia de 118,92 ha (17,7%) de ambientes naturales,"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "Total ambiente natural en el área de influencia (Tabla 5-17)",
+   "valor": "118,92 ha (17,6%)",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 65,
+    "cita": "Total ambiente natural 118,92 17,6"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "Uso de suelo bosque en el área de influencia",
+   "valor": "40,02 ha (5,9%)",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 83,
+    "cita": "Este uso de suelo regulado por la Ley N° 20.283, cubre una superficie total de 40,02 ha lo que representa"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_area_influencia_y_distancias_a_areas_protegidas_y_bosque",
+   "sujeto": "Área de influencia de flora y vegetación",
+   "valor": 673.66,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 163,
+    "cita": "la flora existente en el área de influencia del Proyecto (673,66 hectáreas)."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_intervencion_vegetacion_formaciones_y_predios_ha",
+   "sujeto": "Plantaciones forestales según EIA original (fase construcción)",
+   "valor": 126.6,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 201,
+    "cita": "corta de plantaciones forestales en una superficie de 126,6 hectáreas que se intervendrán durante la fase de construcción"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_intervencion_vegetacion_formaciones_y_predios_ha",
+   "sujeto": "Intervención de vegetación fase operación",
+   "valor": 30.68,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 201,
+    "cita": "de las cuales 68,69 ha se intervendrán en la etapa de construcción y 30,68 ha en la etapa de operación"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_intervencion_vegetacion_formaciones_y_predios_ha",
+   "sujeto": "Intervención de vegetación fase construcción",
+   "valor": 68.69,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 201,
+    "cita": "de las cuales 68,69 ha se intervendrán en la etapa de construcción y 30,68 ha en la etapa de operación"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_intervencion_vegetacion_formaciones_y_predios_ha",
+   "sujeto": "Intervención de vegetación total (construcción + operación)",
+   "valor": 99.37,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 201,
+    "cita": "El Proyecto contempla una superficie de 153,13 ha, de las cuales 99,37 ha corresponden a intervención de vegetación"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_intervencion_vegetacion_formaciones_y_predios_ha",
+   "sujeto": "Plantaciones forestales cortadas (según Tabla II-1)",
+   "valor": 56.8,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 202,
+    "cita": "De lo presentado en la Tabla II-1, se desprende que se cortarán 56,8 ha de plantaciones forestales"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_intervencion_vegetacion_formaciones_y_predios_ha",
+   "sujeto": "Plantaciones forestales dentro de la superficie por intervenir (obs. 116)",
+   "valor": 94.2,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 203,
+    "cita": "La superficie por intervenir es de 153,13 ha, de las cuales 94,2 ha corresponden a plantaciones forestales"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_intervencion_vegetacion_formaciones_y_predios_ha",
+   "sujeto": "Superficie de corta PAS 149 según EIA original (observación 226)",
+   "valor": 103.02,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 463,
+    "cita": "103,02 ha de unidades vegetacionales en terrenos de Aptitud Preferentemente Forestal (APF)"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_intervencion_vegetacion_formaciones_y_predios_ha",
+   "sujeto": "Superficie de reforestación según EIA original (inconsistente con la de corta)",
+   "valor": 102.75,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 464,
+    "cita": "La superficie de corta (103,02 ha) no coincide con la superficie de reforestación (102.75 has)."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_intervencion_vegetacion_formaciones_y_predios_ha",
+   "sujeto": "Superficie de corta en etapa de operación",
+   "valor": 24.25,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 464,
+    "cita": "ha, de las cuales 32,55 ha se intervendrán en la etapa de construcción y 24,25 ha en la de operación."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_intervencion_vegetacion_formaciones_y_predios_ha",
+   "sujeto": "Superficie de corta en etapa de construcción",
+   "valor": 32.55,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 464,
+    "cita": "ha, de las cuales 32,55 ha se intervendrán en la etapa de construcción y 24,25 ha en la de operación."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_intervencion_vegetacion_formaciones_y_predios_ha",
+   "sujeto": "Superficie de corta actualizada PAS 149 (total)",
+   "valor": 56.8,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 464,
+    "cita": "Se aclara que la superficie de corta para implementar el Proyecto será de 56,8"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_intervencion_vegetacion_formaciones_y_predios_ha",
+   "sujeto": "Superficie de reforestación actualizada (especies exóticas)",
+   "valor": 56.8,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 464,
+    "cita": "En cuanto a la reforestación, se actualiza y rectifica lo presentado en el EIA, tendrá una superficie de 56,8"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_intervencion_vegetacion_formaciones_y_predios_ha",
+   "sujeto": "Ambientes modificados (áreas industriales, caminos, zonas urbanas)",
+   "valor": 16.36,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 659,
+    "cita": "16,36 ha de ambientes modificados correspondientes a áreas industriales, caminos y zonas urbanas entre otras"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_intervencion_vegetacion_formaciones_y_predios_ha",
+   "sujeto": "Plantaciones cosechadas durante 2024 (Plan de manejo DL 701)",
+   "valor": 37.4,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 659,
+    "cita": "37,4 ha a plantaciones cosechadas durante el año 2024"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_intervencion_vegetacion_formaciones_y_predios_ha",
+   "sujeto": "Superficie total con corta de vegetación",
+   "valor": 99.37,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 659,
+    "cita": "las superficies que consideran corta de vegetación son 99,37 ha, de las cuales 68,69 ha se intervendrán en la etapa de construcción"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_intervencion_vegetacion_formaciones_y_predios_ha",
+   "sujeto": "Total superficie a intervenir, etapa de operación",
+   "valor": 30.68,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 661,
+    "cita": "Total superficie a intervenir Etapa de Operación 30,68"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_intervencion_vegetacion_formaciones_y_predios_ha",
+   "sujeto": "Total superficie a intervenir, etapa de construcción",
+   "valor": 68.69,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 661,
+    "cita": "Total superficie a intervenir Etapa de Construcción 68,69"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_intervencion_vegetacion_formaciones_y_predios_ha",
+   "sujeto": "Total superficie con vegetación a intervenir (Tabla VII-37)",
+   "valor": 99.37,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 661,
+    "cita": "Total superficie con vegetación a intervenir 99,37"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_intervencion_vegetacion_formaciones_y_predios_ha",
+   "sujeto": "Plantaciones forestales a cortar (construcción 32,55 ha y operación 24,25 ha)",
+   "valor": 56.8,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 662,
+    "cita": "se cortarán 56,8 ha de plantaciones forestales, 32,55 ha en la etapa de construcción y 24,25 en la etapa de operación"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_intervencion_vegetacion_formaciones_y_predios_ha",
+   "sujeto": "Superficie de ZE y ZD a intervenir, a revegetar al cierre",
+   "valor": 111,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 694,
+    "cita": "revegetación de las superficies a intervenir por las ZE y ZD, correspondientes a 111 ha aproximadamente"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_intervencion_vegetacion_formaciones_y_predios_ha",
+   "sujeto": "Extracción de suelo con formaciones vegetales en fase de construcción (según observación de la autoridad)",
+   "valor": 126.6,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 696,
+    "cita": "extraer suelo en una superficie aproximada de 126,6 hectáreas junto con las formaciones vegetales"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_intervencion_vegetacion_formaciones_y_predios_ha",
+   "sujeto": "Vegetación natural a intervenir",
+   "valor": 136.77,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 826,
+    "cita": "136,77 hectáreas corresponden a vegetación natural"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_intervencion_vegetacion_formaciones_y_predios_ha",
+   "sujeto": "Superficie total a intervenir por el Proyecto",
+   "valor": 153.13,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 826,
+    "cita": "la superficie a intervenir por el Proyecto es de 153,13 hectáreas"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_intervencion_vegetacion_formaciones_y_predios_ha",
+   "sujeto": "Plantaciones forestales a intervenir",
+   "valor": 94.2,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 826,
+    "cita": "94,2 hectáreas son plantaciones forestales"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_intervencion_vegetacion_formaciones_y_predios_ha",
+   "sujeto": "Superficie intervenida con vegetación (hábitat para la fauna)",
+   "valor": "136,77",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 844,
+    "cita": "la superficie a intervenir por el Proyecto es 153,13 hectáreas, de las cuales 136,77"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_intervencion_vegetacion_formaciones_y_predios_ha",
+   "sujeto": "Impacto residual de pérdida de hábitat para la fauna",
+   "valor": "42,57",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 844,
+    "cita": "Considerando lo anterior 42,57 hectáreas"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_intervencion_vegetacion_formaciones_y_predios_ha",
+   "sujeto": "Plantaciones forestales intervenidas",
+   "valor": "94,2",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 844,
+    "cita": "presentan vegetación (hábitat para la fauna). Del total de superficie con vegetación, 94,2 hectáreas"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_intervencion_vegetacion_formaciones_y_predios_ha",
+   "sujeto": "Lote B (ZEP / ZD / ZIS), superficies por zona PRMC, Tabla XV-3",
+   "valor": "ZEP 571.342,720 m2; ZD 269.867,520 m2; ZIS 2.064.867,195 m2",
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 961,
+    "cita": "Superficie (m2) 571.342,720 269.867,520 2.064.867,195"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_intervencion_vegetacion_formaciones_y_predios_ha",
+   "sujeto": "Lote B (ZEP / ZD / ZIS), superficies por zona PRMC, Tabla XV-5",
+   "valor": "ZEP 571.342,7203 m2; ZD 269.867,520 m2; ZIS 2.064.867,195 m2",
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 967,
+    "cita": "Superficie (m2) 571.342,7203 269.867,520 2.064.867,195"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_intervencion_vegetacion_formaciones_y_predios_ha",
+   "sujeto": "Plantaciones forestales (Eucalyptus globulus y Pinus radiata, D.L. 701) en el AI",
+   "valor": 284.28,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Anexo 03-18 Actualización Línea de Base de Flora y Vegetación_Rev.0",
+    "pagina": 164,
+    "cita": "las cuales abarcan una superficie de 284,28 ha, correspondientes a plantaciones forestales de Eucalyptus"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Método de cálculo de superficies de actividades, acciones y componentes del Proyecto",
+   "valor": "superficies planas (2D)",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 38,
+    "cita": "los cálculos son realizados como superficies planas (2D)."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Piscina de emergencia de aguas no contactadas",
+   "valor": 288,
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 40,
+    "cita": "superficie estimada de 288 m2 y una profundidad menor a 5 metros."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "LTE Planta procesamiento (superficie afecta a cierre)",
+   "valor": 0.2,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 86,
+    "cita": "LTE Planta procesamiento 0,2 Desmantelamiento"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Stockpile (superficie afecta a cierre)",
+   "valor": 0.9,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 86,
+    "cita": "Stockpíle 0,9 Desmantelamiento, compactación del terreno"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Planta de procesamiento (superficie afecta a cierre)",
+   "valor": 13.1,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 86,
+    "cita": "Desmantelamiento, compactación, cobertura\nPlanta de procesamiento 13,1"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "ZE Victoria Norte (superficie afecta a cierre)",
+   "valor": 31.1,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 86,
+    "cita": "ZE Victoria norte 31,1 Revegetación con especies nativas"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "ZE Maite (superficie afecta a cierre)",
+   "valor": 35.9,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 86,
+    "cita": "ZE Maite 35,9 Revegetación con especies nativas"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "ZAV (altura máxima construida)",
+   "valor": 36,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 86,
+    "cita": "alcanzando una altura máxima de 36 metros una vez"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "ZD Neptuno (superficie afecta a cierre)",
+   "valor": 45.5,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 86,
+    "cita": "ZD Neptuno 45,5 Revegetación con especies nativas"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "ZE Luna (superficie afecta a cierre)",
+   "valor": 8.8,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 86,
+    "cita": "Celda N°4 del Relleno Sanitario mediante\nZE Luna(1) 7 8,8"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "ZD Neptuno (altura del depósito)",
+   "valor": "65-70",
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 88,
+    "cita": "Figura I-14. ZD Neptuno: Altura Depósito: 65-70 m."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "ZAV (carácter de la obra)",
+   "valor": "temporal",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 90,
+    "cita": "En el caso de la ZAV, dado que es una obra de carácter temporal, no se requiere se mantengan las obras"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Viajes mensuales fase de cierre",
+   "valor": 1355,
+   "unidad": "viajes/mes",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 95,
+    "cita": "estiman unos 1.355 viajes mensuales, equivalentes a 81 viajes diarios."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Viajes mensuales fase de operación",
+   "valor": 3800,
+   "unidad": "viajes/mes",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 95,
+    "cita": "que mensualmente serán del orden de los 3.800 viajes, equivalentes a un aproximado de 166 viajes"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Viajes mensuales fase de construcción (peak mes 4)",
+   "valor": 5979,
+   "unidad": "viajes",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 95,
+    "cita": "pública, de los cuales en el mes 4 de esta etapa se proyecta el peak con 5.979 viajes, equivalentes a 211"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "ZE Victoria Norte (área de extracción)",
+   "valor": "23,3",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 99,
+    "cita": "Victoria Norte 23,3 5,8 2028 2033 6"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "ZE Maite (área de extracción)",
+   "valor": "28,1",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 100,
+    "cita": "Maite 28,1 3,2 2030 2033 4"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "ZE Luna (área de extracción)",
+   "valor": "6,5",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 100,
+    "cita": "Luna 6,5 1,5 2028 2029 2"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "ZD Neptuno (zona de disposición)",
+   "valor": "38,60",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 103,
+    "cita": "Neptuno 38,60 10.121.591 2026 2033 8"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Caminos internos, ancho promedio",
+   "valor": 10,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 114,
+    "cita": "el ancho promedio a utilizar será de 10 metros."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Caminos internos, ancho mínimo requerido",
+   "valor": 7,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 114,
+    "cita": "el ancho mínimo requerido de los caminos internos del Proyecto, de acuerdo con el tamaño de los camiones y equipos a circular, es de 7 metros"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Cuadro de viajes: total de viajes del Proyecto (total fase / mes / día)",
+   "valor": "123.951 / 18.659 / 635",
+   "unidad": "viajes",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 129,
+    "cita": "Total Viajes 123.951 18.659 635"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Cuadro de viajes: total sobre vialidad pública (total fase / mes / día)",
+   "valor": "44.800 / 5.979 / 211",
+   "unidad": "viajes",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 129,
+    "cita": "Total Viajes sobre Vialidad Pública 44.800 5.979 211"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Instalación de faenas (carácter temporal)",
+   "valor": "temporal",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 131,
+    "cita": "la cual está descrita como obra e instalación temporal del Proyecto"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Recursos naturales renovables a extraer o explotar (Capítulos 1 y 2)",
+   "valor": 126.6,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 132,
+    "cita": "se indica que corresponde a 126,6 ha, pero en"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Otras obras no indicadas en Capítulo 1 (diferencia señalada por la autoridad)",
+   "valor": 42.45,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 132,
+    "cita": "ambas existen diferencias, en Capitulo 1 no se indican las 42,45 ha que corresponde a otras obras."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "ZE Victoria Norte (área)",
+   "valor": 23.3,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 139,
+    "cita": "Victoria Norte 23,3 5,8 2028 2033 6"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "ZE Maite (área)",
+   "valor": 28.1,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 140,
+    "cita": "Maite 28,1 3,2 2030 2033 4"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "ZE Luna (área)",
+   "valor": 6.5,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 140,
+    "cita": "Luna 6,5 1,5 2028 2029 2"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "ZD Neptuno (área)",
+   "valor": 38.6,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 144,
+    "cita": "Neptuno 38,60 10.121.591 2026 2033 8"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Fosos de descarga mecánica en ZE Luna (profundidad)",
+   "valor": 1.5,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 149,
+    "cita": "pequeñas excavaciones de 1,5 m de profundidad y una sección de 1 m 2,"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Fosos de descarga mecánica en ZE Luna (cantidad)",
+   "valor": 4,
+   "unidad": "fosos",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 149,
+    "cita": "se ha considerado la construcción de cuatro (04) fosos"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "ZE Luna - superficie destinada a Celda 4 CEMARC",
+   "valor": 4,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 171,
+    "cita": "aproximadamente un 45,5% (4 ha) del área la Zona de Extracción Luna será utilizada para la Celda 4"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "ZE Luna - superficie que no corresponde a Celda 4",
+   "valor": 4.4,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 171,
+    "cita": "el área que no corresponde a la Celda 4 equivale a 4,4 ha; es decir, aproximadamente el"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Superficie total de intervención del Proyecto (actualizada)",
+   "valor": 153.13,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 201,
+    "cita": "El Proyecto contempla una superficie de 153,13 ha, de las cuales 99,37 ha corresponden a intervención de vegetación"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Viajes mensuales a vialidad pública, fase de cierre",
+   "valor": 1355,
+   "unidad": "viajes/mes",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 210,
+    "cita": "desarrollarán 1.355 viajes mensuales, lo que es equivalente a 81 viajes diarios"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Viajes mensuales a vialidad pública, año más restrictivo fase de operación (2030)",
+   "valor": 3800,
+   "unidad": "viajes/mes",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 210,
+    "cita": "(3.800 viajes al mes, correspondientes a 166 viajes diarios)"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Viajes mensuales a vialidad pública, mes peak fase de construcción",
+   "valor": 5979,
+   "unidad": "viajes/mes",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 210,
+    "cita": "ocurrirán 5.979 viajes durante el mes más"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Caminos internos del Proyecto (superficie total)",
+   "valor": 17.04,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 245,
+    "cita": "De la superficie total de los caminos (17,04 ha) un 49% corresponde a caminos existentes con"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "ZD Neptuno (según observación de la autoridad 160 c.iv)",
+   "valor": 45.53,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 333,
+    "cita": "que cuenta con una superficie de 45,53 ha, tres calicatas están ubicadas en el sector norte de"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "ZD Neptuno (según Respuesta a 160 c.i)",
+   "valor": 45.57,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 335,
+    "cita": "asocia a una superficie de 45,57 ha y está representada por un total de 8 calicatas"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Sector ZE Luna",
+   "valor": 8.84,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 336,
+    "cita": "El sector Luna presenta una superficie de 8,84 hectáreas."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Sector ZE Victoria Norte",
+   "valor": 30.28,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 337,
+    "cita": "El sector ZE Victoria Norte presenta una superficie de 30,28 hectáreas."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Sector Stock Pile",
+   "valor": 0.89,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 338,
+    "cita": "El sector Stock Pile presenta una superficie de 0,89 hectáreas."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Superficie total de la ZE Luna",
+   "valor": 8.8,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 393,
+    "cita": "La superficie total de la ZE Luna se aproxima a las 8,8 ha, de las cuales aproximadamente, cuatro (04) ha"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "LTE Planta de procesamiento",
+   "valor": 0.2,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 428,
+    "cita": "La obra LTE Planta de procesamiento cuenta con un total de 0,2 hectáreas a intervenir."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Stockpile",
+   "valor": 0.9,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 428,
+    "cita": "Stockpile: Para esta obra, se contempla un total de 0,9 hectáreas."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Planta de Procesamiento",
+   "valor": 13.1,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 428,
+    "cita": "Planta de Procesamiento: Para esta obra contempla un total de 13,1 hectáreas."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Total de obras con retiro de capa vegetal",
+   "valor": 163.428,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 428,
+    "cita": "implicaría una intervención de 163,428 hectáreas"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Caminos internos (proyectados y ampliados)",
+   "valor": 22.4,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 428,
+    "cita": "se informa de un total de 22,4 hectáreas"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Zona Extracción Victoria Norte",
+   "valor": 31.1,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 428,
+    "cita": "Zona Extracción Victoria Norte: Esta obra considera un total de 31,1 hectáreas."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Zona Extracción Maite",
+   "valor": 35.9,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 428,
+    "cita": "Zona Extracción Maite: Obra que cuenta con un total de 35,9 hectáreas."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Zona de Disposición Neptuno",
+   "valor": 45.5,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 428,
+    "cita": "Zona de Disposición Neptuno: Para esta obra, se informa de un total de 45,5 hectáreas."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Zona de Acopio Vegetal",
+   "valor": 5.5,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 428,
+    "cita": "Zona de Acopio Vegetal: Esta obra cuenta con un total de 5,5 hectáreas."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Zona Extracción Luna",
+   "valor": 8.8,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 428,
+    "cita": "Zona Extracción Luna: Esta obra cuenta con un total de 8,8 hectáreas."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Caminos proyectados (tabla IV-5)",
+   "valor": 10.3,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 429,
+    "cita": "Caminos proyectados 10,3 15,45 2 -"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Total de obras con retiro de capa vegetal (tabla IV-5)",
+   "valor": 163.4,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 429,
+    "cita": "Total 163,4 245,1 7 12"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Stockpile (carácter de la obra)",
+   "valor": "acopio temporal",
+   "unidad": "",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 432,
+    "cita": "al tener un carácter de acopio temporal, no constituye una instalación remanente"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Superficie edificada total del proyecto (PAS 160, Tabla 2-4 corregida)",
+   "valor": 13969.38,
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 474,
+    "cita": "2-4 del PASM 160, indicando que la superficie total es de 13.969,38 m2."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Superficie edificada de la Instalación de Faenas (PAS 160, Tabla 2-4 corregida)",
+   "valor": 1561.22,
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 474,
+    "cita": "2-4 del PASM 160, indicando que la superficie real es de 1.561,22 m2."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Área Sistema de Recuperación de Agua",
+   "valor": 1800,
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 476,
+    "cita": "“Área Sistema de Recuperación de Agua” (1.800 m2) según se muestra en el plano PL-EIA-ARQ-0024"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Sala Eléctrica y Generadores",
+   "valor": 300.0,
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 476,
+    "cita": "denominada “Sala Eléctrica y Generadores” (300,00 m2) según se muestra en el plano PL-EIA-ARQ-0024"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Viajes en el mes más restrictivo, fase de construcción",
+   "valor": 5979,
+   "unidad": "viajes/mes",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 527,
+    "cita": "De ellos, ocurrirán 5.979 viajes durante el mes más"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Viajes mensuales, fase de cierre",
+   "valor": 1355,
+   "unidad": "viajes/mes",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 528,
+    "cita": "se desarrollarán 1.355 viajes mensuales"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Viajes mensuales, año más restrictivo de operación (2030)",
+   "valor": 3800,
+   "unidad": "viajes/mes",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 528,
+    "cita": "(3.800 viajes al mes, correspondientes a 166 viajes diarios)"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Caminos internos existentes con ampliación (longitud)",
+   "valor": 4425.59,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 590,
+    "cita": "Caminos proyectados 4.955,80\nCaminos existentes con ampliación 4.425,59"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Caminos internos proyectados (longitud)",
+   "valor": 4955.8,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 590,
+    "cita": "Tipo de Camino interno Longitud (m)\nCaminos proyectados 4.955,80"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "ZE Victoria Norte",
+   "valor": 30.2,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 592,
+    "cita": "ZE Luna 8,8\nZE Victoria Norte 30,2"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "ZE Maite",
+   "valor": 34.9,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 592,
+    "cita": "ZE Victoria Norte 30,2\nZE Maite 34,9"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Total zonas de extracción (ZE)",
+   "valor": 73.9,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 592,
+    "cita": "ZE Maite 34,9\nTotal 73,9\nFuente: Aclara."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "ZE Luna",
+   "valor": 8.8,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 592,
+    "cita": "NOMBRE SUPERFICIE (ha)\nZE Luna 8,8"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Superficie total de las obras del Proyecto",
+   "valor": 153.13,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 659,
+    "cita": "si bien las obras del Proyecto contemplan 153,13 ha"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Superficie total a intervenir por el Proyecto",
+   "valor": 153.13,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 826,
+    "cita": "la superficie a intervenir por el Proyecto es de 153,13 hectáreas"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Superficie a intervenir por el Proyecto",
+   "valor": "153,13",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 844,
+    "cita": "la superficie a intervenir por el Proyecto es 153,13 hectáreas, de las cuales 136,77"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Zona de Extracción Victoria Norte superpuesta con ZIS",
+   "valor": 123565.34,
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 961,
+    "cita": "159.161,08 20.075,76 123.565,34"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Zona de Extracción Victoria Norte superpuesta con ZEP",
+   "valor": 159161.08,
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 961,
+    "cita": "159.161,08 20.075,76 123.565,34"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Zona de Extracción Victoria Norte superpuesta con ZD",
+   "valor": 20075.76,
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 961,
+    "cita": "159.161,08 20.075,76 123.565,34"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Perímetro de los bancos de la Zona de Extracción Victoria Norte",
+   "valor": 2519.5,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 962,
+    "cita": "perímetro (azul en la Figura XV-7) de 2.519,5 m aproximadamente."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "ZE Victoria Norte sobre ZIS del PRMC",
+   "valor": 123565.34,
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 968,
+    "cita": "Superficie (m ) 159.161,08 20.075,76 123.565,34"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "ZE Victoria Norte sobre ZEP del PRMC",
+   "valor": 159161.08,
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 968,
+    "cita": "Superficie (m ) 159.161,08 20.075,76 123.565,34"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "ZE Victoria Norte sobre ZD del PRMC",
+   "valor": 20075.76,
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 968,
+    "cita": "Superficie (m ) 159.161,08 20.075,76 123.565,34"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Lote G en ZIS (texto, 80%)",
+   "valor": 1044770,
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 974,
+    "cita": "1.044.770 m2 equivalentes al 80%, se encuentran en la zona ZIS"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Lote G, superficie total (texto)",
+   "valor": 1305962,
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 974,
+    "cita": "el cual alcanza los 1.305.962 m2 en total"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Lote G en ZIS (Tabla XV-7, 79%)",
+   "valor": 1035991.96,
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 975,
+    "cita": "Superficie (m ) 269.970,48 1.035.991,96"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "LTE a Planta de procesamiento",
+   "valor": 0.13,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 39,
+    "cita": "LÍNEA ELÉCTRICA\nLTE a Planta de procesamiento 0,13"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Stockpile",
+   "valor": 0.89,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 39,
+    "cita": "Planta de Procesamiento 13,14\nStockpile 0,89"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Planta de Procesamiento",
+   "valor": 13.14,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 39,
+    "cita": "Planta de Procesamiento 13,14\nStockpile 0,89"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Superficie total obras permanentes",
+   "valor": 153.13,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 39,
+    "cita": "La superficie total comprendida por las obras permanentes del Proyecto corresponde a 153,13"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Instalación de Faenas (obra temporal, dentro del polígono de la Planta)",
+   "valor": 2.7,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 39,
+    "cita": "Instalación de Faenas* 2,7"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "ZE Victoria Norte",
+   "valor": 30.28,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 39,
+    "cita": "ZE Luna 8,84\nZE Victoria Norte 30,28\nZE Maite 34,94"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "ZE Maite",
+   "valor": 34.94,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 39,
+    "cita": "ZE Luna 8,84\nZE Victoria Norte 30,28\nZE Maite 34,94"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "ZD Neptuno",
+   "valor": 45.75,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 39,
+    "cita": "ZONA DE DISPOSICIÓN\nZD Neptuno 45,75"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "ZAV (zona de acopio de suelo vegetal)",
+   "valor": 5.55,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 39,
+    "cita": "ZONA DE ACOPIO DE SUELO VEGETAL\nZAV 5,55"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Caminos existentes con modificación",
+   "valor": 6.03,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 39,
+    "cita": "Caminos existentes con modificación 6,03\nCaminos proyectados 7,58"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Caminos proyectados",
+   "valor": 7.58,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 39,
+    "cita": "Caminos existentes con modificación 6,03\nCaminos proyectados 7,58"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "ZE Luna",
+   "valor": 8.84,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 39,
+    "cita": "ZE Luna 8,84\nZE Victoria Norte 30,28\nZE Maite 34,94"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Instalación de faenas (IdF)",
+   "valor": 2.7,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 47,
+    "cita": "La superficie de la IdF será de aproximadamente 2,7 ha."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Estacionamiento de vehículos de la Planta (Tabla 1-16)",
+   "valor": 2626,
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 53,
+    "cita": "Estacionamiento de Vehículos 2.626"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Brigada de Emergencia (Tabla 1-16)",
+   "valor": 41.5,
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 53,
+    "cita": "Brigada de Emergencia 41,5\nCilindro Lavador 229,5"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Piscina de emergencia (Tabla 1-16)",
+   "valor": 833,
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 53,
+    "cita": "Piscina de emergencia 833\nÁrea de residuos domiciliarios 40"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Stockpile (Tabla 1-16)",
+   "valor": 8905,
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 53,
+    "cita": "Stockpile Temporal 8.905\nÁrea de Filtros 120"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Zona de extracción Victoria Norte",
+   "valor": 302800,
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 54,
+    "cita": "Zona de extracción Victoria Norte (ZE) 302.800"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Zona de extracción Maite",
+   "valor": 349400,
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 54,
+    "cita": "Zona de extracción Maite (ZE) 349.400"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Zona de disposición Neptuno",
+   "valor": 457500,
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 54,
+    "cita": "Zona de disposición Neptuno (ZD) 457.500"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Zona de acopio de suelo vegetal (ZAV)",
+   "valor": 55500,
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 54,
+    "cita": "Zona de acopio de suelo vegetal (ZAV) 55.500"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Zona de extracción Luna (sectores de extracción y disposición)",
+   "valor": 88400,
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 54,
+    "cita": "Sectores de extracción y 88.400"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Planta de procesamiento (polígono)",
+   "valor": 13.1,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 63,
+    "cita": "El polígono que define el contorno de la Planta es de 13,1 ha. aproximadamente"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Estacionamiento de vehículos de la Planta (texto)",
+   "valor": 616,
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 65,
+    "cita": "Cuenta con una superficie de 616 m2 destinada para vehículos del personal de la planta"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Brigada de Emergencia (texto)",
+   "valor": 60,
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 68,
+    "cita": "Corresponde a un área de 60 m2 en la cual se almacenarán equipos y herramientas"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Stockpile (texto)",
+   "valor": 6780,
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 68,
+    "cita": "para usos eventuales, dispuestos en 6.780 m2. Esta zona se encuentra al norte de"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Piscina de emergencia (texto)",
+   "valor": 288,
+   "unidad": "m2",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 69,
+    "cita": "Esta piscina con una capacidad de 864 m3 y 288 m2 de superficie"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Total zonas de extracción (ZE)",
+   "valor": 74.06,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 74,
+    "cita": "ZE Maite 34,94\nTotal 74,06\nFuente: Aclara"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Zona de acopio de suelo vegetal (ZAV)",
+   "valor": 5.5,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 78,
+    "cita": "Su superficie utilizada corresponde a 5,5 ha y tiene una capacidad de almacenamiento de 491.000 m3."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Accesos a Ruta 152 (carácter temporal/permanente)",
+   "valor": "un acceso temporal para la fase construcción y un acceso permanente para la fase de operación y cierre",
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 92,
+    "cita": "que incluye un acceso temporal para la fase construcción y un acceso permanente para la fase de operación y cierre."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Línea de transmisión eléctrica (LTE)",
+   "valor": 335,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 94,
+    "cita": "Se implementará una línea eléctrica (LTE) de 335 m de longitud aproximadamente, con una tensión"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Caminos de construcción ZD Neptuno (ancho)",
+   "valor": 10,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 96,
+    "cita": "El ancho será de 10 m principalmente en corte"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Total de viajes (ida y vuelta) en fase de construcción, años 1 a 3",
+   "valor": 123951,
+   "unidad": "viajes",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 108,
+    "cita": "Total Viajes 95.971 24.111 3.869 123.951"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Superficie a intervenir en fase de construcción (ZE Victoria Norte, ZE Luna, ZAV, caminos internos, Planta, LTE, Stockpile y ZD Neptuno)",
+   "valor": 118.19,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 110,
+    "cita": "La superficie por intervenir para esta fase corresponde a 118,19 ha."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Sentina de bombeo (zonas de extracción): profundidad y sección",
+   "valor": "profundidad 1,5 m; sección 1 m2",
+   "unidad": "m / m2",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 144,
+    "cita": "Se ha estimado una profundidad de 1,5 m y una sección de 1 m2."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Caminos de acceso ZD Neptuno: ancho",
+   "valor": 10,
+   "unidad": "m",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 155,
+    "cita": "Los caminos de acceso consideran una pendiente no mayor al 12% un ancho de 10 m aproximadamente"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Estación de combustible: estanques",
+   "valor": "2 estanques de 30 m3",
+   "unidad": "m3",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 163,
+    "cita": "Esta dispone de dos estanques de 30 m3 destinado a abastecer de combustible a los generadores de"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Estanque de agua industrial, Planta de Procesamiento",
+   "valor": 1280,
+   "unidad": "m3",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 164,
+    "cita": "El agua industrial será almacenada en un estanque de 1.280 m3 en el sector de la Planta de Procesamiento."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Estanque de agua potable, Planta de Procesamiento",
+   "valor": 50,
+   "unidad": "m3",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 164,
+    "cita": "50 m3. Desde este estanque se bombeará el agua hacia las duchas de seguridad distribuidas en la"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Tabla 1-46: viajes totales por año fase de operación (años 1 a 6)",
+   "valor": "421.688; 486.128; 497.566; 540.654; 530.510; 352.972",
+   "unidad": "viajes ida y vuelta/año",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 171,
+    "cita": "Viajes totales 421.688 486.128 497.566 540.654 530.510 352.972"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Superficie por intervenir en fase de operación (despeje, incluye ZE Maite)",
+   "valor": 34.94,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 183,
+    "cita": "ZE Maite. La superficie por intervenir durante esta fase corresponde a 34,94 ha."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Superficie total intervenida por el proyecto (ZE, ZD, acopio vegetal, caminos internos, línea eléctrica, stockpile y planta)",
+   "valor": 153.13,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 196,
+    "cita": "El proyecto considera la intervención de 153,13 ha para el desarrollo de Zonas de Extracción, Zona"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficie_obras_y_datos_descripcion_proyecto",
+   "sujeto": "Total de viajes ida y vuelta, fase de cierre (Tabla 1-58)",
+   "valor": "22.772",
+   "unidad": "viajes",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 207,
+    "cita": "Total Viajes 22.772\nFuente: GAC, sobre información entregada por el Titular."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "vida_util_proyecto_anios",
+   "sujeto": "Duración de la fase de operación (extracción en ZE Victoria Norte)",
+   "valor": 6,
+   "unidad": "años",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 148,
+    "cita": "decir, seis (6) años. También, al inicio de la fase de operación, se contempla parte de la operación de la ZE"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "vida_util_proyecto_anios",
+   "sujeto": "Fase de operación del Proyecto (2028-2033); la fase de cierre dura 12 meses",
+   "valor": 8,
+   "unidad": "años",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 434,
+    "cita": "La duración de la fase de operación, efectivamente, son ocho (08) años, estimados desde el año 2028 hasta el año 2033."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "vida_util_proyecto_anios",
+   "sujeto": "Período de operación del Proyecto",
+   "valor": 6,
+   "unidad": "años",
+   "fuente": {
+    "doc": "Adenda",
+    "pagina": 513,
+    "cita": "Proyecto tiene un período de operación de 6 años, y durante toda su vida útil se realizará el monitoreo de los BNP descrito en el CAV-07"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "vida_util_proyecto_anios",
+   "sujeto": "Proyecto (todas las fases: construcción 25 meses, operación 72 meses, cierre 12 meses)",
+   "valor": 9,
+   "unidad": "años",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 19,
+    "cita": "se estima que la vida útil del Proyecto considerando todas las fases, es de 9 años."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "vida_util_proyecto_anios",
+   "sujeto": "Proyecto, etapa 1",
+   "valor": 9,
+   "unidad": "años",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 23,
+    "cita": "la vida útil del proyecto, en su etapa 1, sea de 9 años."
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "vida_util_proyecto_anios",
+   "sujeto": "Duración de la fase de operación",
+   "valor": 6,
+   "unidad": "años",
+   "fuente": {
+    "doc": "Anexo 01-01 Actualización Capítulo 01 Descripción de Proyecto_Rev.0",
+    "pagina": 129,
+    "cita": "La fase de operación del Proyecto tendrá una duración de 6 años y considera una operación continua"
+   },
+   "version": "adenda",
+   "ilustrativo": false
+  }
+ ]
+}

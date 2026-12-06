@@ -6,6 +6,13 @@ Juicio a ciegas (el juez ve A/B/C); las métricas las calcula `contraste/resumen
 
 | Método | Obs. | Completas | Parciales | No | Cobertura pond. | Precisión útil | Citas literales |
 |---|---|---|---|---|---|---|---|
-| reglas (C) | 30 | 6 | 1 | 8 | 0.433 | 0.533 | 6/6 (100.0 %) |
-| revisor_claude (B) | 135 | 9 | 6 | 0 | 0.8 | 0.963 | 122/168 (72.6 %) |
-| revisor_inkling (A) | 14 | 0 | 8 | 7 | 0.267 | 0.571 | 11/12 (91.7 %) |
+| reglas (C) | 16 | 3 | 2 | 10 | 0.267 | 0.5 | 6/6 (100.0 %) |
+| revisor_claude (B) | 135 | 9 | 6 | 0 | 0.8 | 0.978 | 122/168 (72.6 %) |
+| revisor_inkling (A) | 14 | 0 | 7 | 8 | 0.233 | 0.5 | 11/12 (91.7 %) |
+
+## Continuidad Operacional Mina Alcaparrosa (alcaparrosa, N = 46 observaciones reales)
+
+| Método | Obs. | Completas | Parciales | No | Cobertura pond. | Precisión útil | Citas literales |
+|---|---|---|---|---|---|---|---|
+| reglas (B) | 13 | 1 | 2 | 43 | 0.043 | 0.231 | 19/19 (100.0 %) |
+| revisor_claude (A) | 39 | 13 | 14 | 19 | 0.435 | 0.872 | 74/111 (66.7 %) |

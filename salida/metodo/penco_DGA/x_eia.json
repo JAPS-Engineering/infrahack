@@ -1,0 +1,3159 @@
+{
+ "stats": {
+  "atributos": 26,
+  "paginas": 1075,
+  "trozos": 35,
+  "propuestos": 245,
+  "verificados": 242,
+  "cita_no_literal": 0,
+  "atributo_desconocido": 0
+ },
+ "campos": [
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "AI hidrología (Anexo 3A-11)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_02_Determinacion_y_justificacion_del_area_de_influencia_del_proyecto_Rev.1",
+    "pagina": 64,
+    "cita": "En el Anexo3A-11 se presentan los archivos digitales del AI del componente."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "AI hidrogeología (Anexo 3A-13)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_02_Determinacion_y_justificacion_del_area_de_influencia_del_proyecto_Rev.1",
+    "pagina": 67,
+    "cita": "En el Anexo 3A-13se presentan los archivos digitales del AI del componente."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Áreas de influencia por objeto de protección (Anexo 2-1)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_02_Determinacion_y_justificacion_del_area_de_influencia_del_proyecto_Rev.1",
+    "pagina": 93,
+    "cita": "se presentan los archivos digitales georreferenciados (en formato .kmz) de las áreas de influencia definidas para cada objeto de protección."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Archivos digitales de Hidrogeología (Anexo 3A-13)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 4,
+    "cita": "Anexo 3A-13. Archivos Digitales de Hidrogeología (kmz y shp)"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Archivos digitales de Hidrología (Anexo 3A-11)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 4,
+    "cita": "Anexo 3A-11. Archivos Digitales de Hidrología (kmz y shp)"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Área de influencia del componente aire (Anexo 3A-1)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 58,
+    "cita": "En el Anexo 3A-1 se presentan los archivos digitales del AI del componente aire."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Área de influencia del componente Geología",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 116,
+    "cita": "En el Anexo 3A-8 se presentan los archivos digitales del AI del componente geológico."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Área de influencia componente Geomorfología",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 127,
+    "cita": "En el Anexo 3A-9 se presentan los archivos digitales del AI componente geomorfológico."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Área de influencia componente Riesgos geológicos y geomorfológicos",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 137,
+    "cita": "En el Anexo 3A-10 se presentan los archivos digitales del AI de los riegos geológicos y geomorfológicos."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Área de influencia hidrológica (AI)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 155,
+    "cita": "se presentan los archivos digitales del AI del componente."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Área de influencia del componente hidrogeológico (Anexo 3A-13)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 199,
+    "cita": "3A-13 se presentan los archivos digitales del AI del componente."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Anexo 1-2 Cartografía digital del Proyecto",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 8,
+    "cita": "Anexo 1-2 Cartografía digital del Proyecto (formato SHP, KMZ y Planos)"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "archivos_kmz_shape_georreferenciados_obras_cauces_pozos_areas",
+   "sujeto": "Polígonos de obras temporales y permanentes (construcción y operación), Anexo 1-2",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 29,
+    "cita": "archivo tipo KMZ y SHAPE, en el Anexo 1-2"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "balance_y_consumo_de_agua_por_etapa_actividad_y_fuente",
+   "sujeto": "Balance de agua industrial, fase de operación (Figura 1-27)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 6,
+    "cita": "Figura 1-27. Balance agua industrial durante la fase de operación"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "balance_y_consumo_de_agua_por_etapa_actividad_y_fuente",
+   "sujeto": "Agua industrial Planta de Procesamiento, fase de operación (figura de balance)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 73,
+    "cita": "La Figura 1-27 muestra un balance de este suministro durante la fase de operación."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "balance_y_consumo_de_agua_por_etapa_actividad_y_fuente",
+   "sujeto": "Planta de procesamiento (balance de masas, agua industrial y recirculada)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 152,
+    "cita": "En la Tabla 1-44 se muestran los resultados correspondientes del balance de masas realizado, para"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "balance_y_consumo_de_agua_por_etapa_actividad_y_fuente",
+   "sujeto": "Planta de procesamiento, recirculación de agua",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 155,
+    "cita": "Con este sistema en circuito cerrado, se logra aproximadamente un 95% de recirculación del total"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "balance_y_consumo_de_agua_por_etapa_actividad_y_fuente",
+   "sujeto": "Agua potable para trabajadores, fase de cierre (peak)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 211,
+    "cita": "cantidad diaria estimada de agua para el peak de trabajadores es de aproximadamente 31,2 m3/día."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Estero El Cabrito, caudal medio agosto 50% (Tabla 4-15)",
+   "valor": 236.6,
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Anexos_Secci_n_A_Anexo_3A_12_L_nea_Base_Hidrol_gica__Anexo 3A-12 Línea Base Hidrológica",
+    "pagina": 47,
+    "cita": "50% 51,3 105,9 232,3 257,5 236,6 196,5 115,5 76,4 54,9 33,6 29,2 30,8"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Estero El Cabrito, caudal medio anual QMA (Tabla 4-16)",
+   "valor": 118.4,
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Anexos_Secci_n_A_Anexo_3A_12_L_nea_Base_Hidrol_gica__Anexo 3A-12 Línea Base Hidrológica",
+    "pagina": 48,
+    "cita": "mensual (QMM) 33,6 29,2 30,8 51,3 105,9 232,3 257,5 236,0 196,5 115,5 76,4 54,9 118,4"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Estero Penco, caudal medio anual QMA (Tabla 4-16)",
+   "valor": 118.9,
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Anexos_Secci_n_A_Anexo_3A_12_L_nea_Base_Hidrol_gica__Anexo 3A-12 Línea Base Hidrológica",
+    "pagina": 48,
+    "cita": "mensual (QMM) 34,7 30,1 30,8 53,8 105,9 232,3 257,5 236,6 196,5 121,2 72,0 54,9 118,9"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Estero El Cabrito, caudal medio agosto (QMM, Tabla 4-16)",
+   "valor": 236.0,
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Anexos_Secci_n_A_Anexo_3A_12_L_nea_Base_Hidrol_gica__Anexo 3A-12 Línea Base Hidrológica",
+    "pagina": 48,
+    "cita": "mensual (QMM) 33,6 29,2 30,8 51,3 105,9 232,3 257,5 236,0 196,5 115,5 76,4 54,9 118,4"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Caudal de bombeo sostenible en zona de transición (UH2)",
+   "valor": "0,44 y 0,2",
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Anexos_Secci_n_A_Anexo_3A_14_L_nea_de_Base_Hidrogeol_gica__Anexo 3A-14 Línea de Base Hidrogeológica_Rev.0",
+    "pagina": 7,
+    "cita": "es posible sostener en el tiempo bombeos entre 0,44 y 0,2 l/s; lo que indica que la capacidad de"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Caudales de pruebas de bombeo (sección 4.4)",
+   "valor": "0,2 l/s y 0,44 l/s",
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Anexos_Secci_n_A_Anexo_3A_14_L_nea_de_Base_Hidrogeol_gica__Anexo 3A-14 Línea de Base Hidrogeológica_Rev.0",
+    "pagina": 38,
+    "cita": "Todas las pruebas fueron realizadas con caudales de 0,2 l/s y 0,44 l/s. Los niveles siguieron una línea"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Caudales de pruebas de bombeo (conclusiones)",
+   "valor": "0,2 a 0,4 l/s",
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Anexos_Secci_n_A_Anexo_3A_14_L_nea_de_Base_Hidrogeol_gica__Anexo 3A-14 Línea de Base Hidrogeológica_Rev.0",
+    "pagina": 45,
+    "cita": "Las pruebas de bombeo realizadas muestran que para caudales extremadamente bajos (0,2 a 0,4"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Capacidad de bombeo sostenible en zona de transición (hidrogeología)",
+   "valor": "0,4 a 0,8",
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Capitulo_02_Determinacion_y_justificacion_del_area_de_influencia_del_proyecto_Rev.1",
+    "pagina": 66,
+    "cita": "no es posible sostener en el tiempo bombeos entre 0,4 y 0,8 l/s"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Caudal de bombeo no sostenible en zona de transición (sección Área de Influencia)",
+   "valor": "0,4 y 0,8",
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 199,
+    "cita": "bombeos entre 0,4 y 0,8 l/s; lo que indica que la capacidad de transporte permanente"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Caudales de las pruebas de bombeo en pozos hidrogeológicos",
+   "valor": "0,2 y 0,4",
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 231,
+    "cita": "fueron realizadas con caudales de 0,2 l/s y 0,4 l/s"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Extracciones bajo las cuales se seca el pozo (pruebas de bombeo)",
+   "valor": "0,5 a 0,8",
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 231,
+    "cita": "bajo extracciones de caudales del orden de 0,5 a 0,8"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Caudales no sostenidos en resultados de pruebas de bombeo (síntesis)",
+   "valor": "0,2 y 0,44",
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 233,
+    "cita": "no sostiene en forma permanente o constante caudales entre 0,2 y 0,44 l/s"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Agua industrial Planta de Procesamiento, caudal máximo (operación)",
+   "valor": 10,
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 72,
+    "cita": "de agua (6 l/s), con un máximo de hasta 36 m3/h (10 l/s)."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Agua industrial Planta de Procesamiento, caudal promedio (operación)",
+   "valor": 6,
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 72,
+    "cita": "de agua (6 l/s), con un máximo de hasta 36 m3/h (10 l/s)."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Agua industrial fase de construcción",
+   "valor": 0.5,
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 103,
+    "cita": "m3/mes (0,5 l/s), el que será suministrado por medio de camiones aljibe de 10 m3 de capacidad, la"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Agua para uso de trabajadores, peak fase de construcción",
+   "valor": 56.1,
+   "unidad": "m3/día",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 104,
+    "cita": "estimada de agua para el peak de trabajadores durante esta fase es de 56,1 m3/día."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Generación de aguas servidas, fase de construcción",
+   "valor": 56,
+   "unidad": "m3/día",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 131,
+    "cita": "servidas durante esta fase corresponde aproximadamente a 56 m3/día."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Agua recirculada (flujo 5), caudal promedio (644 m3/h)",
+   "valor": 179,
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 152,
+    "cita": "5 Agua recirculada 644 644 179 740 740 206"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Agua recirculada (flujo 5), caudal máximo (740 m3/h)",
+   "valor": 206,
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 152,
+    "cita": "5 Agua recirculada 644 644 179 740 740 206"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Agua industrial (flujo 2, promedio 21,6 m3/h; máximo 35 m3/h)",
+   "valor": 6,
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 152,
+    "cita": "2 Agua industrial 21,6 21,6 6 35 35 9,7"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Agua industrial (flujo 2), caudal máximo",
+   "valor": 9.7,
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 152,
+    "cita": "2 Agua industrial 21,6 21,6 6 35 35 9,7"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Agua industrial fase de operación (planta de procesamiento y lavado de equipos)",
+   "valor": 10,
+   "unidad": "l/s",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 171,
+    "cita": "corresponde a un máximo de 36 m3/h de agua (10 l/s), la que será abastecida"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Agua potable mano de obra construcción modificación oleoducto",
+   "valor": 4.4,
+   "unidad": "m3/día",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 172,
+    "cita": "potable para esta mano de obra se estima en 4,4 m3/día"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Agua potable fase de operación, peak de trabajadores",
+   "valor": 46500,
+   "unidad": "l/día",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 172,
+    "cita": "diaria estimada de agua potable será de 46.500 l/día para el peak de trabajadores"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Generación de aguas servidas fase de operación (dotación 150 l/persona/día)",
+   "valor": 67.2,
+   "unidad": "m3/día",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 196,
+    "cita": "La generación de aguas servidas durante esta fase corresponde a 67,2 m3/día."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Agua potable diaria para el peak de trabajadores, fase de cierre",
+   "valor": 31.2,
+   "unidad": "m3/día",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 211,
+    "cita": "cantidad diaria estimada de agua para el peak de trabajadores es de aproximadamente 31,2 m3/día."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_caudales_balances_y_volumenes_declarados",
+   "sujeto": "Generación de aguas servidas, fase de cierre",
+   "valor": 17.25,
+   "unidad": "m3/día",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 225,
+    "cita": "la generación de aguas servidas durante esta fase corresponde aproximadamente a 17,25 m3/día."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Tabla 2-2: filas de atraviesos listadas (conteo propio: 22; última fila)",
+   "valor": "22",
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo_10-12_PAS_156_Rev0",
+    "pagina": 14,
+    "cita": "OAT 7-6 680.980 5.928.677"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Número de atraviesos declarado en el texto",
+   "valor": "23",
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo_10-12_PAS_156_Rev0",
+    "pagina": 14,
+    "cita": "coordenadas UTM de los 23 atraviesos de caminos con los cauces, visualizados en la"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Nomenclatura OAT 7-4 (Tabla 2-2)",
+   "valor": "OAT 7-4 aparece en Tabla 2-2",
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo_10-12_PAS_156_Rev0",
+    "pagina": 14,
+    "cita": "OAT 7-4 681.130 5.928.765"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Nomenclatura OAT 7-7 (Tabla 2-4)",
+   "valor": "OAT 7-7 aparece en Tabla 2-4",
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo_10-12_PAS_156_Rev0",
+    "pagina": 18,
+    "cita": "OAT 7-7 0,172 1 0,172 0,60 0,13 3,75"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie del área de influencia hidrológica",
+   "valor": "33 km2 (3.300 hectáreas)",
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexos_Secci_n_A_Anexo_3A_12_L_nea_Base_Hidrol_gica__Anexo 3A-12 Línea Base Hidrológica",
+    "pagina": 15,
+    "cita": "la superficie corresponde a una extensión de 33 km2 (3.300 hectáreas)"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Evapotranspiración real según Balance Hídrico DGA 1987",
+   "valor": "600 mm/año",
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexos_Secci_n_A_Anexo_3A_12_L_nea_Base_Hidrol_gica__Anexo 3A-12 Línea Base Hidrológica",
+    "pagina": 17,
+    "cita": "es del orden de los 1250 mm/año y la evapotranspiración real cerca de 600 mm/año."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Evapotranspiración real estimada por método de Turc",
+   "valor": "550 mm/año",
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexos_Secci_n_A_Anexo_3A_12_L_nea_Base_Hidrol_gica__Anexo 3A-12 Línea Base Hidrológica",
+    "pagina": 18,
+    "cita": "se obtiene un valor de evapotranspiración real (ETR) de 550"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Fecha de emisión Rev. 0 del Anexo 3A-14 (la portada indica Junio 2024 y el pie de página Enero 2024)",
+   "valor": "23/02/2024",
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexos_Secci_n_A_Anexo_3A_14_L_nea_de_Base_Hidrogeol_gica__Anexo 3A-14 Línea de Base Hidrogeológica_Rev.0",
+    "pagina": 2,
+    "cita": "0 23/02/2024 F. Saldías C. Salazar F. Aguirre"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Nomenclatura pozo AXEHG22-4 (texto) vs AXEHG22-3 (Tabla 4-7) para la parte alta del perfil",
+   "valor": "AXEHG22-4",
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexos_Secci_n_A_Anexo_3A_14_L_nea_de_Base_Hidrogeol_gica__Anexo 3A-14 Línea de Base Hidrogeológica_Rev.0",
+    "pagina": 30,
+    "cita": "En la parte alta del perfil, el pozo AXEHG22-4, perforado en metapelitas, muestra un dominio saturado"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie total comprendida por las obras del Proyecto (descripción de ubicación)",
+   "valor": 169.19,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Capitulo_02_Determinacion_y_justificacion_del_area_de_influencia_del_proyecto_Rev.1",
+    "pagina": 10,
+    "cita": "Proyecto corresponde a 169,19 hectáreas como se muestra en la Figura 2-1."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie por intervenir en fase de construcción (recursos naturales)",
+   "valor": 126.6,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Capitulo_02_Determinacion_y_justificacion_del_area_de_influencia_del_proyecto_Rev.1",
+    "pagina": 18,
+    "cita": "La superficie por intervenir para esta fase corresponde a 126,6"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie total intervenida en fase de construcción (suelo)",
+   "valor": 169.19,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Capitulo_02_Determinacion_y_justificacion_del_area_de_influencia_del_proyecto_Rev.1",
+    "pagina": 18,
+    "cita": "total de a 169,19 hectáreas donde se ejecutarán las siguientes obras: accesos y caminos internos,"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie por intervenir en fase de operación",
+   "valor": 42.45,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Capitulo_02_Determinacion_y_justificacion_del_area_de_influencia_del_proyecto_Rev.1",
+    "pagina": 18,
+    "cita": "La superficie por intervenir durante esta fase corresponde a 42,45 ha."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie AI geología",
+   "valor": 252,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Capitulo_02_Determinacion_y_justificacion_del_area_de_influencia_del_proyecto_Rev.1",
+    "pagina": 57,
+    "cita": "el que corresponde a un total de 252 hectáreas."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie AI riesgos geológicos",
+   "valor": 438.3,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Capitulo_02_Determinacion_y_justificacion_del_area_de_influencia_del_proyecto_Rev.1",
+    "pagina": 62,
+    "cita": "con un área de 438,3 ha para el componente de riesgo geológico."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie AI hidrología",
+   "valor": "33 km2 (3.300 hectáreas)",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Capitulo_02_Determinacion_y_justificacion_del_area_de_influencia_del_proyecto_Rev.1",
+    "pagina": 64,
+    "cita": "la superficie corresponde a una extensión de 33 km2 (3.300 hectáreas)."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie AI suelo",
+   "valor": 236.86,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Capitulo_02_Determinacion_y_justificacion_del_area_de_influencia_del_proyecto_Rev.1",
+    "pagina": 68,
+    "cita": "corresponde a una superficie de 236,86 ha"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie AI flora/fauna/hongos (buffer)",
+   "valor": 673.62,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Capitulo_02_Determinacion_y_justificacion_del_area_de_influencia_del_proyecto_Rev.1",
+    "pagina": 70,
+    "cita": "la superficie del AI corresponde a 673,62 hectáreas"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Área de intervención del Proyecto (AI arqueología)",
+   "valor": 169.19,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Capitulo_02_Determinacion_y_justificacion_del_area_de_influencia_del_proyecto_Rev.1",
+    "pagina": 78,
+    "cita": "El Área de Influencia considerada para el componente de Arqueología es de 169,19 ha."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Nota sobre superficie total vs. suma de obras (Tabla 2-15)",
+   "valor": "La superficie total no corresponde a la suma directa de las obras por traslape de caminos con Planta y ZE Victoria Norte",
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_02_Determinacion_y_justificacion_del_area_de_influencia_del_proyecto_Rev.1",
+    "pagina": 78,
+    "cita": "no a la sumatoria directa de la superficie de cada obra, debido a que parte del área de intervención de caminos se traslapa"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Nuevo tramo oleoducto Hualpén – San Fernando",
+   "valor": 5.69,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Capitulo_02_Determinacion_y_justificacion_del_area_de_influencia_del_proyecto_Rev.1",
+    "pagina": 79,
+    "cita": "Nuevo tramo oleoducto Hualpén – San Fernando 5,69"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie del área de influencia del componente Geología",
+   "valor": "252 hectáreas",
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 116,
+    "cita": "el que corresponde a un total de 252 hectáreas. En el Anexo 3A-8 se presentan los archivos digitales del AI del componente geológico."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie AI componente Geomorfología",
+   "valor": 252,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 127,
+    "cita": "geomorfología, de 252 hectáreas, la que corresponde al área superficial donde se llevará a cabo el"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Altitud máxima Cordillera de la Costa en el área del Proyecto",
+   "valor": 300,
+   "unidad": "m s.n.m.",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 133,
+    "cita": "se presentan de manera convexa, con altitudes no mayores a 300 ms.n.m., con"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Altura máxima Cordillera de la Costa (geomorfología local, unidad)",
+   "valor": 780,
+   "unidad": "m s.n.m.",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 133,
+    "cita": "con algunos cuerpos con alturas no mayor a 780 ms.n.m., se encuentra disectado por los cauces"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie AI componente Riesgos geológicos",
+   "valor": 438.3,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 137,
+    "cita": "observa el área de influencia definida por lo antes descrito, con un área de 438,3 ha para el componente"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie del área de influencia hidrológica",
+   "valor": "33 km2 (3.300 hectáreas)",
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 155,
+    "cita": "definición del AI la superficie corresponde a una extensión de 33 km2 (3.300 hectáreas)."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Número de perforaciones geotécnicas (sección Hidrogeología Local)",
+   "valor": 52,
+   "unidad": "perforaciones",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 204,
+    "cita": "Perforaciones geotécnicas con ensayos de penetración y permeabilidad (52 perforaciones)."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Nomenclatura pozo AXEHG22-4 en Tabla 3-90",
+   "valor": "AXEHG22-4",
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 216,
+    "cita": "AXEHG22-4 48 44 26 18 20,44 5,56 24%"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Número de pozos geotécnicos usados en isopiezas (campaña 2022)",
+   "valor": 27,
+   "unidad": "pozos",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 219,
+    "cita": "27 pozos geotécnicos de la campaña 2022 (rombos amarillos),"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Pozos hidrogeológicos usados en isopiezas, rotulados como 2022",
+   "valor": "8 pozos hidrogeológicos 2022",
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 219,
+    "cita": "8 pozos hidrogeológicos 2022 (círculos amarillos)."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Pozo AXEHG22-4 descrito en la parte alta del perfil NE",
+   "valor": "AXEHG22-4 perforado en metapelitas, dominio saturado 6 m, confinamiento 28,25 m",
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 223,
+    "cita": "el pozo AXEHG22-4, perforado en metapelitas, muestra un dominio saturado confinado de 6m"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Nomenclatura de pozos en perfil NE (texto)",
+   "valor": "pozos AXWHG22-2, AXEHG22-3 y AXWHG22-4",
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 223,
+    "cita": "los pozos AXWHG22-2, AXEHG22-3 y AXWHG22-4 muestran distintos"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Referencia de la columna '% columna total vs confinamiento' (tabla citada)",
+   "valor": "Tabla 3-92",
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 231,
+    "cita": "en columna “% columna total vs confinamiento” en la Tabla 3-92"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Capacidad de la planta de procesamiento",
+   "valor": 320,
+   "unidad": "toneladas/hora",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 12,
+    "cita": "La planta tiene una capacidad para procesar hasta 320 toneladas/hora de concentrado de Tierras Raras."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Duración fase de construcción (descripción en ICA-01)",
+   "valor": "25 meses",
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 48,
+    "cita": "Durante la fase de construcción del Proyecto tendrá una duración de 25 meses"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Duración fase de operación",
+   "valor": "6 años",
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 49,
+    "cita": "La fase de operación tiene una duración total de 6 años"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Año de operación de mayores emisiones (MP2,5, MP10, SO2)",
+   "valor": "año 4",
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 49,
+    "cita": "el año número 4 de dicha fase\ncorresponde al escenario más conservador de análisis"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Año de operación de mayores emisiones (CO y NO2)",
+   "valor": "año 6",
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 54,
+    "cita": "Proyecto, que corresponde al año 6 de la fase de operación."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Duración total del Proyecto",
+   "valor": "9 años",
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 61,
+    "cita": "considerando que el Proyecto tendrá una duración total de 9"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Duración fase de construcción (importancia del impacto ICA-01)",
+   "valor": "2 años",
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 70,
+    "cita": "ya que se acota a la fase de construcción que durará 2 años"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Duración fase de cierre",
+   "valor": "1 año",
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 71,
+    "cita": "ya que se acota a la fase de cierre que durará 1 año"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Duración fase de construcción",
+   "valor": "2 años",
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 91,
+    "cita": "para la construcción del proyecto (2 años) generará aumento en los niveles de ruido"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Número de cruces de quebrada: Tabla 4-74 (puntos listados)",
+   "valor": "24 puntos listados (ID 1 a 24)",
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 113,
+    "cita": "24 OAT 38-1 681483 5929744 Intersección de caminos internos con red hidrográfica"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Número de cruces de quebrada: texto (26 atraviesos)",
+   "valor": "26 atraviesos",
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 117,
+    "cita": "por lo que resulta necesario intervenir 26 atraviesos"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Nomenclatura de medida MC-04 (cronograma referido como MC-01)",
+   "valor": "El texto de MC-04 remite a un cronograma de 'MC-01', mientras la tabla siguiente es 'Cronograma de actividades de MC-04'",
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_07_Plan_de_Medidas_de_Mitigacion__Reparacion_y_Compensacion_Rev.0",
+    "pagina": 32,
+    "cita": "En la siguiente tabla se presenta un cronograma de actividades de\nMC-01."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Huso UTM declarado en medidas MC-04 (18S) y MM-02 (Huso 19)",
+   "valor": "MC-04 declara UTM WGS 84 18S; MM-02 declara UTM WGS84 Huso 19",
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_07_Plan_de_Medidas_de_Mitigacion__Reparacion_y_Compensacion_Rev.0",
+    "pagina": 41,
+    "cita": "coordenadas de georreferencia (UTM WGS84 Huso 19) y anexos fotográficos"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Oleoducto Hualpén – San Fernando, nuevo tramo proyectado",
+   "valor": 1.45,
+   "unidad": "km",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 11,
+    "cita": "el nuevo tramo proyectado tiene una extensión aproximada de 1,45 km"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Oleoducto Hualpén – San Fernando, tramo existente a modificar",
+   "valor": 1.22,
+   "unidad": "km",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 14,
+    "cita": "un tramo existente de aproximadamente 1,22 km"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Duración fase de construcción (texto)",
+   "valor": "25 meses",
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 19,
+    "cita": "La fase de construcción del Proyecto considera una duración del orden de 25 meses"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Duración fase de operación",
+   "valor": "6 años (72 meses)",
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 19,
+    "cita": "la fase de operación corresponde a 6 años (72 meses)"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Vida útil total del Proyecto",
+   "valor": "9 años",
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 19,
+    "cita": "es decir, se estima que la vida útil del Proyecto considerando todas las fases, es de 9 años."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Referencia al cronograma general (el texto cita Tabla 1-12; la tabla del cronograma es la 1-2)",
+   "valor": "Tabla 1-12",
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 24,
+    "cita": "En la Tabla 1-12 se muestra el cronograma general del proyecto que integra todas las fases del Proyecto."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Fecha estimada de inicio fase de construcción (Tabla 1-3)",
+   "valor": "Enero 2026",
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 27,
+    "cita": "Fecha estimada de inicio Enero 2026"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Fecha estimada de término fase de construcción (Tabla 1-3)",
+   "valor": "Enero 2028",
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 27,
+    "cita": "Fecha estimada de termino Enero 2028"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie total obras permanentes",
+   "valor": "169,19 ha en el texto de 1.8.3; 169,1 ha en la nota de la Tabla 1-12",
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 39,
+    "cita": "que no suman superficie adicional a las 169,1 ha."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Estacionamiento de vehículos de la Planta de procesamiento",
+   "valor": "616 m2 en la descripción de la Planta; 2.626 m2 en la Tabla 1-17",
+   "unidad": "m2",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 66,
+    "cita": "Cuenta con una superficie de 616 m2 destinada para vehículos del personal de la planta durante la"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Extracción total de material en zonas de extracción",
+   "valor": "14,27 Mt",
+   "unidad": "Mt",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 74,
+    "cita": "El Proyecto considera una extracción total de 14,27 Mt de material total seco, distribuidas entre las"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Zona de acopio de suelo vegetal (ZAV), superficie",
+   "valor": "5,5 ha",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 78,
+    "cita": "presenta en la Figura 1-10 del presente Capítulo. Su superficie utilizada corresponde a 5,5 ha y tiene"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Nuevo tramo de oleoducto, longitud (texto)",
+   "valor": "1,45 km",
+   "unidad": "km",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 87,
+    "cita": "existente considera una extensión aproximada de 1,45 km de 10” de diámetro. En la Figura 1-37 se"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Inicio y duración fase de construcción",
+   "valor": "enero 2026; 25 meses",
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 99,
+    "cita": "construcción se considera para enero del 2026 y contempla una duración de 25 meses, la que estará"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Término fase de construcción",
+   "valor": "enero 2028",
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 100,
+    "cita": "completa de la Instalación de Faenas cuya fecha de término será en enero del 2028."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Dotación máxima de personas en faena, fase de construcción",
+   "valor": 373,
+   "unidad": "personas",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 129,
+    "cita": "Considerando la dotación máxima de 373 personas en faena al día y una tasa de generación per-"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Mano de obra total contratada, fase de construcción",
+   "valor": 745,
+   "unidad": "personas",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 131,
+    "cita": "Las 745 personas corresponden al total de mano de obra contratada, sin embargo, la mano de obra máxima"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Duración de la fase de operación",
+   "valor": 6,
+   "unidad": "años",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 132,
+    "cita": "La fase de operación del Proyecto tendrá una duración de 6 años y considera una operación continua"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Duración de la fase de operación (cronograma ZE, Tabla 1-41)",
+   "valor": "6 años (2028 a 2033)",
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 138,
+    "cita": "La fase de operación del proyecto considera 6 años."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Operación ZE Luna",
+   "valor": "2028 a 2029 (2 años consecutivos)",
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 139,
+    "cita": "la operación de la ZE Luna comenzaría el año 2028 y se realizará durante 2 años"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Material total a extraer (zonas de extracción)",
+   "valor": "14,27 Mt (mineral 10,13; lastre 3,87; suelo 0,27)",
+   "unidad": "Mt",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 145,
+    "cita": "El proyecto considera una extracción de 14,27 Mt de material total seco, distribuidas entre las tres"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Anexo con detalle de obras hidráulicas de zonas de extracción (PASM 157)",
+   "valor": "Anexo 10-13 PASM 157",
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 145,
+    "cita": "Cabe señalar que en el Anexo 10-13 PASM 157 se presenta el detalle de estas obras."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Anexo con detalles y cálculos de obras de manejo de aguas de ZD Neptuno (PASM 157)",
+   "valor": "Anexo 10-12 PASM 157",
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 160,
+    "cita": "Los detalles y cálculos de diseño de estas obras se presentan en el Anexo 10-12 PASM 157 del EIA."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Año de construcción de la modificación del oleoducto (sección 1.11.2.8)",
+   "valor": "año 2 de operación",
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 161,
+    "cita": "desmantelamiento del tramo existente se proyecta para el año 2 de operación y considera las"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Fecha de inicio y duración de la fase de operación",
+   "valor": "enero 2028; 6 años",
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 166,
+    "cita": "La fecha estimada de inicio de la fase de operación se estima para enero del 2028 y contempla una"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Año de construcción de la modificación del oleoducto (nota al pie Tabla 1-46)",
+   "valor": "año 4 del proyecto",
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 167,
+    "cita": "No obstante la construcción de la modificación del oleoducto se planifica para el año 4 del proyecto, se indica"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Dotación de trabajadores en fase de operación",
+   "valor": "promedio 428; máximo aproximado 448",
+   "unidad": "trabajadores",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 167,
+    "cita": "Durante la fase de operación del proyecto se estima una dotación promedio de 428 trabajadores"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Dotación máxima de trabajadores fase de operación",
+   "valor": 448,
+   "unidad": "personas",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 195,
+    "cita": "Considerando una dotación máxima de 448 personas y una tasa de generación per-cápita de 1"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Talud de la Zona de Disposición",
+   "valor": "H/V = 3/1",
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 206,
+    "cita": "conformando pendientes o taludes de inclinación constante, los taludes poseerán una"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Superficie total intervenida por el proyecto",
+   "valor": 163.41,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 207,
+    "cita": "El proyecto considera la intervención de 163,41 ha para el desarrollo de Zonas de Extracción, Zona"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Duración de la fase de cierre",
+   "valor": "12 meses",
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 209,
+    "cita": "La fase de cierre del presente Proyecto tiene una duración estimada de 12 meses, y contempla las"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_proyecto_fechas_fases_geometria_nomenclatura",
+   "sujeto": "Fecha de inicio de la fase de cierre",
+   "valor": "enero 2034",
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 209,
+    "cita": "nativa en las Zonas de Extracción, cuya fecha de inicio se estima para enero del año 2034, mientras que la"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "contenidos_tecnicos_y_formales_pas_155_156_157_158",
+   "sujeto": "Anexo 10.12 PAS 156",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo_10-12_PAS_156_Rev0",
+    "pagina": 7,
+    "cita": "Los contenidos técnicos y formales que serán presentados en el siguiente informe, para"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "contenidos_tecnicos_y_formales_pas_155_156_157_158",
+   "sujeto": "PAS 157 (obras hidráulicas ZE, ZD, ZAV), Anexo 10-13",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 79,
+    "cita": "de diseño utilizados, se presentan en el Anexo 10-13 PASM 157 del presente EIA."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "contenidos_tecnicos_y_formales_pas_155_156_157_158",
+   "sujeto": "PAS 156 (cruces de caminos sobre quebradas), Anexo 10-12",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 93,
+    "cita": "Las coordenadas de los atraviesos de caminos y obras de artes que se implementaran en cada"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "contenidos_tecnicos_y_formales_pas_155_156_157_158",
+   "sujeto": "Obras hidráulicas de zonas de extracción (PASM 157)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 145,
+    "cita": "Cabe señalar que en el Anexo 10-13 PASM 157 se presenta el detalle de estas obras."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Zonas del proyecto (Tabla 2-1)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo_10-12_PAS_156_Rev0",
+    "pagina": 10,
+    "cita": "Coordenadas WGS 84 UTM 18S"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Atraviesos de caminos con cauces (Tabla 2-2)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo_10-12_PAS_156_Rev0",
+    "pagina": 14,
+    "cita": "coordenadas UTM de los 23 atraviesos de caminos con los cauces, visualizados en la"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Puntos de control de calidad de aguas (Tabla 2-9)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo_10-12_PAS_156_Rev0",
+    "pagina": 35,
+    "cita": "Coordenadas WGS 84 UTM 18S Ubicación respecto"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Ubicación de obras del Proyecto (Figura 3-1)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexos_Secci_n_A_Anexo_3A_12_L_nea_Base_Hidrol_gica__Anexo 3A-12 Línea Base Hidrológica",
+    "pagina": 11,
+    "cita": "proyectado en el sistema de coordenadas WGS84 UTM Zona 18S"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Puntos de control OAT en red de drenaje (24 puntos)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexos_Secci_n_A_Anexo_3A_12_L_nea_Base_Hidrol_gica__Anexo 3A-12 Línea Base Hidrológica",
+    "pagina": 14,
+    "cita": "Tabla 3-1: Coordenadas Puntos de Control en red de drenaje del AI"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Puntos de control fluviométrico esteros Penco y El Cabrito (Tabla 4-1, datum sin huso explícito)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexos_Secci_n_A_Anexo_3A_12_L_nea_Base_Hidrol_gica__Anexo 3A-12 Línea Base Hidrológica",
+    "pagina": 25,
+    "cita": "coordenadas referidas al Datum WGS 84."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Receptores humanos de ruido/vibraciones (Tabla 2-5, receptores 1 a 15)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_02_Determinacion_y_justificacion_del_area_de_influencia_del_proyecto_Rev.1",
+    "pagina": 22,
+    "cita": "Las coordenadas de ubicación y descripción de los receptores humanos y de fauna se muestran en"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Receptores de fauna (Tabla 2-6, F1 a F9; encabezado Datum WGS 84, Huso 18H)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_02_Determinacion_y_justificacion_del_area_de_influencia_del_proyecto_Rev.1",
+    "pagina": 23,
+    "cita": "F1 Punto de fauna asociado a bosque nativo 1.5 680.920 5.931.032"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Estaciones de monitoreo meteorológico (Kingston College, Coronel norte, Nueva Libertad, Liceo Polivalente)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 16,
+    "cita": "Estación de Calidad Coordenadas UTM Datum WGS 84 Huso 18S Parámetros Periodo de"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Estación de monitoreo calidad del aire Kingston College",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 61,
+    "cita": "Estación de Coordenadas UTM Datum WGS 84 Huso 18S Parámetros"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Receptores humanos de ruido y vibraciones (puntos 1 a 15)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 76,
+    "cita": "Coordenadas UTM\nAltura Datum WGS 84\nReceptor Descripción Uso efectivo\nreceptor* [m] Huso 18H"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Receptores de flujo vehicular (A y B)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 79,
+    "cita": "Altura\nDatum WGS 84\nReceptor Descripción receptor*\nHuso 18H"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Receptores de fauna (F1 a F9)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 81,
+    "cita": "Altura\nDatum WGS 84\nReceptor Descripción receptor*\nHuso 18H"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Obras del Proyecto y puntos de control (Tabla 3-69)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 159,
+    "cita": "WGS84 UTM Zona 18S. El proyecto se encuentra a aproximadamente 1 km de la ciudad de Penco en la"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Puntos de control fluviométrico Estero Penco y El Cabrito (Tabla 3-70)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 173,
+    "cita": "referidas al Datum WGS 84 (Tabla 3-70)."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Receptores de calidad del aire y estación de CA (Tabla 4-12)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 45,
+    "cita": "COORDENADAS UTM\n(DATUM WGS-84, H18S)"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Estación de monitoreo de calidad del aire R_25 Kingston College",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 48,
+    "cita": "R_25 Kingston College 667.557 5.934.138"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Receptores humanos de ruido (15 puntos)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 86,
+    "cita": "Distancia Coordenadas UTM\nAltura Obra u\nal Datum WGS 84"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Receptores de fauna F1-F9 (ruido)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 90,
+    "cita": "Coordenadas UTM\nAltura\nDatum WGS 84\nReceptor Descripción receptor*\nHuso 18H"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Accesos al Proyecto (Tabla 4-72)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 111,
+    "cita": "Coordenadas Acceso Ruta UTM WGS 84 H18S Este (m) Norte (m)"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Cruces de quebrada (Tabla 4-74)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 113,
+    "cita": "UTM ID Punto WGS 84/ H18S Descripción"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Ejemplares de Citronella mucronata a intervenir en ZD Neptuno y ZAV (Tabla 7-8)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_07_Plan_de_Medidas_de_Mitigacion__Reparacion_y_Compensacion_Rev.0",
+    "pagina": 22,
+    "cita": "Ejemplar1 Obra Ambiente (UTM, WGS 84 18S)"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "MC-04: fichas de registro de muestras de germoplasma (puntos de colecta)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_07_Plan_de_Medidas_de_Mitigacion__Reparacion_y_Compensacion_Rev.0",
+    "pagina": 30,
+    "cita": "Punto de ubicación, en coordenadas UTM WGS 84 18S"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "MM-02: informes de rescate y relocalización de fauna (áreas de rescate y sitios de relocalización)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_07_Plan_de_Medidas_de_Mitigacion__Reparacion_y_Compensacion_Rev.0",
+    "pagina": 41,
+    "cita": "coordenadas de georreferencia (UTM WGS84 Huso 19) y anexos fotográficos"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Coordenadas de obras del Proyecto y de la Instalación de Faenas (Tabla 1-4, Norte/Este); huso no indicado en este trozo",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 29,
+    "cita": "las coordenadas de ubicación de las obras del Proyecto (en Datum WGS 84)"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Accesos al Proyecto (Ruta 150 y Ruta 152)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 41,
+    "cita": "En la Tabla 1-14 se indican las coordenadas referenciales de los referidos accesos."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Instalación de faenas (plano Anexo 1-2)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 48,
+    "cita": "Los vértices y las coordenadas UTM Datum WGS 84 18S de las partes y obras de la IdF se presentan en el plano de obras temporales del Anexo 1-2 del EIA."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Obras permanentes (plano Anexo 1-2)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 54,
+    "cita": "Los vértices y las coordenadas UTM Datum WGS 84 18S de las partes y obras de las instalaciones permanentes se presentan en el plano de obras permanentes del Anexo 1-2 del EIA."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Receptores de ruido (humanos), Tabla 1-32",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 118,
+    "cita": "Tabla 1-32. Ubicación y descripción receptores de Ruido (humanos)"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Receptores de ruido (fauna), Tabla 1-33",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 120,
+    "cita": "Tabla 1-33. Ubicación y descripción receptores de Ruido (fauna)"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coordenadas_utm_huso_datum_obras_pozos_puntos",
+   "sujeto": "Receptores de flujo vehicular, Tabla 1-34",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 121,
+    "cita": "Tabla 1-34. Ubicación y descripción de receptores de Flujo vehicular."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "depositos_relaves_botaderos_pilas_impermeabilizacion_e_infiltraciones",
+   "sujeto": "Área de residuos peligrosos (instalación de faenas)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 52,
+    "cita": "Base continua, impermeable y resistente estructural y químicamente a los residuos"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "depositos_relaves_botaderos_pilas_impermeabilizacion_e_infiltraciones",
+   "sujeto": "Bodega de acopio temporal de residuos peligrosos",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 71,
+    "cita": "Base continua, impermeable y resistente estructural y químicamente a los residuos"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "depositos_relaves_botaderos_pilas_impermeabilizacion_e_infiltraciones",
+   "sujeto": "Zona de carga y descarga de combustible (construcción)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 103,
+    "cita": "encontrará impermeabilizada y contará con un sistema de control de derrames."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "depositos_relaves_botaderos_pilas_impermeabilizacion_e_infiltraciones",
+   "sujeto": "Zona de disposición Neptuno (instrumentación de aguas infiltradas)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 168,
+    "cita": "Para la ZD se considera la instrumentación necesaria para conocer el comportamiento de las aguas"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "depositos_relaves_botaderos_pilas_impermeabilizacion_e_infiltraciones",
+   "sujeto": "Zona de carga y descarga de la estación de combustible",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 171,
+    "cita": "se encontrará impermeabilizada y contará con un sistema de control de derrames"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "depositos_relaves_botaderos_pilas_impermeabilizacion_e_infiltraciones",
+   "sujeto": "Zona de Disposición (arcillas lavadas), monitoreo de calidad de agua e infiltraciones en cierre",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 206,
+    "cita": "Por otra parte, se procederá al monitoreo de la zona de disposición para verificar la calidad del agua,"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "derechos_aprovechamiento_fuentes_y_control_de_extracciones",
+   "sujeto": "Fuentes de agua industrial (PTAS Biobío y piscina CEMARC)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 72,
+    "cita": "El abastecimiento de agua industrial provendrá desde PTAS Biobío, ubicada en el sector Peñuelas"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_impactos_significancia_y_medidas_hidricas",
+   "sujeto": "Definición y justificación del área de influencia hidrológica",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexos_Secci_n_A_Anexo_3A_12_L_nea_Base_Hidrol_gica__Anexo 3A-12 Línea Base Hidrológica",
+    "pagina": 15,
+    "cita": "se define y justifica el área de influencia para la componente hidrológica"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_impactos_significancia_y_medidas_hidricas",
+   "sujeto": "Efectos adversos sobre calidad del agua y medidas de manejo",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexos_Secci_n_A_Anexo_3A_12_L_nea_Base_Hidrol_gica__Anexo 3A-12 Línea Base Hidrológica",
+    "pagina": 49,
+    "cita": "Las medidas de manejo contempladas para evitar los riesgos mencionados con anterioridad"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_impactos_significancia_y_medidas_hidricas",
+   "sujeto": "Efectos potenciales sobre el recurso hídrico (atraviesos de cursos superficiales)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexos_Secci_n_A_Anexo_3A_12_L_nea_Base_Hidrol_gica__Anexo 3A-12 Línea Base Hidrológica",
+    "pagina": 50,
+    "cita": "Contaminación producto de las obras realizadas en los atraviesos de los cursos superficiales."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_impactos_significancia_y_medidas_hidricas",
+   "sujeto": "Área de influencia hidrología (justificación)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_02_Determinacion_y_justificacion_del_area_de_influencia_del_proyecto_Rev.1",
+    "pagina": 64,
+    "cita": "se define y justifica el área de influencia para la componente hidrológica, considerando los potenciales impactos ambientales al recurso hídrico."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_impactos_significancia_y_medidas_hidricas",
+   "sujeto": "Área de influencia hidrogeología (justificación)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_02_Determinacion_y_justificacion_del_area_de_influencia_del_proyecto_Rev.1",
+    "pagina": 66,
+    "cita": "se define el área de influencia para la componente hidrogeológica, considerando los potenciales impactos ambientales al recurso hídrico subterráneo."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_impactos_significancia_y_medidas_hidricas",
+   "sujeto": "Impacto IH-02 alteración de la calidad de las aguas superficiales",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 5,
+    "cita": "Tabla 4-82. Valoración y calificación del Impacto IH-02 “Alteración de la calidad de las aguas superficiales”"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_impactos_significancia_y_medidas_hidricas",
+   "sujeto": "IH-01 Hidrología: red de drenaje",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 30,
+    "cita": "IH-01 Alteración de la red de drenaje de cursos de agua naturales"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_impactos_significancia_y_medidas_hidricas",
+   "sujeto": "IH-02 Calidad de aguas superficiales",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 30,
+    "cita": "IH-02 Alteración de la calidad de las aguas superficiales Construcción"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_impactos_significancia_y_medidas_hidricas",
+   "sujeto": "IH-02 medidas sobre calidad de aguas superficiales",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 118,
+    "cita": "medidas operacionales tendientes a minimizar los efectos sobre la calidad de las aguas"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_impactos_significancia_y_medidas_hidricas",
+   "sujeto": "IH-01 Alteración de la red de drenaje",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 119,
+    "cita": "es considerada como puntual (Ex=1), toda vez que la posible alteración de la red de drenaje"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_impactos_significancia_y_medidas_hidricas",
+   "sujeto": "IH-01 calificación de significancia",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 122,
+    "cita": "Construcción 9 -1,3 -12 No Significativo"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_impactos_significancia_y_medidas_hidricas",
+   "sujeto": "IEA-01 Alteración de la calidad de las aguas superficiales (fase de construcción)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 202,
+    "cita": "detrimento en la calidad del agua estaría asociado sólo a su condición fisicoquímica,"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_impactos_significancia_y_medidas_hidricas",
+   "sujeto": "IEA-01 Alteración de la calidad de las aguas superficiales",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 205,
+    "cita": "Tabla-4-160. Valoración y calificación del impacto IEA-01 en fase de construcción"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_impactos_significancia_y_medidas_hidricas",
+   "sujeto": "IEA-02 Alteración de hábitat de especies de peces en categoría de conservación",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 205,
+    "cita": "Tabla-4-161. Valoración y calificación del impacto IEA-02 en fase de construcción"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "glaciares_linea_base_modelacion_y_monitoreo",
+   "sujeto": "Área de influencia de Recursos naturales renovables (incluye glaciares)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_02_Determinacion_y_justificacion_del_area_de_influencia_del_proyecto_Rev.1",
+    "pagina": 97,
+    "cita": "calidad del aire de material particulado sedimentable, ruido de fauna, hidrología, hidrogeología, glaciares, suelo, flora y vegetación"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "hidrologia_hidraulica_y_diseno_de_obras_en_cauces",
+   "sujeto": "Cruces del oleoducto con cauces (Cuenca 1 y Cuenca 2)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo_10-12_PAS_156_Rev0",
+    "pagina": 25,
+    "cita": "Hidráulico Oleoducto, arrojaron valores de socavación menores a 50 cm para el punto"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "hidrologia_hidraulica_y_diseno_de_obras_en_cauces",
+   "sujeto": "Análisis de frecuencia de precipitaciones máximas en 24 h (5 estaciones)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexos_Secci_n_A_Anexo_3A_12_L_nea_Base_Hidrol_gica__Anexo 3A-12 Línea Base Hidrológica",
+    "pagina": 35,
+    "cita": "se ajustaron funciones distribución de probabilidades para estimar las precipitaciones"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "hidrologia_hidraulica_y_diseno_de_obras_en_cauces",
+   "sujeto": "Caudales de crecida en 24 cuencas de puntos de control (método racional)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexos_Secci_n_A_Anexo_3A_12_L_nea_Base_Hidrol_gica__Anexo 3A-12 Línea Base Hidrológica",
+    "pagina": 44,
+    "cita": "La Tabla 4-12 presenta los caudales en crecida para las diferentes cuencas o áreas aportantes."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "hidrologia_hidraulica_y_diseno_de_obras_en_cauces",
+   "sujeto": "Análisis de frecuencia hidrológico (estaciones DGA)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexos_Secci_n_A_Anexo_3A_12_L_nea_Base_Hidrol_gica__Anexo 3A-12 Línea Base Hidrológica",
+    "pagina": 52,
+    "cita": "Se realiza un análisis de frecuencia y bondad de ajuste de las estaciones Concepción DGA,"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "hidrologia_hidraulica_y_diseno_de_obras_en_cauces",
+   "sujeto": "Análisis de frecuencia y caudales de crecida en 24 puntos de control",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 184,
+    "cita": "Las distribuciones ajustadas para las series de máximos anuales para cada estación son: Normal, Log-"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "hidrologia_hidraulica_y_diseno_de_obras_en_cauces",
+   "sujeto": "Atraviesos de quebrada de caminos internos",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 61,
+    "cita": "El detalle de estos atraviesos de quebrada asociados a los caminos internos se presenta en el Anexo 10-12 PASM 156 del EIA."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "hidrologia_hidraulica_y_diseno_de_obras_en_cauces",
+   "sujeto": "Sistema de drenaje ZE (criterio de diseño de tormenta)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 78,
+    "cita": "Para ello se seleccionó la tormenta que es sobrepasada 10 días al año y con una probabilidad de"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "linea_base_hidrogeologica_pozos_niveles_y_bases_de_datos",
+   "sujeto": "Pozos hidrogeológicos del proyecto",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexos_Secci_n_A_Anexo_3A_14_L_nea_de_Base_Hidrogeol_gica__Anexo 3A-14 Línea de Base Hidrogeológica_Rev.0",
+    "pagina": 19,
+    "cita": "se ejecutó la perforación y habilitación de un total 8 pozos con características constructivas de estándar hidrogeológico"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "linea_base_hidrogeologica_pozos_niveles_y_bases_de_datos",
+   "sujeto": "Características constructivas, niveles y confinamiento de pozos hidrogeológicos (Tabla 4-7)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexos_Secci_n_A_Anexo_3A_14_L_nea_de_Base_Hidrogeol_gica__Anexo 3A-14 Línea de Base Hidrogeológica_Rev.0",
+    "pagina": 22,
+    "cita": "Tabla 4-7: Características de los pozos hidrogeológicos construidos en el proyecto."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "linea_base_hidrogeologica_pozos_niveles_y_bases_de_datos",
+   "sujeto": "Isopiezas / piezometría del proyecto",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexos_Secci_n_A_Anexo_3A_14_L_nea_de_Base_Hidrogeol_gica__Anexo 3A-14 Línea de Base Hidrogeológica_Rev.0",
+    "pagina": 26,
+    "cita": "La construcción de las isopiezas del proyecto se basó en los datos mencionados a continuación"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "linea_base_hidrogeologica_pozos_niveles_y_bases_de_datos",
+   "sujeto": "Ensayos hidráulicos (pruebas de bombeo) en sondajes del área del proyecto",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexos_Secci_n_A_Anexo_3A_14_L_nea_de_Base_Hidrogeol_gica__Anexo 3A-14 Línea de Base Hidrogeológica_Rev.0",
+    "pagina": 38,
+    "cita": "Se realizaron pruebas de bombeo distribuidas dentro del área del proyecto, con la intención de"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "linea_base_hidrogeologica_pozos_niveles_y_bases_de_datos",
+   "sujeto": "Pozos hidrogeológicos (8) con características constructivas y niveles",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 213,
+    "cita": "durante noviembre de 2022 y abril de 2023, se ejecutó la perforación y habilitación de un"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "linea_base_hidrogeologica_pozos_niveles_y_bases_de_datos",
+   "sujeto": "Tabla 3-90 características de pozos hidrogeológicos (profundidad, nivel, columna confinante)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 216,
+    "cita": "Tabla 3-90. Características de los pozos hidrogeológicos construidos en el Proyecto"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "linea_base_hidrogeologica_pozos_niveles_y_bases_de_datos",
+   "sujeto": "Tabla 3-91 datos de niveles medidos",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 217,
+    "cita": "Tabla 3-91. Datos de niveles medidos en pozos hidrogeológicos"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "linea_base_hidrogeologica_pozos_niveles_y_bases_de_datos",
+   "sujeto": "Puntos con información piezométrica adicional validada",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 219,
+    "cita": "Tabla 3-92. Puntos con información piezométrica adicional validada"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "linea_base_hidrogeologica_pozos_niveles_y_bases_de_datos",
+   "sujeto": "Isopiezas del proyecto",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 219,
+    "cita": "La construcción de las isopiezas del proyecto se basó en los datos mencionados a continuación"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "linea_base_hidrogeologica_pozos_niveles_y_bases_de_datos",
+   "sujeto": "Pruebas de bombeo en pozos hidrogeológicos",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 231,
+    "cita": "En los pozos hidrogeológicos se llevó a cabo una prueba de bombeo con la intención de obtener un mejor"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "linea_base_hidrogeologica_pozos_niveles_y_bases_de_datos",
+   "sujeto": "Pruebas de bombeo en unidad UH2 (transición saprolito-roca)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 238,
+    "cita": "Las pruebas de bombeo realizadas muestran que para caudales extremadamente bajos (0,2 a 0,4 l/s) se"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "linea_base_hidrogeologica_pozos_niveles_y_bases_de_datos",
+   "sujeto": "Pruebas de bombeo en el área del proyecto",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 25,
+    "cita": "para muy bajos caudales de extracción, entre 0,2 y 0,4 l/s;"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_contingencias_y_emergencias_hidricas",
+   "sujeto": "Plan de emergencia y contingencias por derrames (obras en quebradas)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 121,
+    "cita": "tendrán un plan de emergencia y contingencias por derrames"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_contingencias_y_emergencias_hidricas",
+   "sujeto": "Plan de Prevención de Contingencias y Emergencias (riesgos climáticos)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 45,
+    "cita": "Los riesgos climáticos aplicables son considerados en el Plan de Prevención de Contingencias y Emergencias."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_contingencias_y_emergencias_hidricas",
+   "sujeto": "Derrame de combustible en fase de construcción",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 102,
+    "cita": "En caso de derrame de combustible, se deben seguir las indicaciones establecidas en el"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_seguimiento_monitoreo_hidrico_contenido",
+   "sujeto": "Plan de seguimiento de calidad de aguas en fase de construcción (PAS 156)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo_10-12_PAS_156_Rev0",
+    "pagina": 33,
+    "cita": "monitoreo de parámetros de calidad del agua (Temperatura, pH, Oxígeno disuelto,"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_seguimiento_monitoreo_hidrico_contenido",
+   "sujeto": "Monitoreo calidad de aguas restituidas aguas abajo de la Zona de Disposición, fase de cierre/post cierre",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 208,
+    "cita": "por un periodo de dos (2) años (post cierre), y se realizará con una frecuencia semestral."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "plan_seguimiento_monitoreo_hidrico_contenido",
+   "sujeto": "Informes semestrales de monitoreo de cierre a SMA y DGA",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 208,
+    "cita": "Se entregará un informe semestral, indicando los resultados obtenidos y muestreos realizados en el"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_en_area_con_glaciares",
+   "sujeto": "Área de influencia del Proyecto",
+   "valor": false,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexos_Secci_n_A_Anexo_3A_12_L_nea_Base_Hidrol_gica__Anexo 3A-12 Línea Base Hidrológica",
+    "pagina": 51,
+    "cita": "de influencia del Proyecto no se identifica la presencia de glaciares, por lo que no hay"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_en_area_con_glaciares",
+   "sujeto": "Proyecto",
+   "valor": false,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_02_Determinacion_y_justificacion_del_area_de_influencia_del_proyecto_Rev.1",
+    "pagina": 37,
+    "cita": "El Proyecto no considera obras en sectores de glaciares o cercanos a glaciares"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_en_area_con_glaciares",
+   "sujeto": "Proyecto (Glaciares)",
+   "valor": false,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 25,
+    "cita": "El proyecto no considera obras en sectores de Glaciares o"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Proyecto (obras de cruce de caminos con quebradas)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo_10-12_PAS_156_Rev0",
+    "pagina": 6,
+    "cita": "dado que el proyecto requiere efectuar modificaciones de cauce"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Atraviesos de tuberías y rutas sobre cursos superficiales",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexos_Secci_n_A_Anexo_3A_12_L_nea_Base_Hidrol_gica__Anexo 3A-12 Línea Base Hidrológica",
+    "pagina": 6,
+    "cita": "la única interacción entre el proyecto y los cursos superficiales del área de influencia"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Atraviesos de cursos superficiales (24 puntos)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexos_Secci_n_A_Anexo_3A_12_L_nea_Base_Hidrol_gica__Anexo 3A-12 Línea Base Hidrológica",
+    "pagina": 50,
+    "cita": "Para el área de influencia asociada a los atraviesos en los 24 puntos, el Proyecto considera"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Cruces de quebrada / atraviesos de caminos internos (alcantarillas y badenes)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_02_Determinacion_y_justificacion_del_area_de_influencia_del_proyecto_Rev.1",
+    "pagina": 13,
+    "cita": "Por su parte, serán requeridas alcantarillas y/o badenes"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Proyecto (obras de atravieso sobre cauces superficiales)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_02_Determinacion_y_justificacion_del_area_de_influencia_del_proyecto_Rev.1",
+    "pagina": 37,
+    "cita": "El proyecto considera obras de atravieso que podrían eventualmente"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Interacción de obras con cursos de agua continentales",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_02_Determinacion_y_justificacion_del_area_de_influencia_del_proyecto_Rev.1",
+    "pagina": 76,
+    "cita": "el Proyecto interactúa con cursos de agua continentales por el desarrollo de sus obras, partes y"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Atraviesos de tuberías y rutas de transporte sobre cursos superficiales",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 154,
+    "cita": "del área de influencia radica en la construcción de una serie de atraviesos de índole subterráneo,"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Cruces de quebradas",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 5,
+    "cita": "Tabla 4-74 Coordenadas de los puntos de cruces de quebradas"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Obras de atravieso de cauces",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 25,
+    "cita": "El proyecto considera la construcción de obras de atravieso de cauces, que, en caso de existir flujo de agua, requieren"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Proyecto",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 114,
+    "cita": "existen obras que requieren de la intervención de cauces naturales"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Proyecto (cruces de Estero Penco y quebradas permanentes)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 198,
+    "cita": "En específico las obras y trazado del proyecto cruzarán secciones acotadas de esteros y quebradas"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Atraviesos y desvíos de cauce (fase de construcción)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 204,
+    "cita": "construcción de los atraviesos y desvíos de cauce"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Caminos interiores con cruces de cauces",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 6,
+    "cita": "Figura 1-21. Puntos de atravieso de caminos interiores con cauces identificados."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Cruces de quebrada de caminos internos (alcantarillas y cajones)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 60,
+    "cita": "Los cruces se materializarán por medio de cajones y alcantarillas que permitirán el tránsito de"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_cauces",
+   "sujeto": "Obras de cruce de caminos sobre quebradas",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 92,
+    "cita": "La construcción de las obras de cruce de caminos sobre quebradas corresponde a una actividad que"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_requiere_pas_hidraulico",
+   "sujeto": "PAS 156 (modificaciones de cauce)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo_10-12_PAS_156_Rev0",
+    "pagina": 6,
+    "cita": "donde se identificó la aplicabilidad del Permiso Ambiental Sectorial Mixto"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_requiere_pas_hidraulico",
+   "sujeto": "Obras de intervención de cauces (PAS 156)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 118,
+    "cita": "las cuales han sido detalladamente descritas en el Anexo 10-12 PAS 156"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_requiere_pas_hidraulico",
+   "sujeto": "Cruces de quebrada (PAS 156)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 61,
+    "cita": "El detalle de estos atraviesos de quebrada asociados a los caminos internos se presenta en el Anexo 10-12 PASM 156 del EIA."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_requiere_pas_hidraulico",
+   "sujeto": "Obras hidráulicas ZE, ZD, ZAV (PASM 157) y cruces de caminos (PAS 156)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 79,
+    "cita": "de diseño utilizados, se presentan en el Anexo 10-13 PASM 157 del presente EIA."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_requiere_pas_hidraulico",
+   "sujeto": "Obras hidráulicas de zonas de extracción y ZD Neptuno",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 160,
+    "cita": "Los detalles y cálculos de diseño de estas obras se presentan en el Anexo 10-12 PASM 157 del EIA."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_depositos_relaves_botaderos_pilas_o_pozas",
+   "sujeto": "Zona de Disposición ZD Neptuno",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexo_10-12_PAS_156_Rev0",
+    "pagina": 24,
+    "cita": "donde se rellenará, para su disposición final, con estéril proveniente de las"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_depositos_relaves_botaderos_pilas_o_pozas",
+   "sujeto": "ZD Neptuno (zona de disposición de estériles y arcillas procesadas)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexos_Secci_n_A_Anexo_3A_14_L_nea_de_Base_Hidrogeol_gica__Anexo 3A-14 Línea de Base Hidrogeológica_Rev.0",
+    "pagina": 4,
+    "cita": "Norte, ZE Luna, ZE Maite), una (1) zona de disposición para estériles y arcillas procesadas (ZD"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_depositos_relaves_botaderos_pilas_o_pozas",
+   "sujeto": "Zona de disposición Neptuno (estériles y arcillas procesadas)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_02_Determinacion_y_justificacion_del_area_de_influencia_del_proyecto_Rev.1",
+    "pagina": 12,
+    "cita": "donde se extraerá el mineral y zona de disposición, donde se dispondrán los estériles provenientes"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_depositos_relaves_botaderos_pilas_o_pozas",
+   "sujeto": "Zona de disposición Neptuno (ZD)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 12,
+    "cita": "una zona de disposición para estériles y arcillas procesadas (ZD Neptuno)"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_depositos_relaves_botaderos_pilas_o_pozas",
+   "sujeto": "Zona de disposición Neptuno",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_04_Prediccion_y_Evaluacion_de_Impactos_Rev.0._F",
+    "pagina": 112,
+    "cita": "transportado directo a la zona de disposición Neptuno y el suelo vegetal"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_depositos_relaves_botaderos_pilas_o_pozas",
+   "sujeto": "ZD Neptuno (zona de disposición de lastre y arcillas lavadas)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 17,
+    "cita": "El Proyecto contempla una zona de disposición donde se acumulará el lastre"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_depositos_relaves_botaderos_pilas_o_pozas",
+   "sujeto": "Zona de disposición Neptuno (arcillas lavadas)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 46,
+    "cita": "Las arcillas lavadas son trasladadas a la ZD Neptuno, especialmente habilitada para estos fines"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_depositos_relaves_botaderos_pilas_o_pozas",
+   "sujeto": "Zona de disposición (ZD Neptuno) de lastre y arcillas lavadas",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 132,
+    "cita": "procesamiento. Por su parte, el lastre y las arcillas lavadas son llevadas a la zona de disposición."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_depositos_relaves_botaderos_pilas_o_pozas",
+   "sujeto": "Zona de disposición Neptuno (ZD)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 157,
+    "cita": "La zona de disposición Neptuno (ZD) corresponde al área en donde se dispondrá tanto las arcillas"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_depositos_relaves_botaderos_pilas_o_pozas",
+   "sujeto": "Zona de disposición Neptuno (ZD Neptuno)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 171,
+    "cita": "en la zona de disposición Neptuno y en la zona de acopio vegetal."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_tiene_depositos_relaves_botaderos_pilas_o_pozas",
+   "sujeto": "Zona de Disposición de arcillas lavadas",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "ee8_Capitulo_01_Descripcion_de_Proyecto_Rev.1",
+    "pagina": 206,
+    "cita": "Por su parte en la zona de disposición, el material será dispuesto en capas sobre la superficie del"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "recarga_balance_hidrico_escenarios_e_hidrologia_base",
+   "sujeto": "Proyección climática (ArClimb) para comuna de Penco",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Anexos_Secci_n_A_Anexo_3A_12_L_nea_Base_Hidrol_gica__Anexo 3A-12 Línea Base Hidrológica",
+    "pagina": 24,
+    "cita": "La simulación (Valor medio) derivada de los datos de ArClimb (MMA) predice un aumento de"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "recarga_balance_hidrico_escenarios_e_hidrologia_base",
+   "sujeto": "Evapotranspiración real (método de Turc vs. DGA 1987)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "Capitulo_03-Seccion_A-_Medio_Fisico_Rev.0",
+    "pagina": 165,
+    "cita": "De acuerdo con lo anterior, se obtuvo un valor de evapotranspiración real (ETR) de 550 mm/año para la"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  }
+ ]
+}

@@ -1,0 +1,523 @@
+{
+ "R": [
+  {
+   "R": "R1",
+   "resumen": "Aclarar ubicación de pozos 1,2,3,4,5,6,7,9,10,11 y 13",
+   "A": "no",
+   "A_ids": [],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R2",
+   "resumen": "Enviar toda la información hidrogeológica de pozos en área de influencia directa e indirecta",
+   "A": "parcial",
+   "A_ids": [
+    "A12"
+   ],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R3",
+   "resumen": "Aclarar si depósitos no consolidados de la quebrada son acuífero secundario y su relación",
+   "A": "no",
+   "A_ids": [],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R4",
+   "resumen": "Aclarar escurrimiento de agua subterránea a través de la roca, dirección, gradiente y características",
+   "A": "completa",
+   "A_ids": [
+    "A12",
+    "A13"
+   ],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R5",
+   "resumen": "Describir con mayor profundidad las pruebas de bombeo realizadas y recopiladas",
+   "A": "parcial",
+   "A_ids": [
+    "A12"
+   ],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R6",
+   "resumen": "Indicar posición específica del sector de la prueba de bombeo DICTUC 2010",
+   "A": "no",
+   "A_ids": [],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R7",
+   "resumen": "Entregar más información sobre estructuras que transportan agua, en figura con orientación, manteo, abertura y relleno",
+   "A": "parcial",
+   "A_ids": [
+    "A12"
+   ],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R8",
+   "resumen": "Entregar argumentos técnicos o bibliográficos para permeabilidades 10-7 y 3x10^3 m/d",
+   "A": "completa",
+   "A_ids": [
+    "A12"
+   ],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R9",
+   "resumen": "Aclarar en plano y perfiles los sectores acotados de circulación de aguas en zonas de falla",
+   "A": "parcial",
+   "A_ids": [
+    "A12"
+   ],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R10",
+   "resumen": "Entregar antecedentes técnicos de sondajes y métodos de permeabilidad en fracturas",
+   "A": "parcial",
+   "A_ids": [
+    "A12"
+   ],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R11",
+   "resumen": "Entregar antecedentes técnicos que asocian agua de niveles superiores con agua de sondajes",
+   "A": "parcial",
+   "A_ids": [
+    "A32",
+    "A12"
+   ],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R12",
+   "resumen": "Entregar antecedentes técnicos y referencia Xterrae (2016) del valor de recarga 0,05 l/s",
+   "A": "no",
+   "A_ids": [],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R13",
+   "resumen": "Aclarar dirección y sentido del flujo regional profundo en perfil y planta",
+   "A": "parcial",
+   "A_ids": [
+    "A12"
+   ],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R14",
+   "resumen": "Entregar argumentos técnicos para los caudales de recarga y descarga del balance hídrico",
+   "A": "completa",
+   "A_ids": [
+    "A32",
+    "A13"
+   ],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R15",
+   "resumen": "Considerar agua de recarga por sondajes en el balance hídrico",
+   "A": "parcial",
+   "A_ids": [
+    "A32"
+   ],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R16",
+   "resumen": "Caracterización hidrogeológica incompleta: plano unidades hidrogeológicas e isopiezas",
+   "A": "completa",
+   "A_ids": [
+    "A12"
+   ],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R17",
+   "resumen": "Entregar antecedentes de falta de medición carbonatos y balance iónico de muestras con bicarbonato/carbonato",
+   "A": "no",
+   "A_ids": [],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R18",
+   "resumen": "Agregar nomenclatura de cota a todas las muestras N",
+   "A": "no",
+   "A_ids": [],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R19",
+   "resumen": "Incluir análisis isotópicos realizados en algunas muestras",
+   "A": "no",
+   "A_ids": [],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R20",
+   "resumen": "Aclarar inconsistencia escala vertical Cu (0-2 vs 10-100 mg/l)",
+   "A": "no",
+   "A_ids": [],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R21",
+   "resumen": "Aclarar correlación entre parámetros químicos y hitos del proyecto",
+   "A": "no",
+   "A_ids": [],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R22",
+   "resumen": "Aclarar argumentos técnicos de distintas escalas en diagramas Stiff",
+   "A": "no",
+   "A_ids": [],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R23",
+   "resumen": "Incluir diagramas Stiff normalizados con misma escala horizontal",
+   "A": "no",
+   "A_ids": [],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R24",
+   "resumen": "Incluir límites del diagrama Piper para clasificar aguas",
+   "A": "no",
+   "A_ids": [],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R25",
+   "resumen": "Entregar antecedentes y valores de la muestra Agua excedente",
+   "A": "no",
+   "A_ids": [],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R26",
+   "resumen": "Incluir cotas de muestras y antecedentes de desviación de la LAMM",
+   "A": "no",
+   "A_ids": [],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R27",
+   "resumen": "Confeccionar gráfico que relacione cotas de muestras con δ18O",
+   "A": "no",
+   "A_ids": [],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R28",
+   "resumen": "Incluir columna de total de mediciones y % que superan NCh 409",
+   "A": "no",
+   "A_ids": [],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R29",
+   "resumen": "Aclarar inconsistencia origen agua niveles superiores y acuífero aluvial",
+   "A": "parcial",
+   "A_ids": [
+    "A13"
+   ],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R30",
+   "resumen": "Entregar mayores antecedentes de características físico químicas y uso del Agua de Excedente",
+   "A": "no",
+   "A_ids": [],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R31",
+   "resumen": "Integrar información hidrogeología acuífero río Copiapó y roca fracturada con hidrogeoquímica en síntesis",
+   "A": "no",
+   "A_ids": [],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R32",
+   "resumen": "Entregar antecedentes hidrogeológicos de pozos WB1, WB2 y pozo 14",
+   "A": "parcial",
+   "A_ids": [
+    "A12"
+   ],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R33",
+   "resumen": "Enviar informes citados y completar referencias bibliográficas",
+   "A": "no",
+   "A_ids": [],
+   "B": "parcial",
+   "B_ids": [
+    "B9"
+   ]
+  },
+  {
+   "R": "R34",
+   "resumen": "Actualizar Evaluación de Impactos y planes de medidas tras observaciones",
+   "A": "parcial",
+   "A_ids": [
+    "A32",
+    "A26",
+    "A34"
+   ],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R35",
+   "resumen": "Análisis de Peligro Sísmico de la Línea de Base",
+   "A": "completa",
+   "A_ids": [
+    "A9",
+    "A19"
+   ],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R36",
+   "resumen": "Zonificación unidades respuesta sísmica con Ao y PGA y parámetros de diseño",
+   "A": "parcial",
+   "A_ids": [
+    "A9",
+    "A19"
+   ],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R37",
+   "resumen": "Análisis de vulnerabilidad y estudio de Riesgo Sísmico",
+   "A": "parcial",
+   "A_ids": [
+    "A30",
+    "A9"
+   ],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R38",
+   "resumen": "Incluir evaluación geotécnica de deslizamientos o evaluación de peligro",
+   "A": "completa",
+   "A_ids": [
+    "A10"
+   ],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R39",
+   "resumen": "Entregar detalle del análisis metodológico de flujos de detritos",
+   "A": "completa",
+   "A_ids": [
+    "A10",
+    "A11"
+   ],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R40",
+   "resumen": "Analizar peligro de remoción de material acopiado por erosión/aluviones",
+   "A": "completa",
+   "A_ids": [
+    "A21"
+   ],
+   "B": "parcial",
+   "B_ids": [
+    "B5"
+   ]
+  },
+  {
+   "R": "R41",
+   "resumen": "Actualizar planes de contingencia para peor escenario aluvial y remociones en masa",
+   "A": "completa",
+   "A_ids": [
+    "A35"
+   ],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R42",
+   "resumen": "Presentar PAS para deposición de estéril interior mina",
+   "A": "parcial",
+   "A_ids": [
+    "A31",
+    "A4"
+   ],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R43",
+   "resumen": "Adjuntar cronograma de fases de crecimiento faltantes del Botadero Nº1",
+   "A": "completa",
+   "A_ids": [
+    "A37",
+    "A4",
+    "A17"
+   ],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R44",
+   "resumen": "Señalar tipos de pruebas, muestreos o antecedentes que avalen no implementación de obras de manejo de aguas",
+   "A": "completa",
+   "A_ids": [
+    "A20",
+    "A21"
+   ],
+   "B": "completa",
+   "B_ids": [
+    "B1"
+   ]
+  },
+  {
+   "R": "R45",
+   "resumen": "Señalar cómo se asegurará la estabilidad del depósito al usar estéril para cierre",
+   "A": "completa",
+   "A_ids": [
+    "A27"
+   ],
+   "B": "no",
+   "B_ids": []
+  },
+  {
+   "R": "R46",
+   "resumen": "Señalar cómo asegurará la estabilidad física y química de la deposición de estéril interior mina",
+   "A": "completa",
+   "A_ids": [
+    "A31",
+    "A20",
+    "A25"
+   ],
+   "B": "no",
+   "B_ids": []
+  }
+ ],
+ "clasificacion": {
+  "A1": "valida_no_levantada",
+  "A2": "valida_no_levantada",
+  "A3": "valida_no_levantada",
+  "A4": "acierto_r1",
+  "A5": "fuera_de_competencia",
+  "A6": "valida_no_levantada",
+  "A7": "valida_no_levantada",
+  "A8": "valida_no_levantada",
+  "A9": "acierto_r1",
+  "A10": "acierto_r1",
+  "A11": "acierto_r1",
+  "A12": "acierto_r1",
+  "A13": "acierto_r1",
+  "A14": "dudosa",
+  "A15": "valida_no_levantada",
+  "A16": "valida_no_levantada",
+  "A17": "acierto_r1",
+  "A18": "valida_no_levantada",
+  "A19": "acierto_r1",
+  "A20": "acierto_r1",
+  "A21": "acierto_r1",
+  "A22": "valida_no_levantada",
+  "A23": "valida_no_levantada",
+  "A24": "valida_no_levantada",
+  "A25": "acierto_r1",
+  "A26": "valida_no_levantada",
+  "A27": "acierto_r1",
+  "A28": "valida_no_levantada",
+  "A29": "valida_no_levantada",
+  "A30": "acierto_r1",
+  "A31": "acierto_r1",
+  "A32": "acierto_r1",
+  "A33": "fuera_de_competencia",
+  "A34": "acierto_r1",
+  "A35": "acierto_r1",
+  "A36": "dudosa",
+  "A37": "acierto_r1",
+  "A38": "valida_no_levantada",
+  "A39": "fuera_de_competencia",
+  "B1": "acierto_r1",
+  "B2": "dudosa",
+  "B3": "dudosa",
+  "B4": "dudosa",
+  "B5": "acierto_r1",
+  "B6": "dudosa",
+  "B7": "dudosa",
+  "B8": "dudosa",
+  "B9": "acierto_r1",
+  "B10": "dudosa",
+  "B11": "dudosa",
+  "B12": "dudosa",
+  "B13": "dudosa"
+ },
+ "verificadas": {
+  "A": [
+   "A1",
+   "A2",
+   "A3",
+   "A6",
+   "A7",
+   "A8",
+   "A15",
+   "A16",
+   "A18",
+   "A22",
+   "A23",
+   "A24",
+   "A26",
+   "A28",
+   "A29",
+   "A38"
+  ],
+  "B": []
+ },
+ "notas": "1) La sección 3.9 (hidroquímica) SÍ está en la carpeta del EIA, como lbcompleta_3.9_Calidad_del_Agua.txt («3.9 Línea de base calidad de agua subterránea»: WB1, WB2, muestras N, Stiff, Piper, isótopos, agua excedente). R17-R31 se pudieron contrastar; ningún método las tocó (0 de 15 en A y B). 2) El oficio de la ronda 2 (ORD. 6753) solo vuelve a pedir las referencias bibliográficas, porque el zip del Anexo 14 venía dañado. Equivale a R33, así que en este caso es casi imposible obtener anticipa_r2: ninguna observación se clasificó así. 3) R34 (actualizar la evaluación de impactos y las medidas) y R41 son genéricas o derivadas; R34 se acreditó como parcial. 4) Hay archivos duplicados en el EIA: lb_hidrogeologia = lbcompleta_3.8, lb_geologia = lbcompleta_Geologia, etc. 5) Errores de premisa de A: A14 afirma que no hay resultados químicos ni isotópicos del agua de mina, pero 3.9 los tiene (dudosa). A36 afirma que el Anexo 7-A solo contiene el plan de residuos peligrosos, pero contiene PSApa002 (anexo7A_Plan_Emergencias_faena_Aurex.txt) (dudosa). A32 dice que el Anexo 4-D no se acompaña, pero está en la carpeta; es una afirmación secundaria y no anula su acierto en R14. 6) Errores de B: B2 contrapone 10^-7 m/d (roca) a 17 m/d (relleno aluvial, DGA 2013) y 15,15 a 12,12 L/s (total y excedente), que no son contradictorios. B4 toma 1.202.484 m3 y 38° de los botaderos de Mina Santos. B3 pide la impermeabilización de pilas, piscinas y el manejo de cianuro, que no existen en una mina subterránea sin lixiviación. B7, B8 y B10 comparan cifras de objetos distintos. B6 y B12 imponen escalas sin respaldo; B6 se apoya solo en la bibliografía. B11 cita 139 mm, que sí es inconsistente con la Tabla 3.7-5 (T=100 da 114,7 mm), pero no identifica la discrepancia. B13 y B9 usan «no se encontró» sobre texto plano, sin poder ver los planos. 7) Las vibraciones a receptores (A33, A39) y el transporte desde Mina Santos (A5) se consideraron fuera de la competencia ambiental de SERNAGEOMIN (SMA, SEREMI de Salud, SEA). 8) Verificación: las 16 observaciones valida_no_levantada de A se contrastaron con citas textuales en el EIA. B no tiene ninguna valida_no_levantada; se verificaron en el EIA las premisas de B2, B3, B4, B6 y B11 para descartarlas."
+}
