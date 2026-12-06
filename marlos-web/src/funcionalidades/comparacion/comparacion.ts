@@ -28,17 +28,17 @@ export function resumirComparacion(reales: Record<string, number>, evaluacion: E
   const filas = nombres.map((e) => ({ entidad: e, enCorrida: enCorrida(e), reales: reales[e] ?? 0, metricas: evaluacion[e] ?? null }))
     .sort((a, b) => b.reales - a.reales || a.entidad.localeCompare(b.entidad, 'es'))
   const totalReales = filas.reduce((n, f) => n + f.reales, 0)
-  const faltaron = filas.filter((f) => f.enCorrida === 'no-sugerido' && f.reales > 0).map((f) => ({ entidad: f.entidad, reales: f.reales }))
-  const desdeSugeridos = filas.filter((f) => f.enCorrida !== 'no-sugerido').reduce((n, f) => n + f.reales, 0)
+  const faltaron = filas.filter((f) => !sugeridos.includes(f.entidad) && f.reales > 0).map((f) => ({ entidad: f.entidad, reales: f.reales }))
+  const desdeSugeridos = sugeridos.reduce((n, e) => n + (reales[e] ?? 0), 0)
   const evaluados = filas.filter((f) => f.metricas && f.metricas.n_real > 0)
   const pesoCub = evaluados.reduce((n, f) => n + (f.metricas!.completas ?? 0) + 0.5 * (f.metricas!.parciales ?? 0), 0)
   const baseCub = evaluados.reduce((n, f) => n + f.metricas!.n_real, 0)
   const importantes = faltaron.filter((f) => f.reales >= totalReales * 0.05).map((f) => f.entidad)
   const bien = totalReales > 0 && desdeSugeridos / totalReales >= 0.75
   const titular = !totalReales ? 'Sin oficios reales para comparar.'
-    : !faltaron.length ? 'Se eligió bien a quién preguntar.'
-    : bien ? `Se eligió bien a quién preguntar${importantes.length ? `: faltó ${lista(importantes)}.` : '.'}`
-    : `Faltó preguntar a ${lista(faltaron.map((f) => f.entidad))}.`
+    : !faltaron.length ? 'La lista sugerida incluyó a todos los organismos que observaron.'
+    : bien ? importantes.length ? `La lista sugerida omitió a ${lista(importantes)}.` : 'La lista sugerida cubrió la mayoría de las observaciones.'
+    : `La lista sugerida omitió a ${lista(faltaron.map((f) => f.entidad))}.`
   return {
     filas, totalReales, organismosConOficio: filas.filter((f) => f.reales > 0).length, sugeridos: sugeridos.length,
     sugeridosConOficio: sugeridos.filter((e) => (reales[e] ?? 0) > 0).length,

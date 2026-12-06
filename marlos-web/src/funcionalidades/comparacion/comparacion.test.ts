@@ -21,8 +21,18 @@ it('cuadra las cifras de la comparación con la tabla', () => {
   expect(r.sugeridosSinOficio).toEqual(['SEREMI MINVU'])
   expect(r.desdeSugeridos).toBe(180)
   expect(r.faltaron.map((f) => f.entidad)).toEqual(['DOH', 'CONADI', 'SEREMI Transportes'])
-  expect(r.titular).toBe('Se eligió bien a quién preguntar: faltó DOH.')
+  expect(r.titular).toBe('La lista sugerida omitió a DOH.')
   expect(r.coberturaRevisados).toBeCloseTo((6 + 29 + 4.5 + 5 + 10) / 110)
   expect(r.filas.find((f) => f.entidad === 'SEREMI MINVU')).toMatchObject({ reales: 0, enCorrida: 'sugerido' })
   expect(r.filas.reduce((n, f) => n + f.reales, 0)).toBe(r.totalReales)
+})
+
+it('cuenta a quienes estaban en la lista sugerida aunque el operador haya revisado a otros', () => {
+  const r = resumirComparacion({ SAG: 70, CONAF: 30 }, {}, [
+    { entidad: 'SAG', puntaje: 1, motivos: [], sugerido: true },
+    { entidad: 'CONAF', puntaje: 0, motivos: [], sugerido: false },
+  ], ['CONAF'])
+  expect(r.desdeSugeridos).toBe(70)
+  expect(r.faltaron).toEqual([{ entidad: 'CONAF', reales: 30 }])
+  expect(r.filas.find((f) => f.entidad === 'CONAF')?.enCorrida).toBe('revisado')
 })
