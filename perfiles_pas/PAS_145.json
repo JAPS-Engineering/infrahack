@@ -1,0 +1,447 @@
+{
+ "entidad": "PAS 145",
+ "estadisticas": {
+  "observaciones": 23,
+  "proyectos_con_observaciones": 3,
+  "proyectos_analizados": 30,
+  "obs_por_proyecto": 7.7,
+  "por_ronda": {
+   "1": 3,
+   "2": 14,
+   "3": 6
+  },
+  "gravedad": {
+   "media": 18,
+   "alta": 4,
+   "baja": 1
+  },
+  "pct_reiteracion": 0,
+  "componentes": [
+   [
+    "residuos_sustancias",
+    23
+   ]
+  ],
+  "capitulos": [
+   [
+    "pas",
+    17
+   ],
+   [
+    "normativa",
+    2
+   ],
+   [
+    "contingencias",
+    2
+   ],
+   [
+    "descripcion_proyecto",
+    1
+   ],
+   [
+    "seguimiento",
+    1
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    23
+   ]
+  ],
+  "normas": [
+   [
+    "DS 148/2005",
+    2
+   ],
+   [
+    "DS 148/2005 art. 47",
+    2
+   ],
+   [
+    "art. 145 RSEIA",
+    1
+   ],
+   [
+    "DS 148/2003",
+    1
+   ],
+   [
+    "Art. 48 D.S. 148/03",
+    1
+   ],
+   [
+    "DS 148/2003 art. 52",
+    1
+   ],
+   [
+    "DS 148/2005 art. 48",
+    1
+   ]
+  ],
+  "obras": [
+   [
+    "planta ALU",
+    11
+   ],
+   [
+    "Planta ALU",
+    6
+   ],
+   [
+    "Unidad de Filtrado de Aceite",
+    2
+   ],
+   [
+    "reprocesamiento de residuos",
+    2
+   ],
+   [
+    "Planta de Aceites y Lubricantes Usados",
+    1
+   ],
+   [
+    "PAS 145 ALU",
+    1
+   ]
+  ],
+  "pas": [
+   [
+    "145",
+    23
+   ]
+  ]
+ },
+ "cobertura_pct": 100,
+ "checklist": [
+  {
+   "titulo": "Acreditación PAS 145 y DS 148",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El reciclaje/reprocesamiento de residuos peligrosos cuenta con la acreditación PAS 145 y cumple el Art. 48 y el Título VI, párrafo II del D.S. 148/03?",
+   "que_revisar": "El EIA debe demostrar la acreditación PAS 145 de la instalación y el cumplimiento del D.S. 148/03 (Art. 48 y Título VI, párrafo II), incluyendo requisitos técnicos y formales del PAS.",
+   "senales_de_alerta": "Ausencia de acreditación PAS 145, mención genérica sin respaldo documental, o referencias incompletas al D.S. 148/03.",
+   "normas": "D.S. 148/03; PAS 145",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Instalaciones de reciclaje/reprocesamiento de residuos peligrosos",
+   "observaciones": 4,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Modernización Fundición HVL - Paipote",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar PAS 145 y antecedentes para acreditar cumplimiento del Art. 48 D.S. 148/03.",
+     "cita": "se requiere presente el PAS. Se debe entregar los antecedentes para acreditar el cumplimiento referido al Art. 48 del D.S. 148/03 del MINSAL."
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Acreditar cumplimiento del título VI, párrafo II del DS 148 (Planta ALU).",
+     "cita": "El titular no acredita el cumplimiento al título VI, Párrafo II:"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Acreditar contenidos técnicos y formales art. 145 RSEIA para Unidad de Filtrado de Aceite (reciclaje de residuos peligrosos).",
+     "cita": "el titular deberá acreditar en el marco de esta evaluación, los contenidos técnicos y formales detallados en el art. 145 del RSEIA"
+    }
+   ]
+  },
+  {
+   "titulo": "Caracterización de peligrosidad de residuos",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿La caracterización de los residuos (p. ej., aceite usado) informa correctamente la característica de peligrosidad?",
+   "que_revisar": "El EIA debe incluir caracterización de los residuos con identificación de la característica de peligrosidad (Tabla 1-2 u otra tabla equivalente).",
+   "senales_de_alerta": "Caracterización incompleta o ausente; tabla sin columna de característica de peligrosidad.",
+   "normas": "D.S. 148/03; guías de caracterización de residuos",
+   "gravedad_tipica": "media",
+   "aplica_a": "Plantas de aceites y lubricantes usados; instalaciones de residuos peligrosos",
+   "observaciones": 2,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Verificar información de Tabla 2-22 del anexo 8.6 sobre característica de peligrosidad del aceite usado.",
+     "cita": "El proponente deberá verificar la información presentada en la Tabla 2-22, del anexo 8.6, específicamente la característica de peligrosidad del residuo \"aceite usado\"..."
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Completar Tabla 1-2 con característica de peligrosidad",
+     "cita": "Completar la Tabla 1-2: Tipo de residuos peligrosos recibidos., indicando característica de peligrosidad."
+    }
+   ]
+  },
+  {
+   "titulo": "Plan de verificación y manual de procedimientos",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿La planta ALU cuenta con plan de verificación, sistema de verificación de eficiencia del tratamiento, manual de procedimientos y procedimiento de limpieza/descontaminación ante derrames?",
+   "que_revisar": "El EIA debe incluir plan de verificación, sistema de verificación de eficiencia del tratamiento, manual de procedimiento con sistemas de control/inspección/registro y procedimiento de limpieza y descontaminación ante derrames o fugas.",
+   "senales_de_alerta": "Ausencia de plan de verificación o de manual de procedimientos; sin sistema de control, inspección y registro.",
+   "normas": "D.S. 148/03; PAS 145",
+   "gravedad_tipica": "media",
+   "aplica_a": "Plantas de aceites y lubricantes usados (ALU); instalaciones de residuos peligrosos",
+   "observaciones": 4,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar plan de verificación de la planta ALU",
+     "cita": "Se solicita presentar en esta etapa el plan o programa de verificación que se implementará en la planta ALU, para mantener el control de los residuos y sustancias que ingresar y el producto que sale de la planta."
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Sistema para verificar eficiencia del tratamiento",
+     "cita": "Sistema que se implementará para verificar la eficiencia del tratamiento en caso de corresponder."
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Descripción de sistemas de control, inspección y registro",
+     "cita": "Se solicita presentar descripción de los sistemas de control, inspección y registro y medidas de control ambiental implementadas en las etapas del proceso."
+    }
+   ]
+  },
+  {
+   "titulo": "Descripción técnica de la planta ALU",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿La planta de aceites y lubricantes usados describe el proceso, unidades, diseño, equipos, plano de planta y emplazamiento?",
+   "que_revisar": "El EIA debe describir el proceso y las unidades de la planta ALU, con descripción de diseño de unidades y equipos, plano de planta y descripción de emplazamiento.",
+   "senales_de_alerta": "Descripción incompleta del proceso; falta de plano de planta o de detalle de unidades/equipos.",
+   "normas": "D.S. 148/03; guías de EIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Plantas de aceites y lubricantes usados (ALU)",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Describir características constructivas, especificaciones, diagrama de flujo, unidades, insumos, residuos y efluentes de la ALU.",
+     "cita": "Respecto de la Planta de aceites y lubricantes usados (ALU), se solicita describir las características constructivas, especificaciones técnicas, diagrama de flujo, unidades que la componen"
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Descripción de características de diseño de unidades y equipos",
+     "cita": "Descripción de las características de diseño de todas las unidades y equipos, indicando las características constructivas, capacidades, etc."
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Plano de planta de la instalación de reciclaje y descripción de emplazamiento",
+     "cita": "Presentar plano de planta de la instalación de reciclaje, en donde Se solicita describir del lugar de emplazamiento de la instalación"
+    }
+   ]
+  },
+  {
+   "titulo": "Capacidad y generación de residuos ALU",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿La planta ALU indica capacidad diaria de generación y procesamiento, puntos de generación y forma de recolección de residuos?",
+   "que_revisar": "El EIA debe estimar residuos en Kg/día o T/día, indicar capacidad diaria de generación y procesamiento, y describir puntos de generación y recolección.",
+   "senales_de_alerta": "Falta de estimación de volúmenes; ausencia de capacidad diaria o de puntos de generación/recolección.",
+   "normas": "D.S. 148/03",
+   "gravedad_tipica": "media",
+   "aplica_a": "Plantas de aceites y lubricantes usados (ALU)",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Indicar estimación de residuos en Kg/día o T/día",
+     "cita": "Indicar la estimación de residuos en (Kg/día o T/día)."
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Indicar capacidad diaria de generación y procesamiento en planta ALU",
+     "cita": "Indicar capacidad diaria de generación de residuos y de procesamiento en planta ALU."
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Descripción de puntos de generación y forma de recolección de residuos",
+     "cita": "Se solicita complementar con la descripción de los puntos de generación de los residuos peligrosos a reciclar y forma de recolección."
+    }
+   ]
+  },
+  {
+   "titulo": "Plan de contingencia sectorial",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El plan de contingencia de la instalación de residuos peligrosos considera los literales c) y d) del Art. 47 del D.S. 148/03 y la contingencia sectorial?",
+   "que_revisar": "El EIA debe incluir plan de contingencia que contemple los literales c) y d) del Art. 47 del D.S. 148/03 y la contingencia sectorial.",
+   "senales_de_alerta": "Plan de contingencia ausente o sin cobertura de los literales c) y d) del Art. 47.",
+   "normas": "D.S. 148/03 (Art. 47, literales c y d)",
+   "gravedad_tipica": "media",
+   "aplica_a": "Instalaciones de residuos peligrosos",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar plan de contingencia de la Planta ALU",
+     "cita": "Se solicita presentar el plan de contingencia asociado a la Planta ALU, que identifique las situaciones que puedan derivar en contingencias de la instalación de reciclaje (corte de energía, fallas operacionales, derrames, etc). Lo presentad"
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Incluir literales c) y d) del art. 47 del DS 148 en el plan de contingencia.",
+     "cita": "El plan de contingencia no considera el literal c) y d) del art. 47 del DS 148."
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Incluir literales c) y d) del art. 47 del DS 148 en el plan de contingencia.",
+     "cita": "El plan de contingencia no considera el literal c) y d) del art. 47 del DS 148."
+    }
+   ]
+  },
+  {
+   "titulo": "Emplazamiento instalación residuos peligrosos",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿La instalación de eliminación de residuos peligrosos cumple los requisitos de emplazamiento del Art. 48 del D.S. 148/03?",
+   "que_revisar": "El EIA debe demostrar que el emplazamiento cumple las exigencias del Art. 48 del D.S. 148/03 (distancias, condiciones de ubicación y compatibilidad).",
+   "senales_de_alerta": "Emplazamiento sin análisis de cumplimiento del Art. 48; falta de justificación de distancia a receptores sensibles.",
+   "normas": "D.S. 148/03 (Art. 48)",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Instalaciones de eliminación/almacenamiento de residuos peligrosos",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Presentar antecedentes de cumplimiento del art. 48 del DS 148 sobre emplazamiento de la instalación de eliminación.",
+     "cita": "No presenta antecedentes que garanticen el cumplimiento al art. 48 del DS 148, referidos al emplazamiento de la instalación de eliminación, en los literales que les sea aplicable."
+    }
+   ]
+  },
+  {
+   "titulo": "Riesgos y medidas de control del reprocesamiento",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Los riesgos del reprocesamiento de residuos están identificados con anteproyectos de medidas de control?",
+   "que_revisar": "El EIA debe identificar los riesgos del reprocesamiento y presentar anteproyectos de medidas de control asociados.",
+   "senales_de_alerta": "Riesgos no identificados o medidas de control ausentes/genéricas.",
+   "normas": "D.S. 148/03; guías de gestión de riesgos",
+   "gravedad_tipica": "media",
+   "aplica_a": "Instalaciones de reprocesamiento de residuos peligrosos",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Modernización Fundición HVL - Paipote",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Identificar riesgos y acompañarlos de anteproyectos de medidas de control.",
+     "cita": "Los riesgos deben ser debidamente identificados y acompañados de sus respectivos anteproyectos de medidas de control."
+    }
+   ]
+  },
+  {
+   "titulo": "Almacenamiento en sitios RESPEL",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Los residuos peligrosos recolectados se almacenan en sitios RESPEL y no en áreas acondicionadas?",
+   "que_revisar": "El EIA debe demostrar que los residuos peligrosos recolectados se almacenan en sitios RESPEL autorizados, no en áreas acondicionadas.",
+   "senales_de_alerta": "Almacenamiento en áreas acondicionadas o no autorizadas; falta de respaldo de RESPEL.",
+   "normas": "D.S. 148/03",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Instalaciones de residuos peligrosos",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Almacenar residuos peligrosos en sitios RESPEL hasta reciclaje/disposición, no en áreas acondicionadas.",
+     "cita": "los residuos peligrosos una vez recolectados deben ser manejados, de acuerdo al DS 148, por lo deben ser almacenados en sitios de almacenamiento RESPEL, hasta su recliclaje o disposición final, según corresponda y no almacenar en «áreas aco"
+    }
+   ]
+  },
+  {
+   "titulo": "Origen de aceites y lubricantes usados",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Los aceites y lubricantes usados son de origen propio?",
+   "que_revisar": "El EIA debe indicar el origen de los aceites y lubricantes usados y si son de origen propio.",
+   "senales_de_alerta": "Origen de los aceites no definido o no declarado.",
+   "normas": "D.S. 148/03",
+   "gravedad_tipica": "media",
+   "aplica_a": "Plantas de aceites y lubricantes usados (ALU)",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Confirmar origen propio de ALU (Minera Gaby)",
+     "cita": "Se requiere que el titular confirme que el origen de los Aceites y lubricantes usados ALU, son de origen propio (Minera Gaby). Dado que, si recibe de terceros, le sería aplicable el PAS 144 y no el presente PAS."
+    }
+   ]
+  }
+ ],
+ "reglamento": {
+  "art": 145,
+  "nombre": "Permiso para el sitio de reciclaje de residuos peligrosos.",
+  "tipo": "mixto",
+  "organismo": "SEREMI Salud",
+  "norma_origen": "el artículo 52 del Decreto Supremo Nº 148, de 2003, del Ministerio de Salud, Reglamento sanitario sobre manejo de residuos peligrosos",
+  "requisitos_otorgamiento": "que el reciclaje de residuos peligrosos no afecte al medio ambiente de manera que genere riesgo para la salud de la población",
+  "contenidos_tecnicos_formales": "a) Diseño de las unidades y equipos necesarios para el manejo de los residuos peligrosos. b) Tipo, características y cantidades de residuos que la instalación estará habilitada para recibir y manejar. c) Descripción de todas las operaciones necesarias para el adecuado manejo de los residuos. d) Plan de verificación. e) Plan de contingencias. f) Manual de procedimientos. g) Plan de cierre.",
+  "tramite_post_rca": "",
+  "plazo_real_ref": null
+ }
+}

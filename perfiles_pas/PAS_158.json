@@ -1,0 +1,694 @@
+{
+ "entidad": "PAS 158",
+ "estadisticas": {
+  "observaciones": 90,
+  "proyectos_con_observaciones": 6,
+  "proyectos_analizados": 30,
+  "obs_por_proyecto": 15.0,
+  "por_ronda": {
+   "1": 26,
+   "2": 27,
+   "3": 37
+  },
+  "gravedad": {
+   "media": 62,
+   "alta": 23,
+   "baja": 5
+  },
+  "pct_reiteracion": 8,
+  "componentes": [
+   [
+    "hidrogeologia",
+    90
+   ]
+  ],
+  "capitulos": [
+   [
+    "pas",
+    89
+   ],
+   [
+    "linea_base",
+    1
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    90
+   ]
+  ],
+  "normas": [
+   [
+    "PAS art. 158",
+    10
+   ],
+   [
+    "Reglamento SEIA art. 158",
+    9
+   ],
+   [
+    "Código de Aguas art. 66 bis",
+    3
+   ],
+   [
+    "Minuta Técnica N° 12 de fecha 17 de abril de 2024",
+    3
+   ],
+   [
+    "Minuta Técnica N° 56 (13 de septiembre de 2016)",
+    2
+   ],
+   [
+    "Circular N°4/2016",
+    1
+   ],
+   [
+    "Minuta técnica N°56/2016",
+    1
+   ],
+   [
+    "Resolución D.G.A. N° 1238",
+    1
+   ],
+   [
+    "Resolución D.G.A. Región de Antofagasta (Exenta) N°199 (2019)",
+    1
+   ],
+   [
+    "Minuta Técnica N°56 de 13 de septiembre de 2016",
+    1
+   ],
+   [
+    "Resolución DGA N° 199/2019 resuelvo 12",
+    1
+   ],
+   [
+    "PAS 158",
+    1
+   ]
+  ],
+  "obras": [
+   [
+    "recarga artificial",
+    17
+   ],
+   [
+    "Sistema de Recuperación Sector Piscinas Refino",
+    12
+   ],
+   [
+    "PAS 158",
+    10
+   ],
+   [
+    "barrera hidráulica positiva",
+    9
+   ],
+   [
+    "reinyección",
+    5
+   ],
+   [
+    "medida de inyección",
+    5
+   ],
+   [
+    "pozos de inyección",
+    3
+   ],
+   [
+    "pozos de reinyección",
+    2
+   ],
+   [
+    "calidad aguas",
+    2
+   ],
+   [
+    "calidad de aguas subterráneas",
+    2
+   ],
+   [
+    "NUP-1",
+    2
+   ],
+   [
+    "recarga artificial de acuífero",
+    1
+   ]
+  ],
+  "pas": [
+   [
+    "158",
+    90
+   ]
+  ]
+ },
+ "cobertura_pct": 94,
+ "checklist": [
+  {
+   "titulo": "Recarga artificial / barrera hidráulica contenidos formales",
+   "componente": "hidrogeologia",
+   "pregunta": "¿El proyecto presenta los contenidos técnicos y formales del PAS de recarga artificial o barrera hidráulica?",
+   "que_revisar": "Definición de si la barrera extrae o inyecta; contenidos técnicos formales; cumplimiento de Circular DGA N°3/2018; operación que detiene la pluma.",
+   "senales_de_alerta": "Sin contenidos formales; barrera sin clasificar; sin cumplimiento de Circular DGA.",
+   "normas": "Circular DGA N°3/2018; Minuta Técnica N°56/2016",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Barreras hidráulicas, recarga artificial",
+   "observaciones": 5,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Aclarar si se extraerán aguas subterráneas o se infiltrarán al acuífero; si recarga artificial, presentar contenidos técnicos formales",
+     "cita": "se solicita al titular aclarar si realizará extracción de aguas subterráneas o si infiltrará aguas al acuífero. En caso de considerar recarga artificial, deberá presentar los contenidos técnicos y formales para la obtención del PAS 158."
+    },
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar contenidos técnicos y formales del PAS 158 (recarga artificial) para Sistema de Recuperación Sector Piscinas de Refino.",
+     "cita": "se debe presentar los contenidos del PAS 158, de acuerdo a lo establecido en el ápice 6 de la Minuta Técnica N° 56"
+    },
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Analizar aplicabilidad del PAS 158 por infiltración de residuos líquidos",
+     "cita": "se solicita al titular analizar la aplicabilidad del PAS 158, conforme lo establecido en el art. 66 bis del Código de Aguas reformado mediante la Ley 21.435"
+    }
+   ]
+  },
+  {
+   "titulo": "Calidad del agua inyectada y objetivos",
+   "componente": "hidrogeologia",
+   "pregunta": "¿La calidad del agua inyectada está caracterizada, con parámetros objetivo justificados y dentro del régimen de variación natural?",
+   "que_revisar": "Caracterización mín/máx/prom por analito, metodología de atípicos, calidad post-tratamiento, valores objetivo justificados y consistencia entre pozos.",
+   "senales_de_alerta": "Rango de 30% sin reevaluar; caracterización no representativa; parámetros sin justificación.",
+   "normas": "Minuta Técnica N°56/2016; Circular DGA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Reinyección/recarga artificial",
+   "observaciones": 11,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Validar metodología de desviación estándar para TP-3; caracterizar cuerpo receptor, cuña salina, DGA-4; explorar antecedentes públicos.",
+     "cita": "El supuesto a partir del cual se sostiene la metodología debe ser validado... Es importante y necesario un mejor conocimiento y caracterización del cuerpo receptor... se requiere identificar una metodología y/o un criterio que resulte conse"
+    },
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Presentar antecedentes que justifiquen los parámetros objetivo y garanticen calidad del agua resultante para cada analito.",
+     "cita": "Se deben presentar los antecedentes que justifiquen los \"parámetros objetivo\", así como aquellos que permitan garantizar que la calidad del agua resultante del tratamiento..."
+    },
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar antecedentes que avalan que caudales y calidad de aguas inyectadas mejoran calidad y cantidad, controlan pluma y mantienen caudales superficiales.",
+     "cita": "Presentar los antecedentes que avalan que los caudales señalados y la calidad de las aguas a inyectar permiten mejorar la calidad y cantidad de las aguas subterráneas, controlar la pluma de infiltración y mantener los caudales superficiales"
+    }
+   ]
+  },
+  {
+   "titulo": "Registro, transmisión y plan de acción",
+   "componente": "hidrogeologia",
+   "pregunta": "¿Las inyecciones se registran y transmiten en Software M.E.E. y el plan de acción está definido y actualizado?",
+   "que_revisar": "Registro de inyecciones en M.E.E. estándar mayor; umbrales de alerta definidos; plan de acción con oportunidad, valor/umbral y otros parámetros.",
+   "senales_de_alerta": "Sin compromiso de M.E.E.; umbrales sin definir; plan de acción desactualizado.",
+   "normas": "Software M.E.E. estándar mayor",
+   "gravedad_tipica": "media",
+   "aplica_a": "Reinyección/recarga artificial",
+   "observaciones": 10,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Compromiso de registrar y transmitir reinyecciones en Software M.E.E. estándar mayor; cargar reportes de calidad; término de monitoreos solo con autorización.",
+     "cita": "Se solicita el compromiso de registrar y transmitir las reinyecciones de los pozos en el Software M.E.E., mediante las exigencias de estándar mayor..."
+    },
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Compromiso de registrar y transmitir inyecciones desde cada obra en Software M.E.E. según Res DGA N° 1238 y N° 199/2019.",
+     "cita": "se solicita el compromiso de registrar y transmitir las inyecciones desde cada obra en el Software M.E.E., cumpliendo con las exigencias de estándar mayor..."
+    },
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Compromiso de registrar y transmitir inyecciones en Software M.E.E. estándar mayor; cargar reportes de calidad en Documentos; término solo con autorización.",
+     "cita": "Se solicita el compromiso de registrar y transmitir las inyecciones de los pozos en el Software M.E.E., mediante las exigencias de estándar mayor, dando cumplimiento a todo lo establecido en la Resolución D.G.A. N° 1238 y Resolución D.G.A. "
+    }
+   ]
+  },
+  {
+   "titulo": "Cese y término de la inyección",
+   "componente": "hidrogeologia",
+   "pregunta": "¿El cese/término de la inyección está justificado, paulatino y no afectará objetos de protección?",
+   "que_revisar": "Fecha y forma de cese justificada; autorización de autoridad ambiental; cierre de pozos/punteras y retiro de tuberías al término.",
+   "senales_de_alerta": "Cese abrupto o sin justificación; sin autorización; pozos no cegados.",
+   "normas": "Minuta Técnica N°56/2016",
+   "gravedad_tipica": "media",
+   "aplica_a": "Reinyección/recarga artificial",
+   "observaciones": 8,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Justificar medida de mitigación y detención 2051; antecedentes de que no afectará objetos de protección.",
+     "cita": "Se reitera la solicitud de entregar antecedentes que justifiquen la medida de mitigación y la fecha de detención de la reinyección (2051)..."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar fecha de detención de reinyección (2045) y acreditar que no afectará objetos de protección.",
+     "cita": "Justificar la fecha de detención de la reinyección (2045) y presentar los antecedentes que acrediten que la detención no afectará los objetos de protección."
+    },
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Cese de operación del sistema debe contar con visación de DGA.",
+     "cita": "El cese de la operación del sistema deberá contar con nuestra visación."
+    }
+   ]
+  },
+  {
+   "titulo": "Ubicación y características de pozos de inyección",
+   "componente": "hidrogeologia",
+   "pregunta": "¿La ubicación y características de los pozos/punteras de inyección están definidos, justificados y visados?",
+   "que_revisar": "Coordenadas, profundidad, cribas, zona de recarga y características de cada pozo; justificación hidrogeológica de la ubicación.",
+   "senales_de_alerta": "Pozos sin coordenadas; ubicación no justificada; cambios sin aprobación previa.",
+   "normas": "Minuta Técnica N°56/2016",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Reinyección, recarga artificial, barreras hidráulicas",
+   "observaciones": 8,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Definir y justificar ubicación de pozos de inyección y presentar características (dimensiones, profundidad cribas, zona de recarga).",
+     "cita": "se debe señalar que, lo referido al permiso ambiental sectorial PAS 158 adolece de información relevante y esencial, toda vez que no se tiene claridad de la ubicación y características de los pozos a utilizar para la inyección de agua, orig"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar mayores antecedentes sobre características de los pozos de inyección.",
+     "cita": "Se solicita presentar mayores antecedentes sobre las características de los pozos de inyección (profundidad de las cribas, zona de recarga, etc.)"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar otros pozos para reinyección, coordenadas, calidad, eventos, modelaciones; compromiso de registro.",
+     "cita": "se solicita indicar los otros pozos que eventualmente el titular puede extraer agua para utilizar en la reinyección..."
+    }
+   ]
+  },
+  {
+   "titulo": "Línea base y caracterización de pozos",
+   "componente": "hidrogeologia",
+   "pregunta": "¿La línea base incluye todos los pozos relevantes, actualizada y respaldada?",
+   "que_revisar": "Datos de línea base de todos los pozos (incl. SPM-11, UH-1, ZNS-53), comparación actual vs histórico, promedios anuales y número de datos.",
+   "senales_de_alerta": "Línea base incompleta o desactualizada; datos sin respaldo.",
+   "normas": "Minuta Técnica N°56/2016",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Reinyección/recarga artificial",
+   "observaciones": 8,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Respaldar datos UH-1 con históricos, justificar ZNS-53 y ajustar línea base incluyendo pozo SPM-11.",
+     "cita": "es esencial respaldar los datos obtenidos de los pozos situados en la Unidad Hidrogeológica 1 (UH-1) mediante comparaciones con datos históricos y justificar adecuadamente los valores del pozo ZNS-53..."
+    },
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Actualizar línea base comparando datos actuales con registros históricos.",
+     "cita": "se solicita la actualización de la línea de base en consideración a lo anteriormente expuesto."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Presentar antecedentes calidad aguas pozos cercanos NUP-1.",
+     "cita": "se solicita presentar antecedentes sobre la calidad de las aguas de pozos cercanos al NUP-1..."
+    }
+   ]
+  },
+  {
+   "titulo": "Anexo PAS 158 consistencia y completitud",
+   "componente": "hidrogeologia",
+   "pregunta": "¿El Anexo PAS 158 es consistente, completo y autocontenido con los demás antecedentes?",
+   "que_revisar": "Anexo actualizado, con todos los pozos, calidad química de todos los sectores, archivo geográfico y Excel de monitoreo.",
+   "senales_de_alerta": "Anexo inconsistente o incompleto; datos no consistentes entre adenda y anexo.",
+   "normas": "Minuta Técnica N°56/2016",
+   "gravedad_tipica": "media",
+   "aplica_a": "Reinyección/recarga artificial",
+   "observaciones": 7,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Usar mayor información y resolver discrepancias (P-4 conductividad/sodio; NUP-1 valores) entre Anexo PAS 158 y otros antecedentes.",
+     "cita": "se solicita al titular utilizar mayor cantidad de información disponible... se señalan los siguientes: a. Para el pozo P‑4 el titular señala... un valor promedio de conductividad de 2701 µS/cm, siendo que la Tabla 4 del Apéndice C7-2 se señ"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar Anexo PAS 158 actualizado, completo, autosuficiente y autocontenido.",
+     "cita": "Se solicita al titular presentar un Anexo PAS 158 actualizado, completo, autosuficiente y autocontenido, que considere las observaciones señaladas en el presente pronunciamiento."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar calidad química de aguas callejón, Tilopozo y Negrillar en Excel.",
+     "cita": "Se solicita presentar la calidad química de las aguas de los sectores callejón, Tilopozo y campo de pozos Negrillar..."
+    }
+   ]
+  },
+  {
+   "titulo": "PAS 158 cumple Minuta Técnica N°56",
+   "componente": "hidrogeologia",
+   "pregunta": "¿El PAS 158 responde todos los puntos y subpuntos de la Minuta Técnica N°56/2016 para todos los pozos?",
+   "que_revisar": "El PAS 158 debe cubrir explícitamente cada punto y subpunto de la MT N°56/2016, por pozo, con tablas y anexos consistentes.",
+   "senales_de_alerta": "PAS 158 incompleto o que solo responde parcialmente; anexo no autocontenido.",
+   "normas": "Minuta Técnica N°56/2016; Minuta Técnica N°12",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con reinyección/recarga artificial",
+   "observaciones": 6,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar contenidos del PAS 158 según ápice 6 de la Minuta Técnica N°56, respondiendo todos los puntos y subpuntos.",
+     "cita": "Se solicita presentar los contenidos del PAS 158, de acuerdo a lo establecido en el ápice 6 de la Minuta Técnica N° 56 de fecha 13 de septiembre de 2016, de nuestro Servicio, sobre Permiso Ambiental Sectorial relativo a las Obras de Recarga"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar antecedentes de planta de tratamiento y caracterización físico-química según Minuta Técnica N° 56 ápice 7.",
+     "cita": "Presentar mayores antecedentes del funcionamiento de la planta de tratamiento de las aguas extraídas desde el pozo N°6..."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar contenidos del PAS 158 según ápice 6 de Minuta Técnica N° 56.",
+     "cita": "Presentar los contenidos del PAS 158, de acuerdo a lo establecido en el ápice 6 de la Minuta Técnica N° 56..."
+    }
+   ]
+  },
+  {
+   "titulo": "Caudales y volúmenes mensuales de inyección",
+   "componente": "hidrogeologia",
+   "pregunta": "¿Los caudales y volúmenes mensuales de inyección están definidos para todo el periodo, con justificación?",
+   "que_revisar": "Tabla de caudales/volúmenes mensuales por pozo y periodo; justificación de distribución y de inicio/término; consistencia entre PAS y ADENDA.",
+   "senales_de_alerta": "Volúmenes no definidos para todo el periodo; inicio/término inconsistente entre documentos.",
+   "normas": "Minuta Técnica N°56/2016",
+   "gravedad_tipica": "media",
+   "aplica_a": "Reinyección/recarga artificial",
+   "observaciones": 6,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar inicio y término de inyección, tabla de volúmenes mensuales por pozo, justificar detención y acreditar que no afecta objetos de protección.",
+     "cita": "Indicar el inicio y término de la inyección, presentando una tabla con los volúmenes mensuales a inyectar durante todo el periodo por cada pozo. Además, justificar la fecha de detención de la inyección y presentar los antecedentes que acred"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar aumento de flujo inyectar (4 l/s) y disminución 2040; tabla de volúmenes mensuales 2025-2054.",
+     "cita": "Aclarar y entregar mayores antecedentes sobre el aumento del flujo a inyectar (4 l/s 10 l/s) y disminución de este en el año 2040..."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Reiterar solicitud de tabla de caudales y volúmenes mensuales a reinyectar.",
+     "cita": "Se reitera la solicitud de presentar una tabla con los caudales y volúmenes mensuales a reinyectar..."
+    }
+   ]
+  },
+  {
+   "titulo": "Validación del PAS 158 (PAT/modelo)",
+   "componente": "hidrogeologia",
+   "pregunta": "¿El PAS 158 se valida solo tras visto bueno de modelos y PAT?",
+   "que_revisar": "Aprobación favorable del PAT y visto bueno del modelo numérico antes de operar; informe con pruebas y función de punteras/pozos antes de iniciar.",
+   "senales_de_alerta": "PAS 158 validado sin PAT favorable; sin informe de pruebas.",
+   "normas": "Minuta Técnica N°56/2016",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Reinyección/recarga artificial",
+   "observaciones": 6,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "PAS 158 solo validable tras visto bueno modelo MNT, PAT y modelo ecosistémico.",
+     "cita": "este sólo podrá ser validado una vez que este Servicio de su visto bueno al 'Modelo Numérico Hidrogeológico del acuífero de MNT' y 'Plan de Alerta Temprana'..."
+    },
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "El PAS 158 solo podrá ser validado si DGA se pronuncia favorablemente respecto del Plan de Alerta Temprana.",
+     "cita": "sin perjuicio de las observaciones que se realizan sobre el PAS 158, este sólo podrá ser validado si nuestro Servicio se pronuncia favorablemente respecto del “Plan de Alerta Temprana” presentado en esta instancia."
+    },
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "PAS 158 sólo validable con visto bueno del Modelo Numérico y Línea Base.",
+     "cita": "este sólo podrá ser validado una vez que este Servicio de su visto bueno al 'Modelo Numérico' y 'Línea Base'"
+    }
+   ]
+  },
+  {
+   "titulo": "Visación DGA y aprobación de autoridad",
+   "componente": "hidrogeologia",
+   "pregunta": "¿La ubicación final, cese de operación y cambios de fuentes de inyección cuentan con visación de la DGA?",
+   "que_revisar": "Visación de DGA para ubicación final, cese de operación y fuentes alternativas; informe y archivo KMZ antes de modificar pozos.",
+   "senales_de_alerta": "Sin visación de DGA; cambios sin aprobación previa.",
+   "normas": "DGA; Minuta Técnica N°56/2016",
+   "gravedad_tipica": "media",
+   "aplica_a": "Reinyección/recarga artificial",
+   "observaciones": 4,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Ubicación final de obras de captación y reinyección debe contar con visación de DGA.",
+     "cita": "La ubicación final de las obras de captación y reinyección, deberá contar con visación de nuestro Servicio."
+    },
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Definir fuentes alternativas de agua y comprometerse a remitir informe y obtener visación antes de usarlas",
+     "cita": "se solicita definir en esta instancia cuáles serán las fuentes alternativas, además del compromiso de remitir un informe antes de utilizar otras fuentes y obtener por parte de este Servicio la visación"
+    },
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Remitir informe con características reales de las obras y KMZ antes de iniciar la operación del sistema de inyección",
+     "cita": "antes de iniciar la operación del sistema de inyección en los dos sectores, se remita a este Servicio un informe que contenga como mínimo las características reales de las obras"
+    }
+   ]
+  },
+  {
+   "titulo": "Modelación del efecto de la inyección",
+   "componente": "hidrogeologia",
+   "pregunta": "¿La modelación muestra el efecto de la reinyección sobre niveles, flujo pasante y calidad, hasta 100 años?",
+   "que_revisar": "Simulaciones de niveles piezométricos, flujo pasante y calidad de aguas en escenarios, con gráficos y resultados hasta 100 años posteriores.",
+   "senales_de_alerta": "Falta de modelación; efectos no demostrados; escenario sin evaluar.",
+   "normas": "Minuta Técnica N°56/2016",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Reinyección/recarga artificial",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Complementar anexo PAS 158: antecedentes de reinyección 14 l/s, modelaciones de efectos.",
+     "cita": "Presentar los antecedentes que avalan que el reinyectar un caudal de 14 l/s cerca de las vegas... permite resguardar la preservación ecosistémica."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar antecedentes y modelación del efecto de 25 l/s y de no extraer desde Negrillar.",
+     "cita": "Presentar los antecedentes que avalan que el extraer y reinyectar un caudal de 25 l/s..."
+    },
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Presentar gráficos del efecto de la medida sobre niveles piezométricos, flujo pasante y calidad de aguas hasta 100 años posteriores, en 3 escenarios",
+     "cita": "presentar gráficos que presenten el efecto de la medida sobre los niveles piezométricos, flujo pasante y calidad de las aguas durante el proyecto y posterior al término de la inyección (mínimo hasta 100 años posteriores al proyecto), en los"
+    }
+   ]
+  },
+  {
+   "titulo": "Fuentes de inyección y planta de tratamiento",
+   "componente": "hidrogeologia",
+   "pregunta": "¿Las fuentes de agua de inyección y la planta de tratamiento están indicadas, consistentes y con antecedentes de funcionamiento?",
+   "que_revisar": "Fuentes de inyección consistentes entre respuestas; planta de tratamiento con antecedentes de funcionamiento; fuentes alternativas informadas y visadas.",
+   "senales_de_alerta": "Fuentes inconsistentes; planta sin antecedentes; fuentes alternativas sin informar.",
+   "normas": "Minuta Técnica N°56/2016",
+   "gravedad_tipica": "media",
+   "aplica_a": "Reinyección/recarga artificial",
+   "observaciones": 4,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Señalar si se utilizará planta de tratamiento antes de la inyección y presentar antecedentes de funcionamiento.",
+     "cita": "Se solicita señalar si utilizará planta de tratamiento antes de la inyección de las aguas, cuando estas no se ajusten a la calidad requerida, en caso de ser así se solicita presentar los antecedentes sobre el funcionamiento de dicha planta."
+    },
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Actualizar PAS 158 con aclaración de fuentes de inyección (desaladora y pozos DAA).",
+     "cita": "se solicita actualizar el PAS 158 con la aclaración citada anteriormente"
+    },
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Rectificar o ratificar respuesta 5.41; definir otras fuentes de inyección y presentar antecedentes.",
+     "cita": "se solicita rectificar o ratificar lo señalado en la respuesta 5.41..."
+    }
+   ]
+  },
+  {
+   "titulo": "DAA, pruebas de infiltración y limpiezas",
+   "componente": "hidrogeologia",
+   "pregunta": "¿Los pozos en construcción cuentan con DAA subterráneas, pruebas de infiltración y antecedentes de limpiezas químicas?",
+   "que_revisar": "DAA subterráneas para pozos en construcción; período de pruebas de infiltración y caudal de diseño de punteras; antecedentes de limpiezas químicas.",
+   "senales_de_alerta": "Pozos sin DAA; sin pruebas de infiltración; sin antecedentes de limpiezas.",
+   "normas": "Minuta Técnica N°56/2016",
+   "gravedad_tipica": "media",
+   "aplica_a": "Reinyección/recarga artificial",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Entregar antecedentes sobre pozo en construcción; debe contar con DAA subterráneas.",
+     "cita": "se solicita entregar mayores antecedentes sobre el pozo en construcción, el cual debe contar con DAA subterráneas para su ejercicio..."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Señalar período de pruebas de infiltración y aclarar caudal de diseño de punteras (1 l/s vs 0,96 l/s).",
+     "cita": "se solicita señalar el periodo en el que realizaran las pruebas de infiltración en pozos y punteras, además se solicita aclarar cuál es el caudal de diseño de las punteras..."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Entregar antecedentes de limpiezas químicas de pozos (agentes, concentración, cantidad).",
+     "cita": "se solicita entregar mayores antecedentes a que refiere el ápice 3.a.2.7.11.4. 'Mantenimiento preventivo trimestral' del PAS 158..."
+    }
+   ]
+  }
+ ],
+ "reglamento": {
+  "art": 158,
+  "nombre": "Permiso para ejecutar obras para la recarga artificial de acuíferos.",
+  "tipo": "mixto",
+  "organismo": "DGA",
+  "norma_origen": "el artículo 66 del Decreto con Fuerza de Ley Nº 1.122, de 1981, del Ministerio de Justicia, Código de Aguas",
+  "requisitos_otorgamiento": "conservar y proteger el acuífero",
+  "contenidos_tecnicos_formales": "a) Descripción del tipo y disposición de las obras de recarga artificial. b) Caracterización de la calidad física y química de las aguas que se infiltrarán con la obra. c) Caracterización de la calidad de las aguas del sector influenciado directamente por la recarga artificial. d) Descripción y características geológicas e hidrogeológicas del sector de recarga. e) Plan de monitoreo. f) Plan de acción.",
+  "tramite_post_rca": "Autorización de recarga artificial de acuíferos (Código de Aguas, art. 66)",
+  "plazo_real_ref": null
+ }
+}

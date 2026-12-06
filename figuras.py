@@ -40,7 +40,11 @@ No inventes valores que no se lean. Si la página no tiene figuras, responde sol
 
 
 def paginas_con_figura(pdf, max_por_doc):
-    doc = pdfium.PdfDocument(str(pdf))
+    try:
+        doc = pdfium.PdfDocument(str(pdf))
+    except Exception as e:  # noqa: BLE001  (PDF dañado o cifrado: se omite)
+        print(f"  omito {pdf.name}: {e}", file=sys.stderr, flush=True)
+        return []
     out = []
     for i in range(len(doc)):
         pg = doc[i]

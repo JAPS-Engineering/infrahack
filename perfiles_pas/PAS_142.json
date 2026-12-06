@@ -1,0 +1,646 @@
+{
+ "entidad": "PAS 142",
+ "estadisticas": {
+  "observaciones": 176,
+  "proyectos_con_observaciones": 22,
+  "proyectos_analizados": 30,
+  "obs_por_proyecto": 8.0,
+  "por_ronda": {
+   "1": 121,
+   "2": 42,
+   "3": 13
+  },
+  "gravedad": {
+   "media": 133,
+   "baja": 15,
+   "alta": 28
+  },
+  "pct_reiteracion": 7,
+  "componentes": [
+   [
+    "residuos_sustancias",
+    173
+   ],
+   [
+    "general",
+    3
+   ]
+  ],
+  "capitulos": [
+   [
+    "pas",
+    167
+   ],
+   [
+    "descripcion_proyecto",
+    6
+   ],
+   [
+    "normativa",
+    2
+   ],
+   [
+    "contingencias",
+    1
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    176
+   ]
+  ],
+  "normas": [
+   [
+    "RSEIA art. 142",
+    12
+   ],
+   [
+    "PAS 142",
+    10
+   ],
+   [
+    "D.S. 148/03",
+    7
+   ],
+   [
+    "DS 148/2003",
+    6
+   ],
+   [
+    "PAS 142 / RSEIA art. 142",
+    4
+   ],
+   [
+    "Art. 142 Reglamento SEIA",
+    4
+   ],
+   [
+    "art. 142 RSEIA",
+    3
+   ],
+   [
+    "DS 148/03 MINSAL",
+    3
+   ],
+   [
+    "D.S. 148/03 del MINSAL",
+    2
+   ],
+   [
+    "Art. 87",
+    2
+   ],
+   [
+    "Reglamento del SEIA art. 142",
+    2
+   ],
+   [
+    "Circular B32/N° 14",
+    2
+   ]
+  ],
+  "obras": [
+   [
+    "residuos peligrosos",
+    12
+   ],
+   [
+    "almacenamiento residuos peligrosos",
+    10
+   ],
+   [
+    "PAS 142 bodegas",
+    9
+   ],
+   [
+    "PAS 142",
+    8
+   ],
+   [
+    "almacenamiento RESPEL",
+    8
+   ],
+   [
+    "bodega residuos peligrosos",
+    7
+   ],
+   [
+    "RESPEL",
+    6
+   ],
+   [
+    "baterías ion litio",
+    5
+   ],
+   [
+    "almacenamientos de residuos peligrosos",
+    4
+   ],
+   [
+    "sitio residuos peligrosos",
+    4
+   ],
+   [
+    "sitio de almacenamiento residuos peligrosos",
+    4
+   ],
+   [
+    "almacenamiento de residuos peligrosos",
+    3
+   ]
+  ],
+  "pas": [
+   [
+    "142",
+    176
+   ],
+   [
+    "140",
+    6
+   ],
+   [
+    "141",
+    2
+   ],
+   [
+    "143",
+    1
+   ],
+   [
+    "138",
+    1
+   ]
+  ]
+ },
+ "cobertura_pct": 100,
+ "checklist": [
+  {
+   "titulo": "Cuantificación y caracterización de residuos",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Los residuos peligrosos están identificados, caracterizados y cuantificados por instalación, fase y etapa, con capacidad de almacenamiento verificada?",
+   "que_revisar": "Tabla resumen de residuos por instalación/fase (tipo, cantidad, capacidad, frecuencia); peligrosidad y compatibilidad por sitio; desagregación por sitio; consistencia entre generación y capacidad; desglose Kg/mes o T/mes.",
+   "senales_de_alerta": "Cuadros sin numeración/módulos coherentes; cantidades totales inconsistentes con generación; falta de caracterización de peligrosidad; ausencia de desagregación por sitio.",
+   "normas": "D.S. 148/2003; PAS 142",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, almacenamiento de residuos peligrosos",
+   "observaciones": 25,
+   "proyectos": 15,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar nueva estimación de cantidades y caracterización de residuos peligrosos (construcción, operación y cierre), incluyendo envases de sustancias químicas peligrosas.",
+     "cita": "Titular no hace mención al almacenamiento y disposición de envases que hayan contenido sustancias químicas peligrosas, los cuales también corresponden a residuos peligrosos. Se solicita presentar una nueva estimación de cantidades y caracte"
+    },
+    {
+     "proyecto": "Proyecto Minero Tovaku",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Indicar característica de peligrosidad, incompatibilidades, unidad medida, aceite usado, filtros SX-EW.",
+     "cita": "Del listado de los residuos peligrosos indicados en tabla 3, sobre la característica de peligrosidad, se reitera indicar la característica de peligrosidad predominante"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar características de peligrosidad de cada residuo con sus códigos de identificación según D.S. 148/03 del MINSAL.",
+     "cita": "En el literal c) del PAS, se deben presentar las características de peligrosidad de cada residuo, junto con sus códigos de identificación de acuerdo al D.S. 148/03 del MINSAL."
+    }
+   ]
+  },
+  {
+   "titulo": "Autorización sanitaria y cumplimiento art. 142",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Cada sitio de almacenamiento de residuos peligrosos cuenta con autorización sanitaria vigente y cumple el art. 142 del RSEIA?",
+   "que_revisar": "Resolución sanitaria de proyecto y funcionamiento por sitio; acreditación de requisitos técnicos y formales de los PAS sectoriales; PAS por cada instalación; coherencia de capacidades autorizadas con residuos generados.",
+   "senales_de_alerta": "Ausencia de resolución sanitaria; galpón/bodega no incluida en permiso 142; sitios sin PAS; falta de acreditación de antecedentes solicitados.",
+   "normas": "RSEIA art. 142; D.S. 148/2003; PAS 142",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, almacenamiento de residuos peligrosos",
+   "observaciones": 26,
+   "proyectos": 13,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Aclarar si las 26 jaulas son puntos de acopio o almacenamientos de residuos peligrosos y actualizar PAS",
+     "cita": "se pregunta al proponente si estas 26 jaulas corresponden a puntos de acopio, de ser así los residuos peligrosos deberán ser enviados diariamente al Centro de consolidación de residuos... Se requiere aclare la información y actualice el pre"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Presentar contenidos técnicos y formales para acreditar art. 142 RSEIA (residuos peligrosos laboratorio)",
+     "cita": "el Titular deberá presentar todos los contenidos técnicos y formales para acreditar el cumplimiento del artículo 142 del RSEIA, para lo cual deberá considerar los lineamientos que se establecen en la Circular B32/N° 14..."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Explicar si instalaciones Tipo 1 y Tipo 2 corresponden a sitios de almacenamiento temporal; aclarar que Tipo 2 corresponden a jaulas (almacenamiento primario).",
+     "cita": "Explicar en cuanto a las instalaciones identificadas como “Tipo 1 y Tipo 2”, si es que estas corresponden a sitios de almacenamiento temporal de acuerdo a los requisitos sanitarios del D.S 142..."
+    }
+   ]
+  },
+  {
+   "titulo": "Planos y especificaciones constructivas de sitios",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Cada sitio de almacenamiento de residuos peligrosos cuenta con planos de planta, corte y elevación, especificaciones constructivas, emplazamiento y distanciamientos?",
+   "que_revisar": "Planos de planta, corte y elevación por cada sitio; características constructivas (materialidades, dimensiones, capacidades); área de emplazamiento, superficie, zona de carga/descarga y patio de maniobras; coherencia entre adenda y anexo; OGUC en carga de combustible.",
+   "senales_de_alerta": "Ausencia de planos o solo referencias textuales; inconsistencia entre vistas; cuadros sin numeración/módulos coherentes; falta de especificaciones constructivas por bodega.",
+   "normas": "D.S. 148/2003; PAS 142; OGUC",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, almacenamiento de residuos peligrosos",
+   "observaciones": 27,
+   "proyectos": 12,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Analizar cantidades, tipos de residuos y riesgos en bodegas de mina subterránea.",
+     "cita": "Respecto a las dos sitios de almacenamiento que se proyectan en la mina subterránea, el proponente deberá presentar un mayor análisis..."
+    },
+    {
+     "proyecto": "Proyecto Minero Tovaku",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Complementar PAS 142: descripción sitios, constructivas, clase/cantidades, medidas minimización, retención derrames.",
+     "cita": "De los literales presentados, debe complementar y corregir con lo siguiente..."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Planos de planta, corte y elevación de cada instalación de almacenamiento de RESPEL.",
+     "cita": "Planos de planta, corte y elevación de cada una de las instalaciones de almacenamiento."
+    }
+   ]
+  },
+  {
+   "titulo": "Distanciamientos y emplazamiento",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Los sitios de almacenamiento de residuos peligrosos respetan distancias mínimas a deslindes, construcciones, fuentes de agua y peligros naturales?",
+   "que_revisar": "Plano de emplazamiento con distanciamientos a deslindes, construcciones y fuentes de agua; estudio de peligros naturales del área; acreditación de distancias mínimas (p.ej. 15 m para inflamables/reactivos).",
+   "senales_de_alerta": "Planos sin distanciamientos; ausencia de estudio de peligros naturales; incumplimiento de distancias mínimas hacia deslindes.",
+   "normas": "D.S. 148/2003; PAS 142; OGUC",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, almacenamiento de residuos peligrosos",
+   "observaciones": 11,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar estudio del área de emplazamiento con peligros naturales y distanciamientos",
+     "cita": "De la descripción del sitio de almacenamiento, debe presentar Estudio del área de emplazamiento que dé cuenta de potenciales peligros naturales..."
+    },
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Acreditar distanciamiento mínimo de 15 m a deslindes por residuos inflamables",
+     "cita": "se generaran y almacenaran residuos del tipo inflamables, por lo que el distanciamiento del sitio a los deslindes de la propiedad no debe ser inferior a 15 metros..."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Plano de emplazamiento de cada sitio respecto a la actividad principal, con distanciamiento a construcciones y deslindes.",
+     "cita": "Plano de emplazamiento de cada uno de los sitios, respecto a la actividad principal donde incorpore el distanciamiento desde cada uno de los sitios hacia otras construcciones y hacia los deslindes de la propiedad."
+    }
+   ]
+  },
+  {
+   "titulo": "Contención de derrames y escurrimientos",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Los sitios de almacenamiento cuentan con sistema de contención de derrames y escurrimientos con capacidad, ubicación y plano?",
+   "que_revisar": "Sistema de retención/contención de derrames con capacidad (≥20% del volumen total o mayor contenedor), ubicación en plano o croquis, sistema alternativo y base de cálculo.",
+   "senales_de_alerta": "Sin croquis de contención; capacidad no justificada; ausencia de sistema alternativo; contención menor al 20% del volumen almacenado.",
+   "normas": "D.S. 148/2003; PAS 142",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, almacenamiento de residuos peligrosos",
+   "observaciones": 10,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Corregir capacidad del sistema de contención según Art. 33 D.S 148/2004 (≥ mayor contenedor o 20% total)",
+     "cita": "se deberá corregir la capacidad del sistema, según lo indicado en el Art N° 33 de D.S 148/2004"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar capacidad de los sistemas de contención de derrames y planimetría del sistema.",
+     "cita": "deberá indicar la capacidad de los sistemas de contención de derrames de cada una de las instalaciones de almacenamiento y presentar planimetría donde se visualice dicho sistema."
+    },
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Especificar características del sistema de contención de derrames y capacidad, según DS 148/2003.",
+     "cita": "Se solicita al proponente especificar las características del sistema de contención de derrames considerado, precisando su capacidad"
+    }
+   ]
+  },
+  {
+   "titulo": "Plan de manejo de residuos peligrosos",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El proyecto presenta un Plan de Manejo de Residuos Peligrosos con alternativas de sustitución, minimización y reciclaje?",
+   "que_revisar": "Plan de manejo presentado ante la autoridad sanitaria; alternativas de sustitución, minimización y reciclaje; cobertura de todas las edificaciones y construcciones en cada fase; medidas para minimizar afectación de agua, aire y suelo.",
+   "senales_de_alerta": "Lavado de residuos peligrosos sin justificación; ausencia de plan de manejo; análisis de residuos que no cubre todas las edificaciones; falta de alternativas de minimización.",
+   "normas": "RSEIA art. 142; D.S. 148/2003; PAS 142",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, almacenamiento de residuos peligrosos",
+   "observaciones": 9,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Describir residuos a lavar y eliminar lavado de residuos peligrosos (DS 148/2003 no lo acepta)",
+     "cita": "se requiere que describa que residuos pretende lavar. Además se señala que el DS. 148/2003 no acepta el lavado de residuos peligrosos, ya que sólo se incrementa la generación de estos..."
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "No descartar aplicabilidad del PAS 142 hasta argumentos fundados sobre cuantificación y almacenamiento de residuos peligrosos (incl. lodos PAS 139).",
+     "cita": "esta Autoridad Sanitaria no descartará la aplicabilidad del citado permiso, hasta que no se entreguen los argumentos fundados"
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar Plan de Manejo de Residuos Peligrosos (>12 t anuales) ante la Seremi de Salud, detallando alternativas de sustitución en fuente, minimización y reciclaje, y cuantificar cantidades y capacidades de almacenamiento actualizadas.",
+     "cita": "el titular señala en los antecedentes que se generarán más de 12 toneladas anuales de residuos peligrosos, le corresponderá presentar ante la Seremi de Salud un Plan de Manejo de Residuos Peligrosos... se solcita detallar que alternatias co"
+    }
+   ]
+  },
+  {
+   "titulo": "Consolidación y actualización del PAS 142",
+   "componente": "general",
+   "pregunta": "¿El PAS 142 se presenta consolidado en un anexo único y actualizado tras las modificaciones del proyecto?",
+   "que_revisar": "Anexo único y autoexplicativo; antecedentes actualizados por sitio y fase; consistencia entre adenda y anexo; aclaración de etapas del proyecto y de las instalaciones Tipo 1/Tipo 2.",
+   "senales_de_alerta": "PAS disperso; antecedentes desactualizados; inconsistencia entre adenda y anexo; falta de aclaración de fases.",
+   "normas": "PAS 142",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, almacenamiento de residuos peligrosos",
+   "observaciones": 7,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Señalar expresamente las fases del proyecto para las cuales tramitará el PAS 142",
+     "cita": "Se solicita al proponente señalar expresamente las fases del proyecto para las cuales tramitara el presente permiso sectorial"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Actualizar y presentar todos los antecedentes técnicos y formales del PAS 142 para ambas fases.",
+     "cita": "se indica al titular que debe actualizar y presentar todos los antecedentes técnicos y formales del presente PAS para ambas fases del proyecto."
+    },
+    {
+     "proyecto": "Fenix Gold",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Actualizar todos los antecedentes del PAS 142 por modificaciones de la Adenda.",
+     "cita": "PAS 142: Se solicita actualizar todos los antecedentes para evaluación del presente PAS por las modificaciones realizadas en la Adenda."
+    }
+   ]
+  },
+  {
+   "titulo": "Plan de contingencias y emergencias",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El plan de contingencias y emergencias cubre las bodegas de residuos peligrosos con medidas, responsables, plazos y vías de comunicación?",
+   "que_revisar": "Tabla resumen de plan de contingencias y emergencias con medidas, responsables, plazos y vías de comunicación a organismos sectoriales; cobertura de ambos tipos de bodega; actualizado por fases.",
+   "senales_de_alerta": "Plan de contingencias que no alude a residuos peligrosos; tablas incompletas; referencias a instalaciones no correspondientes; falta de actualización por fase.",
+   "normas": "PAS 142; D.S. 148/2003",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, almacenamiento de residuos peligrosos",
+   "observaciones": 13,
+   "proyectos": 5,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Aplicar medidas de control de emergencias también a residuos peligrosos en plan de contingencias y emergencia",
+     "cita": "las medidas establecidas anteriormente deben ser aplicadas para los Residuos Peligrosos también, ya que de eso se trata el presente PAS. Lo mismo se instruye para el Plan de Emergencia."
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar medidas de control para minimizar volatilización, arrastre, lixiviación.",
+     "cita": "indicar las medidas de control que se adoptarán para el almacenamiento"
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar contingencias (falla retiro, colapso) con medidas, responsables y plazos.",
+     "cita": "considerar otros tipos de contingencia como, por ejemplo: falla de frecuencia de retiro de residuos"
+    }
+   ]
+  },
+  {
+   "titulo": "Fase de cierre y cierre de depósitos",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El PAS 142 incluye la fase de cierre con descripción de sitios, cantidades y forma de cierre?",
+   "que_revisar": "Descripción de residuos en cierre, cantidades máximas, PAS del sitio de almacenamiento temporal y forma de cierre del depósito según D.S. 148/03; antecedentes técnicos y formales para cierre.",
+   "senales_de_alerta": "Ausencia de fase de cierre; cierre sin antecedentes técnicos; sitio de cierre no incorporado a PAS sectoriales.",
+   "normas": "D.S. 148/2003; PAS 142",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, almacenamiento de residuos peligrosos",
+   "observaciones": 7,
+   "proyectos": 5,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Describir residuos peligrosos en cierre y presentar PAS del sitio de almacenamiento temporal",
+     "cita": "De acuerdo a las actividades de cierre y desmantelamiento... debe describir los tipos y cantidad de residuos peligrosos a generar..."
+    },
+    {
+     "proyecto": "Actualización Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar clase de residuos a generar en etapa de cierre y cantidades máximas",
+     "cita": "El proponente debe indicar la clase de residuos a generar durante la etapa de cierre del proyecto"
+    },
+    {
+     "proyecto": "Actualización Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar clase de residuos a generar en etapa de cierre y cantidades máximas a almacenar",
+     "cita": "El proponente debe indicar la clase de residuos a generar durante la etapa de cierre del proyecto"
+    }
+   ]
+  },
+  {
+   "titulo": "Residuos específicos de proceso",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Los residuos específicos de proceso (mercurio, cianuro, ácido, lodos, yesos, catalizador, etc.) están identificados, cuantificados y manejados conforme al PAS aplicable?",
+   "que_revisar": "Plano de ubicación de almacenamientos de mercurio/cianuro; frecuencia de generación y almacenamiento; PAS 145 para electrolito/líquido scrubber; tratamiento de barros anódicos, yesos, lodos, escoria horno doré, polvos de fundición, rellenos plásticos/cerámicos; destino final y cumplimiento de Basilea; retiro diario o almacenamiento temporal conforme a DS 148/PAS 142.",
+   "senales_de_alerta": "Bodega de mercurio sin PAS o sin exclusividad; cianuro sin contenedores cerrados; relaves no caracterizados; ácido C sin autorización sanitaria; residuos sin frecuencia de generación.",
+   "normas": "D.S. 148/2003; PAS 142; PAS 145; D.S. 43",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, almacenamiento de residuos peligrosos",
+   "observaciones": 31,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Almacenar residuos de cianuro en contenedores cerrados y disponer el contenedor marítimo contaminado como tal",
+     "cita": "los residuos de cianuro sean almacenados en contenedores cerrados... enviar a disposición final los contenedores cerrados y no residuos a granel. Además, una vez terminada la vida útil del proyecto, el contenedor tipo marítimo utilizado com"
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Caracterizar relaves espesados por trazas de mercurio y/o cianuro y presentar antecedentes al PAS 142",
+     "cita": "esta autoridad requiere que realice una caracterización de los relaves espesados generados en su proceso, ya que estos podrían contener trazas de mercurio y/o cianuro, lo cual otorgaría al relave la característica de peligrosidad..."
+    },
+    {
+     "proyecto": "Modernización Fundición HVL - Paipote",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "No permitir lavado de rellenos plásticos/cerámicos; manejar como RESPEL.",
+     "cita": "no se permite el lavado de rellenos plásticos y cerámicos, dado que el artículo 24 del D.S. 148/03, solo aplica para plaguicidas"
+    }
+   ]
+  },
+  {
+   "titulo": "Residuos especiales (asbesto, relaves, equipos, envases, ductos)",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Los residuos especiales (asbesto, relaves, equipos eléctricos/electrónicos, envases, ductos) se manejan como residuos peligrosos?",
+   "que_revisar": "Cuantificación y manejo de asbesto friable según D.S. 148/03; caracterización de relaves espesados por trazas; clasificación de equipos eléctricos/electrónicos; estimación de envases de sustancias químicas; consideración de cañerías de oleoducto reemplazadas.",
+   "senales_de_alerta": "Asbesto no cuantificado; relaves no caracterizados; equipos eléctricos sin análisis de peligrosidad; envases no incluidos en el plan de manejo.",
+   "normas": "D.S. 148/2003; PAS 142",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, almacenamiento de residuos peligrosos",
+   "observaciones": 5,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Modernización Fundición HVL - Paipote",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Cuantificar y manejo de asbesto friable según D.S. 148/03.",
+     "cita": "Se consulta por la generación de Asbesto friable, dado que considera desmovilización y demolición de edificio de antigua data"
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Las cañerías de oleoducto deben considerarse residuos peligrosos; si persiste en clasificarlas como no peligrosas, presentar antecedentes formales para desclasificar.",
+     "cita": "Titular no ha considerado las cañerías de a reemplazar del oleoducto como residuo peligroso, declarandolo como residuo no peligroso... En caso que el titular pseriste en declararlos como residuo no peligroso, deberá presentar antecedentes f"
+    },
+    {
+     "proyecto": "Fenix Gold",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Cumplir DS 148/03 para residuos de EEE o presentar análisis de peligrosidad y estimar generación en kg/mes para actualizar PAS 142 o 140.",
+     "cita": "se solicita dar cumplimiento a la normativa vigente que establece que los residuos de equipos eléctricos y electrónicos en general como residuos peligrosos (DS 148/03)... la estimación de la generación de estos residuos en kg/mes para actua"
+    }
+   ]
+  },
+  {
+   "titulo": "Baterías de ion litio",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Las baterías de ion litio se manejan, almacenan y eliminan según D.S. 148/03 en instalaciones autorizadas?",
+   "que_revisar": "Almacenamiento temporal del proyecto, consideración en estimación de RESPEL, sistemas de detección/extinción/ventilación y orientaciones internacionales (p.ej. NFPA 855/2020).",
+   "senales_de_alerta": "Baterías no consideradas en RESPEL; ausencia de sistemas de detección/extinción; falta de instalación autorizada.",
+   "normas": "D.S. 148/2003; NFPA 855/2020",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, almacenamiento de residuos peligrosos",
+   "observaciones": 5,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Modernización Fundición HVL - Paipote",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Manejo, almacenamiento, transporte y eliminación de baterías ion litio según D.S. 148/03.",
+     "cita": "el manejo, almacenamiento, transporte y eliminación deben dar cumplimiento a los requisitos establecidos en el D.S. 148/03 del Ministerio de Salud, vale decir, su eliminación en instalaciones que cuenten con autorización sanitaria."
+    },
+    {
+     "proyecto": "Modernización Fundición HVL - Paipote",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Actualizar PAS 142 considerando almacenamiento temporal de baterías y estimación de RESPEL.",
+     "cita": "una vez generadas las baterías, deberán ser almacenadas en una instalación de almacenamiento transitorio, dentro de las instalaciones del proyecto y deben ser consideradas en la estimación de RESPEL durante las fases de construcción, operac"
+    },
+    {
+     "proyecto": "Modernización Fundición HVL - Paipote",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "La devolución al fabricante no está contemplada; baterías deben almacenarse en sitio temporal y considerarse en RESPEL.",
+     "cita": "Se indica que las baterías utilizadas serán devueltas al fabricante, esta figura no se encuentra contemplada en la actual normativa sanitaria aplicable, por tanto, y considerando que las baterías ion litio están clasificadas como residuos p"
+    }
+   ]
+  }
+ ],
+ "reglamento": {
+  "art": 142,
+  "nombre": "Permiso para todo sitio destinado al almacenamiento de residuos peligrosos.",
+  "tipo": "mixto",
+  "organismo": "SEREMI Salud",
+  "norma_origen": "el artículo 29 del Decreto Supremo Nº 148, de 2003, del Ministerio de Salud, Reglamento sanitario sobre manejo de residuos peligrosos",
+  "requisitos_otorgamiento": "que el almacenamiento de residuos en un sitio no afecte la calidad de las aguas, suelo y aire que pueda poner en riesgo la salud de la población",
+  "contenidos_tecnicos_formales": "a) Descripción del sitio de almacenamiento. b) Especificaciones técnicas de las características constructivas del sitio de almacenamiento y medidas de protección de condiciones ambientales. c) Clase de residuos, cantidades, capacidad máxima y período de almacenamiento. d) Medidas para minimizar cualquier mecanismo que pueda afectar la calidad del agua, aire, suelo que ponga en riesgo la salud de la población. e) Capacidad de retención de escurrimientos o derrames del sitio de almacenamiento. f) Plan de contingencias. g) Plan de emergencia.",
+  "tramite_post_rca": "Autorización sanitaria de sitio de almacenamiento de residuos peligrosos (D.S. 148, art. 29)",
+  "plazo_real_ref": null
+ }
+}

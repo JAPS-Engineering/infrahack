@@ -1,0 +1,621 @@
+{
+ "entidad": "PAS 137",
+ "estadisticas": {
+  "observaciones": 185,
+  "proyectos_con_observaciones": 29,
+  "proyectos_analizados": 30,
+  "obs_por_proyecto": 6.4,
+  "por_ronda": {
+   "1": 120,
+   "2": 39,
+   "3": 24,
+   "4": 2
+  },
+  "gravedad": {
+   "media": 112,
+   "baja": 24,
+   "alta": 49
+  },
+  "pct_reiteracion": 5,
+  "componentes": [
+   [
+    "geologia_geomorfologia",
+    102
+   ],
+   [
+    "general",
+    30
+   ],
+   [
+    "hidrogeologia",
+    13
+   ],
+   [
+    "riesgos_naturales",
+    12
+   ],
+   [
+    "aguas_superficiales",
+    10
+   ],
+   [
+    "residuos_sustancias",
+    8
+   ],
+   [
+    "flora_vegetacion",
+    3
+   ],
+   [
+    "medio_humano",
+    2
+   ]
+  ],
+  "capitulos": [
+   [
+    "pas",
+    180
+   ],
+   [
+    "descripcion_proyecto",
+    3
+   ],
+   [
+    "medidas",
+    1
+   ],
+   [
+    "linea_base",
+    1
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    185
+   ]
+  ],
+  "normas": [
+   [
+    "PAS 137",
+    9
+   ],
+   [
+    "Ley 20.551",
+    8
+   ],
+   [
+    "Guía PAS 137",
+    5
+   ],
+   [
+    "PAS art. 137",
+    3
+   ],
+   [
+    "Reglamento SEIA art. 137",
+    3
+   ],
+   [
+    "Ley de Cierre",
+    2
+   ],
+   [
+    "Ley de cierre",
+    2
+   ],
+   [
+    "Guía Trámite PAS artículo 137 Reglamento del SEIA",
+    2
+   ],
+   [
+    "CONAF",
+    1
+   ],
+   [
+    "DS N°41/2012",
+    1
+   ],
+   [
+    "guía PAS 137 (SEA)",
+    1
+   ],
+   [
+    "DS 41/2012",
+    1
+   ]
+  ],
+  "obras": [
+   [
+    "plan de cierre",
+    18
+   ],
+   [
+    "cierre",
+    13
+   ],
+   [
+    "rajo",
+    10
+   ],
+   [
+    "instalaciones remanentes",
+    10
+   ],
+   [
+    "botaderos",
+    9
+   ],
+   [
+    "depósito de relaves",
+    9
+   ],
+   [
+    "faena minera",
+    8
+   ],
+   [
+    "medidas de cierre",
+    5
+   ],
+   [
+    "post cierre",
+    5
+   ],
+   [
+    "post-cierre",
+    5
+   ],
+   [
+    "botadero",
+    4
+   ],
+   [
+    "cierre de faena minera",
+    4
+   ]
+  ],
+  "pas": [
+   [
+    "137",
+    185
+   ],
+   [
+    "136",
+    2
+   ]
+  ]
+ },
+ "cobertura_pct": 100,
+ "checklist": [
+  {
+   "titulo": "Monitoreo y post cierre",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿El monitoreo y las medidas de post cierre están definidos, con frecuencia, periodicidad, cubicación, materialidad y perpetuidad, y se realizan en la fase de cierre?",
+   "que_revisar": "Debe detallar acciones, puntos de control, criterios de verificación, reportes y periodicidad de monitoreo a largo plazo, distinguir cierre de post cierre, asignar monitoreos a la fase de cierre y comprometer mantención y reposición perpetua de las medidas.",
+   "senales_de_alerta": "Post cierre sin frecuencia ni materialidad; monitoreos en post cierre en lugar de cierre; medidas sin perpetuidad; falta de PSVA o de verificación de funcionamiento.",
+   "normas": "DS 41/2012; Ley 20.551",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los proyectos con PAS",
+   "observaciones": 40,
+   "proyectos": 16,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Definir acciones de cierre y post cierre; no medidas activas en post cierre",
+     "cita": "deben quedar definidas las acciones de cierre y post cierre, considerando que en el post cierre no se aceptaran medidas activas"
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Trasladar monitoreos a la etapa de cierre según criterios del Servicio",
+     "cita": "se reitera al titular que, en función de los criterios establecidos por este Servicio, los monitoreos tienen por objeto verificar la estabilidad química y física de la faena... deberán ser trasladados a la etapa de cierre"
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Ampliar información de medidas de post cierre (mantención y reposición de medidas de cierre)",
+     "cita": "se solicita ampliar la información, incluyendo medidas que respondan a la mantención y reposición de las medidas de cierre como, por ejemplo, reposición de señalética, mantención de canales de contorno, pretiles, caminos, etc."
+    }
+   ]
+  },
+  {
+   "titulo": "Estabilidad física del cierre",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿Las medidas de cierre aseguran la estabilidad física de cada instalación (botaderos, rajos, relaves, instalaciones remanentes), con metodología de evaluación de riesgos?",
+   "que_revisar": "Debe incluir metodología de evaluación de riesgos, medidas por instalación, configuración final de botaderos/relaves, impermeabilización de bases, perfilamiento geométrico y registros de depositación, con cobertura de materiales y parámetros de diseño definidos.",
+   "senales_de_alerta": "Medidas genéricas sin detalle por instalación; ausencia de metodología de riesgos; cobertura sin parámetros; registros de depositación no evidenciados.",
+   "normas": "DS 41/2012; DS 148/2012; Guía de Cierre de Faenas Mineras",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros con botaderos, rajos y depósitos de relaves",
+   "observaciones": 32,
+   "proyectos": 15,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar metodología utilizada para determinar tipo de medidas de cierre según evaluación de riesgos.",
+     "cita": "se solicita al titular indicar que metodología utilizó para determinar el tipo de medidas a implantar"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Describir medidas de cierre considerando nueva configuración del depósito de relaves Candelaria.",
+     "cita": "el titular indica las medidas de cierre que se mantendrán para el depósito, sin embargo, no describe las medidas que se implementarán considerando que existirá una nueva configuración"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Ampliar análisis de estabilidad física y química en cierre considerando interacción relaves-botadero y presentar medidas de cierre",
+     "cita": "se solicita ampliar la información incluyendo un análisis de estabilidad física y química que considere la relación e interacción entre el depósito de relaves-botadero en condición de cierre"
+    }
+   ]
+  },
+  {
+   "titulo": "Plan de cierre: estructura y cronograma",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿El Plan de Cierre desglosa etapas, actividades, tramitaciones sectoriales y cronograma, con aclaración de qué se entiende por Plan de cierre y sus plazos?",
+   "que_revisar": "El EIA/DIA debe presentar un plan de cierre que desglose actividades y tramitaciones sectoriales por etapa, con cronograma y tabla clara de plazos (DS 41/2012), actualizado conforme a la normativa vigente y al PAS sectorial.",
+   "senales_de_alerta": "Tabla de cierre sin definición de plazos; ausencia de cronograma; PAS mixto sin complementación sectorial; plan no actualizado tras observaciones previas.",
+   "normas": "DS 41/2012; DS 148/2012; Ley 20.551",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los proyectos mineros con PAS",
+   "observaciones": 27,
+   "proyectos": 11,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Obras complementarias de decantación y otras acciones, Proyecto Mina Invierno",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar antecedentes para el otorgamiento del PAS 137 de plan de cierre de la faena minera.",
+     "cita": "el titular deberá presentar los antecedentes para el otorgamiento del PAS 137, para construir y operar dos (2) sistemas de predecantación complementarios a los existentes en los canales interceptores N°1 y N°2."
+    },
+    {
+     "proyecto": "Fenix Gold",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Rectificar/aclarar/complementar identificación de peligro y medida para cierre y post cierre por instalación.",
+     "cita": "se solicita al titular rectificar, aclarar y/o complementar según corresponda, por instalación; la identificación de tipo de peligro /riesgo y la correspondiente medida"
+    },
+    {
+     "proyecto": "Fenix Gold",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Respaldar metodología utilizada para determinar medidas de cierre y post cierre en función de estabilidad física y química.",
+     "cita": "Respaldar e indicar que metodología utilizó para determinar el tipo de medidas a implantar en función de asegurar la estabilidad física y química"
+    }
+   ]
+  },
+  {
+   "titulo": "Riesgos naturales y cambio climático",
+   "componente": "riesgos_naturales",
+   "pregunta": "¿El cierre evalúa remoción en masa, inundaciones, lluvia máxima probable (retorno milenario), sismo máximo probable y cambio climático?",
+   "que_revisar": "Debe caracterizar áreas susceptibles a remoción en masa e inundaciones, estimar lluvia máxima probable y sismo máximo probable, analizar variación de pendientes y susceptibilidad tras construcción de botaderos y rajos, y considerar cambio climático.",
+   "senales_de_alerta": "Ausencia de eventos extremos milenarios; omisión de medidas de cierre para remoción en masa; ausencia de escenario climático futuro.",
+   "normas": "DS 41/2012; Guía de Cierre de Faenas Mineras",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos en zonas con remoción en masa, inundaciones y sismicidad",
+   "observaciones": 17,
+   "proyectos": 10,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Caracterizar áreas susceptibles a remoción en masa e inundaciones; figura en planta de tramos.",
+     "cita": "Se solicita ampliar la información referida a los Riesgos geológicos"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar levantamiento de eventos extremos para período milenario.",
+     "cita": "el titular debe incorporar un levantamiento de información asociada a los eventos extremos que se puedan presentar en el área de emplazamiento de la faena minera para un período milenario"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Explicar por qué no se consideran medidas de cierre para remoción en masa.",
+     "cita": "se solicita explicar por qué no se han considerado medidas de cierre que permitan eliminar o minimizar este riesgo."
+    }
+   ]
+  },
+  {
+   "titulo": "Aguas superficiales y escorrentía",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El cierre maneja escorrentía con canales de contorno milenario, vertederos de seguridad y desvío de aguas, sin contacto con instalaciones remanentes?",
+   "que_revisar": "Debe describir barrera hidráulica, canales de contorno para retorno milenario, vertedero de seguridad y canal evacuador, obra de desvío de aguas con detalles y cronogramas, y qué pasará con canales de saneamiento tras el cierre.",
+   "senales_de_alerta": "Omisión de canales milenario; ausencia de vertedero de seguridad; canales de contorno sin detalle ni cronograma.",
+   "normas": "DS 41/2012; DS 90/2012",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con botaderos y relaves",
+   "observaciones": 12,
+   "proyectos": 8,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ampliar información: barrera hidráulica, período de operación PTF post cierre y cobertura de protección.",
+     "cita": "En qué consiste la barrera hidráulica que se considera implementar como medida de mitigación y cuál sería su eficacia"
+    },
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar si los canales de contorno de botaderos fueron diseñados para retorno milenario; si no, ampliar para fase de cierre.",
+     "cita": "se solicita aclarar si los canales de contorno de los botaderos, que se mantendrán, fueron diseñados para un período de retorno milenario. De no ser así se requiere considerar para la fase de cierre la ampliación de éstos, con el fin de ase"
+    },
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Diseñar canales de contorno del depósito de relaves para período milenario.",
+     "cita": "específicamente de los canales de contorno, se indica que el titular debe considerar el diseño de los canales de contorno para un período milenario, para asegurar la estabilidad física y química del depósito a perpetuidad."
+    }
+   ]
+  },
+  {
+   "titulo": "Hidrogeología y aguas subterráneas",
+   "componente": "hidrogeologia",
+   "pregunta": "¿El cierre describe bombeo de infiltraciones, calidad de aguas subterráneas y verificación de su mantención?",
+   "que_revisar": "Debe indicar período de bombeo de infiltraciones en cierre, método/duración/metodología de verificación de calidad de aguas en post cierre, criterios de reubicación de puntos de monitoreo y mantención/supervisión de obras de manejo de aguas durante abandono pasivo.",
+   "senales_de_alerta": "Sin período de bombeo; sin método de verificación de calidad; puntos de monitoreo sin criterio de reubicación.",
+   "normas": "DS 41/2012; DS 90/2012 (agua)",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con rajos, botaderos y relaves",
+   "observaciones": 10,
+   "proyectos": 8,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ampliar información hidrogeológica: nivel freático, acuíferos, conductividad, direcciones de flujo, interacción agua superficial/subterránea.",
+     "cita": "Se solicita ampliar la información hidrogeológica presentada de tal manera de determinar los parámetros hidrogeológicos"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar acciones de mantención, conservación y supervisión de plantas HDS por 245 años y plan de reducción del periodo",
+     "cita": "este Servicio solicita presentar en extenso las acciones de mantención, conservación y supervisión durante 245 años..."
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ampliar información sobre estabilidad química de obras y verificar que no contaminarán aguas.",
+     "cita": "se solicita ampliar la información, presentando los antecedentes técnicos fundados que permitan verificar que las obras no producirán la contaminación de las aguas"
+    }
+   ]
+  },
+  {
+   "titulo": "Estabilidad química y drenaje ácido",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El cierre considera la estabilidad química de las instalaciones (rajo, botaderos, relaves), con caracterización mineralógica, drenaje ácido y medidas concretas?",
+   "que_revisar": "Debe presentar evaluación de potencial de drenaje ácido con caracterización mineralógica (superficial y capas profundas), programa de aguas ácidas y tratamiento, y medidas concretas derivadas del estudio, con seguimiento y controles de cierre.",
+   "senales_de_alerta": "Solo caracterización superficial; ausencia de ensayos de potencial de drenaje ácido; medidas de cierre no derivadas del estudio de estabilidad química.",
+   "normas": "DS 41/2012; Guía de Cierre de Faenas Mineras",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros con rajos, botaderos y relaves",
+   "observaciones": 18,
+   "proyectos": 7,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar potencial de drenaje ácido, caracterización mineralógica, seguimiento y controles de cierre; presentar estudios químicos en adenda.",
+     "cita": "Respecto a la estabilidad química de los botaderos, se requiere de una evaluación del potencial de drenaje ácido, considerando caracterización mineralógica de los estériles de los botaderos con sus respectivos respaldos. Informar el seguimi"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Medidas de cierre si no se asegura estabilidad química del rajo en 2 años.",
+     "cita": "Si terminado el período de 2 años considerado para el monitoreo de agua no se ha logrado asegurar la estabilidad química del rajo, cuáles son las medidas de cierre que tiene contemplado el titular"
+    },
+    {
+     "proyecto": "Rajo Inca",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Asegurar material UGA-1 no reactivo y presentar ensayos de potencial de generación de drenaje ácido antes de deposición.",
+     "cita": "El titular debe asegurar que el material de la UGA-1 que utilizará para tapar los rajos... sea no reactivo. Antes de comenzar la deposición de dicho material sobre los rajos, deberá presentar a la autoridad los resultados de ensayos de pote"
+    }
+   ]
+  },
+  {
+   "titulo": "Información general del proyecto",
+   "componente": "general",
+   "pregunta": "¿El EIA/DIA presenta coordenadas UTM, altitud, accesos, topografía, actividades económicas cercanas y tabla de instalaciones?",
+   "que_revisar": "Debe incluir coordenadas UTM y archivos KMZ/Shape, altura sobre el nivel del mar, accesos y carreteras de aproximación, antecedentes topográficos, actividades económicas cercanas afectadas y tabla de instalaciones que se mantienen, modifican o nuevas al cierre.",
+   "senales_de_alerta": "Ausencia de coordenadas/KMZ; sin altura ni accesos; sin topografía ni tabla de instalaciones.",
+   "normas": "DS 95/2001; Guía de EIA",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Todos los proyectos",
+   "observaciones": 10,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Describir actividades económicas relevantes cercanas que puedan verse afectadas por riesgos de estabilidad física y química.",
+     "cita": "Deberá describir las actividades económicas relevantes (incluyendo otras faenas mineras) cercanas al proyecto"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar significado de 'extensión temporal de la depositación' y ubicación de obras; obras de manejo de aguas.",
+     "cita": "Se solicita indicar a que se refiere con 'extensión temporal de la depositación de relaves convencionales'"
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Describir actividades económicas cercanas que puedan verse afectadas.",
+     "cita": "Describir las actividades (incluyendo otras faenas mineras) cercanas al proyecto que puedan verse afectadas por los riesgos de estabilidad física y química"
+    }
+   ]
+  },
+  {
+   "titulo": "Certificado de cierre y estabilidad química pasiva",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿El cierre garantiza estabilidad química pasiva en tiempo finito, con certificado de cierre como cumplimiento de la Ley de Cierre?",
+   "que_revisar": "Debe presentar medida de cierre pasiva para rajo y depósito de relaves que asegure estabilidad química en tiempo finito, certificado de cierre como cumplimiento de la Ley de Cierre, y monitoreos de estabilidad química y física antes de la entrega del certificado.",
+   "senales_de_alerta": "Cierre sin solución pasiva; certificado no definido; estabilidad química no asegurada al momento del cierre.",
+   "normas": "Ley 20.551; DS 41/2012",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con rajos y depósitos de relaves",
+   "observaciones": 9,
+   "proyectos": 5,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Indicar cómo se asegura la estabilidad química del rajo post cierre",
+     "cita": "se solicita al titular indicar como asegurara que se mantendrá la estabilidad química del rajo durante el post cierre"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Reevaluar y presentar medida de cierre para el rajo que asegure estabilidad química con solución pasiva en tiempo finito.",
+     "cita": "Se solicita reevaluar y presentar una medida de cierre para el rajo, que asegure la estabilidad química y permitan el cierre de la faena en un tiempo finito con una medida pasiva"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Diseñar medidas de cierre como solución definitiva en tiempo finito; presentar plazos y programa general de trabajo para la solución pasiva.",
+     "cita": "La(s) medida(s) de cierre propuesta(s) de acuerdo con los objetivos de control de riesgo, se deben diseñar tal como se indicó, mediante una solución definitiva implementada en un tiempo finito"
+    }
+   ]
+  },
+  {
+   "titulo": "Piscinas e instalaciones remanentes",
+   "componente": "general",
+   "pregunta": "¿El cierre contempla piscinas, instalaciones remanentes y cambios por aumento de diámetro/longitud del concentraducto?",
+   "que_revisar": "Debe complementar información de piscinas de sedimentación, indicar medidas de cierre y post cierre para piscinas, justificar no relleno hasta nivel del terreno, y contemplar fundaciones, piscinas no utilizadas y cambios por aumento de diámetro/longitud.",
+   "senales_de_alerta": "Piscinas sin medidas de cierre; ausencia de justificación de no relleno; cambios de instalaciones no reflejados.",
+   "normas": "DS 41/2012",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con piscinas de sedimentación y relaves",
+   "observaciones": 6,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Fenix Gold",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar medidas de cierre y post cierre para las cuatro piscinas de sedimentación.",
+     "cita": "se solicita indicar cuál o cuáles serán las medidas de cierre y post cierre para las cuatro piscinas de sedimentación."
+    },
+    {
+     "proyecto": "Fenix Gold",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Complementar información respecto a la piscina de sedimentación 1.",
+     "cita": "Se solicita complementar a información respecto a la piscina de sedimentación 1."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar cambios en piscinas de emergencia y otras instalaciones por nuevo concentraducto de 126 km y 8\".",
+     "cita": "y dado que se aumenta un 37% el volumen contenido en la tubería... se solicita indicar si habrá cambios en las piscinas de emergencia en cuanto a su capacidad, así como en otras instalaciones..."
+    }
+   ]
+  },
+  {
+   "titulo": "Residuos peligrosos y transporte aéreo",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El cierre considera manejo de residuos peligrosos y transporte aéreo de sales desde todos los acopios?",
+   "que_revisar": "Debe incluir medidas de control de transporte aéreo de sales, monitoreo de elementos químicos nocivos transportables vía aérea, manejo de residuos peligrosos en planta SX/SW y riesgos de emisión de material particulado post cierre.",
+   "senales_de_alerta": "Sin medidas de control aéreo; sin monitoreo de elementos químicos; residuos peligrosos no considerados.",
+   "normas": "DS 148/2012; Ley 20.920",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con acopios, plantas de lixiviación y relaves",
+   "observaciones": 4,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión El Way Este",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar riesgos por emisión de material particulado post cierre y medidas a implementar",
+     "cita": "se solicita aclarar si la composición de los botaderos podría generar riesgos a la población... por emisión de material particulado después del cierre."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Explicar por qué no se considera manejo de residuos peligrosos en planta SX y SW.",
+     "cita": "Se solicita explicar por qué no se ha considerado como medida de cierre el manejo de residuos peligrosos que podrían existir o generarse en la planta SX y SW."
+    },
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Analizar pertinencia de medidas de transporte de sales por viento desde todos los acopios de sales del proyecto.",
+     "cita": "se solicita analizar la pertinencia de incluir medidas asociadas al transporte de sales por efectos del viento, desde todos los acopios de sales del proyecto"
+    }
+   ]
+  }
+ ],
+ "reglamento": {
+  "art": 137,
+  "nombre": "Permiso para la aprobación del plan de cierre de una faena minera.",
+  "tipo": "mixto",
+  "organismo": "SERNAGEOMIN",
+  "norma_origen": "el artículo 6º de la Ley 20.551, de Cierre de Faenas e Instalaciones Mineras",
+  "requisitos_otorgamiento": "velar por la estabilidad física y química de las faenas de la industria extractiva minera, de manera de otorgar el debido resguardo a la vida y salud de las personas y medio ambiente",
+  "contenidos_tecnicos_formales": "a) Superficie que ocupa la Faena Minera o de Hidrocarburos b) Ubicación de la Faena Minera o de Hidrocarburos, indicando comuna, provincia y región y sus coordenadas UTM. c) Descripción del Entorno. Plano y reseña del área de influencia, que permita conocer la zona donde pueden ocasionarse los posibles impactos vinculados a la Estabilidad Física y Química de la Faena Minera o de Hidrocarburos. Asimismo, se deberán enunciar las áreas que comprenden la Faena Minera o de Hidrocarburos y los aspectos geológicos y atmosféricos de dichas áreas. d) Descripción de las medidas, acciones y obras destinadas a evitar, prevenir o eliminar los potenciales impactos que se derivan del desarrollo de la Industria Extractiva Minera, sean proyectos mineros o de hidrocarburos, en los lugares en que ésta se realice, de forma de asegurar la Estabilidad Física y Química de los mismos, de manera de otorgar el debido resguardo a la vida y salud de las personas y medio ambiente.",
+  "tramite_post_rca": "Aprobación del plan de cierre y garantía (Ley 20.551)",
+  "plazo_real_ref": null
+ }
+}

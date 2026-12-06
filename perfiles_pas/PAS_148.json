@@ -1,0 +1,760 @@
+{
+ "entidad": "PAS 148",
+ "estadisticas": {
+  "observaciones": 71,
+  "proyectos_con_observaciones": 6,
+  "proyectos_analizados": 30,
+  "obs_por_proyecto": 11.8,
+  "por_ronda": {
+   "1": 25,
+   "2": 36,
+   "3": 10
+  },
+  "gravedad": {
+   "baja": 19,
+   "media": 38,
+   "alta": 14
+  },
+  "pct_reiteracion": 7,
+  "componentes": [
+   [
+    "flora_vegetacion",
+    40
+   ],
+   [
+    "general",
+    12
+   ],
+   [
+    "aguas_superficiales",
+    7
+   ],
+   [
+    "arqueologia_patrimonio",
+    5
+   ],
+   [
+    "suelo",
+    4
+   ],
+   [
+    "hidrogeologia",
+    1
+   ],
+   [
+    "riesgos_naturales",
+    1
+   ],
+   [
+    "pas",
+    1
+   ]
+  ],
+  "capitulos": [
+   [
+    "pas",
+    51
+   ],
+   [
+    "linea_base",
+    7
+   ],
+   [
+    "medidas",
+    6
+   ],
+   [
+    "normativa",
+    3
+   ],
+   [
+    "area_influencia",
+    3
+   ],
+   [
+    "descripcion_proyecto",
+    1
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    71
+   ]
+  ],
+  "normas": [
+   [
+    "Guía de Monumentos Nacionales Pertenecientes al Patrimonio Cultural en el SEIA",
+    4
+   ],
+   [
+    "DS 40/2013 arts. 148, 150, 151",
+    1
+   ],
+   [
+    "DS 40/2013 arts. 148, 150",
+    1
+   ],
+   [
+    "DS 40/2013 arts. 148, 149, 150, 151",
+    1
+   ],
+   [
+    "DS 82/2010 art. 2, 3 y 4",
+    1
+   ],
+   [
+    "Ley 20.283",
+    1
+   ],
+   [
+    "Ley 20.283 art. 2°",
+    1
+   ],
+   [
+    "Requerimientos técnicos cartografía digital georreferenciada CONAF",
+    1
+   ],
+   [
+    "PAS 148",
+    1
+   ],
+   [
+    "PAS 150",
+    1
+   ],
+   [
+    "Instructivo Registro de Sitios",
+    1
+   ],
+   [
+    "D.S. 40/2012 art. 18",
+    1
+   ]
+  ],
+  "obras": [
+   [
+    "reforestación",
+    10
+   ],
+   [
+    "PAS 148",
+    7
+   ],
+   [
+    "obras del proyecto",
+    2
+   ],
+   [
+    "rodales bosque nativo",
+    2
+   ],
+   [
+    "tubería HDPE",
+    2
+   ],
+   [
+    "sector Hornitos",
+    2
+   ],
+   [
+    "proyecto",
+    1
+   ],
+   [
+    "reforestación sectorial",
+    1
+   ],
+   [
+    "bocatoma",
+    1
+   ],
+   [
+    "sector 7.1",
+    1
+   ],
+   [
+    "predios del proyecto",
+    1
+   ],
+   [
+    "zanja de infiltración",
+    1
+   ]
+  ],
+  "pas": [
+   [
+    "148",
+    71
+   ],
+   [
+    "150",
+    9
+   ],
+   [
+    "151",
+    5
+   ],
+   [
+    "149",
+    3
+   ]
+  ]
+ },
+ "cobertura_pct": 99,
+ "checklist": [
+  {
+   "titulo": "Reforestación: diseño y prendimiento",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿El diseño de reforestación asegura prendimiento (densidad >= original, diámetro mínimo de cuello, capacidad de uso de suelo, riego de mantención, análisis hidrológico)?",
+   "que_revisar": "EIA/DIA debe justificar densidades por rodal, diámetro mínimo de plantas, capacidad de uso de suelo del sitio, cobertura arbórea por campaña, riego de mantención y sustentabilidad hidrológica.",
+   "senales_de_alerta": "Densidades no justificadas; diámetro de cuello sin garantía de prendimiento; ausencia de análisis hidrológico; falta de cobertura arbórea por campaña.",
+   "normas": "DS 148/2004; CONAF",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, proyectos con reforestación",
+   "observaciones": 8,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Corregir punto 5.6 reforestación: promedio ponderado de especies arbóreas 277 pl/ha; se requiere mínimo 369 pl/ha, propuesta alcanza 347 pl/ha.",
+     "cita": "de acuerdo a las densidades indicadas para área de corta el promedio ponderado de las especies arbóreas alcanza a 277 pl/ha, así para asegurar que el 75% de prendimiento no generara densidades inferiores a las originales, se requiere un pro"
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Presentar diseño hidrológico forestal que dé sustentabilidad a la reforestación en mediano y largo plazo.",
+     "cita": "se hace necesario que el titular considere presentar durante la presentación sectorial un diseño hidrológico forestal"
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Establecer e informar capacidad de uso de suelo del sitio a reforestar (punto 6.2).",
+     "cita": "En el punto 6.2 de la reforestación el titular deberá establecer e informar la capacidad de uso de suelo del sitio a reforestar."
+    }
+   ]
+  },
+  {
+   "titulo": "Alcance y completitud del PAS",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿El PAS considera todos los sectores con vegetación regulada (bosque nativo, riberas, especies en categoría) y presenta la línea base y antecedentes actualizados?",
+   "que_revisar": "EIA/DIA debe identificar toda la vegetación regulada intervenida y su área de influencia, con PAS mixtos (148/150) cuando aplique, y acreditar la línea base de flora/vegetación en terreno.",
+   "senales_de_alerta": "PAS omiten sectores de vegetación regulada; línea base desactualizada o sin respaldo de terreno; ausencia de PAS para especies en categoría.",
+   "normas": "DS 148/2004; DS 150/2004; CONAF; SEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, proyectos con bosque nativo",
+   "observaciones": 9,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar todos los aspectos de intervención de vegetación regulada (PAS mixtos arts. 148, 150, 151 DS 40/2013)",
+     "cita": "El titular debe considerar todos los aspectos relativos a la intervención de vegetación regulada (y que requiere la presentación de Permisos Ambientales Sectoriales Mixtos conformes a los artículos 148°, 150° y 151° del DS 40/2013)"
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar sectores con vegetación regulada que requieren PAS 150 y 148 no considerados por el titular",
+     "cita": "existen sectores con vegetación regulada que requieren la presentación de PAS 150 y 148, situación que el titular no considera, se solicita aclarar"
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Re-evaluar línea de base de flora y vegetación y presentar antecedentes para PAS 148, 149, 150, 151",
+     "cita": "Se solicita al titular re-evaluar la línea de base de Flora y Vegetación a objeto de levantar adecuadamente la información... y presentar los respectivos antecedentes para la obtención de los permisos ambientales sectoriales"
+    }
+   ]
+  },
+  {
+   "titulo": "Recursos hídricos y obras de arte",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El PAS/EIA caracteriza recursos hídricos (tipo, temporalidad, ancho de cauce), incluye quebradas asociadas a áreas de corta y detalla obras de arte y conservación con diseño hidrológico?",
+   "que_revisar": "EIA/DIA debe incluir quebradas asociadas, caracterización de cursos (masas, temporalidad, ancho), obras de arte y estructuras para cursos no permanentes, y diseño hidrológico de obras de conservación.",
+   "senales_de_alerta": "Quebradas omitidas; obras de arte sin detalle; obras de conservación sin diseño hidrológico; mapa sin toda la red hídrica.",
+   "normas": "DS 148/2004; DGA; CONAF",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, proyectos con cursos de agua",
+   "observaciones": 7,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Ampliar y corregir punto 5.2 recursos hídricos incluyendo quebradas asociadas a áreas de corta R04 y R06.",
+     "cita": "Amplíe y corrija los antecedentes respecto del punto 5.2 Recursos hídricos incluyendo las quebradas asociadas a las áreas de corta de los rodales R04 (Canal Norte 2) y R06 (Canal Norte 2)..."
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Detallar medidas específicas para cursos de agua no permanentes intervenidos, obras y estructuras, con cartografía.",
+     "cita": "amplíe los antecedentes detallando las medidas específicas para los cursos de agua no permanentes que se intervienen indicando obras y estructuras que corresponda e incorporando cuando corresponda a la cartografía..."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Establecer sector con medidas de seguridad para vehículos/camiones y detallar obras de arte",
+     "cita": "En las medidas de protección del recurso hídrico, se deberá establecer un sector con todas las medidas de seguridad..."
+    }
+   ]
+  },
+  {
+   "titulo": "Cartografía y presentación del PAS",
+   "componente": "general",
+   "pregunta": "¿Las medidas de protección se representan en cartografía a escala adecuada, las tablas incluyen obra relacionada, superficies con máximo 2 decimales y cronograma coincide con años reales?",
+   "que_revisar": "EIA/DIA debe presentar cartografía a escala adecuada según CONAF, tablas con obra relacionada, superficies con 2 decimales, ubicación y justificación de superficies pequeñas, y cronograma coherente.",
+   "senales_de_alerta": "Cartografía sin escala adecuada; superficies con más decimales; cronograma inconsistente; tablas sin obra relacionada.",
+   "normas": "CONAF; DS 148/2004",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Minería, proyectos con PAS",
+   "observaciones": 6,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Acompañar cartografía digital georreferenciada según requerimientos del PAS 148",
+     "cita": "Acompañe la cartografía digital georreferenciada de acuerdo a los requerimientos del PAS148"
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Indicar ubicación y justificación de superficies de 1, 28 y 14 m² en áreas 1.1, 1.2 y 1.7",
+     "cita": "para las áreas 1.1, 1.2 y 1.7, se establece una superficie de intervención de 1, 28 y 14 metros cuadrados respectivamente"
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Corregir año 2021 para intervención del área 3.10 en Tabla 6.1",
+     "cita": "Tabla 6.1 de la corta, se señala el año 2021 para la intervención del área 3.10, por lo que se debe corregir el año."
+    }
+   ]
+  },
+  {
+   "titulo": "Calidad de muestreo y línea base",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿El muestreo de rodales cumple el mínimo de unidades muestreales y reporta error muestral, nivel de confianza, superficie y número de parcelas, con datos respaldados en terreno?",
+   "que_revisar": "EIA/DIA debe presentar muestreo con unidades mínimas, error muestral y nivel de confianza, superficie y número de parcelas, y densidades de especies respaldadas por campo.",
+   "senales_de_alerta": "Muestreo insuficiente; tablas sin respaldo de campo; unidades con Cordia decandra sin muestreo adicional; formulario sin tipo forestal ni nombres científicos completos.",
+   "normas": "Protocolo CONAF; DS 148/2004",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, proyectos con bosque nativo",
+   "observaciones": 5,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Continuidad Operacional Distrito Pleito Fase 3",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aumentar muestreos en unidades 30, 31, 32 para analizar aplicabilidad PAS 148 (Bosque).",
+     "cita": "se solicita al titular, aumentar los esfuerzos de muestreos... en las unidades donde puede alcanzar las condiciones de Bosque... PAS 148"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ampliar esfuerzo de muestreo para rodales 01, 03 y 04 a mínimo 03 unidades muestreales",
+     "cita": "se solicita amplíe el esfuerzo de muestreo para los rodales 01,03 y 04, para que alcancen este valor mínimo"
+    },
+    {
+     "proyecto": "Continuidad Operacional Distrito Pleito Fase 3",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Asimilar Cordia decandra al Tipo Forestal Esclerófilo y señalar nombre científico completo de las especies dominantes.",
+     "cita": "se le solicita al proponente asimilar esta especie al Tipo Forestal Esclerófilo... solamente se muestran las siglas de las iniciales del nombre científico"
+    }
+   ]
+  },
+  {
+   "titulo": "Reforestación: sitio y medidas de protección",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿La reforestación se propone en sitio independiente de la compensación del EIA y detalla cerco, señaléticas, casillas, metodología de plantación, cortafuego, agua de riego y protección contra ganado/lagomorfos?",
+   "que_revisar": "EIA/DIA debe ubicar reforestación sectorial separada de compensación, con medidas de protección (cerco, señaléticas, obras de conservación, cortafuego, riego, protección de ganado/lagomorfos) y metodología acorde a la formación natural.",
+   "senales_de_alerta": "Reforestación confundida con compensación; medidas sin casillas ni metodología; ausencia de protección contra ganado/lagomorfos.",
+   "normas": "DS 148/2004; CONAF",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, proyectos con reforestación",
+   "observaciones": 5,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Proponer sitio de reforestación sectorial distinto al indicado en el Capítulo 7 del EIA",
+     "cita": "debe realizarse de forma independiente de las medidas de compensación o mitigación ambiental contempladas en el EIA, por tanto se debe proponer un sitio distinto al indicado en el Capítulo 7 del EIA."
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Proteger la plantación contra daño de ganado caprino y lagomorfos mediante cerco u otra alternativa.",
+     "cita": "es imprescindible la protección de la plantación sobre el potencial daño por ganado y lagomorfos, mediante cerco u otra alternativa"
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Especificar construcción del cerco, ubicación y diseño de señaléticas, obras de conservación en rodal de reforestación",
+     "cita": "En las medidas de reforestación, falta especificar o detallar la construcción del cerco. Identificar la ubicación de las señaléticas..."
+    }
+   ]
+  },
+  {
+   "titulo": "Prevención y control de incendios forestales",
+   "componente": "riesgos_naturales",
+   "pregunta": "¿El plan de protección contra incendios detalla herramientas mínimas, ubicación, responsables, períodos de revisión, señaléticas y fuentes de agua en áreas de corta y reforestación?",
+   "que_revisar": "EIA/DIA debe detallar medidas de prevención/control coherentes con el Plan de Emergencias, con señaléticas y fuentes de agua georreferenciadas, en áreas de intervención y reforestación.",
+   "senales_de_alerta": "Plan sin herramientas/responsables; señaléticas sin coordenadas; ausencia de medidas en rodales de reforestación.",
+   "normas": "Plan de Emergencias; CONAF",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, proyectos en zonas forestales",
+   "observaciones": 5,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar tipo y número de herramientas mínimas de combate, ubicación, responsables y períodos de revisión",
+     "cita": "indicar cuáles (tipo y número) serán las herramientas mínimas de combate de incendio que se mantendrán en el área del proyecto"
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Especificar medidas incendios: anexo Reglamento Operación Verano MLP, capacitaciones, áreas críticas, procedimiento, señaléticas, herramientas, vigilancia, CONAF 130, fuentes agua",
+     "cita": "Medidas de prevención y control de incendios forestales, se debe especificar, e incluir, el anexo se encuentra el Reglamento Operación Verano de MLP..."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Instalar señaléticas de prevención contra incendios en áreas de corta y reforestación.",
+     "cita": "El titular deberá instalar señaléticas prevención contra incendios forestales tanto en las áreas de corta como en la de reforestación."
+    }
+   ]
+  },
+  {
+   "titulo": "Suelo y uso de suelo",
+   "componente": "suelo",
+   "pregunta": "¿La clasificación de uso de suelos es del profesional autor y las medidas de protección incluyen delimitación, protección de vegetación aledaña y control de erosión en pendientes?",
+   "que_revisar": "EIA/DIA debe acreditar clasificación de uso de suelo, medidas de protección de suelo (delimitación, vegetación aledaña, erosión) y anexos referenciados efectivamente presentados.",
+   "senales_de_alerta": "Clasificación sin autor; medidas sin delimitación; anexos de suelo ausentes; protección de vegetación aledaña confundida con flora.",
+   "normas": "DS 148/2004; SEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, proyectos con intervención de suelo",
+   "observaciones": 4,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir delimitación áreas, protección vegetación aledaña, obras de conservación de suelo y control de erosión en pendientes >10%",
+     "cita": "En las medidas de protección ambiental al suelo, se deberá considerar elementos como la delimitación de las áreas, medidas de protección para la vegetación aledaña..."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Anexo 11-2 con detalles de zanja de infiltración no presentado en la adenda.",
+     "cita": "En las medidas de protección de suelo se indica: Ver los detalles de la zanja de infiltración en el Anexo 11-2, Numeral 7.2, sin embargo, dicho anexo no se presenta en la adenda."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Precisar medidas de protección de suelo (extracción de semillas corresponde a flora) y detallar protección de vegetación aledaña en pendientes.",
+     "cita": "se indica “Se prohíbe la extracción de semillas de cualquier especie en las áreas aledañas al área de intervención”, lo cual esta medida correspondería a una medida de protección a la flora. Además se le reitera al titular poder detallar me"
+    }
+   ]
+  },
+  {
+   "titulo": "Rodales: definición y cartografía",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿Los rodales declarados cumplen la definición legal de bosque, están sin repeticiones, distinguen rodales aprobados de proyectos anteriores y se cartografían georreferenciadamente?",
+   "que_revisar": "EIA/DIA debe definir rodales con precisión, separar superficie efectiva del proyecto, incluir cartografía digital georreferenciada y verificar definición legal de bosque.",
+   "senales_de_alerta": "Denominaciones repetidas; superficies sin 2 decimales; cartografía sin georreferenciación; rodales no diferenciados de proyectos previos.",
+   "normas": "DS 148/2004; CONAF",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, proyectos con bosque nativo",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Aclarar por qué incluye rodales R04, R05 y R06 de la RCA N°40/2018 y cuál es la superficie efectiva del proyecto; modificar antecedentes",
+     "cita": "se solicita al titular aclarar, por qué incluye en el presente PAS los rodales R04, R05 y R06, que formarían parte de lo aprobado en la RCA N°40/2018 del Proyecto «Peraltamiento Tranque de Relave N°6», y cuál es la superficie efectiva asoci"
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Rodales 1.1-1.8 no cumplen definición de bosque; revisar y aclarar información, considerando posible afectación de formación boscosa.",
+     "cita": "constata que ella no cumple con la definición de bosque establecida en el artículo 2° de la Ley 20.283"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Corregir denominación de rodales en punto 5.3 Vegetación (R03 repetido)",
+     "cita": "Corrija lo indicado en el Punto 5.3 Vegetación, en la denominación de los rodales ya que el rodal R03 está repetido"
+    }
+   ]
+  },
+  {
+   "titulo": "PAS acreditado y actualizado",
+   "componente": "general",
+   "pregunta": "¿Los PAS requeridos están otorgados/acreditados y actualizados en los anexos del expediente, y la tabla de cumplimiento de legislación ambiental incorpora todos los PAS?",
+   "que_revisar": "EIA/DIA debe acreditar que todos los PAS requeridos fueron otorgados y están actualizados en los anexos, y que la tabla de cumplimiento incorpora todos.",
+   "senales_de_alerta": "PAS rechazados o incumplidos; tabla de cumplimiento incompleta; anexos sin PAS actualizados.",
+   "normas": "DS 148/2004; SEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, proyectos con PAS",
+   "observaciones": 2,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "No se otorgan los PAS 148 y 151",
+     "cita": "No se otorgan los Permisos Sectoriales Ambientales 148 y 151."
+    },
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Acreditar el PAS 148, actualizado en el Anexo 15.",
+     "cita": "Acredita el PAS 148, actualizado en el Anexo 15."
+    }
+   ]
+  },
+  {
+   "titulo": "Antecedentes prediales y unipredialidad",
+   "componente": "general",
+   "pregunta": "¿Los estudios técnicos de PAS se presentan de forma unipredial y las tablas de antecedentes incluyen propietario, rol de avalúo, uso actual del suelo y superficie según título de dominio y SII?",
+   "que_revisar": "EIA/DIA debe presentar PAS unipredial, con tablas de antecedentes prediales completas (propietario, rol de avalúo, uso actual, superficie según título de dominio y SII).",
+   "senales_de_alerta": "PAS no unipredial; tablas de predios incompletas; Fisco de Chile sin rol de avalúo.",
+   "normas": "DS 148/2004; CONAF",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Minería, proyectos con PAS",
+   "observaciones": 6,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar estudios técnicos de forma unipredial",
+     "cita": "deberá presentar los estudios técnicos de forma unipredial al momento de la presentación sectorial."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Ingresar PAS 148, 149 y 151 de forma unipredial",
+     "cita": "Los PAS 148, 149 y 151 se deberán ingresar de forma unipredial."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Completar tabla 1-1: propietario predio 1 y rol de avalúo predios 12 y 13",
+     "cita": "falta completar la información del predio 1 correspondiente a: Nombre del propietario y de los predios 12 y 13: Rol de avalúo."
+    }
+   ]
+  },
+  {
+   "titulo": "Arqueología en áreas de reforestación",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿Se realizó inspección visual arqueológica del área de reforestación (remoción de superficie) con informe de arqueólogo y envío al CMN/SMA?",
+   "que_revisar": "EIA/DIA debe incluir inspección visual arqueológica previa a la intervención, con informe de arqueólogo/a y notificación al CMN y SMA.",
+   "senales_de_alerta": "Área de reforestación sin inspección arqueológica; informe ausente; componente arqueológico no evaluado en remoción de superficie.",
+   "normas": "Ley 17.288; CMN; SMA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, proyectos con reforestación",
+   "observaciones": 5,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Efectuar inspección visual arqueológica del área de reforestación con informe profesional",
+     "cita": "se solicita efectuar la adecuada evaluación del componente arqueológico mediante una inspección visual de la superficie durante la presente evaluación ambiental"
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Realizar evaluación arqueológica en áreas destinadas a reforestación (PAS 148 y 150)",
+     "cita": "Se reitera lo solicitado en pronunciamientos anteriores... respecto a realizar la adecuada evaluación del componente arqueológico en las áreas destinadas a la reforestación"
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Inspección visual de superficie con al menos 2 meses de anticipación, por arqueólogo/a, con informe al CMN y SMA",
+     "cita": "Se deberá implementar una inspección visual de la superficie del sector comprometido para la reforestación, con al menos 2 meses de anticipación..."
+    }
+   ]
+  },
+  {
+   "titulo": "Consistencia EIA/Adenda/PAS",
+   "componente": "general",
+   "pregunta": "¿La información de área de influencia, obras lineales y descripción de intervención es consistente entre EIA, Adenda y formularios de PAS?",
+   "que_revisar": "EIA/DIA debe presentar información de área de influencia y obras lineales consistente entre EIA, Adenda, Anexo y formularios de PAS, incluyendo cartografía de formaciones vegetales.",
+   "senales_de_alerta": "Discrepancias entre EIA/Adenda/PAS; cartografía de formaciones vegetales inconsistente con PAS.",
+   "normas": "SEIA; DS 148/2004",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, proyectos con PAS sectoriales",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Corregir inconsistencia sobre intervención de vegetación por tubería HDPE",
+     "cita": "En la respuesta 2.12 del Adenda... se señala que la tubería de HDPE... sin requerir la corta de la vegetación. Lo anterior, difiere... Pas 148 y Anexo 7.5... habrá intervención de bosque nativo esclerófilo"
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Corregir inconsistencia sobre intervención de bosque nativo en tubería HDPE (2 km) entre Adenda y PAS 148/Anexo 7.5",
+     "cita": "En la respuesta 2.12 del Adenda... La habilitación de la tubería... no requerirá de intervenciones del terreno... difiere además de la información del Capítulo VI Permisos Ambientales Sectoriales (Pas 148)"
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar cartografía de formaciones vegetales para sector Hornitos y aclarar diferencia con anexo 10-2",
+     "cita": "Se solicita presentar para el sector \"Hornitos\", la cartografía de formaciones vegetales... Se solicita aclarara la diferencia con anexo 10-2, donde se indica que en ese sector existe bosque nativo de preservación."
+    }
+   ]
+  },
+  {
+   "titulo": "Medidas de protección y señaléticas",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿Las medidas de flora y fauna incluyen capacitaciones verificables, señaléticas de prohibición, cerco y obras de conservación del rodal?",
+   "que_revisar": "EIA/DIA debe detallar medidas de protección con capacitaciones verificables, señaléticas de prohibición, cerco y obras de conservación del rodal.",
+   "senales_de_alerta": "Medidas sin capacitaciones verificables; señaléticas sin detalle; ausencia de cerco y obras de conservación.",
+   "normas": "DS 148/2004; CONAF",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, proyectos con bosque nativo",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Implementar capacitaciones con medios de verificación y señaléticas de prohibición de caza/destrucción de flora",
+     "cita": "En las medidas de flora y fauna, implementar capacitaciones o charlas a la protección de la flora y fauna nativa del sector con medios de verificación..."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Especificar construcción del cerco, ubicación y diseño de señaléticas, obras de conservación en rodal de reforestación",
+     "cita": "En las medidas de reforestación, falta especificar o detallar la construcción del cerco. Identificar la ubicación de las señaléticas..."
+    }
+   ]
+  },
+  {
+   "titulo": "Otros temas menores",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿La intervención en riberas se define con parámetro concreto y cumple las zonas de protección del DS 82/2010?",
+   "que_revisar": "EIA/DIA debe definir intervención en riberas con parámetro concreto y respetar zonas de protección del DS 82/2010.",
+   "senales_de_alerta": "Intervención en riberas sin parámetro; zonas de protección del DS 82/2010 no respetadas.",
+   "normas": "DS 82/2010; DS 148/2004",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, proyectos con riberas",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Definir ribera en relación a parámetro concreto (línea de crecida) y cumplir DS 82/2010",
+     "cita": "no se define la ribera en relación a algún parámetro concreto, como la línea de crecida del cuerpo de agua en un período determinado"
+    }
+   ]
+  }
+ ],
+ "reglamento": {
+  "art": 148,
+  "nombre": "Permiso para corta de bosque nativo.",
+  "tipo": "mixto",
+  "organismo": "CONAF",
+  "norma_origen": "el artículo 5º de la Ley Nº 20.283 sobre recuperación del bosque nativo y fomento forestal",
+  "requisitos_otorgamiento": "reforestar o regenerar una superficie de terreno igual, a lo menos, a la cortada o explotada, con especies del mismo tipo forestal",
+  "contenidos_tecnicos_formales": "a) Antecedentes del o los predios objeto de intervención. b) Descripción de las obras asociadas a la intervención. c) Descripción del área y especies a intervenir. d) Condiciones de la reforestación o regeneración. e) Medidas de protección. f) Cartografía georreferenciada.",
+  "tramite_post_rca": "Plan de manejo de corta de bosque nativo (Ley 20.283)",
+  "plazo_real_ref": "CONAF 2 a 5 meses, 45-50 % de rechazo (cnep2025)"
+ }
+}

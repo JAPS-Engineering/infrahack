@@ -1,0 +1,825 @@
+{
+ "entidad": "PAS 140",
+ "estadisticas": {
+  "observaciones": 329,
+  "proyectos_con_observaciones": 24,
+  "proyectos_analizados": 30,
+  "obs_por_proyecto": 13.7,
+  "por_ronda": {
+   "1": 181,
+   "2": 94,
+   "3": 54
+  },
+  "gravedad": {
+   "media": 237,
+   "baja": 52,
+   "alta": 40
+  },
+  "pct_reiteracion": 7,
+  "componentes": [
+   [
+    "residuos_sustancias",
+    290
+   ],
+   [
+    "riesgos_naturales",
+    13
+   ],
+   [
+    "general",
+    10
+   ],
+   [
+    "geologia_geomorfologia",
+    8
+   ],
+   [
+    "fauna",
+    2
+   ],
+   [
+    "suelo",
+    2
+   ],
+   [
+    "calidad_aire",
+    2
+   ],
+   [
+    "hidrogeologia",
+    1
+   ]
+  ],
+  "capitulos": [
+   [
+    "pas",
+    308
+   ],
+   [
+    "descripcion_proyecto",
+    13
+   ],
+   [
+    "normativa",
+    7
+   ],
+   [
+    "seguimiento",
+    1
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    329
+   ]
+  ],
+  "normas": [
+   [
+    "RSEIA art. 140",
+    37
+   ],
+   [
+    "PAS 140",
+    21
+   ],
+   [
+    "PAS 140 / RSEIA art. 140",
+    8
+   ],
+   [
+    "art. 140 RSEIA",
+    6
+   ],
+   [
+    "DS 40/2012 art. 140",
+    6
+   ],
+   [
+    "Circular B32/014/2020",
+    6
+   ],
+   [
+    "art. 140 Reglamento del SEIA",
+    4
+   ],
+   [
+    "Dcto. 06/09 del MINSAL",
+    2
+   ],
+   [
+    "artículo N° 140 del D.S. N°40/13",
+    2
+   ],
+   [
+    "D.S. 148/03",
+    2
+   ],
+   [
+    "DS 148/03 MINSAL",
+    2
+   ],
+   [
+    "DS 4",
+    1
+   ]
+  ],
+  "obras": [
+   [
+    "relleno de madera",
+    20
+   ],
+   [
+    "PAS 140 relleno maderas",
+    13
+   ],
+   [
+    "PAS 140",
+    12
+   ],
+   [
+    "sitios residuos domésticos",
+    10
+   ],
+   [
+    "sitios temporales residuos",
+    10
+   ],
+   [
+    "sitio lodos",
+    9
+   ],
+   [
+    "almacenamiento de residuos",
+    8
+   ],
+   [
+    "almacenamiento de neumáticos",
+    8
+   ],
+   [
+    "residuos no peligrosos",
+    7
+   ],
+   [
+    "residuos sólidos domésticos",
+    7
+   ],
+   [
+    "sitios de almacenamiento residuos no peligrosos",
+    6
+   ],
+   [
+    "relleno de residuos no peligrosos",
+    6
+   ]
+  ],
+  "pas": [
+   [
+    "140",
+    329
+   ],
+   [
+    "142",
+    6
+   ],
+   [
+    "141",
+    3
+   ],
+   [
+    "138",
+    2
+   ],
+   [
+    "139",
+    1
+   ]
+  ]
+ },
+ "cobertura_pct": 100,
+ "checklist": [
+  {
+   "titulo": "Sitios de almacenamiento: descripción, planimetría y características constructivas",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El EIA/PAS 140 describe y planimetria cada sitio de almacenamiento (características constructivas, cortes, elevaciones, distanciamientos, capacidad, piso sólido, cierre perimetral, techumbre, contención de derrames, ventilación y área de lavado)?",
+   "que_revisar": "Coordenadas, planos de planta/elevación/cortes, distancias a construcciones/deslindes/cursos de agua/elementos sensibles, capacidad de recepción y almacenamiento coherente con la generación estimada.",
+   "senales_de_alerta": "Sitios sin planos o distanciamientos, capacidad inconsistente, falta de contención de derrames o piso sólido.",
+   "normas": "Normativa de residuos sólidos y EIA/DIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería y proyectos con almacenamiento temporal de residuos",
+   "observaciones": 76,
+   "proyectos": 16,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Diseñar sitios con características constructivas sanitarias (cobertura, piso lavable, contención derrames, área lavado, cierre perimetral, ventilación, retiro diario, frecuencia ≥3 veces/semana).",
+     "cita": "deberá cumplir con las características constructivas según la normativa sanitaria aplicable (tipo de cobertura, piso lavable, sistema de contención de derrames y área de lavado... cierre perimetral propio, sistema de ventilación, retiro dia"
+    },
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Detallar lugar de emplazamiento y características constructivas de instalaciones de almacenamiento de residuos no peligrosos",
+     "cita": "De la descripción de los sitios, debe detallar el lugar de emplazamiento de las instalaciones de almacenamiento de residuos no peligrosos..."
+    },
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Describir tipos y cantidad de residuos en cierre y presentar PAS del sitio de almacenamiento temporal",
+     "cita": "De acuerdo a las actividades de cierre y desmantelamiento... debe describir los tipos y cantidad de residuos no peligrosos y asimilables..."
+    }
+   ]
+  },
+  {
+   "titulo": "Antecedentes y completitud del PAS 140",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El PAS 140 cumple los contenidos técnicos y formales requeridos, acredita los antecedentes mínimos de la circular B32/014/2020, responde las consultas formuladas y está actualizado para las 3 fases del proyecto?",
+   "que_revisar": "Contenido formal y técnico del PAS 140, antecedentes mínimos, respuestas a consultas, actualización por fases y coherencia entre tablas, anexos y referencias.",
+   "senales_de_alerta": "PAS 140 desactualizado, incoherencias entre tablas/anexos, omisión de antecedentes mínimos o respuestas incompletas.",
+   "normas": "Circular B32/014/2020; normativa sectorial de PAS 140",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Todos los proyectos con PAS 140 (minería, infraestructura)",
+   "observaciones": 34,
+   "proyectos": 14,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "No se pronunciará conforme al PAS 140 hasta acreditar lo señalado e incluir observaciones de consulta 67 y contenidos técnicos/formales.",
+     "cita": "esta Autoridad no se pronunciará conforme sobre este PAS hasta que se acredite todo lo señalado anteriormente"
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Dar respuesta a las consultas del PAS 140 relacionadas con Residuos No Peligrosos; no se acredita cumplimiento.",
+     "cita": "D.S. 594/99 MINSAL: Se solicita al titular dar respuesta a las consultas del PAS 140 relacionadas con Residuos No Peligrosos. No se ha podido acreditar cumplimiento"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Actualizar y presentar todos los antecedentes técnicos y formales del PAS 140 para ambas fases.",
+     "cita": "se indica al titular que debe actualizar y presentar todos los antecedentes técnicos y formales del presente PAS para cada una de las instalaciones de almacenamiento, para ambas fases del proyecto."
+    }
+   ]
+  },
+  {
+   "titulo": "Caracterización y cuantificación de residuos",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El EIA/DIA presenta la caracterización cualitativa y cuantitativa de los residuos desagregada por tipo, fase, instalación y edificación, incluyendo cierre, y se identifican emisiones odorantes?",
+   "que_revisar": "Estimación desagregada por tipo/fase/instalación, caracterización por sector y área, cobertura de todas las construcciones y evaluación de olores.",
+   "senales_de_alerta": "Estimaciones globales sin desagregación, ausencia de caracterización de lodos o emisiones odorantes no evaluadas.",
+   "normas": "Normativa de residuos sólidos y EIA/DIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Todos los proyectos con generación de residuos",
+   "observaciones": 27,
+   "proyectos": 13,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Continuidad Operacional al año 2040 de Compañía Minera Punta de Lobos LTDA.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Analizar edificaciones y construcciones que generan residuos en cada fase, nuevas y existentes, e identificar destinatarios autorizados.",
+     "cita": "se solicita al titular que haga un análisis acabado de todas las edificaciones y construcciones que generan residuos, en cada una de las fases del proyecto, tanto nuevas como existentes, identificando además los destinatarios autorizados pa"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Entregar caracterización cualitativa y cuantitativa por sector en cada depósito",
+     "cita": "Se solicita entregar la caracterización cualitativa y cuantitativa a almacenar por sector en cada uno de los depósitos"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Describir características técnicas de cada sector de almacenamiento",
+     "cita": "Se solicita al proponente la descripción de las características técnicas de cada uno de los sectores en los cuales solicita el almacenamiento"
+    }
+   ]
+  },
+  {
+   "titulo": "Retiro, destino final y autorizaciones sanitarias",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El documento define la frecuencia de retiro, el destino final y las autorizaciones sanitarias/sectoriales de los residuos (RSD, RNP y especiales), y los sitios están incorporados a los PAS sectoriales?",
+   "que_revisar": "Frecuencia de retiro, destino final, autorizaciones sanitarias vigentes y registro en PAS sectoriales.",
+   "senales_de_alerta": "Ausencia de autorización sanitaria, destino final no definido, residuos no registrados en PAS sectoriales.",
+   "normas": "Normativa sanitaria de residuos y PAS sectoriales",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, todas las etapas",
+   "observaciones": 23,
+   "proyectos": 13,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Habilitar al menos un sitio temporal por área (Chacay, Chacay-Mauro, Mauro, Mauro-Punta Chungo, Punta Chungo) para RSD de construcción.",
+     "cita": "se requiere que habilite a lo menos un sitio temporal por área (Chacay, Chacay-Mauro, Mauro, Mauro-Punta Chungo, Punta Chungo) para dar adecuado manejo a los residuos sólidos asimilables a domésticos generados en etapa de construcción."
+    },
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar técnicamente capacidad de sitios autorizados o presentar antecedentes del PAS",
+     "cita": "el titular deberá justificar técnicamente y con base de cálculos que los sitios de almacenamiento temporal... ya autorizados cuentan con la capacidad suficiente..."
+    },
+    {
+     "proyecto": "Modernización Fundición HVL - Paipote",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Todo lugar de acumulación/disposición de basuras debe ser autorizado por la SEREMI de Salud.",
+     "cita": "Todo lugar destinado a la acumulación, selección, industrialización, comercio o disposición final de basuras y desperdicios de cualquier clase la SEREMI de Salud debe autorizar la instalación."
+    }
+   ]
+  },
+  {
+   "titulo": "Clasificación y manejo de residuos peligrosos y especiales",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Los residuos se clasifican correctamente (peligrosos vs no peligrosos), se segregan/etiquetan, se disponen en sitios autorizados e incluyen los residuos peligrosos/especiales en el PAS 140/142, fundamentando su no peligrosidad cuando corresponda?",
+   "que_revisar": "Clasificación, segregación, etiquetado, sitios autorizados y fundamentación de no peligrosidad.",
+   "senales_de_alerta": "Clasificación errónea, residuos peligrosos sin sitios autorizados, fundamentación ausente.",
+   "normas": "Normativa de residuos peligrosos y PAS 140/142",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con demolición, ductos y residuos de construcción",
+   "observaciones": 16,
+   "proyectos": 8,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Las cañerías de oleoducto deben considerarse residuos peligrosos; si el titular persiste en clasificarlas como no peligrosas, presentar antecedentes para desclasificar.",
+     "cita": "titular declara como residuo no peligroso las cañerías de oleoducto. A juicio de esta autoridad sanitaria, dicho residuo debiera ser consdierado un residuo peligrosos toda vez que contuvo y/o estuvo en contacto con hidrocarburos... En caso "
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Aclarar el RSINP de extintores y considerarlos como residuo peligroso en PAS 142.",
+     "cita": "aclarar el RSINP correspondiente a los extintores... este corresponde a un residuo peligroso y debe ser considerado dentro del PAS 142."
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Explicitar manejo y condiciones de almacenamiento de residuos especiales según Dcto. 06/09 del MINSAL",
+     "cita": "los residuos especiales, su manejo y condiciones de almacenamiento se encuentran establecidos en el Dcto. 06/09 del MINSAL, por lo cual el Titular deberá explicitarlos en este PAS"
+    }
+   ]
+  },
+  {
+   "titulo": "Disposición final de residuos y lodos",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El sitio de disposición final (incluido relleno sanitario y lodos DAR/ARD) presenta estudios, planos, distancias, composición fisicoquímica, mecanismo de transporte, plan de operación, cierre y seguimiento, sin riesgo y conforme a normativa sanitaria?",
+   "que_revisar": "Caracterización de lodos con muestreo representativo, diseño del sitio de disposición final, 3 fases del proyecto, tablas de forma de almacenamiento y exclusión de lodos de PTAS/fosas sépticas.",
+   "senales_de_alerta": "Lodos sin caracterización, disposición final sin plan de cierre o con riesgo sanitario.",
+   "normas": "Normativa sanitaria de disposición final de residuos",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con disposición final de residuos industriales y lodos",
+   "observaciones": 39,
+   "proyectos": 7,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Precisar composición fisicoquímica de aguas contactadas y residuos sólidos; clasificar piscina de emergencia según DS 148/2003; PAS 140 o 144.",
+     "cita": "se solicita al proponente precisar la composición fisicoquímica de las aguas contactadas y de los residuos sólidos generados tras el secado"
+    },
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Acreditar contenidos técnicos y formales PAS 140 para áreas de acopio/almacenamiento de sales de descarte, tratamiento y disposición final.",
+     "cita": "el proponente deberá acreditar los contenidos técnicos y formales establecidos para el otorgamiento del permiso contenido en el art. 140 del Reglamento del SEIA, para todas las áreas de acopio o almacenamiento de sales de descarte"
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Describir zona emplazamiento y características constructivas; estudios geológico, hidrogeológico e hidrológico; plano topográfico; distancias a cursos agua, fuentes consumo humano, viviendas, establecimientos sensibles.",
+     "cita": "Literal a.1), Describir las características de la zona de emplazamiento de los sitios de disposición de residuos... Para el sitio de disposición final deberá presentar estudios geológico, hidrogeológico e hidrológico... Presentar un plano t"
+    }
+   ]
+  },
+  {
+   "titulo": "Contingencias, emergencias y vectores",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El documento describe planes de contingencia y emergencias (clasificación incorrecta, derrames, incendio, eventos climáticos), identifica peligros naturales y vectores, y define vías de comunicación?",
+   "que_revisar": "Planes de contingencia/emergencia, identificación de peligros naturales y vectores, vías de comunicación y complementación del plan de emergencia de la instalación.",
+   "senales_de_alerta": "Planes de emergencia incompletos, ausencia de identificación de vectores o peligros naturales.",
+   "normas": "Normativa de gestión de emergencias y EIA/DIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con almacenamiento y áreas de operación",
+   "observaciones": 22,
+   "proyectos": 7,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Señalar cómo se asegura que no se disponga residuos no correspondientes sin sistema de control",
+     "cita": "Se solicita al proponente señalar como asegurara que no se dará disposición final a residuos que no correspondan si no tiene sistema de control o manejo de rechazos"
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Describir sistemas de control de emisiones, derrames, lixiviados y alternativas de eliminación.",
+     "cita": "presentar una descripción detallada de los sistemas de control de emisiones"
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Describir medidas ante incorrecta clasificación de residuos.",
+     "cita": "Describir las medidas de manejo que implementará ante una incorrecta clasificación de residuos"
+    }
+   ]
+  },
+  {
+   "titulo": "Residuos domiciliarios y estándares sanitarios",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Los sitios de residuos domiciliarios/asimilables cumplen estándares sanitarios (techado, cercado, radier de cemento, área de lavado, conexión a alcantarillado)?",
+   "que_revisar": "Condiciones sanitarias del sitio y conexión a alcantarillado.",
+   "senales_de_alerta": "Sitio sin techado/cercado, radier o área de lavado ausentes.",
+   "normas": "Normativa sanitaria de residuos asimilables",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, residuos asimilables a domiciliarios",
+   "observaciones": 11,
+   "proyectos": 7,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Implementar sala de basura en operación; características constructivas, distanciamiento, sistemas de contención y lavado de contenedores.",
+     "cita": "sectorialmente sólo se otorga autorización sanitaria a esta alternativa durante etapa de construcción"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Sitio de residuos domésticos: piso de concreto, cierre perimetral, techumbre y retiro ≤3 días.",
+     "cita": "el sitio de almacenamiento debe contar con piso sólido de concreto, cierre perimetral que evite el ingreso de personal no autorizado o animales silvestres oportunistas y además protección ante las inclemencias del medio ambientes mediante t"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir agua al interior del recinto de residuos asimilables domiciliarios y sistema de recepción de aguas residuales de lavado.",
+     "cita": "el almacenamiento de residuos asimilables a domiciliarios, instalación que, además, deberá considerar la instalación de agua al interior de este recinto"
+    }
+   ]
+  },
+  {
+   "titulo": "Carga de combustible y sistemas de extinción de incendios",
+   "componente": "riesgos_naturales",
+   "pregunta": "¿Los almacenamientos de combustible, neumáticos y residuos cuentan con estudio de carga de combustible, sistema de extinción y plan de evacuación acorde, para todas las fases del proyecto?",
+   "que_revisar": "Estudio de carga de combustible, sistemas de extinción y plan de evacuación en todas las fases.",
+   "senales_de_alerta": "Carga de combustible sin estudio, sistemas de extinción ausentes o plan de evacuación incompleto.",
+   "normas": "Normativa de seguridad contra incendios",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Almacenamientos de combustible, neumáticos y residuos inflamables",
+   "observaciones": 18,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Describir características constructivas de sitios de almacenamiento temporal y estudio de carga de combustible",
+     "cita": "Debe describir las características constructivas de cada sitio de almacenamiento temporal... presentando estudio de carga de combustible..."
+    },
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar sistema de control de incendio, análisis de riesgo y estudio de carga de combustible para patio de neumáticos",
+     "cita": "no se presenta sistema de control de incendio de acuerdo a la carga de combustible, no presenta análisis de riesgo ni estudio de carga de combustible"
+    },
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Reiterar considerar sistema de control de incendios según carga de combustible (neumáticos CAEX)",
+     "cita": "el titular no responde a lo solicitado. Por tanto, se reitera considerar sistema de control de incendios según carga de combustible."
+    }
+   ]
+  },
+  {
+   "titulo": "Neumáticos, chatarras y reciclables",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Los sitios de neumáticos fuera de uso, chatarras y reciclables están separados, con piso sólido, cierre perimetral, acceso independiente, techumbre, medidas contra vectores y aves, detección/extinción de incendio y estudio de carga de combustible cuando corresponda?",
+   "que_revisar": "Separación de sitios, piso sólido, cierre perimetral, techumbre, medidas sanitarias y estudio de carga de combustible.",
+   "senales_de_alerta": "Sitios mezclados, sin techumbre o sin medidas contra vectores/incendio.",
+   "normas": "Normativa sanitaria de residuos y EIA/DIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería y proyectos con acopio de neumáticos, chatarras y reciclables",
+   "observaciones": 12,
+   "proyectos": 5,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Tovaku",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "No cumple DS 594/1999 Minsal para la cancha de almacenamiento de neumáticos fuera de uso",
+     "cita": "El proyecto cumple con normativa de carácter ambiental aplicable, a excepción del DS 594/1999 Minsal para la cancha de almacenamiento de neumáticos fuera de uso."
+    },
+    {
+     "proyecto": "Proyecto Minero Tovaku",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Detallar sitio de almacenamiento de neumáticos: cierre perimetral, techumbre, piso sólido, medidas contra vectores y sistemas de detección/extinción de incendio",
+     "cita": "el titular no describe mayores detalles del sitio de almacenamiento de residuos no peligrosos... no considera piso sólido... No considera medidas sobre el apozamiento de agua en los neumáticos generando la atracción de vectores... tampoco d"
+    },
+    {
+     "proyecto": "Proyecto Minero Tovaku",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Definir características de la estructura soportante del sitio conforme al estudio de carga de combustible",
+     "cita": "No define las características de la estructura soportante del sitio y que se ajuste a lo establecido en su estudio de carga de combustible."
+    }
+   ]
+  },
+  {
+   "titulo": "Otros antecedentes y permisos",
+   "componente": "general",
+   "pregunta": "¿El proyecto acredita estaciones de monitoreo, permisos municipales, materialidad de cierre perimetral y reciclaje/valorización?",
+   "que_revisar": "Estaciones de monitoreo, permisos municipales, materialidad de cierre perimetral y planes de reciclaje/valorización.",
+   "senales_de_alerta": "Permisos municipales ausentes, estaciones de monitoreo no acreditadas, cierre perimetral sin materialidad.",
+   "normas": "Normativa de EIA/DIA y permisos municipales",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con monitoreo, cierre y reciclaje",
+   "observaciones": 4,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Aclarar dónde se encuentran seis estaciones fijas (nombre, ubicación UTM, resolución autorizó como EMRP); red aprobada MLP tiene nueve estaciones.",
+     "cita": "se aclara que de acuerdo a lo indicado en la RE. 2908/2006... la red de monitoreo aprobada para MLP sólo cuenta con nueve estaciones registradas... se requiere que aclare dónde se encuentran las seis estaciones fijas mencionadas..."
+    },
+    {
+     "proyecto": "Proyecto Minero Tovaku",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar si reciclaje/valorización es interno o externo; si interno, presentar contenidos técnicos.",
+     "cita": "se solicita aclarar si el reciclaje o valorización de los residuos no peligrosos será dentro de la misma instalación..."
+    },
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Los permisos de evacuación/tratamiento/disposición de aguas servidas, residuos industriales o mineros y basuras se tramitan por Dirección de Obras Municipales.",
+     "cita": "Artículo 138... Ingreso del proyecto por Dirección de Obras Municipales. Artículo 139... Ingreso del proyecto por Dirección de Obras Municipales. Artículo 140... Ingreso del proyecto por Dirección de Obras Municipales."
+    }
+   ]
+  },
+  {
+   "titulo": "Lavado e higienización de contenedores",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El sistema de lavado e higienización de contenedores incluye drenaje, separación de contenedores limpios/sucios y derivación de aguas residuales?",
+   "que_revisar": "Sistema de lavado, drenaje, separación limpios/sucios y derivación de aguas residuales.",
+   "senales_de_alerta": "Contenedores sin separación, drenaje o derivación de aguas residuales.",
+   "normas": "Normativa de residuos sólidos",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con almacenamiento temporal de residuos en contenedores",
+   "observaciones": 7,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Describir sistema de lavado e higienización de contenedores de residuos domiciliarios y asimilables",
+     "cita": "Para el caso del sitio de almacenamiento temporal de residuos domiciliarios y asimilables debe describir el sistema de lavado e higienización de contenedores."
+    },
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Describir y aclarar humectación de sitios de almacenamiento temporal en construcción y operación",
+     "cita": "deberá describir y aclarar cómo llevará a cabo la medida de protección de condiciones ambientales contemplada para los sitios..."
+    },
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar sistema de higienización y lavado de contenedores.",
+     "cita": "El titular deberá incorporar un sistema de higienización y lavado de contenedores..."
+    }
+   ]
+  },
+  {
+   "titulo": "Relleno de maderas: diseño y operación",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El relleno de maderas cuenta con diseño, planos, peligros naturales, suelo, operación y cierre adecuados?",
+   "que_revisar": "Diseño, planos, peligros naturales, características de suelo, operación y cierre del relleno.",
+   "senales_de_alerta": "Relleno sin diseño o sin plan de cierre.",
+   "normas": "Normativa de residuos sólidos y EIA/DIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Rellenos de maderas y similares",
+   "observaciones": 33,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Garantizar con estudio técnico que el sitio no está expuesto a inundaciones y nivel freático al menos 1 m bajo el punto de menor cota.",
+     "cita": "Garantizar con estudio técnico que el sitio no está expuesto a inundaciones y que el nivel freático superior debe estar al menos 1 metro bajo el punto de menor cota del sitio de disposición final."
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Garantizar con estudio técnico que el sitio no está expuesto a inundaciones",
+     "cita": "Garantizar con estudio técnico que el sitio no está expuesto a inundaciones y que el nivel freático superior debe estar al menos 1 metro bajo el punto de menor cota del sitio de disposición final."
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar el PAS para el relleno de maderas en forma separada (titular solo se refiere a bodegas RSD y RSNP).",
+     "cita": "En relación al sitio de disposición final de residuos no peligrosos del tipo maderas, denominado \"relleno de madera\", se solicita lo siguiente: Presentar el presente PAS en forma separada, ya que el titular solo se refiere a las bodegas de "
+    }
+   ]
+  },
+  {
+   "titulo": "Zanjas y sistema de impermeabilización",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El diseño de zanjas incluye nivel freático, impermeabilización, drenaje y manejo de lixiviados, y el sistema de impermeabilización es consistente entre numerales y fases?",
+   "que_revisar": "Diseño de zanjas, nivel freático, impermeabilización, drenaje y manejo de lixiviados, consistencia entre fases.",
+   "senales_de_alerta": "Zanjas sin impermeabilización, inconsistencias entre fases, ausencia de manejo de lixiviados.",
+   "normas": "Normativa de disposición de residuos y EIA/DIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería y proyectos con zanjas de disposición de residuos",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Tovaku",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Detallar diseño zanjas: nivel freático, impermeabilización, drenaje, lixiviados, altura máxima, interceptación aguas lluvias.",
+     "cita": "Respecto al diseño y la construcción de las zanjas para la disposición final de los residuos"
+    },
+    {
+     "proyecto": "Proyecto Minero Tovaku",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Corregir inconsistencia sistema de impermeabilización (geotextil y geomembrana) para 3 fases.",
+     "cita": "Del diseño del sistema de impermeabilización existe inconsistencia de lo indicado en numeral 1.4.5.2.3.2."
+    }
+   ]
+  },
+  {
+   "titulo": "Manejo de rechazos y plan de verificación de residuos",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Se describe el sistema de manejo de rechazos e ingreso de residuos y se presenta un plan de verificación y seguimiento de residuos?",
+   "que_revisar": "Sistema de manejo de rechazos, ingreso de residuos y plan de verificación/seguimiento.",
+   "senales_de_alerta": "Manejo de rechazos no descrito, plan de verificación ausente.",
+   "normas": "Normativa de residuos sólidos",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería y proyectos con generación de rechazos y residuos",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Tovaku",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Describir sistema de manejo de rechazos e ingreso de residuos.",
+     "cita": "debe tener contar con sistema de manejo de rechazos, por lo que describir: Descripción del sistema de control y verificación que se implementará en el ingreso de residuos"
+    },
+    {
+     "proyecto": "Proyecto Minero Tovaku",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar plan de verificación y seguimiento de residuos tratados y rechazados.",
+     "cita": "debe contar con Plan de verificación y seguimiento de los residuos a ser tratados y rechazados"
+    }
+   ]
+  },
+  {
+   "titulo": "Fauna: anidamiento y rescate",
+   "componente": "fauna",
+   "pregunta": "¿El proyecto considera anidamiento de aves y coordina eventos con fauna silvestre con un Centro de Rescate y Rehabilitación inscrito en el RNTFS?",
+   "que_revisar": "Consideración de anidamiento de aves y coordinación con centros de rescate inscritos en el RNTFS.",
+   "senales_de_alerta": "Ausencia de protocolo de anidamiento o coordinación con RNTFS.",
+   "normas": "Normativa de protección de fauna y RNTFS",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con almacenamiento temporal y áreas de fauna",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar contingencia de anidamiento de aves en neumáticos en desuso",
+     "cita": "Debe considerar en literal a.8 la contingencia asociada al anidamiento de aves en los neumáticos en desuso..."
+    },
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Corregir aseveración de PAS 140: ante eventos con fauna silvestre coordinar con Centro de Rescate RNTFS, no SAG.",
+     "cita": "El titular hace mención en la respuesta 5.6 de la adenda, referido al PAS 140, que de encontrarse ejemplares de fauna silvestre heridos... dará aviso al SAG. Al respecto se reitera que ante cualquier evento con fauna silvestre, deberá coord"
+    }
+   ]
+  },
+  {
+   "titulo": "Residuos estabilizados y material de cobertura",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Se aclara qué son residuos estabilizados y se describe el material de cobertura?",
+   "que_revisar": "Definición de residuos estabilizados y descripción del material de cobertura.",
+   "senales_de_alerta": "Residuos estabilizados sin definición o material de cobertura no descrito.",
+   "normas": "Normativa de residuos sólidos",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería y proyectos con residuos estabilizados",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Tovaku",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Aclarar residuos estabilizados; incorporar volúmenes fase operación; describir material de cobertura.",
+     "cita": "debe indicar a lo que se refiere con los residuos no peligrosos estabilizados"
+    }
+   ]
+  }
+ ],
+ "reglamento": {
+  "art": 140,
+  "nombre": "Permiso para la construcción, reparación, modificación y ampliación de cualquier planta de tratamiento de basuras y desperdicios de cualquier clase o para la instalación de todo lugar destinado a la acumulación, selección, industrialización, comercio o disposición final de basuras y desperdicios de cualquier clase.",
+  "tipo": "mixto",
+  "organismo": "SEREMI Salud",
+  "norma_origen": "los artículos 79 y 80 del Decreto con Fuerza de Ley Nº 725, de 1967, del Ministerio de Salud Pública, Código Sanitario, y siempre que no corresponda la aplicación de otro permiso ambiental sectorial por la misma acción",
+  "requisitos_otorgamiento": "que las condiciones de saneamiento y seguridad eviten un riesgo a la salud de la población",
+  "contenidos_tecnicos_formales": "a) Generales: a.1. Descripción y planos del sitio. a.2. Descripción de variables meteorológicas relevantes. a.3. Estimación y caracterización cualitativa y cuantitativa de los residuos a tratar. a.4. Diseño de la planta de tratamiento que incluya diagrama de flujo y las unidades y equipamiento. a.5. Formas de abatimiento de emisiones y de control y manejo de residuos. a.6. Descripción del sistema de manejo de rechazos. a.7. Plan de verificación y seguimiento de los residuos a ser tratados y rechazados. a.8. Plan de contingencias. a.9. Plan de emergencia. b) Tratándose de una estación de transferencia, además de lo señalado precedentemente: b.1 Descripción del sistema de carga y descarga de residuos. b.2. Plan de medición y monitoreo de emisiones gaseosas. b.3. Diseño del sistema de captación, conducción y manejo de líquidos lixiviados y de cualquier otro residuo líquido que se genere. b.4. Descripción y diseño de zona de almacenamiento transitorio de residuos, si se contempla. c) Tratándose de plantas de manejo de residuos orgánicos, además de lo señalado en las letras desde a.1) hasta a.9): c.1. Descripción del sistema perimetral de intercepción y evacuación de escorrentías superficiales. c.2. Descripción del sistema de recolección y evacuación de las aguas que precipiten sobre la planta. c.3. Descripción del sistema de monitoreo de la calidad del agua subterránea. c.4. Programa de control de parámetros críticos de la operación de la planta. d) Tratándose de una planta de incineración, además de lo señalado en las letras desde a.1) hasta a.9): d.1. Programa de control de parámetros críticos de la operación del sistema. d.2. Plan de medición y monitoreo de emisiones gaseosas. e) Tratándose de almacenamiento de residuos, además de lo señalado en las letras desde a.1) hasta a.9): e.1. Especificaciones técnicas de las características constructivas del sitio de almacenamiento y medidas de protección de condiciones ambientales. e.2. Capacidad máxima de almacenamiento. e.3. Descripción del tipo de almacenamiento, tales como a granel o en contenedores.",
+  "tramite_post_rca": "Autorización sanitaria de sitio de tratamiento/disposición de residuos (basuras)",
+  "plazo_real_ref": null
+ }
+}

@@ -1,0 +1,823 @@
+{
+ "entidad": "PAS 139",
+ "estadisticas": {
+  "observaciones": 104,
+  "proyectos_con_observaciones": 15,
+  "proyectos_analizados": 30,
+  "obs_por_proyecto": 6.9,
+  "por_ronda": {
+   "1": 35,
+   "2": 31,
+   "3": 38
+  },
+  "gravedad": {
+   "media": 79,
+   "alta": 13,
+   "baja": 12
+  },
+  "pct_reiteracion": 8,
+  "componentes": [
+   [
+    "residuos_sustancias",
+    79
+   ],
+   [
+    "medio_marino",
+    9
+   ],
+   [
+    "hidrogeologia",
+    7
+   ],
+   [
+    "aguas_superficiales",
+    3
+   ],
+   [
+    "general",
+    2
+   ],
+   [
+    "calidad_aire",
+    1
+   ],
+   [
+    "vialidad_transporte",
+    1
+   ],
+   [
+    "geologia_geomorfologia",
+    1
+   ]
+  ],
+  "capitulos": [
+   [
+    "pas",
+    100
+   ],
+   [
+    "descripcion_proyecto",
+    3
+   ],
+   [
+    "normativa",
+    1
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    104
+   ]
+  ],
+  "normas": [
+   [
+    "PAS 139 / RSEIA art. 139",
+    11
+   ],
+   [
+    "RSEIA art. 139",
+    10
+   ],
+   [
+    "PAS 139",
+    5
+   ],
+   [
+    "D.S. N°40/2012 art. 139",
+    3
+   ],
+   [
+    "Código Sanitario art. 71 letra b",
+    3
+   ],
+   [
+    "DS 148/2003",
+    3
+   ],
+   [
+    "Reglamento del SEIA art. 139",
+    2
+   ],
+   [
+    "PAS 140",
+    2
+   ],
+   [
+    "PAS 142",
+    2
+   ],
+   [
+    "Código Sanitario art. 71",
+    2
+   ],
+   [
+    "art. 139 Reglamento del SEIA",
+    2
+   ],
+   [
+    "art. 142 o 144 del RSEIA",
+    1
+   ]
+  ],
+  "obras": [
+   [
+    "planta de tratamiento de RILES",
+    22
+   ],
+   [
+    "planta desaladora",
+    17
+   ],
+   [
+    "losa de lavado",
+    9
+   ],
+   [
+    "lavado de carrocerías",
+    4
+   ],
+   [
+    "taller de mantención",
+    3
+   ],
+   [
+    "planta DAF",
+    3
+   ],
+   [
+    "planta tratamiento agua procesos",
+    3
+   ],
+   [
+    "planta tratamiento agua lavado camiones",
+    3
+   ],
+   [
+    "disposición final de residuos mineros",
+    3
+   ],
+   [
+    "PAS 139",
+    2
+   ],
+   [
+    "planta de neutralización",
+    2
+   ],
+   [
+    "descarga",
+    2
+   ]
+  ],
+  "pas": [
+   [
+    "139",
+    104
+   ],
+   [
+    "138",
+    1
+   ],
+   [
+    "140",
+    1
+   ]
+  ]
+ },
+ "cobertura_pct": 100,
+ "checklist": [
+  {
+   "titulo": "Aplicabilidad y justificación del PAS 139",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El EIA/DIA acredita si el PAS 139 aplica al sistema de tratamiento de residuos líquidos o justifica fundadamente su no aplicación?",
+   "que_revisar": "Análisis explícito de aplicabilidad del PAS 139 por sistema (tratamiento, neutralización, DAF, desaladora, disposición final), con solicitud del permiso o antecedentes fundados de no aplicación.",
+   "senales_de_alerta": "Ausencia de análisis de aplicabilidad; afirmaciones de no aplicación sin antecedentes; obras de disposición final de residuos mineros sin justificación.",
+   "normas": "DS 594/1999; PAS 139; DS 148/2003",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros con sistemas de tratamiento de residuos líquidos",
+   "observaciones": 14,
+   "proyectos": 7,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Reiterar observación: no descartar aplicabilidad del PAS 139 hasta acreditar todo lo indicado.",
+     "cita": "esta Autoridad Sanitaria reitera la observación y no descartará la aplicabilidad del PAS hasta que se acredite todo lo anteriormente indicado"
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Acreditar antecedentes técnicos para PAS 139 de Planta de Neutralización existente.",
+     "cita": "El proponente acreditar los antecedentes técnicos que permitan evaluar y otorgar el Permiso contenido en el art. 139..."
+    },
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Argumentar por qué el PAS 139 no aplica a proyecto con disposición final de residuos mineros",
+     "cita": "Se solicita argumentar por que el PAS 139 No Aplica en este proyecto que involucra obras destinadas a disposición final de residuos mineros."
+    }
+   ]
+  },
+  {
+   "titulo": "Contenido técnico del PAS 139",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El EIA presenta diagrama de flujo, unidades por etapa, estimación de caudal/volumen, calidad de afluente y efluente, memoria de cálculo y balance de masa?",
+   "que_revisar": "Diagrama de flujo completo (generación, recolección, tratamiento, eliminación), unidades de cada etapa, cuantificación de residuos líquidos, memoria de cálculo con balance de masa, eficiencia de remoción y calidad esperada del efluente.",
+   "senales_de_alerta": "Falta de diagrama de flujo; unidades no identificadas; ausencia de memoria de cálculo o balance de masa; calidad de efluente no estimada.",
+   "normas": "PAS 139; DS 594/1999",
+   "gravedad_tipica": "media",
+   "aplica_a": "Sistemas de tratamiento de residuos líquidos industriales y mineros",
+   "observaciones": 16,
+   "proyectos": 5,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Describir detalladamente el sistema de tratamiento de RILES y su proceso productivo",
+     "cita": "No presenta una descripción detallada del sistema de tratamiento, incluyendo el proceso productivo en el que se generan los RILES, las etapas de recolección, tratamiento y eliminación."
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Identificar las unidades que componen cada etapa del tratamiento",
+     "cita": "No identifica las unidades que componen cada una de las etapas del tratamiento."
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Presentar diagrama de flujo del sistema de tratamiento de RILES",
+     "cita": "No presenta un diagrama de flujo del sistema de tratamiento, en el que se visualicen los puntos de generación, recolección, tratamiento y eliminación."
+    }
+   ]
+  },
+  {
+   "titulo": "Residuos líquidos: cuantificación, caracterización y destino",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El EIA cuantifica, caracteriza y describe el destino y manejo de los residuos líquidos generados (laboratorio, lavado, neutralización)?",
+   "que_revisar": "Cuantificación y caracterización de residuos líquidos por unidad generadora, características fisicoquímicas del efluente de entrada y descarte, destino residual y manejo de soluciones ácida/cáustica.",
+   "senales_de_alerta": "Falta de cuantificación o caracterización; efluente sin análisis; destino residual no definido.",
+   "normas": "PAS 139; DS 148/2003",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos mineros con generación de residuos líquidos",
+   "observaciones": 11,
+   "proyectos": 5,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ampliar información solución de limpieza: dosis, remoción/residual, almacenamiento",
+     "cita": "se solicita ampliar la información en relación a la solución de limpieza, dosis de aplicación, señalar si es removida del proceso o se mantiene residual de esta en la descarga"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar cuantificación, caracterización y manejo de Riles del laboratorio; evaluar PAS 139, 140 o 142",
+     "cita": "se requiere presentar la cuantificación, caracterización y definición del Titular respecto a cómo serán manejado estos residuos líquidos... De lo anterior se debe evaluar la aplicabilidad de algún PAS como el PAS 139, 140 o 142"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Dar cumplimiento al PAS 139 por zona de lavado de vehículos y equipos del Taller de Mantención Mina",
+     "cita": "el Titular debe dar cumplimiento al PAS 139"
+    }
+   ]
+  },
+  {
+   "titulo": "Lodos: manejo, almacenamiento y disposición final",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Los lodos generados se manejan como residuos peligrosos, con almacenamiento, retiro y disposición final definidos?",
+   "que_revisar": "Clasificación de lodos según DS 148/2003, línea de lodos con nivel de tratamiento, frecuencia de retiro, medios de transporte, sitios de almacenamiento habilitados y permisos requeridos según peligrosidad.",
+   "senales_de_alerta": "Lodos sin clasificación de peligrosidad; sin frecuencia de retiro ni medios de transporte; almacenamiento sin permisos.",
+   "normas": "DS 148/2003; PAS 139",
+   "gravedad_tipica": "media",
+   "aplica_a": "Sistemas de tratamiento de residuos líquidos",
+   "observaciones": 10,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Manejar lodos de RILES como residuos peligrosos según DS 148/2003",
+     "cita": "los lodos generados en el sistema de tratamiento de RILES, deben manejarse como residuos peligrosos (almacenamiento temporal y disposición final), de acuerdo a lo establecido en el DS 148/2003, por lo que no es aceptable su disposición en r"
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Manejar lodos como residuos peligrosos según DS 148/2003",
+     "cita": "Respecto del manejo de lodos, estos deben considerarse como residuos peligrosos y manejarse de acuerdo al DS 148/2003, no siendo aceptable el almacenamiento temporal en cancha de secado y su disposición final en relleno sanitario."
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Describir línea de lodos, nivel de tratamiento, frecuencia de retiro y transporte",
+     "cita": "No presenta una descripción de la línea de lodos, nivel de tratamiento alcanzado, frecuencia de retiro, forma y medios de transporte de los lodos."
+    }
+   ]
+  },
+  {
+   "titulo": "Contingencias y plan de emergencias",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El EIA incluye tabla de contingencias y plan de emergencias con medidas, responsables, plazos y vías de comunicación?",
+   "que_revisar": "Tabla de contingencias (medidas, responsables, plazos), plan de emergencia con vías de comunicación a organismos sectoriales, instalaciones de seguridad/respaldo y control de vectores en piscinas.",
+   "senales_de_alerta": "Ausencia de tablas de contingencias/emergencias; plazos inconsistentes; sin vías de comunicación.",
+   "normas": "PAS 139; DS 594/1999",
+   "gravedad_tipica": "media",
+   "aplica_a": "Instalaciones de tratamiento de residuos líquidos",
+   "observaciones": 10,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Identificar posibles contingencias que alteren el funcionamiento de la planta de tratamiento",
+     "cita": "No realiza una identificación de posibles contingencias que puedan alterar el funcionamiento normal de la planta de tratamiento de RILES..."
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Describir medidas para abordar las contingencias identificadas",
+     "cita": "No presenta una descripción de las medidas que permitan abordar dichas contingencias"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Identificar instalaciones de seguridad o respaldo acordes a las contingencias",
+     "cita": "No identifica instalaciones de seguridad o respaldo contempladas, acordes a las contingencias identificadas"
+    }
+   ]
+  },
+  {
+   "titulo": "Sistemas específicos: neutralización, DAF, desaladora, CIP",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El proyecto aclara el rol de neutralización, DAF, desaladora y CIP, su aplicabilidad del PAS 139 y sus flujos/manejo?",
+   "que_revisar": "Definición de si planta DAF/desaladora/CIP forma parte del proceso o sistema de tratamiento, aplicabilidad del PAS 139 por unidad, flujos de soluciones ácida/cáustica, efecto de descarga sobre variables sanitarias y generación de lodos de descarte.",
+   "senales_de_alerta": "DAF/desaladora sin definición de rol; flujos no identificados; capítulo 9.8.2 con antecedentes solo de neutralización.",
+   "normas": "PAS 139; DS 594/1999",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con neutralización, DAF, desaladora o CIP",
+   "observaciones": 8,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Rajo Inca",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "El sistema de tratamiento de residuos industriales líquidos no es cerrado; residuos sólidos peligrosos deben disponerse en rellenos de seguridad.",
+     "cita": "el sistema de tratamiento de residuos industriales líquidos, asociado a las áreas de Lavado de Buses, Camiones y Equipos - Taller de Camiones, del mismo modo la Plataforma de Lavado de Buses, Camiones y Equipos - Instalación de Apoyó Área M"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ampliar antecedentes técnicos de planta DAF para determinar si forma parte de línea de proceso o sistema de tratamiento de residuos líquidos.",
+     "cita": "el proponente deberá ampliar los antecedentes técnicos de la citada planta, adjuntando información que permita determinar si esta instalación forma parte de la línea de proceso de producción de concentrados de cobre y molibdeno, o constituy"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar si a planta DAF le es aplicable permiso art. 71 letra b segundo inciso Código Sanitario.",
+     "cita": "el proponente deberá evaluar si a la planta FAD le es aplicable el permiso contenido en el art. 71, letra b, segundo inciso, del Código sanitario..."
+    }
+   ]
+  },
+  {
+   "titulo": "Hidrogeología: suministro, recirculación y destino de efluentes",
+   "componente": "hidrogeologia",
+   "pregunta": "¿El EIA presenta diagrama de suministro/distribución de aguas, capacidad de neutralización, recirculación y destino de efluentes?",
+   "que_revisar": "Diagrama legible de suministro y distribución de aguas con flujos, capacidad de planta de neutralización para incremento de riles, momento de recirculación de aguas de lavado de camiones, destino cuando se satura y respaldo de peligrosidad de lodos.",
+   "senales_de_alerta": "Diagrama sin flujos; capacidad de neutralización no evaluada; destino de efluente no definido.",
+   "normas": "PAS 139; DS 594/1999",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros con riles y aguas de lavado",
+   "observaciones": 6,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ampliar información de planta de tratamiento y su relación con Planta de Neutralización.",
+     "cita": "...se deberá ampliar la información de esta planta y su relación con la Planta de Neutralización..."
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ampliar descripción del depósito de agua clarificada",
+     "cita": "Se solicita al proponente ampliar la descripción de este, en relación a sus características"
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar hasta qué momento se recirculará el efluente de aguas de lavado de camiones.",
+     "cita": "...el proponente deberá indicar hasta qué momento se recirculará este efluente..."
+    }
+   ]
+  },
+  {
+   "titulo": "Emplazamiento y planos de planta de tratamiento",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El plano de emplazamiento identifica instalaciones vulnerables y distancias, y la piscina cuenta con características constructivas y tapa protectora?",
+   "que_revisar": "Plano de emplazamiento con instalaciones vulnerables (centros de salud, cursos superficiales, captaciones, zonas de baño) y distancias; plano de curvas de nivel; piscinas con tapa protectora y características constructivas descritas.",
+   "senales_de_alerta": "Plano sin vulnerables o distancias; piscina sin tapa ni características constructivas; ausencia de curvas de nivel.",
+   "normas": "PAS 139; DS 594/1999",
+   "gravedad_tipica": "media",
+   "aplica_a": "Plantas de tratamiento de residuos líquidos",
+   "observaciones": 5,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Presentar plano de emplazamiento general de la planta de tratamiento con zonas vulnerables",
+     "cita": "No presenta plano de emplazamiento general de la planta de tratamiento, que incorpore las instalaciones del proyecto, internas o externas, identificando instalaciones o zonas vulnerables..."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Identificar en plano general planta de tratamiento y componentes; zonas vulnerables (centros salud, cursos superficiales, fuentes consumo humano, zonas baño) y distancias.",
+     "cita": "deberá identificar en el plano de emplazamiento general, la planta de tratamiento y sus componentes... Asimismo, se requiere que identifique en un plano general, las instalaciones o zonas vulnerables..."
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Complementar plano de emplazamiento con instalaciones cercanas e vulnerables",
+     "cita": "Complementar plano de emplazamiento, que identifique las instalaciones cercanas del proyecto e instalaciones vulnerables (Ej. Policlinico, casino, fuentes de captación de agua)."
+    }
+   ]
+  },
+  {
+   "titulo": "Monitoreo y variables operacionales",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El programa de monitoreo define parámetros, frecuencia, registro y variables operacionales críticas?",
+   "que_revisar": "Variables operacionales/críticas a controlar, parámetros de interés, frecuencia de medición, registro y vías de comunicación del programa de monitoreo.",
+   "senales_de_alerta": "Monitoreo sin parámetros o frecuencia; variables operacionales no definidas.",
+   "normas": "PAS 139",
+   "gravedad_tipica": "media",
+   "aplica_a": "Sistemas de tratamiento de residuos líquidos",
+   "observaciones": 5,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Definir variables operacionales o críticas a controlar durante la operación",
+     "cita": "No realiza una definición de variables operacionales o críticas que deben ser controladas durante la operación, que permitirán determinar el buen funcionamiento del sistema."
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Presentar parámetros de interés, frecuencia de medición y registro",
+     "cita": "No presenta parámetros de interés incluidos en el monitoreo, frecuencia de medición y registro."
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Especificar variables operacionales controladas y parámetros de monitoreo con frecuencia proyectada en punto 2.4.",
+     "cita": "Se deberá complementar lo presentado en el punto 2.4, especificando las variables operacionales que serán controladas durante la operación... Asimismo, se deberá incluir en este punto, el detalle de los parámetros que serán incluidos en el "
+    }
+   ]
+  },
+  {
+   "titulo": "Olores molestos",
+   "componente": "calidad_aire",
+   "pregunta": "¿Se identifican los puntos críticos de generación de olores molestos en el sistema de tratamiento?",
+   "que_revisar": "Identificación de puntos críticos de generación de olores y medidas de control.",
+   "senales_de_alerta": "Ausencia de identificación de puntos críticos de olores.",
+   "normas": "DS 594/1999",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Sistemas de tratamiento de residuos líquidos",
+   "observaciones": 2,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Identificar los puntos críticos de generación de olores molestos",
+     "cita": "No realiza una identificación de los puntos críticos de generación de olores molestos."
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Identificar puntos críticos de generación de olores",
+     "cita": "Se solicita identificar los puntos críticos de generación de olores."
+    }
+   ]
+  },
+  {
+   "titulo": "Otros antecedentes y permisos municipales",
+   "componente": "general",
+   "pregunta": "¿Se acreditan antecedentes complementarios y permisos municipales de disposición de aguas servidas y residuos?",
+   "que_revisar": "Antecedentes adicionales que complementen la descripción del proyecto y acreditación de ingreso/tramitación de permisos municipales ante Dirección de Obras Municipales.",
+   "senales_de_alerta": "Descripción incompleta; permisos municipales no acreditados.",
+   "normas": "DS 594/1999",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Todos los proyectos",
+   "observaciones": 2,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Presentar otros antecedentes que complementen la descripción del proyecto",
+     "cita": "No presenta otros antecedentes que complementen la descripción del proyecto."
+    },
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Los permisos de evacuación/tratamiento/disposición de aguas servidas, residuos industriales o mineros y basuras se tramitan por Dirección de Obras Municipales.",
+     "cita": "Artículo 138... Ingreso del proyecto por Dirección de Obras Municipales. Artículo 139... Ingreso del proyecto por Dirección de Obras Municipales. Artículo 140... Ingreso del proyecto por Dirección de Obras Municipales."
+    }
+   ]
+  },
+  {
+   "titulo": "Medio marino: rechazo, lavado y descarga",
+   "componente": "medio_marino",
+   "pregunta": "¿Se describen tipo, cantidad y frecuencia del efluente de rechazo, lavado de membranas, obras de descarga y usos sanitarios del cuerpo receptor?",
+   "que_revisar": "Tipo, cantidad y frecuencia del efluente de rechazo en sentina de captación, proceso de lavado de tuberías/membranas con memoria de cálculo, programa de monitoreo, disposición de aguas de lavado, parámetros de reúso, obras de descarga y medidas aguas abajo.",
+   "senales_de_alerta": "Efluente de rechazo sin cuantificación; lavado de membranas sin memoria de cálculo; descarga sin condiciones ni usos sanitarios.",
+   "normas": "PAS 139; DS 594/1999",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos costeros con desalinización/tratamiento de aguas",
+   "observaciones": 6,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Aclarar tipo, cantidad y frecuencia del efluente de rechazo en sentina de captación; explicar proceso de lavado de tuberías con hipoclorito de sodio y ácido clorhídrico.",
+     "cita": "Literal a).- En relación al plano del Apéndice X.8-2 aclarar tipo, cantidad y frecuencia del efluente de rechazo..."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Memoria descriptiva de obras de descarga; condiciones contempladas para descarga (continua, discontinua o esporádica).",
+     "cita": "Literal e).- Memoria descriptiva de las obras de descarga proyectadas..."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Identificar usos sanitarios existentes en cuerpo receptor y tipo de flujo (continuo, discontinuo, curso seco).",
+     "cita": "Literal f).- Identificación de usos sanitarios existentes en el cuerpo receptor... Tipo de flujo del cuerpo receptor..."
+    }
+   ]
+  },
+  {
+   "titulo": "Aguas oleosas: clasificación y manejo",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Las aguas oleosas se caracterizan como residuos peligrosos y se incluyen en PAS 142 y en la cuantificación y plan de manejo?",
+   "que_revisar": "Caracterización de aguas oleosas como residuos peligrosos, destino y método de almacenamiento, inclusión en PAS 142 y en la cuantificación de residuos peligrosos.",
+   "senales_de_alerta": "Aguas oleosas sin clasificación; sin PAS 142; almacenamiento no definido.",
+   "normas": "DS 148/2003; PAS 142",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Lavado de carrocerías y operaciones de mantenimiento",
+   "observaciones": 4,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Caracterizar las aguas oleosas como residuo peligroso (trazas de hidrocarburos) e incluirlas en el PAS 142, cuantificación y plan de manejo de residuos peligrosos.",
+     "cita": "se solicita al titular caracterizar el residuo consistente en aguas oleosas, dado que, al contener trazas de hidocarburos sería considerado un residuo peligroso y por tanto se deberá incluir el almacenamiento de dicho residuo dentro del PAS"
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar destino y método de almacenamiento de las aguas oleosas (lavado de carrocerías) y a qué tipo de residuo corresponden.",
+     "cita": "se solicita al titular aclarar el destino de las aguas oleosas, y el método de de almacenamiento de las mismas, dado que se indica que irán a destino autorizado, no aclarando a que tipo de residuo corresponde."
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar destino y método de almacenamiento de las aguas oleosas de lavado de carrocerías.",
+     "cita": "se solicita al titular aclarar el destino de las aguas oleosas, y el método de de almacenamiento de las mismas, dado que se indica que irán a destino autorizado, no aclarando a que tipo de residuo corresponde."
+    }
+   ]
+  },
+  {
+   "titulo": "Control de vectores sanitarios",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El proyecto incorpora medidas específicas de control de vectores en piscinas de almacenamiento de residuos líquidos?",
+   "que_revisar": "Medidas de control de atracción y proliferación de vectores sanitarios en piscinas y almacenamiento de residuos líquidos, con frecuencia y responsables.",
+   "senales_de_alerta": "Piscinas sin medidas de control de vectores; ausencia de tratamiento sanitario.",
+   "normas": "DS 594/1999; PAS 139",
+   "gravedad_tipica": "media",
+   "aplica_a": "Piscinas de almacenamiento de residuos líquidos",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Incorporar medidas específicas de control de atracción de vectores sanitarios en la piscina de almacenamiento de residuos líquidos (370 m³).",
+     "cita": "nuevamente no se incorporan medidas específicas para controlar la atracción de vectores sanitarios en dicha piscina de acumulación..."
+    },
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir en plan de emergencias y contingencias el control de atracción y proliferación de vectores sanitarios",
+     "cita": "En plan de emergencias y contingencias no considera el control de la atracción y/o proliferación de vectores sanitarios"
+    },
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Considerar control de atracción/proliferación de vectores sanitarios en piscina de 370 m³ de residuos líquidos",
+     "cita": "Se reitera presentar para el tratamiento de residuos líquidos provenientes de una losa de lavados, la cual considera una piscina de 370 m³ considerar el control de la atracción y/o proliferación de vectores sanitarios."
+    }
+   ]
+  },
+  {
+   "titulo": "Presentación del PAS 139 en anexo único",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El PAS 139 se presenta en anexo único, autoexplicativo y con antecedentes completos?",
+   "que_revisar": "Anexo único con antecedentes técnicos y formales del PAS 139, autoexplicativo, con tablas coherentes (plazos, X-7/X-8, anexo 9/10).",
+   "senales_de_alerta": "PAS 139 disperso o incompleto; tablas con plazos inconsistentes.",
+   "normas": "PAS 139",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los proyectos con PAS 139",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar nuevamente el permiso PAS 139 en anexo único y autoexplicativo.",
+     "cita": "En base a lo anterior, deberá presentar nuevamente, en un anexo único y autoexplicativo los antecedentes requeridos..."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Presentar nuevamente en anexo único y autoexplicativo los antecedentes requeridos por el permiso.",
+     "cita": "deberá presentar nuevamente, en un anexo único y autoexplicativo los antecedentes requeridos por el permiso, considerando y dando respuesta a todas las observaciones realizadas."
+    }
+   ]
+  },
+  {
+   "titulo": "Vialidad: lavado de ruedas y chasis",
+   "componente": "vialidad_transporte",
+   "pregunta": "¿El proyecto contempla lavado de ruedas y chasis de cada vehículo previo al ingreso a la vía pública?",
+   "que_revisar": "Plan de lavado de ruedas y chasis de cada vehículo antes del ingreso a la vía pública, con destino de aguas de lavado.",
+   "senales_de_alerta": "Ausencia de lavado de vehículos; aguas de lavado sin destino.",
+   "normas": "DS 594/1999",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con acceso vial",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Incorporar sistema de lavado de ruedas y chasis de cada vehículo previo al ingreso a vialidad pública.",
+     "cita": "se reitera al titular incorporar un sistema de lavado de ruedas y chasis previo al ingreso de camiones, máquinas y vehículos a la vialidad publica desde la obra."
+    }
+   ]
+  },
+  {
+   "titulo": "Aguas tratadas para humectación de caminos",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿Las aguas tratadas para humectación de caminos cumplen la norma de referencia adecuada?",
+   "que_revisar": "Calidad de aguas tratadas para humectación de caminos y cumplimiento de norma de referencia.",
+   "senales_de_alerta": "Aguas de humectación sin norma de referencia o sin análisis de calidad.",
+   "normas": "DS 594/1999",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con caminos de acceso",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Corregir norma de emisión: aguas tratadas para humectación deben cumplir NCh 1333 of 1978, no DS 90/2000.",
+     "cita": "para realizar la humectación de caminos estas aguas deben dar cumplimiento a la NCh 1333 of 1978... debe corregir el Decreto Supremo Nº 90/2000"
+    }
+   ]
+  },
+  {
+   "titulo": "Residuos peligrosos: análisis de peligrosidad y manejo",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Se describen manejo, almacenamiento, retiro y disposición final de RiLes peligrosos con análisis de peligrosidad?",
+   "que_revisar": "Análisis de peligrosidad, manejo, almacenamiento, retiro y disposición final de residuos líquidos peligrosos, con análisis de peligrosidad y permisos.",
+   "senales_de_alerta": "RiLes peligrosos sin análisis de peligrosidad; almacenamiento sin permisos.",
+   "normas": "DS 148/2003; PAS 139",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Sistemas de tratamiento con residuos líquidos peligrosos",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Describir manejo, almacenamiento, frecuencia retiro y disposición final de RiLes peligrosos (310 m3/año); análisis peligrosidad y clasificación DS148/03; incluir en PAS 142.",
+     "cita": "describir detalladamente su manejo, almacenamiento (sitio y/o contenedores), frecuencia de retiro y disposición final; presentar un análisis que acredite la peligrosidad del residuo y la clasificación de este según DS148/03."
+    }
+   ]
+  }
+ ],
+ "reglamento": {
+  "art": 139,
+  "nombre": "Permiso para la construcción, reparación, modificación y ampliación de cualquier obra pública o particular destinada a la evacuación, tratamiento o disposición final de residuos industriales o mineros.",
+  "tipo": "mixto",
+  "organismo": "SEREMI Salud",
+  "norma_origen": "el artículo 71 letra b) segunda parte, del Decreto con Fuerza de Ley Nº 725, de 1967, del Ministerio de Salud Pública, Código Sanitario",
+  "requisitos_otorgamiento": "que la calidad del agua del cuerpo receptor no ponga en riesgo la salud de la población",
+  "contenidos_tecnicos_formales": "a) Descripción de los procesos en los que se generan los residuos líquidos industriales o mineros, estimación de sus caudales y caracterización. b) Plano de emplazamiento del sistema de tratamiento. c) Diseño del sistema de tratamiento que incluya diagrama de flujo y de las unidades y equipamiento necesario para conducir, tratar y descargar el efluente. d) Programa de monitoreo y control de parámetros operacionales, incluyendo parámetros críticos. e) Descripción y georreferenciación de las obras o infraestructura de descarga de los residuos tratados, si corresponde. f) Descripción y caracterización del cuerpo receptor superficial y/o subterráneo, identificando sus usos actuales y previstos. g) Efecto esperado de la descarga sobre el cuerpo o curso receptor, considerando los usos identificados. h) Plan de manejo de lodos y de cualquier otro residuo generado. i) Plan de contingencias. j) Plan de emergencia.",
+  "tramite_post_rca": "Autorización sanitaria de tratamiento/disposición de residuos industriales o mineros",
+  "plazo_real_ref": null
+ }
+}

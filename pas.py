@@ -185,7 +185,10 @@ def seccion_pas(texto, ventana=60_000):
         r"(?im)^\s*\d{1,2}(\.\d{1,2})*\.?\s+permisos ambientales sectoriales\s+(mixtos|de contenido|aplicables)",
         r"(?i)(resultan|son|ser[áa]n) aplicables al proyecto[^.]{0,160}permisos ambientales sectoriales",
     ]
-    m = next((x for x in (re.search(p, texto) for p in patrones) if x), None)
+    def en_indice(x):  # línea de tabla de contenidos: puntos guía y número de página
+        ini_l, fin_l = texto.rfind("\n", 0, x.start()) + 1, texto.find("\n", x.end())
+        return bool(re.search(r"\.{6,}\s*\d+\s*$|…{3,}", texto[ini_l: fin_l if fin_l != -1 else None]))
+    m = next((x for p in patrones for x in re.finditer(p, texto) if not en_indice(x)), None)
     if m:
         ini = max(0, texto.rfind("\n", 0, m.start()) - 200)
         sig = re.search(r"\n\s{0,3}\d{1,2}\s?[°º]\s?\.?\s+(Que|QUE)\b", texto[m.end() + 500:])

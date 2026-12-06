@@ -55,6 +55,13 @@ def test_seccion_pas_rca():
     assert "resultan aplicables" in s and "artículo 136" in s and "10°. Que" not in s
 
 
+def test_seccion_pas_salta_indice():
+    ice = ("ÍNDICE\n  11.1.      Permisos ambientales sectoriales mixtos ............................ 243\n" +
+           "relleno\n" * 200 + "11.1. Permisos ambientales sectoriales mixtos\n11.1.1 PAS del artículo 137 ...\n" + "detalle\n" * 50)
+    s = pas.seccion_pas(ice)
+    assert "artículo 137" in s and "243" not in s.split("\n")[1]
+
+
 def test_parsear_articulo():
     t = ("Artículo 136.- Permiso para establecer un botadero de estériles o acumulación de mineral. "
          "El permiso para establecer un botadero será el establecido en el inciso 1° del artículo 339 del D.S. 132. "

@@ -1,0 +1,641 @@
+{
+ "entidad": "PAS 119",
+ "estadisticas": {
+  "observaciones": 56,
+  "proyectos_con_observaciones": 14,
+  "proyectos_analizados": 30,
+  "obs_por_proyecto": 4.0,
+  "por_ronda": {
+   "1": 39,
+   "2": 16,
+   "3": 1
+  },
+  "gravedad": {
+   "baja": 10,
+   "alta": 20,
+   "media": 26
+  },
+  "pct_reiteracion": 7,
+  "componentes": [
+   [
+    "ecosistemas_acuaticos",
+    27
+   ],
+   [
+    "medio_marino",
+    23
+   ],
+   [
+    "aguas_superficiales",
+    4
+   ],
+   [
+    "hidrogeologia",
+    1
+   ],
+   [
+    "fauna",
+    1
+   ]
+  ],
+  "capitulos": [
+   [
+    "pas",
+    50
+   ],
+   [
+    "seguimiento",
+    4
+   ],
+   [
+    "prediccion_impactos",
+    1
+   ],
+   [
+    "normativa",
+    1
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    56
+   ]
+  ],
+  "normas": [
+   [
+    "D.S. (MMA) N° 40 de 2012 art. 119",
+    6
+   ],
+   [
+    "D.S. (MMA) N° 40/2012 art. 119",
+    3
+   ],
+   [
+    "FIPA 2016-53",
+    2
+   ],
+   [
+    "PAS N° 119",
+    2
+   ],
+   [
+    "D.S. 40/2012 art. 119",
+    2
+   ],
+   [
+    "PAS 119",
+    1
+   ],
+   [
+    "Ley General de Pesca y Acuicultura art. 1 letra b)",
+    1
+   ],
+   [
+    "Ley General de Pesca y Acuicultura arts. 1° A y 1° B",
+    1
+   ],
+   [
+    "Ley General de Pesca y Acuicultura",
+    1
+   ],
+   [
+    "D.S. (MINECON) N° 461/95",
+    1
+   ],
+   [
+    "Artículo 119 del D. (MMA) N° 40/12",
+    1
+   ],
+   [
+    "Guía metodológica y protocolos de muestreo de flora y fauna acuática en aguas continentales de Chile - FIPA (SUBPESCA) N° 2016-46",
+    1
+   ]
+  ],
+  "obras": [
+   [
+    "captación de agua de mar",
+    10
+   ],
+   [
+    "sistema de captación de agua de mar",
+    7
+   ],
+   [
+    "captación de agua",
+    4
+   ],
+   [
+    "ecosistemas acuáticos continentales",
+    3
+   ],
+   [
+    "PAS 119 monitoreo de biota acuática",
+    3
+   ],
+   [
+    "PAS",
+    2
+   ],
+   [
+    "monitoreo de humedales",
+    2
+   ],
+   [
+    "PAS 119",
+    2
+   ],
+   [
+    "seguimiento ambiental marino",
+    2
+   ],
+   [
+    "plan de seguimiento acuático",
+    2
+   ],
+   [
+    "actividades de rescate y relocalización",
+    2
+   ],
+   [
+    "toma de agua de mar",
+    1
+   ]
+  ],
+  "pas": [
+   [
+    "119",
+    56
+   ]
+  ]
+ },
+ "cobertura_pct": 100,
+ "checklist": [
+  {
+   "titulo": "Solicitud PAS sectorial para organismos hidrobiológicos",
+   "componente": "ecosistemas_acuaticos",
+   "pregunta": "¿El proyecto evalúa y solicita los PAS sectoriales aplicables cuando genera impacto sobre organismos hidrobiológicos (medio marino y continental)?",
+   "que_revisar": "El EIA/DIA debe presentar solicitud de PAS sectorial para medio marino y ecosistemas acuáticos continentales, con antecedentes de línea base y monitoreo hidrobiológico asociado.",
+   "senales_de_alerta": "Impacto sobre hidrobiológicos sin solicitud de PAS; compromisos voluntarios sin solicitud; PAS solo para una etapa o sin cobertura total.",
+   "normas": "PAS-119; RSEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros con captación de agua marina o cuerpos de agua continentales",
+   "observaciones": 11,
+   "proyectos": 8,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Requerir PAS 119 también para ecosistemas acuáticos continentales (Heleobia atacamensis)",
+     "cita": "la solicitud del Permiso Ambiental Sectorial N° 119 sea requerido tanto para ecosistemas marinos como para ecosistemas acuáticos continentales"
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar propuesta de solicitud de aprobación del PAS 119 asociada a un nuevo PVA de monitoreo de ecosistemas acuáticos continentales del Salar Grande.",
+     "cita": "Esta Subsecretaría requiere que el Titular presente una propuesta de solicitud de aprobación del PAS 119, pero asociado a una nueva propuesta de Plan de Vigilancia Ambiental (PVA)..."
+    },
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar solicitud de aprobación del PAS 119 detallando especies, estaciones, objetivo, equipamientos, metodologías, resultados, frecuencia y duración del plan de muestreo",
+     "cita": "el Titular debe presentar una solicitud de aprobación del PAS 119, detallando la información necesaria para su revisión ambiental sectorial"
+    }
+   ]
+  },
+  {
+   "titulo": "PVA y seguimiento vinculados al PAS, toda la vida útil",
+   "componente": "ecosistemas_acuaticos",
+   "pregunta": "¿El plan de vigilancia ambiental y el PAS cubren toda la vida útil del proyecto y se vinculan a las medidas de manejo?",
+   "que_revisar": "El PVA y el PAS deben cubrir construcción y operación (vida útil), vincularse a las medidas de manejo y contemplar estaciones suficientes en escenarios de alto y bajo caudal.",
+   "senales_de_alerta": "Seguimiento solo primeros años; PVA desconectado del PAS; estaciones insuficientes; sin evaluación de pertinencia de continuar monitoreo.",
+   "normas": "PAS-119; RSEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con impacto sobre ecosistemas acuáticos y medio marino",
+   "observaciones": 11,
+   "proyectos": 8,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ejecutar los monitoreos CV-5 y CV-6 durante toda la etapa de operación del proyecto, dado que el modelo hidrogeológico no da certeza sobre niveles de aguas superficiales.",
+     "cita": "las actividades de monitoreo contempladas en los compromisos CV-5 ... y CV-6 ... se ejecuten durante toda la etapa de operación del proyecto"
+    },
+    {
+     "proyecto": "Obras complementarias de decantación y otras acciones, Proyecto Mina Invierno",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar antecedentes para obtener el PAS N° 119 por omisión de plan de seguimiento de biota acuática.",
+     "cita": "ante la omisión de un plan de seguimiento de la biota acuática, en el EIA se descarta la aplicación del Permiso Ambiental Sectorial N° 119... el titular deberá presentar los antecedentes necesarios para la obtención de dicho PAS, dado que e"
+    },
+    {
+     "proyecto": "Rajo Inca",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Solicitar PAS 119 y presentar Plan de Vigilancia Ambiental sobre variable hidrobiológica por toda la vida útil del proyecto.",
+     "cita": "el proponente deberá solicitar la aprobación del PAS 119 y presentar un Plan de Vigilancia Ambiental sobre la variable hidrobiológica, por toda la vida útil del proyecto"
+    }
+   ]
+  },
+  {
+   "titulo": "Metodología de pérdida de adulto equivalente",
+   "componente": "medio_marino",
+   "pregunta": "¿El PAS estima la pérdida de adultos equivalentes con estación de muestreo, muestreos semestrales y épocas reproductivas?",
+   "que_revisar": "El PAS debe incluir metodología de pérdida de adulto equivalente, estación de muestreo en la sentina/captación, muestreos semestrales y evaluación de al menos 5 años de operación.",
+   "senales_de_alerta": "Monitoreo sin estación definida; muestreo sin representatividad temporal del ciclo reproductivo; periodo de monitoreo menor a 5 años; sin cobertura de pérdidas por arrastre y atrapamiento.",
+   "normas": "PAS-119; guías metodológicas de referencia",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con captación de agua de mar o impacto sobre biota marina",
+   "observaciones": 11,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Proporcionar antecedentes para solicitar aprobación PAS-119 con programa de seguimiento de pérdidas de adultos equivalentes (6 años, semestral).",
+     "cita": "El Titular deberá proporcionar todos los antecedentes necesarios para solicitar la aprobación del PAS – 119, dentro de lo cual deberá adjuntar en detalle, una propuesta del programa de seguimiento vinculado al monitoreo de la perdida de adu"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aplicar metodología de pérdida de adulto equivalente para PAS 119 con una estación de muestreo y muestreos semestrales",
+     "cita": "se deberá considerar la aplicación de la metodología de estimación de 'Perdida de Adulto Equivalente'"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Reiterar la medición y cálculo de pérdida de Adulto Equivalente como parte del plan de seguimiento.",
+     "cita": "se reitera al titular la medición y cálculo de pérdida de Adulto Equivalente es un requerimiento sectorial necesario"
+    }
+   ]
+  },
+  {
+   "titulo": "Especies objetivo y matrices biológicas",
+   "componente": "ecosistemas_acuaticos",
+   "pregunta": "¿El PAS incluye todas las especies hidrobiológicas relevantes y matrices biológicas (fitoplancton, fitobentos, zooplancton, zoobentos)?",
+   "que_revisar": "El PAS debe listar todas las especies objetivo detectadas (incluyendo especies solicitadas en línea base) y todas las matrices biológicas relevantes.",
+   "senales_de_alerta": "Lista de especies incompleta; omisión de matrices biológicas; especies solicitadas en línea base no incluidas.",
+   "normas": "PAS-119",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con muestreo de biota acuática",
+   "observaciones": 4,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar Camarón de Río a la lista de especies objetivo a monitorear",
+     "cita": "Se solicita al titular que incorpore dentro de la lista de especies objetivo a monitorear el Camarón de Río"
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Incorporar Fitoplancton, Fitobentos, Zooplancton y Zoobentos como matrices biológicas a muestrear en el PAS N°119",
+     "cita": "se solicita al titular también incorporar las otras matrices biologías a muestrear como Fitoplancton, Fitobentos, Zooplancton, Zoobentos"
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar antecedentes para la obtención del PAS N°119 de la especie Camarón del Norte.",
+     "cita": "se solicita al titular incorporar en el los antecedentes necesarios para la obtención de dicho Permiso, a la especie en comento"
+    }
+   ]
+  },
+  {
+   "titulo": "Autoridad competente y organismo de revisión",
+   "componente": "medio_marino",
+   "pregunta": "¿El proyecto identifica correctamente la autoridad responsable del PAS-119 y el organismo competente para la revisión de los PAS sectoriales?",
+   "que_revisar": "El EIA/DIA debe identificar explícitamente la entidad competente (SERNAPESCA u organismo sectorial) y el procedimiento de revisión del PAS sectorial.",
+   "senales_de_alerta": "Ausencia de identificación de autoridad, mención genérica o confusión entre organismos competentes.",
+   "normas": "PAS-119; RSEIA",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Todos los proyectos con PAS sectorial",
+   "observaciones": 3,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Corregir institución responsable de otorgar PAS-119: Subsecretaría de Pesca y Acuicultura, no SERNAPESCA.",
+     "cita": "la institución responsable de indicar el otorgamiento del PAS-119, es la Subsecretaría de Pesca y Acuicultura y no el Servicio Nacional de Pesca y Acuicultura"
+    },
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Informar que la revisión y aprobación de PAS 119, 118, 117 y 116 corresponde a SUBPESCA y no a SERNAPESCA.",
+     "cita": "la revisión y aprobación ambiental sectorial de los PAS 119, 118, 117 y 116, corresponden a esta Subsecretaría de Pesca y Acuicultura (SUBPESCA) y no al Servicio Nacional de Pesca y Acuicultura (SERNAPESCA)"
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Aclarar que el procedimiento corresponde al PAS N°119 de pesca de investigación para seguimiento ambiental limnológico",
+     "cita": "dicho procedimiento corresponde al Permiso Ambiental Sectorial (PAS) N°119, permiso de pesca de investigación"
+    }
+   ]
+  },
+  {
+   "titulo": "Guías metodológicas oficiales de referencia",
+   "componente": "ecosistemas_acuaticos",
+   "pregunta": "¿El PAS se fundamenta en guías metodológicas oficiales de muestreo de fauna acuática y estimación de impacto por succión?",
+   "que_revisar": "El PAS debe citar y aplicar las guías metodológicas oficiales de referencia para muestreo de fauna acuática y estimación de impacto por succión.",
+   "senales_de_alerta": "Metodología no citada; ausencia de referencia oficial; uso de métodos no validados.",
+   "normas": "Guías metodológicas oficiales de muestreo de fauna acuática; PAS-119",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Proyectos con muestreo de biota acuática",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar referencia guía metodológica FIPA 2016-46",
+     "cita": "se recomienda al titular que considere como referencia los aspectos técnicos y metodológicos explicitados en la Guía metodológica y protocolos de muestreo de flora y fauna acuática"
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Usar como referencia los aspectos técnicos y metodológicos de FIPA 2016-53 en PAS N°119.",
+     "cita": "se solicita al titular usar como referencia los aspectos técnicos y metodológicos presentes en el estudio (FIPA 2016-53)"
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Usar la Guía FIPA 2016-46 como referencia en PAS N°119 para ecosistemas acuáticos continentales.",
+     "cita": "se solicita al titular usar como referencia la \"Guía metodológica y protocolos de muestreo de flora y fauna acuática en aguas continentales de Chile\" (FIPA 2016-46)"
+    }
+   ]
+  },
+  {
+   "titulo": "Monitoreo de velocidad de captación",
+   "componente": "medio_marino",
+   "pregunta": "¿El PAS incluye monitoreo empírico de la velocidad de captación comprometida?",
+   "que_revisar": "El PAS debe incluir monitoreo empírico de la velocidad de captación comprometida y evidencia de la misma.",
+   "senales_de_alerta": "Velocidad de captación comprometida sin monitoreo empírico; ausencia de evidencia de velocidad.",
+   "normas": "PAS-119",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con captación de agua de mar",
+   "observaciones": 2,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Complementar solicitud PAS-119 con seguimiento de mortalidad de especies hidrobiológicas y velocidad de captación ≤ 0.15 m/s.",
+     "cita": "se indica al titular que se deberá complementar su solicitud con actividades, metodologías y acciones de muestreo, necesarias para el seguimiento de las mortalidades de especies hidrobiológicas generadas por el sistema de captación"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Monitorear la velocidad de captación (≤0,15 m/s) a distancia no superior a 8 cm de la barrera física.",
+     "cita": "las mediciones de velocidad de captación de agua deberán ser monitoreadas con el fin de evidenciar empíricamente que se cumple con la velocidad comprometida"
+    }
+   ]
+  },
+  {
+   "titulo": "Antecedentes del PAS entregados y actualizados",
+   "componente": "medio_marino",
+   "pregunta": "¿Los antecedentes del PAS se entregan en la instancia de evaluación y están actualizados con las modificaciones del EIA y la adenda?",
+   "que_revisar": "Los antecedentes del PAS deben entregarse en la instancia de evaluación y estar actualizados con todas las modificaciones del EIA y la adenda.",
+   "senales_de_alerta": "Antecedentes entregados solo tras RCA; PAS desactualizado respecto del EIA.",
+   "normas": "PAS-119; RSEIA",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Todos los proyectos con PAS sectorial",
+   "observaciones": 2,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Actualizar antecedentes del PAS N° 119 con todas las actualizaciones de adenda y EIA, por separado para medio marino y aguas continentales",
+     "cita": "se solicita al titular actualizar los antecedentes entregados, los cuales deberán contener todas las actualizaciones generadas durante el proceso de evaluación"
+    },
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Entregar antecedentes necesarios para PAS N° 119 en esta instancia de evaluación.",
+     "cita": "los antecedentes necesarios para la obtención de dicho PAS deben ser entregados en esta instancia de evaluación y no una vez obtenida la RCA favorable."
+    }
+   ]
+  },
+  {
+   "titulo": "Plan de rescate y relocalización",
+   "componente": "ecosistemas_acuaticos",
+   "pregunta": "¿El plan de rescate y relocalización considera el artículo 3 del reglamento de pesca y aviso previo al servicio fiscalizador?",
+   "que_revisar": "El plan debe contemplar aviso previo al servicio fiscalizador con al menos siete días hábiles de anticipación, notificación por correo electrónico y carta certificada al Director Regional, y cumplimiento del artículo 3 del reglamento de pesca.",
+   "senales_de_alerta": "Plan de rescate sin aviso previo; sin medios de notificación definidos; sin referencia al artículo 3 del reglamento de pesca.",
+   "normas": "Reglamento de pesca (art. 3); PAS-119",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con captura de organismos hidrobiológicos en categoría",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar art. 3 D. Ex (MINECON) N° 878/2011: plan de rescate y relocalización de especies ícticas nativas u otras hidrobiológicas en categoría",
+     "cita": "se deberá considerar de forma particular el Artículo N° 3 del D. Ex (MINECON) N° 878/2011, un plan de rescate y relocalización de especies ícticas nativas u otras especies hidrobiológicas en categoría de conservación"
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar aviso al Servicio Nacional de Pesca y Acuicultura con al menos 7 días hábiles de anticipación a las actividades de rescate y relocalización",
+     "cita": "éstas deberán incorporar el respectivo aviso al Servicio Nacional de Pesca y Acuicultura, con el fin de que este pueda cumplir con su función fiscalizadora. Dicho aviso deberá ser con al menos siete días hábiles de anticipación"
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Notificar mediante correo electrónico y carta certificada al Director Regional, con datos de envío en sernapesca.cl",
+     "cita": "La notificación señalada deberá ser realizada mediante el envío de un correo electrónico y una carta certificada dirigida al Director Regional de la región o regiones donde se ejecutará la actividad"
+    }
+   ]
+  },
+  {
+   "titulo": "Vigilancia de sentina y especies bajo categoría",
+   "componente": "fauna",
+   "pregunta": "¿El PAS incorpora vigilancia de la sentina de captación ante ingreso de especies hidrobiológicas y especies bajo categoría?",
+   "que_revisar": "El PAS debe contemplar inspecciones visuales permanentes de la sentina de captación, protocolos de rescate y vigilancia ante ingreso de especies hidrobiológicas y bajo categoría.",
+   "senales_de_alerta": "Sentina sin inspección permanente; sin protocolos de rescate; sin vigilancia de especies bajo categoría.",
+   "normas": "PAS-119",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con captación de agua de mar",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar vigilancia de la sentina ante ingreso de peces y especies bajo categoría; aviso a SERNAPESCA y plan de rescate.",
+     "cita": "el titular deberá incorporar dentro de su plan de monitoreo la vigilancia de la sentina de captación en cuanto al posible ingreso de especies hidrobiológicas"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Incorporar inspecciones visuales permanentes de sentina, aviso a autoridad pesquera y rejillas de menor luz si eventos frecuentes",
+     "cita": "se solicita al titular que se incorpore en el plan de seguimiento, la programación de inspecciones visuales permanentes de la sentina de captación de agua de mar"
+    }
+   ]
+  },
+  {
+   "titulo": "Aviso a SERNAPESCA con anticipación",
+   "componente": "ecosistemas_acuaticos",
+   "pregunta": "¿El PAS incluye aviso a SERNAPESCA con anticipación y medios de notificación definidos?",
+   "que_revisar": "El PAS debe incluir aviso a SERNAPESCA con anticipación y medios de notificación definidos.",
+   "senales_de_alerta": "Ausencia de aviso; notificación sin medios definidos.",
+   "normas": "PAS-119",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Proyectos con muestreo de biota acuática",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Aviso a SUBPESCA con 7 días hábiles, vía correo electrónico y carta certificada al Director Regional.",
+     "cita": "Dicho aviso deberá ser con al menos siete días hábiles de anticipación... mediante el envío de un correo electrónico y una carta certificada..."
+    }
+   ]
+  },
+  {
+   "titulo": "Reporte anual de monitoreo",
+   "componente": "medio_marino",
+   "pregunta": "¿El PAS contempla un reporte anual de resultados de monitoreo de pérdida de ejemplares adultos equivalentes?",
+   "que_revisar": "El PAS debe contemplar reporte anual de resultados de monitoreo de pérdida de ejemplares adultos equivalentes.",
+   "senales_de_alerta": "Ausencia de reporte anual; reporte sin resultados de pérdida de adultos equivalentes.",
+   "normas": "PAS-119",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Proyectos con monitoreo de pérdida de adultos equivalentes",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Reportar anualmente a SUBPESCA los resultados del monitoreo de pérdida de ejemplares adultos equivalentes.",
+     "cita": "Se solicita al titular reportar a la Subsecretaría de Pesca y Acuicultura, una vez al año, los resultados obtenidos en el monitoreo"
+    }
+   ]
+  },
+  {
+   "titulo": "Bofedales e intervenciones en aguas superficiales",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El plan de seguimiento incluye las zonas de bofedales intervenidas y las áreas de compensación comprometidas?",
+   "que_revisar": "El plan de seguimiento debe incluir las zonas de bofedales intervenidas y las áreas de compensación comprometidas.",
+   "senales_de_alerta": "Bofedales intervenidos sin seguimiento; áreas de compensación sin monitoreo.",
+   "normas": "PAS-119; RSEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con intervención de bofedales y aguas superficiales",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Incluir en el plan de seguimiento la condición de bofedales intervenidos y del Área de Conservación Collacagua",
+     "cita": "se insiste en que se deberá considerar de igual manera en el plan de seguimiento de la condición tanto de estas zonas que serán intervenidas, como de aquellas que han sido comprometidas como compensación del proyecto, la llamada 'Área de Co"
+    }
+   ]
+  },
+  {
+   "titulo": "Especies bentónicas y reposición",
+   "componente": "medio_marino",
+   "pregunta": "¿El PAS identifica las especies bentónicas bajo medidas de administración y el muestreo es con reposición?",
+   "que_revisar": "El PAS debe identificar las especies bentónicas bajo medidas de administración y asegurar muestreo con reposición.",
+   "senales_de_alerta": "Especies bentónicas no identificadas; muestreo sin reposición.",
+   "normas": "PAS-119",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con impacto sobre biota bentónica marina",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Identificar especies bentónicas bajo medidas de administración en PAS N°119; muestreo con reposición.",
+     "cita": "el titular deberá identificar las especies bentónicas que estén bajo medidas de administración emanadas por SUBPESCA"
+    }
+   ]
+  }
+ ],
+ "reglamento": {
+  "art": 119,
+  "nombre": "Permiso para realizar pesca de investigación.",
+  "tipo": "ambiental_puro",
+  "organismo": "SERNAPESCA",
+  "norma_origen": "el artículo 99 del Decreto Supremo N° 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado de la Ley N° 18.892, de 1989 y sus modificaciones, Ley General de Pesca y Acuicultura",
+  "requisitos_otorgamiento": "preservar los recursos hidrobiológicos con motivo de la realización de la pesca de investigación",
+  "contenidos_tecnicos_formales": "a) Identificación de las especies hidrobiológicas que se pretende extraer como especies principales y secundarias. b) Indicación del área en la cual se pretende desarrollar las actividades de investigación. c) Especificación de los objetivos generales y específicos que el proyecto de pesca de investigación persigue. d) Identificación y características específicas del arte, aparejo o sistema de pesca a utilizar en la ejecución de la investigación. e) Especificación de la metodología a emplear, indicándose además su correspondiente soporte estadístico debidamente fundamentado. f) Resultados esperados. g) Duración del estudio y cronograma de actividades.",
+  "tramite_post_rca": "Sin trámite posterior: la RCA favorable habilita el permiso (art. 108)",
+  "plazo_real_ref": null
+ }
+}
