@@ -1,0 +1,18 @@
+[Figura descrita por modelo de visión: CAND_FLODHI_291109_Anexo_1.pdf, página 27]
+TIPO: otro — página con tabla en imagen (Tabla 4.4) y figura con tabla de lecturas + gráfico de barras (Figura 4.18); no es un diagrama de Stiff/Piper ni un mapa.
+
+TÍTULO Y NÚMERO: encabezado “MODELO HIDROGEOLÓGICO CONCEPTUAL - DISTRITO CANDELARIA”; sección “4.2.4 PX-04”; “Tabla 4.4 Prueba de packer PX-04”; “Figura 4.18 Resultados ensayo tramo 145 m - 150 m”. Pie: “26” y “Noviembre 2019”.
+
+EJES, ESCALAS Y UNIDADES:
+- Tabla 4.4: columnas “Pozo”, “Profundidad ensayo (m b.n.t.)”, “k (m/día)”, “Tipo de flujo”; sin ejes.
+- Figura 4.18, panel izquierdo: tabla de ensayo con 5 columnas de etapas marcadas “P_w = 6,00 Bars”, “P_w = 8,00 Bars”, “P_w = 10,00 Bars”, “P_w = 8,00 Bars”, “P_w = 6,00 Bars”. Filas: “TIEMPO EN MINUTO” 0–10; “LECTURA CAUDAL.”; “q (l)”; “q t (l)”; “G ( l/min )”; “Q ( l/min/m )”; “Δp ( bars )”; “K (m/sec)”; “U L”. Unidades visibles: minutos, litros, l/min, l/min/m, bars, m/sec, U.L.
+- Figura 4.18, panel derecho: gráfico horizontal de barras con eje vertical “ETAPA” (ticks 1 a 5) y eje superior horizontal “U.L.” con rótulos que se leen como “0,00 0,01 0,01 0,02 0,02 0,03 0,03 0,04”; una barra azul en la etapa 3. Escalas distintas entre tabla y gráfico; el gráfico no muestra unidades de caudal.
+
+LEYENDA Y SÍMBOLOS: no hay leyenda formal; símbolos/unidades: P_w (presión de agua, bars), q (l), q t (l), G (l/min), Q (l/min/m), Δp (bars), K (m/sec), U.L.; texto “UNIDAD LUGEON SELECCIONADA” y “k (PERMEABILIDAD)”.
+
+VALORES LEGIBLES:
+- Texto: pozo PX-04; nivel de agua estimado 105 m b.n.t.; ensayo con packer simple contra fondo del pozo; admisión únicamente en etapa de máxima presión (10 bar); tipo de flujo según Houlsby: dilatación de fracturas.
+- Tabla 4.4: Pozo PX-04; profundidad ensayo 145-150 m b.n.t.; k = 6,6 x 10⁻⁵ m/día; tipo de flujo = Dilatación.
+- Figura 4.18: etapas P_w = 6,00 / 8,00 / 10,00 / 8,00 / 6,00 bars. Lecturas caudal aproximadas: etapa 1 constante 175,0; etapa 2 constante 176,0; etapa 3 entre 180,0 y 183,0; etapas 4 y 5 constante 183,0. En etapa 3: q t = 3,00; G = 0,30; Q = 0,06; Δp = 20,38; K = 3,4E-09; U.L. = 0,03. En etapas 1, 2, 4 y 5: q t = 0,00; G = 0,00; Q = 0,00; Δp = 16,38 (etapas 1 y 5) y 18,38 (etapas 2 y 4); K = 0,0E+00; U.L. = 0,00. Gráfico: barra en ETAPA 3; “UNIDAD LUGEON SELECCIONADA : 0,01 U L”; “k (PERMEABILIDAD): 6,6E-05 m/dia”.
+
+ANOMALÍAS: escalas y unidades no calzan entre paneles (Tabla 4.4 usa m/día; tabla de la Figura 4.18 usa m/sec; gráfico usa U.L.); el eje superior del gráfico tiene rótulos repetidos/ambiguos (0,01; 0,02; 0,03 aparecen dos veces); K en etapa 3 (3,4E-09 m/sec) no coincide con k = 6,6E-05 m/día (equivalente aprox. 7,6E-10 m/sec) y las demás etapas muestran 0,0E+00; la barra azul está en etapa 3 pero el texto dice admisión solo en máxima presión 10 bar, consistente con la etapa 3; no se aprecia norma ni límite de referencia; algunas celdas de q(l)/lecturas no son totalmente legibles por resolución; no hay coordenadas ni fechas de ensayo más allá de la fecha de página.

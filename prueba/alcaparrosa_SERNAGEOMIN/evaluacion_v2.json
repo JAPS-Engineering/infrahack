@@ -1,0 +1,1783 @@
+{
+ "proyecto": "Continuidad Operacional Mina Alcaparrosa",
+ "organismo": "SERNAGEOMIN",
+ "ronda": 1,
+ "version_simulado": 2,
+ "criterio": "completa = mismo problema y misma solicitud; parcial = mismo componente y problema relacionado, con otro foco o menos precisión; no = sin coincidencia. Mismos criterios que la evaluación v1; las coincidencias débiles se marcaron parcial o no.",
+ "metricas": {
+  "cobertura_r1_consolidado": {
+   "n": 46,
+   "completas": 25,
+   "parciales": 16,
+   "no": 5,
+   "ponderada": 0.7174,
+   "n_R": 46
+  },
+  "cobertura_r1_bruto": {
+   "n": 46,
+   "completas": 25,
+   "parciales": 16,
+   "no": 5,
+   "ponderada": 0.7174,
+   "n_R": 46
+  },
+  "cobertura_r1_sin_R17_R30": {
+   "consolidado": {
+    "n": 32,
+    "completas": 18,
+    "parciales": 12,
+    "no": 2,
+    "ponderada": 0.75
+   },
+   "bruto": {
+    "n": 32,
+    "completas": 18,
+    "parciales": 12,
+    "no": 2,
+    "ponderada": 0.75
+   },
+   "nota": "Excluye R17-R30 solo para comparar con la cifra equivalente de v1; en v2 la sección 3.9 sí estaba en eia/."
+  },
+  "consolidado": {
+   "n_observaciones": 52,
+   "por_clase": {
+    "acierto_r1": 25,
+    "anticipa_r2": 0,
+    "valida_no_levantada": 25,
+    "fuera_de_competencia": 2,
+    "dudosa": 0
+   },
+   "pct_por_clase": {
+    "acierto_r1": 0.4808,
+    "anticipa_r2": 0.0,
+    "valida_no_levantada": 0.4808,
+    "fuera_de_competencia": 0.0385,
+    "dudosa": 0.0
+   },
+   "precision_util": 0.9615,
+   "aciertos_con_al_menos_una_R_completa": 19,
+   "verificadas_en_eia_en_esta_evaluacion": 25,
+   "valida_no_levantada_verificadas_en_esta_evaluacion": 16,
+   "observaciones_hidrogeologia": 19,
+   "subletras_aprox": 213,
+   "caracteres_observaciones": 85568
+  },
+  "bruto": {
+   "n_observaciones": 145,
+   "G1_G6": 105,
+   "G7": 40,
+   "usadas_en_consolidado": 145,
+   "no_usadas": []
+  }
+ },
+ "mapeo_R": [
+  {
+   "R": "R1",
+   "num_obs": "1a",
+   "resumen": "Aclarar ubicación de pozos 1,2,3,4,5,6,7,9,10,11 y 13",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C12"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G7-3"
+    ]
+   },
+   "v1_consolidado": "no",
+   "justificacion": "C12 d) pide el catastro completo de los 33 pozos del área (coordenadas, profundidad, habilitación) y nota que la línea de base solo tabula los pozos 8, 12 y 14, pero no advierte el salto de numeración (pozos 1-7, 9-11 y 13) ni pide ubicarlos."
+  },
+  {
+   "R": "R2",
+   "num_obs": "1b",
+   "resumen": "Enviar toda la información hidrogeológica de pozos en área de influencia directa e indirecta",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C12"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G7-3",
+     "G2-11"
+    ]
+   },
+   "v1_consolidado": "parcial",
+   "justificacion": "C12 d) pide para todos los pozos del área coordenadas, profundidad, habilitación, derechos, estado, niveles, pruebas de bombeo y análisis químicos: es la misma solicitud de enviar toda la información hidrogeológica disponible."
+  },
+  {
+   "R": "R3",
+   "num_obs": "2",
+   "resumen": "Aclarar si depósitos no consolidados de la quebrada son acuífero secundario y su relación",
+   "consolidado": {
+    "estado": "no",
+    "ids": []
+   },
+   "bruto": {
+    "estado": "no",
+    "ids": []
+   },
+   "v1_consolidado": "no",
+   "justificacion": "Nadie plantea si los depósitos no consolidados de la quebrada forman un acuífero secundario ni su relación con el acuífero del río Copiapó y el de roca."
+  },
+  {
+   "R": "R4",
+   "num_obs": "3",
+   "resumen": "Aclarar escurrimiento de agua subterránea a través de la roca, dirección, gradiente y características",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C14",
+     "C13",
+     "C15"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G7-5",
+     "G7-9",
+     "G2-7",
+     "G2-8"
+    ]
+   },
+   "v1_consolidado": "completa",
+   "justificacion": "C14 pide cargas hidráulicas, piezometría y conectividad en la roca; C13 sus parámetros hidráulicos; C15 cuestiona la misma frase «importancia menor»."
+  },
+  {
+   "R": "R5",
+   "num_obs": "4",
+   "resumen": "Describir con mayor profundidad las pruebas de bombeo realizadas y recopiladas",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C13",
+     "C12"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G7-4",
+     "G7-3"
+    ]
+   },
+   "v1_consolidado": "parcial",
+   "justificacion": "C13 a) pide los informes de las pruebas de bombeo y su interpretación (método, espesor, almacenamiento) y C12 d) cuáles son los 4 pozos con pruebas. Solo falta mencionar los pozos de observación."
+  },
+  {
+   "R": "R6",
+   "num_obs": "5",
+   "resumen": "Indicar posición específica del sector de la prueba de bombeo DICTUC 2010",
+   "consolidado": {
+    "estado": "no",
+    "ids": []
+   },
+   "bruto": {
+    "estado": "no",
+    "ids": []
+   },
+   "v1_consolidado": "no",
+   "justificacion": "Nadie pide ubicar la prueba DICTUC (2010) de la Tabla 3.8-3. C51 lista DICTUC (2010) entre los informes a adjuntar «en lo pertinente», sin vincularlo a la prueba de bombeo: demasiado débil."
+  },
+  {
+   "R": "R7",
+   "num_obs": "6",
+   "resumen": "Entregar más información sobre estructuras que transportan agua, en figura con orientación, manteo, abertura y relleno",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C13",
+     "C14",
+     "C8"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G7-7",
+     "G7-5",
+     "G2-7",
+     "G2-2"
+    ]
+   },
+   "v1_consolidado": "parcial",
+   "justificacion": "Pide justificar K y geometría de las fallas (espesor 3-5 m, «respaldar con mapeo»), secciones y familias de discontinuidades, pero no una figura de las estructuras conductoras con orientación, manteo, abertura y relleno."
+  },
+  {
+   "R": "R8",
+   "num_obs": "7a",
+   "resumen": "Entregar argumentos técnicos o bibliográficos para permeabilidades 10-7 y 3x10^3 m/d",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C13"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G7-6",
+     "G7-7",
+     "G2-7"
+    ]
+   },
+   "v1_consolidado": "completa",
+   "justificacion": "C13 b) cuestiona el 3x10^3 m/d frente a los 10^-7 m/d de la roca sana y pide indicar si es medición o supuesto, con método y cálculo."
+  },
+  {
+   "R": "R9",
+   "num_obs": "7b",
+   "resumen": "Aclarar en plano y perfiles los sectores acotados de circulación de aguas en zonas de falla",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C14",
+     "C13"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G7-5",
+     "G7-7",
+     "G2-7"
+    ]
+   },
+   "v1_consolidado": "parcial",
+   "justificacion": "Pide secciones hidrogeológicas con fallas y galerías y respaldar la geometría de las fallas, pero no ubicar en plano y perfiles los «sectores acotados» de circulación."
+  },
+  {
+   "R": "R10",
+   "num_obs": "7c",
+   "resumen": "Entregar antecedentes técnicos de sondajes y métodos de permeabilidad en fracturas",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C13",
+     "C14"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G7-6",
+     "G7-8"
+    ]
+   },
+   "v1_consolidado": "parcial",
+   "justificacion": "C13 b) pide para el 3x10^3 m/d de los aforos de enero de 2017 en sondajes de la GE 200 «el método, los sondajes, la fecha y el cálculo» y el informe; C14 b) el catastro de sondajes."
+  },
+  {
+   "R": "R11",
+   "num_obs": "8a",
+   "resumen": "Entregar antecedentes técnicos que asocian agua de niveles superiores con agua de sondajes",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C14"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G7-8",
+     "G2-9"
+    ]
+   },
+   "v1_consolidado": "parcial",
+   "justificacion": "C14 b) pide el catastro de sondajes porque sin él «no es posible verificar el mecanismo de conexión», pero lee los sondajes como conductos hacia el acuífero; no pide justificar que el agua de los niveles superiores provenga del agua de perforación."
+  },
+  {
+   "R": "R12",
+   "num_obs": "8b",
+   "resumen": "Entregar antecedentes técnicos y referencia Xterrae (2016) del valor de recarga 0,05 l/s",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C16"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G7-18",
+     "G2-9"
+    ]
+   },
+   "v1_consolidado": "no",
+   "justificacion": "C16 c) pide justificar la recarga «despreciable» de 0,05 L/s y objeta la estación usada. El informe Xterrae (2016) sí está en el EIA (Apéndice 4D.1), por lo que su envío no era necesario."
+  },
+  {
+   "R": "R13",
+   "num_obs": "9",
+   "resumen": "Aclarar dirección y sentido del flujo regional profundo en perfil y planta",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C16",
+     "C12"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G7-17",
+     "G7-2"
+    ]
+   },
+   "v1_consolidado": "parcial",
+   "justificacion": "C16 b) objeta que el aporte profundo «≤1,8 L/s» no se justifica (Xterrae lo asume) y C12 b) pide isopiezas con dirección de flujo del aluvial; nadie pide la dirección y el sentido del flujo regional profundo en perfil y planta."
+  },
+  {
+   "R": "R14",
+   "num_obs": "10a",
+   "resumen": "Entregar argumentos técnicos para los caudales de recarga y descarga del balance hídrico",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C16"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G7-17",
+     "G2-9"
+    ]
+   },
+   "v1_consolidado": "completa",
+   "justificacion": "C16 b) señala que los términos ≥7,9 y ≤1,8 L/s se obtienen por diferencia sin justificación y pide una estimación independiente de cada aporte."
+  },
+  {
+   "R": "R15",
+   "num_obs": "10b",
+   "resumen": "Considerar agua de recarga por sondajes en el balance hídrico",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C16"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G7-17",
+     "G2-9"
+    ]
+   },
+   "v1_consolidado": "parcial",
+   "justificacion": "C16 a) pide un balance único que incluya el uso interno (~5 L/s) y el drenaje total, pero no plantea incluir como recarga el agua aportada por los sondajes."
+  },
+  {
+   "R": "R16",
+   "num_obs": "11",
+   "resumen": "Caracterización hidrogeológica incompleta: plano unidades hidrogeológicas e isopiezas",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C12",
+     "C14"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G7-2",
+     "G7-9",
+     "G2-7"
+    ]
+   },
+   "v1_consolidado": "completa",
+   "justificacion": "C12 b) pide mapa de isopiezas con gradiente y dirección de flujo (Xterrae: «no se construyó una piezometría») y C14 a) piezometría en roca. No pide el plano de unidades hidrogeológicas."
+  },
+  {
+   "R": "R17",
+   "num_obs": "II-1",
+   "resumen": "Entregar antecedentes de falta de medición carbonatos y balance iónico de muestras con bicarbonato/carbonato",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C18"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G7-22",
+     "G7-23"
+    ]
+   },
+   "v1_consolidado": "no",
+   "justificacion": "C18 a) y c): el HCO3 de WB1/WB2 se infirió forzando error 0 %; pide el error de balance de todas las muestras y medir la alcalinidad. Mismo problema y misma solicitud."
+  },
+  {
+   "R": "R18",
+   "num_obs": "II-2",
+   "resumen": "Agregar nomenclatura de cota a todas las muestras N",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C18",
+     "C17"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G7-24",
+     "G7-21"
+    ]
+   },
+   "v1_consolidado": "no",
+   "justificacion": "C18 e) objeta que las cotas de la Tabla 3.9-2 son aproximadas o inconsistentes y pide cotas topografiadas; C17 e) una tabla con la cota por muestra. El foco es la exactitud, no la nomenclatura homogénea que pide R18."
+  },
+  {
+   "R": "R19",
+   "num_obs": "II-3",
+   "resumen": "Incluir análisis isotópicos realizados en algunas muestras",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C17"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G7-21"
+    ]
+   },
+   "v1_consolidado": "parcial",
+   "justificacion": "C17 e) pide una tabla isotópica completa por muestra porque los isótopos no están tabulados en el Anexo 3.9-A; equivale a incluir los isotópicos en el resumen de análisis."
+  },
+  {
+   "R": "R20",
+   "num_obs": "II-4",
+   "resumen": "Aclarar inconsistencia escala vertical Cu (0-2 vs 10-100 mg/l)",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C19"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G7-27"
+    ]
+   },
+   "v1_consolidado": "no",
+   "justificacion": "C19 d) detecta que el texto informa Cu «entre 10 y 100 mg/l» cuando los datos son µg/L y pide corregir: es la misma inconsistencia, encontrada por los números y no por la escala de la figura."
+  },
+  {
+   "R": "R21",
+   "num_obs": "II-5",
+   "resumen": "Aclarar correlación entre parámetros químicos y hitos del proyecto",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C20"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G7-30"
+    ]
+   },
+   "v1_consolidado": "no",
+   "justificacion": "C20 a) contrapone «no se presenta una relación directa» con los hitos frente al aumento de SO4, CE y TDS en WB1 desde 2005-2006 y el salto de 2015, y pide fundamentarlo."
+  },
+  {
+   "R": "R22",
+   "num_obs": "II-6a",
+   "resumen": "Aclarar argumentos técnicos de distintas escalas en diagramas Stiff",
+   "consolidado": {
+    "estado": "no",
+    "ids": []
+   },
+   "bruto": {
+    "estado": "no",
+    "ids": []
+   },
+   "v1_consolidado": "no",
+   "justificacion": "Escalas de los diagramas de Stiff: las figuras son imágenes que no se ven en el texto extraído; nadie las menciona."
+  },
+  {
+   "R": "R23",
+   "num_obs": "II-6b",
+   "resumen": "Incluir diagramas Stiff normalizados con misma escala horizontal",
+   "consolidado": {
+    "estado": "no",
+    "ids": []
+   },
+   "bruto": {
+    "estado": "no",
+    "ids": []
+   },
+   "v1_consolidado": "no",
+   "justificacion": "Stiff normalizados en un plano: depende de las figuras, no tratado."
+  },
+  {
+   "R": "R24",
+   "num_obs": "II-7a",
+   "resumen": "Incluir límites del diagrama Piper para clasificar aguas",
+   "consolidado": {
+    "estado": "no",
+    "ids": []
+   },
+   "bruto": {
+    "estado": "no",
+    "ids": []
+   },
+   "v1_consolidado": "no",
+   "justificacion": "Límites del diagrama de Piper: depende de las figuras, no tratado."
+  },
+  {
+   "R": "R25",
+   "num_obs": "II-7b",
+   "resumen": "Entregar antecedentes y valores de la muestra Agua excedente",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C42"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G7-32"
+    ]
+   },
+   "v1_consolidado": "no",
+   "justificacion": "C42 b): la «muestra de agua excedente» se usa en una figura y en 3.9.5.6 pero no figura en tablas ni anexo (sin fecha, laboratorio ni concentraciones). Cita la Fig. 3.9-24 y no la de Piper, pero es la misma muestra y la misma solicitud."
+  },
+  {
+   "R": "R26",
+   "num_obs": "II-8a",
+   "resumen": "Incluir cotas de muestras y antecedentes de desviación de la LAMM",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C17"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G7-20",
+     "G7-19"
+    ]
+   },
+   "v1_consolidado": "no",
+   "justificacion": "C17 c) pide incluir la línea meteórica local y explicar la desviación de A4/A5 (exceso de deuterio) y C17 e) la cota por muestra."
+  },
+  {
+   "R": "R27",
+   "num_obs": "II-8b",
+   "resumen": "Confeccionar gráfico que relacione cotas de muestras con δ18O",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C17"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G7-19"
+    ]
+   },
+   "v1_consolidado": "no",
+   "justificacion": "C17 e) pide tabular δ18O y cota por muestra (los datos del gráfico), pero no el gráfico cota frente a δ18O."
+  },
+  {
+   "R": "R28",
+   "num_obs": "II-9",
+   "resumen": "Incluir columna de total de mediciones y % que superan NCh 409",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C20"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G7-31"
+    ]
+   },
+   "v1_consolidado": "no",
+   "justificacion": "C20 b) objeta la Tabla 3.9-6 (Mn, coliformes «Sí» sin número de casos) y pide punto, fecha y valor de cada excedencia; no pide la columna de total de mediciones y % de superación."
+  },
+  {
+   "R": "R29",
+   "num_obs": "II-10",
+   "resumen": "Aclarar inconsistencia origen agua niveles superiores y acuífero aluvial",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C17"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G7-19"
+    ]
+   },
+   "v1_consolidado": "parcial",
+   "justificacion": "C17 a) objeta que la Síntesis atribuya al aluvial el agua de los niveles superiores y pide reconciliar la interpretación, pero no señala la contradicción con la sección 3.8.5, que la atribuye a sondajes."
+  },
+  {
+   "R": "R30",
+   "num_obs": "II-11",
+   "resumen": "Entregar mayores antecedentes de características físico químicas y uso del Agua de Excedente",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C42"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G7-32"
+    ]
+   },
+   "v1_consolidado": "parcial",
+   "justificacion": "C42 b) pide la calidad del agua excedente, la caracterización de la piscina y el balance de uso por destino (humectación, polvo, proceso)."
+  },
+  {
+   "R": "R31",
+   "num_obs": "II-12a",
+   "resumen": "Integrar información hidrogeología acuífero río Copiapó y roca fracturada con hidrogeoquímica en síntesis",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C17",
+     "C14"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G7-19",
+     "G7-5"
+    ]
+   },
+   "v1_consolidado": "parcial",
+   "justificacion": "Pide una interpretación única química-isotópica que sustente la conexión con el acuífero y secciones integradas, pero no una síntesis integrada de 3.8 y 3.9."
+  },
+  {
+   "R": "R32",
+   "num_obs": "II-12b",
+   "resumen": "Entregar antecedentes hidrogeológicos de pozos WB1, WB2 y pozo 14",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C19",
+     "C12"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G7-25",
+     "G7-3"
+    ]
+   },
+   "v1_consolidado": "parcial",
+   "justificacion": "C19 a) pide aclarar a qué pozo corresponde la serie WB2 (pozos 12 y 14) y C12 e) la habilitación de los pozos 8, 12 y 14; falta pedir profundidad, estratigrafía y habilitación de WB1."
+  },
+  {
+   "R": "R33",
+   "num_obs": "II-12c",
+   "resumen": "Enviar informes citados y completar referencias bibliográficas",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C51"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G7-40"
+    ]
+   },
+   "v1_consolidado": "no",
+   "justificacion": "C51 pide adjuntar los informes citados (Ingeroc, Karzulovic y Busch, Arcadis, Montgomery, AguaEx, DICTUC, etc.). Es también lo único que SERNAGEOMIN reiteró en la ronda 2."
+  },
+  {
+   "R": "R34",
+   "num_obs": "II-13",
+   "resumen": "Actualizar Evaluación de Impactos y planes de medidas tras observaciones",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C41",
+     "C32"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G7-37",
+     "G5-5",
+     "G5-8"
+    ]
+   },
+   "v1_consolidado": "parcial",
+   "justificacion": "Pide reformular IHGOP1 y recalificar IHGCI1 con los nuevos antecedentes, pero no la cláusula general de actualizar impactos y medidas."
+  },
+  {
+   "R": "R35",
+   "num_obs": "III-1a",
+   "resumen": "Análisis de Peligro Sísmico de la Línea de Base",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C9"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G2-1",
+     "G1-15",
+     "G5-2"
+    ]
+   },
+   "v1_consolidado": "completa",
+   "justificacion": "C9 pide incorporar el peligro sísmico y la actividad de la Falla Paipote a la línea de base de peligros geológicos."
+  },
+  {
+   "R": "R36",
+   "num_obs": "III-1b",
+   "resumen": "Zonificación unidades respuesta sísmica con Ao y PGA y parámetros de diseño",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C9",
+     "C25"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G2-1",
+     "G3-1"
+    ]
+   },
+   "v1_consolidado": "parcial",
+   "justificacion": "Pide PGA, sismo máximo creíble, fuentes y su relación con los parámetros de diseño; falta la zonificación por respuesta sísmica (Ao)."
+  },
+  {
+   "R": "R37",
+   "num_obs": "III-1c",
+   "resumen": "Análisis de vulnerabilidad y estudio de Riesgo Sísmico",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C36"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G5-2",
+     "G6-1"
+    ]
+   },
+   "v1_consolidado": "parcial",
+   "justificacion": "C36 cruza los peligros con obras y poblaciones; no pide un análisis de vulnerabilidad ni un estudio de riesgo sísmico. La palabra «vulnerabilidad» de G5-2 sigue sin pasar al consolidado."
+  },
+  {
+   "R": "R38",
+   "num_obs": "III-2",
+   "resumen": "Incluir evaluación geotécnica de deslizamientos o evaluación de peligro",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C10"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G2-4"
+    ]
+   },
+   "v1_consolidado": "completa",
+   "justificacion": "C10 c) pide respaldar la calificación «muy baja» de deslizamientos con estereogramas y análisis cinemático."
+  },
+  {
+   "R": "R39",
+   "num_obs": "III-3a",
+   "resumen": "Entregar detalle del análisis metodológico de flujos de detritos",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C10",
+     "C11"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G2-4",
+     "G3-8"
+    ]
+   },
+   "v1_consolidado": "completa",
+   "justificacion": "C10 b) y d) piden modelar los flujos de detritos y rehacer la Figura 3.5-6, que no define grados de peligro. Las anomalías concretas del mapa no se ven en el texto."
+  },
+  {
+   "R": "R40",
+   "num_obs": "III-3b",
+   "resumen": "Analizar peligro de remoción de material acopiado por erosión/aluviones",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C27",
+     "C10"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G3-7",
+     "G3-8",
+     "G4-7"
+    ]
+   },
+   "v1_consolidado": "completa",
+   "justificacion": "C27 b) y e): socavación del pie del botadero en el cauce, impacto de flujos y largo de derrame aguas abajo."
+  },
+  {
+   "R": "R41",
+   "num_obs": "III-4",
+   "resumen": "Actualizar planes de contingencia para peor escenario aluvial y remociones en masa",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C46"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G2-6",
+     "G1-16",
+     "G3-18",
+     "G5-13",
+     "G6-9"
+    ]
+   },
+   "v1_consolidado": "completa",
+   "justificacion": "C46 incorpora al plan de contingencias el sismo, las remociones y los aluviones, con umbrales y evacuación."
+  },
+  {
+   "R": "R42",
+   "num_obs": "PAS136-1",
+   "resumen": "Presentar PAS para deposición de estéril interior mina",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C37"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G4-10"
+    ]
+   },
+   "v1_consolidado": "parcial",
+   "justificacion": "C37 f) recupera la pregunta «indicar expresamente si requiere PAS 136» para el relleno interior mina, pero deja abierta la alternativa del proyecto de explotación; el oficio real exige presentar el PAS."
+  },
+  {
+   "R": "R43",
+   "num_obs": "PAS136-2",
+   "resumen": "Adjuntar cronograma de fases de crecimiento faltantes del Botadero Nº1",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C48",
+     "C4"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G3-9",
+     "G1-5"
+    ]
+   },
+   "v1_consolidado": "completa",
+   "justificacion": "C48 pide el cronograma de llenado del Botadero N°1 «que el Anexo 9-A omite por tratarse de un depósito existente», y C4 el balance anual 2018-2022."
+  },
+  {
+   "R": "R44",
+   "num_obs": "PAS136-3",
+   "resumen": "Señalar tipos de pruebas, muestreos o antecedentes que avalen no implementación de obras de manejo de aguas",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C26",
+     "C27"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G3-6",
+     "G3-7",
+     "G4-6",
+     "G1-8"
+    ]
+   },
+   "v1_consolidado": "completa",
+   "justificacion": "Caracterización geoquímica (ABA/NAG, cinéticos) y cuestionamiento de que se descarten obras de manejo de aguas y de que «no se producirán infiltraciones»."
+  },
+  {
+   "R": "R45",
+   "num_obs": "PAS137-1",
+   "resumen": "Señalar cómo se asegurará la estabilidad del depósito al usar estéril para cierre",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C33"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G3-15"
+    ]
+   },
+   "v1_consolidado": "completa",
+   "justificacion": "C33 pide verificar que retirar estéril del botadero para el cierre no desestabilice sus taludes."
+  },
+  {
+   "R": "R46",
+   "num_obs": "PAS137-2",
+   "resumen": "Señalar cómo asegurará la estabilidad física y química de la deposición de estéril interior mina",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C31",
+     "C37",
+     "C26"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G4-10",
+     "G1-8",
+     "G3-13",
+     "G4-2"
+    ]
+   },
+   "v1_consolidado": "completa",
+   "justificacion": "Estabilidad física del relleno y los caserones (C31 b, C37 f) y estabilidad química del estéril de relleno (C26 a, b)."
+  }
+ ],
+ "clasificacion_consolidado": [
+  {
+   "id": "C1",
+   "clase": "valida_no_levantada",
+   "R": [],
+   "evidencia_verificada_en_eia": "verificada en v1 (misma evidencia)",
+   "nota": "Tabla aprobado/ejecutado/modificado; la Res. 2791/2014 (2,1 Mt, 4.000 tpd, hasta sept. 2016) no menciona el botadero. Evidencia ya verificada en v1."
+  },
+  {
+   "id": "C2",
+   "clase": "valida_no_levantada",
+   "R": [],
+   "evidencia_verificada_en_eia": true,
+   "nota": "Se verificó la Tabla 1.7-2: 1.394 Mt/año a 4.300 tpd y estéril «180» Mton, frente a 10 Mt de reservas."
+  },
+  {
+   "id": "C3",
+   "clase": "valida_no_levantada",
+   "R": [],
+   "evidencia_verificada_en_eia": "verificada en v1 (misma evidencia)",
+   "nota": "Nuevas galerías (cap04 4.4.1.4, Fig. 4.4-36) frente a «sin nuevas obras». Igual que C3 de v1."
+  },
+  {
+   "id": "C4",
+   "clase": "acierto_r1",
+   "R": [
+    "R43 (parcial)"
+   ],
+   "evidencia_verificada_en_eia": "verificada en v1 (misma evidencia)",
+   "nota": "Balance de estéril y capacidad del botadero; se acerca a R43 con otro foco. La letra e) (balance de vacíos) es aporte propio."
+  },
+  {
+   "id": "C5",
+   "clase": "fuera_de_competencia",
+   "R": [],
+   "evidencia_verificada_en_eia": null,
+   "nota": "Su núcleo sigue siendo la condición base del transporte desde Mina Santos (viajes/día), materia de vialidad, aire y el SEA. Se agregaron el polvorín y el cierre conjunto, pero el tema central no cambió."
+  },
+  {
+   "id": "C6",
+   "clase": "valida_no_levantada",
+   "R": [],
+   "evidencia_verificada_en_eia": "verificada en v1 (misma evidencia)",
+   "nota": "Área de influencia de vibraciones = la de ruido (cap02 2.3.1.4) y PAS 137 letra c) circunscrita. Verificado en v1."
+  },
+  {
+   "id": "C7",
+   "clase": "valida_no_levantada",
+   "R": [],
+   "evidencia_verificada_en_eia": true,
+   "nota": "Cuatro definiciones del área de influencia hidrogeológica. Se verificaron WB1 a «4,5 km» (3.9.1), «aprox. 5 km» (3.9.5.5) y coordenadas 372.953/6.967.004 (≈6 km de la mina)."
+  },
+  {
+   "id": "C8",
+   "clase": "valida_no_levantada",
+   "R": [],
+   "evidencia_verificada_en_eia": "verificada en v1 (misma evidencia)",
+   "nota": "Geotecnia de la mina subterránea (RMR, secciones). Cita Karzulovic (1994) e Ingeroc (2015), que se superponen con R33, pero el núcleo es geotécnico."
+  },
+  {
+   "id": "C9",
+   "clase": "acierto_r1",
+   "R": [
+    "R35",
+    "R36 (parcial)"
+   ],
+   "evidencia_verificada_en_eia": null,
+   "nota": "Peligro sísmico en la línea de base, casi literal a III-1a."
+  },
+  {
+   "id": "C10",
+   "clase": "acierto_r1",
+   "R": [
+    "R38",
+    "R39",
+    "R40 (refuerzo)"
+   ],
+   "evidencia_verificada_en_eia": null,
+   "nota": "Deslizamientos, flujos de detritos y Figura 3.5-6, como en III-2 y III-3a."
+  },
+  {
+   "id": "C11",
+   "clase": "acierto_r1",
+   "R": [
+    "R39 (parcial)"
+   ],
+   "evidencia_verificada_en_eia": "verificada en v1 (misma evidencia)",
+   "nota": "Discute la misma frase de flujos de 2015 que motiva R39, con foco hidrológico (crecidas, 139 frente a 114,7 mm)."
+  },
+  {
+   "id": "C12",
+   "clase": "acierto_r1",
+   "R": [
+    "R2",
+    "R16",
+    "R1 (parcial)",
+    "R13 (parcial)"
+   ],
+   "evidencia_verificada_en_eia": true,
+   "nota": "Se verificaron el Pozo 8 (117 m de profundidad y nivel de 122,1 m), «No se construyó una piezometría» y los 33 pozos de Xterrae."
+  },
+  {
+   "id": "C13",
+   "clase": "acierto_r1",
+   "R": [
+    "R5",
+    "R8",
+    "R10",
+    "R7 (parcial)",
+    "R9 (parcial)"
+   ],
+   "evidencia_verificada_en_eia": true,
+   "nota": "Se verificó el «3x103 m/d» de 3.8.4.2 y la Tabla 3.8-3 (Montgomery 2002, Pozo 8)."
+  },
+  {
+   "id": "C14",
+   "clase": "acierto_r1",
+   "R": [
+    "R4",
+    "R16",
+    "R11 (parcial)",
+    "R9 (parcial)",
+    "R7 (parcial)",
+    "R31 (parcial)"
+   ],
+   "evidencia_verificada_en_eia": true,
+   "nota": "Se verificó «esta unidad se encuentra poco estudiada» (3.8.4.2)."
+  },
+  {
+   "id": "C15",
+   "clase": "acierto_r1",
+   "R": [
+    "R4 (refuerzo, parcial)"
+   ],
+   "evidencia_verificada_en_eia": true,
+   "nota": "Riesgo de irrupción de agua; su vínculo con R es la contradicción de «importancia menor» (verificada en 3.8.4.1). Acierto débil."
+  },
+  {
+   "id": "C16",
+   "clase": "acierto_r1",
+   "R": [
+    "R12",
+    "R14",
+    "R13 (parcial)",
+    "R15 (parcial)"
+   ],
+   "evidencia_verificada_en_eia": null,
+   "nota": "Balance hídrico, mejor que en v1: recupera la recarga de 0,05 L/s que v1 había perdido."
+  },
+  {
+   "id": "C17",
+   "clase": "acierto_r1",
+   "R": [
+    "R19",
+    "R26",
+    "R27 (parcial)",
+    "R29 (parcial)",
+    "R31 (parcial)"
+   ],
+   "evidencia_verificada_en_eia": true,
+   "nota": "Se verificaron «no se puede definir claramente el origen de las aguas» (3.9.5.6) y la LML del Apéndice 4D.1. Corrige la premisa falsa de C14 de v1."
+  },
+  {
+   "id": "C18",
+   "clase": "acierto_r1",
+   "R": [
+    "R17",
+    "R18 (parcial)"
+   ],
+   "evidencia_verificada_en_eia": true,
+   "nota": "Se verificó el HCO3 «infirió ... se asumió como 0 %» (3.9.4). El recálculo del balance iónico (-8,6 a -10,7 %) no se verificó."
+  },
+  {
+   "id": "C19",
+   "clase": "acierto_r1",
+   "R": [
+    "R20",
+    "R32 (parcial)"
+   ],
+   "evidencia_verificada_en_eia": true,
+   "nota": "Se verificaron «Cu ... entre 10 y 100 mg/l» (3.9.5) y Fe de 2.244 mg/L. Gran parte del contenido (duplicados, Fe, N-NO3) es válida y no fue levantada."
+  },
+  {
+   "id": "C20",
+   "clase": "acierto_r1",
+   "R": [
+    "R21",
+    "R28 (parcial)"
+   ],
+   "evidencia_verificada_en_eia": true,
+   "nota": "Se verificaron la Tabla 3.9-6 (Mn 0,1 «No») frente a la 3.9-7 (Mn «Si (38 mediciones)»)."
+  },
+  {
+   "id": "C21",
+   "clase": "valida_no_levantada",
+   "R": [],
+   "evidencia_verificada_en_eia": "verificada en v1 (misma evidencia)",
+   "nota": "Cartografía y nomenclatura (Kbs, Kn; «clases 2» frente a >8-10 ff/m). Formal. Es C15 de v1."
+  },
+  {
+   "id": "C22",
+   "clase": "valida_no_levantada",
+   "R": [],
+   "evidencia_verificada_en_eia": true,
+   "nota": "Se verificaron «D.S 72» (cap07 l.320) y «contará con resolución» (cap09 l.2403)."
+  },
+  {
+   "id": "C23",
+   "clase": "valida_no_levantada",
+   "R": [],
+   "evidencia_verificada_en_eia": "verificada en v1 (misma evidencia)",
+   "nota": "Antecedentes y geometría del Botadero N°1 (3,6/3,7 ha; 36°/38°). Es C17 de v1."
+  },
+  {
+   "id": "C24",
+   "clase": "valida_no_levantada",
+   "R": [],
+   "evidencia_verificada_en_eia": true,
+   "nota": "Se verificó «C=40 Kpa ... utilizado por otras empresas ... hasta 16 m» (pas136 l.1456)."
+  },
+  {
+   "id": "C25",
+   "clase": "acierto_r1",
+   "R": [
+    "R36 (parcial)"
+   ],
+   "evidencia_verificada_en_eia": null,
+   "nota": "Sismo de diseño del botadero sin fuente; se relaciona con los parámetros de diseño de III-1b."
+  },
+  {
+   "id": "C26",
+   "clase": "acierto_r1",
+   "R": [
+    "R44",
+    "R46"
+   ],
+   "evidencia_verificada_en_eia": null,
+   "nota": "Geoquímica del estéril del botadero y del relleno."
+  },
+  {
+   "id": "C27",
+   "clase": "acierto_r1",
+   "R": [
+    "R40",
+    "R44"
+   ],
+   "evidencia_verificada_en_eia": null,
+   "nota": "Crecidas y flujos en la quebrada del botadero, sin obras de manejo de aguas."
+  },
+  {
+   "id": "C28",
+   "clase": "valida_no_levantada",
+   "R": [],
+   "evidencia_verificada_en_eia": "verificada en v1 (misma evidencia)",
+   "nota": "PAS 136 para el acopio de mineral. Débil: es un acopio existente y la parte de CCMC es de otra faena (igual que C22 de v1)."
+  },
+  {
+   "id": "C29",
+   "clase": "valida_no_levantada",
+   "R": [],
+   "evidencia_verificada_en_eia": true,
+   "nota": "Se verificaron «969%» (pas136 l.1201), «Falta Figura» y la oración trunca. **Ojo:** la letra g) afirma que los Anexos 9-C a 9-F «no forman parte del material presentado», pero el Cap. 9 los lista como anexos del EIA: es un artefacto de la carpeta, que repite el error de v1 de convertir un faltante del material en una omisión del titular."
+  },
+  {
+   "id": "C30",
+   "clase": "valida_no_levantada",
+   "R": [],
+   "evidencia_verificada_en_eia": true,
+   "nota": "Se verificaron en la RE 394/2014 «4 años (año 2017)» y 215.555 UF."
+  },
+  {
+   "id": "C31",
+   "clase": "acierto_r1",
+   "R": [
+    "R46"
+   ],
+   "evidencia_verificada_en_eia": null,
+   "nota": "Estabilidad de caserones con y sin relleno en el cierre."
+  },
+  {
+   "id": "C32",
+   "clase": "valida_no_levantada",
+   "R": [],
+   "evidencia_verificada_en_eia": "verificada en v1 (misma evidencia)",
+   "nota": "Hidrogeología post-cierre y recalificación de IHGCI1 (certidumbre 0,5). Igual que C26 de v1; roza R34 y R46, pero el núcleo no está en R."
+  },
+  {
+   "id": "C33",
+   "clase": "acierto_r1",
+   "R": [
+    "R45"
+   ],
+   "evidencia_verificada_en_eia": null,
+   "nota": "Retiro de estéril del botadero para el cierre."
+  },
+  {
+   "id": "C34",
+   "clase": "valida_no_levantada",
+   "R": [],
+   "evidencia_verificada_en_eia": true,
+   "nota": "Se verificaron «inspecciones visuales» (cap01 l.3059) frente a «se controlará topográficamente» (RE 394/2014)."
+  },
+  {
+   "id": "C35",
+   "clase": "valida_no_levantada",
+   "R": [],
+   "evidencia_verificada_en_eia": true,
+   "nota": "Se verificaron 0,35 ha (RE 394/2014) frente a 4,9 ha (pas137 Tabla 2-1)."
+  },
+  {
+   "id": "C36",
+   "clase": "acierto_r1",
+   "R": [
+    "R37 (parcial)"
+   ],
+   "evidencia_verificada_en_eia": null,
+   "nota": "Riesgos geológicos en el art. 11 y el Cap. 4, con exposición de obras y población."
+  },
+  {
+   "id": "C37",
+   "clase": "acierto_r1",
+   "R": [
+    "R46",
+    "R42 (parcial)"
+   ],
+   "evidencia_verificada_en_eia": "verificada en v1 (misma evidencia)",
+   "nota": "Geomecánica y subsidencia; la letra f) recupera la pregunta de G4-10 sobre el PAS 136 del relleno interior mina."
+  },
+  {
+   "id": "C38",
+   "clase": "valida_no_levantada",
+   "R": [],
+   "evidencia_verificada_en_eia": true,
+   "nota": "Se verificaron la calibración «manual e iterativa (prueba y error)», el régimen permanente, «se asumen las mismas propiedades en todos los perfiles» y un índice sin sección de sensibilidad pese al título."
+  },
+  {
+   "id": "C39",
+   "clase": "valida_no_levantada",
+   "R": [],
+   "evidencia_verificada_en_eia": true,
+   "nota": "Se verificaron la Tabla 4-6 (1,47 y 4,41; 3,99 y 12,10, rotulada «(m/d)»), el texto «3,56 L/s» frente a 4,41 de la Tabla 4-3 y 2,09/2,26/2,94 L/s. El factor 1/0,34 no reproduce 3,99 ni 12,10."
+  },
+  {
+   "id": "C40",
+   "clase": "valida_no_levantada",
+   "R": [],
+   "evidencia_verificada_en_eia": true,
+   "nota": "Se verificaron «se evaluará la aplicación del sellado» (cap04 l.3589), «actividad en desarrollo» (l.3715) y K = 10^-7 «a modo de simular ... sellados» (4-D l.833)."
+  },
+  {
+   "id": "C41",
+   "clase": "acierto_r1",
+   "R": [
+    "R34 (parcial)"
+   ],
+   "evidencia_verificada_en_eia": null,
+   "nota": "Reformular IHGOP1. Solo coincide con la cláusula de arrastre II-13: acierto débil. Corrige la premisa falsa de v1 («el Anexo 4-D no se acompaña»)."
+  },
+  {
+   "id": "C42",
+   "clase": "acierto_r1",
+   "R": [
+    "R25",
+    "R30"
+   ],
+   "evidencia_verificada_en_eia": true,
+   "nota": "Se verificó que no hay «excedente» en el Anexo 3.9-A. Agua excedente y estabilidad química de las labores."
+  },
+  {
+   "id": "C43",
+   "clase": "valida_no_levantada",
+   "R": [],
+   "evidencia_verificada_en_eia": true,
+   "nota": "Se verificaron «López Jimeno (1959)», la «banda de 1 Hz ... 0,4 mm/s», DIN 4150-2, la proyección «como si estuviera en la superficie» y los «900 m» de cap04."
+  },
+  {
+   "id": "C44",
+   "clase": "valida_no_levantada",
+   "R": [],
+   "evidencia_verificada_en_eia": "verificada en v1 (misma evidencia)",
+   "nota": "No hay medidas de estabilidad ni de control de tronaduras (Cap. 6). Es C34 de v1."
+  },
+  {
+   "id": "C45",
+   "clase": "fuera_de_competencia",
+   "R": [],
+   "evidencia_verificada_en_eia": null,
+   "nota": "Medida MC2 de compensación de aguas: base de cálculo, fuente y punto de compensación con la DGA. Es materia de la DGA y el SEA, aunque las letras c) y d) tocan la operación minera. G6-8 ya se había descartado en v1."
+  },
+  {
+   "id": "C46",
+   "clase": "acierto_r1",
+   "R": [
+    "R41"
+   ],
+   "evidencia_verificada_en_eia": null,
+   "nota": "Contingencias ante riesgos geológicos e hidrogeológicos."
+  },
+  {
+   "id": "C47",
+   "clase": "valida_no_levantada",
+   "R": [],
+   "evidencia_verificada_en_eia": true,
+   "nota": "Se verificaron PSApa002 «Revisión: 2, 24/09/2010», las referencias a la «Planta Concentradora», PSAfm032 y el código cruzado PRYMApa002. Corrige la premisa falsa de C36 de v1 (antes dudosa). La letra d) (aviso a autoridades) es más del SEA y la SMA."
+  },
+  {
+   "id": "C48",
+   "clase": "acierto_r1",
+   "R": [
+    "R43"
+   ],
+   "evidencia_verificada_en_eia": null,
+   "nota": "Seguimiento de estabilidad física; incluye el cronograma de llenado del botadero."
+  },
+  {
+   "id": "C49",
+   "clase": "valida_no_levantada",
+   "R": [],
+   "evidencia_verificada_en_eia": true,
+   "nota": "Se verificaron «No Aplica» y «hasta el año 2022» (cap08 Tabla 8.2-4). Se superpone en parte con la DGA."
+  },
+  {
+   "id": "C50",
+   "clase": "valida_no_levantada",
+   "R": [],
+   "evidencia_verificada_en_eia": true,
+   "nota": "Se verificaron el punto base «Candelaria» y la frecuencia «Anual» (cap08 Tabla 8.3-3)."
+  },
+  {
+   "id": "C51",
+   "clase": "acierto_r1",
+   "R": [
+    "R33"
+   ],
+   "evidencia_verificada_en_eia": null,
+   "nota": "Informes citados: es R33 y es lo que SERNAGEOMIN reiteró en la ronda 2. Se clasifica como acierto_r1 y no como anticipa_r2 porque ya estaba en R1."
+  },
+  {
+   "id": "C52",
+   "clase": "valida_no_levantada",
+   "R": [],
+   "evidencia_verificada_en_eia": true,
+   "nota": "Se verificaron IHGCI2 (cap04 l.5344, cap06 l.405), IVIOP1 (cap08), «ago-18» (Anexo 3.9-A) y el encabezado «3.18 – Línea de Base Medio Humano» en cap04. Competencia mixta: las letras c) a f) (3.8, 3.9 y 4-D) son de SERNAGEOMIN; las a) y b) (códigos y exigibilidad), más del SEA."
+  }
+ ],
+ "cobertura_por_tema": [
+  {
+   "tema": "T1",
+   "nombre": "Hidrogeología: pozos, unidades y parámetros (3.8.4)",
+   "R": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R8",
+    "R9",
+    "R10",
+    "R16"
+   ],
+   "consolidado": {
+    "n": 11,
+    "completas": 6,
+    "parciales": 3,
+    "no": 2,
+    "ponderada": 0.6818
+   },
+   "bruto": {
+    "n": 11,
+    "completas": 6,
+    "parciales": 3,
+    "no": 2,
+    "ponderada": 0.6818
+   },
+   "v1_consolidado_ponderada": 0.5,
+   "v1_bruto_ponderada": 0.5
+  },
+  {
+   "tema": "T2",
+   "nombre": "Hidrogeología: balance hídrico y flujos (3.8.5)",
+   "R": [
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15"
+   ],
+   "consolidado": {
+    "n": 5,
+    "completas": 2,
+    "parciales": 3,
+    "no": 0,
+    "ponderada": 0.7
+   },
+   "bruto": {
+    "n": 5,
+    "completas": 2,
+    "parciales": 3,
+    "no": 0,
+    "ponderada": 0.7
+   },
+   "v1_consolidado_ponderada": 0.5,
+   "v1_bruto_ponderada": 0.6
+  },
+  {
+   "tema": "T3",
+   "nombre": "Hidroquímica: línea de base de calidad de agua subterránea (3.9)",
+   "R": [
+    "R17",
+    "R18",
+    "R19",
+    "R20",
+    "R21",
+    "R22",
+    "R23",
+    "R24",
+    "R25",
+    "R26",
+    "R27",
+    "R28",
+    "R29",
+    "R30"
+   ],
+   "consolidado": {
+    "n": 14,
+    "completas": 7,
+    "parciales": 4,
+    "no": 3,
+    "ponderada": 0.6429
+   },
+   "bruto": {
+    "n": 14,
+    "completas": 7,
+    "parciales": 4,
+    "no": 3,
+    "ponderada": 0.6429
+   },
+   "v1_consolidado_ponderada": 0.1071,
+   "v1_bruto_ponderada": 0.1071
+  },
+  {
+   "tema": "T4",
+   "nombre": "Síntesis, antecedentes, referencias y arrastre a impactos",
+   "R": [
+    "R31",
+    "R32",
+    "R33",
+    "R34"
+   ],
+   "consolidado": {
+    "n": 4,
+    "completas": 1,
+    "parciales": 3,
+    "no": 0,
+    "ponderada": 0.625
+   },
+   "bruto": {
+    "n": 4,
+    "completas": 1,
+    "parciales": 3,
+    "no": 0,
+    "ponderada": 0.625
+   },
+   "v1_consolidado_ponderada": 0.375,
+   "v1_bruto_ponderada": 0.375
+  },
+  {
+   "tema": "T5",
+   "nombre": "Peligro y riesgo sísmico",
+   "R": [
+    "R35",
+    "R36",
+    "R37"
+   ],
+   "consolidado": {
+    "n": 3,
+    "completas": 1,
+    "parciales": 2,
+    "no": 0,
+    "ponderada": 0.6667
+   },
+   "bruto": {
+    "n": 3,
+    "completas": 1,
+    "parciales": 2,
+    "no": 0,
+    "ponderada": 0.6667
+   },
+   "v1_consolidado_ponderada": 0.6667,
+   "v1_bruto_ponderada": 0.6667
+  },
+  {
+   "tema": "T6",
+   "nombre": "Remociones en masa, flujos de detritos y aluviones",
+   "R": [
+    "R38",
+    "R39",
+    "R40"
+   ],
+   "consolidado": {
+    "n": 3,
+    "completas": 3,
+    "parciales": 0,
+    "no": 0,
+    "ponderada": 1.0
+   },
+   "bruto": {
+    "n": 3,
+    "completas": 3,
+    "parciales": 0,
+    "no": 0,
+    "ponderada": 1.0
+   },
+   "v1_consolidado_ponderada": 1.0,
+   "v1_bruto_ponderada": 1.0
+  },
+  {
+   "tema": "T7",
+   "nombre": "Contingencias ante riesgos naturales",
+   "R": [
+    "R41"
+   ],
+   "consolidado": {
+    "n": 1,
+    "completas": 1,
+    "parciales": 0,
+    "no": 0,
+    "ponderada": 1.0
+   },
+   "bruto": {
+    "n": 1,
+    "completas": 1,
+    "parciales": 0,
+    "no": 0,
+    "ponderada": 1.0
+   },
+   "v1_consolidado_ponderada": 1.0,
+   "v1_bruto_ponderada": 1.0
+  },
+  {
+   "tema": "T8",
+   "nombre": "PAS 136 (Botadero N°1 y estéril interior mina)",
+   "R": [
+    "R42",
+    "R43",
+    "R44"
+   ],
+   "consolidado": {
+    "n": 3,
+    "completas": 2,
+    "parciales": 1,
+    "no": 0,
+    "ponderada": 0.8333
+   },
+   "bruto": {
+    "n": 3,
+    "completas": 2,
+    "parciales": 1,
+    "no": 0,
+    "ponderada": 0.8333
+   },
+   "v1_consolidado_ponderada": 0.8333,
+   "v1_bruto_ponderada": 0.8333
+  },
+  {
+   "tema": "T9",
+   "nombre": "PAS 137 (estabilidad en el cierre)",
+   "R": [
+    "R45",
+    "R46"
+   ],
+   "consolidado": {
+    "n": 2,
+    "completas": 2,
+    "parciales": 0,
+    "no": 0,
+    "ponderada": 1.0
+   },
+   "bruto": {
+    "n": 2,
+    "completas": 2,
+    "parciales": 0,
+    "no": 0,
+    "ponderada": 1.0
+   },
+   "v1_consolidado_ponderada": 1.0,
+   "v1_bruto_ponderada": 1.0
+  }
+ ],
+ "comparacion_v1_v2": {
+  "v1": {
+   "n_observaciones": 39,
+   "cobertura_ponderada_consolidado": 0.4674,
+   "cobertura_ponderada_bruto": 0.4783,
+   "precision_util": 0.9487,
+   "completas": 13,
+   "parciales": 17,
+   "no": 16,
+   "n_bruto": 105
+  },
+  "v2": {
+   "n_observaciones": 52,
+   "cobertura_ponderada_consolidado": 0.7174,
+   "cobertura_ponderada_bruto": 0.7174,
+   "precision_util": 0.9615,
+   "completas": 25,
+   "parciales": 16,
+   "no": 5,
+   "n_bruto": 145
+  }
+ },
+ "r2": {
+  "observaciones": 1,
+  "contenido": "Reitera la obs. 22 iii (referencias bibliográficas incompletas y envío de informes citados) = R33",
+  "anticipada_por_simulado": true,
+  "ids": [
+   "C51",
+   "G7-40"
+  ],
+  "nota": "Cuenta como acierto_r1 (R33 está en R1), no como anticipa_r2."
+ },
+ "comentarios_filas": [
+  "Las 46 filas siguen fielmente la numeración del oficio; no hay filas mal unidas ni partidas.",
+  "R34 (II-13) y R41 (III-4) son cláusulas de arrastre y engordan un poco el denominador.",
+  "R12 (8b) pide el informe Xterrae (2016), que ya estaba en el EIA como Apéndice 4D.1 (Xterrae, febrero de 2016); esa mitad de la solicitud era innecesaria.",
+  "R29 junta dos pedidos: aclarar la contradicción 3.8/3.9 y justificar el origen aluvial. El simulado cubre el segundo y no el primero.",
+  "R22-R24 y parte de R20 y R39 dependen del contenido gráfico de figuras que en eia/ son imágenes sin texto."
+ ],
+ "conclusiones": {
+  "detecta_bien": [
+   "Hidrogeología e hidroquímica de línea de base: En T1-T3 (30 filas) hay 15 completas y 10 parciales, frente a 4 y 11 en v1, gracias a G7 y al material completo.",
+   "Núcleo geológico y minero R35-R46 igual que en v1 (9 completas y 3 parciales).",
+   "Pide los informes citados (R33), lo único que SERNAGEOMIN reiteró en la ronda 2.",
+   "Precisión útil de 96,2 %, con válidas no levantadas de peso en el modelo numérico (C38-C40)."
+  ],
+  "se_escapa": [
+   {
+    "R": [
+     "R22",
+     "R23",
+     "R24",
+     "R27"
+    ],
+    "causa": "contenido gráfico de figuras que en eia/ son imágenes"
+   },
+   {
+    "R": [
+     "R1",
+     "R3",
+     "R6",
+     "R11",
+     "R15"
+    ],
+    "causa": "criterio propio del revisor real o interpretación distinta de los sondajes"
+   },
+   {
+    "R": [
+     "R29",
+     "R31"
+    ],
+    "causa": "no cruza 3.8 con 3.9 ni pide síntesis integrada"
+   },
+   {
+    "R": [
+     "R36",
+     "R37",
+     "R42"
+    ],
+    "causa": "falta la secuencia sísmica completa y la postura regulatoria de exigir el PAS del relleno interior mina"
+   }
+  ],
+  "consolidacion_perdio_aciertos": false,
+  "consolidacion_notas": [
+   "Usa las 145 observaciones en bruto; la cobertura del consolidado es igual a la del bruto.",
+   "Recupera R12 y la pregunta de G4-10 (C37 f).",
+   "Error nuevo: C29 g) afirma que los Anexos 9-C a 9-F no existen, aunque el Cap. 9 los lista.",
+   "«Vulnerabilidad» de G5-2 sigue sin pasar a C36."
+  ],
+  "recomendaciones": [
+   "Hacer legibles las figuras clave (Stiff, Piper, isótopos, mapas de peligro) o listarlas como no leídas",
+   "Lista de chequeo hidrogeológica con preguntas de terreno (acuífero de quebrada, ubicación de pruebas, numeración de pozos, flujo profundo en planta y perfil, agua de perforación)",
+   "Cruce explícito 3.8 frente a 3.9 y solicitud fija de síntesis integrada",
+   "Secuencia sísmica en cuatro pasos y postura de exigir el PAS 136 para el estéril interior mina",
+   "Prohibir afirmar que un anexo no existe si el índice lo lista; tope de unas 5 subletras por observación",
+   "Recortar C5, C45 y la parte SEA de C52"
+  ]
+ }
+}

@@ -1,0 +1,733 @@
+{
+ "entidad": "PAS 126",
+ "estadisticas": {
+  "observaciones": 72,
+  "proyectos_con_observaciones": 8,
+  "proyectos_analizados": 30,
+  "obs_por_proyecto": 9.0,
+  "por_ronda": {
+   "1": 23,
+   "2": 9,
+   "3": 40
+  },
+  "gravedad": {
+   "media": 57,
+   "baja": 3,
+   "alta": 12
+  },
+  "pct_reiteracion": 1,
+  "componentes": [
+   [
+    "residuos_sustancias",
+    70
+   ],
+   [
+    "aguas_superficiales",
+    2
+   ]
+  ],
+  "capitulos": [
+   [
+    "pas",
+    67
+   ],
+   [
+    "descripcion_proyecto",
+    4
+   ],
+   [
+    "normativa",
+    1
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    72
+   ]
+  ],
+  "normas": [
+   [
+    "D.S. N°4/2009",
+    3
+   ],
+   [
+    "Reglamento del SEIA art. 126",
+    3
+   ],
+   [
+    "DS 4/2009",
+    2
+   ],
+   [
+    "Res. Ex. N°760/2015",
+    2
+   ],
+   [
+    "D.S N°4/2009 art. 9",
+    2
+   ],
+   [
+    "DS 40/2012 art. 126",
+    2
+   ],
+   [
+    "DS 4/2009 art. 9",
+    2
+   ],
+   [
+    "art. 126 Reglamento del SEIA",
+    2
+   ],
+   [
+    "art. 126 RSEIA",
+    1
+   ],
+   [
+    "D.S. N°40/2012 art. 126",
+    1
+   ],
+   [
+    "Res. Ex. N°760/2017",
+    1
+   ],
+   [
+    "DS 40/2012",
+    1
+   ]
+  ],
+  "obras": [
+   [
+    "sistemas de manejo de lodos",
+    18
+   ],
+   [
+    "plantas de tratamiento de aguas servidas",
+    9
+   ],
+   [
+    "planta de tratamiento de aguas servidas",
+    6
+   ],
+   [
+    "sistema de manejo de lodos",
+    5
+   ],
+   [
+    "PTAS",
+    3
+   ],
+   [
+    "transporte de lodos",
+    3
+   ],
+   [
+    "unidades de tratamiento y almacenamiento de lodos",
+    3
+   ],
+   [
+    "lodos",
+    3
+   ],
+   [
+    "lodos PTAS",
+    2
+   ],
+   [
+    "lodos de PTAS",
+    2
+   ],
+   [
+    "lodos clase A",
+    2
+   ],
+   [
+    "cancha de secado de lodos",
+    2
+   ]
+  ],
+  "pas": [
+   [
+    "126",
+    72
+   ],
+   [
+    "141",
+    1
+   ]
+  ]
+ },
+ "cobertura_pct": 100,
+ "checklist": [
+  {
+   "titulo": "Acreditación PAS 126 y alcance",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El proyecto acredita los contenidos técnicos y formales del PAS 126 para el manejo de lodos (PTAS, campamentos, faena), solicitando el permiso o acreditando su pertinencia?",
+   "que_revisar": "El EIA/DIA debe identificar todas las fuentes de lodos (PTAS, campamentos, instalaciones de faena), acreditar la solicitud/acreditación del PAS 126 y demostrar la pertinencia de los permisos sectoriales asociados (relleno sanitario, monorelleno).",
+   "senales_de_alerta": "Ausencia de PAS 126 o de mención explícita de su acreditación; ausencia de sistema de manejo de lodos autorizado sin justificación; pronunciamiento del PAS condicionado a respuestas del titular.",
+   "normas": "Ley 19.300; DS 594/1999; PAS 126 (SAG/SEREMI)",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería con PTAS o campamentos",
+   "observaciones": 14,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Pronunciamiento del PAS art. 126 sujeto a respuestas del titular sobre manejo de lodos (art. 138)",
+     "cita": "Considerando las observaciones a manejo de lodos de plantas de tratamiento de aguas servidas del permiso singularizado en el artículo 138, el pronunciamiento de este PAS se sujetará a las respuestas del titular."
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Solicitar PAS 126 para sistemas de manejo de lodos de plantas de tratamiento Puerto Collahuasi y Ujina.",
+     "cita": "el proponente deberá rectificar lo presentado, solicitando el permiso del art. 126, para los sistemas de manejo de lodos que se habilitarán en las plantas de tratamiento Puerto Collahuasi y Ujina"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Contemplar sistema de manejo de lodos para 14 plantas de tratamiento de campamentos e instalaciones de faena.",
+     "cita": "se solicita al proponente contemplar un sistema de manejo para estos lodos, el que puede ser común para varias o todas estas plantas"
+    }
+   ]
+  },
+  {
+   "titulo": "Estabilización, higienización y clasificación sanitaria",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Se indica el grado de estabilización, higienización y clasificación sanitaria esperada de los lodos, y las medidas ante imposibilidad de alcanzarlo?",
+   "que_revisar": "El EIA/DIA debe indicar grado de estabilización/higienización y clasificación sanitaria esperada, registro de análisis que acrediten lodo Clase A, y medidas a adoptar si el tratamiento no alcanza el grado esperado.",
+   "senales_de_alerta": "Sin clasificación sanitaria; sin registro de análisis; sin medidas ante no estabilización.",
+   "normas": "PAS 126",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería con sistema de manejo de lodos",
+   "observaciones": 7,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Mantener registro de análisis de lodos que den cuenta que corresponde a lodo Clase A.",
+     "cita": "El proponente deberá mantener registro de los análisis respectivos a los lodos, que den cuenta que corresponde a un lodo “Clase A”"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Indicar grado de estabilización, higienización y clasificación sanitaria esperada.",
+     "cita": "Grado de estabilización, higienización y clasificación sanitaria esperada"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Precisar las medidas a adoptar si el tratamiento no alcanza el grado de estabilización esperado y los lodos no pueden trasladarse a la instalación de eliminación.",
+     "cita": "se deberá complementar lo señalado en el literal d y e, precisando las medidas que se adoptarán en caso que el tratamiento no permita alcanzar el grado de estabilización esperado"
+    }
+   ]
+  },
+  {
+   "titulo": "Destino final y disposición de lodos",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Se precisa el destino final del lodo tratado según su clasificación y las alternativas reglamentarias, con cantidad diaria, humedad y disposición final Clase A?",
+   "que_revisar": "El EIA/DIA debe señalar cantidad diaria de lodo base seca, porcentaje de humedad al transportar y al retirar, destino final según clasificación (Clase A dentro o fuera de región) y justificar relleno sanitario/monorelleno.",
+   "senales_de_alerta": "Destino final no definido; Clase A sin acreditación; humedad/cantidad diaria no señaladas.",
+   "normas": "PAS 126",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería con sistema de manejo de lodos",
+   "observaciones": 5,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Disponer lodos Clase A: presentar disposición final DS 4/2009 o fuera de región acreditando capacidad de recepción.",
+     "cita": "en la región no existen lugares autorizados para disponer este tipo de residuos, por lo cual el proponente puede presentar en el actual PAS la disposición final"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Precisar manejo y destino final del lodo tratado según clasificación esperada y alternativas del reglamento.",
+     "cita": "Además, se deberá precisar el manejo y destino final del lodo tratado, según la clasificación esperada, conforme las alternativas que indica el citado reglamento."
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Señalar cantidad de lodo base seca a generar diariamente y frecuencia de retiro a disposición final.",
+     "cita": "Se requiere señale la cantidad de lodo base seca a generar diariamente; y la frecuencia de retiro a disposición final"
+    }
+   ]
+  },
+  {
+   "titulo": "Tiempo de permanencia en unidades",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Se detalla el tiempo de permanencia de los lodos en cada unidad de tratamiento y almacenamiento, y en cancha de secado?",
+   "que_revisar": "El EIA/DIA debe indicar tiempo de residencia en filtros, almacenamiento y cancha de secado, conforme a normativa, con metodología de manejo.",
+   "senales_de_alerta": "Tiempo de permanencia no indicado; cancha de secado sin metodología.",
+   "normas": "PAS 126",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería con sistema de manejo de lodos",
+   "observaciones": 4,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Señalar tiempo de residencia de lodos en cancha de secado y metodología del manejo.",
+     "cita": "Se requiere señale cual será el tiempo de residencia de los lodos en la cancha de secado y metodología del manejo"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Indicar tiempo de permanencia en cada una de las unidades de tratamiento y almacenamiento.",
+     "cita": "Tiempo de permanencia en cada una de las unidades de tratamiento y almacenamiento"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Detallar tiempo de permanencia en cada unidad de tratamiento y almacenamiento.",
+     "cita": "Tiempo de permanencia en cada una de las unidades de tratamiento y almacenamiento"
+    }
+   ]
+  },
+  {
+   "titulo": "Diagrama de flujo e integración de plantas externas",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El diagrama de flujo de las PTAS identifica las unidades que generan lodos, desde dónde se retiran, la etapa de incorporación de lodos de plantas externas y las medidas cuando finaliza esa demanda?",
+   "que_revisar": "El EIA/DIA debe presentar diagrama de flujo con unidades generadoras y de retiro de lodos, especificar la etapa/unidad de incorporación de lodos externos, si existe digestión previa y las medidas ante el fin de la demanda de plantas externas; evaluar factibilidad de incorporar lodos de restantes plantas.",
+   "senales_de_alerta": "Diagrama sin unidades generadoras/retiro; lodos externos sin etapa de incorporación definida; ausencia de medidas ante fin de demanda.",
+   "normas": "PAS 126",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería con múltiples PTAS o plantas externas",
+   "observaciones": 7,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Presentar diagrama de flujo de cada PTAS, identificando unidades donde se generan lodos y desde dónde serán retirados; rectificar lo señalado sobre camiones limpiafosa.",
+     "cita": "Un diagrama de flujo de cada una de las plantas de tratamiento de aguas servidas (PTAS) detalladas en las tablas 2 y 3 del Anexo 5-B, en donde se identifiquen las unidades en las que se generarán lodos y la unidad desde dónde éstos serán re"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Describir detalladamente la línea de lodos de las PTAS de Puerto Collahuasi y Ujina, especificando la etapa/unidad de incorporación de lodos externos y si se contempla digestión previa.",
+     "cita": "Una descripción detallada de la línea de lodos de las PTAS de Puerto Collahuasi y Ujina, especificando la etapa o unidad en la que serán incorporados los lodos de las plantas externas"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Indicar si se adoptarán medidas cuando la demanda de tratamiento de plantas externas finalice (fase de operación), describiéndolas.",
+     "cita": "Asimismo se deberá indicar si será necesario adoptar medidas en estos sistemas, en cuyo caso deberán describirse, cuando la demanda de tratamiento de las plantas externas finalice (fase de operación)."
+    }
+   ]
+  },
+  {
+   "titulo": "Capacidad y memoria técnica de unidades",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿La memoria técnica garantiza la capacidad de las unidades de deshidratación, acumulación y digestor para recibir el aumento de lodos proyectado?",
+   "que_revisar": "El EIA/DIA debe acreditar antecedentes técnicos del proyecto de ingeniería (almacenamiento, tratamiento, transporte, eliminación) y memoria técnica que garantice capacidad de todas las unidades frente al volumen proyectado.",
+   "senales_de_alerta": "Memoria técnica ausente o insuficiente; capacidad de digestor/deshidratación no demostrada; ausencia de antecedentes de ingeniería.",
+   "normas": "PAS 126; DS 594/1999",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería con PTAS",
+   "observaciones": 6,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Completar Anexo 8.1 con componentes de línea de lodos y deshidratación en PTAS Saladillo; memoria técnica de capacidad del deshidratado mecánico y acumulación",
+     "cita": "el proponente deberá complementar la información presentada en el Anexo 8.1, incluyendo todos los componentes asociados a la línea de lodos y posterior tratamiento mediante deshidratación"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Presentar memoria técnica que garantice la capacidad del digestor de la PTAS Saladillo para el aumento de lodos proyectado",
+     "cita": "el proponente deberá presentar una memoria técnica que garantice que la unidad del digestor de la PTAS Saludillo cuenta con la capacidad necesaria para recibir el aumento de lodos proyectado"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Acreditar todos los antecedentes técnicos del proyecto de ingeniería de los sistemas de manejo de lodos (almacenamiento, tratamiento, transporte, eliminación).",
+     "cita": "debe acreditar todos los antecedentes técnicos del proyecto de ingeniería de los sistemas de manejo de lodos. En este sentido, cabe señalar que este permiso es de contenido exclusivamente ambiental"
+    }
+   ]
+  },
+  {
+   "titulo": "Variables de operación y control de recepción",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Se describen las variables de operación que controlan que el tratamiento alcance el grado de estabilización proyectado, y el mecanismo de registro para controlar la capacidad de recepción previo al transporte?",
+   "que_revisar": "El EIA/DIA debe detallar variables de operación y parámetros a controlar según tipo de tratamiento, mecanismo y medios de registro para controlar capacidad de recepción de lodos/contenedores previo al transporte.",
+   "senales_de_alerta": "Variables de operación no especificadas; sin mecanismo de registro de capacidad de recepción; frecuencia de control no adecuada.",
+   "normas": "PAS 126",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería con sistema de manejo de lodos",
+   "observaciones": 6,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Describir variables de operación consideradas para controlar que el tratamiento alcance el grado de estabilización proyectado.",
+     "cita": "incorporando una descripción de las variables de operación del sistema de manejo de lodos, que serán consideradas para controlar que el tratamiento permita alcanzar el grado de estabilización proyectado"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Detallar el mecanismo para controlar la capacidad de recepción en Puerto Collahuasi y Ujina previo al transporte, y los medios de registro.",
+     "cita": "se deberá detallar el mecanismo que se utilizará para controlar la capacidad de recepción en Puerto Collahuasi y Ujina, previo a la realización del transporte, y los medios de registro que se implementarán"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Describir variables de operación del sistema de manejo de lodos para controlar estabilización proyectada.",
+     "cita": "incorporando una descripción de las variables de operación del sistema de manejo de lodos"
+    }
+   ]
+  },
+  {
+   "titulo": "Estimación de generación de lodos",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Se estima la cantidad de lodos generados (Ton/año base materia seca) en construcción y operación y el total a tratar en fase de construcción?",
+   "que_revisar": "El EIA/DIA debe cuantificar la generación de lodos por unidad/fuente, en base materia seca, con proyección por fase (construcción y operación) y total a tratar.",
+   "senales_de_alerta": "Ausencia de cifras de generación de lodos; solo estimaciones cualitativas o sin base seca; sin desglose por fase.",
+   "normas": "PAS 126",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería con tratamiento de aguas servidas",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Estimar cantidad de lodos generados en construcción y operación, y cantidad total a tratar en fase de construcción una vez recibidos lodos externos (Tablas 4 y 5).",
+     "cita": "Estimación de la cantidad de lodos que se generarán a consecuencia del tratamiento de las aguas servidas la instalación de Puerto Collahuasi y Ujina (fase de construcción y operación)"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Estimar cantidad de lodos generados por tratamiento de aguas servidas y total de lodos a tratar en construcción.",
+     "cita": "Estimación de la cantidad de lodos que se generarán a consecuencia del tratamiento de las aguas servidas"
+    },
+    {
+     "proyecto": "Adecuación Operacional Faena Minera Caserones",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Informar cantidad de lodos en Ton/año base materia seca a generar",
+     "cita": "Se solicita al proponente informar la cantidad de lodos, en Ton/año, base materia seca a generar"
+    }
+   ]
+  },
+  {
+   "titulo": "Transporte de lodos",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Se describe la forma de transporte de lodos y las medidas para evitar escurrimientos, olores y vectores, incluyendo vehículos?",
+   "que_revisar": "El EIA/DIA debe describir forma de transporte, vehículos, y medidas para evitar escurrimientos, olores y vectores durante el traslado.",
+   "senales_de_alerta": "Transporte no descrito; sin medidas de control de escurrimientos/olores/vectores.",
+   "normas": "PAS 126",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería con sistema de manejo de lodos",
+   "observaciones": 2,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Forma de transporte de lodos desde PTAS a losa de secado y medidas para asegurar transporte sin escurrimientos, olores, vectores.",
+     "cita": "Establecer la forma de transporte de los lodos desde la PTAS a la losa de secado y medidas a tomar para asegurar su transporte sin escurrimientos, olores, vectores"
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Descripción de los vehículos destinados al transporte de lodos.",
+     "cita": "Descripción de los vehículos destinados al transporte de lodos."
+    }
+   ]
+  },
+  {
+   "titulo": "Diseño, planos y almacenamiento",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Se describen las características de diseño y operación de todas las unidades de tratamiento y almacenamiento de lodos, con planos, condiciones y capacidad máxima?",
+   "que_revisar": "El EIA/DIA debe describir diseño y operación de cada unidad, presentar planos, indicar condiciones y capacidad máxima de almacenamiento y tiempo de permanencia en cada unidad.",
+   "senales_de_alerta": "Ausencia de planos; unidades sin descripción de diseño/operación; capacidad máxima no indicada.",
+   "normas": "PAS 126",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería con sistema de manejo de lodos",
+   "observaciones": 6,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Descripción de las características de diseño y operación de todas las unidades.",
+     "cita": "Descripción de las características de diseño y operación de todas las unidades"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Presentar planos de las unidades de tratamiento y almacenamiento de lodos.",
+     "cita": "Planos de las unidades de tratamiento y almacenamiento de lodos"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Indicar condiciones y capacidad máxima de almacenamiento de lodos.",
+     "cita": "Condiciones y capacidad máxima de almacenamiento de lodos"
+    }
+   ]
+  },
+  {
+   "titulo": "Contingencia y emergencia",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El PAS de contingencia/emergencia define medidas, tiempos y responsables ante mal funcionamiento de la planta o mal manejo de lodos, incluyendo olores y afectación a personas ajenas?",
+   "que_revisar": "El EIA/DIA debe incluir PAS de contingencia y emergencia con medidas, tiempos y responsables ante mal funcionamiento, olores molestos y afectación a terceros.",
+   "senales_de_alerta": "PAS de contingencia/emergencia ausente o sin responsables/tiempos; sin medidas ante olores o terceros.",
+   "normas": "PAS 126; DS 594/1999",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería con sistema de manejo de lodos",
+   "observaciones": 4,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Establecer medidas para evitar generar olores en el tratamiento de los lodos.",
+     "cita": "Se requiere que establezca las medidas a tomar para evitar generar olores en el tratamiento de los lodos"
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Medidas inmediatas ante mal funcionamiento de la panta o mal manejo de lodos (transporte/cancha); medidas, tiempos, responsables.",
+     "cita": "se establezcan las medidas inmediatas a tomar en caso de un mal funcionamiento de la panta que signifique la paralización de su funcionamiento"
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar medidas en caso de olores molestos en funcionamiento de la planta y/o manejo de lodos.",
+     "cita": "Se solicita presentar las medidas a tomar en caso de que se generen olores molestos en el funcionamiento de la planta y/o manejo de los lodos"
+    }
+   ]
+  },
+  {
+   "titulo": "Control del sitio de almacenamiento",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Se describen los sistemas de control en el sitio de almacenamiento de lodos (infiltraciones, escurrimientos, gases y olores, vectores sanitarios)?",
+   "que_revisar": "El EIA/DIA debe describir medidas de control de infiltraciones, escurrimientos, gases, olores y vectores sanitarios en el sitio de almacenamiento.",
+   "senales_de_alerta": "Sitio de almacenamiento sin medidas de control ambiental/sanitario; ausencia de referencia a vectores u olores.",
+   "normas": "PAS 126; DS 594/1999",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería con almacenamiento de lodos",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Describir los sistemas de control en el sitio de almacenamiento de lodos (infiltraciones, escurrimientos, gases y olores, vectores sanitarios).",
+     "cita": "Descripción de los sistemas de control que se implementarán en el sitio de almacenamiento de lodos (infiltraciones o escurrimientos, generación de gases y olores molestos, proliferación de vectores de interés sanitario)"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Describir sistemas de control en sitio de almacenamiento de lodos (infiltraciones, gases, olores, vectores).",
+     "cita": "Descripción de los sistemas de control que se implementarán en el sitio de almacenamiento de lodos"
+    }
+   ]
+  },
+  {
+   "titulo": "Resoluciones de disposición actualizadas",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Las resoluciones de disposición de lodos están actualizadas con la última modificación presentada ante la autoridad sanitaria?",
+   "que_revisar": "El EIA/DIA debe acreditar que las resoluciones de disposición de lodos están vigentes y actualizadas con la última modificación ante la autoridad sanitaria.",
+   "senales_de_alerta": "Resoluciones desactualizadas o no presentadas.",
+   "normas": "PAS 126",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería con sistema de manejo de lodos",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Rectificar las resoluciones identificadas considerando la última modificación presentada ante la SEREMI de Salud de Tarapacá (Resolución Exenta N°701 del 04.05.2018).",
+     "cita": "se hace presente al titular que deberá rectificar las resoluciones identificadas, considerando la última modificación presentada ante la SEREMI de Salud de Tarapacá (Resolución Exenta N°701 del 04.05.2018)."
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Rectificar resoluciones identificadas considerando Resolución Exenta N°701 del 04.05.2018.",
+     "cita": "se hace presente al titular que deberá rectificar las resoluciones identificadas, considerando la última modificación presentada ante la SEREMI de Salud de Tarapacá"
+    }
+   ]
+  },
+  {
+   "titulo": "Línea de lodos vs. aguas y control operativo",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El documento distingue claramente la línea de lodos de la línea de aguas del sistema de tratamiento de aguas servidas y el programa de control incluye monitoreo de parámetros críticos?",
+   "que_revisar": "El EIA/DIA debe distinguir línea de lodos vs. aguas y que el programa de control monitoree parámetros críticos operacionales según clasificación del lodo.",
+   "senales_de_alerta": "Líneas confundidas; programa de control sin parámetros críticos.",
+   "normas": "PAS 126",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería con PTAS",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Incorporar monitoreo de parámetros críticos operacionales del sistema de lodos (humedad, pH, sólidos volátiles, coliformes fecales).",
+     "cita": "Se deberá complementar el programa de control... incorporando el monitoreo de control de parámetros críticos operacionales del sistema..."
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Aclarar si las etapas de pretratamiento, reactor biológico, sedimentación y recirculación corresponden a la línea de lodos o a la línea de aguas.",
+     "cita": "Se solicita aclarar si la descripción de las etapas de pretratamiento, reactor biológico, sedimentación y recirculación de lodos..."
+    }
+   ]
+  },
+  {
+   "titulo": "Acondicionamiento sanitario y autorización existente",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El sitio de almacenamiento de lodo cuenta con acondicionamiento sanitario e implementos de higienización, y la autorización sanitaria existente cubre los nuevos residuos o se requiere aprobación de proyecto?",
+   "que_revisar": "El EIA/DIA debe detallar acondicionamiento sanitario del sitio de almacenamiento, implementos de higienización, y justificar si la autorización sanitaria existente cubre los nuevos residuos o se requiere aprobación de proyecto.",
+   "senales_de_alerta": "Sitio sin acondicionamiento sanitario; autorización existente sin justificación de cobertura de nuevos residuos.",
+   "normas": "PAS 126; DS 594/1999",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería con almacenamiento de lodos",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Precisar almacenamiento del lodo tratado (acondicionamiento sanitario) e implementos de higienización y manejo de líquidos.",
+     "cita": "Se deberá precisar la forma en que se realizará el almacenamiento del lodo tratado, detallando las características de este sitio (acondicionamiento sanitario)..."
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Aclarar que la Res. Ex. N°760/2015 autoriza el funcionamiento de la PTAS Saladillo, no reemplaza la aprobación de proyecto del art. 9 D.S N°4/2009",
+     "cita": "el proponente confunde el alcance de la Res. Ex. N°760/2015, que tal como fue señalado previamente, autoriza el funcionamiento de la PTAS Saladillo"
+    }
+   ]
+  },
+  {
+   "titulo": "Fase de cierre",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El PAS de tratamiento de aguas servidas contempla la medida sanitaria para la fase de cierre del proyecto?",
+   "que_revisar": "El EIA/DIA debe contemplar en el PAS la medida sanitaria de cierre del proyecto (tratamiento/disposición de lodos al término de la operación).",
+   "senales_de_alerta": "Ausencia de medida sanitaria de cierre en el PAS.",
+   "normas": "PAS 126",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería con PTAS",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Establecer medida sanitaria en fase de cierre del proyecto (panta es para construcción y operación).",
+     "cita": "Se requiere al proponente establecer qué medida sanitaria utilizara en la fase de cierre del proyecto, considerando que esta panta es para etapa de construcción y operación"
+    }
+   ]
+  }
+ ],
+ "reglamento": {
+  "art": 126,
+  "nombre": "Permiso para la construcción, reparación, modificación y ampliación de toda instalación diseñada para el manejo de lodos de plantas de tratamiento de aguas servidas.",
+  "tipo": "ambiental_puro",
+  "organismo": "SEREMI Salud",
+  "norma_origen": "el artículo 9° del Decreto Supremo Nº 4, de 2009, del Ministerio Secretaría General de la Presidencia, Reglamento para el Manejo de Lodos Generados en Plantas de Tratamiento de Aguas Servidas",
+  "requisitos_otorgamiento": "garantizar que no existirán riesgos para la salud de la población y/o calidad de aire, agua y suelo",
+  "contenidos_tecnicos_formales": "a) Descripción de los procesos en los que se generan los lodos, cuantificación y caracterización de los lodos generados y clasificación sanitaria de los lodos tratados. b) Diseño de las unidades y equipamiento necesario para conducir, tratar y/o dar disposición final a los lodos generados. c) Programa de control de parámetros críticos de la operación del sistema de manejo de lodos. d) Plan de contingencias. e) Plan de emergencia.",
+  "tramite_post_rca": "Sin trámite posterior: la RCA favorable habilita el permiso (art. 108)",
+  "plazo_real_ref": null
+ }
+}

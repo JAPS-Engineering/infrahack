@@ -1,0 +1,557 @@
+{
+ "entidad": "PAS 115",
+ "estadisticas": {
+  "observaciones": 24,
+  "proyectos_con_observaciones": 2,
+  "proyectos_analizados": 30,
+  "obs_por_proyecto": 12.0,
+  "por_ronda": {
+   "1": 14,
+   "2": 7,
+   "3": 3
+  },
+  "gravedad": {
+   "alta": 9,
+   "media": 15
+  },
+  "pct_reiteracion": 4,
+  "componentes": [
+   [
+    "medio_marino",
+    21
+   ],
+   [
+    "ruido_vibraciones",
+    1
+   ],
+   [
+    "fauna",
+    1
+   ],
+   [
+    "residuos_sustancias",
+    1
+   ]
+  ],
+  "capitulos": [
+   [
+    "pas",
+    23
+   ],
+   [
+    "seguimiento",
+    1
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    24
+   ]
+  ],
+  "normas": [
+   [
+    "D.S. 40/2013 art. 115",
+    3
+   ],
+   [
+    "PAS N° 115",
+    3
+   ],
+   [
+    "D.S. N°40 MMA 2014, Permiso Ambiental Sectorial N°115",
+    3
+   ],
+   [
+    "D.S. N°40 MMA 2014",
+    2
+   ],
+   [
+    "RSEIA art. 115",
+    2
+   ],
+   [
+    "D.S. 90/2014 tabla 5",
+    1
+   ],
+   [
+    "D.S. 40/2013 art. 140",
+    1
+   ],
+   [
+    "D.S. 1/92 art. 140",
+    1
+   ],
+   [
+    "Protocolo para la Protección del Pacífico Sudeste (MINREL) N° 295/1986 Anexo III",
+    1
+   ],
+   [
+    "Permiso Ambiental Sectorial N° 115",
+    1
+   ],
+   [
+    "PAS 115",
+    1
+   ],
+   [
+    "EPA 2008",
+    1
+   ]
+  ],
+  "obras": [
+   [
+    "emisario de descarga",
+    6
+   ],
+   [
+    "planta desaladora",
+    6
+   ],
+   [
+    "PAS 115",
+    3
+   ],
+   [
+    "desalinización / descarga",
+    3
+   ],
+   [
+    "ducto de descarga",
+    1
+   ],
+   [
+    "Punta Chungo",
+    1
+   ],
+   [
+    "puerto Punta Chungo",
+    1
+   ],
+   [
+    "planta desalinizadora",
+    1
+   ],
+   [
+    "seguimiento ambiental de aguas marinas",
+    1
+   ],
+   [
+    "desalación de agua de mar",
+    1
+   ]
+  ],
+  "pas": [
+   [
+    "115",
+    24
+   ]
+  ]
+ },
+ "cobertura_pct": 100,
+ "checklist": [
+  {
+   "titulo": "Cumplimiento PAS 115 y DS 90/00",
+   "componente": "medio_marino",
+   "pregunta": "¿El EIA/PAS subsana las observaciones del PAS N° 115 y es consistente con el DS 90/00?",
+   "que_revisar": "Respuesta documentada a las observaciones del PAS, tabla de cumplimiento del DS 90/00 coherente y reformulación del PAS conforme a las observaciones.",
+   "senales_de_alerta": "Incongruencias en la tabla de cumplimiento del DS 90/00; observaciones sin subsanar.",
+   "normas": "DS 90/00; PAS N° 115",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos sujetos a PAS 115",
+   "observaciones": 2,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Para otorgar conforme PAS N° 115, el titular deberá subsanar las observaciones realizadas.",
+     "cita": "para otorgar conforme el Permiso Ambiental Sectorial N° 115... el titular deberá subsanar las observaciones realizadas"
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Reformular propuesta PAS 115 en atención a observaciones e incongruencia respecto Tabla de cumplimiento DS 90/00.",
+     "cita": "Se solicita al Titular reformular propuesta en atención a las observaciones e incongruencia respecto Tabla de cumplimiento D.S.90/00."
+    }
+   ]
+  },
+  {
+   "titulo": "Punto de descarga y geometría del emisario",
+   "componente": "medio_marino",
+   "pregunta": "¿El EIA define el punto de descarga real (portas del emisario), la geometría del ducto y los volúmenes de descarga consistentes con la adenda?",
+   "que_revisar": "Ubicación precisa del punto de descarga (portas reales, no final del ducto), ángulo y geometría de descarga, volúmenes de descarga consistentes entre EIA y adenda, e inclinación del ducto con variabilidad de pluma salina estacional.",
+   "senales_de_alerta": "Descarga definida en el punto final del ducto; inconsistencias de volúmenes entre EIA y adenda; ausencia de justificación de inclinación o de escenarios estacionales de pluma.",
+   "normas": "DS 90/00; PAS N° 115",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería e industria con emisario marino",
+   "observaciones": 4,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "No es posible definir punto de descarga salino (ZPL no autorizada); titular no señala diseño definitivo del ángulo de descarga de difusores.",
+     "cita": "dados los diferentes escenarios presentados para la descarga del efluente salino y considerando que actualmente no se encuentra autorizada la ZPL, no es posible definir el punto de descarga salino"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "No establecer punto final del ducto como punto de descarga; emisario descarga a través de 8 portas",
+     "cita": "No se debe establecer el punto final del ducto como punto de descarga del emisario, toda vez, que el emisario descargará a través de las 8 portas"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Aclarar incongruencias entre EIA y ADENDA en volúmenes de descarga del emisario",
+     "cita": "Se solicita al titular aclarar incongruencias existentes entre el EIA y la ADENDA, en cuanto a los volúmenes de descarga del emisario"
+    }
+   ]
+  },
+  {
+   "titulo": "Químicos del pretratamiento y productos de desinfección",
+   "componente": "medio_marino",
+   "pregunta": "¿El EIA evalúa los impactos de químicos, floculantes, antiincrustantes y corrosivos del pretratamiento, y caracteriza los desechos de descarga respecto a su nocividad e interacciones químicas?",
+   "que_revisar": "Identificación y evaluación de químicos, floculantes, antiincrustantes y corrosivos del pretratamiento; caracterización de desechos de descarga incluyendo interacciones químicas con agua de mar y productos intermedios de desinfección; determinación de productos nocivos de la desinfección y sus efectos sobre ecosistemas acuáticos.",
+   "senales_de_alerta": "Sin evaluación de químicos del pretratamiento; desechos no caracterizados por nocividad; ausencia de análisis de productos de desinfección.",
+   "normas": "PAS N° 115",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería e industria con pretratamiento de agua de mar",
+   "observaciones": 4,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Revisar propuesta PAS 115 en atención al análisis de impactos de químicos, floculantes, antiincrustantes y corrosivos.",
+     "cita": "El Titular deberá revisar propuesta en atención al análisis de los impactos resultantes de los químicos, floculantes, antilncrustantes, corrosivos incorporados en el sistema de pretratamiento"
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Incorporar composición final de desechos considerando interacciones químicas con agua de mar, identificando productos intermedios de desinfección como trihalometanos.",
+     "cita": "Incorporar la composición final de los desechos en función de las interacciones entre todos los compuestos químicos que se utilizaran en el proceso, identificando todos los productos intermedios de desinfección generados con la interacción "
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Caracterizar los desechos identificados respecto a su nocividad.",
+     "cita": "Se solicita al Titular caracterizar los desechos identificados en el punto anterior respecto a su nocividad."
+    }
+   ]
+  },
+  {
+   "titulo": "Ecotoxicidad y bioensayos del efluente",
+   "componente": "medio_marino",
+   "pregunta": "¿El EIA demuestra mediante bioensayos agudos y crónicos que el efluente no altera la biota marina?",
+   "que_revisar": "Ensayos de ecotoxicidad agudos y crónicos sobre el efluente, con identificación de riesgos a corto, mediano y largo plazo y su toxicidad.",
+   "senales_de_alerta": "Ausencia de bioensayos o solo caracterización química sin evidencia de efecto sobre biota.",
+   "normas": "PAS N° 115",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería e industria con descarga marina",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "No se presentan antecedentes técnicos (ensayos de ecotoxicidad) que demuestren que el efluente no altera la biota marina.",
+     "cita": "no se presentan los antecedentes con contenidos técnicos que demuestren que las características del efluente, no generan alteraciones a la biota marina (por ejemplo ensayos de ecotoxicidad)"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Establecer riesgos a corto/mediano/largo plazo del efluente y toxicidad mediante bioensayos agudos y crónicos de especies endémicas.",
+     "cita": "el titular deberá referirse a los riesgos ambientales a corto, mediano y largo plazo, correspondiente al efluente de descarga; así como también establecer la toxicidad del efluente, mediante bioensayos de toxicidad aguda y crónica de especi"
+    }
+   ]
+  },
+  {
+   "titulo": "Ingeniería de aducción y protección de fauna",
+   "componente": "medio_marino",
+   "pregunta": "¿El EIA especifica la ingeniería de aducción y la protección contra succión de fauna, y acredita la elección del punto de captación de agua de mar?",
+   "que_revisar": "Diseño de aducción, medidas de protección contra succión de fauna (rejillas, velocidad de entrada) y justificación del punto de captación de agua de mar.",
+   "senales_de_alerta": "Ausencia de especificaciones de ingeniería de aducción o de justificación del punto de captación.",
+   "normas": "PAS N° 115",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería e industria con captación de agua de mar",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Especificar ingeniería de construcción del sistema de aducción de agua de mar y sistema de protección contra succión de fauna marina.",
+     "cita": "especificar la ingeniería de construcción (forma y tamaño) del sistema final de aducción de agua de mar"
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Informar antecedentes técnicos que acreditan la elección del punto de captación (EPA 2008/2014, UCN 2008).",
+     "cita": "informar los antecedentes técnicos que acreditan la elección del punto de captación"
+    }
+   ]
+  },
+  {
+   "titulo": "Variables y metodologías de medición en monitoreo",
+   "componente": "medio_marino",
+   "pregunta": "¿Las variables de medición propuestas para la descarga permiten inferir las concentraciones de los compuestos asociados y consideran la interferencia salina?",
+   "que_revisar": "Variables de medición que permitan inferir concentraciones de compuestos asociados; metodologías de medición que consideren interferencia salina y órdenes de magnitud de concentraciones en aguas marinas naturales; programa de monitoreo con determinación de productos nocivos de desinfección.",
+   "senales_de_alerta": "Variables de medición insuficientes; metodologías no adaptadas a interferencia salina; órdenes de magnitud inconsistentes.",
+   "normas": "PAS N° 115",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería e industria con descarga marina",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Indicar que la medición de Potencial Redox no permite inferir concentraciones de Cloro u otros compuestos asociados a la descarga.",
+     "cita": "Se indica al Titular que la medición de Potencial Redox, no constituye medición que permita inferir concentraciones de Cloro u otros compuestos asociados a la descarga en comento."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Reiterar que las metodologías de medición en seguimiento ambiental consideren la interferencia salina y órdenes de magnitud de concentraciones en aguas marinas naturales.",
+     "cita": "se reitera al Titular que las metodologías a utilizar en las mediciones asociadas a Seguimientos Ambientales, deben considerar la interferencia salina y corresponder con los órdenes de magnitud de las concentraciones encontradas en aguas ma"
+    }
+   ]
+  },
+  {
+   "titulo": "Operación definitiva y salinidad del efluente",
+   "componente": "medio_marino",
+   "pregunta": "¿El EIA define la modalidad de operación definitiva de la planta y el escenario de salinidad del efluente?",
+   "que_revisar": "Descripción de la modalidad de operación definitiva y del escenario de salinidad del efluente esperado en cada etapa.",
+   "senales_de_alerta": "Falta de definición de operación definitiva o de escenario de salinidad del efluente.",
+   "normas": "PAS N° 115",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería e industria con descarga marina",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Definir modalidad de operación definitiva de la planta y escenario de salinidad (efluente supera 5% de la Autoridad Marítima).",
+     "cita": "Se solicita al titular definir la modalidad de operación definitiva de la planta, objeto definir el plan de seguimiento y autocontrol asociado a la tabla N° 5 del D.S. N° 90/2014"
+    }
+   ]
+  },
+  {
+   "titulo": "Modelo de dispersión vigente",
+   "componente": "medio_marino",
+   "pregunta": "¿El PAS/EIA se basa en el modelo vigente de dispersión y no en uno eliminado?",
+   "que_revisar": "Justificación de que el modelo de dispersión utilizado está vigente y es el aplicable al proyecto.",
+   "senales_de_alerta": "Referencia a modelos de dispersión obsoletos o eliminados.",
+   "normas": "PAS N° 115",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería e industria con descarga marina",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Antecedentes PAS N° 115 basados en CORMIX eliminado; no se pronuncia",
+     "cita": "De los antecedentes presentados para solicitar el otorgamiento del Permiso Ambiental Sectorial N° 115, se indica que estos fueron basados en el modelo CORMIX, el cual fue eliminado como antecedente dentro de esta adenda"
+    }
+   ]
+  },
+  {
+   "titulo": "Áreas de manejo de recursos pesqueros",
+   "componente": "medio_marino",
+   "pregunta": "¿El EIA detalla las áreas de manejo de recursos pesqueros en el área de influencia?",
+   "que_revisar": "Identificación y descripción de las áreas de manejo de recursos pesqueros (zonas de manejo, vedas, etc.) presentes en el área de influencia.",
+   "senales_de_alerta": "Ausencia de análisis de áreas pesqueras en el área de influencia.",
+   "normas": "PAS N° 115",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería e industria con influencia marina",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Detallar cuantitativamente las áreas de manejo de recursos pesqueros en el área de influencia, con estaciones y puntos de muestreo.",
+     "cita": "detallar cuantitativamente las áreas de manejo de recursos pesqueros que en la actualidad se explotan en el área de influencia"
+    }
+   ]
+  },
+  {
+   "titulo": "Impacto de la pluma salina en organismos bentónicos",
+   "componente": "medio_marino",
+   "pregunta": "¿El EIA acredita que los organismos bentónicos no se verán afectados por la pluma salina?",
+   "que_revisar": "Análisis de la pluma salina sobre la comunidad bentónica, con evidencia de que no se verá afectada o medidas de mitigación.",
+   "senales_de_alerta": "Sin evaluación de impactos bentónicos por la pluma salina.",
+   "normas": "PAS N° 115",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería e industria con descarga marina",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Especificar referencia técnica que acredita que organismos bentónicos no se verán afectados por la pluma salina.",
+     "cita": "especificar la referencia técnica que acreditan que los organismos bentónicos del área de influencia... no se verán afectados"
+    }
+   ]
+  },
+  {
+   "titulo": "Grabación submarina en puntos de inspección",
+   "componente": "medio_marino",
+   "pregunta": "¿El plan de monitoreo incluye grabación submarina en los puntos de inspección?",
+   "que_revisar": "Inclusión de grabación submarina en los puntos de inspección del plan de monitoreo.",
+   "senales_de_alerta": "Puntos de inspección sin grabación submarina.",
+   "normas": "PAS N° 115",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería e industria con descarga marina",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Acompañar grabación submarina en puntos E-1 a E-13, captación y descarga en Punta Chungo.",
+     "cita": "acompañar grabación submarina en los siguientes puntos de inspección y grabación correspondiente al área Punta Chungo"
+    }
+   ]
+  },
+  {
+   "titulo": "Ruido de construcción y fauna marina/aves",
+   "componente": "ruido_vibraciones",
+   "pregunta": "¿El EIA acredita que la construcción no afecta a mamíferos marinos y aves por ruido?",
+   "que_revisar": "Evaluación de ruido de construcción sobre mamíferos marinos y aves, con medidas de mitigación.",
+   "senales_de_alerta": "Sin evaluación de ruido de construcción sobre fauna marina.",
+   "normas": "PAS N° 115",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería e industria con obras en zona marina",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Especificar herramientas técnicas que acrediten que la construcción no producirá efectos significativos por ruido y ondas expansivas sobre mamíferos marinos y aves.",
+     "cita": "especificar las herramientas técnicas que acrediten que durante la etapa de construcción de la planta desaladora no se producirá efectos significativos a consecuencia del ruido y ondas expansivas"
+    }
+   ]
+  },
+  {
+   "titulo": "Luces portuarias y rutas de migración de aves",
+   "componente": "fauna",
+   "pregunta": "¿El EIA acredita que las luces portuarias no afectan las rutas de migración de aves?",
+   "que_revisar": "Evaluación de impacto de luces portuarias sobre rutas de migración de aves, con medidas de mitigación.",
+   "senales_de_alerta": "Ausencia de evaluación de luces portuarias sobre aves migratorias.",
+   "normas": "PAS N° 115",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería e industria portuaria",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Acreditar que las luces de las instalaciones portuarias no afectarán las rutas de migración de aves marinas en el Humedal Laguna Conchalí.",
+     "cita": "acreditar que las luces de las instalaciones portuarias no afectarán las rutas de migración de las aves marinas que bordean el Humedal Laguna Conchalí"
+    }
+   ]
+  },
+  {
+   "titulo": "Registro trazable de sustancias de tratamiento",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El titular mantiene un registro trazable y disponible de volúmenes, concentraciones y frecuencia de uso de las sustancias utilizadas en el tratamiento del agua?",
+   "que_revisar": "Registro trazable y disponible de volúmenes, concentraciones y frecuencia de uso de sustancias de tratamiento del agua.",
+   "senales_de_alerta": "Sin registro de sustancias o registro no trazable/disponible.",
+   "normas": "PAS N° 115",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería e industria con tratamiento de agua",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Mantener registro trazable de volúmenes, concentraciones, tasa y frecuencia de uso de sustancias en pretratamiento y tratamiento del agua a desalar.",
+     "cita": "Mantener un registro trazable y disponible en todo momento, respecto de los volúmenes y concentraciones de todas las sustancias que utilizará en el pretratamiento y tratamiento del agua a desalar, así como su tasa y frecuencia de uso."
+    }
+   ]
+  }
+ ],
+ "reglamento": {
+  "art": 115,
+  "nombre": "Permiso para introducir o descargar materias, energía o sustancias nocivas o peligrosas de cualquier especie a las aguas sometidas a la jurisdicción nacional.",
+  "tipo": "ambiental_puro",
+  "organismo": "DIRECTEMAR",
+  "norma_origen": "el artículo 140 del Decreto Supremo N° 1 de 1992, del Ministerio de Defensa Nacional, Reglamento para el Control de la Contaminación Acuática",
+  "requisitos_otorgamiento": "que la introducción o descarga de materias, energía o sustancias nocivas o peligrosas de cualquier especie a las aguas sometidas a la jurisdicción nacional, no genere efectos adversos en las especies hidrobiológicas o en los ecosistemas acuáticos",
+  "contenidos_tecnicos_formales": "a) Descripción de la instalación y de su sistema de evacuación. b) La ubicación del lugar donde serán evacuados los efluentes. c) Características y composición de los desechos. d) Características de los componentes de los desechos con respecto a su nocividad. e) Características del lugar de descarga y del medio marino receptor.",
+  "tramite_post_rca": "Sin trámite posterior: la RCA favorable habilita el permiso (art. 108)",
+  "plazo_real_ref": null
+ }
+}

@@ -1,0 +1,21 @@
+[Figura descrita por modelo de visión: 3.9 Calidad de Agua_0_seia.pdf, página 23]
+TIPO: figura compuesta con boxplot (variación espacial), tabla resumen, leyenda y gráfico de dispersión/serie temporal.
+
+TÍTULO Y NÚMERO: “Figura 3.9.9: Variación Espacial y Temporal del Oxígeno Disuelto en Sector Quebrada de Nantoco”. Cabecera de página: “5158 EIA OPTIMIZACIÓN Y CONTINUIDAD OPERACIONAL MINERA CANDELARIA”; sección “e. Oxígeno Disuelto”. Fuente: “Elaboración HIDROMAS 2019”. Número de página: 23.
+
+EJES, ESCALAS Y UNIDADES:
+- Panel a) “Variación Espacial”: eje vertical “Oxígeno Disuelto (mg/L)”, marcas 0, 2, 4, 6, 8, 10; eje horizontal categórico con tres categorías: WM4, WM16, WM15. Misma unidad que el resto (mg/L).
+- Panel c) “Variación Temporal”: eje horizontal “Fecha de Muestreo”, marcas 2013, 2014, 2015, 2016, 2017, 2018, 2019; eje vertical “Oxígeno Disuelto (mg/L)”, marcas 0, 2, 4, 6, 8, 10.
+- Panel b) tabla: columnas ID, MIN (mg/L), P25 (mg/L), P50 (mg/L), P75 (mg/L), MAX (mg/L).
+
+LEYENDA Y SÍMBOLOS: “Simbología Temporal”: Pozo B1 = círculo azul; WM4 = triángulo verde claro; WM15 = cuadrado naranja; WM16 = rombo marrón. En el panel c no se aprecian círculos azules (B1); se ven triángulos verdes, cuadrados naranjas y rombos marrones. Línea vertical azul discontinua con rótulo vertical “RCA 133/2015”, aproximadamente entre 2015 y 2016.
+
+VALORES LEGIBLES:
+Tabla resumen (mg/L):
+- WM4: MIN 0,200; P25 3,028; P50 4,105; P75 5,475; MAX 10,000
+- WM15: MIN 3,690; P25 4,625; P50 5,350; P75 6,713; MAX 8,600
+- WM16: MIN 1,970; P25 3,710; P50 4,900; P75 6,280; MAX 8,900
+Panel a (aprox., por boxplot): WM4 abarca desde cerca de 0 hasta 10, con caja aproximadamente 2,8–5,5 y puntos hacia arriba; WM16 caja aprox. 3,6–6,3, bigotes aprox. 1,9 y 8,9; WM15 caja aprox. 4,2–7,0, bigotes aprox. 3,6 y 8,6.
+Panel c (aprox.): WM4 (triángulos verdes) muestra valores bajos en 2014–2015 (~0,2–2,0), un pico cercano a 10 justo antes de la línea RCA 133/2015, valores ~0,7–5,5 en 2016–2018 y ~5–6 en 2018–2019; WM15 (cuadrados naranjas) ~4,2–4,6 en 2016, ~8,2–8,6 en 2017, ~4,6–5,2 en 2018 y ~6,0–8,0 en 2019; WM16 (rombos marrones) ~2,0–4,6 en 2015–2017, ~5,8 en 2017–2018 y ~6,0–6,3 en 2019. No se leen valores numéricos exactos de cada punto.
+
+ANOMALÍAS: orden de categorías en panel a (WM4, WM16, WM15) no coincide con el orden de la tabla (WM4, WM15, WM16) ni con la leyenda; Pozo B1 aparece en la simbología pero no se observa en el gráfico temporal; el rótulo de la línea vertical “RCA 133/2015” no está claramente fechado dentro del eje temporal; no hay norma ni límite de referencia de oxígeno disuelto indicado; el texto menciona un peak en 2017, coherente con los puntos altos en 2017, pero no se leen valores exactos por muestreo; decimales usan coma (p. ej. 0,200).

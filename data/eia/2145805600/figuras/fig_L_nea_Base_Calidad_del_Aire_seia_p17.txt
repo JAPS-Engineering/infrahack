@@ -1,0 +1,32 @@
+[Figura descrita por modelo de visión: Línea Base Calidad del Aire_seia.pdf, página 17]
+TIPO: gráfico de barras agrupadas por mes (serie temporal mensual); tres paneles.
+
+TÍTULO Y NÚMERO:
+- Figura 3.6: “Concentraciones mensuales de MP10 (µg/m³N), 2014-2018, estación Tierra Amarilla (TAMA)”
+- Figura 3.7: “Concentraciones mensuales de MP10 (µg/m³N), 2014-2018, estación Nantoco”
+- Figura 3.8: “Concentraciones mensuales de MP10 (µg/m³N), 2014-2018, estación Caldera”
+
+EJES, ESCALAS Y UNIDADES:
+- En los tres paneles el eje x es meses: Ene, Feb, Mar, Abr, May, Jun, Jul, Ago, Sep, Oct, Nov, Dic.
+- Eje y en todos: “MP10 (µg/m³N)”.
+- Figura 3.6: marcas visibles aproximadas 0, 100, 200 y una marca superior ilegible/sospechosa (parece “800” o “300”); las barras visibles llegan solo a ~220, por lo que la escala superior no calza claramente.
+- Figura 3.7: marcas 0, 25, 50, 75, 100; barras dentro de ese rango.
+- Figura 3.8: marcas 0, 20, 40, 60; barras dentro de ese rango.
+- Las escalas del eje y NO son iguales entre paneles.
+
+LEYENDA Y SÍMBOLOS:
+- Leyenda común por panel: Año 2014 (azul claro), Año 2015 (negro), Año 2016 (verde), Año 2017 (naranja), Año 2018 (violeta/azul oscuro).
+- Cada mes tiene hasta cinco barras, una por año; no hay etiquetas numéricas sobre las barras ni líneas de referencia/norma.
+
+VALORES LEGIBLES:
+- No se pueden leer valores exactos por resolución; solo aproximaciones:
+- Figura 3.6: barras bajas en Ene–Mar (~40–70); picos negros (2015) en Abr (~140), May (~220), Jun (~195), Jul (~150); otros años generalmente ~60–95; escala superior no confiable.
+- Figura 3.7: rango aproximado 25–85 µg/m³N; picos negros 2015 en Jun (~85), Sep (~82), Abr (~70), May (~70), Jul (~70); verde 2016 en Jun (~78) y Ago (~57); azul 2014 en Jun (~57) y Nov (~52); naranja 2017 en Oct/Nov (~48) y 2018 violeta en Nov (~52).
+- Figura 3.8: rango aproximado 15–48 µg/m³N; máximo azul 2014 en Abr (~48); naranja 2017 en Jul (~37), May (~36), Oct (~31); negro 2015 en Abr (~29) y Ago (~28); violeta 2018 en Dic (~29); verde 2016 en Oct (~28).
+
+ANOMALÍAS:
+- Escala del eje y de la Figura 3.6 inconsistente/ilegible (marca superior no compatible con barras); posibles errores de lectura de ticks.
+- Escalas distintas entre figuras para la misma variable; no comparables visualmente sin leer ejes.
+- Ausencia de norma, límite de referencia o línea de umbral en los tres gráficos.
+- Sin etiquetas de datos, sin unidades adicionales ni coordenadas/fechas exactas por muestra; resolución impide valores exactos.
+- El pie de página (página 16, dirección/contacto GEOAIRE) no forma parte de las figuras.

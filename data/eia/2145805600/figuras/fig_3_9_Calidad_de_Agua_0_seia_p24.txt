@@ -1,0 +1,29 @@
+[Figura descrita por modelo de visión: 3.9 Calidad de Agua_0_seia.pdf, página 24]
+TIPO: gráfico combinado con boxplot/diagrama de cajas (panel a), tabla resumen (panel b) y gráfico de dispersión temporal (panel c), con leyenda de símbolos.
+
+TÍTULO Y NÚMERO: “Figura 3.9.10: Variación Espacial y Temporal del Sulfato en Sector Quebrada de Ntantoco”. Encabezado de página: “5158 EIA OPTIMIZACIÓN Y CONTINUIDAD OPERACIONAL MINERA CANDELARIA”; sección “f. Sulfato”; pie: “Fuente: Elaboración HIDROMAS 2019”; página 24.
+
+EJES, ESCALAS Y UNIDADES:
+- Panel a) “Variación Espacial”: eje y “Sulfato (mg/L)”, marcas visibles 0; 1.000; 2.000 (probablemente 0,000–2.500+); eje x categórico con categorías “Pozo B1”, “WM4”, “WM16”, “WM15”.
+- Panel b) “Tabla Resumen”: no es gráfico de ejes; columnas ID, MIN (mg/L), P25 (mg/L), P50 (mg/L), P75 (mg/L), MAX (mg/L).
+- Panel c) “Variación Temporal”: eje y “Sulfato (mg/L)”, marcas 0; 500; 1.000; 1.500; 2.000; 2.500; eje x “Fecha de Muestreo”, marcas 2013, 2014, 2015, 2016, 2017, 2018, 2019. Hay una línea vertical discontinua azul cerca de finales de 2015 con rótulo vertical “RCA 133/2015”.
+- Los paneles a y c usan la misma unidad (mg/L) pero escalas distintas: el panel a muestra marcas 0/1.000/2.000; el panel c muestra 0–2.500.
+
+LEYENDA Y SÍMBOLOS: “Simbología Temporal”: Pozo B1 = círculo azul; WM4 = triángulo verde claro; WM15 = cuadrado naranja; WM16 = rombo marrón. En el panel a, los boxplots muestran caja, mediana, bigotes y puntos (círculos/cuadrados según se aprecian), sin leyenda específica para esos puntos.
+
+VALORES LEGIBLES:
+Tabla resumen (mg/L):
+- Pozo B1: MIN 497,7; P25 724,1; P50 878,6; P75 978,3; MAX 1.040,2
+- WM4: MIN 348,8; P25 1.913,8; P50 1.990,0; P75 2.122,1; MAX 2.693,4
+- WM15: MIN 619,4; P25 954,4; P50 1.013,5; P75 1.114,5; MAX 1.674,0
+- WM16: MIN 540,6; P25 647,0; P50 807,9; P75 1.027,4; MAX 1.104,0
+Texto asociado: WM4 mayor amplitud de concentración, valores de 349 mg/L a 2.693 mg/L; mediana más alta del grupo, 1.990 mg/L; WM16 mayor rango intercuartílico (563 mg/L) según texto; WM4 estacionario hasta 2015, luego descenso marcado y ascenso abrupto hasta 2018 en torno a 2.000 mg/L; WM15 y WM16 similares desde fines de 2017 en adelante, en torno a 1.000 mg/L.
+Dispersión temporal (aprox., no exacto): B1 solo 2013–2014, ~0,45–1,05; WM4 2013–2019, mayormente ~1,5–2,65; WM15 desde ~2016, ~0,6–1,7; WM16 2013–2019, ~0,5–1,1.
+
+ANOMALÍAS:
+- El texto dice “Sector Quebrada de Nantoco” y la figura parece imprimir “Ntantoco” (posible inconsistencia de nombre).
+- El orden de categorías no coincide: en el panel a y en el texto se menciona B1, WM4, WM16, WM15; en la tabla el orden es B1, WM4, WM15, WM16.
+- El texto afirma que WM16 presenta el mayor rango intercuartílico (563 mg/L), pero la tabla da para WM16 P75–P25 = 1.027,4 − 647,0 = 380,4 mg/L; WM4 tiene P75–P25 = 208,3 mg/L y WM15 = 160,1 mg/L, por lo que el valor 563 mg/L no calza con la tabla.
+- No se observa norma, límite de referencia o umbral de calidad de agua en la figura ni en el texto.
+- El eje x del panel c no tiene unidades (fechas) y no hay escala numérica exacta de fechas dentro de los años; los puntos temporales no son legibles con precisión.
+- El panel a no muestra rótulo de unidad en el eje x y los valores de los puntos individuales no están etiquetados.

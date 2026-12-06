@@ -1,0 +1,28 @@
+[Figura descrita por modelo de visión: 3.1 Clima y Meterología_seia.pdf, página 23]
+TIPO: serie de tiempo / ciclo diario (dos paneles de línea con banda sombreada de rango; no es tabla ni mapa).
+
+TÍTULO Y NÚMERO:
+- Figura 2.7: “Distribución del ciclo diario completo, Velocidad del viento (m/s), estación Mina El Bronce, periodo septiembre 2016 – diciembre 2018”
+- Figura 2.8: “Distribución del ciclo diario completo, Velocidad del viento (m/s), estación Nantoco, periodo septiembre 2014 – diciembre 2018”
+
+EJES, ESCALAS Y UNIDADES:
+- Ambos paneles: eje x “Horas”, ticks 0 a 23 (horas del día). Eje y “Velocidad del viento (m/s)”.
+- Figura 2.7: escala y de 0 a 10 m/s, ticks cada 2 (0, 2, 4, 6, 8, 10).
+- Figura 2.8: escala y de 0 a 6 m/s, ticks cada 1 (0, 1, 2, 3, 4, 5, 6).
+- Los paneles usan escalas y distintas; no son comparables visualmente sin normalizar.
+
+LEYENDA Y SÍMBOLOS:
+- Línea azul/oscura: “Media”.
+- Banda lavanda/púrpura con marcadores romboides: “Rango 90%”.
+- Marca de agua “Highcharts.com” en la esquina inferior derecha de cada gráfico.
+
+VALORES LEGIBLES (aproximados, leídos del gráfico; no hay tabla de datos):
+- Figura 2.7 (Mina El Bronce): media ≈1,9 m/s desde hora 0 hasta ~8; sube a ≈5,5 m/s hacia hora 12–13 y ≈6,2 m/s en horas 14–15; baja a ≈2,0 m/s en horas 22–23. Banda superior ≈4,1 m/s en hora 0, mínimo ≈3,8 m/s alrededor de horas 7–8, pico ≈8,4 m/s en horas 14–15, ≈4,0 m/s en hora 23. Banda inferior ≈0,5–0,6 m/s en horas 0–8, sube a ≈3,5 m/s en horas 15–16, cae a ≈0,6 m/s desde hora 19 hasta 23.
+- Figura 2.8 (Nantoco): media ≈1,6–1,7 m/s en hora 0, mínimo ≈1,1 m/s en horas 4–7, sube a ≈4,2 m/s en horas 14–16, baja a ≈1,9–2,0 m/s en hora 23. Banda superior ≈3,4 m/s en hora 0, mínimo ≈2,7–2,8 m/s en horas 5–6, pico ≈5,5–5,6 m/s en horas 14–16, ≈3,6 m/s en hora 23. Banda inferior ≈0,2–0,3 m/s en horas 0–10, sube a ≈2,1–2,2 m/s en horas 15–17, cae a ≈0,2–0,3 m/s en horas 20–23.
+
+ANOMALÍAS:
+- Escalas y distintas entre paneles (0–10 vs 0–6 m/s); no hay referencia de norma, límite o umbral de calidad de aire/viento.
+- Periodos distintos entre figuras (2016–2018 vs 2014–2018), lo que dificulta comparar tendencias sin aclarar.
+- Valores no están tabulados ni rotulados; solo se estiman por lectura gráfica.
+- No se observan unidades distintas ni errores de unidad aparentes, pero tampoco hay tabla de coordenadas ni fechas exactas por punto; el eje x es horario, no fecha.
+- No hay anotaciones de significancia, n de muestras, ni estacionalidad.

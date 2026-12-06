@@ -1,0 +1,213 @@
+{
+ "total": {
+  "observaciones": 364,
+  "citas": 862,
+  "citas_literales": 862,
+  "obs_cita_no_verificada": 0,
+  "omisiones": 35,
+  "omisiones_dudosas": 0,
+  "pct_literal": 100.0
+ },
+ "por_archivo": {
+  "GPAS_SERNAGEOMIN.jsonl": {
+   "observaciones": 26,
+   "citas": 58,
+   "citas_literales": 58,
+   "pct_literal": 100.0,
+   "sin_cita_entre_comillas": 0,
+   "obs_cita_no_verificada": 0,
+   "omisiones": 7,
+   "omisiones_dudosas": 0
+  },
+  "G_PAS_1.jsonl": {
+   "observaciones": 24,
+   "citas": 40,
+   "citas_literales": 40,
+   "pct_literal": 100.0,
+   "sin_cita_entre_comillas": 5,
+   "obs_cita_no_verificada": 0,
+   "omisiones": 4,
+   "omisiones_dudosas": 0
+  },
+  "G_PAS_2.jsonl": {
+   "observaciones": 15,
+   "citas": 33,
+   "citas_literales": 33,
+   "pct_literal": 100.0,
+   "sin_cita_entre_comillas": 1,
+   "obs_cita_no_verificada": 0,
+   "omisiones": 1,
+   "omisiones_dudosas": 0
+  },
+  "G_PAS_3.jsonl": {
+   "observaciones": 12,
+   "citas": 30,
+   "citas_literales": 30,
+   "pct_literal": 100.0,
+   "sin_cita_entre_comillas": 2,
+   "obs_cita_no_verificada": 0,
+   "omisiones": 0,
+   "omisiones_dudosas": 0
+  },
+  "G_PAS_4.jsonl": {
+   "observaciones": 24,
+   "citas": 61,
+   "citas_literales": 61,
+   "pct_literal": 100.0,
+   "sin_cita_entre_comillas": 1,
+   "obs_cita_no_verificada": 0,
+   "omisiones": 3,
+   "omisiones_dudosas": 0
+  },
+  "G_PAS_5.jsonl": {
+   "observaciones": 15,
+   "citas": 31,
+   "citas_literales": 31,
+   "pct_literal": 100.0,
+   "sin_cita_entre_comillas": 1,
+   "obs_cita_no_verificada": 0,
+   "omisiones": 2,
+   "omisiones_dudosas": 0
+  },
+  "G_PAS_6.jsonl": {
+   "observaciones": 18,
+   "citas": 38,
+   "citas_literales": 38,
+   "pct_literal": 100.0,
+   "sin_cita_entre_comillas": 1,
+   "obs_cita_no_verificada": 0,
+   "omisiones": 1,
+   "omisiones_dudosas": 0
+  },
+  "G_PAS_7.jsonl": {
+   "observaciones": 13,
+   "citas": 41,
+   "citas_literales": 41,
+   "pct_literal": 100.0,
+   "sin_cita_entre_comillas": 0,
+   "obs_cita_no_verificada": 0,
+   "omisiones": 0,
+   "omisiones_dudosas": 0
+  },
+  "G_PAS_8.jsonl": {
+   "observaciones": 22,
+   "citas": 54,
+   "citas_literales": 54,
+   "pct_literal": 100.0,
+   "sin_cita_entre_comillas": 0,
+   "obs_cita_no_verificada": 0,
+   "omisiones": 1,
+   "omisiones_dudosas": 0
+  },
+  "G_descripcion_1.jsonl": {
+   "observaciones": 21,
+   "citas": 34,
+   "citas_literales": 34,
+   "pct_literal": 100.0,
+   "sin_cita_entre_comillas": 6,
+   "obs_cita_no_verificada": 0,
+   "omisiones": 1,
+   "omisiones_dudosas": 0
+  },
+  "G_descripcion_2.jsonl": {
+   "observaciones": 16,
+   "citas": 40,
+   "citas_literales": 40,
+   "pct_literal": 100.0,
+   "sin_cita_entre_comillas": 1,
+   "obs_cita_no_verificada": 0,
+   "omisiones": 1,
+   "omisiones_dudosas": 0
+  },
+  "G_descripcion_3.jsonl": {
+   "observaciones": 18,
+   "citas": 47,
+   "citas_literales": 47,
+   "pct_literal": 100.0,
+   "sin_cita_entre_comillas": 0,
+   "obs_cita_no_verificada": 0,
+   "omisiones": 1,
+   "omisiones_dudosas": 0
+  },
+  "G_impactos_1.jsonl": {
+   "observaciones": 20,
+   "citas": 58,
+   "citas_literales": 58,
+   "pct_literal": 100.0,
+   "sin_cita_entre_comillas": 0,
+   "obs_cita_no_verificada": 0,
+   "omisiones": 3,
+   "omisiones_dudosas": 0
+  },
+  "G_impactos_2.jsonl": {
+   "observaciones": 16,
+   "citas": 45,
+   "citas_literales": 45,
+   "pct_literal": 100.0,
+   "sin_cita_entre_comillas": 0,
+   "obs_cita_no_verificada": 0,
+   "omisiones": 2,
+   "omisiones_dudosas": 0
+  },
+  "G_linea_base_1.jsonl": {
+   "observaciones": 17,
+   "citas": 59,
+   "citas_literales": 59,
+   "pct_literal": 100.0,
+   "sin_cita_entre_comillas": 0,
+   "obs_cita_no_verificada": 0,
+   "omisiones": 1,
+   "omisiones_dudosas": 0
+  },
+  "G_linea_base_2.jsonl": {
+   "observaciones": 7,
+   "citas": 15,
+   "citas_literales": 15,
+   "pct_literal": 100.0,
+   "sin_cita_entre_comillas": 1,
+   "obs_cita_no_verificada": 0,
+   "omisiones": 1,
+   "omisiones_dudosas": 0
+  },
+  "G_linea_base_3.jsonl": {
+   "observaciones": 15,
+   "citas": 31,
+   "citas_literales": 31,
+   "pct_literal": 100.0,
+   "sin_cita_entre_comillas": 1,
+   "obs_cita_no_verificada": 0,
+   "omisiones": 0,
+   "omisiones_dudosas": 0
+  },
+  "G_linea_base_4.jsonl": {
+   "observaciones": 23,
+   "citas": 54,
+   "citas_literales": 54,
+   "pct_literal": 100.0,
+   "sin_cita_entre_comillas": 1,
+   "obs_cita_no_verificada": 0,
+   "omisiones": 2,
+   "omisiones_dudosas": 0
+  },
+  "G_linea_base_5.jsonl": {
+   "observaciones": 25,
+   "citas": 53,
+   "citas_literales": 53,
+   "pct_literal": 100.0,
+   "sin_cita_entre_comillas": 1,
+   "obs_cita_no_verificada": 0,
+   "omisiones": 2,
+   "omisiones_dudosas": 0
+  },
+  "G_medidas_seguimiento.jsonl": {
+   "observaciones": 17,
+   "citas": 40,
+   "citas_literales": 40,
+   "pct_literal": 100.0,
+   "sin_cita_entre_comillas": 0,
+   "obs_cita_no_verificada": 0,
+   "omisiones": 2,
+   "omisiones_dudosas": 0
+  }
+ }
+}

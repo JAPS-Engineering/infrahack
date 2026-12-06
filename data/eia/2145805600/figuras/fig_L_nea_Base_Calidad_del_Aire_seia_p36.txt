@@ -1,0 +1,30 @@
+[Figura descrita por modelo de visión: Línea Base Calidad del Aire_seia.pdf, página 36]
+TIPO: gráfico de dispersión/serie temporal (puntos horarios por fecha), dos paneles apilados
+
+TÍTULO Y NÚMERO: Figura 3.27: Concentraciones Horarias de SO₂ (µg/m³N) Estación Paipote, Período 2018; Figura 3.28: Concentraciones Horarias de SO₂ (µg/m³N) Estación Tierra Amarilla (ENAMI), Período 2018
+
+EJES, ESCALAS Y UNIDADES:
+- Ambos paneles: eje x temporal con marcas mensuales “01-Ene”, “01-Feb”, “01-Mar”, “01-Abr”, “01-May”, “01-Jun”, “01-Jul”, “01-Ago”, “01-Sep”, “01-Oct”, “01-Nov”, “01-Dic”. No se aprecia rótulo de eje x.
+- Panel superior (Paipote): eje y etiquetado “SO₂ (µg/m³N)”, ticks visibles 0, 250, 500, 750, 1000, 1250, 1500, 1750, 2000; cuadrícula horizontal cada 250.
+- Panel inferior (Tierra Amarilla): eje y etiquetado “SO₂ (µg/m³N)”, ticks visibles 0, 200, 400, 600, 800, 1000; cuadrícula horizontal cada 200.
+- Escalas distintas entre paneles: superior hasta ~2000 con paso 250; inferior hasta ~1000 con paso 200.
+
+LEYENDA Y SÍMBOLOS:
+- Puntos azules: serie “2018” (leyenda centrada bajo cada eje x).
+- Línea roja continua: “Valor Norma Primaria: 350 µg/m³N”.
+- Línea roja punteada: “Valor Norma secundaria: 1000 µg/m³N”.
+
+VALORES LEGIBLES:
+- Línea primaria: 350 µg/m³N en ambos paneles.
+- Línea secundaria: 1000 µg/m³N en ambos paneles.
+- Paipote: nube densa de puntos mayoritariamente por debajo de 350; varios puntos entre ~350 y ~1000 (p. ej. alrededor de abril–mayo, julio–agosto y octubre–noviembre); al menos un punto cercano a ~1280 en mayo, uno cercano a ~1140 en octubre y un punto aislado muy alto cerca de agosto, por encima de la marca 2000 (aprox. >2000).
+- Tierra Amarilla: nube densa mayoritariamente por debajo de 350; puntos dispersos entre ~350 y ~1000, p. ej. alrededor de ~640 en abril, ~590–600 en mayo, ~600 en julio, ~800 en julio, ~890 en agosto, ~500–520 en agosto–septiembre, ~410–520 en octubre, ~650–740 en noviembre y ~470 en noviembre; ningún punto visible por encima de 1000.
+
+ANOMALÍAS:
+- Escalas y pasos de eje y distintos entre paneles (250 vs 200; 2000 vs 1000), lo que dificulta comparar visualmente alturas.
+- Eje x sin rótulo; marcas mensuales aunque la serie es horaria.
+- Brecha aparente de datos entre “01-Jun” y “01-Jul” en ambos paneles.
+- Paipote muestra un punto aislado por encima del tick 2000 / borde superior, fuera del rango principal de la escala.
+- No se observan valores numéricos de puntos individuales ni tabla de datos; solo líneas de norma y ticks.
+- No se aprecia referencia adicional de norma/límite más allá de primaria y secundaria.
+- Encabezado/pie de página con identidad del documento (GEOAIRE; página 35; dirección y contacto), pero no afecta a las figuras.

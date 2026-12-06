@@ -1,0 +1,35 @@
+[Figura descrita por modelo de visión: 5158-0000-MA-EIA-905_Rev. 1_seia.pdf, página 13]
+TIPO: mapa (con tabla de vértices, leyenda de símbolos, inset de ubicación y barra de escala) + tabla en imagen
+
+TÍTULO Y NÚMERO:
+- Cabecera de página: "5158 EIA OPTIMIZACIÓN Y CONTINUIDAD OPERACIONAL MINERA CANDELARIA"
+- Figura: "Figura 2.2-6: Ubicación Fosa Dren Área Puerto en Instalación de faena Sector Puerto"
+- Tabla: "Tabla 2.2-3: Ubicación Sistema Manejo Aguas Servidas Construcción Área Puerto, UTM WGS84 Huso 19 Sur."
+- Fuente (ambas): Arcadis, 2020. Página 12.
+
+EJES, ESCALAS Y UNIDADES:
+- Mapa principal: eje horizontal superior en metros/km UTM con marcas 317.030, 317.040, 317.050, 317.060 (Este); eje vertical derecho con marcas 7.006.150, 7.006.160, 7.006.170, 7.006.180, 7.006.190 (Norte). Barra de escala gráfica 0–5–10 m. Flecha de norte. Nota: "Coordenadas UTM en metros / Datum: WGS84, Huso 19S / Imagen Base: Imagery Arcgis 10.5".
+- Inset "UBICACIÓN": mapa satélite sin ejes ni escala legibles; flecha de orientación hacia el este.
+- Tabla de vértices dentro de la figura: columnas Vértice / UTM WGS 84 H19s (Este, Norte) / Superficie (m2); sin unidades explícitas sobre Este/Norte.
+- Tabla 2.2-3: columnas Sistema / Vértice / Este (m) / Norte (m).
+- Los paneles no usan escalas distintas entre sí en el mapa principal; el inset es de referencia y no tiene escala.
+
+LEYENDA Y SÍMBOLOS:
+- "Símbología": círculo rojo con cruz = Vértice; rectángulo rojo = Fosa Dren Área Puerto en Instalación de faena Sector Puerto; rectángulo blanco = Obras Proyecto.
+- En el mapa: vértices V1 (norte), V2 (este), V3 (sur), V4 (oeste) marcados con círculos rojos; rectángulo rojo alargado con relleno rayado (la fosa); líneas/rectángulos grises de obras proyectadas; flechas blancas indicando dirección/orientación.
+
+VALORES LEGIBLES:
+Tabla de vértices (figura): V1 317047 / 7006171; V2 317048 / 7006169; V3 317042 / 7006166; V4 317041 / 7006167; Superficie 15 (m2).
+Tabla 2.2-3:
+- Fosa Dren Área Puerto en Instalación de faena Planta Desalinizadora: V1 317.176 / 7.006.120; V2 317.178 / 7.006.119; V3 317.173 / 7.006.114; V4 317.172 / 7.006.116.
+- Fosa Dren Área Puerto en Instalación de faena Puerto: V1 317.047 / 7.006.171; V2 317.048 / 7.006.169; V3 317.042 / 7.006.166; V4 317.041 / 7.006.167.
+Logos: ARCADIS y Candelaria (hudin mining). Texto vertical lateral: "CATI SIGARCADIS/Especialidad Cartografía - PY15.15803 PRODUCTO31 MXD/Permisos 13/Rev. 0/5158-20220214 Fosa Dren Área Puerto en Instalación de faena Sector Puerto.mxd" (parcialmente legible).
+
+ANOMALÍAS:
+- Inconsistencia de unidades/escala entre la tabla de la figura (Este/Norte como 317047 / 7006171, aparentemente en metros) y la Tabla 2.2-3 (Este (m) como 317.047 / 317.176, es decir, valores ~1000 veces menores, y Norte como 7.006.171): los mismos vértices V1–V4 del "faena Puerto" aparecen como 317047/7006171 en la figura y como 317.047/7.006.171 en la tabla, con unidades rotuladas "m" que no calzan con la magnitud de las coordenadas UTM.
+- Error de ortografía: "Huso 19 Sur" (debería ser "Huso") en el título de la tabla; la figura usa "H19s".
+- Numeración desordenada: la figura es 2.2-6 y la tabla 2.2-3, sin explicación.
+- La superficie "15 m2" aparece una sola vez para los cuatro vértices de la figura, sin desglose por vértice.
+- El inset de ubicación no tiene escala ni coordenadas legibles.
+- No se indica norma, límite de referencia ni criterio de diseño ambiental; no hay unidades de concentración ni de flujo (es solo ubicación).
+- El eje derecho del mapa muestra Norte con puntos (7.006.150...) mientras la tabla usa 7.006.171 con puntos de miles; formato de coordenadas inconsistente entre paneles.

@@ -1,0 +1,32 @@
+[Figura descrita por modelo de visión: Anexo 3.7.A_0_seia.pdf, página 43]
+TIPO: gráfico de dispersión (dos paneles/figuras con línea de tendencia punteada)
+
+TÍTULO Y NÚMERO:
+- Encabezado de página: “5158 EIA OPTIMIZACIÓN Y CONTINUIDAD OPERACIONAL MINERA CANDELARIA”
+- Figura 3.12.7: “Correlación Estación Jorquera en la Guardia y Elibor Campamento”
+- Figura 3.12.8: “Correlación Estación El Totoral y Elibor Campamento”
+- Fuente visible bajo ambas figuras: “Elaboración HIDROMAS 2019”
+- Número de página visible: 43
+
+EJES, ESCALAS Y UNIDADES:
+- Figura 3.12.7: eje x “Elibor Campamento”, ticks 0, 50, 100, 150, 200, 250; eje y “Jorquera en la Guardia”, ticks 0, 50, 100, 150, 200, 250. Sin unidades visibles.
+- Figura 3.12.8: eje x “Elibor Campamento”, ticks 0, 50, 100, 150, 200, 250; eje y “El Totoral”, ticks 0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200. Sin unidades visibles.
+- Los paneles usan escalas distintas en y (0–250 vs 0–200; rejilla cada 50 vs cada 20), aunque el eje x es común en rango y ticks.
+
+LEYENDA Y SÍMBOLOS:
+- Puntos azules circulares; línea de tendencia punteada azul. No hay leyenda formal que explique los símbolos ni límites de referencia.
+- En 3.12.7: ecuación “y = 0,8996x + 28,959” y “R² = 0,6126”.
+- En 3.12.8: ecuación “y = 0,8846x + 2,2887” y “R² = 0,8998”.
+
+VALORES LEGIBLES:
+- Figura 3.12.7 (aproximados, no exactos): nube densa de puntos en x ≈ 0–25 y y ≈ 10–75; puntos aislados alrededor de (30, 115), (40, 45), (50, 50), (55, 148), (58, 105), (65, 125), (70, 110), (75, 65), (80, 53), (82, 150) y un punto alto en x ≈ 200, y ≈ 163. Línea de tendencia desde y ≈ 30 en x ≈ 0 hasta y ≈ 205–210 en x ≈ 200.
+- Figura 3.12.8 (aproximados, no exactos): nube densa en x ≈ 0–25 y y ≈ 2–35; puntos alrededor de (25, 35), (40, 70), (45, 35), (50, 38), (58, 60), (62, 47), (65, 95), (70, 52) y un punto alto en x ≈ 200, y ≈ 168. Línea de tendencia desde y ≈ 5–10 en x ≈ 0 hasta y ≈ 180 en x ≈ 200.
+
+ANOMALÍAS:
+- Ejes sin unidades ni rótulo de magnitud; no se puede verificar si representan caudales, concentraciones u otra variable.
+- Escalas distintas entre paneles en y; el eje x se repite pero sin unidad ni referencia común.
+- No se observa norma, límite de referencia, umbral ambiental ni banda de confianza.
+- Los valores de puntos son solo legibles de forma aproximada; no hay tabla de datos ni coordenadas exactas.
+- Las ecuaciones y R² usan coma decimal; deben leerse como tales.
+- El punto alto en x ≈ 200 está lejos de la nube y podría dominar la tendencia; no se indica si es atípico o si se excluye/pondera.
+- No hay inconsistencia numérica explícita entre título y ejes, pero falta contexto de unidades/norma que impide validar el resultado ambiental.

@@ -1,0 +1,1102 @@
+{
+ "entidad": "PAS 150",
+ "estadisticas": {
+  "observaciones": 330,
+  "proyectos_con_observaciones": 8,
+  "proyectos_analizados": 30,
+  "obs_por_proyecto": 41.2,
+  "por_ronda": {
+   "1": 152,
+   "2": 90,
+   "3": 87,
+   "4": 1
+  },
+  "gravedad": {
+   "media": 145,
+   "alta": 173,
+   "baja": 12
+  },
+  "pct_reiteracion": 8,
+  "componentes": [
+   [
+    "flora_vegetacion",
+    314
+   ],
+   [
+    "arqueologia_patrimonio",
+    5
+   ],
+   [
+    "general",
+    4
+   ],
+   [
+    "fauna",
+    2
+   ],
+   [
+    "geologia_geomorfologia",
+    2
+   ],
+   [
+    "aguas_superficiales",
+    2
+   ],
+   [
+    "areas_protegidas",
+    1
+   ]
+  ],
+  "capitulos": [
+   [
+    "pas",
+    244
+   ],
+   [
+    "linea_base",
+    30
+   ],
+   [
+    "medidas",
+    27
+   ],
+   [
+    "normativa",
+    9
+   ],
+   [
+    "art11",
+    8
+   ],
+   [
+    "prediccion_impactos",
+    6
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    330
+   ]
+  ],
+  "normas": [
+   [
+    "Guía de Artículo 19 (CONAF, 2020)",
+    24
+   ],
+   [
+    "Ley 20.283 art. 19",
+    21
+   ],
+   [
+    "CONAF 2020",
+    13
+   ],
+   [
+    "Guía CONAF 2020",
+    7
+   ],
+   [
+    "Guía Artículo 19 (CONAF, 2020)",
+    7
+   ],
+   [
+    "Guía CONAF (2020)",
+    6
+   ],
+   [
+    "Guía solicitud excepcionalidad art. 19 Ley 20.283",
+    4
+   ],
+   [
+    "Guía de Monumentos Nacionales Pertenecientes al Patrimonio Cultural en el SEIA",
+    4
+   ],
+   [
+    "Donoso 1981",
+    3
+   ],
+   [
+    "Ley 20.283 art. 5",
+    3
+   ],
+   [
+    "Ley N° 20.283",
+    3
+   ],
+   [
+    "DGA 2014",
+    2
+   ]
+  ],
+  "obras": [
+   [
+    "PAS 150",
+    38
+   ],
+   [
+    "proyecto en general",
+    21
+   ],
+   [
+    "subsubcuenca Estero Alhué",
+    13
+   ],
+   [
+    "informe experto",
+    9
+   ],
+   [
+    "Anexo 5-2",
+    7
+   ],
+   [
+    "medidas continuidad",
+    6
+   ],
+   [
+    "proyecto general",
+    6
+   ],
+   [
+    "informe imprescindibilidad",
+    5
+   ],
+   [
+    "enriquecimiento de Porlieria chilensis",
+    5
+   ],
+   [
+    "Cuenca Cucumén",
+    4
+   ],
+   [
+    "medida de continuidad de Porlieria chilensis",
+    4
+   ],
+   [
+    "reforestación",
+    4
+   ]
+  ],
+  "pas": [
+   [
+    "150",
+    330
+   ],
+   [
+    "148",
+    9
+   ],
+   [
+    "151",
+    4
+   ],
+   [
+    "149",
+    2
+   ]
+  ]
+ },
+ "cobertura_pct": 99,
+ "checklist": [
+  {
+   "titulo": "Medidas de continuidad de especies y cumplimiento PAS 150",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿Las medidas de continuidad son localizadas, medibles, adicionales y compensan la superficie intervenida/alterada con pérdida neta cero, técnicamente fundamentadas, aseguran continuidad a nivel de cuenca, usan la cuenca correcta y cumplen el art. 19/PAS 150?",
+   "que_revisar": "Localización, medibilidad, adicionalidad, compensación de superficie, pérdida neta cero, cuenca correcta y art. 19.",
+   "senales_de_alerta": "Medidas no localizadas/medibles, compensación insuficiente, cuenca incorrecta.",
+   "normas": "Art. 19; PAS 150; Guía CONAF 2020",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con ECC o bosque nativo de preservación",
+   "observaciones": 73,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Medidas del experto no evaluables: no localizadas espacialmente; deben ser medibles, cuantificables, fiscalizables",
+     "cita": "el Experto no definió los lugares específicos donde se localizaran espacialmente... Las medidas... deben ser medibles, cuantificables y fiscalizables"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Medidas de continuidad (exclusión, regeneración, plantación, protección hábitat) no son consideradas; deben asegurar continuidad y pérdida neta cero",
+     "cita": "las medidas de continuidad no devuelve la superficie que será intervenida (corta, destrucción, descepado o eliminación) (2,66 ha) o la superficie cuyo hábitat será alterado (2,85 ha)"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Medidas de continuidad sólo abarcan 5,89 ha de intervención, no las 11,2 ha de alteración de hábitat.",
+     "cita": "Las medidas planteadas sólo abarcan las 5,89 hectáreas de la intervención por corta... y no contempla las 11,2 hectáreas afectadas por la alteración del hábitat."
+    }
+   ]
+  },
+  {
+   "titulo": "Diseño y metodología de muestreo",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿El diseño de muestreo es aleatorio, representativo y consistente, con estadígrafos coherentes, pre-muestreo como fase previa, selección justificada de unidades y error calculado con el mismo número de parcelas útiles?",
+   "que_revisar": "Diseño muestral, tamaño muestral, pre-muestreo, representatividad y cálculo de error.",
+   "senales_de_alerta": "Muestra no representativa, error mal calculado, parcelas útiles inconsistentes.",
+   "normas": "Guía CONAF 2020; tablas e informes de línea base",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con línea base de flora/vegetación o inventarios forestales",
+   "observaciones": 38,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Aclarar/ampliar/rectificar diseño de muestreo: 37 vs 180 parcelas, criterios de estratificación, estadígrafos no coinciden, faltan parámetros 16-18",
+     "cita": "el diseño muestral... presenta inconsistencias... no hay claridad como procesa y une la información de las 37 parcelas... con las 180 parcelas"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Corregir selección de área a muestrear (386,87 ha BNP omitidas) y complementar muestreo; recalcular métricas de densidad ECC.",
+     "cita": "se evidencian 386,87 ha de BNP que no fueron representadas en el muestreo... se solicita corregir la selección del área a muestrear... y complementar el muestreo distribuyendo nuevas parcelas... A partir del muestreo complementario, se soli"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Explicar metodología de determinación de Microcuenca Estero Guayacán; adjuntar shape/kmz de área de estudio y obras",
+     "cita": "se solicita al Experto mencionar la metodología utilizada para determinar la Microcuenca Estero Guayacán"
+    }
+   ]
+  },
+  {
+   "titulo": "Cartografía y consistencia de datos y superficies",
+   "componente": "general",
+   "pregunta": "¿La cartografía digital (shapefile/kmz) y las superficies declaradas son consistentes entre el EIA, el PAS, los informes y la base de datos?",
+   "que_revisar": "Georreferenciación, consistencia de superficies y coherencia entre documentos.",
+   "senales_de_alerta": "Superficies divergentes entre EIA/PAS/informes, capas sin georreferenciar.",
+   "normas": "Guía CONAF 2020; Formulario A Parte C",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Todos los proyectos",
+   "observaciones": 29,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Actualizar catastro con parcelas de muestreo; entregar cartografía digital kmz/shp de uso de la tierra",
+     "cita": "el experto no aportó los medios cartográficos digitales (kmz y shp) del uso de la tierra"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar descripción y análisis de superficies de bosque nativo de preservación por obra y cartografía digital georreferenciada",
+     "cita": "El experto no presenta la descripción y análisis de las superficies de bosque nativo de preservación por obra y/o actividad del proyecto"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Polígonos de reforestación legal caracterizados como BNP no cumplen art. 33 Reglamento D.L. 701.",
+     "cita": "los polígonos propuestos, están caracterizados como bosque nativos de preservación, por lo cual, no cumplen con los requisitos del artículo 33° del Reglamento General del D.L.N°701/1974."
+    }
+   ]
+  },
+  {
+   "titulo": "Amenazas, fragmentación y paisaje a nivel de cuenca",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿La evaluación de amenazas sobre la continuidad de la especie considera fragmentación, paisaje y calidad de hábitat a nivel de cuenca, con métricas de paisaje con y sin proyecto y grado de amenaza según las 10 variables de la Tabla 5 de la Guía del Art. 19?",
+   "que_revisar": "Fragmentación, paisaje, calidad de hábitat, métricas con/sin proyecto y grado de amenaza.",
+   "senales_de_alerta": "Evaluación a escala inadecuada, métricas omitidas, grado de amenaza no justificado.",
+   "normas": "Guía del Art. 19; Tabla 5",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con ECC y cuenca de estudio",
+   "observaciones": 16,
+   "proyectos": 5,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "No desarrolla punto 3 evaluación de amenazas sobre continuidad en cuenca; no puede otorgarse PAS 150",
+     "cita": "al no desarrollar el punto '3. Evaluación de las Amenazas sobre la Continuidad de las especies clasificadas... el Experto no puede determinar si las intervenciones... amenazan la continuidad de las especies"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Entregar cartografía matriz paisaje, estadígrafos, metodología, variables fundamentales, métricas de paisaje y estado de desarrollo de individuos",
+     "cita": "el informe adolece de: La cartografía de la matriz del paisaje... Claridad sobre la información utilizada para calcular los estadígrafos"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Reiterar que no es posible correcta evaluación de amenazas (14 de 19 variables).",
+     "cita": "se reitera que no es posible una correcta evaluación de las amenazas sobre la continuidad de la especie Porlieria chilensis, dado los errores y observaciones antes señaladas... en 14 de las 19 variables..."
+    }
+   ]
+  },
+  {
+   "titulo": "Bosque nativo de preservación: delimitación, exclusiones y actualización",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿La delimitación y superficie de bosque nativo de preservación es consistente, completa y justificada, y están excluidas correctamente plantaciones, restauraciones y obras?",
+   "que_revisar": "Delimitación, superficie, exclusiones y actualización del BNP.",
+   "senales_de_alerta": "Superficies inconsistentes, exclusiones erróneas, áreas desactualizadas.",
+   "normas": "Guía CONAF 2020; Ley de Bosque Nativo",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos en zonas de bosque nativo de preservación",
+   "observaciones": 28,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Justificar fragmentación de rodales: parche de BNP entre relieve y camino permanentemente amenazado.",
+     "cita": "se visualiza que quedará un parche de BNP entre el relieve y el camino, el cual estará permanentemente amenazado..."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Redefinir como BNP áreas X:344.622 Y:6.470.638 y X:345.214 Y:6.470.882",
+     "cita": "el área ubicada en las coordenadas UTM referenciales (X: 344.622; Y: 6.470.638), corresponde a bosque nativo definido por los Expertos, el que debe redefinirse como BNP..."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Corregir polígono X:305.117 Y:6.463.932 como continuo BNP Porlieria; ejemplar X:305.115 Y:646.3956; ~1 ha",
+     "cita": "El polígono ubicado en las coordenadas X: 305.117; Y: 6.463.932 de intervención de obras... corresponde a un continuo vegetacional del BNP de Porlieria chilensis..."
+    }
+   ]
+  },
+  {
+   "titulo": "Alteración de hábitat y efecto borde",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿La alteración de hábitat considera efecto borde, sistema radicular, buffers consistentes, cobertura total de la superficie afectada, variables y fuentes bibliográficas, sitios representativos, variabilidad interanual, procesos secundarios, mediciones ecofisiológicas y significancia (no solo presencia/ausencia)?",
+   "que_revisar": "Diseño representativo del estudio, procesos secundarios, ecofisiología, significancia y buffers.",
+   "senales_de_alerta": "Estudio no representativo, ignorar procesos secundarios o significancia, buffers inconsistentes.",
+   "normas": "Guía CONAF 2020; art. 19 / PAS 150",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con intervención de bosque nativo de preservación o fragmentación",
+   "observaciones": 18,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Revisar ancho de área de alteración de hábitat (2 m) considerando efecto borde y sistema radicular",
+     "cita": "se solicita revisar el ancho de área de alteración de del hábitat, considerando la definición de alteración de hábitat... considerando por ejemplo el efecto borde"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Modificar área propuesta de medida; detallar labores de poda/zanjas; justificar y entregar ubicación georreferenciada de ejemplares.",
+     "cita": "se constató que en el área propuesta para ejecutar la medida, hay presencia de ejemplares de Porlieria chilensis... Por lo tanto, con la información proporcionada... no es posible determinar que la medida cumple con el principio de pérdida "
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Reiterar que informe de experto adolece de descripción/localización de medidas de continuidad (punto 2.2.4.4 y 4.3; art. 150 literal e)).",
+     "cita": "se reitera que el informe de experto adolece de 'Describir y detallar las medidas propuestas para asegurar la continuidad...' de acuerdo a la Guía actual (CONAF, 2020), punto 2.2.4.4..."
+    }
+   ]
+  },
+  {
+   "titulo": "Censo e identificación de individuos en categoría",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿Los individuos de especies en categoría están georreferenciados, caracterizados y son consistentes entre informes y base de datos?",
+   "que_revisar": "Georreferenciación, caracterización y consistencia de registros de individuos ECC.",
+   "senales_de_alerta": "Registros sin georreferenciar, inconsistencias entre informes y base de datos.",
+   "normas": "Guía CONAF 2020",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con especies en categoría (ECC) en el área de influencia",
+   "observaciones": 13,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Georreferenciar individuos a intervenir en UTM, representar cartográficamente, caracterizar estado de desarrollo y sanitario; actualizar con visita de terreno",
+     "cita": "no entrega la información solicitada en el punto 2.2.4.2.2.1 de la actual Guía (CONAF, 2020) y el artículo N° 30 del D.S N° 93/2008"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Declarar/georreferenciar individuos cuyo hábitat será alterado; fundamentar buffer; considerar distancias 1-6m y 11-26m y fragmentación",
+     "cita": "el experto tampoco declara los individuos cuyo hábitat será alterado... respecto a georreferenciar los individuos a alterar en coordenadas UTM"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Corregir bases de datos del censo ECC (shapefile/kmz) y número de individuos por tipo de afectación; individuos no censados.",
+     "cita": "se observó... la existencia de individuos de Porlieria chilensis en parches de BNP no censados... Por lo tanto, se solicita al Titular corregir las bases de datos del censo de individuos de la ECC, junto con los archivos digitales en format"
+    }
+   ]
+  },
+  {
+   "titulo": "Enriquecimiento, restauración y generación de hábitat",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿Las medidas de enriquecimiento, restauración de bosque degradado y generación de hábitat son viables, están bien ubicadas y compensan la superficie alterada?",
+   "que_revisar": "Viabilidad técnica, ubicación y compensación de superficie alterada.",
+   "senales_de_alerta": "Medidas inviables o mal ubicadas, compensación insuficiente.",
+   "normas": "Guía CONAF 2020; PAS 150",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros y de infraestructura con restauración",
+   "observaciones": 17,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Medida generación de hábitat en praderas de cultivos no asegura viabilidad; ampliar experiencias silvícolas",
+     "cita": "Esta medida corresponde a una reforestación propiamente tal... localizada en praderas de cultivos... no asegura su viabilidad en el tiempo"
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Medida conversión de bosque nativo degradado a BNP no cumple pérdida neta cero; 3 formaciones distintas con densidad única",
+     "cita": "no cumple con lo señalado en el punto 2.2.4.4 de la Guía para la solicitud de excepcionalidad del artículo 19"
+    },
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Descontar BNP presente en el sitio de enriquecimiento (100 ha).",
+     "cita": "La medida de continuidad definida como \"Enriquecimiento\", cuya superficie es de 100 ha... tiene BNP, la cual debe ser descontada, debido a que no se está devolviendo la totalidad de la superficie que se intervendrá (116,76 ha)..."
+    }
+   ]
+  },
+  {
+   "titulo": "Estructura y formato del informe experto / PAS 150",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿El informe de experto y el PAS 150 siguen la estructura y los requisitos de la Guía CONAF 2020 y el Formulario A Parte C?",
+   "que_revisar": "Estructura, anexos, formulario A Parte C y cumplimiento de la Guía CONAF 2020.",
+   "senales_de_alerta": "Informe sin secciones obligatorias, formulario incompleto o inconsistencias de formato.",
+   "normas": "Guía CONAF 2020; Formulario A Parte C",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con intervención/alteración de bosque nativo de preservación o especies en categoría",
+   "observaciones": 11,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Informe de experto no utiliza Guía CONAF 2020; puntos corresponden a Manual derogado 2010",
+     "cita": "el Informe de Experto presentado, no utiliza la actual 'Guía para la solicitud de excepcionalidad del artículo 19 de la Ley 20.283... (CONAF, 2020)"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Experto debió presentar informe con estructura CONAF 2020 (cuenca, censo, amenazas, medidas, cartografía, formulario)",
+     "cita": "El Experto debió presentar un Informe sobre la continuidad de la especie Porlieria chilensis (Guayacán) en la cuenca, con la siguiente estructura (CONAF, 2020)"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "No se otorga PAS 150 por falta de información técnica; solicitar SEA revisar art. 15 bis",
+     "cita": "esta Corporación no otorga el Permiso Ambiental Sectorial 150, debido a la falta de información técnica"
+    }
+   ]
+  },
+  {
+   "titulo": "Diversidad y análisis ecológico de vegetación",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿La caracterización de vegetación y diversidad refleja la pérdida de diversidad y cubre toda la cuenca?",
+   "que_revisar": "Caracterización de vegetación, diversidad y cobertura de cuenca.",
+   "senales_de_alerta": "Cobertura incompleta de cuenca, pérdida de diversidad no reflejada.",
+   "normas": "Guía CONAF 2020",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con línea base de vegetación",
+   "observaciones": 9,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Reevaluar y redefinir unidades y formaciones vegetacionales (COT no recomendada, usar Tipología Forestal Donoso 1981)",
+     "cita": "se solicita reevaluar y redefinir las unidades y formaciones vegetacionales utilizadas"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Rectificar comunidades vegetacionales presentes en el área de estudio (más de un piso/formación); análisis a nivel de cuenca.",
+     "cita": "se solicita al titular rectificar las comunidades presentes en el área de estudio... el Artículo 19 de la Ley N° 20.283..."
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Clasificar vegetación según Tipología Forestal Donoso (1981); entregar superficie y cartografía; eliminar D.L 701",
+     "cita": "La Guía menciona clasificar la vegetación a través de la Tipología Forestal de Donoso (1981)"
+    }
+   ]
+  },
+  {
+   "titulo": "Imprescindibilidad y alternativas de emplazamiento",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿La alternativa seleccionada se justifica frente a otras alternativas, considerando la afectación a vegetación y especies en categoría?",
+   "que_revisar": "Justificación de la alternativa frente a otras y afectación a vegetación/ECC.",
+   "senales_de_alerta": "Alternativa sin justificación comparativa, afectación ignorada.",
+   "normas": "Guía CONAF 2020; EIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con PAS 150 y bosque nativo de preservación",
+   "observaciones": 9,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Entregar antecedentes de carácter imprescindible (ítems 2.2.3 y Tablas 2,3,4) y fundamentar imprescindibilidad de las obras",
+     "cita": "el titular no fundamenta la Imprescindibilidad de las obras y actividades del emplazamiento del proyecto"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Justificar imprescindibilidad de obras y alteración de hábitat de la alternativa seleccionada (mayor afectación).",
+     "cita": "La alternativa seleccionada... corresponde a la alternativa que genera la mayor afectación... Lo anterior, no se fundamenta ni se justifica... se solicita al titular justificar la imprescindibilidad de las obras y la alteración de hábitat.."
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Describir alternativas de emplazamiento de obras y criterios ambientales; adjuntar shape/KMZ de alternativas",
+     "cita": "se solicita describir las alternativas consideradas y señalar y fundamentar los criterios ambientales que menciona"
+    }
+   ]
+  },
+  {
+   "titulo": "Inventario forestal y métricas de vegetación",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿El inventario forestal entrega métricas completas y consistentes (cobertura, individuos, área basal, volumen, diversidad)?",
+   "que_revisar": "Completitud y coherencia de métricas del inventario forestal.",
+   "senales_de_alerta": "Métricas faltantes o divergentes entre tablas e informes.",
+   "normas": "Guía CONAF 2020",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con inventario forestal",
+   "observaciones": 14,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Entregar tamaño poblacional de P. lingue y C. mucronata en subsubcuenca",
+     "cita": "La información del inventario no arroja el tamaño poblacional en la Sub subcuenca de P. lingue y de C. mucronata, información que debe ser entregada una vez subsanada las observaciones respecto al diseño de muestreo e inventario forestal."
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Rectificar cobertura Braun-Blanquet: incluir todas las especies, no solo herbáceas",
+     "cita": "La información de cobertura según Braun-Blanquet, se realiza exclusivamente para las especies herbáceas, excluyendo sin explicación las arbóreas y arbustivas... Esto es un error grave... se solicita al experto rectificar."
+    },
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Determinar número promedio de regeneración, brinzales y árboles adultos",
+     "cita": "Pero para ambas especies no determina el número promedio de regeneración, brinzales, y árboles adultos"
+    }
+   ]
+  },
+  {
+   "titulo": "Reforestación legal y especies ECC",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿La reforestación legal describe el bosque de referencia, la cronología por especie y cumple los requisitos legales?",
+   "que_revisar": "Bosque de referencia, cronología por especie y cumplimiento legal.",
+   "senales_de_alerta": "Cronología incompleta, especies ECC no consideradas, incumplimiento legal.",
+   "normas": "Ley de Bosque Nativo; Guía CONAF 2020",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con reforestación legal o PAS",
+   "observaciones": 7,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir Lingue y Naranjillo en la reforestación legal de la superficie de corta.",
+     "cita": "la reforestación legal debe incluir Lingue y Naranjillo y tener como objetivo convertir un área de pradera matorral en bosque nativo de preservación"
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Describir composición, estructura y características sucecionales del bosque de referencia",
+     "cita": "Se solicita describir la composición, estructura, y características sucecionales del bosque de referencia sobre el cual se basó su propuesta."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar cronología de plantación por especie considerando etapas sucesionales",
+     "cita": "Se solicita indicar cuál será la cronología de plantación para cada especie comprometida..."
+    }
+   ]
+  },
+  {
+   "titulo": "Referencias bibliográficas y terminología",
+   "componente": "general",
+   "pregunta": "¿Las referencias bibliográficas y la terminología del informe son consistentes y usan conceptos definidos?",
+   "que_revisar": "Consistencia de citas, definiciones y uso uniforme de términos.",
+   "senales_de_alerta": "Citas faltantes, términos ambiguos o inconsistentes entre secciones.",
+   "normas": "Guía CONAF 2020",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Todos los proyectos",
+   "observaciones": 6,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Eliminar o justificar los conceptos \"Imprescindibilidad nivel 1/2\" que no están en la Guía de Artículo 19.",
+     "cita": "la Guía de Artículo 19 (CONAF, 2020) no precisa niveles de imprescindibilidad"
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Corregir referencias bibliográficas Porlieria (6 no citadas, 14 no en bibliografía)",
+     "cita": "Se presentan 19 Referencia Bibliográficas, de las cuales, seis no están citadas en el texto y catorce citas bibliográficas citadas en el texto, no están en la Bibliografía..."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Corregir referencias bibliográficas Carica (4 no citadas, 11 no en bibliografía)",
+     "cita": "Se presentan 20 Referencia Bibliográficas, de las cuales, cuatro no están citadas en el texto y once citas bibliográficas citadas en el texto, no están en la Bibliografía..."
+    }
+   ]
+  },
+  {
+   "titulo": "Aguas superficiales y cuenca de estudio",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿La cuenca de estudio alberga todas las obras y considera el efecto borde y régimen hídrico aguas abajo?",
+   "que_revisar": "Cobertura de cuenca, efecto borde y régimen hídrico aguas abajo.",
+   "senales_de_alerta": "Obras fuera de cuenca, régimen hídrico ignorado.",
+   "normas": "Guía CONAF 2020; normativa de aguas",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos en cuencas con especies en categoría",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar la selección de Subcuenca \"Estero Alhué\" en vez de la subcuenca Estero Alhue Estero de Piche; representar cartográficamente.",
+     "cita": "no se justifica la selección de la Subcuenca \"Estero Alhué\" (1424,82 m2) como cuenca de estudio"
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Analizar efecto borde y alteración régimen hídrico aguas abajo; medidas para evitar muerte de ECC",
+     "cita": "la alteración régimen hídrico... podría inducir la muerte de los individuos de Persea lingue... se solicita al titular analizar esta situación y adoptar las medidas necesarias"
+    },
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar la subcuenca de estudio y no usar Mapocho Bajo cuando las obras están en otras subsubcuencas",
+     "cita": "El Experto decidió utilizar la subcuenca \"Mapocho Bajo\", considerando que la totalidad de las obras del proyecto se encuentran en las subcuencas..."
+    }
+   ]
+  },
+  {
+   "titulo": "Uso de tierra, sitios protegidos y buffer",
+   "componente": "areas_protegidas",
+   "pregunta": "¿El uso de la tierra, los sitios protegidos próximos y el buffer de efecto borde están actualizados y fundamentados?",
+   "que_revisar": "Uso de tierra, sitios protegidos próximos y buffer de efecto borde.",
+   "senales_de_alerta": "Sitios protegidos omitidos, buffer desactualizado o sin fundamentar.",
+   "normas": "Ley de Áreas Silvestres Protegidas; Guía CONAF 2020",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos en áreas de bosque nativo",
+   "observaciones": 8,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar la opción elegida de camino de acceso frente a la alternativa que corta y altera menos especies ECC.",
+     "cita": "la fundamentación de la opción elegida versus la alternativa \"Nuevo camino de acceso Alternativa 1\"... no es suficiente"
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Analizar uso antrópico y alteración de bosques por minería",
+     "cita": "Se reitera la observación al experto, considerando que la información aportada es muy genérica... la minería en la subcuenca... ha impactado y modelado parte del paisaje"
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Analizar uso antrópico (carbón, leña) y grado de alteración de bosques y formaciones vegetacionales",
+     "cita": "Se reitera la observación al experto... la Guía... Uso antrópico del recurso vegetacional... el experto debería ser capaz de interpretar el grado de alteración de los bosques y formaciones vegetaciones"
+    }
+   ]
+  },
+  {
+   "titulo": "Traslapes de sitios de continuidad con BNP/RCA",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿Los sitios de medida de continuidad se superponen con bosque nativo de preservación o con compromisos de reforestación/compensación previos (RCA) que deben descontarse?",
+   "que_revisar": "Superposición de sitios de continuidad con BNP y compromisos RCA previos.",
+   "senales_de_alerta": "Sitios superpuestos a BNP o a RCA no descontados.",
+   "normas": "PAS 150; RCA vigentes",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, proyectos con intervención de bosque nativo",
+   "observaciones": 6,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Descartar sitio P61 (1,18 ha, Subtipo Espinal, BNP con Prosopis chilensis) como medida de continuidad.",
+     "cita": "Como el sitio seleccionado P61, es BNP, debe descartarse como medida de continuidad."
+    },
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Descartar sitio P63 (3,01 ha) emplazado sobre medida de compensación RCA N° 364/1908 anterior.",
+     "cita": "Rodal de 3,01 ha de superficie, que se emplaza sobre una medida de compensación (Figura 4) correspondiente a RCA N° 364*1908 anterior, por lo tanto, este sitio no debe ser considerado para una medida de continuidad."
+    },
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Descartar sitio P04 (18,99 ha): BNP, plantación RCA N° 364/1998, Prespia chilensis y guayacanes; reitera ORD. N° 8-5/A/2023.",
+     "cita": "Rodal de 18,99 ha de superficie... no cumple para ser considerado como medida de continuidad... El sector corresponde a bosque nativo de preservación por continuidad de la formación vegetal, encontrándose Prespia chilena... Por lo tanto, es"
+    }
+   ]
+  },
+  {
+   "titulo": "Aptitud técnica de sitios de continuidad",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿Los sitios de medida de continuidad son aptos en pendiente, pedregosidad, sequía, infraestructura y formaciones xericófilas, o se descuentan/desechan?",
+   "que_revisar": "Aptitud técnica de sitios (pendiente, pedregosidad, sequía, infraestructura, xericófilas).",
+   "senales_de_alerta": "Sitios no aptos sin descuento ni descarte.",
+   "normas": "PAS 150",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, proyectos con medidas de compensación/continuidad",
+   "observaciones": 6,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Descartar sitio P05 (0,52 ha) en formación xericofila como medida de generación de hábitat de EEC.",
+     "cita": "Rodal de 0,52 ha, inserto en una formación xericofila... Por lo tanto, esta Corporación nuevamente objete este sitio elegido por localizarse en una formación xericofila y el P05 no debe ser seleccionado para la medida de generación de hábit"
+    },
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Descontar sector con afloramiento rocoso del sitio P06 (6,48 ha).",
+     "cita": "Rodal de 6,48 ha de superficie, donde existe un sector, que debe descontarse alforamiento rocoso..."
+    },
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Justificar viabilidad técnica de P08 (6,15 ha): pendiente y pedregosidad, pradera media ladera con Vouchetia cawen seco, cima con afloramientos y suculentas.",
+     "cita": "Rodal de 6,15 ha de superficie, que se caracteriza por presentar tres situaciones... Por lo tanto, se solicita al titular justificar la viabilidad técnica de esta medida."
+    }
+   ]
+  },
+  {
+   "titulo": "Cobertura de vegetación regulada y PAS 148/150 por sectores",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿El proyecto considera todos los sectores con vegetación regulada y presenta los PAS 148/150 y medidas de protección correspondientes?",
+   "que_revisar": "Cobertura de sectores regulados, PAS 148/150 y medidas de protección.",
+   "senales_de_alerta": "Sectores regulados omitidos, PAS o medidas faltantes.",
+   "normas": "PAS 148; PAS 150",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros con caminos de acceso y plataformas",
+   "observaciones": 6,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar todos los aspectos de intervención de vegetación regulada (PAS mixtos arts. 148, 150, 151 DS 40/2013)",
+     "cita": "El titular debe considerar todos los aspectos relativos a la intervención de vegetación regulada (y que requiere la presentación de Permisos Ambientales Sectoriales Mixtos conformes a los artículos 148°, 150° y 151° del DS 40/2013)"
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar PAS 150 por Bosque Nativo de Preservación (Cordia decandra / Porlieria chilensis) en plataforma 51 LTE y ZMTM 5",
+     "cita": "se detectó la existencia de Bosque Nativo de Preservación de Cordia decandra debido a la presencia de Porlieria chilensis, situación que requiere de la presentación del Permiso Ambiental Sectorial Mixto relativo al Artículo 150"
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar PAS 150 por Bosque Nativo de Preservación (Schinus polygamus, Cordia decandra, Porlieria chilensis) en camino a plataforma 40 + medidas de protección",
+     "cita": "se pudo observar en el Camino que accede hacia la plataforma Nº 40 la presencia de Bosque Nativo de Preservación de Schinus polygamus, Cordia decandra y Porlieria chilensis"
+    }
+   ]
+  },
+  {
+   "titulo": "Arqueología en áreas de reforestación",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿Se realizó inspección visual arqueológica de las áreas destinadas a reforestación antes de la intervención?",
+   "que_revisar": "Inspección visual arqueológica previa a la intervención.",
+   "senales_de_alerta": "Inspección arqueológica omitida.",
+   "normas": "Ley de Monumentos Nacionales",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con reforestación o PAS de restauración",
+   "observaciones": 5,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Efectuar inspección visual arqueológica del área de reforestación con informe profesional",
+     "cita": "se solicita efectuar la adecuada evaluación del componente arqueológico mediante una inspección visual de la superficie durante la presente evaluación ambiental"
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Realizar evaluación arqueológica en áreas destinadas a reforestación (PAS 148 y 150)",
+     "cita": "Se reitera lo solicitado en pronunciamientos anteriores... respecto a realizar la adecuada evaluación del componente arqueológico en las áreas destinadas a la reforestación"
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Inspección visual de superficie con al menos 2 meses de anticipación, por arqueólogo/a, con informe al CMN y SMA",
+     "cita": "Se deberá implementar una inspección visual de la superficie del sector comprometido para la reforestación, con al menos 2 meses de anticipación..."
+    }
+   ]
+  },
+  {
+   "titulo": "Geología y geomorfología de ampliaciones",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿La ampliación de instalaciones o botaderos está técnicamente fundamentada y es consistente entre informe y cartografía?",
+   "que_revisar": "Fundamentación técnica y consistencia entre informe y cartografía de ampliaciones.",
+   "senales_de_alerta": "Ampliación sin fundamentación, inconsistencias informe/cartografía.",
+   "normas": "EIA; Guía CONAF 2020",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos mineros con ampliación de botaderos o instalaciones",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Fundar técnicamente y/o económicamente la imposibilidad de establecer un nuevo botadero (ampliación, drenes, contención).",
+     "cita": "Minera Florida no tiene la obligación de hacer una ampliación... sin entregar los argumentos técnicos fundados y/o económicos que expliquen la imposibilidad de establecer un nuevo botadero"
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Aclarar/rectificar superficie y extensión de intervención de ampliación botadero (12,23 vs 10,59 ha; 1,14 vs 0,34 ha)",
+     "cita": "la superficie de la obra 'Ampliación botadero' corresponde a 12,23 ha, lo que discrepa con cartografía... donde esta obra abarca una superficie de 10,59 ha"
+    }
+   ]
+  },
+  {
+   "titulo": "Hábitat compartido entre especies",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿El análisis de hábitat de las EEC considera el traslape de hábitat compartido entre especies?",
+   "que_revisar": "Traslape de hábitat entre especies en categoría.",
+   "senales_de_alerta": "Hábitat compartido ignorado.",
+   "normas": "Guía CONAF 2020; art. 19",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, proyectos con EEC",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Aclarar/ampliar/rectificar tratamiento de hábitat compartido entre Guayacán y Algarrobo (28 parcelas) y superficie traslapada.",
+     "cita": "Se solicita al titular aclarar, ampliar o rectificar como trató la información relativa donde ambas especies tienen un hábitat en común (comparten un parche o fragmento), considerando que esto ocurre en 28 parcelas... y a cuanto equivale es"
+    }
+   ]
+  },
+  {
+   "titulo": "Cartografía digital por especie",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿La cartografía digital de las EEC afectadas se entrega por especie?",
+   "que_revisar": "Entrega de cartografía digital por especie afectada.",
+   "senales_de_alerta": "Cartografía sin desagregación por especie.",
+   "normas": "Guía CONAF 2020",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, proyectos con EEC",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Entregar cartografía digital (kmz y shapefile) por ECC afectada por las obras y actividades del proyecto.",
+     "cita": "El titular debe entregar la cartografía digital (kmz y shapefile) por ECC afectada por las obras y actividades del proyecto."
+    }
+   ]
+  },
+  {
+   "titulo": "Presentación de PAS 150",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿El proyecto presenta el PAS 150 cuando se interviene hábitat de especies en categoría de conservación en bosque nativo?",
+   "que_revisar": "Presentación del PAS 150 ante intervención de hábitat de EEC en bosque nativo.",
+   "senales_de_alerta": "PAS 150 omitido pese a intervención de hábitat de EEC.",
+   "normas": "PAS 150; art. 19",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, proyectos en bosque nativo con EEC",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar PAS 150 por alteración de hábitat de Gomortega keule, Pitavia punctata y Citronella mucronata (obras a <30 m)",
+     "cita": "resultaría aplicable el PAS 150, permiso para la intervención de especies vegetales nativas... el cual no fue presentado por el titular."
+    }
+   ]
+  },
+  {
+   "titulo": "Fauna y despeje de cobertura arbórea",
+   "componente": "fauna",
+   "pregunta": "¿El despeje de cobertura arbórea se caracteriza en individuos, área basal y volumen?",
+   "que_revisar": "Caracterización del despeje: individuos, área basal y volumen.",
+   "senales_de_alerta": "Despeje sin caracterización o métricas incompletas.",
+   "normas": "Guía CONAF 2020",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con despeje de cobertura arbórea",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Caracterizar el despeje de 1,5 ha de bosque nativo de preservación (número de individuos, área basal, volumen/ha) y entregar base de datos.",
+     "cita": "realizará un \"despeje de cobertura arbórea en 1,5 ha de bosque nativo de preservación\"... no caracteriza en cuanto a número de individuos, área basal y volumen/ha"
+    }
+   ]
+  }
+ ],
+ "reglamento": {
+  "art": 150,
+  "nombre": "Permiso para la intervención de especies vegetales nativas clasificadas de conformidad con el artículo 37 de la Ley Nº 19.300, que formen parte de un bosque nativo, o alteración de su hábitat.",
+  "tipo": "mixto",
+  "organismo": "CONAF",
+  "norma_origen": "el artículo 19 de la Ley Nº 20.283, sobre recuperación del bosque nativo y fomento forestal",
+  "requisitos_otorgamiento": "que la intervención o alteración no amenace la continuidad de la especie a nivel de la cuenca o, excepcionalmente, fuera de ella, y que la intervención o alteración sea imprescindible",
+  "contenidos_tecnicos_formales": "a) Acreditación de las obras o actividades, para lo cual se deberá: a.1 Indicar que corresponde a fines de investigaciones científicas o sanitarios, o a.2 Indicar que corresponde a alguna de las actividades señaladas en el inciso cuarto del artículo 7º de la Ley Nº 20.283, acompañando la declaratoria de interés nacional señalada en el inciso final del artículo 19 de la Ley Nº 20.283. b) Justificación del carácter de imprescindible de la intervención o alteración. c) Indicación de las especies a ser afectadas, acompañando la información de su estado de conservación. d) Descripción de las áreas a intervenir incluyendo cartografía georreferenciada y número de individuos de cada especie a ser afectado. e) Informe de experto que señale las medidas para asegurar la continuidad de las especies con problemas de conservación afectadas. f) Antecedentes del o los predios objeto de intervención. g) Descripción de las obras asociadas a la intervención. h) Condiciones de la reforestación. i) Medidas de protección.",
+  "tramite_post_rca": "Autorización de intervención de especies vegetales en categoría (Ley 20.283, art. 19)",
+  "plazo_real_ref": "CONAF 2 a 5 meses, 45-50 % de rechazo (cnep2025)"
+ }
+}

@@ -1,0 +1,30 @@
+[Figura descrita por modelo de visión: 3.7 Hidrología_1_seia.pdf, página 20]
+TIPO: serie de tiempo / gráfico de líneas y gráfico de dispersión con línea de tendencia (dos paneles)
+
+TÍTULO Y NÚMERO:
+- Cabecera de página: "5158 EIA OPTIMIZACIÓN Y CONTINUIDAD OPERACIONAL MINERA CANDELARIA"
+- Figura 3.7-10: "Distribución de la Evaporación Media Mensual (1984-2016)"
+- Figura 3.7-11: "Gradiente de Evaporación Media Anual (1984-2016)"
+- Fuente en ambas figuras: "Elaboración HIDROMAS 2019, según información DGA-BNA y datos CCMC"
+- Número de página visible: 20
+
+EJES, ESCALAS Y UNIDADES:
+- Figura 3.7-10: eje x = meses Ene, Feb, Mar, Abr, May, Jun, Jul, Ago, Sep, Oct, Nov, Dic; eje y = "Evaporación [mm]", escala 0–450 mm en incrementos de 50 mm. Una sola escala vertical para todos los meses/estaciones.
+- Figura 3.7-11: eje x = "Altitud [msnm]", escala 0–1.800 msnm en incrementos de 200; eje y = "Evaporación [mm]", escala 0–4.500 mm en incrementos de 500. Los paneles usan escalas distintas: mensualidad en mm (0–450) frente a anual/gradiente (0–4.500).
+- Texto entre figuras: describe gradiente de evaporación media anual con altura/elevación; menciona aumento aproximado de 200 mm cada 100 m de altitud hasta ~1.600 msnm.
+
+LEYENDA Y SÍMBOLOS:
+- Figura 3.7-10: línea azul con marcadores = Iglesia Colorada; naranja = Lautaro Embalse; gris = Los Loros; verde = Mina El Bronce; rojo = Copiapó.
+- Figura 3.7-11: puntos azules etiquetados por estación; línea punteada azul como ajuste de tendencia; caja con ecuación y R².
+
+VALORES LEGIBLES:
+- Figura 3.7-10, valores aproximados por mes (mm): Iglesia Colorada ~390 (Ene), ~345 (Feb), ~345 (Mar), ~295 (Abr), ~270 (May), ~258 (Jun), ~245 (Jul), ~288 (Ago), ~300 (Sep), ~345 (Oct), ~368 (Nov), ~388 (Dic); Lautaro Embalse ~322, ~280, ~275, ~212, ~180, ~165, ~168, ~203, ~218, ~255, ~275, ~308; Los Loros ~345, ~282, ~262, ~188, ~158, ~125, ~145, ~182, ~225, ~255, ~275, ~312; Mina El Bronce ~260, ~222, ~205, ~155, ~120, ~108, ~112, ~132, ~162, ~205, ~220, ~240; Copiapó ~212, ~188, ~138, ~108, ~82, ~73, ~62, ~95, ~95, ~103, ~143, ~134.
+- Figura 3.7-11: Copiapó ≈ (380 msnm, 1.500 mm); Mina El Bronce ≈ (760 msnm, 2.120 mm); Los Loros ≈ (930 msnm, 2.770 mm); Lautaro Embalse ≈ (1.130 msnm, 2.820 mm); Iglesia Colorada ≈ (1.560 msnm, 3.850 mm). Ecuación visible: "y = 2,0315x + 693,62"; "R² = 0,9838".
+
+ANOMALÍAS:
+- No se observan normas, límites de referencia ni umbrales ambientales en ninguna figura; solo datos y ajuste estadístico.
+- Los dos paneles usan escalas verticales muy distintas (0–450 mm vs 0–4.500 mm); no deben compararse visualmente sin atender la escala.
+- La ecuación usa coma decimal ("2,0315x + 693,62") y R² = 0,9838; conviene verificar formato/redondeo antes de citar.
+- Los valores mensuales son aproximados por lectura de gráfico; no se aprecian tablas de datos subyacentes ni unidades alternativas.
+- El texto afirma aumento de ~200 mm cada 100 m hasta ~1.600 msnm, coherente cualitativamente con la figura 3.7-11, pero el ajuste lineal dado corresponde a todo el rango y no se especifica si el gradiente es constante o cambia por tramos.
+- No hay fechas fuera del rango 1984-2016 ni coordenadas georreferenciadas visibles; solo altitudes en msnm.

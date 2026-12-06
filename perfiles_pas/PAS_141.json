@@ -1,0 +1,776 @@
+{
+ "entidad": "PAS 141",
+ "estadisticas": {
+  "observaciones": 111,
+  "proyectos_con_observaciones": 7,
+  "proyectos_analizados": 30,
+  "obs_por_proyecto": 15.9,
+  "por_ronda": {
+   "1": 68,
+   "2": 29,
+   "3": 14
+  },
+  "gravedad": {
+   "alta": 27,
+   "media": 71,
+   "baja": 13
+  },
+  "pct_reiteracion": 16,
+  "componentes": [
+   [
+    "residuos_sustancias",
+    93
+   ],
+   [
+    "geologia_geomorfologia",
+    6
+   ],
+   [
+    "aguas_superficiales",
+    5
+   ],
+   [
+    "riesgos_naturales",
+    3
+   ],
+   [
+    "general",
+    2
+   ],
+   [
+    "hidrogeologia",
+    1
+   ],
+   [
+    "medio_humano",
+    1
+   ]
+  ],
+  "capitulos": [
+   [
+    "pas",
+    99
+   ],
+   [
+    "normativa",
+    10
+   ],
+   [
+    "descripcion_proyecto",
+    2
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    111
+   ]
+  ],
+  "normas": [
+   [
+    "PAS 141",
+    10
+   ],
+   [
+    "D.S. 189/2005",
+    10
+   ],
+   [
+    "DS 189/2005 art. 11",
+    5
+   ],
+   [
+    "DS 189/2005",
+    3
+   ],
+   [
+    "DS 189/2005 art. 9",
+    2
+   ],
+   [
+    "DS 189/2005 art. 34",
+    2
+   ],
+   [
+    "DS 189/2008",
+    2
+   ],
+   [
+    "DS 189/2008 art. 38",
+    2
+   ],
+   [
+    "Circular B32/N° 014 del MINSAL",
+    1
+   ],
+   [
+    "Circular B32/Nº 014 del MINSAL",
+    1
+   ],
+   [
+    "DS 189/08 art. 5, 6, 7",
+    1
+   ],
+   [
+    "DS 40/2012",
+    1
+   ]
+  ],
+  "obras": [
+   [
+    "relleno sanitario",
+    75
+   ],
+   [
+    "PAS 141 relleno sanitario",
+    6
+   ],
+   [
+    "PAS 141 cierre",
+    5
+   ],
+   [
+    "instalaciones",
+    2
+   ],
+   [
+    "balance hídrico relleno sanitario",
+    2
+   ],
+   [
+    "PAS 141 material cobertura",
+    2
+   ],
+   [
+    "PAS 141 impermeabilización",
+    2
+   ],
+   [
+    "material cobertura",
+    2
+   ],
+   [
+    "relleno sanitario y monorelleno",
+    1
+   ],
+   [
+    "PAS 141 población",
+    1
+   ],
+   [
+    "PAS 141 zona buffer",
+    1
+   ],
+   [
+    "PAS 141 emplazamiento",
+    1
+   ]
+  ],
+  "pas": [
+   [
+    "141",
+    111
+   ],
+   [
+    "140",
+    3
+   ],
+   [
+    "142",
+    2
+   ],
+   [
+    "126",
+    1
+   ],
+   [
+    "138",
+    1
+   ]
+  ]
+ },
+ "cobertura_pct": 100,
+ "checklist": [
+  {
+   "titulo": "Diseño de ingeniería y planos",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El relleno sanitario presenta diseño de ingeniería completo, planos, cortes, cotas y cuadro de superficies?",
+   "que_revisar": "Debe incluirse plano general con cuadro de superficie, planos de emplazamiento/planta, corte y cota final de celdas, detalle de impermeabilización y drenaje de lluvias, sección transversal con altura total, y diseño de ingeniería completo.",
+   "senales_de_alerta": "Ausencia de planos, cortes, cotas finales o cuadro de superficies.",
+   "normas": "DS 189/2005",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Rellenos sanitarios",
+   "observaciones": 16,
+   "proyectos": 5,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar diseño de ingeniería del relleno sanitario (planos, interceptación, impermeabilización, olores)",
+     "cita": "Del diseño de ingeniería debe presentar: Plano del área de emplazamiento... Diseño del sistema de interceptación perimetral..."
+    },
+    {
+     "proyecto": "Proyecto Minero Tovaku",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Complementar descripción del sitio, diseño de ingeniería, plan de operación y contingencias del relleno sanitario.",
+     "cita": "De los antecedentes presentados, estos carecen de la siguiente información mínima..."
+    },
+    {
+     "proyecto": "Proyecto Minero Tovaku",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Complementar diseño ingeniería: planos, impermeabilización, lixiviados, escorrentías, capacidad máxima.",
+     "cita": "Diseño de ingeniería - Plano del área de emplazamiento del relleno sanitario... Capacidad máxima de recepción de residuos del sitio"
+    }
+   ]
+  },
+  {
+   "titulo": "Emplazamiento y requisitos DS 189/2005",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿El relleno sanitario cumple los requisitos de emplazamiento de DS 189/2005 (distancias, buffer, geotécnicos, remociones, informe técnico)?",
+   "que_revisar": "Debe presentarse informe técnico que avale la instalación (Art. 11 DS 189), planos de emplazamiento, estudios geológicos, distancias de seguridad (300 m), buffer de seguridad (Art. 9), pozos de monitoreo aguas arriba, y descarte de remociones de detritos y masa.",
+   "senales_de_alerta": "Falta de informe técnico de emplazamiento, ausencia de distancias/buffer, o no verificación de remociones o niveles freáticos.",
+   "normas": "DS 189/2005 (Art. 9, 11, 20); guía de emplazamiento de rellenos",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Rellenos sanitarios y rellenos de residuos en minería",
+   "observaciones": 13,
+   "proyectos": 5,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Complementar antecedentes de emplazamiento del relleno sanitario (planos, estudios, distancias)",
+     "cita": "De lo descrito en literal a), el titular debe complementar con los siguientes antecedentes: Plano cartográfico... Estudio geológico..."
+    },
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Analizar cumplimiento de requisitos de emplazamiento del relleno sanitario.",
+     "cita": "El titular deberá analizar el cumplimiento de los requisitos de emplazamiento establecidos en el art. 11 del DS 189/2005..."
+    },
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar antecedentes de cumplimiento de art. 11 letra b DS 189/2005.",
+     "cita": "El titular deberá presentar antecedentes que permitan verificar el cumplimiento del requisito de emplazamiento establecido en el art. 11 letra b. del DS 189/2005..."
+    }
+   ]
+  },
+  {
+   "titulo": "Otros aspectos menores",
+   "componente": "general",
+   "pregunta": "¿El proyecto describe otros aspectos menores (alcance del PAS, limpieza de camiones, unidades/equipos, letreo, aguas servidas, uso/destino, baños)?",
+   "que_revisar": "Debe describirse el alcance del PAS (ampliación vs. construcción), lugar de limpieza de camiones, unidades y equipos para manejo de residuos, letreo de acceso, disposición de aguas servidas, uso/destino del relleno y baños para operadores.",
+   "senales_de_alerta": "Alcance del PAS ambiguo, limpieza de camiones no descrita, o instalaciones menores ausentes.",
+   "normas": "",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Rellenos sanitarios",
+   "observaciones": 8,
+   "proyectos": 5,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "PAS 141 solo para ampliación del relleno sanitario; no incluir cubetas de disposición final (PAS 140).",
+     "cita": "el presente PAS debe ser solicitado sólo para la ampliación del relleno sanitario, por tanto, no debe considerar e incluir la información de la construcción y habilitación de las cubetas que serán utilizadas para la disposición final de res"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar a qué corresponden el relleno sanitario y el monorelleno de lodos y evaluar si deben incluirse en los permisos 126 y 141 del DS 40/2012.",
+     "cita": "se deberá aclarar a qué corresponden estas obras, adjuntando una descripción detallada de las mismas, y en función de ello, evaluar si corresponde incluirlas en los permisos 126 y 141 del DS 40/2012."
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar sistema de disposición de aguas servidas de las instalaciones sanitarias del relleno.",
+     "cita": "Se solicita al titular sistema de disposición de aguas servidas de las instalaciones sanitarias del relleno."
+    }
+   ]
+  },
+  {
+   "titulo": "Frente de trabajo, celdas y vida útil",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El relleno sanitario describe frente de trabajo, método de construcción, programa de avance y vida útil de cada celda?",
+   "que_revisar": "Debe describirse ancho del frente de trabajo, características/dimensiones, método de construcción de celdas, programa de avance mensual y frentes de trabajo, vida útil de cada celda, número de celdas consistente, y sector de disposición final en eventos extremos.",
+   "senales_de_alerta": "Frente de trabajo sin dimensiones, celdas inconsistentes o vida útil no determinada.",
+   "normas": "DS 189/2005",
+   "gravedad_tipica": "media",
+   "aplica_a": "Rellenos sanitarios",
+   "observaciones": 11,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar si se proyecta sobre-celda de 9.700 m³ sobre cada celda o sobre las 8 celdas una vez cerradas; graficarlo en planos.",
+     "cita": "se solicita al proponente aclarar si se proyecta construir una sobrecelda de 9.700 m³ sobre cada una de las 8 celdas de disposición del relleno, o si ésta se construirá sobre las 8 celdas del relleno, una vez que éstas se hayan cerrado."
+    },
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Describir método de construcción de celdas, programa de avance y frente de trabajo.",
+     "cita": "Se solicita al titular describir el método de construcción de las celdas, el programa de avance mensual y el frente de trabajo..."
+    },
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Describir método de construcción de celdas, programa de avance mensual y frentes de trabajo, incluyendo descarga de camiones y maquinaria pesada.",
+     "cita": "describir método de construcción de celdas, el programa de avance mensual y frentes de trabajo, incluyendo las operaciones de descarga de camiones y trabajo de maquinaria pesada (art. 34 del D.S. N° 189/2005)"
+    }
+   ]
+  },
+  {
+   "titulo": "Balance hídrico y manejo de lixiviados",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El balance hídrico del relleno sanitario está corregido y justifica el sistema de manejo de lixiviados, con precipitaciones representativas?",
+   "que_revisar": "Debe presentarse balance hídrico consistente con tablas de registro, estimación de generación de lixiviados, sistema de manejo de líquidos percolados (incluyendo reinyección y acumulación de emergencia) y justificación del manejo incluso si la generación es baja.",
+   "senales_de_alerta": "Precipitaciones no representativas, balance hídrico inconsistente, o ausencia de sistema de manejo de lixiviados.",
+   "normas": "DS 189/2005; guía de balance hídrico para rellenos sanitarios",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Rellenos sanitarios y rellenos de residuos",
+   "observaciones": 10,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar todos los antecedentes del PAS 141, balance hídrico que demuestre ausencia de lixiviados e población proyectada.",
+     "cita": "deberá presentar todos los antecedentes técnicos y formales del presente PAS para su evaluación, además de incorporar el balance hídrico que demuestre que no existirá generación de lixiviados e indicar la población proyectada."
+    },
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Corregir balance hídrico y justificar técnicamente si el relleno requiere sistema de manejo de líquidos lixiviados.",
+     "cita": "En caso que corresponda, el proponente deberá corregir el balance hídrico y en función de ello justificar técnicamente si el relleno requiere o no de un sistema de manejo de líquidos lixiviados."
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Implementar sistema de manejo de lixiviado",
+     "cita": "En relación con lo informado Apéndice 4, Anexo 6-8: Cálculo de Lixiviado y biogás y datos de precipitación informados, se requiere se implemente sistema de manejo de lixiviado."
+    }
+   ]
+  },
+  {
+   "titulo": "Plan de operación, cierre y monitoreo",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El plan de operación y cierre del relleno sanitario cumple la normativa vigente (Art. 54/55 DS 189) y considera biogás y lixiviado?",
+   "que_revisar": "Debe describirse plan de operación, plan de cierre con cumplimiento de Art. 54/55 DS 189/2005, frecuencia y parámetros de monitoreo, acciones ante aumentos, y manejo de biogás/lixiviado en fase de cierre.",
+   "senales_de_alerta": "Cierre sin Art. 54/55, monitoreo sin parámetros, o ausencia de manejo de biogás/lixiviado en cierre.",
+   "normas": "DS 189/2005 (Art. 54, 55)",
+   "gravedad_tipica": "media",
+   "aplica_a": "Rellenos sanitarios",
+   "observaciones": 9,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar horario, método de construcción de celdas, programa de avance, compactación y medidas de control",
+     "cita": "Del plan de operación, debe indicar horario de funcionamiento; método de construcción de las celdas; programa de avance mensual..."
+    },
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar plan de cierre del relleno sanitario (mínimo 20 años)",
+     "cita": "Debe presentar plan de cierre del relleno sanitario el que debe contener al menos lo siguiente..."
+    },
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Complementar plan de cierre con requisitos art. 54 DS 189/2005.",
+     "cita": "Se deberá complementar el plan de cierre propuesto, incluyendo los requisitos indicados en art. 54 del DS 189/2005."
+    }
+   ]
+  },
+  {
+   "titulo": "Antecedentes técnicos y formales PAS 141",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El PAS 141 cuenta con todos los antecedentes técnicos y formales requeridos por la autoridad sanitaria y está incorporado en los permisos sectoriales correspondientes?",
+   "que_revisar": "El EIA/DIA debe acreditar la presentación de los antecedentes técnicos y formales solicitados por la autoridad sanitaria (Circular B32/014 y pronunciamientos previos), con informes técnicos elaborados por profesionales idóneos, y demostrar que el PAS está incorporado en los permisos sectoriales por cada instalación.",
+   "senales_de_alerta": "Ausencia de antecedentes sanitarios, informes técnicos sin profesionales idóneos, o PAS no acreditado en los permisos sectoriales.",
+   "normas": "Circular B32/014; DS 189/2005; pronunciamientos previos de la autoridad sanitaria",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Rellenos sanitarios y PAS sectoriales en minería",
+   "observaciones": 6,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar todos los antecedentes técnicos y formales del PAS 141 solicitados en el Oficio N°0901 y Circular B32/N° 014.",
+     "cita": "se reitera al titular presentar todos los antecedentes técnicos y formales del presente PAS solicitados en el Oficio N°0901... y en concordancia con la Circular B32/N° 014 del 06.11.2020 del MINSAL..."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Presentar antecedentes técnicos y formales del PAS 141 solicitados en Oficios 0901/2023 y 0478/2024, Circular B32/014 y DS 189/08.",
+     "cita": "Se reitera nuevamente al titular que debe presentar todos los antecedentes técnicos y formales del presente PAS solicitados en el Oficio Nº 0901/2023 y 0478/2024, de pronunciamientos al EIA por parte de esta Autoridad Sanitaria y en concord"
+    },
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar antecedentes de numerales 1.4 a 1.8 del ORD. N° 345 para PAS 140, 141 y 142",
+     "cita": "Se reitera al titular presentar todos los antecedentes indicados en los numerales 1.4 al 1.8 del ORD. N° 345... debiendo incorporarlos en los permisos sectoriales respectivos."
+    }
+   ]
+  },
+  {
+   "titulo": "Material de cobertura y acopio",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El material de cobertura acredita conductividad hidráulica, disponibilidad y procedencia, y está dentro de los deslindes?",
+   "que_revisar": "Debe indicarse requerimiento, disponibilidad y procedencia del material de cobertura, su coeficiente de conductividad hidráulica, y que el acopio está dentro de los deslindes y es suficiente.",
+   "senales_de_alerta": "Material de cobertura sin acreditación técnica o acopio fuera de deslindes.",
+   "normas": "DS 189/2005 (Art. 54/55)",
+   "gravedad_tipica": "media",
+   "aplica_a": "Rellenos sanitarios",
+   "observaciones": 6,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Estimar requerimiento, características y conductividad hidráulica del material de cobertura.",
+     "cita": "Respecto del material de cobertura se solicita al titular presentar una estimación del requerimiento..."
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar requerimiento por fase, características, disponibilidad y procedencia del material de cobertura y coeficiente de conductividad hidráulica.",
+     "cita": "Se solicita al titular, indicar el requerimiento por fase, sus características, disponibilidad y procedencia del material de cobertura. Además de precisar el coeficiente de conductividad hidráulica."
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Detallar ubicación del sector de acopio de material de cobertura dentro de los deslindes y garantizar suficiente material para vida útil.",
+     "cita": "Se solicita detallar la ubicación del sector de acopio de material de cobertura, el que debe estar dentro de los deslindes del sitio donde se ubicara el relleno... Además debe garantizar que contará con suficiente material para toda la vida"
+    }
+   ]
+  },
+  {
+   "titulo": "Plan de contingencias y comunicación",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El plan de contingencias contempla incendio, afectación de cobertura, vías de comunicación y eventos extremos?",
+   "que_revisar": "Debe describirse acciones ante contingencias identificadas, sistema de extinción/control de incendio, vías de comunicación con autoridades, sector de disposición en eventos extremos y mantención del sistema de interceptación perimetral.",
+   "senales_de_alerta": "Contingencias genéricas sin acciones concretas o sin sistema de extinción.",
+   "normas": "DS 189/2005; normas de seguridad y contingencia",
+   "gravedad_tipica": "media",
+   "aplica_a": "Rellenos sanitarios",
+   "observaciones": 6,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar descripción del sector para disposición final en episodios meteorológicos extremos.",
+     "cita": "El titular deberá presentar una descripción del sector que se habilitará para la disposición final de residuos durante episodios meteorológicos extremos."
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Complementar plan de contingencia con acciones para abordar las contingencias identificadas.",
+     "cita": "Se solicita complementar con las acciones que permitan abordar las contingencias identificadas."
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar sistema de extinción y control en caso de incendio.",
+     "cita": "Se solicita al titular señalar sistema de extinción y control en caso de incendio."
+    }
+   ]
+  },
+  {
+   "titulo": "Cobertura final, altura máxima y biogás",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El relleno sanitario garantiza altura máxima, cobertura final y manejo de biogás?",
+   "que_revisar": "Debe garantizarse altura máxima del relleno, manejo de biogás, cobertura final ajustada a normativa sanitaria vigente y acciones ante afectación de la cobertura final.",
+   "senales_de_alerta": "Altura máxima no garantizada, cobertura final sin normativa o biogás no considerado.",
+   "normas": "DS 189/2005",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Rellenos sanitarios",
+   "observaciones": 3,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Garantizar altura máxima 5,5 m o considerar sistema de manejo de biogás",
+     "cita": "Debe describir cómo garantizará que la altura máxima del relleno sanitario sea 5,5 metros, en caso contrario, debe considerar el sistema de manejo de biogás..."
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Complementar plan de cierre con acciones en caso de afectación de la cobertura final del relleno.",
+     "cita": "Se solicita complementar con las acciones a realizar en caso de verifique que ha sido afectada la cobertura final del relleno."
+    },
+    {
+     "proyecto": "Proyecto Minero Tovaku",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ajustar tipos de cobertura a normativa sanitaria vigente para cobertura final.",
+     "cita": "De los tipos de cobertura señalados en numeral 1.4.3.5. y en plan de cierre... se debe ajustar a lo establecido en normativa sanitaria vigente..."
+    }
+   ]
+  },
+  {
+   "titulo": "Escorrentías e intercepción perimetral",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El relleno sanitario cuenta con sistema de intercepción perimetral de escorrentías superficiales con periodo de retorno ≥100 años?",
+   "que_revisar": "Debe identificarse cursos de agua cercanos, describirse canales perimetrales, sistema de interceptación perimetral y acreditarse periodo de retorno no inferior a 100 años.",
+   "senales_de_alerta": "Ausencia de canales perimetrales o intercepción sin acreditación técnica de periodo de retorno.",
+   "normas": "DS 189/2005; guía de drenaje superficial",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Rellenos sanitarios",
+   "observaciones": 6,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Implementar sistema de interceptación perimetral de escorrentías superficiales (Art. 13 DS 189); no aceptable prescindir.",
+     "cita": "El titular señala en la pág. Nº 50 del PAS... Al respecto indicar que no aceptable prescindir de dicho requerimiento... por lo que debe implementar sistema de interceptación perimetral de escorrentías superficiales y dar cumplimiento al Art"
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Implementar sistema de intercepción perimetral de escorrentías superficiales",
+     "cita": "se reitera al titular implementar sistema de intercepción perimetral de escorrentías superficiales, presentando los planos longitudinales, y transversales para su clara visualización."
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Acreditar con antecedentes técnicos periodo de retorno no inferior a 100 años para intercepción de escorrentías.",
+     "cita": "El sistema de intercepción de escorrentías superficiales, con el que contará, no garantiza un periodo de retorno no inferior a 100 años, lo propuesto no lo acredita con antecedentes técnicos."
+    }
+   ]
+  },
+  {
+   "titulo": "Generación de residuos, población y registro",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El EIA presenta proyección de población atendida, tasa de generación de residuos y registro de tipo, cantidad y origen?",
+   "que_revisar": "Debe presentarse proyección de población atendida por año, tasa de generación consistente, tabla de proyección de generación de residuos, registro de ingreso (tipo, cantidad, origen) y especificación de residuos dispuestos como envases de líquidos.",
+   "senales_de_alerta": "Población/tasa inconsistente, tabla de generación incompleta o registro sin tipo/cantidad/origen.",
+   "normas": "DS 189/2005",
+   "gravedad_tipica": "media",
+   "aplica_a": "Rellenos sanitarios",
+   "observaciones": 6,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Especificar tipo de residuos 'envases de líquidos' y prohibición de disposición de líquidos.",
+     "cita": "Se deberá especificar a qué tipo de residuos corresponden los denominados 'envases de líquidos'..."
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Corregir población a servir (1200 vs 4000) y tasa de generación, consistente con descripción de proyecto.",
+     "cita": "Se solicita presentar la proyección de la población atendida. Se solicita al titular corregir la población a servir y la tasa de generación, por cuanto se indica una población de 1200 y en página 57 se indica una población de 4000."
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Complementar registro de ingreso de residuos indicando tipo, cantidad y origen.",
+     "cita": "Se solicita al titular complementar el registro de ingreso de residuos, indicando tipo de residuos, cantidad y origen."
+    }
+   ]
+  },
+  {
+   "titulo": "Impermeabilización y conductividad hidráulica",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿El sistema de impermeabilización del relleno sanitario está descrito detalladamente y cumple la normativa de conductividad hidráulica?",
+   "que_revisar": "Debe describirse el sistema de impermeabilización (geomembranas, capas, drenaje), su conductividad hidráulica y el cumplimiento de DS 189/2005, con planos de corte/detalle.",
+   "senales_de_alerta": "Impermeabilización genérica, sin valores de conductividad, o sin planos de detalle.",
+   "normas": "DS 189/2005 (Art. 20 lit. c)",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Rellenos sanitarios",
+   "observaciones": 5,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Incluir descripción detallada del sistema de impermeabilización del relleno sanitario conforme a DS 189/2005.",
+     "cita": "se reitera al proponente que deberá incluir una descripción detallada del sistema de impermeabilización considerado en el relleno sanitario..."
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Reevaluar sistema de impermeabilización (Art. 20 literal c)",
+     "cita": "El sistema de impermeabilización propuesto no garantiza el cumplimiento al Art. 20, literal c), referido al sistema de impermeabilización y conductividad hidráulica del suelo, por lo que se solicita reevaluar propuesta."
+    },
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar descripción detallada del sistema de impermeabilización.",
+     "cita": "Se deberá presentar una descripción detallada del sistema de impermeabilización proyectado..."
+    }
+   ]
+  },
+  {
+   "titulo": "Control operacional y monitoreo de relleno",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El relleno sanitario describe control operacional y monitoreo sin personal permanente?",
+   "que_revisar": "Debe describirse control operacional (sin personal permanente), plan de contingencia para operación sin personal, frecuencia y parámetros de monitoreo y medidas ante aumentos.",
+   "senales_de_alerta": "Operación sin personal sin plan de control o monitoreo sin parámetros definidos.",
+   "normas": "DS 189/2005",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Rellenos sanitarios",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Complementar frecuencia y parámetros de monitoreo y medidas ante aumentos",
+     "cita": "Del plan de monitoreo y control debe complementar indicando frecuencia y parámetros considerados en el monitoreo..."
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Describir medidas y procedimientos para control operacional del relleno sanitario sin personal permanente.",
+     "cita": "El proponente deberá describir las medidas y procedimientos que adoptará para mantener control operacional del relleno sanitario, toda vez que éste indica que esta instalación no contará con personal permanente (4.2, anexo 9.10 B)."
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Precisar cómo se incorpora la condición de operación sin personal permanente en el plan de contingencia y emergencias.",
+     "cita": "Asimismo, se deberá precisar cómo se incorpora esta condición de operación en el plan de contingencia y emergencias, incluido en el Anexo 9.10 C..."
+    }
+   ]
+  },
+  {
+   "titulo": "Pesaje de residuos",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El relleno sanitario cuenta con sistema de pesaje de los residuos que se disponen?",
+   "que_revisar": "Debe indicarse el sistema de pesaje (báscula o método alternativo sin báscula) y su funcionamiento.",
+   "senales_de_alerta": "Ausencia de sistema de pesaje o método alternativo sin descripción.",
+   "normas": "DS 189/2005",
+   "gravedad_tipica": "media",
+   "aplica_a": "Rellenos sanitarios",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar cómo se determinará el pesaje de residuos (sin báscula).",
+     "cita": "Dado que no contara con báscula de pesaje, el titular deberá señalar como determinara el pesaje de los residuos que se dispondrán en el sitio de disposición final de RSD."
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Incluir sistema de pesaje de RSD para determinar volúmenes ingresados.",
+     "cita": "No cuenta con un sistema de pesaje de los RSD que se dispondrán en el relleno sanitario, para la correcta determinación de los volúmenes ingresados, que está directamente relacionado a la vida útil de cada celda."
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Incluir sistema de pesaje de RSD.",
+     "cita": "No cuenta con un sistema de pesaje de los RSD que se dispondrán en el relleno sanitario, para la correcta determinación de los volúmenes ingresados, que está directamente relacionado a la vida útil de cada celda."
+    }
+   ]
+  }
+ ],
+ "reglamento": {
+  "art": 141,
+  "nombre": "Permiso para la construcción, reparación, modificación y ampliación de relleno sanitario.",
+  "tipo": "mixto",
+  "organismo": "SEREMI Salud",
+  "norma_origen": "el artículo 5° del Decreto Supremo Nº 189, de 2005, del Ministerio de Salud, Reglamento sobre condiciones sanitarias y de seguridad básicas en los rellenos sanitarios",
+  "requisitos_otorgamiento": "que la instalación de relleno sanitario no cause problemas que afecten la salud, bienestar o seguridad de la población",
+  "contenidos_tecnicos_formales": "a) Descripción del sitio. b) Diseño de ingeniería. c) Plan de operación. d) Plan de contingencias. e) Plan de cierre. f) Plan de monitoreo y control.",
+  "tramite_post_rca": "Autorización sanitaria de relleno sanitario",
+  "plazo_real_ref": null
+ }
+}

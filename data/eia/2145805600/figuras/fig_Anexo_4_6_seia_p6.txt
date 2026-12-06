@@ -1,0 +1,26 @@
+[Figura descrita por modelo de visión: Anexo 4.6_seia.pdf, página 6]
+TIPO: mapa (imagen satelital con inset de localización)
+
+TÍTULO Y NÚMERO: “Figura 1. Ubicación espacial de puntos de muestreo de plancton en Puerto Punta Padrones. Coordenadas UTM. Datum WGS84 H19S. Elaboración propia.”
+
+EJES, ESCALAS Y UNIDADES:
+- Panel principal (imagen satelital): ejes UTM sin rótulo explícito en los bordes; marcas superiores e inferiores de este: 317.300, 317.400, 317.500, 317.600; marcas laterales izquierda/derecha de norte: 7.006.600 (arriba), 7.006.500 (medio), 7.006.400 (abajo). Caption indica coordenadas UTM, Datum WGS84 H19S. Escala gráfica en metros con marcas 0, 15, 30, 60, 90, 120; flecha de norte con “N”.
+- Panel inset derecho: mapa de Chile en gris con una región resaltada en verde y un punto rojo; sin ejes, sin escala, sin unidades ni rótulos visibles.
+
+LEYENDA Y SÍMBOLOS:
+- Caja “LEYENDA” con título “Estacion”: punto amarillo = “Muelle”; punto naranja = “Sentina”.
+- En el inset no hay leyenda visible; la región verde y el punto rojo no están identificados.
+
+VALORES LEGIBLES:
+- Coordenadas/ticks: este 317.300–317.600; norte 7.006.400–7.006.600.
+- Escala gráfica: 0–120 metros.
+- Dos puntos etiquetados: “Muelle” (amarillo) sobre/junto a la espiga/muelle; “Sentina” (naranja) sobre el área terrestre/costera. No se leen coordenadas numéricas exactas de los puntos.
+- Inset: Chile con una zona verde y un punto rojo, sin valores legibles.
+
+ANOMALÍAS:
+- Los ejes del panel principal no llevan rótulo de unidades (“m E” / “m N”) aunque el caption indica UTM WGS84 H19S.
+- La escala gráfica usa marcas irregulares (0, 15, 30, 60, 90, 120); no se verifica si la barra está correctamente graduada.
+- El inset no tiene escala, coordenadas, leyenda ni identificación de la región verde o del punto rojo.
+- Los puntos no tienen coordenadas numéricas legibles; solo posiciones relativas.
+- El texto previo menciona “sentina de la toma de agua de la planta desaladora”, pero la figura solo etiqueta “Sentina” y “Muelle”, sin confirmar que correspondan exactamente a esa instalación.
+- No hay norma, límite de referencia ni valores de concentración/abundancia en la figura.

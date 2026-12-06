@@ -1,0 +1,35 @@
+[Figura descrita por modelo de visión: Anx_10.13.1_PAS_157_Canal_de_Contorno_Botadero_Sur.bid.pdf, página 50]
+TIPO: tabla en imagen y gráfico de líneas (análisis de frecuencia); no es un mapa ni un corte/perfil.
+
+TÍTULO Y NÚMERO: Tabla 3.5. “Resumen de resultados análisis de frecuencia [1958-2017]”; Figura 3.6. “Análisis de frecuencia Estaciones Meteorológicas [1958-2017]”. En el gráfico, título interior: “Precipitación Máxima Anual en 24 h [1958 - 2017]”. Pie de página visible: www.icass.cl y página 13.
+
+EJES, ESCALAS Y UNIDADES:
+- Tabla: columnas de “Precipitación Máxima Anual en 24 Horas (mm)” para Almendral, Monte Grande, Vicuña (INIA), Huanta y Rivadavia; filas “Período de Retorno (años)” = 2, 5, 10, 20, 25, 50, 100; además filas χ2(calculado)=, χ2(0,05)= y Test.
+- Gráfico: eje Y “Precipitación máx anual en 24 h [mm]”, escala 0,0 a 120,0 con marcas cada 20; eje X “Periodo de retorno (T=Años)”, escala 0 a 120 con marcas cada 20. Un solo panel; no hay paneles con escalas distintas.
+
+LEYENDA Y SÍMBOLOS:
+- Gráfico: Almendral (azul claro), Monte Grande (naranja), Vicuña (INIA) (gris), Huanta (amarillo), Rivadavia (azul/morado oscuro). Marcadores circulares con líneas.
+- Tabla: sin leyenda gráfica; usa columnas de estaciones.
+
+VALORES LEGIBLES:
+Tabla 3.5:
+- T=2: Almendral 27,6; Monte Grande 21,9; Vicuña (INIA) 27,9; Huanta 16,8; Rivadavia 27,1
+- T=5: Almendral 44,8; Monte Grande 40,9; Vicuña (INIA) 46,4; Huanta 30,4; Rivadavia 45,6
+- T=10: Almendral 56,1; Monte Grande 53,3; Vicuña (INIA) 58,6; Huanta 41,5; Rivadavia 57,9
+- T=20: Almendral 67,1; Monte Grande 65,3; Vicuña (INIA) 70,4; Huanta 53,6; Rivadavia 69,7
+- T=25: Almendral 70,5; Monte Grande 69,1; Vicuña (INIA) 74,1; Huanta 57,8; Rivadavia 73,5
+- T=50: Almendral 81,2; Monte Grande 80,7; Vicuña (INIA) 85,6; Huanta 71,6; Rivadavia 85,0
+- T=100: Almendral 91,8; Monte Grande 92,3; Vicuña (INIA) 97,0; Huanta 86,8; Rivadavia 96,4
+- χ2(calculado)=: Almendral 2,64; Monte Grande 4,72; Vicuña (INIA) 2,13; Huanta 2,57; Rivadavia 1,28
+- χ2(0,05)=: 5,99 para todas las estaciones
+- Test: Aceptado para todas las estaciones
+Gráfico: puntos aproximados coherentes con la tabla; extremo derecho cerca de T=100: Huanta ~86–87 mm, Monte Grande ~92 mm, Almendral/Rivadavia ~96–97 mm; no hay etiquetas numéricas en los puntos.
+
+ANOMALÍAS:
+- La leyenda incluye Vicuña (INIA) en gris, pero no se distingue una serie gris visible en el gráfico; puede estar oculta/solapada o ausente visualmente, aunque la tabla reporta valores.
+- Las series Almendral y Rivadavia aparecen muy próximas/solapadas en el gráfico; no se distinguen con claridad todos los puntos.
+- No hay rótulos de unidades en la leyenda; unidades solo en ejes/tabla.
+- No hay valores numéricos anotados sobre los puntos del gráfico; solo lectura visual aproximada.
+- El umbral χ2(0,05)=5,99 es idéntico para todas las estaciones, lo cual es esperable por el mismo nivel de significancia, pero no se indica la distribución o hipótesis de referencia.
+- No se observan fechas o coordenadas de estaciones en la página; el período [1958-2017] aparece en títulos, no como eje temporal.
+- Sin escala inconsistente entre paneles: un solo gráfico con escala única; la tabla y el gráfico son consistentes en magnitudes principales.

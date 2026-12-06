@@ -1,0 +1,20 @@
+[Figura descrita por modelo de visión: Anexo 4.5_seia.pdf, página 25]
+TIPO: mapa/ortomosaico con detalle + perfil/corte transversal (figura compuesta); no es diagrama de Stiff/Piper ni gráfico de dispersión.
+TÍTULO Y NÚMERO: “Figura 4-4” (caption: “Figura 4-4: verano; contornos de exceso de salinidad para las condiciones marinas más críticas…”).
+EJES, ESCALAS Y UNIDADES:
+- Panel superior izquierdo (mapa general): ejes en [m]; eje vertical con ticks 7006000, 7006200, 7006400, 7006600, 7006800, 7007000, 7007200; eje horizontal con ticks legibles 317500 y 318000; etiquetas [m] arriba-izquierda y abajo-derecha.
+- Panel superior derecho (detalle): ejes en [m]; eje vertical con ticks 7006300, 7006350, 7006400, 7006450, 7006500, 7006550, 7006600, 7006650, 7006700; eje horizontal con ticks 317600, 317700, 317800, 317900; etiquetas [m] arriba-izquierda y abajo-derecha. Escalas distintas al panel izquierdo.
+- Panel inferior (corte): eje vertical [m] con ticks 0, -5, -10, -15, -20, -25, -30, -35, -40, -45; eje horizontal [m] con ticks 0, 50, 100, 150, 200, 250, 300, 350. La caption indica que escala vertical y horizontal son diferentes.
+LEYENDA Y SÍMBOLOS:
+- Leyenda solo asociada al corte: “Exceso Salinidad [%]”; categorías: Above 9, 8-9, 7-8, 6-7, 5-6, Below 5, Undefined Value (grises/rojos/rosas; “Below 5” aparece como caja clara/blanca y “Undefined Value” como gris).
+- En mapas: texto verde “Captacion” con punto verde; rectángulo magenta “Detalle”; curva roja discontinua con flechas; mancha/contorno rojo/rosa sin etiqueta numérica.
+- Corte: caja con texto “Seccion A-A”; relleno gris del perfil; contornos rojos/rosas cerca del extremo izquierdo; flecha/marca pequeña cerca de x≈50, y≈-25.
+VALORES LEGIBLES:
+- Coordenadas/ticks como arriba; en el corte, el perfil gris baja aproximadamente de y≈-18 en x=0 a y≈-45 en x≈350; contornos rojos/rosas concentrados en x≈15-45, y≈-18 a -25.
+- Texto visible: “Captacion”, “Detalle”, “Seccion A-A”, “Exceso Salinidad [%]”, categorías de leyenda, caption completa y pie de página: “MINERA CANDELARIA”, “Proyecto Ampliación Planta Desalinizadora”, “Estudio de dilución CZ196-1-RP-CE-001-R2”, “Pág. 21 / 24”, “Documento impreso no controlado”.
+ANOMALÍAS:
+- Escalas y rangos distintos entre mapa general y detalle; corte con escalas vertical/horizontal diferentes (explícito en caption).
+- Los mapas no muestran leyenda de contornos ni valores numéricos de exceso de salinidad; solo el corte tiene leyenda.
+- No hay escala gráfica, norte, unidades de salinidad en los mapas ni línea/límite de referencia; no se leen concentraciones absolutas ni coordenadas de puntos concretos más allá de ticks.
+- Texto verde superior del panel derecho ilegible/parcialmente borroso; flechas y contornos sin etiquetas.
+- Pie/caption indican “verano” y “condiciones marinas más críticas”, pero la página no muestra fecha ni parámetros de simulación; no hay valores fuera de rango legibles.

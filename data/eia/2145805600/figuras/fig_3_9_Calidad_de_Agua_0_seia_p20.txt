@@ -1,0 +1,16 @@
+[Figura descrita por modelo de visión: 3.9 Calidad de Agua_0_seia.pdf, página 20]
+TIPO: figura compuesta con tabla resumen y paneles de variación espacial y temporal (boxplots + serie temporal)
+TÍTULO Y NÚMERO: “Figura 3.9.6: Variación Espacial y Temporal de la Temperatura en Sector Quebrada de Nantoco”; encabezado de página “5158 EIA OPTIMIZACIÓN Y CONTINUIDAD OPERACIONAL MINERA CANDELARIA”; sección “b. Temperatura”; fuente “Elaboración HIDROMAS 2019”; página 20.
+EJES, ESCALAS Y UNIDADES:
+- Panel a) “Variación Espacial”: eje vertical “Temperatura (°C)”, marcas 0, 5, 10, 15, 20, 25; eje horizontal categórico con tres categorías “WM4”, “WM16”, “WM15” (orden distinto al de la tabla). Sin unidades adicionales en el eje x.
+- Panel b) “Tabla Resumen”: columnas ID, MIN (°C), P25 (°C), P50 (°C), P75 (°C), MAX (°C).
+- Panel c) “Variación Temporal”: eje vertical “Temperatura (°C)”, marcas 0, 5, 10, 15, 20, 25; eje horizontal “Fecha de Muestreo”, marcas 2013, 2014, 2015, 2016, 2017, 2018, 2019.
+- Escalas: panel a y panel c usan la misma escala vertical 0–25 °C; panel c usa eje temporal 2013–2019 aunque los datos visibles solo aparecen hacia 2018–2019.
+LEYENDA Y SÍMBOLOS: “Simbología Temporal”: Pozo B1 = círculo azul; WM4 = triángulo verde claro; WM15 = cuadrado naranja; WM16 = rombo marrón. En panel a hay cajas/bigotes horizontales con marca azul central, sin leyenda separada para esos símbolos.
+VALORES LEGIBLES:
+Tabla resumen (valores tal como aparecen, con coma decimal):
+- WM4: MIN 21,200; P25 22,700; P50 22,800; P75 23,215; MAX 23,840 (°C)
+- WM15: MIN 21,600; P25 22,100; P50 22,650; P75 23,210; MAX 23,430 (°C)
+- WM16: MIN 22,100; P25 22,200; P50 22,500; P75 22,800; MAX 24,900 (°C)
+Panel c: nube de puntos entre 2018 y 2019, aproximadamente entre 21 y 25 °C; rombos marrones (WM16) cerca de 24–25 °C y de ~22 °C; triángulos verdes (WM4) y cuadrados naranjas (WM15) mayormente en ~21–23 °C. Línea vertical azul discontinua alrededor de 2015, rotulada verticalmente “RCA 13/2015”. No se leen coordenadas ni fechas exactas de cada punto.
+ANOMALÍAS: eje temporal 2013–2019 con datos solo desde finales de 2017, coherente con el texto pero con gran área vacía; línea “RCA 13/2015” ubicada en ~2015 sin datos asociados; orden de categorías en panel a (WM4, WM16, WM15) difiere del orden de filas en la tabla (WM4, WM15, WM16); Pozo B1 aparece en la leyenda pero no se observan puntos azules en panel c; sin norma, límite de referencia ni umbral de temperatura; no se leen valores exactos de los boxplots ni de los puntos temporales más allá de la tabla y la escala visual; el texto afirma registros “solo desde finales de 2017” y rango 21–25 °C, consistente con la tabla.

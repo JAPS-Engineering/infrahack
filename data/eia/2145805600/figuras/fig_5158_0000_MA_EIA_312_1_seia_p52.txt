@@ -1,0 +1,22 @@
+[Figura descrita por modelo de visión: 5158-0000-MA-EIA-312_1_seia.pdf, página 52]
+TIPO: histograma de barras + diagrama polar apilado tipo rosa de direcciones/velocidades (otro)
+
+TÍTULO Y NÚMERO: “Figura 4.1-10. Histograma de frecuencia de dirección y velocidad de corrientes. Nivel medio. Campaña invierno 2017.” En la página también aparece “CEAMAR”, “Línea Base Marina”, “Proyecto Optimización y Continuidad Operacional Minera Candelaria” y número de página “51”.
+
+EJES, ESCALAS Y UNIDADES:
+- Panel superior: eje x categórico “Clases (cm/s)” con categorías “Calms”, “0,0 - 2,0”, “2,0 - 4,0”, “4,0 - 6,0”, “6,0 - 8,0”, “8,0 - 10,0”, “10,0 - 15,0”, “>= 15,0”; eje y lineal “%” con marcas de 0 a 40 en incrementos de 5.
+- Panel inferior: diagrama polar con direcciones cardinales “NORTH”, “EAST”, “SOUTH”, “WEST”; escala radial porcentual con círculos punteados rotulados 5%, 10%, 15%, 20% y 25%; no hay ejes cartesianos. Escalas distintas entre paneles: superior lineal hasta 40%, inferior radial con marcas visibles hasta 25% y anillo exterior sin rótulo máximo claro.
+
+LEYENDA Y SÍMBOLOS:
+- Leyenda del panel inferior: “Velocidad de la corriente (cm/s)”: magenta “>= 15,0”; cian “10,0 - 15,0”; verde “8,0 - 10,0”; azul “6,0 - 8,0”; rojo “4,0 - 6,0”; amarillo “2,0 - 4,0”; verde pálido “0,0 - 2,0”; “Calmas: 0,0%”.
+- Panel superior: barras rojas/granate con valores impresos; título interno “Distribución de frecuencias. Nivel medio.”
+
+VALORES LEGIBLES:
+- Panel superior, valores impresos sobre barras: Calms 0,0; 0,0 - 2,0: 16,2; 2,0 - 4,0: 34,0; 4,0 - 6,0: 27,1; 6,0 - 8,0: 14,3; 8,0 - 10,0: 5,9; 10,0 - 15,0: 2,5; >= 15,0: 0,1.
+- Panel inferior: no se leen valores por sector; solo se ven sectores apilados por color hacia W/SW/SE/E/N, con mayor extensión hacia el sector oeste y hacia el sureste; rótulos radiales 5%, 10%, 15%, 20%, 25%.
+
+ANOMALÍAS:
+- Separador decimal inconsistente: panel superior y valores usan coma (“16,2”, “34,0”), mientras la leyenda inferior usa puntos en rangos (“10,0 - 15,0”) pero coma en “Calmas: 0,0%”.
+- La suma de los porcentajes impresos del panel superior es aproximadamente 100,1% (16,2 + 34,0 + 27,1 + 14,3 + 5,9 + 2,5 + 0,1), consistente con redondeo, pero no se indica norma ni límite de referencia.
+- El panel polar no muestra rótulo de escala radial máximo ni valores numéricos por sector; el anillo exterior supera el círculo marcado 25% sin indicación clara de su valor.
+- No se observan coordenadas geográficas, fechas específicas dentro de los gráficos, ni unidades adicionales para el panel polar más allá de “%” y “cm/s” en leyenda.

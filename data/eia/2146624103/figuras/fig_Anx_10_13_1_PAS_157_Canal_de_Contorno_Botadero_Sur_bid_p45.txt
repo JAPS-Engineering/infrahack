@@ -1,0 +1,15 @@
+[Figura descrita por modelo de visión: Anx_10.13.1_PAS_157_Canal_de_Contorno_Botadero_Sur.bid.pdf, página 45]
+TIPO: tabla en imagen (con texto introductorio; sin gráfica/mapa/perfil)
+TÍTULO Y NÚMERO: “3.3 Estaciones de monitoreo”; tabla “Tabla 3.2. Estaciones meteorológicas próximas a la zona de estudio”
+EJES, ESCALAS Y UNIDADES: no hay ejes; tabla con columnas: N°; Nombre estación; Código BNA; Coordenadas WGS 84 — UTM N [m] y UTM E [m]; Altura [msnm]; Registro histórico disponible — Fecha inicio y Fecha final; Distancia a la zona de estudio [Km]. Uso de separador decimal con coma en distancias y punto como separador de miles en coordenadas/alturas.
+LEYENDA Y SÍMBOLOS: “*ND: Información No disponible en la plataforma BNA.” Fuente: “Banco Nacional de Datos- BNA DGA, 2018.” Pie de página: “www.icass.cl” y número de página “8”.
+VALORES LEGIBLES:
+1 Almendral | 04323007-7 | UTM N 6.680.244 m | UTM E 319.985 m | 370 msnm | 01-09-1958 a 11-05-2017 | 22,5 km
+2 Vícuña (INIA) | 04320003-8 | UTM N 6.675.762 m | UTM E 336.432 m | 730 msnm | 01-05-1944 a 10-05-2017 | 36 km
+3 Rivadavia | 04308003-2 | UTM N 6.682.656 m | UTM E 349.359 m | 820 msnm | 01-01-1937 a 12-05-2017 | 39,6 km
+4 La Serena (Escuela Agrícola) | 04335002-1 | UTM N 6.689.159 m | UTM E 282.122 m | 15 msnm | 01-01-1971 a 25-06-2017 | 36,7 km
+5 Huanta | 04306002-3 | UTM N 6.697.444 m | UTM E 365.759 m | 1.240 msnm | 01-04-1989 a 11-05-2017 | 50,6 km
+6 Monte Grande | 04314003-5 | UTM N 6.670.498 m | UTM E 355.511 m | 1.120 msnm | 01-01-1958 a 11-05-2017 | 52,2 km
+7 Juntas | 04302014-5 | UTM N 6.683.290 m | UTM E 394.439 m | 2.150 msnm | 01-11-1989 a 10-05-2017 | 81 km
+8 Río Elqui en Algarrobal | 04320001-1 | UTM N 6.680.103 m | UTM E 346.934 m | 760 msnm | ND / ND | 38,7 km
+ANOMALÍAS: el texto menciona “Tabla 3.2 y Figura 3.3”, pero la página solo muestra la tabla, sin Figura 3.3. La fila 8 carece de fechas de registro (ND) pese a que el texto afirma que las estaciones presentadas cuentan con registro de precipitaciones máximas en 24 h por más de 30 años. La altura de La Serena (15 msnm) es muy baja frente a las demás estaciones y queda como valor legible, no verificado. No se observa norma, límite de referencia ni unidades adicionales; el código BNA no tiene explicación; “WGS 84” se combina con UTM sin aclarar el sistema/zona UTM. No hay ejes ni escalas gráficas que comparar.

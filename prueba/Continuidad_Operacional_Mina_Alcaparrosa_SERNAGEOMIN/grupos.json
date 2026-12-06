@@ -1,0 +1,121 @@
+{
+ "G1_descripcion_modificacion": {
+  "archivos": [
+   "eia/51f_Cap_1.txt",
+   "eia/Cap._10_Comp_Amb_Voluntarios.txt",
+   "eia/Cap_2.txt",
+   "eia/Modificacion_Proyecto.txt",
+   "eia/antecedente_Resolucion_N___2791_2014.txt",
+   "eia/antecedente_Resolucion_N___391_1996.txt",
+   "eia/antecedente_SER_044__Plan_de_Cierre.txt",
+   "eia/antecedente_SER_047_proy_plan_cierre_CCMO.txt"
+  ],
+  "foco": "aprobado/ejecutado/modificado, obras mineras, cierre y coherencia con los planes de cierre aprobados (antecedentes)"
+ },
+ "G2_linea_base": {
+  "archivos": [
+   "eia/01_Medio_Fisico_3.4 Vibraciones.txt",
+   "eia/01_Medio_Fisico_3.7 Hidrologia.txt",
+   "eia/01_Medio_Fisico_Geologia Geom y Riesgos.txt"
+  ],
+  "foco": "geología, riesgos geológicos, sismicidad, vibraciones, hidrología"
+ },
+ "G3_pas136_pas137": {
+  "archivos": [
+   "eia/Anexos_PAS_Anexo 9 A PAS 136.txt",
+   "eia/Anexos_PAS_Anexo 9 B PAS 137.txt",
+   "eia/antecedente_Resolucion_N___2791_2014.txt",
+   "eia/antecedente_Resolucion_N___391_1996.txt",
+   "eia/antecedente_SER_044__Plan_de_Cierre.txt",
+   "eia/antecedente_SER_047_proy_plan_cierre_CCMO.txt"
+  ],
+  "foco": "PAS 136 (botaderos) y PAS 137 (plan de cierre)",
+  "brief": "brief_revisor.md"
+ },
+ "G4_normativa_pas": {
+  "archivos": [
+   "eia/Cap_9_Plan_Cumplim_y_PAS.txt"
+  ],
+  "foco": "normativa minera y PAS de competencia, aplicabilidad"
+ },
+ "G5_impactos": {
+  "archivos": [
+   "eia/Anexos_Cap_4_Ev_Impactos_Anexo 4 C Est Imp Vibratorio.txt",
+   "eia/Cap_4.txt"
+  ],
+  "foco": "impactos de competencia, suma de impactos, tronaduras"
+ },
+ "G6_art11_medidas_contingencias_seguimiento": {
+  "archivos": [
+   "eia/Anexo_7-A_Politica__Regl_y_Proc_Plan Emergencias faena Aurex.txt",
+   "eia/Anexos_PAS_Plan Contingencia.txt",
+   "eia/Cap._7_Plan_de_Prevencion.txt",
+   "eia/Cap_5.txt",
+   "eia/Cap_6.txt",
+   "eia/Cap_8.txt"
+  ],
+  "foco": "riesgos en art. 11, medidas, contingencias y seguimiento de estabilidad"
+ },
+ "G7_hidrogeologia_hidroquimica": {
+  "archivos": [
+   "eia/01_Medio_Fisico_3.8 Hidrogeologia.txt",
+   "eia/01_Medio_Fisico_3.9 Calidad del Agua.txt",
+   "eia/01_Medio_Fisico_Anexo 3.8 A Estrat y Hab Pozos.txt",
+   "eia/01_Medio_Fisico_Anexo 3.9 A Registro datos.txt",
+   "eia/Anexos_Cap_4_Ev_Impactos_Anexo 4D Modelo Numerico.txt",
+   "eia/Anexos_Cap_4_Ev_Impactos_Apendice 4 D.1 Modelo HG Conceptual.txt",
+   "eia/fig_3_8_Hidrogeologia_p10.txt",
+   "eia/fig_3_8_Hidrogeologia_p11.txt",
+   "eia/fig_3_8_Hidrogeologia_p13.txt",
+   "eia/fig_3_8_Hidrogeologia_p5.txt",
+   "eia/fig_3_8_Hidrogeologia_p7.txt",
+   "eia/fig_3_8_Hidrogeologia_p8.txt",
+   "eia/fig_3_9_Calidad_del_Agua_p12.txt",
+   "eia/fig_3_9_Calidad_del_Agua_p13.txt",
+   "eia/fig_3_9_Calidad_del_Agua_p14.txt",
+   "eia/fig_3_9_Calidad_del_Agua_p15.txt",
+   "eia/fig_3_9_Calidad_del_Agua_p16.txt",
+   "eia/fig_3_9_Calidad_del_Agua_p17.txt",
+   "eia/fig_3_9_Calidad_del_Agua_p18.txt",
+   "eia/fig_3_9_Calidad_del_Agua_p21.txt",
+   "eia/fig_3_9_Calidad_del_Agua_p22.txt",
+   "eia/fig_3_9_Calidad_del_Agua_p23.txt",
+   "eia/fig_3_9_Calidad_del_Agua_p25.txt",
+   "eia/fig_3_9_Calidad_del_Agua_p26.txt",
+   "eia/fig_3_9_Calidad_del_Agua_p27.txt",
+   "eia/fig_3_9_Calidad_del_Agua_p29.txt",
+   "eia/fig_3_9_Calidad_del_Agua_p30.txt",
+   "eia/fig_3_9_Calidad_del_Agua_p7.txt",
+   "eia/fig_3_9_Calidad_del_Agua_p8.txt",
+   "eia/fig_Anexo_4D_Modelo_Numerico_p10.txt",
+   "eia/fig_Anexo_4D_Modelo_Numerico_p12.txt",
+   "eia/fig_Anexo_4D_Modelo_Numerico_p13.txt",
+   "eia/fig_Anexo_4D_Modelo_Numerico_p14.txt",
+   "eia/fig_Anexo_4D_Modelo_Numerico_p15.txt",
+   "eia/fig_Anexo_4D_Modelo_Numerico_p16.txt",
+   "eia/fig_Anexo_4D_Modelo_Numerico_p17.txt",
+   "eia/fig_Anexo_4D_Modelo_Numerico_p18.txt",
+   "eia/fig_Anexo_4D_Modelo_Numerico_p19.txt",
+   "eia/fig_Anexo_4D_Modelo_Numerico_p21.txt",
+   "eia/fig_Anexo_4D_Modelo_Numerico_p24.txt",
+   "eia/fig_Anexo_4D_Modelo_Numerico_p26.txt",
+   "eia/fig_Anexo_4D_Modelo_Numerico_p27.txt",
+   "eia/fig_Anexo_4D_Modelo_Numerico_p29.txt",
+   "eia/fig_Anexo_4D_Modelo_Numerico_p30.txt",
+   "eia/fig_Anexo_4D_Modelo_Numerico_p6.txt",
+   "eia/fig_Anexo_4D_Modelo_Numerico_p8.txt",
+   "eia/fig_Anexo_4D_Modelo_Numerico_p9.txt"
+  ],
+  "foco": "hidrogeología e hidroquímica línea por línea (hasta 40 observaciones): pozos, parámetros, balance, isótopos, balance iónico, diagramas Stiff/Piper (usa las figuras descritas), modelo numérico, agua de excedente, drenaje ácido"
+ },
+ "GPAS_SERNAGEOMIN": {
+  "archivos": [
+   "eia/51f_Cap_1.txt",
+   "eia/Anexos_PAS_Anexo 9 A PAS 136.txt",
+   "eia/Anexos_PAS_Anexo 9 B PAS 137.txt",
+   "eia/Cap_9_Plan_Cumplim_y_PAS.txt"
+  ],
+  "foco": "aplicabilidad y completitud de los PAS 135, 136 y 137 contra el reglamento",
+  "brief": "brief_revisor_pas.md"
+ }
+}

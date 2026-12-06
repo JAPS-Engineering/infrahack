@@ -1,0 +1,30 @@
+[Figura descrita por modelo de visión: CAND_FLODHI_291109_Anexo_2.pdf, página 13]
+TIPO: figura compuesta de cuatro paneles (histograma, CDF, variograma vertical y dispersión/mapa de LogK), dentro de un texto de estudio; no es un diagrama de Stiff/Piper ni un mapa cartográfico completo.
+
+TÍTULO Y NÚMERO: “Figura 3.11 Gráficos estadísticos y geoestadísticos para la unidad 1.3-Intrusivos”. Encabezado de página: “MODELO HIDROGEOLÓGICO CONCEPTUAL – DISTRITO CANDELARIA”; sección “3.2 Unidad geológica 1.3-Intrusivos” y subsección “3.2.1 Análisis Exploratorio de Datos”. Página 13, Septiembre 2019.
+
+EJES, ESCALAS Y UNIDADES:
+- Histogram 1.3-Intrusives: eje x “LogK”, marcas visibles de −4 a 0; eje y “Frequency”, marcas 0.00 a 0.10 (aprox. hasta 0.11).
+- CDF 1.3-Intrusives: eje x “LogK”, marcas −4 a 0; eje y “Cumulative Frequency”, marcas 0.0 a 1.0.
+- Vertical Variogram 1.3-Intrusives: eje x “Lag Distance”, marcas 0 a 120; eje y “γ”, marcas 0.0 a 1.2.
+- LogK scatter/mapa: eje x “Easting”, marcas 368000–371000; eje y “Northing”, marcas 6955000–6958000; barra de color “LogK” con marcas aproximadas 0.24, −0.837, −1.92, −2.99, −4.07.
+Los paneles usan escalas distintas entre sí; histogram/CDF comparten LogK en x, pero variograma y mapa usan unidades diferentes (lag distance y coordenadas E/N).
+
+LEYENDA Y SÍMBOLOS:
+- Histograma y CDF muestran el mismo texto de estadísticos: n = 133; m = −2.07; σ = 1.1; CV = −0.53; x_max = 0.24; x_75 = −1.4; x_50 = −2.01; x_25 = −2.68; x_min = −4.06.
+- Variograma: puntos azules “Major exp” y línea “Major model”; línea modelo horizontal cerca de γ = 1.0.
+- Mapa/dispersión: puntos coloreados según barra de color LogK.
+
+VALORES LEGIBLES:
+- Histograma: distribución con barra alta cerca de LogK ≈ −3.9 y otra cerca de −2.4; frecuencia máxima visible ≈ 0.11; barras entre −3.5 y 0.
+- CDF: curva creciente desde ~0.1 en LogK ≈ −4 hasta ~1.0 en LogK ≈ 0.
+- Variograma: γ sube desde ~0.25–0.3 cerca de lag 0 hasta ~0.9–1.0 alrededor de lag 20–40; puntos posteriores cerca de lag 55–60 alcanzan γ ≈ 1.05–1.15.
+- Mapa LogK: puntos concentrados en la parte inferior izquierda, alrededor de Easting 368000–369700 y Northing 6955000–6956000; un punto rojo en la esquina superior derecha cerca de Easting 371000 y Northing 6958000. Colores verdes/amarillos/rojos visibles en la zona inferior y rojo en el punto superior.
+
+ANOMALÍAS:
+- El texto menciona “figura 3.12” y zonas de falla en gris, pero la página solo muestra la Figura 3.11; no se ve Figura 3.12 ni el panel gris de fallas.
+- CV = −0.53 es inusual/contraintuitivo como coeficiente de variación si se interpreta como magnitud relativa; probablemente refleja m negativo.
+- La barra de color del mapa tiene signos/etiquetas difíciles de verificar; se leen como 0.24, −0.837, −1.92, −2.99, −4.07, pero la lectura exacta de los signos es incierta.
+- No se aprecia norma, límite de referencia o umbral de calidad/confianza en los paneles.
+- El mapa muestra muy pocos puntos visibles y sin leyenda de símbolos de muestreo más allá de la barra de color.
+- No hay coordenadas/fechas que contradigan el texto visible, pero tampoco hay fecha ni coordenadas completas de muestras legibles.

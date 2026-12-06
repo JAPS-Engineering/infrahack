@@ -1,0 +1,29 @@
+[Figura descrita por modelo de visión: Anexo 4.2 Estudio de Ruido_Final_seia.pdf, página 53]
+TIPO: mapa (mapa de ruido detallado con iso-niveles/contornos de color)
+
+TÍTULO Y NÚMERO: "FIGURA 10: Mapa de Ruido Detallado (Vista Norte)– Fase de Construcción Área Mina-Periodo diurno-nocturno". Cabecera: "ESTUDIO DE RUIDO 'EIA OPTIMIZACIÓN Y CONTINUIDAD OPERACIONAL MINERA CANDELARIA'"; DOC. Anexo 4.2 Estudio de Ruido_Final-jcr.docx; FECHA FEBRERO - 2020; VERSIÓN 0; Pág. 52 de 107. Logo "Ruido Ambiental" (servicios de acústica & vibraciones).
+
+EJES, ESCALAS Y UNIDADES:
+- Eje vertical izquierdo: marcas 6960000 y 6958000 (sin rótulo de unidad ni nombre de eje; sin indicación de sistema de coordenadas visible).
+- Eje horizontal inferior: marcas 3700000, 3720000 y 3740000 (sin rótulo ni unidad visible).
+- Barra de escala gráfica: 0 – 1 – 2 km.
+- Sin ejes cartesianos de datos (no es un gráfico de series); el mapa usa grilla de coordenadas.
+
+LEYENDA Y SÍMBOLOS:
+- Símbolos: "Fuentes de Área" (rectángulo rosa), "Fuentes Lineales", "Fuentes Puntuales" (estrella roja), "Receptores" (círculo verde), "Topografía", "Líneas - DIV", "Áreas - DIV".
+- Escala cromática ("periodo: Periodo Diurno"): 20-35 dB (verde claro); 35-40 dB (verde medio); 40-45 dB (verde oscuro); 45-50 dB (amarillo); 50-55 dB (marrón/oliva); 55-60 dB (naranja); 60-65 dB (rojo-naranja); 65-70 dB (rojo oscuro); 70-75 dB (púrpura); 75-80 dB (azul); 80-85 dB (azul oscuro); 85-120 dB (azul muy oscuro).
+- Texto lateral derecho rotado: "Fase de Construcción - ÁREA MINA" y "Enero - 2020"; borde inferior derecho rotado: "Ruido Ambiental SpA, Chile".
+- Pie del mapa: "Industrial noise - ISO 9613.1/2. (ÁREA MINA - MINA - Fase de Construcción) , Predictor V2019.02".
+
+VALORES LEGIBLES:
+- Receptores etiquetados con valores (dB, según la escala): R15-M: 25; R07-M: 27; R14-M: 28; R08-M: 29; R09-M: 30; R05-M: 48; R10-M: 28; R06-M: 30; R04-M: 28; R03-M: 24.
+- Áreas de mayor nivel (púrpura/azul, ~70-85 dB) en tres fuentes lineales/puntuales en la zona occidental y central-este del área minera; zonas verdes claras (~20-35 dB) al este y borde superior.
+
+ANOMALÍAS:
+- El título indica "Periodo diurno-nocturno", pero la leyenda de colores solo muestra "Periodo Diurno"; no se distingue ningún tramo nocturno.
+- Fechas inconsistentes: cabecera dice FEBRERO - 2020 y el texto lateral dice "Enero - 2020".
+- Las coordenadas no tienen rótulo ni unidad (no se indica si son UTM/E/N ni el datum).
+- Los valores de receptores (p. ej. R15-M: 25, R03-M: 24) son compatibles con la escala, pero R05-M: 48 se lee sobre zona amarilla/marrón; sin tabla de verificación no se puede confirmar.
+- Sin norma o límite de referencia explícito en el mapa (solo se cita ISO 9613.1/2 en el pie, sin umbrales de cumplimiento).
+- Sin norte/flecha de orientación visible (solo "Vista Norte" en el título); sin unidades en ejes; barra de escala sin unidad numérica adicional más allá de km.
+- Ortografía del pie: "Predictor" (probable "Predictor").

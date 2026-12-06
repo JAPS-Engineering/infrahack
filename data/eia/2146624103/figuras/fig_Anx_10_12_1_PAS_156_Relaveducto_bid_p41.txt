@@ -1,0 +1,29 @@
+[Figura descrita por modelo de visión: Anx_10.12.1_PAS_156_Relaveducto.bid.pdf, página 41]
+TIPO: tabla en imagen + gráfico de líneas (curva IDF); página con texto corrido.
+
+TÍTULO Y NÚMERO: Tabla 3.12. Resumen de resultados de intensidades de diseño; Figura 3.8. Curvas IDF Estación Almendral (página 18; pie con www.icass.cl).
+
+EJES, ESCALAS Y UNIDADES:
+- Tabla 3.12 (no tiene ejes): columnas Nombre; Área [km2]; Hi [m]*; Tc (hr) Adoptado; I_t^T [mm/hr] con subcolumnas T=2, T=5, T=10, T=20, T=50, T=100.
+- Figura 3.8: eje x “Duración [horas]”, escala lineal 0–26 con marcas cada 2 h (grid cada 2 h); eje y “Intensidad [mm/hr]”, escala lineal 0–40 con marcas cada 5 mm/hr (grid cada 5). Un solo panel; no hay paneles con escalas distintas.
+
+LEYENDA Y SÍMBOLOS:
+- Tabla: “Hi” con asterisco; nota al pie “*Hi: altitud media de la cuenca aportante”.
+- Figura 3.8 (leyenda en caja superior derecha): T=200 (punteada fina), T=100 (línea sólida fina negra), T=50 (línea gris fina), T=25 (línea sólida gruesa negra), T=5 (línea discontinua fina gris/negra), T=2 (línea discontinua gruesa negra).
+
+VALORES LEGIBLES:
+- Tabla 3.12:
+  - SUBCUENCA CR1: Área 0,143 km2; Hi 1521,1 m; Tc 0,47 hr; T=2: 7,2; T=5: 11,8; T=10: 14,8; T=20: 17,6; T=50: 21,2; T=100: 24,0 mm/hr.
+  - SUBCUENCA CR2: Área 1,028 km2; Hi 1542,3 m; Tc 0,89 hr; T=2: 5,2; T=5: 8,5; T=10: 10,7; T=20: 12,7; T=50: 15,4; T=100: 17,4 mm/hr.
+  - SUBCUENCA CR3: Área 0,552 km2; Hi 1553,7 m; Tc 0,62 hr; T=2: 5,9; T=5: 9,7; T=10: 12,1; T=20: 14,4; T=50: 17,4; T=100: 19,7 mm/hr.
+  - SUBCUENCA CR4: Área 0,127 km2; Hi 1476,9 m; Tc 0,42 hr; T=2: 7,6; T=5: 12,4; T=10: 18,5; T=20: 18,5; T=50: 22,4; T=100: 25,3 mm/hr.
+- Figura 3.8: curvas decrecientes desde intensidades aproximadas de ~20–23 mm/hr cerca de duración baja (~0,5–1 h) hasta valores aproximados de ~2–6 mm/hr hacia 24 h; la curva T=200 (punteada) es la más alta y la T=2 (discontinua gruesa) la más baja; no se leen puntos numéricos exactos ni valores de datos puntuales.
+
+ANOMALÍAS:
+- La tabla solo muestra T=2, 5, 10, 20, 50 y 100, mientras que la leyenda de la Figura 3.8 incluye T=200 y T=25, que no aparecen en la tabla.
+- En CR4, T=10 y T=20 tienen el mismo valor (18,5), aparentemente plano/inconsistente con una tendencia decreciente estricta.
+- El eje x de la figura llega a 26 h, pero las curvas terminan aproximadamente en 24 h (coherente con el texto, que menciona 24 h en Fig. 3.8 y <1 h en Fig. 3.9).
+- El eje y de la figura llega a 40 mm/hr, sin curvas ni datos cerca de ese límite; el máximo leído es ~23–24 mm/hr.
+- No se aprecian líneas de norma, límite de referencia, umbral o cota de diseño en la figura.
+- Texto menciona además la Figura 3.9 para duraciones menores a 1 hora, pero esa figura no aparece en esta página.
+- No se leen coordenadas ni fechas.

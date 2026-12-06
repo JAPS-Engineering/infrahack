@@ -1,0 +1,26 @@
+[Figura descrita por modelo de visión: Cap_3.1.13._LB_Calidad_Aguas_Subterraneas.bid.pdf, página 61]
+TIPO: serie de tiempo/líneas por muestras (cuatro paneles de líneas), no mapa ni perfil.
+TÍTULO Y NÚMERO: “Figura 6-2. Gráficos de variación de los aniones mayoritarios en las cuatro campañas”; página 54; paneles titulados “BICARBONATO”, “CLORURO”, “NITRATO” y “SULFATO”.
+EJES, ESCALAS Y UNIDADES:
+- Todos los paneles: eje x categórico “Muestras”, con etiquetas rotadas: SH-04, SH-06, VE-03, SH-01, VE-05, VE-04, VE-02, SH-05, SH-02, SH-03, SD-06, VE-01, SD-03, BDR-01, VE-06, VE-09. Sin escala numérica en x.
+- BICARBONATO: y “Concentración [mg/L]”, 0–400, rejilla cada 50.
+- CLORURO: y “Concentración [mg/L]”, 0–250, rejilla cada 50.
+- NITRATO: y “Concentración [mg/L]”, 0–250, rejilla cada 50.
+- SULFATO: y “Concentración [mg/L]”, 0–250, rejilla cada 50.
+- Escalas distintas: sí; bicarbonato usa 0–400, los otros tres usan 0–250.
+LEYENDA Y SÍMBOLOS:
+- BICARBONATO: Sept 2018 (rojo), Feb 2019 (marrón), Mayo 2019 (amarillo), Julio 2019 (melocotón claro), Promedio (negro).
+- CLORURO: Sept 2018 (verde oscuro), Feb 2019 (verde brillante), Mayo 2019 (verde claro), Julio 2019 (verde pálido), Promedio (negro).
+- NITRATO: Sept 2018 (azul oscuro), Feb 2019 (azul), Mayo 2019 (cian), Julio 2019 (azul claro/gris), Promedio (negro).
+- SULFATO: Sept 2018 (morado), Feb 2019 (magenta oscuro), Mayo 2019 (rosa), Julio 2019 (rosa pálido), Promedio (negro).
+VALORES LEGIBLES (aproximados, solo por lectura visual):
+- BICARBONATO: promedio negro ~245 en SH-04, cae a ~25–30 en SH-01, sube a ~280 en VE-04, ~260 en SH-03, ~305 en SD-06 y ~305 en VE-09; serie marrón Feb 2019 alta (~310 en SH-04, ~345 en VE-04, ~320 en VE-02/SH-02, ~365 en VE-09); series amarillo/melocotón bajan a ~10–25 en SH-01 y alcanzan ~245–265 en varios puntos.
+- CLORURO: mayoría de series entre ~15 y ~50 mg/L; pico verde Feb 2019 ~220 en SH-05; promedio negro ~50 en SH-04, ~20 en SH-01, pico ~100 en SH-05 y ~40–45 hacia el extremo derecho; verde claro Mayo/Julio ~40–45 en SH-05.
+- NITRATO: promedio negro ~100 en SH-04, ~28–30 en SH-01, ~100–105 en VE-04/VE-02, ~35 en SH-03, ~95–100 en SD-06/VE-01/SD-03, ~57 en VE-06 y ~95 en VE-09; Feb 2019 azul llega a ~137 en VE-02 y ~125 en VE-09; Mayo 2019 cian ~110–120 en varios puntos; Julio 2019 claro más bajo (~85 en SH-04, ~25 en SH-01, ~34 en SH-03).
+- SULFATO: una serie magenta/morada alcanza ~170 en SH-06; promedio negro ~45 en SH-04, ~80 en SH-06, ~25 en SH-01, ~30–35 en VE-02/SH-05, pico ~100 en SH-03, ~30 en SD-06 y ~55 en VE-09; rosa/rosa pálido ~95–100 en SH-03 y ~40–50 en SH-04/SH-06.
+ANOMALÍAS:
+- Escalas de y distintas entre paneles (bicarbonato 0–400 vs cloruro/nitrato/sulfato 0–250).
+- Algunas series aparecen incompletas o con segmentos/puntos aislados (p. ej. rojo Sept 2018 en bicarbonato solo en parte del eje; azul Feb 2019 en nitrato con punto separado hacia VE-09).
+- No se aprecian líneas de norma, límite de referencia ni umbrales en ningún panel.
+- No hay tabla de datos ni valores exactos impresos; todos los números son aproximados por lectura de gráfico.
+- Etiquetas x rotadas y algo densas; sin coordenadas ni fechas adicionales que verifiquen las campañas.

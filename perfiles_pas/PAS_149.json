@@ -1,0 +1,553 @@
+{
+ "entidad": "PAS 149",
+ "estadisticas": {
+  "observaciones": 40,
+  "proyectos_con_observaciones": 3,
+  "proyectos_analizados": 30,
+  "obs_por_proyecto": 13.3,
+  "por_ronda": {
+   "1": 22,
+   "2": 16,
+   "3": 2
+  },
+  "gravedad": {
+   "alta": 7,
+   "media": 24,
+   "baja": 9
+  },
+  "pct_reiteracion": 8,
+  "componentes": [
+   [
+    "flora_vegetacion",
+    23
+   ],
+   [
+    "general",
+    8
+   ],
+   [
+    "aguas_superficiales",
+    5
+   ],
+   [
+    "arqueologia_patrimonio",
+    2
+   ],
+   [
+    "suelo",
+    1
+   ],
+   [
+    "riesgos_naturales",
+    1
+   ]
+  ],
+  "capitulos": [
+   [
+    "pas",
+    28
+   ],
+   [
+    "medidas",
+    8
+   ],
+   [
+    "normativa",
+    1
+   ],
+   [
+    "linea_base",
+    1
+   ],
+   [
+    "descripcion_proyecto",
+    1
+   ],
+   [
+    "area_influencia",
+    1
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    40
+   ]
+  ],
+  "normas": [
+   [
+    "PAS 149",
+    5
+   ],
+   [
+    "DS 40/2013 art. 149",
+    1
+   ],
+   [
+    "DS 40/2013 arts. 148, 149, 150, 151",
+    1
+   ],
+   [
+    "D.L 701/1974 art. 33",
+    1
+   ],
+   [
+    "Ley 17.288 art. 26",
+    1
+   ],
+   [
+    "Guía de Monumentos Nacionales Pertenecientes al Patrimonio Cultural en el SEIA",
+    1
+   ],
+   [
+    "D.S. 40/2012",
+    1
+   ],
+   [
+    "Ord. CMN N° 3858 del 09.08.2024",
+    1
+   ]
+  ],
+  "obras": [
+   [
+    "reforestación",
+    5
+   ],
+   [
+    "PAS 149",
+    4
+   ],
+   [
+    "plantación de eucalipto",
+    3
+   ],
+   [
+    "acueducto",
+    1
+   ],
+   [
+    "proyecto",
+    1
+   ],
+   [
+    "área 2.1",
+    1
+   ],
+   [
+    "rodal 1.1",
+    1
+   ],
+   [
+    "áreas de intervención",
+    1
+   ],
+   [
+    "áreas de corta en pendientes",
+    1
+   ],
+   [
+    "cursos de agua",
+    1
+   ],
+   [
+    "obras de conservación",
+    1
+   ],
+   [
+    "señaléticas de incendios forestales",
+    1
+   ]
+  ],
+  "pas": [
+   [
+    "149",
+    40
+   ],
+   [
+    "148",
+    3
+   ],
+   [
+    "151",
+    3
+   ],
+   [
+    "150",
+    2
+   ]
+  ]
+ },
+ "cobertura_pct": 98,
+ "checklist": [
+  {
+   "titulo": "Densidad y especies de plantación justificadas",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿La densidad de plantación, porcentaje de especies y especies dominantes están justificadas y son consistentes entre anexos, tablas y EIA?",
+   "que_revisar": "Debe presentarse densidad de plantaciones, porcentaje por especie, especies dominantes por tipo forestal, autoecología y condiciones climáticas, con consistencia entre tablas y anexos.",
+   "senales_de_alerta": "Tablas de densidad ausentes o inconsistentes, porcentajes sin justificación, especies dominantes no declaradas.",
+   "normas": "D.L. 701; guías de plantaciones forestales",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con plantaciones o reforestación",
+   "observaciones": 5,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Tabla N°1-2 del Anexo X.13 con densidad de plantación de eucalipto no presentada.",
+     "cita": "se menciona que el titular entrega la información solicitada en la tabla N°1-2 del anexo X.13, con respecto a la densidad de la plantación de eucalipto, sin embargo, la tabla no se presenta en dicho anexo."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Tabla N°1-2 no presentada y Apéndice X.13-3 no coincide con tabla X-45.",
+     "cita": "la cual además se encuentra disponible en la tabla N°1-2 del Anexo X.13”, la cual se revisitó y no se presenta dicha tablaN°1-2 en el anexo X.13... Además se revisó Apéndice X.13-3 Base de Datos PASM 149 y no coincide con lo señalado en la "
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Señalar porcentaje de cada especie y especies dominantes en ambos tipos forestales de reforestación",
+     "cita": "El titular no señala qué porcentaje de cada especie se utilizará ni cuales serán en proporción las especies principales (dominantes) en ambos tipos forestales..."
+    }
+   ]
+  },
+  {
+   "titulo": "Recursos hídricos: temporalidad, obras y diseño",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿La caracterización de recursos hídricos incluye temporalidad de cursos, obras de arte, sector seguro y diseño hidrológico?",
+   "que_revisar": "Debe presentarse temporalidad de cursos, obras de arte en cursos, sector seguro, diseño hidrológico de obras de conservación y consistencia de la red hidrográfica con PAS sectoriales.",
+   "senales_de_alerta": "Cursos sin temporalidad, obras de arte no especificadas, diseño hidrológico ausente, red hidrográfica inconsistente.",
+   "normas": "Guías de aguas superficiales; normativa de obras de arte",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con cursos de agua o drenaje",
+   "observaciones": 5,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Sector con medidas de seguridad para vehículos/camiones y detalle obras de arte",
+     "cita": "En las medidas de protección del recurso hídrico, se deberá tener un sector con todas las medidas de seguridad para la mantención de los vehículos y camiones..."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Especificar obras de artes en los cursos de agua en el estudio técnico.",
+     "cita": "Se deberá especificar en el estudio técnico lo relacionado a las obras de artes en los cursos de agua."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar diseño hidrológico de las obras de conservación indicadas.",
+     "cita": "En relación a las obras de conservación que se indican, se deberá presentar el diseño hidrológico correspondiente."
+    }
+   ]
+  },
+  {
+   "titulo": "PAS 149 y línea base de plantaciones",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿El proyecto presenta PAS 149 para plantaciones forestales en terrenos de aptitud forestal, con línea base de flora/vegetación actualizada y antecedentes completos?",
+   "que_revisar": "El EIA/DIA debe identificar las plantaciones forestales en terrenos de aptitud forestal, presentar PAS sectorial o antecedentes equivalentes, y sustentar la línea base de flora y vegetación con datos actuales y coherentes con el área de intervención.",
+   "senales_de_alerta": "Ausencia de PAS 149, línea base desactualizada, falta de antecedentes para los PAS o formulario incompleto.",
+   "normas": "D.L. 701; reglamento D.L. 701; guías SMA/SEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería con plantaciones forestales o compensación/reforestación",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar PAS 149 por plantación Eucalyptus globulus y Acacia capensis en acueducto (309.971E; 6.683.000 N)",
+     "cita": "se pudo apreciar la presencia de una plantación de Eucalyptus globulus y Acacia capensis, dado que dicha plantación se ubica en terrenos considerados por el CIREN como de Aptitud Preferentemente Forestal"
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Re-evaluar línea de base de flora y vegetación y presentar antecedentes para PAS 148, 149, 150, 151",
+     "cita": "Se solicita al titular re-evaluar la línea de base de Flora y Vegetación a objeto de levantar adecuadamente la información... y presentar los respectivos antecedentes para la obtención de los permisos ambientales sectoriales"
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Llenar formulario PAS 149 con toda la información; predio a reforestar debe cumplir Art 33 reglamento D.L 701",
+     "cita": "debe llenar el formulario con toda la información, solo se excluye en el proceso de evaluación el predio a reforestar, además, este debe cumplir con lo señalado en el Art 33° del reglamento general del D.L N° 701/1974."
+    }
+   ]
+  },
+  {
+   "titulo": "PAS unipredial y formularios completos",
+   "componente": "general",
+   "pregunta": "¿Los estudios técnicos y PAS se presentan de forma unipredial y los formularios/plan de manejo incluyen todos los antecedentes exigidos?",
+   "que_revisar": "Debe presentarse la información por predio, con propietario, título de dominio, SII, interesado, régimen legal, obras/actividades en áreas de intervención, motivo de intervención, resolución aprobatoria y enumeración correcta de respuestas en adendas.",
+   "senales_de_alerta": "PAS agrupados por proyecto, tablas sin propietario, formularios incompletos, respuestas de adenda mal numeradas o sin régimen legal.",
+   "normas": "Normativa SEIA/SMA; D.L. 701; formularios de PAS",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con PAS sectoriales o plan de manejo",
+   "observaciones": 8,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar estudios técnicos de forma unipredial en futuras presentaciones sectoriales",
+     "cita": "las futuras presentaciones sectoriales, se deberán presentar los estudios técnicos de forma unipredial"
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Apéndice X.13-1 no especifica obras o actividades del proyecto en áreas de intervención.",
+     "cita": "En el Apéndice X.13-1, no se especifica las obras o actividades del proyecto correspondiente a las áreas de intervención. Lo que el titular deberá detallar."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Ingresar PAS 148, 149 y 151 de forma unipredial",
+     "cita": "Los PAS 148, 149 y 151 se deberán ingresar de forma unipredial."
+    }
+   ]
+  },
+  {
+   "titulo": "Superficies de corta y reforestación coherentes",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿Las superficies de corta, intervención y reforestación declaradas en el EIA, PAS y cartografía coinciden y reflejan plantaciones efectivamente en pie?",
+   "que_revisar": "Las superficies de corta, reforestación y compensación deben coincidir entre EIA, PAS sectorial, adendas y cartografía, y corresponder a plantaciones efectivamente existentes y justificadas.",
+   "senales_de_alerta": "Diferencias entre PAS y EIA, superficies sin respaldo cartográfico, corta declarada mayor que plantaciones en pie.",
+   "normas": "D.L. 701; guías de PAS; cartografía EIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, forestal y compensación ambiental",
+   "observaciones": 5,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Actualizar superficie de corta en función de plantaciones en pie en Victoria Norte y Planta de procesamiento",
+     "cita": "las áreas identificadas como \"Victoria Norte\" y \"Planta de procesamiento\", actualmente se encuentran desprovistas de plantaciones forestales... se le solicita actualizar y delimitar la superficie de corta..."
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Justificar reducción de superficie PAS 149 (103,02→56,8 ha), cambio a especies exóticas y coherencia de cartografía.",
+     "cita": "El titular no fundamenta por qué se reduce considerablemente la superficie del PAS 149... Tampoco fundamenta el cambio de las especies reforestar..."
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar superficie de corta (126,6 ha) vs PAS 149 y verificar coincidencia con toda la información y cartografía",
+     "cita": "debe aclarar esta superficie ya que en PAS 149 señala otra superficie diferente, al mismo tiempo, verificar que esto se coincidente con toda la información del EIA..."
+    }
+   ]
+  },
+  {
+   "titulo": "Prevención y control de incendios forestales",
+   "componente": "riesgos_naturales",
+   "pregunta": "¿Las medidas de prevención y control de incendios forestales están detalladas y se aplican en áreas de corta, reforestación y rodales?",
+   "que_revisar": "Debe detallarse plan de prevención/control, señaléticas y fuentes de agua con coordenadas, shape y plano, y su aplicación en áreas de intervención y reforestación.",
+   "senales_de_alerta": "Plan genérico, señaléticas sin ubicación, fuentes de agua sin coordenadas, medidas solo en una zona.",
+   "normas": "Guías de prevención de incendios forestales",
+   "gravedad_tipica": "media",
+   "aplica_a": "Áreas forestales, plantaciones y reforestación",
+   "observaciones": 4,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Especificar medidas incendios: anexo, capacitaciones, áreas críticas, procedimiento, señaléticas, herramientas, vigilancia, CONAF 130, fuentes agua",
+     "cita": "Medidas de prevención y control de incendios forestales, en que anexo se encuentra el Reglamento Operación Verano de MLP..."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Instalar señaléticas de prevención contra incendios en áreas de corta y reforestación.",
+     "cita": "El titular deberá instalar señaléticas prevención contra incendios forestales tanto en las áreas de corta como en la de reforestación."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Implementar medidas contra incendios en áreas de intervención y rodales de reforestación.",
+     "cita": "las medidas de protección contra incendios forestales se deberán implementar tanto en las áreas de intervención como en los rodales de reforestación según corresponda."
+    }
+   ]
+  },
+  {
+   "titulo": "Rodales no intervenidos y ejemplares protegidos",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿Los rodales declarados no intervenidos están efectivamente libres de intervención y los ejemplares de especies protegidas están georreferenciados y protegidos?",
+   "que_revisar": "Debe verificarse con imágenes satelitales que los rodales no intervenidos no estén intervenidos, georreferenciar ejemplares de especies en categoría cercana al área y detallar protección y procedimiento ante detección de nuevas ejemplares.",
+   "senales_de_alerta": "Rodales 'no intervenidos' con evidencia de intervención, ejemplares sin coordenadas, falta de protocolo de protección.",
+   "normas": "Ley de caza/flora protegida; guías de flora y vegetación",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Áreas con flora protegida o vegetación nativa/plantaciones",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Rodal 1.1, según análisis con imágenes satelitales, se encuentra intervenido.",
+     "cita": "El rodal 1.1, según el análisis con imágenes satelitales se encuentra intervenido."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Detallar protección ambiental de ejemplar de Carica chilensis y procedimiento si hay más ejemplares.",
+     "cita": "En el numeral 12.2.2 de la adenda señala la ubicación de ejemplar de Carica chilensis en la plantación de eucalipto, el titular deberá detallar la protección ambiental del individuo. Además del procedimiento si se encuentran más ejemplares "
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar coordenada del ejemplar de Carica chilensis cercano al área afecta 2.1",
+     "cita": "Se debe indicar la coordenada del ejemplar de Carica chilensis que se encuentra cercana al área afecta 2.1"
+    }
+   ]
+  },
+  {
+   "titulo": "Protección de suelo y vegetación aledaña",
+   "componente": "suelo",
+   "pregunta": "¿Las medidas de protección de suelo incluyen delimitación, protección de vegetación aledaña y distinción clara de medidas de flora?",
+   "que_revisar": "El plan debe delimitar áreas sensibles, proteger vegetación aledaña en pendientes, distinguir medidas de suelo y de flora, y detallar acciones en zonas de pendiente.",
+   "senales_de_alerta": "Medidas genéricas, ausencia de delimitación, vegetación aledaña sin protección, suelo y flora confundidos.",
+   "normas": "Guías de suelo y vegetación; normativa SEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con movimiento de tierra o intervención de suelo",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Implementar delimitación de áreas y protección de vegetación aledaña",
+     "cita": "En las medidas de protección ambiental suelo, se deberá implementar mayor medidas como la delimitación de las áreas, medidas de protección para la vegetación aledaña..."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Precisar medidas de protección de suelo (extracción de semillas corresponde a flora) y detallar protección de vegetación aledaña en pendientes.",
+     "cita": "Respecto de las medidas de protección ambiental del recurso suelo, Apéndice X.13-1, se solicita precisar de mejor forma las medidas, debido que se indica “Se prohíbe la extracción de semillas de cualquier especie en las áreas aledañas al ár"
+    }
+   ]
+  },
+  {
+   "titulo": "Conservación biológica y reforestación: verificación y obras",
+   "componente": "flora_vegetacion",
+   "pregunta": "¿Las medidas de conservación biológica y reforestación incluyen medios de verificación, profesional en terreno, cerco, señaléticas y obras de conservación?",
+   "que_revisar": "Debe especificarse responsable/profesional, medios de verificación, cerco, señaléticas y obras de conservación asociadas a la reforestación.",
+   "senales_de_alerta": "Medidas sin responsable ni verificación, reforestación sin cerco/señaléticas/obras.",
+   "normas": "Guías de conservación y reforestación",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con reforestación o conservación",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar medios de verificación para charlas, señaléticas de prohibición y profesional en terreno",
+     "cita": "En las medidas de la conservación biológica, se deberá indicar cuáles serán los medios de verificación para las charlas..."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Especificar construcción del cerco, señaléticas y obras de conservación en rodal de reforestación",
+     "cita": "En las medidas de reforestación, falta especificar o detallar la construcción del cerco..."
+    }
+   ]
+  },
+  {
+   "titulo": "Arqueología en reforestación y compensación",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿Las áreas de reforestación/compensación fueron inspeccionadas o evaluadas arqueológicamente antes de su uso?",
+   "que_revisar": "Debe documentarse evaluación arqueológica previa en terrenos de reforestación/compensación, incluidos terrenos fuera del área del proyecto.",
+   "senales_de_alerta": "Reforestación/compensación sin inspección arqueológica previa.",
+   "normas": "Normativa de patrimonio cultural; guías arqueológicas",
+   "gravedad_tipica": "media",
+   "aplica_a": "Compensación ambiental y reforestación",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Inspección visual arqueológica en terrenos de reforestación (máx. 20 m transectas), informe a SMA, aviso CMN si hay hallazgos",
+     "cita": "se deberá implementar una inspección visual en todos los terrenos donde se realizarán actividades de reforestación"
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Realizar inspección visual arqueológica en terrenos de reforestación no previamente inspeccionados",
+     "cita": "se efectúe una adecuada evaluación arqueológica en dichas áreas, mediante la implementación de una inspección visual en todos los terrenos donde se realizarán actividades de reforestación"
+    }
+   ]
+  }
+ ],
+ "reglamento": {
+  "art": 149,
+  "nombre": "Permiso para la corta de plantaciones en terrenos de aptitud preferentemente forestal.",
+  "tipo": "mixto",
+  "organismo": "CONAF",
+  "norma_origen": "el artículo 21 del Decreto Ley Nº 701, de 1974, del Ministerio de Agricultura, que fija régimen legal de los terrenos forestales o preferentemente aptos para la forestación, y establece normas de fomento sobre la materia, cuyo texto fue reemplazado por Decreto Ley N° 2.565, de 1979, del Ministerio de Agricultura, que sustituye el Decreto ley N° 701, de 1974, que somete terrenos forestales a las disposiciones que señala",
+  "requisitos_otorgamiento": "reforestar una superficie de terreno igual, a lo menos, a la cortada o explotada",
+  "contenidos_tecnicos_formales": "a) Antecedentes del o los predios objeto de intervención. b) Descripción de las obras asociadas a la intervención. c) Descripción del área y especies a intervenir. d) Condiciones de la reforestación. e) Medidas de protección. f) Cartografía georreferenciada.",
+  "tramite_post_rca": "Plan de manejo de corta de plantaciones (D.L. 701)",
+  "plazo_real_ref": "CONAF 2 a 5 meses, 45-50 % de rechazo (cnep2025)"
+ }
+}

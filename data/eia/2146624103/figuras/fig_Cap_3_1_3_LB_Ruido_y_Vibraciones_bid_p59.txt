@@ -1,0 +1,12 @@
+[Figura descrita por modelo de visión: Cap_3.1.3_LB_Ruido_y_Vibraciones.bid.pdf, página 59]
+TIPO: tabla en imagen (ficha/registro) con un pequeño esquema triangular
+
+TÍTULO Y NÚMERO: “FICHA DE MEDICIÓN DE NIVELES DE RUIDO” / “REGISTRO DE MEDICIÓN DE RUIDO DE FUENTE EMISORA”; receptor “R-07”; “Figura 1: Ejemplo medición int.”; página “30”
+
+EJES, ESCALAS Y UNIDADES: no hay ejes ni escalas de gráficos. El esquema triangular muestra lados de “0.5 m” y tres vértices; las columnas de registro están rotuladas “NPSeq”, “NPSmín” y “NPSmáx”, sin unidades impresas. En el registro de ruido de fondo, las columnas temporales son “5’”, “10’”, “15’”, “20’”, “25’” y “30 min.”; no se indican unidades de nivel. Los tres paneles de Punto 1/2/3 usan el mismo formato de tres filas y tres columnas, pero están vacíos.
+
+LEYENDA Y SÍMBOLOS: casillas de verificación sin marcar para “Medición Interna (tres puntos)” y “Medición Externa (un punto)”; flechas “→” entre “NPSeq” → “NPSmín” → “NPSmáx”; puntos rojos en el esquema; etiquetas A/B/C y “Punto 1/2/3”.
+
+VALORES LEGIBLES: Identificación Receptor N° R-07; fecha 10-05-2018; hora 15:20; NPSeq = 37 en 5’ y 37 en 10’; observaciones: “Ruido contante del flujo del agua de rio (lejano), arbolada cercana, ruido de trabajos cercanos, ráfagas de viento de 1.5 m/s.”; esquema: triángulo equilátero aproximado con lados “0.5 m”, vértices Punto 1 (A), Punto 2 (C), Punto 3 (B).
+
+ANOMALÍAS: no hay unidades ni norma/límite de referencia para NPSeq/NPSmín/NPSmáx; ambas opciones de medición (interna/externa) aparecen sin marcar, aunque la Figura 1 es de medición interna; casillas “Sí/No” de ruido de fondo sin marcar; solo 2 de 6 valores temporales de NPSeq legibles (37, 37), resto en blanco; todos los campos de Punto 1/2/3 (NPSeq, NPSmín, NPSmáx) vacíos; el esquema usa “0.5 m” por lado pero no hay coordenadas ni escala gráfica; no hay fechas/coordenadas que contradigan el texto, pero tampoco se verifica si la medición es interna o externa.

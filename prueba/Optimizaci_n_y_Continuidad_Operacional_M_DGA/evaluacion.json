@@ -1,0 +1,3273 @@
+{
+ "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+ "organismo": "DGA",
+ "ronda": 1,
+ "metricas_estandar": {
+  "n_real": 76,
+  "n_sim": 81,
+  "completas": 39,
+  "parciales": 29,
+  "no": 8,
+  "cobertura_ponderada": 70.39,
+  "precision_util": 95.06,
+  "cobertura_pas": 83.33,
+  "r_cubiertas_por_figuras": 0
+ },
+ "metricas_detalle": {
+  "cobertura_bruto": {
+   "completas": 39,
+   "parciales": 29,
+   "no": 8,
+   "cobertura_ponderada": 70.39,
+   "nota": "Las observaciones en bruto cubren exactamente las mismas R; la consolidación no perdió aciertos (157 de 159 brutas integradas; G3-12 y G4-21 descartadas sin efecto en la cobertura)."
+  },
+  "clasificacion_C": {
+   "acierto_r1": 46,
+   "fuera_de_competencia": 1,
+   "valida_no_levantada": 25,
+   "anticipa_posterior": 6,
+   "dudosa": 3
+  },
+  "pas": {
+   "n_r_pas": 12,
+   "rs": [
+    "R30",
+    "R31",
+    "R32",
+    "R33",
+    "R34",
+    "R35",
+    "R36",
+    "R37",
+    "R38",
+    "R39",
+    "R40",
+    "R41"
+   ],
+   "completas": 8,
+   "parciales": 4,
+   "no": 0
+  },
+  "figuras": {
+   "brutas_con_evidencia_fig": [
+    "G4-6"
+   ],
+   "c_con_evidencia_fig": [
+    "C29"
+   ],
+   "r_cubiertas": [],
+   "nota": "Solo G4-6 (WB1 en la leyenda del Piper, fig_Anexo_3_9_A_0_seia_p15.txt) cita una figura; entra en C29 c), que no es la cobertura decisiva de ninguna R."
+  },
+  "cobertura_por_tema": [
+   {
+    "tema": "T1 Abastecimiento, extracciones y balance hídrico",
+    "n": 7,
+    "completas": 7,
+    "parciales": 0,
+    "no": 0,
+    "cobertura_ponderada": 100.0,
+    "rs": [
+     "R2",
+     "R3",
+     "R4",
+     "R5",
+     "R6",
+     "R8",
+     "R9"
+    ]
+   },
+   {
+    "tema": "T2 Descripción y configuración de obras",
+    "n": 5,
+    "completas": 1,
+    "parciales": 4,
+    "no": 0,
+    "cobertura_ponderada": 60.0,
+    "rs": [
+     "R1",
+     "R10",
+     "R12",
+     "R17",
+     "R51"
+    ]
+   },
+   {
+    "tema": "T3 Infiltraciones, SCI y cierre",
+    "n": 8,
+    "completas": 5,
+    "parciales": 3,
+    "no": 0,
+    "cobertura_ponderada": 81.2,
+    "rs": [
+     "R7",
+     "R11",
+     "R13",
+     "R15",
+     "R16",
+     "R22",
+     "R23",
+     "R24"
+    ]
+   },
+   {
+    "tema": "T4 Fallas y modelo conceptual estructural",
+    "n": 6,
+    "completas": 6,
+    "parciales": 0,
+    "no": 0,
+    "cobertura_ponderada": 100.0,
+    "rs": [
+     "R14",
+     "R42",
+     "R45",
+     "R46",
+     "R48",
+     "R49"
+    ]
+   },
+   {
+    "tema": "T5 Información de pozos, niveles y calidad (línea base)",
+    "n": 12,
+    "completas": 3,
+    "parciales": 7,
+    "no": 2,
+    "cobertura_ponderada": 54.2,
+    "rs": [
+     "R18",
+     "R19",
+     "R20",
+     "R21",
+     "R25",
+     "R26",
+     "R27",
+     "R28",
+     "R29",
+     "R47",
+     "R50",
+     "R52"
+    ]
+   },
+   {
+    "tema": "T6 Predicción de impactos, modelo numérico y compensación",
+    "n": 5,
+    "completas": 3,
+    "parciales": 2,
+    "no": 0,
+    "cobertura_ponderada": 80.0,
+    "rs": [
+     "R43",
+     "R44",
+     "R53",
+     "R54",
+     "R55"
+    ]
+   },
+   {
+    "tema": "T7 PAS 155, 156 y 157",
+    "n": 12,
+    "completas": 8,
+    "parciales": 4,
+    "no": 0,
+    "cobertura_ponderada": 83.3,
+    "rs": [
+     "R30",
+     "R31",
+     "R32",
+     "R33",
+     "R34",
+     "R35",
+     "R36",
+     "R37",
+     "R38",
+     "R39",
+     "R40",
+     "R41"
+    ]
+   },
+   {
+    "tema": "T8 Umbrales e informe de seguimiento de calidad (Anexo A)",
+    "n": 10,
+    "completas": 0,
+    "parciales": 5,
+    "no": 5,
+    "cobertura_ponderada": 25.0,
+    "rs": [
+     "R56",
+     "R57",
+     "R58",
+     "R59",
+     "R60",
+     "R61",
+     "R62",
+     "R63",
+     "R64",
+     "R65"
+    ]
+   },
+   {
+    "tema": "T9 Plan de seguimiento: red, perfiles y reporte del SCI",
+    "n": 11,
+    "completas": 6,
+    "parciales": 4,
+    "no": 1,
+    "cobertura_ponderada": 72.7,
+    "rs": [
+     "R66",
+     "R67",
+     "R68",
+     "R69",
+     "R70",
+     "R71",
+     "R72",
+     "R73",
+     "R74",
+     "R75",
+     "R76"
+    ]
+   }
+  ],
+  "verificacion_valida_no_levantada": {
+   "n_valida": 25,
+   "verificadas_con_contexto": [
+    "C16",
+    "C22",
+    "C27",
+    "C33",
+    "C34",
+    "C38",
+    "C40",
+    "C42",
+    "C47",
+    "C56"
+   ],
+   "nota": "Se verificó la presencia literal en eia/ de todas las citas de las 25 válidas; en 10 de ellas (y en C5, fuera de competencia) se leyó además el contexto del documento."
+  }
+ },
+ "mapeo_R": [
+  {
+   "r": "R1",
+   "num_obs": "#1",
+   "capitulo": "descripcion_proyecto",
+   "componente": "general",
+   "pas": "",
+   "resumen": "Completar Anexo 1.3 con archivo .kmz de configuración de obras sin/con proyecto",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C1"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G1-17"
+    ]
+   },
+   "justificacion": "Débil: C1 pide cuadro sin/con proyecto de obras hídricas, no el .kmz de todas las obras; mismo objetivo de entender la configuración sin/con."
+  },
+  {
+   "r": "R2",
+   "num_obs": "i",
+   "capitulo": "descripcion_proyecto",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Presentar consumo total de agua industrial por actividad y fuente (fresca/recirculada) por años; extensible a sin proyecto",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C3"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G1-3",
+     "G1-5",
+     "G6-25"
+    ]
+   },
+   "justificacion": "C3 a) pide consumos por proceso, humectación y construcción y fuentes (desalada, recuperada, pozos) por año, fase y caso aprobado/con Proyecto."
+  },
+  {
+   "r": "R3",
+   "num_obs": "ii",
+   "capitulo": "descripcion_proyecto",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Detallar caudales de aguas recuperadas/recirculadas, fuentes, obras de control de infiltraciones y pozos/drenes en Caso Base y con Proyecto",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C3",
+     "C6",
+     "C48"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G1-3",
+     "G1-5",
+     "G1-13",
+     "G1-14",
+     "G3-18",
+     "G5-22",
+     "G6-10",
+     "G6-25"
+    ]
+   },
+   "justificacion": "C3 a) y C6 b) cuantifican aguas recuperadas/recirculadas por fuente (depósitos, drenaje de minas); C48 b) caudales por zanja, pique y túnel del SRI."
+  },
+  {
+   "r": "R4",
+   "num_obs": "iii",
+   "capitulo": "descripcion_proyecto",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Individualizar los pozos que se mantendrán operativos para suministrar agua",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C2"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G1-1",
+     "G1-2"
+    ]
+   },
+   "justificacion": "C2 a) pide aclarar y catastrar los pozos del Sector 4 que se mantendrán operativos como respaldo."
+  },
+  {
+   "r": "R5",
+   "num_obs": "iv",
+   "capitulo": "descripcion_proyecto",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Ampliar caudal histórico y proyectado de extracción de aguas frescas de reposición",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C2"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G1-1",
+     "G1-2"
+    ]
+   },
+   "justificacion": "C2 b) pide registros históricos de extracción y volumen anual y acumulado proyectado hasta 2040 y su efecto en el SHAC 4."
+  },
+  {
+   "r": "R6",
+   "num_obs": "v",
+   "capitulo": "descripcion_proyecto",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Realizar balance de agua de la faena minera",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C3"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G1-3",
+     "G1-5",
+     "G6-25"
+    ]
+   },
+   "justificacion": "C3 pide un balance hídrico integral de la faena por año y fase."
+  },
+  {
+   "r": "R7",
+   "num_obs": "#2",
+   "capitulo": "descripcion_proyecto",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Informar caudal histórico/actual aflorado en mina subterránea, proyecciones, túnel de recolección y caudales de infiltración",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C6",
+     "C48"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G1-13",
+     "G1-14",
+     "G3-18",
+     "G5-22",
+     "G6-10"
+    ]
+   },
+   "justificacion": "C6 pide caudales medidos y proyectados de desaguado de rajos y mina subterránea distinguiendo agua natural de infiltración de relaves; C48 b) incluye el túnel."
+  },
+  {
+   "r": "R8",
+   "num_obs": "#3",
+   "capitulo": "descripcion_proyecto",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Registro de extracciones por pozo desde 2013, complementar hasta actualidad, coordenadas y habilitación",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C2",
+     "C43"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G1-1",
+     "G1-2",
+     "G5-14"
+    ]
+   },
+   "justificacion": "C2 a)-b) pide registros de extracción por pozo y coordenadas; C43 caudales de bombeo por pozo y período. No pide habilitación explícitamente."
+  },
+  {
+   "r": "R9",
+   "num_obs": "#4",
+   "capitulo": "descripcion_proyecto",
+   "componente": "aguas_superficiales",
+   "pas": "",
+   "resumen": "Entregar mediciones que confirman descargas al cauce del río Copiapó desde la obtención de RCA N°133/2015",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C4"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G1-4"
+    ]
+   },
+   "justificacion": "C4 pide caudal y volumen restituidos al río Copiapó por el considerando 8.1.4 de la RCA 133/15 (desde 2019, no desde 2015)."
+  },
+  {
+   "r": "R10",
+   "num_obs": "#5",
+   "capitulo": "descripcion_proyecto",
+   "componente": "geologia_geomorfologia",
+   "pas": "",
+   "resumen": "Ubicar en mapa en planta mina subterránea actual y nuevas labores proyectadas",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C41"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G3-1",
+     "G5-1",
+     "G5-2",
+     "G5-3",
+     "G6-5"
+    ]
+   },
+   "justificacion": "C41 c) pide el desarrollo tridimensional de labores subterráneas para el modelo; no un plano en planta con su relación a estructuras."
+  },
+  {
+   "r": "R11",
+   "num_obs": "#6",
+   "capitulo": "descripcion_proyecto",
+   "componente": "geologia_geomorfologia",
+   "pas": "",
+   "resumen": "Mejorar escala gráficos, evolución infiltraciones ambos casos desde 2019, registro anual y plan de acciones en Adenda",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C48",
+     "C74"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G1-14",
+     "G5-22",
+     "G6-10",
+     "G6-22"
+    ]
+   },
+   "justificacion": "Mismo problema (infiltraciones por la sobrecarga del DEB y capacidad del SRI): C48 pide curvas por etapa y peor escenario, C74 gatillos y acciones. No pide comparar sin/con proyecto en el mismo período ni el registro anual."
+  },
+  {
+   "r": "R12",
+   "num_obs": "#7",
+   "capitulo": "descripcion_proyecto",
+   "componente": "vialidad_transporte",
+   "pas": "",
+   "resumen": "Plano escala nuevo trazado camino y líneas superpuesto con hidrología pdf/kmz; detalle de cruces",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C62"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "GPAS-10",
+     "GPAS-11"
+    ]
+   },
+   "justificacion": "C62 b) pide KMZ del trazado de la Ruta C-397 y sus cruces; omite las líneas de transmisión reubicadas, eje de la observación."
+  },
+  {
+   "r": "R13",
+   "num_obs": "#8",
+   "capitulo": "descripcion_proyecto",
+   "componente": "geologia_geomorfologia",
+   "pas": "",
+   "resumen": "Descartar o confirmar fundadamente infiltraciones hacia sur del depósito de relaves Los Diques",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C23",
+     "C44"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G3-6",
+     "G4-22",
+     "G4-24",
+     "G5-15",
+     "G6-6"
+    ]
+   },
+   "justificacion": "C23 b) pide demostrar cobertura bajo el muro sur de Los Diques y C44 b) contrastar trayectorias desde Los Diques hacia Nantoco."
+  },
+  {
+   "r": "R14",
+   "num_obs": "#9",
+   "capitulo": "descripcion_proyecto",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Análisis estructural y rol hidrogeológico de fallas en rajo; evolución pit lake volumen y geoquímica",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C21",
+     "C45"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G3-2",
+     "G3-4",
+     "G5-9",
+     "G5-17"
+    ]
+   },
+   "justificacion": "C21 b) pide caracterizar fallas y su efecto sobre infiltraciones y drenaje del rajo; C45 volumen y calidad de la laguna de rajo en cierre."
+  },
+  {
+   "r": "R15",
+   "num_obs": "#10",
+   "capitulo": "descripcion_proyecto",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Informar periodo operación SCI durante cierre/postcierre y destino de aguas recolectadas (Los Diques y Candelaria)",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C72"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G1-16",
+     "G5-21",
+     "G6-9",
+     "GPAS-25"
+    ]
+   },
+   "justificacion": "C72 d) pide el funcionamiento del SRI en cierre y postcierre, criterio de término y destino final de las aguas."
+  },
+  {
+   "r": "R16",
+   "num_obs": "#11",
+   "capitulo": "descripcion_proyecto",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Informar manejo proyectado en cierre/postcierre de aguas de infiltración afloradas en mina subterránea",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C6",
+     "C41"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G1-13",
+     "G3-1",
+     "G3-18",
+     "G5-1",
+     "G5-2",
+     "G5-3",
+     "G6-5"
+    ]
+   },
+   "justificacion": "Ninguna C pide el manejo de las aguas afloradas en la mina subterránea durante cierre; C6/C41 tratan desaguado por fase. El bruto G5-3 pedía 'drenaje en cada fase y su cierre' y la consolidación perdió 'y su cierre'."
+  },
+  {
+   "r": "R17",
+   "num_obs": "#12",
+   "capitulo": "descripcion_proyecto",
+   "componente": "general",
+   "pas": "",
+   "resumen": "Aclarar y corregir duración etapa cierre (5 años 2040-2045 vs 3 años 2040-2043)",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C41"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G3-1",
+     "G5-1",
+     "G5-2",
+     "G5-3",
+     "G6-5"
+    ]
+   },
+   "justificacion": "C41 b) detecta otra incoherencia temporal entre descripción y modelo (término 2035 vs 2040), no la duración del cierre 2040-2045 vs 2040-2043."
+  },
+  {
+   "r": "R18",
+   "num_obs": "#13",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Complementar Cap. 3.20 con impactos agua y seguimientos RCA; individualizar pozos y umbrales",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C1",
+     "C25"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G1-17",
+     "G3-10",
+     "G3-14"
+    ]
+   },
+   "justificacion": "C1 pide RCA y medidas vigentes por obra hídrica y C25 un catastro maestro de pozos; ninguna sistematiza impactos y seguimientos por RCA con umbrales comprometidos."
+  },
+  {
+   "r": "R19",
+   "num_obs": "#14",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Unificar figura y tabla con todos los pozos con información de niveles y calidad de agua",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C25"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G3-10",
+     "G3-14"
+    ]
+   },
+   "justificacion": "C25 a) pide un catastro maestro georreferenciado único de pozos de línea base, modelo y seguimiento."
+  },
+  {
+   "r": "R20",
+   "num_obs": "#15",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Completar archivo digital niveles Excel (WB1, WM6, WB2/WB3 y replicados) con datos hasta la fecha",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C26",
+     "C29"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G3-11",
+     "G3-19",
+     "G4-3",
+     "G4-4",
+     "G4-5",
+     "G4-6",
+     "G4-7"
+    ]
+   },
+   "justificacion": "C26 aborda la replicación WB2/WB3 en pozos sustitutos y su continuidad; C29 a) pide actualizar datos; no se pide completar el Excel de niveles con todo el seguimiento a la fecha ni se detecta la falta de WB1/WM6."
+  },
+  {
+   "r": "R21",
+   "num_obs": "#16",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Presentar registros históricos tabulados de niveles SP-12, PZ-04, PZ-01",
+   "consolidado": {
+    "estado": "no",
+    "ids": []
+   },
+   "bruto": {
+    "estado": "no",
+    "ids": []
+   },
+   "justificacion": "Ninguna C ni bruta menciona SP-12, PZ-04 o PZ-01."
+  },
+  {
+   "r": "R22",
+   "num_obs": "#17",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Respaldar aseveración de no infiltración en depósitos de estériles; justificar ascensos de nivel",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C24",
+     "C49"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G3-7",
+     "G3-8",
+     "G3-9",
+     "G5-23",
+     "G5-24"
+    ]
+   },
+   "justificacion": "C24 a)-b) cuestiona el ascenso de WM12 y el dato de WM16A considerando infiltraciones; C49 cuestiona la hipótesis de recarga nula de los depósitos de estériles."
+  },
+  {
+   "r": "R23",
+   "num_obs": "#18",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Confirmar/descartar pluma de infiltración; construir y monitorear pozo en aluvial quebrada El Bronce y El Buitre",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C23",
+     "C44",
+     "C78"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G3-6",
+     "G4-22",
+     "G4-24",
+     "G5-15",
+     "G6-6",
+     "G6-15"
+    ]
+   },
+   "justificacion": "Se duda de la eficacia de la contención en El Bronce (C23), de la conexión roca-aluvión (C44) y se pide ampliar la red (C78), pero no se detecta la pluma (And30, flujo pasante T2) ni se pide el pozo aluvial específico."
+  },
+  {
+   "r": "R24",
+   "num_obs": "#19",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Confirmar/descartar justificadamente que la pluma no ingresa al sistema aluvial del río Copiapó vía quebrada El Buitre",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C44",
+     "C29"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G4-3",
+     "G4-4",
+     "G4-5",
+     "G4-6",
+     "G4-22",
+     "G5-15",
+     "G6-6"
+    ]
+   },
+   "justificacion": "C44 b) pide contrastar trayectorias desde Candelaria hacia el valle por El Buitre y cuantificar aportes; C29 b) más control aguas abajo en El Buitre."
+  },
+  {
+   "r": "R25",
+   "num_obs": "#20",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Entregar toda la información de pozo S1-TH-12; estimar comportamiento niveles con operación rajo La Española",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C24",
+     "C30"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G3-7",
+     "G3-8",
+     "G3-9",
+     "G4-8",
+     "G4-9",
+     "G3-12"
+    ]
+   },
+   "justificacion": "C24 c) y C30 a) tratan S1-TH-12A y S1-TH-12/WM6 (coordenadas, identidad), no el descenso de 60 m ni su proyección con La Española."
+  },
+  {
+   "r": "R26",
+   "num_obs": "#21",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Figura con trayectoria de quebradas y proyección de pozos de seguimiento RCA 133/2015 y demás pozos",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C25"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G3-10",
+     "G3-14"
+    ]
+   },
+   "justificacion": "C25 pide catastro georreferenciado; no la figura de trayectoria de quebradas con los pozos proyectados."
+  },
+  {
+   "r": "R27",
+   "num_obs": "#22",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Mejorar presentación e incluir hidrogramas de cada pozo por separado en anexo",
+   "consolidado": {
+    "estado": "no",
+    "ids": []
+   },
+   "bruto": {
+    "estado": "no",
+    "ids": []
+   },
+   "justificacion": "No se piden hidrogramas por pozo."
+  },
+  {
+   "r": "R28",
+   "num_obs": "#23",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Adjuntar en Adenda base de datos completa de calidad de aguas de todos los pozos",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C31",
+     "C29"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G4-3",
+     "G4-4",
+     "G4-5",
+     "G4-6",
+     "G4-10",
+     "G4-11",
+     "G4-12",
+     "G4-16"
+    ]
+   },
+   "justificacion": "C31 d) pide base auditable de muestras y C29 representatividad espacial; no se detecta que solo 25 de 66 pozos con datos se analizaron ni se pide la base completa."
+  },
+  {
+   "r": "R29",
+   "num_obs": "#24",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Entregar datos hidroquímicos PX-1, PX-4, PX-8 (2019, 1 muestra) en Adenda",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C25",
+     "C29"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G3-10",
+     "G3-14",
+     "G4-3",
+     "G4-4",
+     "G4-5",
+     "G4-6"
+    ]
+   },
+   "justificacion": "C25 b) pide registros de nivel de PX-1 a PX-4 y C29 a) incorporar campañas 2019; no los datos hidroquímicos de PX-1, PX-4 y PX-8."
+  },
+  {
+   "r": "R30",
+   "num_obs": "#25",
+   "capitulo": "pas",
+   "componente": "aguas_superficiales",
+   "pas": "155;157",
+   "resumen": "Acreditar cumplimiento PAS 155 y 157; presentar contenidos técnicos y formales; indicar contenido común",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C53"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "GPAS-1"
+    ]
+   },
+   "justificacion": "C53 pide distinguir los alcances de PAS 155/156/157, justificar el art. 294 del Código de Aguas y presentar contenidos técnicos y formales."
+  },
+  {
+   "r": "R31",
+   "num_obs": "#26",
+   "capitulo": "pas",
+   "componente": "vialidad_transporte",
+   "pas": "",
+   "resumen": "Plano nuevo trazado camino y líneas superpuesto con hidrología pdf/kmz; detalle de cruces",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C62"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "GPAS-10",
+     "GPAS-11"
+    ]
+   },
+   "justificacion": "Duplicado de R12 en la sección PAS; misma cobertura parcial (solo ruta, sin líneas de transmisión)."
+  },
+  {
+   "r": "R32",
+   "num_obs": "PAS155-a",
+   "capitulo": "pas",
+   "componente": "aguas_superficiales",
+   "pas": "155",
+   "resumen": "Canal de Desvío no puede recibir flujos del DEB; solo aguas desviadas no contactadas",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C58",
+     "C57"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G2-16",
+     "G2-19",
+     "GPAS-5",
+     "GPAS-6"
+    ]
+   },
+   "justificacion": "C58 afirma que no corresponde presumir no contactados los aportes de las cuencas 10 y 11 de El Buitre y pide separar las aguas de contacto."
+  },
+  {
+   "r": "R33",
+   "num_obs": "PAS155-b",
+   "capitulo": "pas",
+   "componente": "aguas_superficiales",
+   "pas": "155",
+   "resumen": "Reevaluar funcionalidad del canal ante falla por sobrepasado caudales (mediano plazo)",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C55",
+     "C61",
+     "C19",
+     "C75"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G2-13",
+     "G6-23",
+     "GPAS-3",
+     "GPAS-9"
+    ]
+   },
+   "justificacion": "C61 objeta que la reparación posterior no acredita prevención ante desborde; C55 pide sensibilidad a crecidas mayores; C19 usa los eventos de 2015 y 2017."
+  },
+  {
+   "r": "R34",
+   "num_obs": "PAS155-c",
+   "capitulo": "pas",
+   "componente": "aguas_superficiales",
+   "pas": "155",
+   "resumen": "Plan de monitoreo post-cierre del canal de desvío conforme Ley 20.551",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C60",
+     "C71"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G2-20",
+     "GPAS-8",
+     "GPAS-24"
+    ]
+   },
+   "justificacion": "C60 c) pide seguimiento en cierre y postcierre mientras permanezcan las obras; C71 responsables de mantención después del cierre."
+  },
+  {
+   "r": "R35",
+   "num_obs": "PAS156-a",
+   "capitulo": "pas",
+   "componente": "aguas_superficiales",
+   "pas": "156",
+   "resumen": "Precisar aplicabilidad PAS 156 a habilitación de 7 alcantarillas",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C62"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "GPAS-10",
+     "GPAS-11"
+    ]
+   },
+   "justificacion": "Fila de concordancia (no es solicitud); C62 trata el mismo alcance de PAS 156 (7 alcantarillas y badén)."
+  },
+  {
+   "r": "R36",
+   "num_obs": "PAS156-b",
+   "capitulo": "pas",
+   "componente": "aguas_superficiales",
+   "pas": "156",
+   "resumen": "Aclarar si el badén contempla obras civiles; si sí, PAS 156",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C62"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "GPAS-10",
+     "GPAS-11"
+    ]
+   },
+   "justificacion": "C62 a) detecta el badén anunciado y no desarrollado y pide letras a) a e) si se ejecuta."
+  },
+  {
+   "r": "R37",
+   "num_obs": "PAS156-c",
+   "capitulo": "pas",
+   "componente": "aguas_superficiales",
+   "pas": "156",
+   "resumen": "Información detallada de obras complementarias a alcantarillas (cámara sedimentos, caminos, canal, cama enrocado)",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C63",
+     "C62"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "GPAS-10",
+     "GPAS-11",
+     "GPAS-12",
+     "GPAS-13"
+    ]
+   },
+   "justificacion": "C63 b) pide memoria de alcantarillas con cámaras, disipación y protección; C62 c) intervenciones adicionales y su PAS."
+  },
+  {
+   "r": "R38",
+   "num_obs": "PAS156-d",
+   "capitulo": "pas",
+   "componente": "aguas_superficiales",
+   "pas": "156",
+   "resumen": "Antecedentes de canales de desvío secundario (función, diseño, características)",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C62"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "GPAS-10",
+     "GPAS-11"
+    ]
+   },
+   "justificacion": "C62 b)-c) pide reconocer cauces artificiales y PAS de intervenciones adicionales, pero no identifica los canales de desvío secundario."
+  },
+  {
+   "r": "R39",
+   "num_obs": "PAS156-e",
+   "capitulo": "pas",
+   "componente": "aguas_superficiales",
+   "pas": "156",
+   "resumen": "Incluir únicamente antecedentes de obras que impliquen modificación de cauces naturales",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C53",
+     "C62"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "GPAS-1",
+     "GPAS-10",
+     "GPAS-11"
+    ]
+   },
+   "justificacion": "C53 delimita PAS 155/156/157 y C62 c) pide asignar intervenciones según su función; no pide depurar el anexo a solo obras en cauce."
+  },
+  {
+   "r": "R40",
+   "num_obs": "PAS157-a",
+   "capitulo": "pas",
+   "componente": "aguas_superficiales",
+   "pas": "157",
+   "resumen": "Antecedentes de comportamiento y dirección de flujos descargados; obras aguas abajo",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C66",
+     "C68"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G2-18",
+     "GPAS-16",
+     "GPAS-17",
+     "GPAS-19",
+     "GPAS-22"
+    ]
+   },
+   "justificacion": "C66 c) pide niveles, velocidades e inundación en las descargas Norte y Sur con aporte natural aguas abajo; C68 a) diseño y alineamiento de descargas."
+  },
+  {
+   "r": "R41",
+   "num_obs": "PAS157-b",
+   "capitulo": "pas",
+   "componente": "aguas_superficiales",
+   "pas": "157",
+   "resumen": "Aclarar y detallar canales de desvío secundario a alcantarilla NC2 y SC3; contenidos técnicos si necesario",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C63",
+     "C62"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "GPAS-10",
+     "GPAS-11",
+     "GPAS-12",
+     "GPAS-13"
+    ]
+   },
+   "justificacion": "C63 a) caracteriza cauces NC2 y SC3 de las alcantarillas, no los canales de desvío secundario hacia ellas."
+  },
+  {
+   "r": "R42",
+   "num_obs": "#27",
+   "capitulo": "prediccion_impactos",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Incorporar rol hidrogeológico de fallas en Figura 4.4-61",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C21",
+     "C44"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G3-2",
+     "G3-4",
+     "G4-22",
+     "G5-9",
+     "G5-15",
+     "G6-6"
+    ]
+   },
+   "justificacion": "C21 b) pide evaluar el efecto de las estructuras sobre infiltraciones y C44 b) contrastar las realizaciones de seguimiento de partículas."
+  },
+  {
+   "r": "R43",
+   "num_obs": "#28",
+   "capitulo": "prediccion_impactos",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Predecir y evaluar impacto de construcción y operación del Rajo La Española",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C41",
+     "C52"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G3-1",
+     "G5-1",
+     "G5-2",
+     "G5-3",
+     "G5-16",
+     "G6-4",
+     "G6-5"
+    ]
+   },
+   "justificacion": "C41 a) exige corregir la evaluación de impactos de La Española y C52 evaluar descensos fuera de La Española y su significancia."
+  },
+  {
+   "r": "R44",
+   "num_obs": "#29",
+   "capitulo": "prediccion_impactos",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Magnitud impacto = suma 7,315 l/s RCA + 0,8 l/s proyecto; relevante para medidas",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C51",
+     "C50"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G5-4",
+     "G5-25",
+     "G6-2",
+     "G6-3"
+    ]
+   },
+   "justificacion": "C51 c), bajo el art. 11 ter, pide acreditar qué efectos cubren los 7,315 L/s y cuáles son adicionales."
+  },
+  {
+   "r": "R45",
+   "num_obs": "#30",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Informar si fallas locales interceptan fallas distritales NE que conectan con sistema aluvial",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C21"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G3-2",
+     "G3-4",
+     "G5-9"
+    ]
+   },
+   "justificacion": "C21 b) pide caracterizar fallas Lar, San Gregorio y Ojanco y sus intersecciones; 'la orientación subparalela al valle no acredita aislamiento'."
+  },
+  {
+   "r": "R46",
+   "num_obs": "#31",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Informar rol hidrogeológico de fallas (conductoras o barrera)",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C21"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G3-2",
+     "G3-4",
+     "G5-9"
+    ]
+   },
+   "justificacion": "C21 b) pide conductividad longitudinal y transversal de las fallas (rol conductor o barrera)."
+  },
+  {
+   "r": "R47",
+   "num_obs": "#32",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Acompañar perfil litológico y habilitación de pozos WM-17 y WM-18 en Adenda",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C23"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G3-6",
+     "G4-24"
+    ]
+   },
+   "justificacion": "C23 a) pide cotas de fondo, intervalos ranurados, profundidad efectiva e integridad de WM17/WM18 para validar su representatividad."
+  },
+  {
+   "r": "R48",
+   "num_obs": "#33",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Individualizar conductividad hidráulica por falla (Lar, San Gregorio, NE)",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C21"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G3-2",
+     "G3-4",
+     "G5-9"
+    ]
+   },
+   "justificacion": "C21 b) pide K por falla y cuestiona los valores de Tabla 3.8-6."
+  },
+  {
+   "r": "R49",
+   "num_obs": "#34",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Descartar infiltraciones a través de Falla San Gregorio hacia quebrada Nantoco",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C44",
+     "C21"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G3-2",
+     "G3-4",
+     "G4-22",
+     "G5-9",
+     "G5-15",
+     "G6-6"
+    ]
+   },
+   "justificacion": "C44 b) pide contrastar trayectorias desde Los Diques hacia Nantoco y C21 b) el efecto de las fallas sobre infiltraciones."
+  },
+  {
+   "r": "R50",
+   "num_obs": "#35",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Acompañar perfiles litológicos y habilitación de pozos LD, SI-TH, SP, PZ, H, LE Pozo K, Pozo D, pozo J, pozo Domo",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C25",
+     "C30"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G3-10",
+     "G3-14",
+     "G4-8",
+     "G4-9"
+    ]
+   },
+   "justificacion": "C25 a) pide profundidad e intervalo captante de todos los pozos y C30 fichas de algunos; no se piden perfiles litológicos de las series LD, SI-TH, SP, PZ, H, K, D, J y Domo."
+  },
+  {
+   "r": "R51",
+   "num_obs": "#36",
+   "capitulo": "descripcion_proyecto",
+   "componente": "geologia_geomorfologia",
+   "pas": "",
+   "resumen": "Aclarar configuración final cota Rajo La Española (720 msnm vs 90 msnm vs 450 msnm)",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C41"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G3-1",
+     "G5-1",
+     "G5-2",
+     "G5-3",
+     "G6-5"
+    ]
+   },
+   "justificacion": "C41 a) detecta exactamente la incoherencia de cota de La Española (720 vs 90 m s.n.m., 200 vs 326 m) y pide la geometría definitiva."
+  },
+  {
+   "r": "R52",
+   "num_obs": "#37",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Indicar a qué se refiere aseveración mediciones 2019; estimación aguas subterráneas afloradas en fondo rajo",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C25",
+     "C45"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G3-10",
+     "G3-14",
+     "G5-17"
+    ]
+   },
+   "justificacion": "C25 b) cuestiona la representatividad de los niveles PX (2 vs 5 mediciones) y C45 la laguna en La Española."
+  },
+  {
+   "r": "R53",
+   "num_obs": "#38",
+   "capitulo": "prediccion_impactos",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Confirmar/descartar infiltraciones con pozos aluvial aguas abajo; incorporar zona no saturada si aplica",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C37",
+     "C44",
+     "C78",
+     "C12"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G1-11",
+     "G3-3",
+     "G4-22",
+     "G5-6",
+     "G5-7",
+     "G5-15",
+     "G6-6",
+     "G6-15"
+    ]
+   },
+   "justificacion": "C37 cuestiona residuales de calibración y C44/C12 la conexión roca-aluvión; no se exige confirmar infiltraciones con pozos aluviales aguas abajo ni modelar la zona no saturada."
+  },
+  {
+   "r": "R54",
+   "num_obs": "#39",
+   "capitulo": "medidas",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Medida compensación MC2 = 7,315 l/s + 0,8 l/s; reposición equivalente a todo caudal bombeado en drenes",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C73",
+     "C51",
+     "C50"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G5-4",
+     "G5-25",
+     "G6-2",
+     "G6-3",
+     "G6-11",
+     "G6-12",
+     "G6-13"
+    ]
+   },
+   "justificacion": "C73 c) fija 7,315 L/s como mínimo, actualizable por el efecto total, y C51 c) pide distinguir lo adicional; falta exigir reponer todo el caudal aflorado en la mina."
+  },
+  {
+   "r": "R55",
+   "num_obs": "#40",
+   "capitulo": "medidas",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Coordenadas exactas punto restitución, mapa, descripción sistema, indicador de éxito, extender post cierre",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C73"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G6-11",
+     "G6-12",
+     "G6-13"
+    ]
+   },
+   "justificacion": "C73 a)-c) pide coordenadas UTM del punto de entrega, equivalencia considerando pérdidas, medición y eficacia, y extender MC2 a cierre y postcierre."
+  },
+  {
+   "r": "R56",
+   "num_obs": "ANEXO A-1",
+   "capitulo": "seguimiento",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Presentar umbrales para todos los pozos comprometidos en RCA 133/2015 más pozos solicitados",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C77"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G6-14"
+    ]
+   },
+   "justificacion": "C77 pide umbrales por punto; no exige cubrir todos los pozos de la RCA 133/2015 (el informe de umbrales de abril de 2019 no estaba en eia/)."
+  },
+  {
+   "r": "R57",
+   "num_obs": "ANEXO A-2",
+   "capitulo": "seguimiento",
+   "componente": "aguas_superficiales",
+   "pas": "",
+   "resumen": "Individualizar puntos que corresponden a agua superficial en red de monitoreo",
+   "consolidado": {
+    "estado": "no",
+    "ids": []
+   },
+   "bruto": {
+    "estado": "no",
+    "ids": []
+   },
+   "justificacion": "Ninguna C trata la identificación de puntos superficiales en la red del informe de umbrales."
+  },
+  {
+   "r": "R58",
+   "num_obs": "ANEXO A-3",
+   "capitulo": "seguimiento",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Incluir registro hidroquímico desde RCA 133/2015; adjuntar datos 2013-2014 pozos S1-TH-08A/08B/10; monitoreo actual",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C77"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G6-14"
+    ]
+   },
+   "justificacion": "C77 pide umbrales con registros históricos; no fija período desde la RCA 133/2015 ni pide los datos 2013-2014 de S1-TH-08A/08B/10."
+  },
+  {
+   "r": "R59",
+   "num_obs": "ANEXO A-4",
+   "capitulo": "seguimiento",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Aclarar y completar discrepancia 22 puntos vs 21/24",
+   "consolidado": {
+    "estado": "no",
+    "ids": []
+   },
+   "bruto": {
+    "estado": "no",
+    "ids": []
+   },
+   "justificacion": "El conteo de 22 vs 21/24 puntos del informe de umbrales no se detecta (documento ausente)."
+  },
+  {
+   "r": "R60",
+   "num_obs": "ANEXO A-5",
+   "capitulo": "seguimiento",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Justificar uso percentil 95 (recomiendan 90 si <60 datos)",
+   "consolidado": {
+    "estado": "no",
+    "ids": []
+   },
+   "bruto": {
+    "estado": "no",
+    "ids": []
+   },
+   "justificacion": "El percentil 95 vs 90 no se detecta (documento ausente)."
+  },
+  {
+   "r": "R61",
+   "num_obs": "ANEXO A-6",
+   "capitulo": "seguimiento",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Aclarar rol percentil por grupo en activación; definir sectorización",
+   "consolidado": {
+    "estado": "no",
+    "ids": []
+   },
+   "bruto": {
+    "estado": "no",
+    "ids": []
+   },
+   "justificacion": "El rol del percentil por grupo y la sectorización no se detectan."
+  },
+  {
+   "r": "R62",
+   "num_obs": "ANEXO A-7",
+   "capitulo": "seguimiento",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Entregar compilado con datos utilizados para cálculo de umbrales",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C77"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G6-14"
+    ]
+   },
+   "justificacion": "C77 pide 'entregar dicho respaldo' del informe de umbrales; no la reproducción de cálculos."
+  },
+  {
+   "r": "R63",
+   "num_obs": "ANEXO A-8",
+   "capitulo": "seguimiento",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Aclarar si pH, CE, temperatura y OD se analizan en terreno",
+   "consolidado": {
+    "estado": "no",
+    "ids": []
+   },
+   "bruto": {
+    "estado": "no",
+    "ids": []
+   },
+   "justificacion": "No se pregunta si pH, CE, T y OD se miden en terreno."
+  },
+  {
+   "r": "R64",
+   "num_obs": "ANEXO A-9",
+   "capitulo": "seguimiento",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Incorporar nivel piezométrico y potencial de óxido reducción como parámetro complementario",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C74",
+     "C80"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G6-18",
+     "G6-19",
+     "G6-20",
+     "G6-22"
+    ]
+   },
+   "justificacion": "C74 usa niveles y aparición de agua como gatillo y C80 pide medición continua de nivel; no se pide el potencial redox."
+  },
+  {
+   "r": "R65",
+   "num_obs": "ANEXO A-10",
+   "capitulo": "seguimiento",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Incorporar monitoreo isótopos agua (18O, 2H) y azufre (34S/32S, 18OSO4/16O)",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C44",
+     "C35"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G4-19",
+     "G4-20",
+     "G4-22",
+     "G5-15",
+     "G6-6"
+    ]
+   },
+   "justificacion": "C44 c) y C35 b) piden isótopos para discriminar orígenes en la caracterización, no como variables del plan de seguimiento."
+  },
+  {
+   "r": "R66",
+   "num_obs": "#41",
+   "capitulo": "seguimiento",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Acompañar perfil litológico, habilitación y nivel de agua de todos los puntos de monitoreo",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C25",
+     "C79"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G3-10",
+     "G3-14",
+     "G6-16",
+     "G6-17"
+    ]
+   },
+   "justificacion": "C25 y C79 piden fichas y ranurados de algunos o todos los pozos, sin exigir perfiles litológicos de todos los puntos del plan."
+  },
+  {
+   "r": "R67",
+   "num_obs": "#42",
+   "capitulo": "seguimiento",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Individualizar pozos aguas abajo muros norte/sur Los Diques; incorporar al plan de seguimiento",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C23"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G3-6",
+     "G4-24"
+    ]
+   },
+   "justificacion": "C23 b) pide cobertura aguas abajo del muro sur de Los Diques; no individualiza los 6+3 pozos de los muros ni pide incorporarlos."
+  },
+  {
+   "r": "R68",
+   "num_obs": "#43",
+   "capitulo": "seguimiento",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Indicar metodología de muestreo para distinguir calidad hidroquímica aluvial vs rocoso (WM-10)",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C30"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G4-8",
+     "G4-9"
+    ]
+   },
+   "justificacion": "C30 c) pide separar WM10, WM15 y WM16 por unidad y explicar el método de aislamiento de muestras."
+  },
+  {
+   "r": "R69",
+   "num_obs": "#44",
+   "capitulo": "seguimiento",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Confirmar monitoreo WM-15A/16A/15B/16B; informar profundidad nivel agua WM-15B y WM-16B",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C30",
+     "C24"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G3-7",
+     "G3-8",
+     "G3-9",
+     "G4-8",
+     "G4-9"
+    ]
+   },
+   "justificacion": "C30 c) separa WM15/WM16 por unidad y C24 b) verifica la identidad WM16A/WM16B."
+  },
+  {
+   "r": "R70",
+   "num_obs": "#45",
+   "capitulo": "seguimiento",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Justificar muestreo hidroquímico y técnicas específicas para WM-17/18; incluir pozos",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C23",
+     "C44"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G3-6",
+     "G4-22",
+     "G4-24",
+     "G5-15",
+     "G6-6"
+    ]
+   },
+   "justificacion": "C23 c) pide muestrear al aparecer agua y C44 c) trazadores; no cuestiona la necesidad del muestreo ni pide técnicas de origen para WM17/18."
+  },
+  {
+   "r": "R71",
+   "num_obs": "#46",
+   "capitulo": "seguimiento",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Incorporar pozos PX-8 y H al plan de seguimiento y dar continuidad",
+   "consolidado": {
+    "estado": "no",
+    "ids": []
+   },
+   "bruto": {
+    "estado": "no",
+    "ids": []
+   },
+   "justificacion": "PX-8 y H (CE > 9000 µS/cm) no se mencionan."
+  },
+  {
+   "r": "R72",
+   "num_obs": "#47",
+   "capitulo": "seguimiento",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Incorporar reporte SCI: caudal bombeado semanal, nivel agua semanal, profundidad pit lake, caudal mina, eficiencia",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C80",
+     "C81",
+     "C74"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G6-18",
+     "G6-19",
+     "G6-20",
+     "G6-21",
+     "G6-22"
+    ]
+   },
+   "justificacion": "C80 a) registro de caudales de captación y drenaje, C81 control de caudales, SRI y laguna en cierre y postcierre, y C74 caudales y niveles del SRI."
+  },
+  {
+   "r": "R73",
+   "num_obs": "#48",
+   "capitulo": "seguimiento",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Estructurar plan de seguimiento según objetivos: pluma infiltración vs cono depresión",
+   "consolidado": {
+    "estado": "parcial",
+    "ids": [
+     "C78",
+     "C80"
+    ]
+   },
+   "bruto": {
+    "estado": "parcial",
+    "ids": [
+     "G6-15",
+     "G6-18",
+     "G6-19",
+     "G6-20"
+    ]
+   },
+   "justificacion": "C78 pide criterios de ubicación y anticipación y C80 d) un cuadro por punto e indicador; no estructura el plan por objetivo (pluma vs cono)."
+  },
+  {
+   "r": "R74",
+   "num_obs": "#49",
+   "capitulo": "seguimiento",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Incorporar pozos: El Buitre (roca+aluvial), Nantoco (roca+aluvial)+San Gregorio, El Bronce NE, pozo K, La Española",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C78"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G6-15"
+    ]
+   },
+   "justificacion": "C78 pide ampliar la red en La Española, Nantoco, El Buitre, Cordón El Bronce y el sistema aluvial, con unidad y ranurado."
+  },
+  {
+   "r": "R75",
+   "num_obs": "#50",
+   "capitulo": "seguimiento",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Proponer umbrales analizando toda la información presentada en el EIA",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C77"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G6-14"
+    ]
+   },
+   "justificacion": "C77 detecta que el Cap. 8 dice que no aplican límites y pide umbrales sustentados en registros históricos."
+  },
+  {
+   "r": "R76",
+   "num_obs": "#51",
+   "capitulo": "seguimiento",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "resumen": "Proponer Plan de Alerta Temprana (PAT) en Adenda; monitoreo zona no saturada; umbrales saturada/no saturada",
+   "consolidado": {
+    "estado": "completa",
+    "ids": [
+     "C77"
+    ]
+   },
+   "bruto": {
+    "estado": "completa",
+    "ids": [
+     "G6-14"
+    ]
+   },
+   "justificacion": "C77 pide un Plan de Alerta Temprana hidrogeológico con umbrales y acciones; omite el monitoreo de la zona no saturada."
+  }
+ ],
+ "clasificacion_C": [
+  {
+   "c": "C1",
+   "capitulo": "descripcion_proyecto",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G1-17"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R1",
+    "R18"
+   ],
+   "justificacion": "Cubre R1 (parcial), R18 (parcial)"
+  },
+  {
+   "c": "C2",
+   "capitulo": "descripcion_proyecto",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G1-1",
+    "G1-2"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R4",
+    "R5",
+    "R8"
+   ],
+   "justificacion": "Cubre R4 (completa), R5 (completa), R8 (completa)",
+   "tambien_anticipa": "R2 obs. 1 y 26 (pozos del Sector 4: volumen, duración y puntos de extracción)"
+  },
+  {
+   "c": "C3",
+   "capitulo": "descripcion_proyecto",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G1-3",
+    "G6-25",
+    "G1-5"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R2",
+    "R3",
+    "R6"
+   ],
+   "justificacion": "Cubre R2 (completa), R3 (completa), R6 (completa)",
+   "tambien_anticipa": "R2 obs. 25 (registro de agua de humectación)"
+  },
+  {
+   "c": "C4",
+   "capitulo": "descripcion_proyecto",
+   "componente": "aguas_superficiales",
+   "pas": "",
+   "ids_origen": [
+    "G1-4"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R9"
+   ],
+   "justificacion": "Cubre R9 (completa)"
+  },
+  {
+   "c": "C5",
+   "capitulo": "descripcion_proyecto",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G1-10"
+   ],
+   "clase": "fuera_de_competencia",
+   "justificacion": "Inconsistencia real (Cap. 1 §5.4.1.9.2: fosas sépticas retiradas por contratista; Anexo 9.5: fosas dren con infiltración), pero la disposición de aguas servidas es competencia de la SEREMI de Salud (PAS 138).",
+   "verificacion_eia": "verificado: 5158_0000_MA_EIA_100_1 l.8078 y Anexo 9.5 (905) l.207"
+  },
+  {
+   "c": "C6",
+   "capitulo": "descripcion_proyecto",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G1-13",
+    "G3-18"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R3",
+    "R7",
+    "R16"
+   ],
+   "justificacion": "Cubre R3 (completa), R7 (completa), R16 (parcial)"
+  },
+  {
+   "c": "C7",
+   "capitulo": "descripcion_proyecto",
+   "componente": "aguas_superficiales",
+   "pas": "",
+   "ids_origen": [
+    "G1-15"
+   ],
+   "clase": "valida_no_levantada",
+   "justificacion": "El Cap. 1 reconoce que las escorrentías del depósito durante la construcción no serán captadas por los canales y remite a un plan de manejo que no presenta.",
+   "verificacion_eia": "citas literales verificadas"
+  },
+  {
+   "c": "C8",
+   "capitulo": "descripcion_proyecto",
+   "componente": "aguas_superficiales",
+   "pas": "",
+   "ids_origen": [
+    "G1-18"
+   ],
+   "clase": "anticipa_posterior",
+   "justificacion": "Pide cuantificar las superficies del Sur-Sur y La Española que interceptan precipitación y escorrentía; la DGA exigió en R3 una metodología para restituir esos volúmenes y en R2 PAS para esas obras en cauce.",
+   "ronda_posterior": "R3 obs. 39; R2 obs. 28"
+  },
+  {
+   "c": "C9",
+   "capitulo": "area_influencia",
+   "componente": "aguas_superficiales",
+   "pas": "",
+   "ids_origen": [
+    "G1-6",
+    "G2-1",
+    "G1-7"
+   ],
+   "clase": "valida_no_levantada",
+   "justificacion": "El AI de hidrología se descarta por falta de escurrimiento permanente, y las áreas de cuenca no coinciden entre Cap. 2 (El Bronce 43,6 km², El Buitre 19,8 km²) y Tabla 4.4-93 (47,77 y 32,32 km²).",
+   "verificacion_eia": "citas literales verificadas"
+  },
+  {
+   "c": "C10",
+   "capitulo": "area_influencia",
+   "componente": "aguas_superficiales",
+   "pas": "",
+   "ids_origen": [
+    "G1-8",
+    "G4-2"
+   ],
+   "clase": "valida_no_levantada",
+   "justificacion": "El AI de calidad se iguala al límite del modelo numérico y omite las escorrentías de contacto del DEB (cuencas 10 y 11); se relaciona con R32.",
+   "verificacion_eia": "citas literales verificadas"
+  },
+  {
+   "c": "C11",
+   "capitulo": "area_influencia",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G1-9"
+   ],
+   "clase": "dudosa",
+   "justificacion": "La infiltración de efluente tratado en el Área Puerto es real (Anexo 9.5), pero es de baja relevancia hídrica y competencia principal de la SEREMI de Salud.",
+   "verificacion_eia": "citas literales verificadas"
+  },
+  {
+   "c": "C12",
+   "capitulo": "area_influencia",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G1-11",
+    "G3-3"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R53"
+   ],
+   "justificacion": "Cubre R53 (parcial)"
+  },
+  {
+   "c": "C13",
+   "capitulo": "area_influencia",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G1-12"
+   ],
+   "clase": "valida_no_levantada",
+   "justificacion": "El acueducto tiene 3 puntos de drenaje de emergencia y aumenta su caudal a 570 L/s, pero las obras lineales se excluyen del AI hídrico.",
+   "verificacion_eia": "citas literales verificadas"
+  },
+  {
+   "c": "C14",
+   "capitulo": "linea_base",
+   "componente": "aguas_superficiales",
+   "pas": "",
+   "ids_origen": [
+    "G2-2"
+   ],
+   "clase": "valida_no_levantada",
+   "justificacion": "La morfometría usa ASTER GDEM 2011 y la fuente EIA 2030 para cuencas 'altamente intervenidas'; es de competencia DGA y relevancia moderada.",
+   "verificacion_eia": "citas literales verificadas"
+  },
+  {
+   "c": "C15",
+   "capitulo": "linea_base",
+   "componente": "aguas_superficiales",
+   "pas": "",
+   "ids_origen": [
+    "G2-3",
+    "G2-7"
+   ],
+   "clase": "dudosa",
+   "justificacion": "Fusionar Dispatch y El Bronce (<1,4 km) es práctica habitual; observación de bajo valor para la DGA.",
+   "verificacion_eia": "citas literales verificadas"
+  },
+  {
+   "c": "C16",
+   "capitulo": "linea_base",
+   "componente": "aguas_superficiales",
+   "pas": "",
+   "ids_origen": [
+    "G2-4",
+    "G2-5",
+    "G2-6",
+    "G2-10",
+    "G3-20"
+   ],
+   "clase": "valida_no_levantada",
+   "justificacion": "Verificado: Hidrología §3.7 dice 'durante 2018 no se registraron precipitaciones' en Puerto y la Tabla II.4 de Clima registra 2,5 mm con 99,9% de datos válidos. Error real y menor.",
+   "verificacion_eia": "verificado: Cap 3.7 l.1940; Cap 3.1 Tabla II.4 l.623"
+  },
+  {
+   "c": "C17",
+   "capitulo": "linea_base",
+   "componente": "aguas_superficiales",
+   "pas": "",
+   "ids_origen": [
+    "G2-8",
+    "G2-9"
+   ],
+   "clase": "valida_no_levantada",
+   "justificacion": "Se elige LogPearson III con estadístico 1,44 frente a Pearson III con 0,33, y P50 distinto según la estación patrón (8,22 vs 9,56 mm).",
+   "verificacion_eia": "citas literales verificadas"
+  },
+  {
+   "c": "C18",
+   "capitulo": "linea_base",
+   "componente": "aguas_superficiales",
+   "pas": "",
+   "ids_origen": [
+    "G2-11"
+   ],
+   "clase": "valida_no_levantada",
+   "justificacion": "La escorrentía se estima con el coeficiente 0,03 de la cuenca del Salado y precipitación uniforme de El Bronce para tres cuencas.",
+   "verificacion_eia": "citas literales verificadas"
+  },
+  {
+   "c": "C19",
+   "capitulo": "linea_base",
+   "componente": "aguas_superficiales",
+   "pas": "",
+   "ids_origen": [
+    "G2-13"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R33"
+   ],
+   "justificacion": "Cubre R33 (completa)"
+  },
+  {
+   "c": "C20",
+   "capitulo": "linea_base",
+   "componente": "aguas_superficiales",
+   "pas": "",
+   "ids_origen": [
+    "G4-1"
+   ],
+   "clase": "valida_no_levantada",
+   "justificacion": "El Cap. 3.9 caracteriza exclusivamente aguas subterráneas; no hay caracterización de escorrentías intermitentes.",
+   "verificacion_eia": "citas literales verificadas"
+  },
+  {
+   "c": "C21",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G3-2",
+    "G5-9",
+    "G3-4"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R14",
+    "R42",
+    "R45",
+    "R46",
+    "R48",
+    "R49"
+   ],
+   "justificacion": "Cubre R14 (completa), R42 (completa), R45 (completa), R46 (completa), R48 (completa), R49 (completa)"
+  },
+  {
+   "c": "C22",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G3-5",
+    "G3-13"
+   ],
+   "clase": "valida_no_levantada",
+   "justificacion": "Verificado: en el Anexo 3.8.A, LD-022 tiene cota de terreno 542,80 y cota collar 702,81 (fuente ASTER-GDEM), una diferencia de 160 m.",
+   "verificacion_eia": "verificado: Anexo 3.8.A l.21"
+  },
+  {
+   "c": "C23",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G3-6",
+    "G4-24"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R13",
+    "R23",
+    "R47",
+    "R67",
+    "R70"
+   ],
+   "justificacion": "Cubre R13 (completa), R23 (parcial), R47 (completa), R67 (parcial), R70 (parcial)",
+   "tambien_anticipa": "R3 obs. 21 (estado constructivo de WM17/WM18, profundidad de fondo)"
+  },
+  {
+   "c": "C24",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G3-7",
+    "G3-8",
+    "G3-9"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R22",
+    "R25",
+    "R69"
+   ],
+   "justificacion": "Cubre R22 (completa), R25 (parcial), R69 (completa)"
+  },
+  {
+   "c": "C25",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G3-10",
+    "G3-14"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R18",
+    "R19",
+    "R26",
+    "R29",
+    "R50",
+    "R52",
+    "R66"
+   ],
+   "justificacion": "Cubre R18 (parcial), R19 (completa), R26 (parcial), R29 (parcial), R50 (parcial), R52 (completa), R66 (parcial)",
+   "tambien_anticipa": "R3 obs. 48 ii (KMZ unificado de puntos de monitoreo)"
+  },
+  {
+   "c": "C26",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G3-11",
+    "G3-19",
+    "G4-7"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R20"
+   ],
+   "justificacion": "Cubre R20 (parcial)"
+  },
+  {
+   "c": "C27",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G3-15",
+    "G3-16",
+    "G5-8"
+   ],
+   "clase": "valida_no_levantada",
+   "justificacion": "Verificado: el texto asigna Ss 10⁻⁶ 1/m a UH-R2 y la Tabla 3.8-9 da un rango de 10⁻⁵ a 10⁻³; además §3.8.4.6.3 dice primero que no hay información empírica y luego que 'existe suficiente información'.",
+   "verificacion_eia": "verificado: Cap 3.8 l.2124, 2158, 2025, 2075"
+  },
+  {
+   "c": "C28",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G3-17"
+   ],
+   "clase": "valida_no_levantada",
+   "justificacion": "Rangos de K de UH-A1 de 8–89 y 14–300 m/d frente a 10–58 m/d adoptado y 30 m/d representativo, sin criterio explícito.",
+   "verificacion_eia": "citas literales verificadas"
+  },
+  {
+   "c": "C29",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G4-3",
+    "G4-4",
+    "G4-5",
+    "G4-6"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R20",
+    "R24",
+    "R28",
+    "R29"
+   ],
+   "justificacion": "Cubre R20 (parcial), R24 (completa), R28 (parcial), R29 (parcial)",
+   "tambien_anticipa": "R3 obs. 21 iii (pozo aluvial aguas abajo de WM-11, cerca del pozo Domo)"
+  },
+  {
+   "c": "C30",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G4-8",
+    "G4-9"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R25",
+    "R50",
+    "R68",
+    "R69"
+   ],
+   "justificacion": "Cubre R25 (parcial), R50 (parcial), R68 (completa), R69 (completa)"
+  },
+  {
+   "c": "C31",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G4-10",
+    "G4-11",
+    "G4-12",
+    "G4-16"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R28"
+   ],
+   "justificacion": "Cubre R28 (parcial)"
+  },
+  {
+   "c": "C32",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G4-13",
+    "G4-14",
+    "G4-15"
+   ],
+   "clase": "anticipa_posterior",
+   "justificacion": "Pide trazabilidad de los registros químicos (certificados, metodología de purga y estabilización); en R2 la DGA objetó datos in situ no trazables y pidió registro de purga.",
+   "ronda_posterior": "R2 obs. 10, 11 y 23"
+  },
+  {
+   "c": "C33",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G4-17"
+   ],
+   "clase": "valida_no_levantada",
+   "justificacion": "Verificado: la línea base usa 20 parámetros cuando CCMC cuenta con hasta 92 (Cap. 3.9 l.416 y l.463).",
+   "verificacion_eia": "verificado: Cap 3.9 l.416, 463"
+  },
+  {
+   "c": "C34",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G4-18",
+    "G4-23"
+   ],
+   "clase": "valida_no_levantada",
+   "justificacion": "Verificado: P75 de CE aluvial de 2.090 µS/cm en el Cap. 4 frente a 2.290 µS/cm en la Tabla 3.9.17.",
+   "verificacion_eia": "verificado: Cap 4 l.7087; Cap 3.9 l.4211"
+  },
+  {
+   "c": "C35",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G4-19",
+    "G4-20"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R65"
+   ],
+   "justificacion": "Cubre R65 (parcial)"
+  },
+  {
+   "c": "C36",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G5-5"
+   ],
+   "clase": "valida_no_levantada",
+   "justificacion": "El Anexo 4.4.B estima niveles de preminado de 1993 a partir de niveles posteriores; es una hipótesis de calibración discutible.",
+   "verificacion_eia": "citas literales verificadas"
+  },
+  {
+   "c": "C37",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G5-6",
+    "G5-7"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R53"
+   ],
+   "justificacion": "Cubre R53 (parcial)"
+  },
+  {
+   "c": "C38",
+   "capitulo": "linea_base",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G5-10",
+    "G5-11"
+   ],
+   "clase": "valida_no_levantada",
+   "justificacion": "Verificado: el cambio de almacenamiento 1993–2011 es 288 L/s en una tabla y 432 L/s en otra del Anexo 4.4.A; la descarga lateral es 363 L/s simulada frente a 169 L/s conceptual.",
+   "verificacion_eia": "verificado: Anexo 4.4.A l.4883, 5558; Anexo 4.4.B"
+  },
+  {
+   "c": "C39",
+   "capitulo": "prediccion_impactos",
+   "componente": "aguas_superficiales",
+   "pas": "",
+   "ids_origen": [
+    "G2-12",
+    "G6-1"
+   ],
+   "clase": "anticipa_posterior",
+   "justificacion": "Exige evaluar la intercepción de áreas tributarias por rajos y depósitos; la DGA exigió después PAS 156/157 para esas obras en cauce y la restitución de los volúmenes interceptados.",
+   "ronda_posterior": "R2 obs. 28; R3 obs. 39"
+  },
+  {
+   "c": "C40",
+   "capitulo": "prediccion_impactos",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G2-21",
+    "G5-13"
+   ],
+   "clase": "valida_no_levantada",
+   "justificacion": "Verificado: recarga aluvial fija de 480 L/s para 2019–2240 (Anexo 4.4.C, Tabla 5-2), sin escenarios secos.",
+   "verificacion_eia": "verificado: Anexo 4.4.C l.716"
+  },
+  {
+   "c": "C41",
+   "capitulo": "prediccion_impactos",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G3-1",
+    "G5-1",
+    "G6-5",
+    "G5-2",
+    "G5-3"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R10",
+    "R16",
+    "R17",
+    "R43",
+    "R51"
+   ],
+   "justificacion": "Cubre R10 (parcial), R16 (parcial), R17 (parcial), R43 (completa), R51 (completa)",
+   "tambien_anticipa": "R2 obs. 4 y 8 (labores subterráneas 2040 en el modelo y figuras de su evolución)"
+  },
+  {
+   "c": "C42",
+   "capitulo": "prediccion_impactos",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G5-12"
+   ],
+   "clase": "valida_no_levantada",
+   "justificacion": "Verificado: recarga lateral sur constante de 380 L/s y nivel fijo de 326 m s.n.m. hasta 2240, mientras el modelo conceptual da 0–10 L/s en 2017.",
+   "verificacion_eia": "verificado: Anexo 4.4.C l.692, 738; Anexo 4.4.A l.4550"
+  },
+  {
+   "c": "C43",
+   "capitulo": "prediccion_impactos",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G5-14"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R8"
+   ],
+   "justificacion": "Cubre R8 (completa)"
+  },
+  {
+   "c": "C44",
+   "capitulo": "prediccion_impactos",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G4-22",
+    "G5-15",
+    "G6-6"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R13",
+    "R23",
+    "R24",
+    "R42",
+    "R49",
+    "R53",
+    "R65",
+    "R70"
+   ],
+   "justificacion": "Cubre R13 (completa), R23 (parcial), R24 (completa), R42 (completa), R49 (completa), R53 (parcial), R65 (parcial), R70 (parcial)"
+  },
+  {
+   "c": "C45",
+   "capitulo": "prediccion_impactos",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G5-17"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R14",
+    "R52"
+   ],
+   "justificacion": "Cubre R14 (completa), R52 (completa)",
+   "tambien_anticipa": "R2 obs. 6 y 7; R3 obs. 5 (modelación del pit lake)"
+  },
+  {
+   "c": "C46",
+   "capitulo": "prediccion_impactos",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G4-25",
+    "G5-18",
+    "G6-7",
+    "G6-8"
+   ],
+   "clase": "anticipa_posterior",
+   "justificacion": "Pide un modelo de transporte de solutos que incluya la laguna de rajo; en R2 la DGA pidió modelar las infiltraciones al rajo y la calidad del pit lake.",
+   "ronda_posterior": "R2 obs. 6"
+  },
+  {
+   "c": "C47",
+   "capitulo": "prediccion_impactos",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G5-19",
+    "G5-20"
+   ],
+   "clase": "valida_no_levantada",
+   "justificacion": "Verificado: drenes basales de 285 L/s simulados frente a ~100 L/s observados y 640 frente a 600 Mton entre anexos.",
+   "verificacion_eia": "verificado: Apéndice 4.4.C.1 l.252-253"
+  },
+  {
+   "c": "C48",
+   "capitulo": "prediccion_impactos",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G1-14",
+    "G5-22",
+    "G6-10"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R3",
+    "R7",
+    "R11"
+   ],
+   "justificacion": "Cubre R3 (completa), R7 (completa), R11 (parcial)",
+   "tambien_anticipa": "R2 obs. 5 (extender la simulación de infiltraciones El Buitre/DR Candelaria a postcierre)"
+  },
+  {
+   "c": "C49",
+   "capitulo": "prediccion_impactos",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G5-23",
+    "G5-24"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R22"
+   ],
+   "justificacion": "Cubre R22 (completa)"
+  },
+  {
+   "c": "C50",
+   "capitulo": "prediccion_impactos",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G6-2",
+    "G5-25"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R44",
+    "R54"
+   ],
+   "justificacion": "Cubre R44 (completa), R54 (parcial)"
+  },
+  {
+   "c": "C51",
+   "capitulo": "art11",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G5-4",
+    "G6-3"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R44",
+    "R54"
+   ],
+   "justificacion": "Cubre R44 (completa), R54 (parcial)"
+  },
+  {
+   "c": "C52",
+   "capitulo": "art11",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G5-16",
+    "G6-4"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R43"
+   ],
+   "justificacion": "Cubre R43 (completa)"
+  },
+  {
+   "c": "C53",
+   "capitulo": "pas",
+   "componente": "aguas_superficiales",
+   "pas": "155",
+   "ids_origen": [
+    "GPAS-1"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R30",
+    "R39"
+   ],
+   "justificacion": "Cubre R30 (completa), R39 (parcial)",
+   "tambien_anticipa": "R2 obs. 31 a-b (canal de desvío, alcantarillas y canales secundarios como un solo sistema PAS 155)"
+  },
+  {
+   "c": "C54",
+   "capitulo": "pas",
+   "componente": "aguas_superficiales",
+   "pas": "155",
+   "ids_origen": [
+    "G2-14",
+    "G2-15",
+    "GPAS-2"
+   ],
+   "clase": "valida_no_levantada",
+   "justificacion": "El propio Anexo 9.11 admite que las distribuciones 'no logran representar bien' los datos y que los valores de 1 h 'parecen bajos'.",
+   "verificacion_eia": "citas literales verificadas"
+  },
+  {
+   "c": "C55",
+   "capitulo": "pas",
+   "componente": "aguas_superficiales",
+   "pas": "155",
+   "ids_origen": [
+    "GPAS-3"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R33"
+   ],
+   "justificacion": "Cubre R33 (completa)"
+  },
+  {
+   "c": "C56",
+   "capitulo": "pas",
+   "componente": "aguas_superficiales",
+   "pas": "155",
+   "ids_origen": [
+    "G2-17",
+    "GPAS-4"
+   ],
+   "clase": "valida_no_levantada",
+   "justificacion": "Verificado: el Q200 de las subcuencas 8 y 9 está invertido entre la Tabla 2.2-6 (1,6 y 7,1) y la Tabla 2.2-9 (7,1 y 1,6) del Anexo 9.11; el total del canal no cambia, pero sí las secciones intermedias.",
+   "verificacion_eia": "verificado: Anexo 9.11 l.787, 958-959"
+  },
+  {
+   "c": "C57",
+   "capitulo": "pas",
+   "componente": "aguas_superficiales",
+   "pas": "155",
+   "ids_origen": [
+    "G2-16",
+    "G2-19",
+    "GPAS-5"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R32"
+   ],
+   "justificacion": "Cubre R32 (completa)"
+  },
+  {
+   "c": "C58",
+   "capitulo": "pas",
+   "componente": "aguas_superficiales",
+   "pas": "155",
+   "ids_origen": [
+    "GPAS-6"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R32"
+   ],
+   "justificacion": "Cubre R32 (completa)",
+   "tambien_anticipa": "R2 obs. 31 e; R3 obs. 30 (no usar material minero en las obras de desvío)"
+  },
+  {
+   "c": "C59",
+   "capitulo": "pas",
+   "componente": "hidrogeologia",
+   "pas": "155",
+   "ids_origen": [
+    "GPAS-7"
+   ],
+   "clase": "valida_no_levantada",
+   "justificacion": "El PAS 155 describe un horizonte somero fracturado sin ensayos de permeabilidad del trazado (guía PAS 155 b.2/b.4).",
+   "verificacion_eia": "citas literales verificadas"
+  },
+  {
+   "c": "C60",
+   "capitulo": "pas",
+   "componente": "aguas_superficiales",
+   "pas": "155",
+   "ids_origen": [
+    "G2-20",
+    "GPAS-8"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R34"
+   ],
+   "justificacion": "Cubre R34 (completa)"
+  },
+  {
+   "c": "C61",
+   "capitulo": "pas",
+   "componente": "aguas_superficiales",
+   "pas": "155",
+   "ids_origen": [
+    "GPAS-9"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R33"
+   ],
+   "justificacion": "Cubre R33 (completa)"
+  },
+  {
+   "c": "C62",
+   "capitulo": "pas",
+   "componente": "aguas_superficiales",
+   "pas": "156",
+   "ids_origen": [
+    "GPAS-10",
+    "GPAS-11"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R12",
+    "R31",
+    "R35",
+    "R36",
+    "R37",
+    "R38",
+    "R39",
+    "R41"
+   ],
+   "justificacion": "Cubre R12 (parcial), R31 (parcial), R35 (completa), R36 (completa), R37 (completa), R38 (parcial), R39 (parcial), R41 (parcial)"
+  },
+  {
+   "c": "C63",
+   "capitulo": "pas",
+   "componente": "aguas_superficiales",
+   "pas": "156",
+   "ids_origen": [
+    "GPAS-12",
+    "GPAS-13"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R37",
+    "R41"
+   ],
+   "justificacion": "Cubre R37 (completa), R41 (parcial)"
+  },
+  {
+   "c": "C64",
+   "capitulo": "pas",
+   "componente": "aguas_superficiales",
+   "pas": "156",
+   "ids_origen": [
+    "GPAS-14"
+   ],
+   "clase": "dudosa",
+   "justificacion": "El Anexo 9.12 sí da un plazo (≈1 año, solo en periodos sin escurrimiento); pedir un cronograma mensual por cruce es excesivo.",
+   "verificacion_eia": "citas literales verificadas"
+  },
+  {
+   "c": "C65",
+   "capitulo": "pas",
+   "componente": "aguas_superficiales",
+   "pas": "156",
+   "ids_origen": [
+    "GPAS-15"
+   ],
+   "clase": "anticipa_posterior",
+   "justificacion": "El argumento 'la intermitencia no exime de acreditar el seguimiento' coincide con la objeción de la DGA en R3 al PAS 156 (obras mineras).",
+   "ronda_posterior": "R3 obs. 33"
+  },
+  {
+   "c": "C66",
+   "capitulo": "pas",
+   "componente": "aguas_superficiales",
+   "pas": "157",
+   "ids_origen": [
+    "G2-18",
+    "GPAS-16",
+    "GPAS-17"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R40"
+   ],
+   "justificacion": "Cubre R40 (completa)"
+  },
+  {
+   "c": "C67",
+   "capitulo": "pas",
+   "componente": "aguas_superficiales",
+   "pas": "157",
+   "ids_origen": [
+    "GPAS-18"
+   ],
+   "clase": "valida_no_levantada",
+   "justificacion": "Los coeficientes de Manning de 0,15–0,28 (Jarrett) y la altura normal como condición de borde en el Apéndice 9.13-2 son discutibles.",
+   "verificacion_eia": "citas literales verificadas"
+  },
+  {
+   "c": "C68",
+   "capitulo": "pas",
+   "componente": "aguas_superficiales",
+   "pas": "157",
+   "ids_origen": [
+    "GPAS-19",
+    "GPAS-22"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R40"
+   ],
+   "justificacion": "Cubre R40 (completa)"
+  },
+  {
+   "c": "C69",
+   "capitulo": "pas",
+   "componente": "aguas_superficiales",
+   "pas": "157",
+   "ids_origen": [
+    "GPAS-20",
+    "GPAS-21"
+   ],
+   "clase": "valida_no_levantada",
+   "justificacion": "El propio Apéndice 9.13-2 reconoce granulometría no representativa y que se requieren investigaciones de sitio.",
+   "verificacion_eia": "citas literales verificadas"
+  },
+  {
+   "c": "C70",
+   "capitulo": "pas",
+   "componente": "aguas_superficiales",
+   "pas": "157",
+   "ids_origen": [
+    "GPAS-23"
+   ],
+   "clase": "valida_no_levantada",
+   "justificacion": "El Anexo 9.13 declara que 'no se considera medidas para minimizar efectos sobre calidad de las aguas'.",
+   "verificacion_eia": "citas literales verificadas"
+  },
+  {
+   "c": "C71",
+   "capitulo": "pas",
+   "componente": "aguas_superficiales",
+   "pas": "157",
+   "ids_origen": [
+    "GPAS-24"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R34"
+   ],
+   "justificacion": "Cubre R34 (completa)",
+   "tambien_anticipa": "R3 obs. 31 (mantención de las obras de desvío después del cierre)"
+  },
+  {
+   "c": "C72",
+   "capitulo": "pas",
+   "componente": "hidrogeologia",
+   "pas": "158",
+   "ids_origen": [
+    "G1-16",
+    "GPAS-25",
+    "G5-21",
+    "G6-9"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R15"
+   ],
+   "justificacion": "Cubre R15 (completa)",
+   "tambien_anticipa": "R3 obs. 10 (SCI en cierre hasta caudal < 10 L/s)"
+  },
+  {
+   "c": "C73",
+   "capitulo": "medidas",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G6-11",
+    "G6-12",
+    "G6-13"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R54",
+    "R55"
+   ],
+   "justificacion": "Cubre R54 (parcial), R55 (completa)",
+   "tambien_anticipa": "R2 obs. 27; R3 obs. 43-45 (control, coordenadas y reporte de MC2)"
+  },
+  {
+   "c": "C74",
+   "capitulo": "contingencias",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G6-22"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R11",
+    "R64",
+    "R72"
+   ],
+   "justificacion": "Cubre R11 (parcial), R64 (parcial), R72 (completa)",
+   "tambien_anticipa": "R2 obs. 24 (contingencias de infiltración hasta cierre y postcierre)"
+  },
+  {
+   "c": "C75",
+   "capitulo": "contingencias",
+   "componente": "aguas_superficiales",
+   "pas": "",
+   "ids_origen": [
+    "G6-23"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R33"
+   ],
+   "justificacion": "Cubre R33 (completa)"
+  },
+  {
+   "c": "C76",
+   "capitulo": "contingencias",
+   "componente": "aguas_superficiales",
+   "pas": "",
+   "ids_origen": [
+    "G6-24"
+   ],
+   "clase": "anticipa_posterior",
+   "justificacion": "Pide extender el plan de contingencia por derrames e infiltración hacia aguas; en R2 la DGA pidió extender el plan de contingencia de derrames e infiltraciones a cierre y postcierre.",
+   "ronda_posterior": "R2 obs. 24"
+  },
+  {
+   "c": "C77",
+   "capitulo": "seguimiento",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G6-14"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R56",
+    "R58",
+    "R62",
+    "R75",
+    "R76"
+   ],
+   "justificacion": "Cubre R56 (parcial), R58 (parcial), R62 (parcial), R75 (completa), R76 (completa)"
+  },
+  {
+   "c": "C78",
+   "capitulo": "seguimiento",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G6-15"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R23",
+    "R53",
+    "R73",
+    "R74"
+   ],
+   "justificacion": "Cubre R23 (parcial), R53 (parcial), R73 (parcial), R74 (completa)"
+  },
+  {
+   "c": "C79",
+   "capitulo": "seguimiento",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G6-16",
+    "G6-17"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R66"
+   ],
+   "justificacion": "Cubre R66 (parcial)",
+   "tambien_anticipa": "R3 obs. 23-24 (perfiles de pozos del PSA)"
+  },
+  {
+   "c": "C80",
+   "capitulo": "seguimiento",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G6-18",
+    "G6-19",
+    "G6-20"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R64",
+    "R72",
+    "R73"
+   ],
+   "justificacion": "Cubre R64 (parcial), R72 (completa), R73 (parcial)",
+   "tambien_anticipa": "R3 obs. 22 (medición continua de nivel con verificación manual)"
+  },
+  {
+   "c": "C81",
+   "capitulo": "seguimiento",
+   "componente": "hidrogeologia",
+   "pas": "",
+   "ids_origen": [
+    "G6-21"
+   ],
+   "clase": "acierto_r1",
+   "cubre": [
+    "R72"
+   ],
+   "justificacion": "Cubre R72 (completa)",
+   "tambien_anticipa": "R2 obs. 7 y 17; R3 obs. 40-41 (monitoreo de cierre y postcierre)"
+  }
+ ]
+}

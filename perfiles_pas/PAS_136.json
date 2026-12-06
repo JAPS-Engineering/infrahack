@@ -1,0 +1,812 @@
+{
+ "entidad": "PAS 136",
+ "estadisticas": {
+  "observaciones": 610,
+  "proyectos_con_observaciones": 23,
+  "proyectos_analizados": 30,
+  "obs_por_proyecto": 26.5,
+  "por_ronda": {
+   "1": 361,
+   "2": 172,
+   "3": 61,
+   "4": 16
+  },
+  "gravedad": {
+   "alta": 157,
+   "baja": 75,
+   "media": 378
+  },
+  "pct_reiteracion": 1,
+  "componentes": [
+   [
+    "geologia_geomorfologia",
+    502
+   ],
+   [
+    "hidrogeologia",
+    29
+   ],
+   [
+    "general",
+    26
+   ],
+   [
+    "aguas_superficiales",
+    18
+   ],
+   [
+    "riesgos_naturales",
+    12
+   ],
+   [
+    "suelo",
+    12
+   ],
+   [
+    "residuos_sustancias",
+    4
+   ],
+   [
+    "medio_humano",
+    2
+   ]
+  ],
+  "capitulos": [
+   [
+    "pas",
+    592
+   ],
+   [
+    "descripcion_proyecto",
+    14
+   ],
+   [
+    "normativa",
+    1
+   ],
+   [
+    "participacion_consulta",
+    1
+   ],
+   [
+    "linea_base",
+    1
+   ],
+   [
+    "medidas",
+    1
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    610
+   ]
+  ],
+  "normas": [
+   [
+    "PAS 136",
+    28
+   ],
+   [
+    "Guía Trámite PAS Artículo 136 Reglamento del SEIA",
+    27
+   ],
+   [
+    "Guía Trámite PAS 136",
+    24
+   ],
+   [
+    "PAS art. 136",
+    14
+   ],
+   [
+    "D.S. N°40/2012, PAS 136",
+    8
+   ],
+   [
+    "D.S. N°40/2012, art. 136",
+    8
+   ],
+   [
+    "Guía PAS",
+    8
+   ],
+   [
+    "Guía Trámite PAS 136 pto. I.3",
+    7
+   ],
+   [
+    "Guidelines for Mine Waste Dump and Stockpile Design (Hawley and Cunning)",
+    3
+   ],
+   [
+    "PASM 136",
+    3
+   ],
+   [
+    "NCh 433",
+    3
+   ],
+   [
+    "NCh 2369",
+    3
+   ]
+  ],
+  "obras": [
+   [
+    "botadero de estériles",
+    77
+   ],
+   [
+    "botadero de ripios",
+    62
+   ],
+   [
+    "botadero",
+    59
+   ],
+   [
+    "botaderos",
+    27
+   ],
+   [
+    "depósitos",
+    20
+   ],
+   [
+    "pilas de lixiviación",
+    15
+   ],
+   [
+    "botadero de estérils",
+    15
+   ],
+   [
+    "depósitos de estériles",
+    14
+   ],
+   [
+    "stock de mineral",
+    13
+   ],
+   [
+    "Pila ROM",
+    12
+   ],
+   [
+    "depósito de relaves",
+    11
+   ],
+   [
+    "faena",
+    11
+   ]
+  ],
+  "pas": [
+   [
+    "136",
+    610
+   ],
+   [
+    "137",
+    2
+   ]
+  ]
+ },
+ "cobertura_pct": 100,
+ "checklist": [
+  {
+   "titulo": "Estabilidad física de depósitos y pilas",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿El análisis de estabilidad física considera criterios de aceptabilidad conservadores (FS mínimo, probabilidad de falla), sismo máximo creíble, coeficientes sísmicos actuales, fallas profundas/globales, topografía real y análisis Mohr-Coulomb, con factores de seguridad conservadores?",
+   "que_revisar": "FS, taludes, bermas, saturación, largo plazo, condiciones sísmicas, comparación de dimensiones, material fino/humedad, estabilidad de pilas con napa freática de 1,0 m (FS ≥ 1)",
+   "senales_de_alerta": "FS insuficiente o no conservador, análisis sin sismo o sin napa freática, inconsistencia con datos geotécnicos",
+   "normas": "DS 132; guía de presentación de botaderos",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Botaderos, relaves, pilas de lixiviación y acopios",
+   "observaciones": 123,
+   "proyectos": 18,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Fundamentos de estabilidad de ampliaciones Norte y Nantoco; caracterización materiales de base.",
+     "cita": "Se solicitan al titular presentar los fundamentos efectivamente utilizados para el cálculo de la estabilidad de las ampliaciones de botaderos Norte y Nantoco"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Realizar estudio de licuefacción del relave (asentamientos diferenciales y falla local)",
+     "cita": "Se solicita un estudio de licuefacción del relave para ver si puede licuar, sin fallar, pero que genere asentamientos diferenciales en el botadero y fallar localmente"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar análisis de estabilidad de los botaderos con medios de prueba.",
+     "cita": "Si bien se presenta un informe geomecánico de mina Cardenilla, este informe no da cuenta específicamente de la situación de estabilidad de los botaderos, que son materia relevante de esta evaluación, de manera que deberá presentar el respec"
+    }
+   ]
+  },
+  {
+   "titulo": "Contenido formal y consistencia documental del PAS/EIA-DIA",
+   "componente": "general",
+   "pregunta": "¿El PAS/EIA-DIA presenta de forma completa y consistente el contenido técnico y formal exigido (procesos, residuos, especies minerales, coordenadas, cronograma, autorizaciones, faenas adyacentes, plan de cumplimiento ambiental, antecedentes actualizados y respuestas a observaciones previas)?",
+   "que_revisar": "Contenido formal y técnico del PAS, consistencia entre tablas/figuras/anexos/capítulos, tonelajes y masas, coherencia interna del informe, referencias bibliográficas y estudios de caída de rocas",
+   "senales_de_alerta": "Inconsistencias entre documentos, datos faltantes o no actualizados, informes internos contradictorios",
+   "normas": "Ley 19.300 y DS 40/2012; guía de presentación de botaderos",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los proyectos mineros",
+   "observaciones": 69,
+   "proyectos": 17,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar contenidos técnicos y formales del PAS 136 para acumulaciones de mineral y ampliaciones de botaderos.",
+     "cita": "Presentar los contenidos técnicos y formales del PAS 136 para todas las acumulaciones de mineral anunciadas en la descripción"
+    },
+    {
+     "proyecto": "Fenix Gold",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar cómo se analizará el porcentaje restante de material y medidas si presenta drenaje ácido o lixiviación.",
+     "cita": "Se solicita mencionar como se realizará el análisis del porcentaje restante, y las acciones o medidas a considerar si se presenta material con potencial de drenaje ácido"
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Corroborar modificaciones/actualizaciones de la Pila ROM y si implica actualización del PAS",
+     "cita": "se solicita al titular corroborar cuales son las modificaciones o actualizaciones de esta instalación, Pila ROM, que implique actualización del correspondiente PAS"
+    }
+   ]
+  },
+  {
+   "titulo": "Geometría, capacidad y consistencia del diseño de depósitos",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿La geometría, capacidad y volumen de los depósitos son reales, coherentes entre PAS y anexos, y consistentes con la geometría autorizada?",
+   "que_revisar": "Dimensiones máximas, terrazas, perfiles, planos, cotas, tonelajes, superficies, capacidad, estado actual/final, piscinas de emergencia y sedimentos (capacidad, secuencia, ubicación)",
+   "senales_de_alerta": "Geometría inconsistente entre documentos, capacidad sobreestimada, piscinas no documentadas",
+   "normas": "DS 132; guía de presentación de botaderos",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Botaderos, acopios, pilas y depósitos de sedimentos",
+   "observaciones": 67,
+   "proyectos": 16,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Revisar geometría del área basal máxima del depósito y corregir coordenadas y área abarcada.",
+     "cita": "al comparar las coordenadas UTM de los vértices del área que abarcará el depósito presentadas junto al EIA con aquellas coordenadas presentadas en la adenda, no se aprecia el desplazamiento de 100 metros aguas arriba"
+    },
+    {
+     "proyecto": "Fenix Gold",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar capacidad de piscinas en tiempo para contención de emergencia.",
+     "cita": "se requiere conocer cuanta capacidad tienen en el tiempo estas piscinas para la contención de una emergencia."
+    },
+    {
+     "proyecto": "Extensión El Way Este",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Corregir figuras de estabilidad de talud (botadero y acopio carbonato) y adjuntar memoria de cálculo Slide",
+     "cita": "las figuras 2-84 y 2-90 son iguales... las figuras presentadas, no representan la topografía del sector"
+    }
+   ]
+  },
+  {
+   "titulo": "Caracterización geotécnica y ensayos de laboratorio",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿Los parámetros geotécnicos (ángulo de fricción, cohesión, densidad, granulometría, curva Leps, resistencia no drenada, UCS, permeabilidad, triaxial) están respaldados por ensayos representativos, certificados y con memorias de cálculo?",
+   "que_revisar": "Muestras y ensayos de laboratorio, granulometría y controles de material fino, suelo de fundación (columna estratigráfica, ensayos de caliche/sales), tratamiento estadístico y parámetros conservadores ante baja cantidad de ensayos",
+   "senales_de_alerta": "Ensayos no representativos o no certificados, parámetros sin respaldo, baja cantidad de ensayos sin ajuste conservador",
+   "normas": "DS 132; guía de presentación de botaderos",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Botaderos, pilas, stocks y depósitos de estériles/relaves",
+   "observaciones": 105,
+   "proyectos": 14,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Explicitar curva Leps para Botaderos Sur Sur, Nantoco y Norte; cruzar con ensayos URS 2014; memoria de cálculo.",
+     "cita": "Se solicita explicitar la curva de Leps ingresada en el programa para el caso del Botadero Sur Sur, Nantoco y Norte"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Caracterizar material estéril bajo Botadero Sur Sur; ensayos triaxiales/uniaxiales; interfase; materiales Aluvio y Enrocado.",
+     "cita": "Para el caso del material estéril ya existente bajo el Botadero Sur Sur, se solicita indicar cuánto tiempo lleva de depositado"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Confirmar características de materiales de base del botadero El Buitre (relaves drenados y no drenados); curva Leps.",
+     "cita": "En relación con la caracterización de los materiales de la base del botadero el Buitre (incluyendo los relaves), se requiere que se confirmen las características"
+    }
+   ]
+  },
+  {
+   "titulo": "Sismicidad, riesgos naturales y cambio climático",
+   "componente": "riesgos_naturales",
+   "pregunta": "¿El estudio de riesgo sísmico y de deslizamientos considera la infraestructura proyectada, aceleraciones, Kh, periodo de retorno, sismo máximo creíble, distancia máxima de deslizamientos y cambio climático?",
+   "que_revisar": "Catálogo sísmico, atenuación, intraplaca/interplaca, sismo máximo creíble, riesgos naturales y cambio climático en el área de emplazamiento",
+   "senales_de_alerta": "Análisis sísmico incompleto o no consistente con el diseño, riesgos naturales/cambio climático ignorados",
+   "normas": "DS 132; Ley 19.300",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos en zonas sísmicas con depósitos",
+   "observaciones": 48,
+   "proyectos": 13,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Referencias y análisis del sismo máximo creíble; fórmula Saragoni 2005; aceleraciones usadas.",
+     "cita": "Se solicita adjuntar las referencias para el sismo máximo creíble utilizado, y presentar el análisis realizado"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Adjuntar estudio de caída de rocas desde el botadero; máximo alcance y trayectoria, especialmente para ruta C-397.",
+     "cita": "Se solicita adjuntar un estudio de caída de rocas desde el botadero, de manera de determinar el máximo alcance"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Abordar efecto intraplaca de Saragoni y cuantificar aceleraciones descartadas",
+     "cita": "se solicita indicar cómo es abordado este tema en el análisis sísmico presentado, en el sentido de descartar la expresión intraplaca de Saragoni"
+    }
+   ]
+  },
+  {
+   "titulo": "Geoquímica, drenaje ácido y lixiviación",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El PAS evalúa la estabilidad química de los depósitos (drenaje ácido, lixiviación, caracterización mineralógica y sales) con medidas de control y ensayos respaldados?",
+   "que_revisar": "Caracterización geoquímica de materiales, ensayos de drenaje ácido/lixiviación, control de efluentes y finos/dispersión, estabilidad química de pilas",
+   "senales_de_alerta": "Materiales sin caracterización geoquímica, efluentes no monitoreados, finos sin control",
+   "normas": "DS 132; Ley 19.300",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Botaderos, pilas de estéril y relaves",
+   "observaciones": 36,
+   "proyectos": 13,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Informar análisis de potencial de drenaje ácido, caracterización mineralógica y seguimiento de operación.",
+     "cita": "Respecto a la estabilidad química de los botaderos en etapa de construcción y operación, se requiere que el titular informe los análisis realizados para determinar el potencial de drenaje acido, se informe además la caracterización mineraló"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Contemplar medidas para manejo de drenaje ácido o monitoreos para contener tempranamente.",
+     "cita": "considerando que en este último informe se reconoce un potencial generador ácido, deberá contemplarse medidas para su manejo, que deben ser descritas o describir monitoreos que permitan tomar acciones para contener tempranamente cualquier d"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar omisión de capa impermeabilizante o contemplar monitoreos y obras de contención.",
+     "cita": "En caso de pretender no instalar una geomembrana se solicita explicar y fundamentar con mayor detalle por qué no se contempla la instalación de una capa impermeabilizante"
+    }
+   ]
+  },
+  {
+   "titulo": "Geología regional, estructural y emplazamiento",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿El PAS/EIA-DIA describe la geología local y regional, estructuras geológicas, fallas, topografía y ubicación de instalaciones, con planos y perfiles claros?",
+   "que_revisar": "Cartografía oficial, antecedentes vigentes, riesgo PRI, fallas y basamento, topografía actualizada, plantas/perfiles, calicatas y pendiente real, suelos de fundación",
+   "senales_de_alerta": "Topografía desactualizada, fallas no identificadas, suelos de fundación no caracterizados",
+   "normas": "DS 132; Ley 19.300",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros en general",
+   "observaciones": 40,
+   "proyectos": 11,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar distancia mínima entre depósitos e instalaciones; descartar riesgos de estabilidad.",
+     "cita": "Se solicita indicar la distancia mínima que existirá entre los depósitos y el resto de las instalaciones... Se debe descartar técnicamente que existan riesgos de afectar la estabilidad de los depósitos"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Describir geometría, orientación y relación de estructuras en botadero de ripios y pila LSR.",
+     "cita": "no informa respecto de las estructuras identificadas en el área del botadero de ripios de lixiviación y pila LSR. Por lo que se solicita describir en cuanto a su geometría, orientación y relación con las instalaciones o posible afectación s"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Revisar geometría del área basal máxima del depósito y corregir coordenadas y área abarcada.",
+     "cita": "al comparar las coordenadas UTM de los vértices del área que abarcará el depósito presentadas junto al EIA con aquellas coordenadas presentadas en la adenda, no se aprecia el desplazamiento de 100 metros aguas arriba"
+    }
+   ]
+  },
+  {
+   "titulo": "Hidrogeología, nivel freático y piezómetros",
+   "componente": "hidrogeologia",
+   "pregunta": "¿El PAS presenta balance de agua, permeabilidad de unidades, funcionamiento hidráulico, profundidad del nivel freático bajo los depósitos, afloramientos de agua y monitoreo de infiltraciones con piezómetros?",
+   "que_revisar": "Catastro de pozos, recarga/descarga, piezómetros y plan de control del nivel freático bajo la carpeta impermeable, controles de riego, estabilidad de pilas con nivel freático",
+   "senales_de_alerta": "Nivel freático no conocido o no considerado en estabilidad, piezómetros ausentes o mal ubicados",
+   "normas": "DS 132; Ley 19.300",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Botaderos, relaves, pilas y depósitos de estériles",
+   "observaciones": 31,
+   "proyectos": 11,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Efectuar pruebas de campo para definir permeabilidad de unidades UH.",
+     "cita": "se solicita efectuar las pruebas de campo necesarias que permitan definir claramente la permeabilidad de las distintas unidades UH."
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ampliar Anexo 10-3: geología y hidrogeología de botaderos, UH-4 impermeable.",
+     "cita": "Se solicita al titular ampliar y complementar la información presentada en el Anexo 10-3, específicamente en el literal e)"
+    },
+    {
+     "proyecto": "Rajo Inca",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Adjuntar hidrogeología de la zona del botadero de ripios",
+     "cita": "La información hidrogeológica presentada para el botadero de ripios corresponde a la del depósito de relaves Pampa Austral"
+    }
+   ]
+  },
+  {
+   "titulo": "Aguas superficiales, drenaje e intercepción",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El PAS detalla el manejo de escorrentía, quebradas susceptibles, obras de control de infiltración, intercepción de aguas, pretiles y canales, y el destino de las aguas recolectadas?",
+   "que_revisar": "Cuenca, drenaje y desvío de aguas superficiales, canales de contorno, simulaciones de canalización y almacenamiento, medidas contra infiltraciones",
+   "senales_de_alerta": "Obras de control hidrológico no justificadas, drenaje no simulado, destino de aguas no definido",
+   "normas": "DS 132; Ley 19.300",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con depósitos y pilas",
+   "observaciones": 28,
+   "proyectos": 11,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir medidas y sistemas para impedir/minimizar infiltraciones en botaderos.",
+     "cita": "Se solicita incluir las medidas y sistemas que serán implementados para impedir y/o minimizar las infiltraciones"
+    },
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Analizar necesidades obras de intercepción de aguas",
+     "cita": "se solicita analizar e informar respecto de las necesidades de obras de intercepción de aguas que pudieran contactar al depósito"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Entregar memorias de cálculo de canales perimetrales y sistema de manejo de aguas de escorrentía.",
+     "cita": "Se solicita entregar las memorias de cálculos de los canales perimetrales y del sistema de manejo de aguas de escorrentía"
+    }
+   ]
+  },
+  {
+   "titulo": "Monitoreo, control y seguimiento de operación",
+   "componente": "general",
+   "pregunta": "¿El PAS contempla monitoreo de infiltraciones, geoquímico y post-cierre, con instrumentación, niveles de alerta, compromiso en la RCA y medidas de control/seguimiento físico y químico?",
+   "que_revisar": "Plan de control y monitoreo (ácido, grietas, fallas, inestabilidades), instrumentación, sistema de monitoreo de estabilidad/fugas/derrames, herramientas tecnológicas",
+   "senales_de_alerta": "Monitoreo sin instrumentación o sin niveles de alerta, plan de seguimiento ausente",
+   "normas": "Ley 19.300; DS 132",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Depósitos y pilas",
+   "observaciones": 27,
+   "proyectos": 11,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Entregar plan de acción frente a derrumbes y plan de monitoreo geotécnico.",
+     "cita": "Entregar plan de acción frente a derrumbes en los botaderos y plan de monitoreo geotécnico"
+    },
+    {
+     "proyecto": "Fenix Gold",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Incluir plan de medidas y acciones de control de derrames o percolación bajo la pila",
+     "cita": "Se solicita incluir un plan con medidas y acciones de control en caso de derrames o percolación bajo la pila, incluyendo obras mayores."
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar si el muro buttress es medida de cierre e incorporarlo en PAS 137 con monitoreo.",
+     "cita": "Respecto al análisis de estabilidad del botadero Cardenilla, se presenta un muro de buttress para alcanzar la estabilidad de la instalación remanente. Al respecto, se solicita indicar si corresponde a una medida de cierre. Incorporar dicha "
+    }
+   ]
+  },
+  {
+   "titulo": "Layout, ubicación, distancias y franja de seguridad",
+   "componente": "medio_humano",
+   "pregunta": "¿El proyecto indica la ubicación, layout, distancias a centros poblados/cursos de agua, depósitos adyacentes, rutas/caminos y rajos, franja de seguridad DS 132 y medidas de contención?",
+   "que_revisar": "Ubicación y distancias, cronograma temporal de etapas, franja de seguridad de 100 m con KMZ actualizado, área basal/capacidad/volumen ajustados, barreras físicas y pretiles para proteger rutas y obras aledañas, vida útil y riego de depósitos de estériles/ripios",
+   "senales_de_alerta": "Franja de seguridad ausente, distancias no verificadas, depósitos adyacentes sin protección",
+   "normas": "DS 132; Ley 19.300",
+   "gravedad_tipica": "media",
+   "aplica_a": "Botaderos, stocks, pilas y acopios",
+   "observaciones": 27,
+   "proyectos": 9,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión El Way Este",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar distancia de seguridad acopio-pit (mínima sector sur) y evaluar estabilidad rajo-botadero",
+     "cita": "Se solicita indicar cual es la distancia de seguridad que existirá entre el Acopio de carbonatos y el Pit de Explotación..."
+    },
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Análisis cercanía rajo y stock HG; descartar riesgos",
+     "cita": "Aclarar cómo se tuvo en consideración la cercanía del rajo y del stock HG respecto de la estabilidad de las obras"
+    },
+    {
+     "proyecto": "Continuidad Operacional al año 2040 de Compañía Minera Punta de Lobos LTDA.",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Establecer franja de seguridad 100 m (DS 132) para todo el polígono de acopio",
+     "cita": "se solicita establecer franja de seguridad de 100 m conforme a requisito normativo (DS N°132), la que debe ser extensiva para todo el polígono mostrado (tanto el acopio como sectores de explotación)"
+    }
+   ]
+  },
+  {
+   "titulo": "Cronograma y secuencia de construcción/cierre",
+   "componente": "general",
+   "pregunta": "¿El cronograma cubre todas las fases (construcción, operación y cierre) con fechas de inicio y término, y es consistente con la duración de operación, el cierre y las obras anexas?",
+   "que_revisar": "Cronograma, secuencia de construcción/crecimiento/cierre, gráficos y tablas de fechas",
+   "senales_de_alerta": "Cronograma incompleto, fechas inconsistentes con la duración de operación o cierre",
+   "normas": "Ley 19.300; guía de presentación de botaderos",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos mineros en general",
+   "observaciones": 15,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Complementar cronogramas de construcción, crecimiento y cierre con cartas Gantt (Botadero Estériles).",
+     "cita": "Respecto a los puntos c.1) y c.2) 'Cronogramas de construcción', deberá ser detallada y respaldada con cartas tipo Gantt"
+    },
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Complementar secuencia de depositación por años con respaldo gráfico y tablas.",
+     "cita": "Se solicita complementar la información detallada en Anexo 9.2.A 'Reconfiguración del botadero de Estériles' con la secuencia de depositación por años"
+    },
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ampliar cronogramas de construcción, crecimiento y cierre con cartas Gantt (Stocks Norte y Sur).",
+     "cita": "Respecto a los puntos c.1) y c.2) se solicita ampliar la información con cartas tipo Gantt"
+    }
+   ]
+  },
+  {
+   "titulo": "Diseño estructural: geomembrana, cobertura y tuberías",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿El diseño estructural (geomembrana, tuberías, bermas, alturas, cobertura) está especificado y justificado con referencias, memorias de cálculo y verificación de especificaciones?",
+   "que_revisar": "Pruebas y detalles de geomembrana, espesor y altura del cover, durabilidad y estabilidad química de geomembranas para la vida útil de la instalación",
+   "senales_de_alerta": "Geomembrana sin pruebas o detalles, cobertura insuficiente, durabilidad no comparada",
+   "normas": "DS 132; guía de presentación de botaderos",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Botaderos, pilas de lixiviación y piscinas de relaves",
+   "observaciones": 16,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Fenix Gold",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar pruebas/antecedentes de punzonamiento de las geomembranas.",
+     "cita": "Se solicita presentar pruebas o antecedentes respecto del punzonamiento de las dos geomembranas a instalar"
+    },
+    {
+     "proyecto": "Rajo Inca",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Adjuntar análisis y memoria de cálculo de alto de banco vs berma",
+     "cita": "no se adjunta el análisis y/o memoria de cálculo que permita concluir el alto de banco versus la berma propuesta"
+    },
+    {
+     "proyecto": "Rajo Inca",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Especificar geomembrana de base y justificar referencia citada",
+     "cita": "Especificaciones técnicas de la geomembrana considerada para la base... debe argumentarse porqué la información contenida en la referencia es pertinente, además adjuntar pruebas y análisis"
+    }
+   ]
+  },
+  {
+   "titulo": "Viento y dispersión de polvo",
+   "componente": "calidad_aire",
+   "pregunta": "¿El proyecto describe las consideraciones para abordar efectos del viento y polución eólica, con medidas de control de dispersión de polvo y su eficacia?",
+   "que_revisar": "Consideraciones de viento, medidas de control de polvo y eficacia de las mismas",
+   "senales_de_alerta": "Polvo sin control o medidas ineficaces",
+   "normas": "Ley 19.300",
+   "gravedad_tipica": "media",
+   "aplica_a": "Botaderos, stocks y acopios",
+   "observaciones": 4,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar medidas totales; medidas zonas activas; control eficacia",
+     "cita": "se solicita aclarar cuales son todas las medidas contempladas en total y además aclarar qué medidas se contemplan para las zonas activas"
+    },
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Describir totalidad medidas control dispersión viento stocks",
+     "cita": "Deberá describir la totalidad de las medidas, demostrando su idoneidad en la aplicación del proyecto"
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Describir consideraciones para abordar los posibles efectos del viento que podrían provocar polución eólica en el emplazamiento.",
+     "cita": "Se solicita describir las consideraciones tomadas para abordar los posibles efectos del viento que podrían provocar polución eólica en la zona de emplazamiento del proyecto."
+    }
+   ]
+  },
+  {
+   "titulo": "Residuos, finos y efluentes",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El EIA/DIA indica el sistema de monitoreo de efluentes y el control de finos/dispersión?",
+   "que_revisar": "Sistema de monitoreo de efluentes, control de finos y dispersión",
+   "senales_de_alerta": "Efluentes no monitoreados, finos sin control",
+   "normas": "Ley 19.300; DS 132",
+   "gravedad_tipica": "media",
+   "aplica_a": "Botaderos, acopios y obras de construcción",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Fenix Gold",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar sistema de monitoreo para verificar calidad química de efluentes e infiltraciones con periodicidad y valores preventivos.",
+     "cita": "Se solicita al titular indicar que sistema de monitoreo tendrá para verificar los resultados entregados por los ensayos en cuanto a la calidad química de los efluentes e infiltraciones"
+    },
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar finos que se producirán y medidas para evitar dispersión por viento.",
+     "cita": "Respecto al punto i.2) 'Medidas a adoptar destinadas al control de la dispersión de materiales por viento', se solicita ampliar la información indicando los finos que se producirán"
+    },
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Describir finos que se producirán y medidas de dispersión por viento.",
+     "cita": "Respecto al punto i.2) 'medidas a adoptar destinadas al control de la dispersión de materiales por viento', deberán describir los finos que se producirán"
+    }
+   ]
+  },
+  {
+   "titulo": "Radiaciones ionizantes",
+   "componente": "otro",
+   "pregunta": "¿El proyecto contempla un plan de monitoreo de radiaciones ionizantes para trabajadores y entorno, considerando radionucleidos naturales en concentrados y residuos?",
+   "que_revisar": "Plan de monitoreo de radiaciones ionizantes, radionucleidos naturales en concentrados y residuos",
+   "senales_de_alerta": "Plan de monitoreo ausente o sin considerar radionucleidos naturales",
+   "normas": "Ley 19.300",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos mineros con concentrados/residuos",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Requerir un plan de monitoreo de radiaciones ionizantes en base a radionucleidos naturales en concentrados y residuos.",
+     "cita": "esta Comisión recomienda que al titular del proyecto se le requiera: Un plan de monitoreo de radiaciones ionizantes, en base al contenido de radionucleidos naturales en los concentrados de tierras raras y en los residuos del proyecto."
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Implementar plan de monitoreo de radiaciones ionizantes para concentrados y residuos con radionucleidos naturales.",
+     "cita": "Un plan de monitoreo de radiaciones ionizantes, en base al contenido de radionucleidos naturales en los concentrados de tierras raras y en los residuos del proyecto."
+    }
+   ]
+  }
+ ],
+ "reglamento": {
+  "art": 136,
+  "nombre": "Permiso para establecer un botadero de estériles o acumulación de mineral.",
+  "tipo": "mixto",
+  "organismo": "SERNAGEOMIN",
+  "norma_origen": "el inciso 1° del artículo 339, del artículo quinto del Decreto Supremo Nº 132, de 2002, del Ministerio de Minería, que fija el texto refundido, sistematizado y coordinado del Reglamento de Seguridad Minera",
+  "requisitos_otorgamiento": "velar por la estabilidad física y química del botadero o depósito y que contenga las máximas medidas de seguridad tanto en su construcción como crecimiento, con el fin de proteger el medio ambiente y la vida e integridad física de las personas",
+  "contenidos_tecnicos_formales": "a) Localización y descripción general de la faena de explotación minera y su entorno. b) Ubicación del botadero de estériles o lugar de acumulación de minerales. c) Cronograma de construcción, incluyendo si considera fases de crecimiento, según corresponda. d) Capacidad del botadero de estériles o acumulación de minerales. e) Presentación de antecedentes geológicos, geotécnicos, hidrológicos, hidrogeológicos, sísmicos, meteorológicos, topográficos y otros que correspondan. f) Antecedentes respecto de la generación de aguas de contacto o aguas ácidas, filtraciones e infiltraciones del botadero de estériles o acumulación de minerales, así como de los ensayos y pruebas químicas correspondientes. g) Presentación de un diagrama de flujo y plano general de las obras anexas asociadas al botadero de estériles o acumulación de minerales. h) Indicar si existen otros botaderos o depósitos adyacentes y sus características principales. i) Descripción general de los parámetros de estabilidad física y química durante la operación del botadero de estériles o acumulación de minerales.",
+  "tramite_post_rca": "Aprobación de botadero de estériles o acopio de mineral (D.S. 132, art. 339)",
+  "plazo_real_ref": null
+ }
+}

@@ -1,0 +1,22 @@
+[Figura descrita por modelo de visión: Anexo 3.7.A_0_seia.pdf, página 50]
+TIPO: tabla en imagen + gráfico de dispersión/probabilidad normal (ajuste distribución normal)
+
+TÍTULO Y NÚMERO: encabezado “5158 EIA OPTIMIZACIÓN Y CONTINUIDAD OPERACIONAL MINERA CANDELARIA”; sección “7 ANÁLISIS DE FRECUENCIA PRECIPITACIONES PUERTO.”; “Tabla 7-1: Resultado Test Chi-Cuadrado Análisis de Frecuencia Precipitaciones Puerto”; “Figura 3.12.1: Ajuste Distribución Normal Análisis de Frecuencia Pp Puerto”. Fuente visible en ambas: “Elaboración HIDROMAS 2019”. Número de página: 50.
+
+EJES, ESCALAS Y UNIDADES:
+- Tabla 7-1: columnas “DISTRIBUCIÓN”, “Resultados del Test Chi-Cuadrado” y “χ²/χ²”; no se indica unidad para los resultados ni para la razón χ²/χ².
+- Figura 3.12.1: título interno “ANÁLISIS DE FRECUENCIAS - DISTRIBUCIÓN NORMAL”; eje vertical etiquetado “Precipitación (mm)”, con marcas visibles 0, 20, 40, 60, 80, 100 y 120; eje horizontal etiquetado “PROBABILIDAD DE EXCEDENCIA (%)”, con marcas decrecientes de izquierda a derecha: 99, 90, 80, 70, 60, 50, 40, 30, 20, 10, 1,0 / 0,2 / 0,5 (la lectura exacta de las últimas marcas es incierta). Escala vertical lineal; eje horizontal de probabilidad con marcas no uniformes y decrecientes.
+
+LEYENDA Y SÍMBOLOS: sin leyenda visible. En la figura se observan puntos oscuros y una línea roja ascendente; no hay texto que explique qué representan. En la tabla, el símbolo “χ²/χ²” aparece como encabezado de la tercera columna.
+
+VALORES LEGIBLES:
+- Tabla 7-1: Normal 21,14 | 3,529; Gumbel 13,52 | 2,257; Pearson III 3,52 | 0,917; LogNormal 31,50 | 5,258; LogPearson III 31,50 | 8,201; LogNormal III 31,50 | 8,201; Gamma 2,10 | 0,350.
+- Figura 3.12.1: nube de puntos creciente desde valores bajos de precipitación (cercanos a 0–10 mm) hacia valores mayores (alrededor de 20–30 mm) a medida que la probabilidad de excedencia disminuye; un punto aislado alto cerca de 115 mm (entre 100 y 120, sin lectura exacta) a baja probabilidad de excedencia; línea roja que sube desde la zona inferior izquierda hasta aproximadamente 50–55 mm hacia la derecha. No se pueden leer coordenadas exactas de cada punto.
+
+ANOMALÍAS:
+- Inconsistencia de numeración/sección: tabla 7-1 bajo sección 7, pero figura 3.12.1; título de figura usa “Pp Puerto” mientras tabla y sección dicen “Puerto”.
+- El eje horizontal de probabilidad decrece de izquierda a derecha y las últimas marcas son ambiguas (“1,0 / 0,2 / 0,5”); no hay rótulo claro de escala o norma de probabilidad.
+- La figura no muestra leyenda, unidades para la línea roja, ni límite/norma de referencia; no indica cuál es el ajuste elegido.
+- Tabla: resultados idénticos para LogNormal, LogPearson III y LogNormal III (31,50 y 8,201 para los dos últimos; LogNormal 31,50 con 5,258), lo que sugiere posible repetición o error de transcripción; no se indica criterio para seleccionar la distribución.
+- En la figura hay un punto muy alto (~115 mm) muy alejado del resto y de la línea roja, sin explicación; posible valor atípico.
+- No se aprecian fechas, coordenadas geográficas ni valores de referencia/umbrales en la página.

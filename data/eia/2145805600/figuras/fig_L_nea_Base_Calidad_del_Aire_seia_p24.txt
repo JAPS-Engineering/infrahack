@@ -1,0 +1,26 @@
+[Figura descrita por modelo de visión: Línea Base Calidad del Aire_seia.pdf, página 24]
+TIPO: gráfico de dispersión / serie temporal por color de año (no es un diagrama de Stiff ni de Piper).
+
+TÍTULO Y NÚMERO: “Figura 3.14: Concentraciones diarias de MP2,5 (µg/m³), 2014-2018, estación Tierra Amarilla (TAMA)”. En el texto se menciona también “Figura 3.14 y 3.15”, pero solo aparece la Figura 3.14 en esta página.
+
+EJES, ESCALAS Y UNIDADES:
+- Eje vertical: rótulo “MP2,5 (µg/m³)”; marcas legibles 0, 20, 40, 60 y 80. No se lee una marca explícita de 50 en el eje; la línea roja horizontal está entre 40 y 60 y se etiqueta como norma primaria.
+- Eje horizontal: meses “01-Ene”, “01-Feb”, “01-Mar”, “01-Abr”, “01-May”, “01-Jun”, “01-Jul”, “01-Ago”, “01-Sep”, “01-Oct”, “01-Nov”, “01-Dic”. No hay escala temporal anual continua ni marcas de años; los años están codificados por color.
+- No hay paneles múltiples con escalas distintas en esta figura.
+
+LEYENDA Y SÍMBOLOS:
+- Leyenda inferior con cinco años: “Año 2014”, “Año 2015”, “Año 2016”, “Año 2017”, “Año 2018”, cada uno con un color/punto distinto (azul/violeta, negro, verde, naranja y gris/violeta; los colores exactos son difíciles de distinguir).
+- Línea horizontal roja con texto “Valor Norma Primaria”.
+- Puntos pequeños dispersos en varios colores.
+
+VALORES LEGIBLES:
+- Texto de la página: norma diaria de MP2,5 = 50 µg/m³; estación Nantoco presentó excedencias en Septiembre 2015 con máximo diario de 106 µg/m³ y en Mayo 2018 de 69 µg/m³; estación Tierra Amarilla (TAMA) tuvo dos excedencias en 2014, una en 2015, 2016 y 2018, ninguna en 2017; los datos de TAMA se encuentran en torno a 20 µg/m³, con mayor dispersión que Nantoco.
+- Figura: marcas del eje y 0/20/40/60/80 µg/m³; línea roja alrededor del nivel 50 según el texto; nube densa de puntos aproximadamente entre 10 y 40 µg/m³; algunos puntos por encima de la línea roja, incluyendo un punto verde alto cercano a 70 µg/m³ y otros puntos alrededor de 55-63 µg/m³, sin valores exactos legibles.
+
+ANOMALÍAS:
+- El eje x muestra solo meses, no años; los años dependen de la leyenda de color, lo que dificulta verificar fechas exactas de los puntos.
+- La línea roja está etiquetada como “Valor Norma Primaria”, pero su valor numérico no se imprime junto a ella; se infiere 50 µg/m³ solo por el texto.
+- El texto indica pocas excedencias en TAMA (dos en 2014; una en 2015, 2016 y 2018; ninguna en 2017), mientras que la figura muestra varios puntos por encima de la línea roja; no se pueden contar con fiabilidad ni verificar que coincidan con el texto.
+- Los colores de la leyenda son poco distinguibles en la imagen; no se puede asignar con certeza cada punto a un año.
+- No se aprecian unidades inconsistentes en el eje (µg/m³), pero el rótulo del eje usa “MP2,5” mientras el texto usa “MP2,5”/“MP2,5”; no hay otra unidad de referencia.
+- No se lee un límite secundario ni otra norma de referencia en la figura.

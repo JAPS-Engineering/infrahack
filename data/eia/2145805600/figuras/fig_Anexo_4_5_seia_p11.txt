@@ -1,0 +1,18 @@
+[Figura descrita por modelo de visión: Anexo 4.5_seia.pdf, página 11]
+TIPO: mapa/esquema cartográfico (malla numérica + batimetría), dos paneles lado a lado
+TÍTULO Y NÚMERO: “Figura 3-1: malla numérica (izquierda) y batimetría (derecha) modelo de dilución.” Sección visible: “3.2 Configuración del modelo” / “3.2.1 Malla y batimetría”
+EJES, ESCALAS Y UNIDADES:
+- Panel izquierdo: eje x inferior “Este [m]”, ticks legibles 300000, 305000, 310000, 315000, 320000, 325000; eje y izquierdo “Norte [m]”, ticks legibles 7000000, 7005000, 7010000, 7015000, 7020000, 7025000. Fondo gris oscuro/satelital con malla triangular blanca.
+- Panel derecho: eje x inferior “Este [m]”, mismos ticks 300000–325000; no muestra rótulo ni ticks propios de Norte (comparte rejilla/vertical con el panel izquierdo). Fondo similar; contorno batimétrico coloreado sobre la zona costera.
+- Ambos paneles usan la misma extensión horizontal aproximada en Este; los paneles no tienen escalas distintas visibles, pero el derecho carece de eje Norte etiquetado.
+LEYENDA Y SÍMBOLOS:
+- Leyenda vertical a la derecha titulada “Elevación [m NRS]”, con clases de color de morado/azul profundo a amarillo: “<= -450”, “-450 - -400”, “-400 - -350”, “-350 - -300”, “-300 - -250”, “-250 - -200”, “-200 - -150”, “-150 - -100”, “-100 - -50”, “-50 - -30”, “-30 - -20”, “-20 - -10”, “> -10”.
+- Panel izquierdo: malla triangular blanca; texto amarillo “Descarga” junto a un marcador verde en la zona inferior derecha.
+VALORES LEGIBLES:
+- Coordenadas/ticks como arriba; eje Este 300000–325000 m; eje Norte 7000000–7025000 m.
+- Contornos legibles en panel derecho: aproximadamente -350, -250, -150, -100 y -30 (otros rótulos pequeños junto a la costa son poco legibles).
+- Texto del cuerpo: dominio extendido entre 19 km al norte y 12 km aprox. al sur de Punta Padrones, hasta 12 km aprox. costa afuera; resolución de malla entre 4×10^5 m² en sectores profundos y 8 m² en zona del difusor; datum vertical NRS; fuentes: Cartas náuticas (CNE SHOA, 2015) y Batimetría local (BENTOS, 2010).
+ANOMALÍAS:
+- El texto menciona “Figura 3-1 y Figura 3-2”, pero solo aparece Figura 3-1 en la página.
+- La leyenda dice “Elevación” aunque los valores son negativos (batimetría); no hay unidades de resolución de malla dentro de la figura.
+- Panel derecho sin eje Norte rótulo/ticks propios; sin norma o límite de referencia visible; rótulos de contorno escasos y algunos poco legibles.

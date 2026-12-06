@@ -1,0 +1,17 @@
+[Figura descrita por modelo de visión: CAND_FLODHI_291109_Anexo_2.pdf, página 12]
+TIPO: histogramas con curva superpuesta y diagrama de caja horizontal por panel (estadística descriptiva de realizaciones simuladas).
+
+TÍTULO Y NÚMERO: “Figura 3.9 Análisis de la media geométrica para la unidad 1.1-Kidlb Diorita (<50m)” y “Figura 3.10 Análisis de la media armónica para la unidad 1.1-Kidlb Diorita (<50m)”. Encabezado: “MODELO HIDROGEOLÓGICO CONCEPTUAL – DISTRITO CANDELARIA”; pie: “12” y “Septiembre 2019”.
+
+EJES, ESCALAS Y UNIDADES:
+- Figura 3.9, histograma: eje vertical con marcas 0,5,10,15,20,25,30,35,40,45 (sin rótulo ni unidad visible); eje horizontal con marcas 0.007–0.019 (sin rótulo ni unidad visible). Debajo, diagrama de caja horizontal con el mismo eje x aproximado 0.007–0.019.
+- Figura 3.10, histograma: eje vertical con marcas 0–45 (sin rótulo ni unidad visible); eje horizontal con marcas 0.00055, 0.00060, 0.00065, 0.00070, 0.00075, 0.00080, 0.00085, 0.00090, 0.00095, 0.00100, 0.00105, 0.00110 (sin rótulo ni unidad visible). Debajo, diagrama de caja horizontal con eje x similar 0.00055–0.00110.
+- Los dos paneles usan escalas x muy distintas entre sí (geométrica vs armónica), coherente con las unidades de cada métrica, pero ninguna escala lleva unidad explícita.
+
+LEYENDA Y SÍMBOLOS: barras azules del histograma; curva roja superpuesta (forma normal/campana, sin leyenda que la identifique); diagrama de caja horizontal con caja, mediana, bigotes, puntos/círculos y asteriscos como valores atípicos; texto derecho con estadísticos. No hay leyenda formal que explique la curva roja ni los símbolos de atípicos.
+
+VALORES LEGIBLES:
+Figura 3.9 (media geométrica): Shapiro-Wilk p = 0.00007; Mean = 0.0115; Std.Dev. = 0.00139; Variance = 1.94e-006; Std.Err.Mean = 0.00014; Skewness = 1.085; Valid N = 100; Minimum = 0.00848; Lower Quartile = 0.0107; Median = 0.0114; Upper Quartile = 0.0120; Maximum = 0.0173; 95% Confidence for Std Dev Lower = 0.00122 / Upper = 0.00162; 95% Confidence for Mean Lower = 0.0112 / Upper = 0.0117; 95% Prediction for Observation Lower = 0.00868 / Upper = 0.0142.
+Figura 3.10 (media armónica): Shapiro-Wilk p = 0.00012; Mean = 0.00074; Std.Dev. = 6.45e-005; Variance = 4.16e-009; Std.Err.Mean = 6.45e-006; Skewness = 1.124; Valid N = 100; Minimum = 0.00062; Lower Quartile = 0.00070; Median = 0.00073; Upper Quartile = 0.00077; Maximum = 0.00102; 95% Confidence for Std Dev Lower = 5.66e-005 / Upper = 7.49e-005; 95% Confidence for Mean Lower = 0.00072 / Upper = 0.00075; 95% Prediction for Observation Lower = 0.00061 / Upper = 0.00087.
+
+ANOMALÍAS: no se leen rótulos de unidades en los ejes ni en los estadísticos; la curva roja no está identificada; no se muestra norma, límite de referencia ni umbral de aceptación; los ejes x de las dos figuras no son comparables numéricamente (geométrica ~0.007–0.019 vs armónica ~0.00055–0.00110), lo que debe interpretarse como métricas distintas, no como error necesariamente; ambos histogramas tienen skewness positiva (~1.085 y ~1.124) y p de Shapiro-Wilk muy bajo (0.00007 y 0.00012), consistente con no normalidad; en los diagramas de caja hay atípicos visibles (círculos y asteriscos), especialmente en 3.9 hacia 0.016–0.017; no se aprecia inconsistencia clara entre fechas/coordenadas del texto y los valores leídos, pero tampoco hay coordenadas ni fechas dentro de las figuras.

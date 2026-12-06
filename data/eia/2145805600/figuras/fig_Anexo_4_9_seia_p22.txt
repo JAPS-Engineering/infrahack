@@ -1,0 +1,43 @@
+[Figura descrita por modelo de visión: Anexo 4.9_seia.pdf, página 22]
+TIPO: mapa cartográfico (con tabla en imagen)
+
+TÍTULO Y NÚMERO:
+- Encabezado de página: "5158 EIA OPTIMIZACIÓN Y CONTINUIDAD OPERACIONAL MINERA CANDELARIA"
+- Tabla: "Tabla 5-2: Intersecciones Modeladas Fase de Operación"
+- Figura: "Figura 5-4: Emplazamiento Puntos de Modelación (Fase de Construcción y Operación) Área Mina"
+- Fuente de tabla: "Ingeniar, 2020." Fuente de figura: "Arcadis, 2020." Página 22.
+
+EJES, ESCALAS Y UNIDADES:
+- Tabla 5-2: sin ejes ni unidades; columnas "Número de Intersección" e "Intersección".
+- Mapa: sin ejes de datos; marco con coordenadas UTM en metros. Eje superior visible: 360.000, 365.000, 370.000, 375.000. Eje izquierdo visible: 6.970.000, 6.965.000, 6.960.000. Texto inferior: "Coordenadas UTM en metros / Datum: WGS84, Huso 19S / Imagen Base: Imagery Arcgis 10.5". Barra de escala: 0, 2,5, 5 km. Flecha norte visible. No hay escalas distintas entre paneles; es un único panel cartográfico.
+
+LEYENDA Y SÍMBOLOS:
+- "SIMBOLOGÍA / Puntos de Modelación": 1 Ruta 30 con Ruta C-397; 2 Ruta C-397 con Ruta S/R; 3 Ruta C-391 con Rutas 31-CH; 4 Ruta C-397 con Ruta C-391; 5 Ruta C-33 con Ruta C-397; 8 Ruta 30 (Av. Copayau) con Chacabuco; 9 Ruta 30/Ruta 31-CH (Av. Copayapu)/Colipi.
+- "Rutas": línea marrón.
+- "Área de Intervención": punteado azul.
+- "Obras Proyecto": contorno azul.
+- "Caso Base": gris.
+- "Cartografía Base": Límite Comunal (trazo-punto), Red Vial (línea gris fina), Vialidad Secundaria (línea gris clara fina).
+
+VALORES LEGIBLES:
+- Tabla 5-2 filas legibles:
+  1: Ruta C-397 / ruta 30 (ex ruta 5)
+  2: Ruta C-397 / Camino S/R (Camino a Pucobre)
+  3: Ruta C-391 / ruta 31-CH (Av. Copayapu)
+  4: Ruta C-391 / ruta C-397
+  5: Ruta 33 (Margarita Rocco) / ruta C-397 (Calle Ojanco)
+  6: Ruta C-314 / ruta S/R (Centinela Blanco)
+  7: Ruta C-354 / ruta S/R (Centinela Blanco)
+  8: Ruta 30 (ex ruta 5) / ruta 31-CH (Av. Copayapu)
+  9: Ruta 30 (ex ruta 5)/ Chacabuco
+- Marcadores negros visibles en mapa: 1 y 4 juntos en zona inferior izquierda; 8 y 9 juntos en zona superior; 3 en zona derecha superior; 2 y 5 juntos en zona inferior derecha.
+- Rótulos de rutas/vías parcialmente legibles: RUTA 30, C-391, C-397, C-33, RUTA 31-CH, S/R-C-843, S/R-441, S/R-C-403, S/R-C-329/S/R-C-326 (poco seguros), 31-TCM hacia "PAPOTE POTRETRIL" (parcial).
+- Textos de comuna: "Comuna de Copiapó" y "Comuna de Tierra Amarilla".
+- Logos: ARCADIS y Candelaria. Texto vertical derecho ilegible en detalle.
+
+ANOMALÍAS:
+- La tabla lista intersecciones 6 y 7, pero la leyenda del mapa no muestra puntos 6 ni 7; solo 1, 2, 3, 4, 5, 8 y 9.
+- La leyenda difiere de la tabla para 8 y 9: tabla 8 = "Ruta 30 (ex ruta 5) / ruta 31-CH (Av. Copayapu)"; leyenda 8 = "Ruta 30 (Av. Copayau) con Chacabuco". Tabla 9 = "Ruta 30 (ex ruta 5)/ Chacabuco"; leyenda 9 = "Ruta 30/Ruta 31-CH (Av. Copayapu)/Colipi".
+- Título de figura menciona "Fase de Construcción y Operación" mientras tabla y texto dicen "Fase de Operación".
+- No se observan unidades de concentración, cotas, límites de referencia ni valores ambientales; no hay norma/límite de referencia.
+- Algunos rótulos de vías y texto vertical derecho no son completamente legibles; no se deben usar como datos exactos.

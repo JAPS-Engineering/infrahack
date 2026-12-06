@@ -1,0 +1,1132 @@
+{
+ "entidad": "DGA",
+ "estadisticas": {
+  "observaciones": 4267,
+  "proyectos_con_observaciones": 28,
+  "proyectos_analizados": 29,
+  "obs_por_proyecto": 152.4,
+  "por_ronda": {
+   "1": 2233,
+   "2": 1402,
+   "3": 571,
+   "4": 61
+  },
+  "gravedad": {
+   "baja": 614,
+   "media": 2569,
+   "alta": 1084
+  },
+  "pct_reiteracion": 7,
+  "componentes": [
+   [
+    "hidrogeologia",
+    2635
+   ],
+   [
+    "aguas_superficiales",
+    1087
+   ],
+   [
+    "general",
+    146
+   ],
+   [
+    "geologia_geomorfologia",
+    140
+   ],
+   [
+    "residuos_sustancias",
+    64
+   ],
+   [
+    "otro",
+    45
+   ],
+   [
+    "calidad_aire",
+    40
+   ],
+   [
+    "ecosistemas_acuaticos",
+    20
+   ]
+  ],
+  "capitulos": [
+   [
+    "linea_base",
+    998
+   ],
+   [
+    "seguimiento",
+    845
+   ],
+   [
+    "pas",
+    678
+   ],
+   [
+    "prediccion_impactos",
+    567
+   ],
+   [
+    "descripcion_proyecto",
+    466
+   ],
+   [
+    "medidas",
+    284
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    4267
+   ]
+  ],
+  "normas": [
+   [
+    "PAS 157",
+    41
+   ],
+   [
+    "Ley 19.300 art. 11",
+    31
+   ],
+   [
+    "Guía PAS 157",
+    28
+   ],
+   [
+    "RSEIA",
+    25
+   ],
+   [
+    "PAS 156",
+    18
+   ],
+   [
+    "RSEIA art. 6",
+    13
+   ],
+   [
+    "RCA N°13/2010",
+    13
+   ],
+   [
+    "DS 40/2012 art. 157",
+    12
+   ],
+   [
+    "PAS art. 158",
+    10
+   ],
+   [
+    "RSEIA D.S. N°40/2012",
+    9
+   ],
+   [
+    "Código de Aguas",
+    9
+   ],
+   [
+    "Reglamento SEIA art. 157",
+    9
+   ]
+  ],
+  "obras": [
+   [
+    "modelo hidrogeológico",
+    154
+   ],
+   [
+    "PAT",
+    142
+   ],
+   [
+    "depósito de relaves",
+    95
+   ],
+   [
+    "plan de seguimiento",
+    75
+   ],
+   [
+    "modelo numérico",
+    70
+   ],
+   [
+    "barrera hidráulica",
+    68
+   ],
+   [
+    "rajo",
+    53
+   ],
+   [
+    "pozos de monitoreo",
+    46
+   ],
+   [
+    "depósito de relaves Pampa Austral",
+    45
+   ],
+   [
+    "canales de contorno",
+    43
+   ],
+   [
+    "proyecto general",
+    43
+   ],
+   [
+    "tranque de relaves",
+    42
+   ]
+  ],
+  "pas": [
+   [
+    "157",
+    307
+   ],
+   [
+    "155",
+    183
+   ],
+   [
+    "156",
+    177
+   ],
+   [
+    "158",
+    90
+   ],
+   [
+    "138",
+    3
+   ],
+   [
+    "137",
+    2
+   ],
+   [
+    "149",
+    1
+   ]
+  ]
+ },
+ "cobertura_pct": 99,
+ "checklist": [
+  {
+   "titulo": "Documentación, información general, anexos y normas",
+   "componente": "general",
+   "pregunta": "¿El layout, KMZ, descripción del proyecto, datos tabulados, anexos, coordenadas, cartografía, fichas resumen y cuadro de cumplimiento de normas son coherentes y cubren todas las obras?",
+   "que_revisar": "Layout, KMZ, descripción, datos tabulados, anexos, coordenadas, cartografía digital, anexo ciudadano, cronograma y carta Gantt, fichas resumen, cuadro de cumplimiento de normas.",
+   "senales_de_alerta": "Inconsistencias entre capítulos, anexos faltantes, normas no vinculadas.",
+   "normas": "RSEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los proyectos",
+   "observaciones": 111,
+   "proyectos": 22,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar resultados de nuevas simulaciones en planilla editable (sin/con proyecto, 150 años).",
+     "cita": "se solicita presentar los resultados de las nuevas simulaciones en formato de planilla digital editable para las situaciones 'Sin proyecto' y 'Con proyecto'"
+    },
+    {
+     "proyecto": "Adecuación Operacional Faena Minera Caserones",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Analizar impacto del cambio de posición de la laguna y nuevas vías de infiltración",
+     "cita": "se reitera la solicitud de este Servicio de realizar un análisis del impacto del cambio de la posición de la laguna, en particular respecto a posibles nuevas vías de infiltración y la disminución de la eficiencia de los drenes."
+    },
+    {
+     "proyecto": "Adecuación Operacional Faena Minera Caserones",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Aporte antecedentes sobre coexistencia de flujos paralelos y mezcla de flujos",
+     "cita": "no aporta información relativa a la “coexistencia de los dos flujos paralelos o donde se alcanzaría su mezcla”"
+    }
+   ]
+  },
+  {
+   "titulo": "Línea base hidrogeológica y modelo conceptual/numérico",
+   "componente": "hidrogeologia",
+   "pregunta": "¿La línea base hidrogeológica delimita y justifica el área de influencia, caracteriza acuíferos (pozos, piezometría, calidad, permeabilidad, balance) y el modelo conceptual/numérico está calibrado, validado y coherente?",
+   "que_revisar": "Litología, unidades no consolidadas, perfiles geofísicos, pozos, piezometría, calidad química/geoquímica, isótopos, balance hídrico, calibración y validación del modelo.",
+   "senales_de_alerta": "Falta de línea base, modelo sin calibrar, ausencia de justificación de ausencia de agua subterránea, datos no representativos.",
+   "normas": "RSEIA; PAS 158; normativa hidrogeológica DGA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros y de infraestructura con acuíferos",
+   "observaciones": 723,
+   "proyectos": 21,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar delimitación y justificación del área de influencia para calidad y cantidad de aguas subterráneas.",
+     "cita": "se solicita al titular presentar la delimitación y justificación del área de influencia del proyecto para el objeto de protección calidad y cantidad de aguas subterráneas."
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar línea de base de calidad y cantidad de aguas subterráneas (≥1 año hidrológico) con pozos de monitoreo, metodologías, informes laboratorio acreditados (balance iónico ≤5%) y caracterizar laguna de aguas afloradas.",
+     "cita": "Se solicita al titular incorporar una línea de base de la calidad y cantidad de las aguas subterráneas del área de influencia del proyecto, para al menos 1 año hidrológico"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir antecedentes del entorno del rajo y rajo Escondida Norte para avalar efectos de profundización.",
+     "cita": "Se solicita incluir antecedentes correspondientes al entorno del rajo con la finalidad de avalar los efectos..."
+    }
+   ]
+  },
+  {
+   "titulo": "Balance hídrico, derechos de agua, abastecimiento y compensación",
+   "componente": "hidrogeologia",
+   "pregunta": "¿El balance hídrico, los derechos de aprovechamiento, el abastecimiento/extracción (incl. SHAC) y la compensación hídrica están justificados, con bombeo real compatible y trazable?",
+   "que_revisar": "Demandas por fase, autorizaciones, extracción trazable, restricciones SHAC, pozos de terceros, drenaje real del rajo, pit-lake en cierre, compensación hídrica verificable.",
+   "senales_de_alerta": "Extracción no autorizada, balance inconsistente, compensación no verificable, drenaje ignorado.",
+   "normas": "Circular DGA N°03/2018; PAS 158; derechos de aprovechamiento",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con captación de agua superficial o subterránea",
+   "observaciones": 475,
+   "proyectos": 20,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar modelo numérico hidrogeológico de flujo y transporte de contaminantes, calibrado, con balance hídrico y velocidades de escurrimiento.",
+     "cita": "se solicita al titular presentar un modelo numérico hidrogeológico de flujo y transporte de contaminantes, conforme lo establecido en la “Guía para el uso de modelos de aguas subterráneas en el SEIA”"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "No cuenta con información suficiente respecto al plan hidrológico e hidrogeológico 2022-2023",
+     "cita": "este servicio para efectos de esta evaluación, no cuenta con la información suficiente para pronunciarse respecto a este requerimiento"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar plan de seguimiento acorde al PAS 155 y relacionado con el modelo hidrogeológico, aguas arriba y abajo",
+     "cita": "se solicita al titular presentar un plan acorde a las exigencia de este PAS. Asimismo, se solicita presentar un plan de seguimiento que guarde relación con el modelo hidrogeológico"
+    }
+   ]
+  },
+  {
+   "titulo": "Obras en cauces, PAS 155/156/157 y modelación hidrológica",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿Las obras de modificación de cauce cumplen los contenidos formales y técnicos del PAS 155/156/157, con trazado georreferenciado, planos, diseño y modelación hidrológica?",
+   "que_revisar": "Trazado georreferenciado, planos completos, capacidad, caudales de diseño, períodos de retorno, HEC-RAS, coeficiente de Manning, gasto sólido, socavación, PAS 157.",
+   "senales_de_alerta": "Obras sin PAS, diseño sin justificar, modelación sin archivos ejecutables.",
+   "normas": "PAS 155/156/157",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Obras de atravieso, canales, drenajes y defensa fluvial",
+   "observaciones": 410,
+   "proyectos": 20,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar contenidos técnicos y formales para PAS 155 por canales Interceptor 1 Norte, 1 Sur, 4 e 5 (>2 m3/s); y para resto de canales si superan 2 m3/s.",
+     "cita": "al proyecto le es aplicable el PAS 155 al menos por los canales: “Interceptor 1 Norte”, “Interceptor 1 Sur”, “Interceptor 4” e “Interceptor 5”, debiendo el titular presentar los contenidos técnicos y formales para su obtención."
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Reevaluar proyecto: obras capaces de conducir escurrimientos; CMP o periodo 10.000 años (mayor caudal); diseño de estabilidad acorde y autónomo.",
+     "cita": "Se hace necesario que el Titular reevalúe el proyecto ya que las obras debiesen ser capaces de conducir los escurrimientos que por las quebradas intervenidas, en su condición natural, pudiesen escurrir"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar diseño de obras particulares como disipadores de energía y obras de protección del lecho.",
+     "cita": "No se presenta el diseño de obras particulares como disipadores de energía y obras de protección del lecho, por cuanto no es posible evaluar el efecto sobre las obras del proyecto a las que le aplica el PAS 157."
+    }
+   ]
+  },
+  {
+   "titulo": "PAT/POS, monitoreo hidrogeológico y contingencias",
+   "componente": "hidrogeologia",
+   "pregunta": "¿El PAT/POS define umbrales, activación por medición directa, frecuencias, reportes y cobertura post-cierre, y contempla contingencias hidrogeológicas?",
+   "que_revisar": "Pozos de monitoreo, CAV, umbrales de alerta, frecuencia, reportes, cobertura toda la vida útil, alumbramiento de aguas, sellado hidrogeológico, aviso a autoridad.",
+   "senales_de_alerta": "PAT sin umbrales, monitoreo no operativo antes de operación, contingencias no definidas.",
+   "normas": "RSEIA; PAS 158",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros con acuíferos afectados y extracción de aguas",
+   "observaciones": 673,
+   "proyectos": 18,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Implementar monitoreo en línea trimestral previo a construcción; caudales instantáneos.",
+     "cita": "Se requiere que la titular considere desde ya, previo a la Fase de Construcción, la implementación del sistema de monitoreo y seguimiento asociado a la medida de mitigación... en línea, en tiempo real y ajustar la frecuencia de remisión de "
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Límite Máximo sólo validado tras visto bueno de antecedentes y modelos; modelo hidrogeológico no puede supeditar activación de PAT.",
+     "cita": "Se debe indicar que la variable “Límite Máximo”, sólo será validada una vez que este Servicio de su visto bueno..."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar por qué el PAT no considera cese definitivo de extracción en caso de activación REPE; medida insuficiente.",
+     "cita": "se solicita indicar por qué, en caso de activación de algún umbral de la REPE, el PAT no considera el cese definitivo de la extracción..."
+    }
+   ]
+  },
+  {
+   "titulo": "Metodología RSEIA, matriz de impactos y medidas de mitigación",
+   "componente": "general",
+   "pregunta": "¿La metodología de predicción e impacto cumple el RSEIA, la evaluación incorpora todas las observaciones del pronunciamiento, la matriz causa-efecto valora los impactos y el plan de medidas es concreto y verificable?",
+   "que_revisar": "Metodología de predicción, matriz causa-efecto, calificación de impactos, medidas de mitigación/reparación/remediación hídrica, cierre/post-cierre.",
+   "senales_de_alerta": "Metodología no conforme, impactos no calificados, medidas sin plazo.",
+   "normas": "RSEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Todos los proyectos en SEIA",
+   "observaciones": 239,
+   "proyectos": 18,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Medida de inyección absolutamente insuficiente; acuífero no se recupera.",
+     "cita": "la medida resulta absolutamente insuficiente para hacerse cargo de los efectos asociados..."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Medidas para asegurar funcionamiento de pozos (respaldo, mantención) y que no se requieran más pozos.",
+     "cita": "se solicita al titular señalar las medidas para asegurar el funcionamiento de la medida de mitigación..."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Reiterar necesidad de medidas de reparación y compensación por daño al recurso hídrico.",
+     "cita": "se requieren medidas de reparación y compensación, respecto del recurso hídrico."
+    }
+   ]
+  },
+  {
+   "titulo": "Geología, geomorfología, glaciares y fundaciones",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿Se presenta línea base geológica/geomorfológica y glaciar completa, con estructuras, espesores, clasificación, aporte hídrico, DEM, cotas de fundación y disposición de relaves?",
+   "que_revisar": "Perfiles N-S y E-W, unidades, contacto entre unidades, mapa de geoformas, potencia de rellenos, mapa Tomlinson, código IPG2022, cotas de fundación, profundidad del rajo, impermeabilización/compactación de bases.",
+   "senales_de_alerta": "Geología incompleta, glaciares sin código IPG2022, fundaciones sin cotas.",
+   "normas": "RSEIA; normativa de glaciares",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería en zonas glaciares/altoandinas y botaderos",
+   "observaciones": 214,
+   "proyectos": 18,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir glaciares Olivares Alfa, Olivares Beta y Cerro Negro en el área de influencia del proyecto.",
+     "cita": "se solicita al titular que incorpore dentro del área de influencia del proyecto en evaluación los glaciares Olivares Alfa, Olivares Beta y Cerro Negro"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Concluir respecto de criterios art. 6 RSEIA tras atender observaciones sobre glaciares y MPS.",
+     "cita": "se solicita al titular concluir respecto de la ocurrencia de los criterios del inciso segundo del artículo 6 del Reglamento del SEIA"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Concluir evaluación art. 6 RSEIA para glaciares en fase de operación.",
+     "cita": "se solicita al titular concluir respecto de la ocurrencia de los criterios del inciso segundo del artículo 6 del Reglamento del SEIA"
+    }
+   ]
+  },
+  {
+   "titulo": "Residuos y sustancias peligrosas",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El manejo de residuos, sustancias peligrosas, agua potable y contingencias de derrames está definido y controlado?",
+   "que_revisar": "Sistemas de contención, carga de combustibles, baños químicos, estanques de coagulante/floculante, registro de residuos sólidos, depósitos de sustancias peligrosas con contención y monitoreo de estanqueidad, lavado de camiones, disposición de relaves, derrames sobre cauces inactivos.",
+   "senales_de_alerta": "Contención sin monitoreo, residuos sin registro, derrames no contemplados.",
+   "normas": "RSEIA; normativa de residuos",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con sustancias peligrosas o relaves",
+   "observaciones": 80,
+   "proyectos": 18,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Contemplar derrames de sustancias y residuos peligrosos, contacto con aguas y transporte fuera de la faena.",
+     "cita": "Se solicita contemplar el derrame de sustancias y residuos peligrosos y su posible contacto con aguas subterráneas y superficiales, no solo incorporando contingencias que se generen al interior de la faena, sino también aquellas mediante la"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "4",
+     "resumen": "Debe detallar mejores técnicas disponibles para descontaminación (nuevas barreras, biorremediación, bioaumentación) en caso de desviación.",
+     "cita": "deberá detallar las mejores técnicas disponibles para realizar la descontaminación de las aguas subterráneas, tales como implementación de nuevas barreras hidráulicas, biorremediación, bioaumentación, etc, según corresponda."
+    },
+    {
+     "proyecto": "Rajo Inca",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar plan de acciones y obras concretas ante falla en sistema de conducción de relaves; prevención, contingencias y emergencias ante precipitación extrema, sismos u otros.",
+     "cita": "se requiere que el Titular presente, un plan de acciones y obras concretas ante un eventual falla en el sistema de conducción de releves..."
+    }
+   ]
+  },
+  {
+   "titulo": "Infiltraciones, depósitos de relaves, rajo y cierre/postcierre",
+   "componente": "hidrogeologia",
+   "pregunta": "¿Las infiltraciones desde relaves/botaderos/rajos se modelan y controlan, con pluma, medidas de contención, remediación y obras de cierre que protegen el acuífero?",
+   "que_revisar": "Modelación de infiltración, geomembranas/impermeabilización, escenarios extremos (PMP, ≥500 años), pluma de contaminación, plan de remediación, PAS para reservorios/botaderos/piscinas, informe de caracterización de pozos.",
+   "senales_de_alerta": "Infiltración no modelada, geomembrana sin ensayos, cierre sin protección del acuífero.",
+   "normas": "PAS 158; RSEIA; normativa de cierre",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Depósitos de relaves, botaderos, pilas, rajos y piscinas",
+   "observaciones": 315,
+   "proyectos": 14,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar escenario con nivel impermeable en UH-1 y considerar pendiente del relieve.",
+     "cita": "se sugiere incorporar al menos un escenario con nivel impermeable en la unidad hidrogeológica UH-1..."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Modelar tiempo después del presente en que la infiltración alcance el nivel freático.",
+     "cita": "se solicita modelar el tiempo después del presente en donde efectivamente la infiltración alcanzaría el nivel freático."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir escenario nivel impermeable en UH-1 e incorporar pendiente del relieve y depósitos.",
+     "cita": "se solicita incluir al menos un escenario con un nivel impermeable dentro de la unidad hidrogeológica UH-1..."
+    }
+   ]
+  },
+  {
+   "titulo": "Línea base de aguas superficiales: caudales, estaciones y cartografía",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿La línea base de aguas superficiales incorpora meteorología, precipitaciones, caudales, estaciones de medición, captaciones, tendencias históricas y cartografía de drenaje y áreas de inundación?",
+   "que_revisar": "Series actualizadas, estaciones meteorológicas, caudales, lagunas, escorrentías, eventos extremos, sistema de drenaje existente y proyectado, cuencas de crecidas.",
+   "senales_de_alerta": "Series desactualizadas, ausencia de estaciones, cartografía incompleta.",
+   "normas": "PAS 155/156/157",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, riego, hidrocarburos y obras hidráulicas en cuencas",
+   "observaciones": 158,
+   "proyectos": 13,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar modelaciones hidráulicas sin y con proyecto de todas las quebradas interceptadas.",
+     "cita": "Incorporar las modelaciones hidráulicas en su condición sin y con proyecto, de todas las quebradas interceptadas"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Presentar archivos de modelación bidimensional y unidimensional (sin y con proyecto)",
+     "cita": "no presenta los archivos de modelación necesario para corroborar los resultados... se solicita presentar los archivos de modelación descritos"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Aclarar y corregir caudales modelados en Q1 y Q2 (50,6 vs 64,11; 29,90 vs 44,89 m3/s)",
+     "cita": "la suma de los caudales CMP de las quebradas Q1, Q8, Q9 y Q10 es 64,11 [m3/s]... se está modelando con un caudal 20% menor"
+    }
+   ]
+  },
+  {
+   "titulo": "Caudal ambiental, derechos de agua y restitución",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El caudal ecológico mínimo considera servicios ecosistémicos y se determina a lo largo de todo el cauce, y los derechos de agua y restitución respetan los DAA otorgados?",
+   "que_revisar": "Caudal ambiental, restitución, DAA, Circular DGA N°03/2018, captaciones y cruces.",
+   "senales_de_alerta": "Caudal ambiental no definido, restitución no acorde a DAA.",
+   "normas": "Circular DGA N°03/2018",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con cuerpos de agua",
+   "observaciones": 219,
+   "proyectos": 12,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "La tubería de impulsión es obra en cauce natural y requiere PAS asociado al art. 156 del Reglamento del SEIA",
+     "cita": "para este Servicio la obra tubería de impulsión es una obra que se emplaza dentro del cauce natural, por lo que requiere la aprobación del Permiso Ambiental Sectorial asociado al artículo 156 del Reglamento del SEIA"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Regularizar intervenciones en cauces naturales sin PAS 156/157",
+     "cita": "Se ha detectado, mediante SIG, la existencia de una serie de intervenciones realizadas en cauces naturales que no cuentan con PAS 156 ó PAS 157 aprobados."
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Regularizar botaderos aguas arriba de 3 puntos (7682203N/526808E; 7681648N/526474E; 7681010N/526039E)",
+     "cita": "este Servicio estima pertinente regularizar a través de la presentación de un PAS las obras ubicadas aguas arriba de los siguientes puntos: (1) 7682203 N, 526808 E; (2) 7681648 N, 526474 E; y (3) 7681010 N, 526039 E."
+    }
+   ]
+  },
+  {
+   "titulo": "Descargas, calidad de aguas superficiales, monitoreo y cierre",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El proyecto identifica la quebrada de destino, evalúa calidad y cantidad, define límites estacionales, puntos de control aguas abajo, plan de monitoreo/seguimiento y cierre/postcierre de obras hidráulicas?",
+   "que_revisar": "Puntos de control aguas abajo, caudales, informes de laboratorio, umbrales de alerta, derrames, reporte en 24 horas, mantenimiento de obras remanentes, limpieza/abandono de sedimentadores.",
+   "senales_de_alerta": "Descargas sin control, monitoreo no representativo, cierre sin responsabilidad definida.",
+   "normas": "PAS 155/156/157; RSEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con descargas y cauces",
+   "observaciones": 159,
+   "proyectos": 12,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar delimitación y justificación del área de influencia para calidad y cantidad de aguas superficiales.",
+     "cita": "se solicita al titular presentar la delimitación y justificación del área de influencia del proyecto para el objeto de protección calidad y cantidad de aguas superficiales."
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Pronunciarse si cierre de canteras y botaderos genera cambios de trazado/sección/pendiente de cauces naturales; presentar estudios de inundación IGM 1:25:000 (100 años); si al interior del área de inundación, presentar contenidos PAS 156/157.",
+     "cita": "Se solicita al titular pronunciarse si por la ejecución del cierre de canteras de explotación y cierre de botaderos, se realizarán obras que generen cambios de trazado, de sección o pendiente de cauces naturales."
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Identificar y evaluar impactos en recurso hídrico superficial y subterráneo (lista de impactos); revisar guía SEA.",
+     "cita": "El titular debe identificar claramente los impactos que se generarán a partir de la ejecución del proyecto"
+    }
+   ]
+  },
+  {
+   "titulo": "Riesgos naturales y contingencias",
+   "componente": "riesgos_naturales",
+   "pregunta": "¿Se definen lugares de barreras/muros de contención, frecuencia de registro meteorológico, plan de contingencias actualizado, estabilidad geológica de pretiles y rutas de transporte/derrames?",
+   "que_revisar": "Frecuencia de registro meteorológico, aluviones/flujos esporádicos, tiempos de respuesta de subcuencas, tronaduras para evitar remoción en masa, monitoreo y análisis de derrames sobre aguas superficiales.",
+   "senales_de_alerta": "Plan de contingencias desactualizado, estabilidad geológica no evaluada, rutas sin monitoreo.",
+   "normas": "RSEIA; normativa de riesgos",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos en zonas de riesgo",
+   "observaciones": 50,
+   "proyectos": 10,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar características erosivas de cada sector, informar efectos sobre flujos esporádicos y aluviones, complementar Plan de Contingencias.",
+     "cita": "se solicita incorporar los antecedentes relacionados a las características erosivas en cada sector... informar si los mineroductos podrían ser afectados por fenómenos estivales de aluviones..."
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar estudio DOH de vulnerabilidad y Plan de Manejo de Cauces cuenca Río Elqui en canales de contorno.",
+     "cita": "se solicita al Titular del proyecto, considerar el estudio desarrollado por la Dirección de Obras Hidráulicas denominado \"Estudio de vulnerabilidad y definición de un Plan de Manejo de Cauces para cuenca Río Elqui\""
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar margen de funcionamiento de niveles de agua y complementar plan de contingencia ante falla del sistema de bombeo.",
+     "cita": "se le solicita al Titular indicar el margen de funcionamiento de dichos niveles de agua, que permitan garantizar que la piscina no desbordará en caso de falla del sistema de bombeo"
+    }
+   ]
+  },
+  {
+   "titulo": "Barreras hidráulicas, reinyección y recuperación de piscinas",
+   "componente": "hidrogeologia",
+   "pregunta": "¿Las barreras hidráulicas, reinyección/inyección y recuperación de piscinas cumplen la normativa, están justificadas y tienen visación, monitoreo y alcance hasta post-cierre?",
+   "que_revisar": "Regla de operación, pozos primarios/secundarios, cuña salina y canal de disolución, PAS 158, caudales y volúmenes, monitoreo online, alcance post-cierre.",
+   "senales_de_alerta": "Barrera sin regla de operación, reinyección no modelada, cuña salina sin antecedentes medidos.",
+   "normas": "PAS 158; Minuta Técnica N°56/2016",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros con barreras hidráulicas, reinyección y piscinas de refino",
+   "observaciones": 256,
+   "proyectos": 7,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Identificar y analizar nuevos elementos de reinyección (conducción 23 km, 4 pozos) y PAS asociados.",
+     "cita": "se contempla una medida de mitigación asociada al suministro temporal de agua, correspondiente a la reinyección de aguas de la misma fuente, para lo cual se requiere una conducción del orden de 23 km y 4 nuevos pozos de inyección..."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar sentido y objetivo de la medida de reinyección aguas arriba del pozo TP3.",
+     "cita": "Se requiere que la titular aclare el sentido y el objetivo de la medida de reinyección que se proyecta aguas arriba del pozo TP3."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Fundamentar inyección con objetivo claro, medible y fiscalizable; pruebas de terreno y reglas de operación.",
+     "cita": "Se requiere fundamentar las medidas propuestas y futuras, en específico se requiere que la inyección de agua tenga un objetivo claro, medible y fiscalizable en el futuro... se debe presentar antecedentes de preferencia pruebas de terreno..."
+    }
+   ]
+  },
+  {
+   "titulo": "Seguimiento, compromisos y PSA",
+   "componente": "general",
+   "pregunta": "¿El plan de seguimiento incorpora observaciones, compromisos voluntarios con plazos y medios de verificación, y el PSA está actualizado y reportable trimestral/anualmente?",
+   "que_revisar": "Observaciones, compromisos voluntarios, plazos, medios de verificación, PSA actualizado, reportabilidad mensual/trimestral.",
+   "senales_de_alerta": "PSA desactualizado, compromisos sin plazo, reportabilidad no vigente.",
+   "normas": "RSEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos mineros y de infraestructura",
+   "observaciones": 27,
+   "proyectos": 7,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Complementar Descripción de Proyecto y Capítulo 3.24 indicando términos de aprobación de RCA (impactos, medidas) y pertinencias de ingreso.",
+     "cita": "se requiere que el titular... complemente lo presentado en la Descripción de Proyecto y en el Capítulo 3.24... indicando con claridad los términos en que fueron aprobados dichas partes, obras y acciones..."
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar diferencias e inconsistencias en seguimiento ambiental señaladas en Ord. DGA N°66/2016, 74/2016, 75/2016 y 07/2017.",
+     "cita": "se deberán corregir las inconsistencias detectadas en lo relativo al seguimiento ambiental... Se requiere al titular aclarar las diferencias o inconsistencias aludidas..."
+    },
+    {
+     "proyecto": "Adecuación Operacional Faena Minera Caserones",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Incorporar ajustes en PSA y referirse fundadamente al comportamiento del Río Ramadillas",
+     "cita": "se requiere que incorpore en el planteamiento del PSA Actualizado, los ajustes necesarios correspondientes con las observaciones y nuevos requerimientos... se considera importante que la titular pueda referirse fundadamente respecto del com"
+    }
+   ]
+  },
+  {
+   "titulo": "Plan de contingencias general",
+   "componente": "riesgos_naturales",
+   "pregunta": "¿El plan de contingencias incluye organismos de competencia, registros de proveedores/reparaciones, derrames, lluvias, crecidas y aviso a autoridades hídricas?",
+   "que_revisar": "Organismos de competencia, registros de proveedores, derrames, lluvias, crecidas, aviso a autoridades hídricas, criterios de magnitud, protección a pozos, kit de derrames.",
+   "senales_de_alerta": "Plan sin organismos, derrames no contemplados, aviso a autoridad no definido.",
+   "normas": "RSEIA; normativa de contingencias",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros y con obras de infraestructura",
+   "observaciones": 43,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar estudio DOH de vulnerabilidad y Plan de Manejo de Cauces cuenca Río Elqui en canales de contorno.",
+     "cita": "se solicita al Titular del proyecto, considerar el estudio desarrollado por la Dirección de Obras Hidráulicas denominado \"Estudio de vulnerabilidad y definición de un Plan de Manejo de Cauces para cuenca Río Elqui\""
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar margen de funcionamiento de niveles de agua y complementar plan de contingencia ante falla del sistema de bombeo.",
+     "cita": "se le solicita al Titular indicar el margen de funcionamiento de dichos niveles de agua, que permitan garantizar que la piscina no desbordará en caso de falla del sistema de bombeo"
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Complementar Plan de Contingencias para vertimientos accidentales durante llenado/vaciado y transporte de agua de contacto del botadero.",
+     "cita": "se reitera la solicitud de complementar el Plan de Contingencias y Emergencias en caso de vertimientos accidentales durante el proceso de llenado/vaciado y transporte mediante camiones aljibes..."
+    }
+   ]
+  },
+  {
+   "titulo": "Áreas protegidas, flora y ecosistemas acuáticos",
+   "componente": "areas_protegidas",
+   "pregunta": "¿La descripción del impacto en áreas protegidas incluye extracciones anteriores y reinyección, y el área de influencia de ecosistemas acuáticos, ordenamiento territorial y vegetación azonal hídrica se ajusta a requerimientos?",
+   "que_revisar": "Áreas protegidas, sitios prioritarios, humedales, deslindes del área de influencia, relaciones ecosistémicas, línea base biótica de ecosistemas acuáticos.",
+   "senales_de_alerta": "Áreas protegidas no consideradas, ecosistemas acuáticos sin línea base.",
+   "normas": "RSEIA; normativa de áreas protegidas",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos cercanos a áreas protegidas",
+   "observaciones": 31,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Reevaluar 6 impactos no significativos sobre ecosistemas acuáticos continentales (vegetación azonal, suelo, cuerpos de agua en Salar Grande).",
+     "cita": "6 impactos calificados por el titular como no significativos sobre la componente de ecosistemas acuáticos continentales"
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar descenso de nivel freático que supere umbral de impactos significativos sobre ecosistemas acuáticos; considerar SAG y MMA.",
+     "cita": "se solicita al titular: (1) evaluar si producto de las extracciones de aguas subterráneas se genera un descenso de nivel freático que supere el umbral"
+    },
+    {
+     "proyecto": "Rajo Inca",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Considerar descenso de 25 cm desde nivel sin proyecto y disminuir bombeo desde salar de Pedernales.",
+     "cita": "...tal valor de descenso debiera considerarse desde el nivel freático en la situación sin proyecto... Con el objetivo de permitir la recuperación de la vegetación afectada, el Titular debería implementar una disminución del bombeo desde el "
+    }
+   ]
+  },
+  {
+   "titulo": "Clima, cambio climático y energía",
+   "componente": "energia_cambio_climatico",
+   "pregunta": "¿El EIA/DIA describe medidas de gestión de recursos hídricos y cambio climático con compromisos verificables, incorpora estaciones meteorológicas en el área de influencia y analiza escenarios climáticos?",
+   "que_revisar": "Estaciones meteorológicas, períodos de información, escenarios climáticos, sensibilidad, proyecciones hidrológicas, plataforma online, gradientes espaciales.",
+   "senales_de_alerta": "Estaciones no ubicadas, escenarios no analizados, compromisos no verificables.",
+   "normas": "RSEIA; normativa de cambio climático",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos mineros en zonas altoandinas",
+   "observaciones": 30,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Analizar el caso más desfavorable para cada situación de cambio climático e incorporar afectación de aguas superficiales río Loa y San Salvador por DR Talabre.",
+     "cita": "se debe señalar que los efectos del cambio climático para esta zona del país han sido establecidos para distintos escenarios, cuyos resultados son disímiles, debiéndose analizar el caso más desfavorable para cada situación. Con todo, la can"
+    },
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Reevaluar la conclusión de no sinergias negativas entre Proyecto y cambio climático, considerando análisis de sensibilidad a escenarios y modelos climáticos.",
+     "cita": "se solicita reevaluar, considerando la necesidad de efectuar análisis de sensibilidad asociado a escenarios y modelos climáticos."
+    },
+    {
+     "proyecto": "Modificación Fase de Cierre Pascua Lama",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Sequía prolongada es escenario menos conservador; no asegura mantención de sistemas de vida ni ecosistemas.",
+     "cita": "asumir una sequía prolongada, determina el escenario menos conservador para la protección del recurso hídrico"
+    }
+   ]
+  },
+  {
+   "titulo": "Calidad de aire y material particulado",
+   "componente": "calidad_aire",
+   "pregunta": "¿La modelación de calidad de aire incluye fuentes emisoras, estaciones meteorológicas, receptores de glaciares, área de influencia de MPS y especificaciones técnicas del supresor de polvo y conducción de gases?",
+   "que_revisar": "Fuentes emisoras, estaciones meteorológicas, receptores, MPS, supresor de polvo, conducción de gases, monitoreo de fugas.",
+   "senales_de_alerta": "Modelación sin fuentes, receptores no considerados, supresor no especificado.",
+   "normas": "RSEIA; normativa de calidad de aire",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería y obras de infraestructura",
+   "observaciones": 28,
+   "proyectos": 5,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Ampliar área de influencia por MPS; calcular tasas de depositación en glaciares descubiertos y aclarar inconsistencias.",
+     "cita": "este Servicio reitera la necesidad de que el titular amplíe el área de influencia del Proyecto LBI con respecto a MPS (Calidad del Aire)..."
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Presentar análisis químicos y mineralógicos de MPS en glaciares Del Rincón, Paloma Oeste, Paloma Este y Altar Sur con concentraciones de CN.",
+     "cita": "se solicita al titular presentar en la próxima adenda, los resultados de estudios de análisis químicos y mineralógicos del MPS que actualmente se está depositando..."
+    },
+    {
+     "proyecto": "Adecuación Operacional Faena Minera Caserones",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Ampliar área de influencia de emisión de material particulado y vibraciones considerando posible afectación de glaciares.",
+     "cita": "...y ampliar el área de influencia de la emisión de material particulado y vibraciones considerando la posible afectación de glaciares."
+    }
+   ]
+  },
+  {
+   "titulo": "Autorizaciones ambientales, titulares y operación simultánea",
+   "componente": "general",
+   "pregunta": "¿Todas las obras y estanques tienen autorización ambiental vigente, las intervenciones en glaciares están autorizadas, y se identifican titulares y condiciones de operación simultánea?",
+   "que_revisar": "Autorizaciones vigentes, titulares, condiciones de operación simultánea, intervenciones en glaciares.",
+   "senales_de_alerta": "Obras sin autorización, titulares no identificados.",
+   "normas": "RSEIA; normativa ambiental",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería y obras de infraestructura",
+   "observaciones": 7,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Regularizar autorización ambiental del tranque de relaves Pérez Caldera",
+     "cita": "este Servicio manifiesta que debe ser regularizado en el presente proceso de evaluación, reflexionando respecto de la conveniencia de su traslado"
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Obras sin aprobación ambiental que continuarán operando (p.ej. tranque Pérez Caldera)",
+     "cita": "Existen obras que no cuentan con aprobación ambiental y que continuarán operando en la Situación \"Con Proyecto\". Por ejemplo, el Tranque de relaves Pérez Caldera"
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Identificar titular de obra existente (oleoducto Hualpén-San Fernando) sujeta a modificación y autorizaciones.",
+     "cita": "el titular no entrega claridad alguna de quien es el titular de la obra sujeta a modificación"
+    }
+   ]
+  },
+  {
+   "titulo": "Ruido y vibraciones",
+   "componente": "ruido_vibraciones",
+   "pregunta": "¿El método de proyección de vibraciones está especificado y validado, y los umbrales para receptores sensibles (glaciares) y aceleración crítica de partícula (Ky) están justificados?",
+   "que_revisar": "Método de proyección, umbrales para receptores sensibles, Ky, tronadura.",
+   "senales_de_alerta": "Método no validado, umbrales no justificados.",
+   "normas": "RSEIA; normativa de ruido y vibraciones",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería subterránea, túneles y tronadura",
+   "observaciones": 14,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Revisar umbral de velocidad para receptor glaciares y re-definir distancia mínima para tronaduras.",
+     "cita": "se solicita al titular revisar el umbral mínimo de velocidad asignado al \"Receptor Glaciares\" y re-definir en coherencia la distancia mínima en discusión"
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Descartar efecto por vibraciones de tronaduras sobre glaciares cercanos a mina subterránea y túneles (listado de glaciares).",
+     "cita": "es necesario descartar afectación sobre los siguientes glaciares según metodología propuesta e Inventario Público de Glaciares..."
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Realizar monitoreo constante durante todas las etapas del proyecto para asegurar que no se superen los valores de PPV",
+     "cita": "es de vital importancia que se realice un monitoreo constante durante todas las etapas del proyecto para asegurar que los valores de PPV expuesto en la TABLA AD-653-3 de la Adenda no sean superados"
+    }
+   ]
+  },
+  {
+   "titulo": "Cierre, desmantelamiento y botaderos",
+   "componente": "general",
+   "pregunta": "¿El plan de cierre de botaderos y el desmantelamiento están detallados y fiscalizables?",
+   "que_revisar": "Plan de cierre, desmantelamiento, fiscalización, botaderos.",
+   "senales_de_alerta": "Cierre sin detalle, desmantelamiento no fiscalizable.",
+   "normas": "RSEIA; normativa de cierre",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros con botaderos",
+   "observaciones": 13,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar medidas permanentes en etapa de cierre para la generación de drenaje ácido y su impacto en cursos superficiales y subterráneos.",
+     "cita": "para la etapa de cierre deben presentarse medidas permanentes que se hagan cargo de la generación de drenaje ácido y su impacto a los cursos superficiales y subterráneos"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar ubicación y características de las piscinas de acumulación proyectadas (volumen, alturas de muros).",
+     "cita": "1) la ubicación y características de las piscinas de acumulación que se proyecta habilitar (volumen a almacenar, alturas de muros, etc.)"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar ubicación y caudales de diseño de las plantas de tratamiento proyectadas.",
+     "cita": "2) la ubicación y caudales de diseño de las plantas de tratamiento"
+    }
+   ]
+  },
+  {
+   "titulo": "Vertientes, aguas servidas y población adicional",
+   "componente": "hidrogeologia",
+   "pregunta": "¿Las vertientes y caudales naturales están caracterizados y protegidos, y el proyecto asegura tratamiento de aguas servidas y capacidad para la población adicional de trabajadores?",
+   "que_revisar": "Caracterización de vertientes, medidas de reposición/recuperación, tratamiento de aguas servidas, capacidad para población adicional.",
+   "senales_de_alerta": "Vertientes no protegidas, aguas servidas sin tratamiento, población adicional no considerada.",
+   "normas": "RSEIA; normativa de aguas",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos mineros con vertientes y población de trabajadores",
+   "observaciones": 12,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Reducción de uso de agua continental; caracterizar caudales de la quebrada Coposito.",
+     "cita": "Para confirmar el correcto diseño de la medida requerida, deberá caracterizar los caudales de la quebrada Coposito cuestión que no fue presenta en el capítulo de línea de base"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Corregir caudales simulados de vertiente Jachucp osa; umbrales cuestionados.",
+     "cita": "los caudales simulados de la vertiente deberán ser corregidos en lo que corresponda según las observaciones de este documento"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Desacuerdos con la independencia de vertiente Jachucoposa: descensos en M-003 y punteras CMW-36/38, sin evidencia geológica que la separe de Coposa Norte.",
+     "cita": "Se observan descensos de más de 1 m en el pozo M-003... observándose un cambio notorio en la tasa de descenso de niveles en pozos M-003, CMW-38, CMW-36 desde el inicio del bombeo en Coposa Norte"
+    }
+   ]
+  },
+  {
+   "titulo": "Medio humano, flora y vialidad/transporte",
+   "componente": "medio_humano",
+   "pregunta": "¿Se argumenta la no afectación a comunidades humanas y biodiversidad por entubamiento, y las obras en superficie y atraviesos de cauces están protegidas y aprobadas?",
+   "que_revisar": "Comunidades aguas abajo, entubamiento, obras en superficie, atraviesos de cauces, rutas de transporte.",
+   "senales_de_alerta": "Comunidades no consideradas, atraviesos no aprobados.",
+   "normas": "RSEIA; normativa de vialidad",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con comunidades aguas abajo y infraestructura vial",
+   "observaciones": 6,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Operacional Faena Minera Caserones",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar detalles del material de plataforma para protección de obras.",
+     "cita": "se solicita al Titular presentar detalles sobre el tipo de material que utilizará para la conformación de dicha plataforma"
+    },
+    {
+     "proyecto": "Adecuación Operacional Faena Minera Caserones",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Indicar medidas de protección de la obra en superficie por tránsito y fenómenos naturales",
+     "cita": "se solicita que en la próxima Adenda, indique las medidas y acciones, que permitan asegurar la protección de la obra Variante 2..."
+    },
+    {
+     "proyecto": "Adecuación Operacional Faena Minera Caserones",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Argumentar cuantitativa y cualitativamente la aseveración de no afectación a comunidades humanas aguas abajo.",
+     "cita": "Se solicita al Titular argumentar de manera cuantitativa y cualitativa sus aseveraciones."
+    }
+   ]
+  }
+ ]
+}

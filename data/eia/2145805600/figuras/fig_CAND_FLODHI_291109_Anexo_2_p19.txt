@@ -1,0 +1,17 @@
+[Figura descrita por modelo de visión: CAND_FLODHI_291109_Anexo_2.pdf, página 19]
+TIPO: gráfico de histograma con curva normal superpuesta y boxplot de resumen estadístico (dos figuras), con panel de estadísticos a la derecha.
+
+TÍTULO Y NÚMERO: «Figura 3.19 Análisis de la media geométrica para la unidad 1.3-Intrusivos (<50m)» y «Figura 3.20 Análisis de la media armónica para la unidad 1.3-Intrusivos (<50m)». Encabezado de página: «MODELO HIDROGEOLÓGICO CONCEPTUAL – DISTRITO CANDELARIA»; pie: «19» y «Septiembre 2019».
+
+EJES, ESCALAS Y UNIDADES:
+- Figura 3.19: histograma con eje vertical sin rótulo, marcas 0–50 (conteo); eje horizontal sin rótulo ni unidad, marcas 0.015–0.055. Boxplot inferior con eje horizontal marcas 0.015–0.055, sin rótulo ni unidad. Escala distinta del eje vertical del histograma; mismo rango horizontal en histograma y boxplot.
+- Figura 3.20: histograma con eje vertical sin rótulo, marcas 0–35; eje horizontal sin rótulo ni unidad, marcas 0.0008–0.0030. Boxplot inferior con eje horizontal marcas 0.0008–0.0030. Escala horizontal distinta de la Figura 3.19.
+- No se indican unidades en ningún eje ni en los estadísticos.
+
+LEYENDA Y SÍMBOLOS: Histograma azul con borde oscuro y curva roja (forma de campana) superpuesta. Boxplot con caja/mediana, bigotes, marcador de media y 95% de confianza/predicción; etiquetas: «Median, Inter-quartile Range & Non-outlier Range», «Mean & 95% Confidence Interval», «Mean & 95% Prediction Interval». Valores atípicos representados como círculos y asterisco.
+
+VALORES LEGIBLES:
+- Figura 3.19 (media geométrica): Shapiro-Wilk p: 0.00001; Mean: 0.0277; Std.Dev.: 0.00498; Variance: 2.48e-005; Std.Err.Mean: 0.00050; Skewness: 1.319; Valid N: 100; Minimum: 0.0200; Lower Quartile: 0.0243; Median: 0.0273; Upper Quartile: 0.0299; Maximum: 0.0482; 95% Confidence for Std Dev Lower: 0.00438 / Upper: 0.00579; 95% Confidence for Mean Lower: 0.0267 / Upper: 0.0287; 95% Prediction for Observation Lower: 0.0178 / Upper: no legible.
+- Figura 3.20 (media armónica): Shapiro-Wilk p: < 0.00001; Mean: 0.00142; Std.Dev.: 0.00026; Variance: 6.70e-008; Std.Err.Mean: 2.59e-005; Skewness: 1.655; Valid N: 100; Minimum: 0.00100; Lower Quartile: 0.00124; Median: 0.00140; Upper Quartile: 0.00156; Maximum: 0.00274; 95% Confidence for Std Dev Lower: 0.00023 / Upper: 0.00030; 95% Confidence for Mean Lower: 0.00137 / Upper: 0.00147; 95% Prediction for Observation Lower: 0.00090 / Upper: 0.00193.
+
+ANOMALÍAS: Los subtítulos de ambas figuras dicen «unidad 1.3-Intrusives (<50m)» (inglés) mientras que los títulos dicen «1.3-Intrusivos» (español). Ningún eje lleva rótulo ni unidad; no hay norma, límite de referencia ni línea de umbral. En la Figura 3.19, el valor «Upper» de «95% Prediction for Observation» no aparece legible. Las escalas horizontales de las Figuras 3.19 y 3.20 son muy distintas (0.015–0.055 vs 0.0008–0.0030), coherentes con medias geométrica y armónica, pero sin unidades que lo verifiquen. No se observan coordenadas ni fechas en las figuras.

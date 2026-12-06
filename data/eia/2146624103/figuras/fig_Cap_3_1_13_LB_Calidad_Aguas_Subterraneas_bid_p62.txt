@@ -1,0 +1,28 @@
+[Figura descrita por modelo de visión: Cap_3.1.13._LB_Calidad_Aguas_Subterraneas.bid.pdf, página 62]
+TIPO: serie de tiempo / líneas (dos paneles de líneas por muestra; no es diagrama de Stiff/Piper, mapa, perfil, dispersión ni tabla).
+
+TÍTULO Y NÚMERO: «Figura 6-3 Gráficos de variación del pH y CE en las cuatro campañas». Los paneles llevan rótulos internos «pH» y «CONDUCTIVIDAD ELÉCTRICA» (ambos subrayados). Página 55, con www.icass.cl.
+
+EJES, ESCALAS Y UNIDADES:
+- Panel superior (pH): eje Y «pH», escala 4–10 (marcas enteras 4,5,6,7,8,9,10); eje X «Muestras», sin escala numérica, categorías rotadas: SH-04, SH-06, VE-03, SH-01, VE-05, VE-04, VE-02, SH-05, SH-02, SH-03, SD-06, VE-01, SD-03, BDR-01, VE-06, VE-09.
+- Panel inferior (CE): eje Y «CE (uS/cm)», escala 0–1000 (marcas cada 100); eje X «Muestras», mismas categorías y orden que el panel superior.
+- Escalas distintas entre paneles (pH 4–10 vs CE 0–1000 µS/cm); ambas comparten eje X categórico.
+
+LEYENDA Y SÍMBOLOS:
+- Panel pH: Sept 2018 (verde oscuro/gris), Feb 2019 (verde/teal), Mayo 2019 (verde claro), Julio 2019 (verde pálido), Promedio (negro grueso).
+- Panel CE: Sept 2018 (azul oscuro), Feb 2019 (azul), Mayo 2019 (cian), Julio 2019 (azul claro), Promedio (negro grueso).
+- Marcadores pequeños en cada punto; sin símbolos adicionales ni líneas de referencia/norma visibles.
+
+VALORES LEGIBLES:
+- No se leen etiquetas numéricas por punto; solo tendencias. En pH: pico máximo cerca de SH-01 (~9,3 negro; ~9,5 verde claro), caída de Feb 2019 a ~6,1 en SH-02/SH-03, valores mayoritariamente 6,5–7,8, con un punto teal aislado en VE-09 (~6,5) y un punto pálido en VE-09 (~7,8).
+- En CE: mínimo profundo en SH-01 (~160–260 según serie; promedio ~250), mínimo secundario en SH-03 (~400–480), valores típicos ~620–850, máximo en VE-09 (~870–880 negro/oscuro; cian ~770), cian alto en VE-01 (~860) y en VE-05 (~830).
+- Texto bajo la figura menciona: aumento de sulfato y calcio en SH-06 (campaña de febrero 2019), aumento de potasio en VE-05 (febrero 2019), comparación con norma NCh1333 para riego (Tabla 6-1, campaña 1): todas las muestras excepto VE-01 fuera de norma para sodio porcentual; SH-01 fuera de norma en pH; VE-02 para selenio; SD-03 levemente sobre norma en manganeso. Tabla 6-2 (campaña 2): casi todo en norma salvo sodio porcentual sobre norma en SH-01, SH-02, SH-03, SH-05, VE-05 y VE-02; SD-06 y SH-03 fuera de norma en manganeso; SH-05 fuera de norma en cloro; pozo SH-01 sobre norma en pH (9,39).
+
+ANOMALÍAS:
+- Sin líneas de referencia ni límites normativos (p. ej. NCh1333) dibujadas en los gráficos, aunque el texto los cita.
+- Eje X sin título numérico ni unidad; rótulos rotados y densos, difícil lectura.
+- pH: eje Y sin unidad (correcto, adimensional) pero el rótulo «pH» duplica el título del panel; sin unidades explícitas para CE en el título (solo en el eje).
+- En pH, dos puntos aislados en VE-09 difieren notablemente de la tendencia general; en CE, el punto cian de VE-09 (~770) queda claramente por debajo de las demás series (~870–880).
+- Las fechas de campaña en leyenda (Sept 2018, Feb 2019, Mayo 2019, Julio 2019) son coherentes entre ambos paneles, pero no hay fechas en el eje X ni en el texto de la figura.
+- El texto menciona tablas 6-1 y 6-2 y valores (pH 9,39) que no aparecen en esta página; no se pueden verificar aquí.
+- Sin valores numéricos impresos junto a los puntos; solo estimaciones visuales.

@@ -1,0 +1,677 @@
+{
+ "entidad": "PAS 146",
+ "estadisticas": {
+  "observaciones": 140,
+  "proyectos_con_observaciones": 22,
+  "proyectos_analizados": 30,
+  "obs_por_proyecto": 6.4,
+  "por_ronda": {
+   "1": 58,
+   "2": 50,
+   "3": 29,
+   "4": 3
+  },
+  "gravedad": {
+   "media": 77,
+   "baja": 9,
+   "alta": 54
+  },
+  "pct_reiteracion": 7,
+  "componentes": [
+   [
+    "fauna",
+    139
+   ],
+   [
+    "general",
+    1
+   ]
+  ],
+  "capitulos": [
+   [
+    "pas",
+    129
+   ],
+   [
+    "medidas",
+    6
+   ],
+   [
+    "compromisos_voluntarios",
+    1
+   ],
+   [
+    "prediccion_impactos",
+    1
+   ],
+   [
+    "seguimiento",
+    1
+   ],
+   [
+    "normativa",
+    1
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    140
+   ]
+  ],
+  "normas": [
+   [
+    "art. 146 RSEIA",
+    9
+   ],
+   [
+    "PAS N°146",
+    7
+   ],
+   [
+    "D.S. 40/2013 art. 160 literal b.5)",
+    3
+   ],
+   [
+    "PAS 146",
+    3
+   ],
+   [
+    "Reglamento de clasificación de especies",
+    1
+   ],
+   [
+    "DS 16/2016 MMA",
+    1
+   ],
+   [
+    "D.S N° 40",
+    1
+   ],
+   [
+    "RSEIA art. 146",
+    1
+   ],
+   [
+    "DS 40/2012",
+    1
+   ],
+   [
+    "Guía trámite PAS Artículo 146 Reglamento SEIA",
+    1
+   ],
+   [
+    "Guía trámite PAS Artículo 146 Reglamento SEIA numeral 6 letra e)",
+    1
+   ],
+   [
+    "DS 5/1998 MINAGRI (Reglamento de la Ley de Caza, mod. DS 65/2013)",
+    1
+   ]
+  ],
+  "obras": [
+   [
+    "PAS 146",
+    23
+   ],
+   [
+    "rescate y relocalización",
+    21
+   ],
+   [
+    "relocalización de fauna",
+    12
+   ],
+   [
+    "rescate y relocalización de fauna",
+    10
+   ],
+   [
+    "rescate y relocalización de reptiles",
+    10
+   ],
+   [
+    "CAV rescate y relocalización de fauna",
+    5
+   ],
+   [
+    "sitio de relocalización",
+    3
+   ],
+   [
+    "área Mina",
+    3
+   ],
+   [
+    "rescate de fauna",
+    3
+   ],
+   [
+    "relocalización de anfibios",
+    3
+   ],
+   [
+    "proyecto",
+    3
+   ],
+   [
+    "área de protección Liebre",
+    2
+   ]
+  ],
+  "pas": [
+   [
+    "146",
+    140
+   ]
+  ]
+ },
+ "cobertura_pct": 100,
+ "checklist": [
+  {
+   "titulo": "Caracterización del sitio de relocalización y capacidad de carga",
+   "componente": "fauna",
+   "pregunta": "¿El sitio de relocalización está adecuadamente caracterizado y su capacidad de carga permite sustentar la abundancia de los ejemplares relocalizados?",
+   "que_revisar": "Debe incluir superficie, vegetación, humedad, agua, alimento, refugios, depredadores, especies presentes y análisis de capacidad de carga, realizado en época de mayor actividad de la fauna.",
+   "senales_de_alerta": "Sitio descrito solo con coordenadas; ausencia de análisis de carga o de datos de abundancia relativa en el destino.",
+   "normas": "SEIA; Guía de fauna",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con relocalización de fauna",
+   "observaciones": 21,
+   "proyectos": 13,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "No hay caracterización adecuada del sitio de relocalización; no existe hábitat bosque catalogado.",
+     "cita": "No se realiza una adecuada caracterización que permita determinar que el sitio de relocalización propuesto cumple con los requisitos... en el sitio propuesto no existe hábitat catalogado como bosque."
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "PAS 146: presentar análisis de capacidad de carga del lugar de destino",
+     "cita": "no se presenta un análisis de capacidad de carga del lugar de destino para las especies consideradas en la relocalización"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Realizar nuevos monitoreos para establecer área de relocalización con presencia de Phyllotis xanthopygus; si no detectada, evaluar otro sector; describir población (abundancia relativa y densidad, capacidad de carga).",
+     "cita": "se solicita que realice nuevos monitoreos para establecer un área de relocalización con la presencia de la especie"
+    }
+   ]
+  },
+  {
+   "titulo": "Cuantificación de ejemplares por especie",
+   "componente": "fauna",
+   "pregunta": "¿El PAS cuantifica explícitamente el número de ejemplares a rescatar/relocalizar por especie, derivado de la línea base y considerando el escenario más desfavorable?",
+   "que_revisar": "El EIA/PAS debe estimar, por especie y por área de rescate, el número de individuos a capturar (densidad x superficie afectada), con cuadro de cálculo y justificación del escenario de mayor densidad.",
+   "senales_de_alerta": "Ausencia de cifras o cifras inconsistentes entre adenda, anexo PAS y EIA; estimación sin relación con abundancias de línea base.",
+   "normas": "SEIA; R.E. 4.354/2012; Guía de fauna",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros con fauna de categoría de protección",
+   "observaciones": 17,
+   "proyectos": 9,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Estimación de ejemplares a relocalizar incorrecta: promedia campañas de épocas distintas, sin escenario más desfavorable.",
+     "cita": "La estimación del número de ejemplares a relocalizar es incorrecta, ya que se calcula en base al promedio de las diferentes campañas realizadas, sin considerar que las épocas son distintas"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "PAS 146: cuantificar explícitamente ejemplares por especie a rescatar",
+     "cita": "No hay una cuantificación explícita del número de ejemplares por especie que serán objeto del rescate"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar valor de individuos a rescatar y relocalizar una vez definida la mejor época; no aceptar que no existe sexo o cantidad preestablecida.",
+     "cita": "se solicita al titular presentar un valor de individuos a rescatar y relocalizar... no es posible aceptar lo señalado en el numeral 2.2.2 del anexo 8.7"
+    }
+   ]
+  },
+  {
+   "titulo": "Presencia de especies en el sitio destino",
+   "componente": "fauna",
+   "pregunta": "¿El sitio de relocalización contiene todas las especies objeto de la medida y presenta abundancias/densidades compatibles con la capacidad de acogida?",
+   "que_revisar": "Debe verificarse la presencia de cada especie a relocalizar en el sitio destino (prospección en horario de mayor actividad) y compararse con el área de captura.",
+   "senales_de_alerta": "No detección de especies en destino usada como argumento de éxito; tabla comparativa sin alimento/refugio; sitios sin registro de especies objetivo.",
+   "normas": "SEIA; Guía de fauna",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Relocalización de fauna de categoría de protección",
+   "observaciones": 12,
+   "proyectos": 9,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "El sitio de relocalización no presenta todas las especies a rescatar (sólo tres).",
+     "cita": "En el sitio de relocalización no están presentes todas las especies a rescatar (sólo hay tres), condición basal para evaluar la idoneidad del sitio propuesto."
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "PAS 146: verificar que el sitio de relocalización contenga todas las especies a rescatar",
+     "cita": "En el sitio de relocalización no están presentes todas las especies a rescatar, condición basal para evaluar la idoneidad del sitio propuesto"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "PAS 146: reiterar que no detectar especies en sitios de relocalización no asegura éxito (E. chinchilloides, Abrothrix andinus, Phyllotis xanthopygus)",
+     "cita": "se reitera al titular que no detectar la presencia de las especies de la medida de rescate y relocalización, en los sitios de relocalización no asegura que la medida tendrá éxito"
+    }
+   ]
+  },
+  {
+   "titulo": "Consistencia EIA/adenda/PAS y requisitos técnicos",
+   "componente": "general",
+   "pregunta": "¿El EIA, la adenda y el anexo PAS son consistentes entre sí y cumplen los requisitos técnicos y contenidos exigidos para el otorgamiento del PAS?",
+   "que_revisar": "Debe verificar coherencia de números de ejemplares, superficie afectada, especies y fases del proyecto (construcción, operación, cierre), y que los PAS sectoriales aplicables estén identificados.",
+   "senales_de_alerta": "Cifras distintas entre adenda y anexo; PAS sin actualización; aplicabilidad del PAS no justificada por fase.",
+   "normas": "SEIA; R.E. 4.354/2012",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todo proyecto con PAS",
+   "observaciones": 11,
+   "proyectos": 9,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Completar requisitos para el otorgamiento del PAS 146",
+     "cita": "El EIA no presenta los requisitos para el otorgamiento del PAS 146."
+    },
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir PAS 146 de rescate y relocalización de reptiles",
+     "cita": "no fue considerado el PAS 146, de rescate y relocalización asociado a reptiles"
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Establecer de manera adecuada el número de individuos de chinchilla a afectar (43 vs 25-35).",
+     "cita": "el número de chinchillas a afectar es de 43 individuos (según el anexo 14 de la adenda); sin embargo en el PAS 146, se señala que el número de individuos a rescatar va de 25 a 35"
+    }
+   ]
+  },
+  {
+   "titulo": "Seguimiento, indicadores de éxito y monitoreo",
+   "componente": "fauna",
+   "pregunta": "¿El PAS incluye plan de seguimiento con indicadores de éxito cuantitativos, frecuencia de informes y monitoreo de al menos tres ciclos reproductivos?",
+   "que_revisar": "Debe definir indicadores de éxito (riqueza, abundancia, tamaño poblacional), estaciones de muestreo, duración, métodos cuantitativos, mapa de estaciones y reportes a la autoridad.",
+   "senales_de_alerta": "Indicadores solo de ejemplares capturados; ausencia de mapa de estaciones o de monitoreo a nivel poblacional.",
+   "normas": "SEIA; Guía de fauna",
+   "gravedad_tipica": "media",
+   "aplica_a": "PAS de rescate y relocalización",
+   "observaciones": 13,
+   "proyectos": 7,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Detallar porcentaje de éxito esperado y temporalidad de seguimiento de relocalización.",
+     "cita": "No se hace referencia a porcentaje de éxito esperado en actividades de relocalización. Complementariamente, no se detalla la temporalidad de seguimiento en cuanto a que se declare efectiva y concluida de forma exitosa la actividad de reloca"
+    },
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Definir indicador numérico de éxito de la medida en el PAS 146",
+     "cita": "El indicador de éxito de la medida señala la variable a medir, pero no hay un indicador numérico..."
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "PAS 146: proponer indicador asociado a la tasa de ocupación de refugios",
+     "cita": "la construcción de refugios, por sí sola no asegura que las especies rescatadas los utilizarán... debe proponer un indicador asociado a la tasa de ocupación de refugios"
+    }
+   ]
+  },
+  {
+   "titulo": "Otras observaciones de fauna",
+   "componente": "fauna",
+   "pregunta": "¿El PAS contempla distancia de relocalización, no intervención del destino, liberación previa, impactos por obras y conservación de áreas prioritarias?",
+   "que_revisar": "Debe justificar distancia que asegure no retorno, no intervención del sitio destino en período extendido, liberación previa de áreas, medidas por cada obra, compensación en áreas prioritarias de conservación y indicadores a nivel poblacional.",
+   "senales_de_alerta": "Sitio destino intervenido; distancia insuficiente; ausencia de medidas por obra o por áreas prioritarias.",
+   "normas": "SEIA; Guía de fauna",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con relocalización",
+   "observaciones": 11,
+   "proyectos": 7,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar medidas de mitigación, restauración y/o compensación por afectación significativa de fauna silvestre en Botadero, Empréstito y Hornitos",
+     "cita": "Se solicita al Titular la presentación de medidas ambientales de mitigación, de restauración y/o compensación, equivalentes a la afectación significativa de fauna silvestre"
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Completar requisitos técnicos y formales del PAS 146 incorporando clase Anfibia (Sapito de cuatro ojos, Pleuroderma thaul), Casi amenazada, presente en Sector Empréstito.",
+     "cita": "Los antecedentes técnicos entregados por el interesado, no incorporan todos los requisitos técnicos y formales para el otorgamiento del PAS 146 del D.S N° 40..."
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Lugar de destino de relocalización dentro de área de preservación del Parque Nacional Nonguén.",
+     "cita": "Respecto del literal a.5, el lugar de destino propuesto para los animales relocalizados considera un área de preservación al interior del Parque Nacional Nonguén."
+    }
+   ]
+  },
+  {
+   "titulo": "Época y horario de captura/relocalización",
+   "componente": "fauna",
+   "pregunta": "¿El PAS define época y horario de captura por especie, evitando períodos reproductivos y considerando la mayor actividad de las especies?",
+   "que_revisar": "Debe especificar rango horario, temporada y fecha de rescate/relocalización, justificada con datos climáticos y biológicos, fuera de reproducción y cría.",
+   "senales_de_alerta": "Capturas programadas en período reproductivo; ausencia de horarios por especie o de justificación climática de la fecha.",
+   "normas": "SEIA; Guía de fauna",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con rescate de fauna",
+   "observaciones": 12,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Rescate y relocalización en época de mayor actividad de la fauna, excluyendo la reproductiva.",
+     "cita": "Se solicita al titular que el rescate y relocalización sea realizado en la época de mayor actividad de la fauna, excluyendo la época reproductiva."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar horario y temporada de mayor actividad de la especie; no intervenir en período reproductivo y de cría.",
+     "cita": "Indicar el horario y temporada de mayor actividad de la especie, considerar que no deben ser intervenidos individuos en su período reproductivo y de cría"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Establecer el rango horario de capturas por especie y por área (captación, mina).",
+     "cita": "Establecer el rango horario en que se llevarán a cabo las capturas por especie y por área (captación, mina)."
+    }
+   ]
+  },
+  {
+   "titulo": "Polígonos, georreferenciación y formato SIG",
+   "componente": "fauna",
+   "pregunta": "¿El PAS define los polígonos de rescate y destino con vértices, escala adecuada, plano/archivo SIG y superficie/titularidad?",
+   "que_revisar": "Debe presentar coordenadas del polígono de rescate y del sitio de destino, planos con escala adecuada, archivo kmz/SIG y superficie y titularidad del polígono de destino.",
+   "senales_de_alerta": "Solo coordenadas o kmz sin área de rescate; ausencia de superficie o titularidad del destino.",
+   "normas": "SEIA; Guía de fauna",
+   "gravedad_tipica": "media",
+   "aplica_a": "PAS de rescate y relocalización",
+   "observaciones": 7,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar coordenadas efectivas del polígono de rescate (no referenciales).",
+     "cita": "Presentar las coordenadas del polígono de rescate (no referenciales, sino efectivas)"
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Detallar superficie de polígono Liebre y titularidad del terreno.",
+     "cita": "Respecto a lugar de destino de los animales, no se detalla la superficie de polígono denominado 'Liebre' ni la titularidad del terreno."
+    },
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar coordenadas (Datum WGS84) de los vértices del polígono de rescate de fauna de baja movilidad",
+     "cita": "No presenta las coordenadas (Datum WGS84) de los vértices del polígono donde se ejecutarán las actividades de rescate ejemplares de fauna de baja movilidad."
+    }
+   ]
+  },
+  {
+   "titulo": "Metodología de captura, transporte y manejo de ejemplares",
+   "componente": "fauna",
+   "pregunta": "¿La metodología de captura, transporte y manejo de ejemplares es la menos invasiva disponible, justificada bibliográficamente y sin efectos adversos?",
+   "que_revisar": "Debe detallar método por especie, implementos, tiempo de cautiverio/traslado, forma de transporte, collares GPS (justificación, duración, número de individuos) y acciones ante muerte de ejemplares.",
+   "senales_de_alerta": "Captura sin justificación de método; ausencia de manejo de cautiverio; transporte sin protección; sin plan ante pérdidas.",
+   "normas": "SEIA; Guía de fauna",
+   "gravedad_tipica": "media",
+   "aplica_a": "Rescate/relocalización de fauna",
+   "observaciones": 12,
+   "proyectos": 5,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Detallar acciones en caso de muerte de ejemplares en captura, transporte y adaptación a nuevo entorno.",
+     "cita": "Respecto a las Metodologías de caza, captura y manejo, no se hace referencia a que acciones serán realizadas en caso de muerte de ejemplares... Se debe dar claridad de que acciones se tomaran en caso de muerte de individuos."
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Detallar medidas de compensación en caso de muerte de individuos.",
+     "cita": "No se detallan medidas de compensación en caso de existir muerte de individuos, toda vez que es una especie clasificada en peligro crítico."
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Respaldar bibliográficamente el método de captura y transporte y especificar manejo e implementos",
+     "cita": "El Titular propone un método de captura y transporte, para los anfibios, que no respalda bibliográficamente. Tampoco especifica el tipo de manejo y los implementos a utilizar"
+    }
+   ]
+  },
+  {
+   "titulo": "Especies específicas: anfibios, reptiles y baja movilidad",
+   "componente": "fauna",
+   "pregunta": "¿El PAS considera todas las especies de anfibios, reptiles y baja movilidad detectadas en línea base, con rescate, relocalización y seguimiento?",
+   "que_revisar": "Debe incluir medidas para anfibios (considerando que la sequía puede ocultar presencia), reptiles (totalidad del área intervenida y estimación por superficie) y fauna de baja movilidad con consulta ante especies no evaluadas.",
+   "senales_de_alerta": "Anfibios/reptiles detectados sin medida; rescate limitado a especies identificadas sin desviación a autoridades.",
+   "normas": "SEIA; Guía de fauna",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con anfibios, reptiles o fauna de baja movilidad",
+   "observaciones": 6,
+   "proyectos": 5,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar potencialidades de otras especies de reptiles y realizar campañas adicionales de monitoreo.",
+     "cita": "este permiso es específicamente para la especie de reptil que se encuentra en análisis y no para reptiles que potencialmente puedan encontrarse en el área de rescate"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Evaluar impactos de anfibios Rhinella arunco y Pleurodema thaul y proponer medidas y seguimiento en PAS 146",
+     "cita": "el Titular debe hacer una correcta evaluación de los impactos asociados a las especies Rhinella arunco (Sapo de rulo) y Pleurodema thaul (Sapito de cuatro ojos), proponiendo las medidas que se hagan cargo de dicho impacto, así como su corre"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Evaluar impactos de anfibios Rhinella arunco y Pleurodema thaul y proponer medidas y seguimiento en el PAS 146",
+     "cita": "el Titular debe hacer una correcta evaluación de los impactos asociados a las especies Rhinella arunco (Sapo de rulo) y Pleurodema thaul (Sapito de cuatro ojos), proponiendo las medidas que se hagan cargo de dicho impacto, así como su corre"
+    }
+   ]
+  },
+  {
+   "titulo": "Justificación de la medida y aplicabilidad",
+   "componente": "fauna",
+   "pregunta": "¿La medida de rescate y relocalización está justificada frente a otras medidas de manejo y cuenta con evidencia científica de su eficacia?",
+   "que_revisar": "Debe justificar que la medida es la más adecuada según taxa, distribución y categoría de conservación, con evidencia científica del éxito de captura y relocalización y acotamiento a especies autorizadas.",
+   "senales_de_alerta": "Medida aplicada a especies que pueden desplazarse por sus propios medios; ausencia de evidencia científica; PAS sin justificación de aplicabilidad.",
+   "normas": "SEIA; Guía de fauna",
+   "gravedad_tipica": "media",
+   "aplica_a": "PAS de rescate y relocalización",
+   "observaciones": 6,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "La captura para rescate y relocalización de chinchilla no es adecuada; falta evidencia científica del éxito de la medida.",
+     "cita": "la captura para rescate y relocalización de la especie chinchilla pudiera ser adecuada para el proyecto; sin embargo, no sería adecuada para la especie"
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar si rescate/relocalización es la medida adecuada para Lagartija de Rosenmann",
+     "cita": "El titular incluye a la especie Liolaemus rosenmanni dentro de las especies objetivo del PAS 146... se solicita al titular justificar si el rescate y relocalización es la medida más adecuada"
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar antecedentes requeridos para PAS 146 en V-FT-1",
+     "cita": "en caso de mantener la medida, debiera incorporar los antecedentes requeridos para el PAS 146."
+    }
+   ]
+  },
+  {
+   "titulo": "Línea base, abundancias y esfuerzo de muestreo",
+   "componente": "fauna",
+   "pregunta": "¿La línea base y el esfuerzo de muestreo permiten estimar abundancias/densidades por estación y área, incluidos cuerpos de agua?",
+   "que_revisar": "Debe separar esfuerzo por área y estación, con mayor esfuerzo en verano, y cuantificar abundancia en ambientes de cuerpos de agua/quebradas.",
+   "senales_de_alerta": "Esfuerzo único sin separación por estación; abundancias sin relación con ambientes de agua.",
+   "normas": "SEIA; Guía de fauna",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con línea base de fauna",
+   "observaciones": 5,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Corregir método de detección de micromamíferos en sitios de relocalización: no permite obtener datos de abundancia.",
+     "cita": "el método utilizado para la detección de micromamíferos no es el adecuado pues no permite obtener datos de abundancia"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar información específica y esfuerzo de muestreo por estación para especies de reptiles a capturar.",
+     "cita": "Se requiere presentar la información específica y esfuerzo de muestreo realizado para cada estación, enfocado en la descripción de las especies de reptiles que se requiere capturar."
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Aclarar por qué desde 2016 el esfuerzo de muestreo es mayor en invierno que en verano; separar por área de estudio (mina, ducto, puerto).",
+     "cita": "se solicita al titular aclarar por qué a partir del 2016 el esfuerzo de muestreo es mayor en invierno que en verano, siendo esta última estación la que debiera presentar mayor esfuerzo de muestreo"
+    }
+   ]
+  },
+  {
+   "titulo": "Recursos, actualización y referencias del PAS",
+   "componente": "fauna",
+   "pregunta": "¿El PAS indica recursos humanos, duración de campañas, registro fotográfico y actualiza el anexo ante modificaciones?",
+   "que_revisar": "Debe especificar profesionales, duración de campañas, registro fotográfico del área de rescate, referencias ambientales reales del sector y compromiso de actualización del anexo PAS.",
+   "senales_de_alerta": "Ausencia de recursos/duración; referencias desactualizadas; anexo sin compromiso de actualización.",
+   "normas": "SEIA; Guía de fauna",
+   "gravedad_tipica": "baja",
+   "aplica_a": "PAS de rescate y relocalización",
+   "observaciones": 7,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar cantidad de profesionales que ejecutarán la labor.",
+     "cita": "Debe indicarse la cantidad de profesionales que ejecutarán la labor"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar registro fotográfico del área de rescate y relocalización.",
+     "cita": "se requiere la presentación de registro fotográfico tanto del área de rescate como relocalización"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Indicador de seguimiento especial para mamíferos fosoriales: habilitación de madrigueras y aumento de abundancia.",
+     "cita": "Para el caso de mamíferos de hábito fosorial, se solicita un indicador de seguimiento especial que considere habilitación de nuevas madrigueras y aumento de la abundancia."
+    }
+   ]
+  }
+ ],
+ "reglamento": {
+  "art": 146,
+  "nombre": "Permiso para la caza o captura de ejemplares de animales de especies protegidas para fines de investigación, para el establecimiento de centros de reproducción o criaderos y para la utilización sustentable del recurso.",
+  "tipo": "mixto",
+  "organismo": "SAG",
+  "norma_origen": "el inciso 1º del artículo 9º de la Ley N° 4.601, sobre Caza, modificada por la Ley N° 19.473, que sustituye el texto de la Ley N° 4.601, sobre Caza, y artículo 609 del Código Civil",
+  "requisitos_otorgamiento": "que el proyecto de caza o captura sea adecuado para la especie y necesario para los fines indicados",
+  "contenidos_tecnicos_formales": "a) De tratarse de caza o captura para fines de investigación, se presentará un proyecto de investigación científica que contendrá: a.1. Descripción del proyecto. a.2. Especies, sexo y número de ejemplares estimados a cazar o capturar. a.3. Estado de las poblaciones a intervenir. a.4. Metodologías de caza, captura y manejo. a.5. Lugar de captura y de destino de los animales. a.6. Condiciones de transporte e instalaciones de cautiverio. a.7. Cronograma de actividades a realizar y período por el que se solicita el permiso. b) De tratarse de captura para el establecimiento de centros de reproducción o criaderos se presentará un proyecto de captura que contendrá: b.1. Objetivos. b.2. Especies, sexo y número de ejemplares estimados a capturar. b.3. Estado de las poblaciones a intervenir. b.4. Metodologías de captura y manejo. b.5. Lugar de captura y de destino de los animales. b.6. Condiciones de las instalaciones de cautiverio. b.7. Condiciones de transporte. b.8. Cronograma de actividades a realizar y período por el que se solicita el permiso. c) De tratarse de caza o captura para la utilización sustentable: c.1. Estudio poblacional censal. c.2. Proyecto de utilización sustentable a realizar que contendrá: c.2.1 Objetivo y propósito. c.2.2 Especies, sexo y número de ejemplares estimados a capturar o cazar. c.2.3 Antecedentes biológicos de la especie. c.2.4 Metodologías de caza, de captura y manejo. c.2.5 Condiciones de transporte e instalaciones de cautiverio si las hubiere. c.2.6 Lugar de caza, captura y de destino de los animales. c.2.7 Análisis del efecto que las medidas de manejo puedan tener en la sobrevivencia posterior de los ejemplares. c.2.8 Cronograma detallado de las actividades que se realizarán y período por el que se solicita el permiso.",
+  "tramite_post_rca": "Permiso de caza o captura de fauna protegida (Ley 19.473)",
+  "plazo_real_ref": null
+ }
+}

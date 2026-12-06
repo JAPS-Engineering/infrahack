@@ -1,0 +1,28 @@
+[Figura descrita por modelo de visión: 5158-0000-MA-EIA-903_Rev. 0_seia.pdf, página 16]
+TIPO: mapa (figura cartográfica con imagen satelital, línea de contorno y tabla de vértices)
+
+TÍTULO Y NÚMERO: “Figura 2.2-2: Localización del Depósito de Estériles Sur – Sur”. Encabezado de página: “5158 EIA OPTIMIZACIÓN Y CONTINUIDAD OPERACIONAL MINERA CANDELARIA”. Fuente: “Arcadis, 2020”.
+
+EJES, ESCALAS Y UNIDADES:
+- Mapa único, sin paneles múltiples. Ejes en coordenadas UTM: en el borde superior se leen 367.000, 368.000, 369.000 y 370.000; en el borde izquierdo se leen 6.950.000, 6.951.000, 6.952.000 y 6.953.000. El texto inferior indica “Coordenadas UTM en metros”, “Datum: WGS84, Huso 19S”, “Imagen Base: Imagery Arcgis 10.5”.
+- Escala gráfica: barra con marcas “0”, “230”, “460” y “920 m”. No hay rótulo explícito de eje en los bordes (“Este/Norte”) dentro del mapa.
+- Flecha de norte con “N”. Tabla lateral con columnas “Vértice”, “UTM WGS 84 H19s” (subcolumnas “ESTE” y “NORTE”) y “Superficie (ha)”.
+
+LEYENDA Y SÍMBOLOS:
+- “SIMBOLOGÍA”: contorno azul = “Depósito de Estériles Sur Sur”; mancha gris = “Caso Base”.
+- Marcadores rojos/blancos sobre la línea azul, etiquetados V1 a V15.
+- Logotipos visibles: “ARCADIS” y “mineros Candelaria”.
+
+VALORES LEGIBLES:
+- Tabla de vértices (ESTE / NORTE), en UTM WGS 84 H19S:
+  V1 367575 / 6952542; V2 367822 / 6952173; V3 368014 / 6951944; V4 368404 / 6951801; V5 368829 / 6951784; V6 369368 / 6952440; V7 369925 / 6952657; V8 370126 / 6952527; V9 369381 / 6952256; V10 369140 / 6951640; V11 368397 / 6951410; V12 367816 / 6951296; V13 366971 / 6951794; V14 366901 / 6952263; V15 367195 / 6952511.
+- Superficie impresa a la derecha de la tabla: “165,3” con columna “Superficie (ha)”; no se asocia claramente a un vértice individual, parece corresponder al depósito total.
+- Texto bajo la figura: referencia a Apéndice 9.3-1 “Láminas de Ubicación” y sección 2.2.2.1 sobre “Depósito de Estériles El Buitre”, mencionando ~4,8 km de la localidad de Tierra Amarilla, ~1 km de ruta C-397, ~2,6 km de Quebrada El Buitre y ~4,6 km del río Copiapó.
+
+ANOMALÍAS:
+- Los ejes del mapa no llevan rótulos “Este/Norte” ni unidades directamente en los bordes; solo se infieren por la tabla y el texto inferior.
+- La columna “Superficie (ha)” no muestra valores por vértice; el valor 165,3 ha aparece una sola vez y su alcance (total vs. por vértice) no está explícito.
+- No se aprecian cotas, curvas de nivel, límites de referencia, normas ni umbrales ambientales en la figura.
+- Hay texto vertical parcialmente ilegible en el borde derecho de la figura; no debe usarse como dato.
+- El texto posterior a la figura trata el “Depósito de Estériles El Buitre”, mientras la figura muestra “Depósito de Estériles Sur – Sur”; son instalaciones/depósitos distintos y deben no mezclarse.
+- No se leen valores de concentraciones, caudales, fechas ni coordenadas adicionales más allá de las de la tabla.

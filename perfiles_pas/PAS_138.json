@@ -1,0 +1,897 @@
+{
+ "entidad": "PAS 138",
+ "estadisticas": {
+  "observaciones": 324,
+  "proyectos_con_observaciones": 26,
+  "proyectos_analizados": 30,
+  "obs_por_proyecto": 12.5,
+  "por_ronda": {
+   "1": 227,
+   "2": 60,
+   "3": 37
+  },
+  "gravedad": {
+   "media": 244,
+   "baja": 30,
+   "alta": 50
+  },
+  "pct_reiteracion": 7,
+  "componentes": [
+   [
+    "residuos_sustancias",
+    272
+   ],
+   [
+    "aguas_superficiales",
+    29
+   ],
+   [
+    "hidrogeologia",
+    14
+   ],
+   [
+    "general",
+    4
+   ],
+   [
+    "calidad_aire",
+    2
+   ],
+   [
+    "medio_humano",
+    2
+   ],
+   [
+    "pueblos_indigenas",
+    1
+   ]
+  ],
+  "capitulos": [
+   [
+    "pas",
+    315
+   ],
+   [
+    "normativa",
+    4
+   ],
+   [
+    "descripcion_proyecto",
+    4
+   ],
+   [
+    "seguimiento",
+    1
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    324
+   ]
+  ],
+  "normas": [
+   [
+    "RSEIA art. 138",
+    31
+   ],
+   [
+    "PAS 138",
+    11
+   ],
+   [
+    "DS 40/2012 art. 138",
+    9
+   ],
+   [
+    "DS 236/1926",
+    8
+   ],
+   [
+    "PAS 138 RSEIA",
+    7
+   ],
+   [
+    "Reglamento del SEIA art. 138",
+    5
+   ],
+   [
+    "D.S. 236/1926",
+    5
+   ],
+   [
+    "NCH 1333",
+    3
+   ],
+   [
+    "art. 138 RSEIA",
+    3
+   ],
+   [
+    "PAS 138 / RSEIA art. 138",
+    3
+   ],
+   [
+    "DS 236/1926 MINSAL",
+    3
+   ],
+   [
+    "D.S. N° 236/1926 del MINSAL",
+    2
+   ]
+  ],
+  "obras": [
+   [
+    "PTAS",
+    69
+   ],
+   [
+    "sistemas de aguas servidas",
+    26
+   ],
+   [
+    "PAS 138",
+    15
+   ],
+   [
+    "planta de tratamiento de aguas servidas",
+    10
+   ],
+   [
+    "planta de tratamiento aguas servidas",
+    8
+   ],
+   [
+    "plantas de tratamiento de aguas servidas",
+    8
+   ],
+   [
+    "sistemas de tratamiento aguas servidas",
+    8
+   ],
+   [
+    "fosas sépticas",
+    7
+   ],
+   [
+    "drenes de infiltración",
+    6
+   ],
+   [
+    "infiltración",
+    6
+   ],
+   [
+    "sistema de tratamiento de aguas servidas",
+    5
+   ],
+   [
+    "fosas con drenes de infiltración",
+    4
+   ]
+  ],
+  "pas": [
+   [
+    "138",
+    324
+   ],
+   [
+    "140",
+    2
+   ],
+   [
+    "141",
+    1
+   ],
+   [
+    "142",
+    1
+   ],
+   [
+    "139",
+    1
+   ]
+  ]
+ },
+ "cobertura_pct": 100,
+ "checklist": [
+  {
+   "titulo": "Ensayos de suelo, infiltración e hidrogeología",
+   "componente": "hidrogeologia",
+   "pregunta": "¿Se acredita mediante ensayos in situ la calidad de suelo, índice de absorción/infiltración (≥80 L/m²/día según DS 236/1926), profundidad de napa, estratigrafía y vulnerabilidad del acuífero para drenes/zanjas de infiltración?",
+   "que_revisar": "Ensayos in situ, índice de infiltración, profundidad de napa, estratigrafía, vulnerabilidad del acuífero y diseño de drenes",
+   "senales_de_alerta": "Falta de ensayos, napa freática superficial, acuífero vulnerable sin medidas de protección",
+   "normas": "DS 236/1926",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Sistemas con drenes/zanjas de infiltración, pozos absorbentes y PTAS con disposición por infiltración",
+   "observaciones": 48,
+   "proyectos": 15,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ensayo de Índice de infiltración (L/m²/día), superficie requerida, profundidad de napa, tiempo de ensayos, diseño de drenes/pozo y distanciamiento a fuentes de agua potable.",
+     "cita": "Ensayo para la obtención del Índice de infiltración (L/m²/dia), indicando: Superficie requerida para infiltrar y profundidad de la napa..."
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Acreditar estudio estratigráfico del terreno de drenes/zanjas de infiltración para 6 instalaciones de faena.",
+     "cita": "el titular deberá acreditar en el marco de este proceso, un estudio estratigráfico del terreno donde se emplazarán los drenes o zanjas de infiltración"
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "No se aceptan fosas estancas; presentar sistema de tratamiento con drenes de infiltración.",
+     "cita": "no se acepta el uso de fosas estancas debido al riesgo sanitario que estas implican; por lo cual debe presentar un sistema de tratamiento de aguas servidas con drenes de infiltración"
+    }
+   ]
+  },
+  {
+   "titulo": "Contenido técnico y formal del PAS 138",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El PAS/EIA presenta el contenido técnico y formal exigido por el PAS 138 (planos, memorias, cálculos, unidades, especificaciones) y está consolidado en un anexo único, actualizado y completo, con antecedentes mínimos y tabla consolidada de sistemas?",
+   "que_revisar": "Contenido formal del PAS 138, anexo consolidado, antecedentes mínimos y tabla de sistemas por instalación de tratamiento",
+   "senales_de_alerta": "PAS fragmentado, anexo desactualizado o faltan planos/memorias/cálculos",
+   "normas": "PAS 138",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Todos los proyectos con sistemas de aguas servidas",
+   "observaciones": 44,
+   "proyectos": 14,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar nuevo anexo único y autoexplicativo corregido; permiso separado para Plantas y Sistema fosa e infiltración.",
+     "cita": "se requiere que presente un nuevo anexo único y autoexplicativo corregido según las observaciones anteriormente realizadas. Presentar el permiso, separadamente para los sistemas: Plantas de tratamiento y Sistema compuesto por fosa e infiltr"
+    },
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar contenidos PAS 138 para cada sistema de tratamiento.",
+     "cita": "El proponente deberá presentar los contenidos de este permiso para cada uno de los sistemas de tratamiento proyectados..."
+    },
+    {
+     "proyecto": "Proyecto Minero Tovaku",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Actualizar y complementar PAS 138 con planos, caudales, dotación, memoria de cálculo, disposición final, monitoreo, contingencias y emergencia.",
+     "cita": "el titular debe actualizar y complementar el PAS presentando lo siguiente..."
+    }
+   ]
+  },
+  {
+   "titulo": "Disposición final y reutilización de efluente",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Existe alternativa de disposición del efluente si la infiltración no es viable, y se evalúa técnicamente el reúso/humectación de caminos, almacenamiento, tiempo máximo y estándar de calidad del efluente?",
+   "que_revisar": "Sistema propio de disposición final, reúso, almacenamiento, tiempo máximo y estándar de calidad del efluente",
+   "senales_de_alerta": "Sin alternativa si infiltración inviable, reúso no evaluado, calidad del efluente no definida",
+   "normas": "PAS 138",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con reúso de efluente tratado o infiltración",
+   "observaciones": 41,
+   "proyectos": 14,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "No valida uso de efluente de aguas servidas para humectación de caminos por riesgo de aerosoles.",
+     "cita": "se aclara al titular que dicha práctica no es validada por la Autoridad Sanitaria Regional, ya que ésta puede propiciar el contacto entre los trabajadores y las aguas servidas tratadas"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar alternativa distinta de disposición del efluente (descarga a curso superficial o infiltración).",
+     "cita": "el titular deberá presentar una alternativa distinta de disposición del efluente a la ya señalada, como por ejemplo, descarga a curso superficial o infiltración en el subsuelo"
+    },
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Si el suelo de \"Fosa Séptica Contratista Salar\" no permite infiltración (alto contenido de sales), proponer alternativa distinta a la infiltración.",
+     "cita": "en caso que el proponente verifique que el suelo no permitirá la infiltración del efluente tratado, se deberá proponer una alternativa de eliminación distinta a la infiltración"
+    }
+   ]
+  },
+  {
+   "titulo": "Lodos: estimación, manejo y disposición final",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Se estima la cantidad de lodos, su retención, retiro, humedad, capacidad, frecuencia de retiro, línea de lodos y disposición final, con registro?",
+   "que_revisar": "Estimación de lodos, retención, retiro, humedad, capacidad, frecuencia, línea de lodos y disposición final",
+   "senales_de_alerta": "Sin estimación de lodos, tablas de lodos inconsistentes, disposición final no descrita",
+   "normas": "PAS 138",
+   "gravedad_tipica": "media",
+   "aplica_a": "Sistemas de tratamiento y fosas sépticas",
+   "observaciones": 28,
+   "proyectos": 13,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar línea de lodos, nivel de tratamiento, manejo, cantidad, retención y transporte",
+     "cita": "De la descripción general de la generación y manejo de lodos, debe indicar la línea de lodos, nivel de tratamiento alcanzado..."
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ampliar información estanque digestor y tratamiento/manejo de lodos; PAS 126",
+     "cita": "se solicita ampliar la información en relación a: la existencia de estanque adicional aclarando su función... Se solicita además ampliar la información en relación al tratamiento y manejo de lodos"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar que camiones de fosas dren no requieren autorización; traslado a disposición final autorizada con registro",
+     "cita": "es importante aclarar que dichos camiones no requieren la autorización señalada. No obstante el traslado debe realizarse a disposición final autorizada, manteniendo registro de cantidades, retiros, lugar de disposición"
+    }
+   ]
+  },
+  {
+   "titulo": "Monitoreo, calidad y control de procesos",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El programa de monitoreo cubre los parámetros de calidad del efluente, equipos de control de procesos, CLR diario, NCh 1333 mensual y reportes a la autoridad ambiental?",
+   "que_revisar": "Programa de monitoreo, parámetros de calidad del efluente, control de procesos, reportes a autoridad ambiental",
+   "senales_de_alerta": "Monitoreo incompleto, sin reportes a autoridad, parámetros no definidos",
+   "normas": "NCh 1333",
+   "gravedad_tipica": "media",
+   "aplica_a": "Sistemas de tratamiento de aguas servidas",
+   "observaciones": 24,
+   "proyectos": 12,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Cumplir NCH 1333 y muestreos trimestrales antes de incorporar efluente a red agua industrial",
+     "cita": "deberá dar cumplimiento a NCH 1333 y realizar muestreos trimestrales a este, antes de ser incorporado a la red de agua industrial"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Cumplir NCH 1333 y muestreos trimestrales antes de incorporar efluente a red agua industrial",
+     "cita": "deberá dar cumplimiento a NCH 1333 y realizar muestreos trimestrales a este, antes de ser incorporado a la red de agua industrial"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Cumplir NCH 1333 con monitoreos trimestrales y registros",
+     "cita": "debe cumplir con NCH 1333 realizando monitoreos de manera trimestral y manteniendo los registros para cuando la autoridad o requiera"
+    }
+   ]
+  },
+  {
+   "titulo": "Caudales, dotación y memoria de cálculo",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El proyecto presenta caudales máximos, mínimos y promedios, dotación consistente (≥100 L/hab/día), memoria de cálculo completa y caracterización del afluente, coherente con la población, trabajadores y caudales reales?",
+   "que_revisar": "Dotación, caudales (máx/mín/prom), memoria de cálculo, caracterización del afluente y coherencia con trabajadores reales",
+   "senales_de_alerta": "Dotación inconsistente, caudales sin memoria de cálculo, población/trabajadores discrepantes",
+   "normas": "PAS 138",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Sistemas de tratamiento de aguas servidas (campamentos, PTAS)",
+   "observaciones": 27,
+   "proyectos": 11,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar dotación máxima (716 personas) para Planta ampliada (Tipay) y presentar dotación máxima de cada una de las 18 Plantas.",
+     "cita": "se requiere que considere la dotación máxima para el diseño de la instalación (716 personas). Además, presentar la dotación máxima para el diseño de cada una de las 18 Plantas."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ajustar propuesta de fosa séptica sin infiltración para dar respuesta a los literales del permiso.",
+     "cita": "la propuesta presentada por sí sola no constituye un sistema de tratamiento y disposición final de aguas servidas conforme a la normativa legal vigente..."
+    },
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar estimación de caudales máximos, mínimos y promedios de aguas servidas",
+     "cita": "De la generación de aguas servidas debe presentar estimación de caudales generados en el sistema, máximos, mínimos y promedios."
+    }
+   ]
+  },
+  {
+   "titulo": "Plan de contingencias y emergencias",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El plan de contingencias cubre fallas operacionales, olores y emergencias, con tabla resumen de medidas, responsables, plazos, vías de comunicación y monitoreo?",
+   "que_revisar": "Plan de contingencia/emergencia, responsables, acciones inmediatas, vías de comunicación y monitoreo",
+   "senales_de_alerta": "Sin plan de contingencias, sin responsables o vías de comunicación",
+   "normas": "PAS 138",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Plantas de tratamiento de aguas servidas",
+   "observaciones": 20,
+   "proyectos": 10,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Corregir plan de contingencias de planta de tratamiento (bombas, olores, bulking, flóculos, infiltración, obstrucciones) con medidas correctivas y personal responsable.",
+     "cita": "el plan de contingencias presentado para la planta de tratamiento carece de una preparación adecuada ante contingencias"
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar información de 'Malos Olores': retiro de lodos vs tratamiento en cancha de secado; acciones en caso de olores.",
+     "cita": "Se solicita al proponente aclarar la información señalada en el punto “Malos Olores”"
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Señalar acciones inmediatas ante fallas operacionales que pongan en riesgo la planta, el efluente o el manejo de lodos.",
+     "cita": "se requiere señale las acciones inmediatas a realizar en caso de existencia de fallas operaciones que pongan en riesgo el funcionamiento de la planta"
+    }
+   ]
+  },
+  {
+   "titulo": "Consistencia y coherencia del PAS/EIA",
+   "componente": "general",
+   "pregunta": "¿El PAS/EIA es consistente en su contenido entre fases, anexos y documentos, y se presenta por cada fase con PTAS y fosas según usuarios, con planos y memorias técnicas consistentes?",
+   "que_revisar": "Coherencia entre fases, anexos, documentos, número de usuarios y planos/memorias técnicas",
+   "senales_de_alerta": "Inconsistencias entre EIA y PAS, usuarios o caudales discrepantes",
+   "normas": "PAS 138",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los proyectos con PAS",
+   "observaciones": 14,
+   "proyectos": 10,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Actualizar y presentar todos los antecedentes técnicos y formales del PAS 138 para las tres fases del proyecto en acápites separados.",
+     "cita": "se indica al titular que debe actualizar y presentar todos los antecedentes técnicos y formales del presente PAS para las tres fases del proyecto, en acápites separados y actualizados."
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar inconsistencia: PAS 126 dice secado en cancha; presente PAS dice retiro directo a disposición final; modificar de ser necesario.",
+     "cita": "Se requiere aclarar información y modificar de ser necesario"
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar inconsistencia: aguas residuales domésticas vs generación de grasas orgánicas; modificar de ser necesario.",
+     "cita": "aquí señala generación de grasas orgánicas. Se requiere aclarar información y modificar de ser necesario"
+    }
+   ]
+  },
+  {
+   "titulo": "Planos, planimetría y coordenadas",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El EIA/PAS presenta planos de emplazamiento, planta, elevación, detalles, curvas de nivel, coordenadas UTM y memoria descriptiva del sistema de tratamiento por fase?",
+   "que_revisar": "Planos de emplazamiento, planta, elevación, detalles, curvas de nivel, coordenadas UTM y memoria descriptiva por fase",
+   "senales_de_alerta": "Planos faltantes, coordenadas ausentes, memoria descriptiva incompleta",
+   "normas": "PAS 138",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los sistemas de tratamiento y disposición de aguas servidas",
+   "observaciones": 22,
+   "proyectos": 8,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar diagrama de flujo de PTAS con etapas y coordenadas UTM de cada instalación",
+     "cita": "no presenta descripción de las PTAS mediante un diagrama de flujo que incluya las etapas de recolección, tratamiento y eliminación..."
+    },
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Complementar plano de localización de PTAS con vulnerabilidad, distanciamientos y planos de planta/elevación/curvas de nivel",
+     "cita": "Del plano de localización de las PTAS, debe complementar presentando: Plano de emplazamiento general del sistema de tratamiento..."
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Corregir número de instalaciones (17 vs 18); presentar diagrama de flujo y coordenadas UTM/geográficas.",
+     "cita": "Literal a) Corregir el número de instalaciones de tratamiento propuesta para construcción (Plantas)... Presentar un diagrama de flujo... Presentar las coordenadas UTM o geográficas..."
+    }
+   ]
+  },
+  {
+   "titulo": "Distanciamiento y emplazamiento de sistemas",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Los sistemas de tratamiento se ubican a distancias seguras respecto de viviendas, asentamientos, instalaciones vulnerables, cursos de agua con uso sanitario y fuentes de consumo humano?",
+   "que_revisar": "Distancias mínimas a viviendas, asentamientos, cursos de agua y fuentes de consumo humano",
+   "senales_de_alerta": "Instalaciones muy próximas a viviendas o cursos de agua potable",
+   "normas": "PAS 138; DS 236/1926",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Sistemas de tratamiento y disposición de aguas servidas",
+   "observaciones": 12,
+   "proyectos": 8,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Plano de emplazamiento general del sistema de tratamiento de aguas servidas con instalaciones del entorno y distanciamiento a cursos de agua con uso sanitario.",
+     "cita": "Plano de emplazamiento general del sistema de tratamiento de aguas servidas, que incluya las instalaciones del entorno y el distanciamiento de ésta a cursos de agua con uso sanitario conocido."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Plano de distanciamiento entre cada sistema de tratamiento y edificaciones cercanas para sistemas de 50+ personas (Art. 14 D.S. 236/1926).",
+     "cita": "Plano que indique el distanciamiento existente entre cada sistema de tratamiento de aguas servidas y cualquier edificación emplazada en sus inmediaciones, para sistemas de tratamiento para 50 o más personas..."
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Definir la distancia a las viviendas o asentamientos humanos más cercanos (plano de localización).",
+     "cita": "b)Plano de localización del área de recolección y de la PTAS: Definir la distancia a las viviendas o asentamientos humanos más cercanos"
+    }
+   ]
+  },
+  {
+   "titulo": "Resoluciones sanitarias y permisos",
+   "componente": "general",
+   "pregunta": "¿El proyecto acredita resoluciones sanitarias, permisos municipales y acreditación técnica de instalaciones?",
+   "que_revisar": "Resoluciones sanitarias, permisos municipales y acreditación técnica de instalaciones",
+   "senales_de_alerta": "Sin resoluciones sanitarias o permisos municipales",
+   "normas": "PAS 138",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Todos los proyectos con sistemas de aguas servidas",
+   "observaciones": 6,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Análisis técnico si instalación califica como fuente emisora según DS 46/2000; acreditar pronunciamiento DGA si califica.",
+     "cita": "se requiere que realice un análisis técnico que permita señalar si la instalación califica como fuente emisora conforme al D.S.46/2000 del MINSEGPRES..."
+    },
+    {
+     "proyecto": "Extensión El Way Este",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Especificar sitios con autorización sanitaria vigente de aguas servidas y justificar capacidad en operación y cierre.",
+     "cita": "Especificar cada una de los sitios que cuentan con autorización sanitaria vigente de aguas servidas, justificando técnicamente..."
+    },
+    {
+     "proyecto": "Modernización Fundición HVL - Paipote",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Resoluciones sanitarias y capacidad técnica de instalaciones existentes.",
+     "cita": "presentar las resoluciones sanitarias de funcionamiento de las instalaciones. Debe demostrar técnicamente que estas tienen la capacidad requerida"
+    }
+   ]
+  },
+  {
+   "titulo": "Baños químicos y soluciones sanitarias",
+   "componente": "medio_humano",
+   "pregunta": "¿Los baños químicos y soluciones sanitarias cumplen el límite de seis meses y las condiciones sanitarias?",
+   "que_revisar": "Uso de baños químicos, límite de seis meses y condiciones sanitarias",
+   "senales_de_alerta": "Uso prolongado sin solución permanente, condiciones sanitarias deficientes",
+   "normas": "PAS 138",
+   "gravedad_tipica": "media",
+   "aplica_a": "Faenas con campamentos o construcción de larga duración",
+   "observaciones": 6,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar contenidos técnicos/formales del PAS 138; fase de construcción de 2 años no es transitoria, debe considerar soluciones sanitarias fijas.",
+     "cita": "se reitera la necesidad de que el titular presente todos los contenidos técnicos y formales asociados al PAS 138"
+    },
+    {
+     "proyecto": "Actualización Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Baños químicos no exceder 6 meses y mantener condiciones sanitarias óptimas",
+     "cita": "la utilización de baños químicos como alternativa sanitaria no debe exceder los seis meses"
+    },
+    {
+     "proyecto": "Actualización Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Baños químicos no deben exceder 6 meses; mantener óptimas condiciones sanitarias",
+     "cita": "la utilización de baños químicos como alternativa sanitaria no debe exceder los seis meses"
+    }
+   ]
+  },
+  {
+   "titulo": "Manejo por fases y cierre",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El proyecto describe el manejo de aguas servidas por fase (construcción, operación, cierre) y acredita la etapa de cierre?",
+   "que_revisar": "Manejo de aguas servidas por fase y acreditación de cierre",
+   "senales_de_alerta": "Sin descripción de fases o sin acreditación de cierre",
+   "normas": "PAS 138",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con etapas de construcción, operación y cierre",
+   "observaciones": 6,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Aclarar manejo de aguas servidas proyectado para etapa de cierre.",
+     "cita": "Se requiere que aclare durante la evaluación ambiental, cuál será el manejo de las aguas servidas proyectado para etapa de cierre."
+    },
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar tabla resumen del manejo de aguas servidas por fase, área, sistema y población.",
+     "cita": "Se solicita presentar una tabla en la que se resuma el manejo de las aguas servidas del proyecto..."
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar si la misma planta se utiliza en construcción, operación y cierre; PAS indica 2 plantas en operación pero anexos solo caracterizan 1.",
+     "cita": "Se solicita a su vez aclarar si para la etapa de construcción, operación y cierre se utilizará la misma planta, o será una diferente para cada etapa... en operación serán 2 plantas, sin embargo los anexos del PAS (Memoria técnica) indica so"
+    }
+   ]
+  },
+  {
+   "titulo": "Control de olores y vectores",
+   "componente": "calidad_aire",
+   "pregunta": "¿El proyecto describe medidas de control de olores y vectores del sistema de tratamiento?",
+   "que_revisar": "Medidas de control de olores y vectores del sistema de tratamiento",
+   "senales_de_alerta": "Sin medidas de control de olores o vectores",
+   "normas": "PAS 138",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Sistemas de tratamiento de aguas servidas",
+   "observaciones": 4,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Memoria detallada con bases de cálculo, capacidad, dotación, caudal, carga contaminante; medidas de control de olores; aclarar instalación de secado de lodos.",
+     "cita": "Literal e). Memoria detallada que incluya las bases de cálculo... Descripción de las medidas de control o mitigación de olores... Aclarar cuál será la instalación autorizada encargada del proceso de “secado de los lodos”..."
+    },
+    {
+     "proyecto": "Extensión El Way Este",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Describir medidas de control o mitigación de olores en el sistema de tratamiento.",
+     "cita": "Descripción de las medidas de control o mitigación de olores, que serán implementadas en el sistema de tratamiento."
+    },
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Detallar medidas de control de olores y vectores.",
+     "cita": "Se solicita detallar las medidas de control de olores y vectores."
+    }
+   ]
+  },
+  {
+   "titulo": "PTAS existentes y modificaciones",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Las PTAS existentes tienen capacidad suficiente para la nueva instalación y se evalúan las modificaciones y el trazado de tuberías?",
+   "que_revisar": "Capacidad de PTAS existentes, modificaciones propuestas y trazado de tuberías",
+   "senales_de_alerta": "PTAS existente sin capacidad, modificaciones no evaluadas",
+   "normas": "PAS 138",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos que modifican o usan PTAS existentes",
+   "observaciones": 14,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Adjuntar antecedentes que respalden capacidad del sistema de alcantarillado particular Hilton para aguas servidas de Planta HDS N°2, o presentar PAS 138.",
+     "cita": "el proponente deberá adjuntar los antecedentes que respalden que el sistema de tratamiento de aguas servidas \"Hilton\"... cuenta con capacidad suficiente..."
+    },
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Verificar y rectificar tipo de sistema de tratamiento para Campamento Pionero, Planta de Hormigón, Contratistas H.D.P.E y Movimiento de tierra, Contratista Salar y Patio de Acopio.",
+     "cita": "el proponente deberá verificar qué tipo de sistema de tratamiento está proponiendo"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Trazado en tubería de HDEP debe cumplir normas de diseño de alcantarillado (cambios de dirección, cámaras de registro).",
+     "cita": "el trazado en tubería de HDEP debe cumplir las normas de diseño de alcantarillado, respecto de los cambios de dirección e instalación de las cámaras de registro..."
+    }
+   ]
+  },
+  {
+   "titulo": "Fosas sépticas: diseño, layout y fase",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿Las fosas sépticas cuentan con dotación, caudales, coeficiente de infiltración, layout y fase del proyecto?",
+   "que_revisar": "Dotación, caudales, coeficiente de infiltración, layout y fase de las fosas sépticas",
+   "senales_de_alerta": "Fosas sin diseño completo o sin fase definida",
+   "normas": "PAS 138",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería, obras temporales y campamentos",
+   "observaciones": 5,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar memoria de cálculo de fosas sépticas",
+     "cita": "Se solicita al titular presentar memoria de cálculo de fosas sépticas."
+    },
+    {
+     "proyecto": "Proyecto Minero Tovaku",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Servicios higiénicos en cierre con fosa séptica/planta tratamiento; no baños químicos; actualizar PAS 138.",
+     "cita": "Los servicios higiénicos en fase de cierre deben considerar un sistema particular de aguas servidas..."
+    },
+    {
+     "proyecto": "Proyecto Minero Tovaku",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Corregir fosa séptica: dotación, caudales, tiempo retención, infiltración, coeficiente infiltración y profundidad napa.",
+     "cita": "de tratarse de una fosa séptica, se reitera que debe corregir lo presentado en base a lo señalado en los literales precedentes"
+    }
+   ]
+  },
+  {
+   "titulo": "Disposición final de aguas servidas tratadas",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿Se aclara si la disposición final de las aguas servidas tratadas es en aguas marinas o continentales?",
+   "que_revisar": "Destino final (marino o continental) de aguas servidas tratadas",
+   "senales_de_alerta": "Destino final no aclarado o inconsistente",
+   "normas": "PAS 138",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería, obras con vertidos",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Tovaku",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar si disposición final de aguas servidas tratadas es en aguas marinas o continentales; corregir normativa.",
+     "cita": "se solicita aclarar si la disposición final de las aguas servidas tratadas se realizará en aguas marinas y continentales..."
+    },
+    {
+     "proyecto": "Proyecto Minero Tovaku",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Aclarar si disposición final de aguas servidas tratadas es en aguas marinas y continentales; corregir normativa.",
+     "cita": "se reitera aclarar si la disposición final de las aguas servidas tratadas se realizará en aguas marinas y continentales, en caso contrario, debe corregir la normativa señalada"
+    }
+   ]
+  },
+  {
+   "titulo": "Interacción con pueblos indígenas",
+   "componente": "pueblos_indigenas",
+   "pregunta": "¿Se evaluó la interacción de las obras con sectores y rutas de pastoreo de pueblos indígenas?",
+   "que_revisar": "Interacción de obras con sectores y rutas de pastoreo de pueblos indígenas",
+   "senales_de_alerta": "Ausencia de evaluación de interacción con pueblos indígenas",
+   "normas": "PAS 138",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos en zonas de pueblos indígenas",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar interacción línea de impulsión Coposa con pastoreo GHPPI en construcción, operación y cierre",
+     "cita": "se le solicita al Titular evaluar dicha interacción, teniendo en consideración la potencial restricción al acceso de rutas y sectores de pastoreo"
+    }
+   ]
+  },
+  {
+   "titulo": "Ubicación geográfica del estanque de almacenamiento",
+   "componente": "residuos_sustancias",
+   "pregunta": "¿El proyecto especifica la ubicación geográfica del estanque de almacenamiento de aguas tratadas?",
+   "que_revisar": "Ubicación geográfica del estanque de almacenamiento de aguas tratadas",
+   "senales_de_alerta": "Ubicación del estanque no especificada",
+   "normas": "PAS 138",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Sistemas con almacenamiento de aguas tratadas",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Continuidad Operacional Distrito Pleito Fase 3",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Especificar ubicación (coordenadas) del estanque de almacenamiento de aguas tratadas",
+     "cita": "Se solicita al titular especificar la ubicación (coordenadas geográficas), del estanque de almacenamiento de aguas tratadas, que formará parte del sistema de eliminación del efluente"
+    }
+   ]
+  }
+ ],
+ "reglamento": {
+  "art": 138,
+  "nombre": "Permiso para la construcción, reparación, modificación y ampliación de cualquier obra pública o particular destinada a la evacuación, tratamiento o disposición final de desagües, aguas servidas de cualquier naturaleza.",
+  "tipo": "mixto",
+  "organismo": "SEREMI Salud",
+  "norma_origen": "el artículo 71 letra b) primera parte, del Decreto con Fuerza de Ley Nº 725, de 1967, del Ministerio de Salud Pública, Código Sanitario",
+  "requisitos_otorgamiento": "que la disposición de aguas servidas no amenace la salud de la población",
+  "contenidos_tecnicos_formales": "a) Descripción del sistema de recolección y/o tratamiento. b) Plano de localización del área de recolección y de la planta de tratamiento de aguas servidas. c) Generación de aguas servidas. d) Características físico - químicas de las aguas servidas. e) Descripción del sistema de tratamiento de aguas servidas. f) Descripción de la forma de disposición final del efluente tratado, según corresponda. g) Indicación del período de retorno considerado para el diseño de los desagües de aguas lluvia. h) Descripción del sistema de tratamiento de aguas servidas y disposición, de tratarse de una fosa séptica. i) Descripción general de la generación y manejo de lodos. j) Programa de monitoreo. k) Plan de contingencias. l) Plan de emergencia.",
+  "tramite_post_rca": "Autorización sanitaria de sistema de aguas servidas (Código Sanitario, art. 71 b)",
+  "plazo_real_ref": null
+ }
+}

@@ -1,0 +1,25 @@
+[Figura descrita por modelo de visión: Apéndice 9.3-2.pdf, página 2]
+TIPO: mapa topográfico con perfil longitudinal superpuesto (plano topográfico + perfil/corte), con inset de localización y tabla de título.
+
+TÍTULO Y NÚMERO: En el rótulo inferior derecho: "EIA OPTIMIZACIÓN Y CONTINUIDAD OPERACIONAL MINERA CANDELARIA" / "PLANO TOPOGRÁFICO - PERFIL DEPÓSITO - ESTÉRILES EL BUITRE"; número "5150-0000-CA-LAM-903_L4", revisión "0", escala 1:12.500, fecha 27-01-2020. En la parte superior del mapa aparece un texto parcialmente cortado/ilegible (se ve algo como "RUTA O..."). En el centro del mapa, como rótulo grande: "Depósito de Estériles El Buitre".
+
+EJES, ESCALAS Y UNIDADES:
+- Mapa principal: sin ejes cartesianos etiquetados como tales; retícula UTM con easting 370.000 (centro/izquierda) y 372.000 (derecha), y northing en los márgenes laterales (6.990.000, 6.998.000, 6.996.000, 6.964.000). Escala 1:12.500; barra gráfica de 0 a 1 km. Datum WGS 1984, huso 19S, coordenadas UTM en metros (según rótulo).
+- Perfil (panel inferior): eje vertical en metros (650 m, 750 m, 850 m, 900 m); eje horizontal en km (0,5 km; 1,0 km; 1,5 km; 2,0 km; 2,5 km; 3,0 km; 3,5 km; 3,9 km). No hay rótulos de ejes como texto, solo ticks y valores.
+- Inset inferior izquierdo: mapa de Chile/Región de Atacama sin escala ni unidades legibles.
+
+LEYENDA Y SÍMBOLOS: Simbología (inferior izquierda): contorno azul = "Obras Proyecto"; línea amarilla = "Traza Perfil"; línea marrón/dorado = "Curva de Nivel". Flecha de norte en la esquina superior derecha. Marcas "A" (extremo inferior izquierdo de la traza) y "B" (extremo superior derecho). Perfil con líneas horizontales discontinuas de referencia.
+
+VALORES LEGIBLES:
+- Mapa: traza amarilla A→B atravesando el depósito; contorno azul que delimita el área del depósito; curvas de nivel marrones densas en laderas; zona central grisácea con mancha verde/oscura (espejo de agua u otro) al sur-este del centro; rótulo "Depósito de Estériles El Buitre".
+- Perfil: línea de elevación que comienza cerca de ~800 m, sube a ~840–850 m hacia 1,0–1,5 km, alcanza un máximo cercano a ~880 m alrededor de 2,5 km, desciende a ~820–830 m hacia 2,8–3,0 km y cae progresivamente hasta ~650 m en el extremo B (3,9 km). Puntos extremos etiquetados A y B.
+- Rótulo: escala 1:12.500; fecha 27-01-2020; número 5150-0000-CA-LAM-903_L4; revisión 0; firmas C. Díaz, A. Buhoda, P. Pacheco; empresas ARCADIS y Candelaria.
+
+ANOMALÍAS:
+- Las etiquetas de northing en los márgenes (6.990.000 arriba, 6.998.000 y 6.996.000 en medio, 6.964.000 abajo) no están ordenadas de forma consistente (deberían aumentar hacia arriba); valores que no calzan con una retícula UTM normal.
+- El eje vertical del perfil tiene espaciado irregular (900→850 = 50 m; 850→750 = 100 m; 750→650 = 100 m), lo que sugiere escalas desiguales o rótulos mal espaciados.
+- El eje horizontal del perfil llega a 3,9 km, mientras que la barra gráfica del mapa muestra solo 0–1 km; no se indica si el perfil está en la misma escala que el mapa.
+- El título superior del mapa está cortado/parcialmente ilegible.
+- No se observan límites de referencia normativa (p. ej., cotas de seguridad, nivel máximo de depósito) ni unidades explícitas en el eje horizontal del perfil más allá de "km".
+- El inset de localización no tiene escala ni coordenadas legibles.
+- No se observan valores numéricos de concentraciones o datos ambientales (es un plano topográfico, no un gráfico de datos).

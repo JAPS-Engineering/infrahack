@@ -1,0 +1,525 @@
+{
+ "entidad": "PAS 132",
+ "estadisticas": {
+  "observaciones": 188,
+  "proyectos_con_observaciones": 25,
+  "proyectos_analizados": 30,
+  "obs_por_proyecto": 7.5,
+  "por_ronda": {
+   "1": 79,
+   "2": 52,
+   "3": 43,
+   "4": 14
+  },
+  "gravedad": {
+   "alta": 49,
+   "media": 108,
+   "baja": 31
+  },
+  "pct_reiteracion": 19,
+  "componentes": [
+   [
+    "arqueologia_patrimonio",
+    150
+   ],
+   [
+    "paleontologia",
+    38
+   ]
+  ],
+  "capitulos": [
+   [
+    "pas",
+    163
+   ],
+   [
+    "medidas",
+    17
+   ],
+   [
+    "linea_base",
+    4
+   ],
+   [
+    "area_influencia",
+    1
+   ],
+   [
+    "normativa",
+    1
+   ],
+   [
+    "art11",
+    1
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    188
+   ]
+  ],
+  "normas": [
+   [
+    "DS 40/2012 art. 132",
+    46
+   ],
+   [
+    "D.S. N° 40/2012 art. 132",
+    16
+   ],
+   [
+    "DS 484/1990 art. 7",
+    9
+   ],
+   [
+    "PAS 132",
+    5
+   ],
+   [
+    "Art. 132 D.S. N° 40/2012",
+    4
+   ],
+   [
+    "D.S. 40/2012 art. 132",
+    4
+   ],
+   [
+    "Art. N° 132 del Reglamento del SEIA, D.S N° 40/2012",
+    3
+   ],
+   [
+    "Art. 132 DS 40/2012",
+    3
+   ],
+   [
+    "D.S. N° 40/2012, Art. 132",
+    3
+   ],
+   [
+    "DS 40/2012",
+    3
+   ],
+   [
+    "Art. 132 D.S. 40/2012",
+    2
+   ],
+   [
+    "Guía de procedimiento arqueológico 2020",
+    2
+   ]
+  ],
+  "obras": [
+   [
+    "PAS 132",
+    18
+   ],
+   [
+    "sitios arqueológicos",
+    12
+   ],
+   [
+    "rasgos lineales",
+    12
+   ],
+   [
+    "PAS paleontológico",
+    6
+   ],
+   [
+    "proyecto",
+    6
+   ],
+   [
+    "PAS arqueológico",
+    4
+   ],
+   [
+    "obras del proyecto",
+    4
+   ],
+   [
+    "rescate arqueológico",
+    4
+   ],
+   [
+    "rasgos arquitectónicos",
+    4
+   ],
+   [
+    "sitio arqueológico CB-15",
+    4
+   ],
+   [
+    "PAS arqueología",
+    4
+   ],
+   [
+    "PAS N° 132",
+    3
+   ]
+  ],
+  "pas": [
+   [
+    "132",
+    188
+   ]
+  ]
+ },
+ "cobertura_pct": 99,
+ "checklist": [
+  {
+   "titulo": "Carta de compromiso institución depositaria",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿El PAS incluye la carta de compromiso/aceptación de la institución depositaria (arqueológica o museográfica) para los materiales a recuperar, con los estándares exigidos?",
+   "que_revisar": "El EIA/PAS debe adjuntar la carta firmada por la institución receptora aceptando la destinación de los materiales (arqueológicos y paleontológicos), con compromiso de entrega de los mismos y cumplimiento de estándares mínimos de registro y conservación.",
+   "senales_de_alerta": "Ausencia de carta, carta sin firma del director, depósito no identificado o materiales sin destinación definida.",
+   "normas": "D.S. 40/2012 art. 132; Guía CMN/Museos",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros con intervención en sitios arqueológicos o paleontológicos",
+   "observaciones": 35,
+   "proyectos": 20,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar antecedentes actualizados del PAS arqueológico (art. 132 DS 40/2012) y carta de institución depositaria.",
+     "cita": "el titular deberá presentar los antecedentes actualizados del Permiso Ambiental Sectorial contenido en el Art. Nº 132 del Reglamento del Sistema de Evaluación de Impacto Ambiental"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Remitir antecedentes del PAS paleontológico y carta de compromiso de depósito de materiales.",
+     "cita": "Se solicita remitir todos los antecedentes asociados al Permiso Ambiental Sectorial contenido en el Art. N° 132 del D.S. N° 40/2012"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Remitir antecedentes para PAS 132 y carta de institución depositaria aceptando destinación de materiales",
+     "cita": "Se deberá remitir, durante la presente evaluación, todos los antecedentes que establece dicho artículo, junto con la carta del director de la institución depositaria"
+    }
+   ]
+  },
+  {
+   "titulo": "Plan de rescate y registro arqueológico",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿El plan de rescate arqueológico especifica metodología, porcentaje de excavación, ubicación de rescates y medidas por tipo de rasgo (lineal, arquitectónico, pique, amontonamiento, apacheta, basural, aislado)?",
+   "que_revisar": "El PAS debe contemplar registro exhaustivo, recolección superficial del 100% con decapado, excavación de rescate (mínimo 20% o justificación), unidades de excavación, levantamiento aerofotogramétrico/3D, estudio historiográfico, muestras y análisis especializados, y medidas para cada tipo de rasgo.",
+   "senales_de_alerta": "Plan sin metodología ni porcentajes, rescates no definidos, medidas solo de registro sin recolección, rasgos sin tratamiento específico.",
+   "normas": "D.S. 40/2012 art. 132; Guía CMN de rescate",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros con sitios arqueológicos afectados",
+   "observaciones": 66,
+   "proyectos": 14,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Actualización Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Plantear acciones de rescate superficial y registro topográfico antes de obras y tras RCA favorable",
+     "cita": "Se deberán llevar a cabo las actividades de rescate, mediante una recolección superficial de los materiales de los sitios arqueológicos y registro topográfico... con anterioridad al inicio de las obras del proyecto y después de obtenida la "
+    },
+    {
+     "proyecto": "Actualización Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Remitir Formulario Solicitud Arqueológica y obtener permiso del CMN antes del rescate",
+     "cita": "un arqueólogo profesional deberá remitir un “Formulario Solicitud Arqueológica”... al Consejo de Monumentos Nacionales para que así se evalúe y otorgue el correspondiente permiso"
+    },
+    {
+     "proyecto": "Tente en el Aire",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Reemplazar recolección virtual 20% por registro exhaustivo, recolección de elementos diagnósticos históricos y todos los prehispánicos.",
+     "cita": "se deberá realizar el registro exhaustivo de todos los elementos; la recolección de todos los elementos diagnósticos de periodo histórico y la recolección de todos los elementos del periodo prehispánico."
+    }
+   ]
+  },
+  {
+   "titulo": "Línea de base y caracterización arqueológica",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿La línea de base arqueológica incluye todos los elementos arqueológicos del área de influencia, con caracterización subsuperficial, coordenadas, figuras, KMZ y tabla de porcentaje de afectación?",
+   "que_revisar": "El EIA debe presentar caracterización de todos los sitios (tipo, dimensiones, buffer, cronología, distancia a obras, afectación), pozos de sondeo/delimitación, coordenadas en KMZ, figuras detalladas y tabla de porcentaje de área afectada por sitio.",
+   "senales_de_alerta": "Sitios sin caracterizar, pozos incompletos, coordenadas ausentes, tablas de afectación inconsistentes o hallazgos fuera de área incluidos/excluidos sin justificación.",
+   "normas": "D.S. 40/2012 art. 132; Guía de línea de base",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros con sitios arqueológicos en el área de influencia",
+   "observaciones": 20,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Completar antecedentes de línea base arqueológica y mantener valoración patrimonial alta para todos los hallazgos.",
+     "cita": "Falta completar antecedentes de la Línea de base del componente arqueológico... se siguen manteniendo las distintas categorías de 'valoración patrimonial'..."
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Análisis sistemático de todos los elementos arqueológicos (tipo, dimensiones, buffer, cronología, distancia, afectación, medidas) en Tabla Excel y planos/kmz.",
+     "cita": "Se debe completar el análisis sistemático de la información atingente a todos los elementos arqueológicos considerando el tipo de hallazgo, sus dimensiones, buffer..."
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Agregar elementos arqueológicos y restos bioantropológicos de Punta Patache y coordenada de hallazgo 4694/2009 a tabla 7",
+     "cita": "En antecedentes se debe agregar información de elementos arqueológicos y restos bioantropológicos rescatados en Punta Patache... Además, se debe incorporar la coordenada del hallazgo bioantropológico del ORD. CMN 4694/2009 y agregarlo a la "
+    }
+   ]
+  },
+  {
+   "titulo": "PAS paleontológico y monitoreo",
+   "componente": "paleontologia",
+   "pregunta": "¿El PAS paleontológico incluye unidades fosilíferas afectadas, calicatas con permiso, monitoreo permanente, protocolo de hallazgos y embalaje de materiales?",
+   "que_revisar": "El PAS debe incluir PAS paleontológico para unidades fosilíferas, calicatas previas con permiso y informe ejecutivo, monitoreo diario en áreas fosilíferas y quincenal en susceptibles, plan de trabajo por etapa, protocolo de hallazgo diferenciado, embalaje inerte sin ácido/tintas y medidas en el capítulo de medidas del EIA.",
+   "senales_de_alerta": "Unidades fosilíferas sin PAS, monitoreo sin periodicidad, calicatas sin permiso, embalaje inadecuado o medidas no incorporadas al EIA.",
+   "normas": "D.S. 40/2012 art. 132; Guía paleontológica CMN",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros con unidades fosilíferas en el área de influencia",
+   "observaciones": 18,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Rajo Inca",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Solicitar permiso de excavación al CMN para calicatas en Montandón, con informe ejecutivo y análisis de lavado-tamizado",
+     "cita": "para la ejecución de las calicatas deberá solicitar ante el CMN el correspondiente permiso de excavación"
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar el Permiso Ambiental Sectorial Art. 132 DS 40/2012 para intervenciones paleontológicas en STP.",
+     "cita": "Se solicita que se presente el Permiso Ambiental Sectorial contenido en el Art. N° 132 del D.S. N° 40/2012... para el sector STP"
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar antecedentes para tramitar PAS 132 en sector STP (Formación Abanico)",
+     "cita": "se reitera que deberá presentar durante esta evaluación, todos los antecedentes para tramitar el Permiso Ambiental Sectorial contenido en el Art. N° 132 del D.S. N° 40/2012... para el sector STP en los lugares donde se afecte a la unidad ge"
+    }
+   ]
+  },
+  {
+   "titulo": "Antecedentes art. 132 y PAS sectorial",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿El proyecto incluye los antecedentes completos del art. 132 del D.S. 40/2012 y el PAS sectorial correspondiente tramitado cuando hay afectación a sitios arqueológicos/paleontológicos?",
+   "que_revisar": "El expediente debe acreditar la solicitud/tramitación del PAS sectorial con todos los antecedentes del art. 132, incluyendo la tabla de componentes ambientales (arqueológico y paleontológico) que el proyecto contempla.",
+   "senales_de_alerta": "PAS sectorial no tramitado, tabla de componentes incompleta, antecedentes del art. 132 ausentes o incompletos.",
+   "normas": "D.S. 40/2012 art. 132",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros que afectan sitios arqueológicos o unidades fosilíferas",
+   "observaciones": 6,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Tramitar PAS 132 si el proyecto afecta hallazgos arqueológicos",
+     "cita": "En el caso de que el proyecto fuera afectar estos hallazgos, durante la presente evaluación, correspondía la tramitación del permiso ambiental sectorial (PAS 132), el cual no fue considerado."
+    },
+    {
+     "proyecto": "Adecuación Operacional Faena Minera Caserones",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar y remitir antecedentes del PAS art. 132 (intervenciones en sitios arqueológicos) con carta de aceptación de institución depositaria",
+     "cita": "el titular deberá evaluar si corresponde solicitar el Permiso Ambiental Sectorial contenido en el Art. Nº 132 del Reglamento del SEIA, D.S. N° 40/2012... Se deberá remitir, durante la presente evaluación, todos los antecedentes que establec"
+    },
+    {
+     "proyecto": "Adecuación Operacional Spence",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Modificar antecedentes PAS 132 y remitir todos los requisitos del art. 132 con carta de institución depositaria",
+     "cita": "Se deberán modificar... los antecedentes del Permiso Ambiental Sectorial contenido en el Art. Nº 132... Con el fin de poder dar conformidad al PAS se deberán remitir... todos los antecedentes que establece dicho artículo, junto con la carta"
+    }
+   ]
+  },
+  {
+   "titulo": "Profesional competente (FSA/paleontólogo CMN)",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿El PAS y las recolecciones/registros son tramitados y ejecutados por un profesional con perfil aprobado por el CMN (FSA o paleontólogo)?",
+   "que_revisar": "El PAS debe indicar el profesional idóneo (FSA aprobado por el CMN o paleontólogo) responsable del trámite, recolección superficial, registro exhaustivo y excavaciones.",
+   "senales_de_alerta": "Ausencia de identificación del profesional o de su perfil aprobado por el CMN.",
+   "normas": "D.S. 40/2012 art. 132; CMN",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con intervención arqueológica o paleontológica",
+   "observaciones": 7,
+   "proyectos": 5,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "El PAS arqueológico deberá tramitarse por un arqueólogo profesional ante el CMN si el proyecto es aprobado.",
+     "cita": "En caso de que el proyecto llegase a ser aprobado ambientalmente, el permiso sectorial deberá ser tramitado por un/a arqueólogo/a profesional ante el CMN."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "El PAS paleontológico deberá tramitarse por un paleontólogo con perfil aprobado por el CMN si el proyecto es aprobado.",
+     "cita": "En caso de que el proyecto llegase a ser aprobado ambientalmente, el permiso sectorial deberá ser tramitado por un profesional paleontólogo que cuente con el perfil aprobado por el CMN."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Tramitar el permiso sectorial por un arqueólogo profesional ante el CMN si el proyecto es aprobado ambientalmente.",
+     "cita": "el permiso sectorial deberá ser tramitado por un/a arqueólogo/a profesional ante el CMN"
+    }
+   ]
+  },
+  {
+   "titulo": "Consistencia documental y datos de pozos",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿Los datos de pozos arqueológicos, tablas, fichas de registro, nomenclatura de sitios y referencias cruzadas entre capítulos/anexos son consistentes?",
+   "que_revisar": "El EIA debe presentar datos de pozos consistentes entre tablas e informes, nomenclatura única y coherente de sitios, fechas correctas de RCA, referencias cruzadas consistentes y clasificación de hallazgos acorde a la realidad.",
+   "senales_de_alerta": "Inconsistencias entre tablas y fichas, nomenclatura duplicada o confusa, referencias cruzadas rotas.",
+   "normas": "D.S. 40/2012",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Proyectos con línea de base arqueológica",
+   "observaciones": 21,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Subsanar inconsistencia entre tabla y ficha de registro del pozo 1 de CB-2",
+     "cita": "3.10.2, continúan observándose inconsistencias entre la tabla incorporada en el cuerpo del informe y la ficha de registro del pozo 1 de CB-2."
+    },
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Subsanar inconsistencia entre tabla y ficha de registro del pozo 3 de CB-3",
+     "cita": "3.10.3, continúan observándose inconsistencias entre la tabla incorporada en el cuerpo del informe y la ficha de registro del pozo 3 de CB-3."
+    },
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Subsanar inconsistencia entre tabla y ficha de registro del pozo 1 de CB-4",
+     "cita": "3.10.4, continúan observándose inconsistencias entre la tabla incorporada en el cuerpo del informe y la ficha de registro del pozo 1 de CB-4."
+    }
+   ]
+  },
+  {
+   "titulo": "Actualización del PAS según caracterizaciones pendientes",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿El PAS 132 se actualiza con los resultados de las caracterizaciones pendientes y las observaciones del CMN?",
+   "que_revisar": "El titular debe actualizar el PAS 132 con los resultados de la caracterización arqueológica/paleontológica pendiente y las observaciones del CMN, incluyendo adenda con la versión actualizada.",
+   "senales_de_alerta": "PAS desactualizado, caracterizaciones pendientes sin incorporar, observaciones del CMN no atendidas.",
+   "normas": "D.S. 40/2012 art. 132",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos en evaluación con caracterizaciones pendientes",
+   "observaciones": 9,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Actualizar antecedentes del PAS 132 (intervenciones en sitios arqueológicos) según resultados de la caracterización",
+     "cita": "el titular deberá actualizar los antecedentes del Permiso Ambiental Sectorial contenido en el Art. N° 132 del D.S. N° 40/2012... referente a intervenciones en sitios arqueológicos y/o paleontológicos. Remitiendo, durante la presente evaluac"
+    },
+    {
+     "proyecto": "Continuidad Operacional Distrito Pleito Fase 3",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar hallazgos arqueológicos faltantes a la tabla N°3 (pág. 12) del PAS 132 actualizado.",
+     "cita": "Incorporar a la tabla de N°3 (pág. 12) los hallazgos arqueológicos faltantes, los que fueron indicados en el acápite \"Línea de Base\"."
+    },
+    {
+     "proyecto": "Desarrollo Futuro DMH",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Adjuntar documento de PAS 132 actualizado con resultados de caracterizaciones pendientes (DMH-SA-02/04/05/06/07).",
+     "cita": "Se solicita adjuntar durante la próxima Adenda el documento de PAS 132 actualizado, considerando las observaciones que fueron realizadas y con la integración de los resultados de las caracterizaciones subsuperficiales pendientes..."
+    }
+   ]
+  },
+  {
+   "titulo": "Medidas de protección y monitoreo arqueológico",
+   "componente": "arqueologia_patrimonio",
+   "pregunta": "¿El PAS contempla cercos perimetrales, señalética, monitoreo permanente e inducción para sitios cercanos o no intervenidos, clasificadas como mitigación/compensación?",
+   "que_revisar": "El PAS debe incluir cercos perimetrales, señalética y monitoreo permanente (y charlas de inducción/difusión) para sitios fuera de la zona de intervención, clasificadas como medidas de mitigación y compensación y no como compromisos voluntarios.",
+   "senales_de_alerta": "Sitios cercanos sin protección, medidas solo de registro, medidas no clasificadas como mitigación/compensación.",
+   "normas": "D.S. 40/2012; Guía de medidas",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos mineros con sitios arqueológicos cercanos a obras",
+   "observaciones": 5,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Proponer medidas de protección (cercado y señalización) para CB-16 y alinear medida con PAS N° 132",
+     "cita": "CB-16 y CB-29... el titular no propone medidas para la protección de estos, como es el caso de cercado y señalización. En el caso de CB-16 además, la medida propuesta en el informe ejecutivo no concuerda con la señalada en los documentos pa"
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Instalar buffer de 10 m con cerco y señalética previo a obras, supervisado por arqueólogo, comunicar informe al CMN e incorporar como medida de mitigación.",
+     "cita": "se dispondrá de un buffer de 10 metros alrededor de los hallazgos... deberán ser instalados previo al inicio de las obras... y comunicada al Consejo de Monumentos Nacionales a través de un informe"
+    },
+    {
+     "proyecto": "Continuidad Operacional Distrito Pleito Fase 3",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Reiterar que monitoreo arqueológico permanente, charlas de inducción, cercado perimetral, rescate/registro y difusión son medidas de mitigación/compensación, no compromisos voluntarios.",
+     "cita": "se reitera que las medidas de monitoreo arqueológico permanente, charlas de inducción y cercado perimetral de sitios, como también las medidas de compensación como rescate/registro arqueológico... no corresponden a compromisos voluntarios, "
+    }
+   ]
+  }
+ ],
+ "reglamento": {
+  "art": 132,
+  "nombre": "Permiso para hacer excavaciones de tipo arqueológico, antropológico y paleontológico.",
+  "tipo": "mixto",
+  "organismo": "CMN",
+  "norma_origen": "los artículos 22 y 23 de la Ley N° 17.288, sobre monumentos nacionales",
+  "requisitos_otorgamiento": "proteger y/o conservar el patrimonio cultural de la categoría monumento arqueológico, incluidos aquellos con valor antropológico o paleontológico",
+  "contenidos_tecnicos_formales": "a) Identificación y descripción general de los sitios arqueológicos o de los yacimientos paleontológicos. b) Descripción de las partes, obras y acciones que puedan afectar los sitios o yacimientos. c) Caracterización superficial y estratigráfica de los sitios o de los yacimientos. d) Descripción general de los tipos de análisis a realizar a los materiales recuperados. e) Propuesta de conservación de los materiales en terreno, laboratorio y depósito. f) Plan de traslado y depósito final de los materiales recuperados. g) Medidas de conservación de los sitios o yacimientos, si corresponde.",
+  "tramite_post_rca": "Permiso de excavación arqueológica/paleontológica (Ley 17.288, arts. 22-23)",
+  "plazo_real_ref": null
+ }
+}

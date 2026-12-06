@@ -1,0 +1,26 @@
+[Figura descrita por modelo de visión: 01 Datos Geoquimicos.pdf, página 46]
+TIPO: gráfico de dispersión, con dos paneles superpuestos (no es diagrama de Stiff/Piper, mapa, perfil ni serie de tiempo).
+
+TÍTULO Y NÚMERO: “Figura 10 – NP de Carbono Total vs. NP Sobek de Estériles”. Encabezado visible: “Deposición de Relaves Los Diques”; “INFORME TÉCNICO / Informe Resumen de Datos Geoquímicos”; “No. de Documento: 5C13033-3600-R-C-002 – Rev E”; “Fecha 30-Sep-14”; “Página: 40 de 72”; logotipo Freeport-McMoRan Copper & Gold; pie con MWH.
+
+EJES, ESCALAS Y UNIDADES:
+- Panel superior: eje x “Total Carbon NP (T CaCO₃/kT)”; eje y “Modified Sobek NP (T CaCO/kT)” (la unidad parece omitir el subíndice 3 en la lectura). Escala 0–80 en ambos ejes, marcas visibles cada 20. Línea diagonal 1:1 anotada como “1:1 Línea Correlación”.
+- Panel inferior: eje x “Total Carbono NP (T CaCO₃/kT)”; eje y “Modificado Sobek NP (T CaCO₃/kT)”. Escala 0–80 en ambos ejes, marcas cada 20. Línea diagonal 1:1 anotada como “1:1 Línea Correlación”.
+- Ambos paneles usan escalas iguales (0–80); no se observan ejes con escalas distintas entre paneles.
+
+LEYENDA Y SÍMBOLOS:
+- Panel superior, a la derecha: rombo azul “Roca Falla (5)”; cuadrado rojo “Metasedimentos Indiferenciados (30)”; triángulo verde “Metavolcanoclásticos Indiferenciados (40)”; “x” gris “Brecha-Skarn (57)”; asterisco/cruz celeste “Rosa Granate Skarn (59)”; círculo naranja “Metandesita (61)”; “+” celeste “Brecha-Skarn Magnetita (67)”; guion rojo “Brecha K-Feldespato (68)”; guion verde “Skarn Magnetita Estéril (69)”; rombo gris claro “Sill y Diques Indiferenciados (70)”.
+- Panel inferior, a la derecha: cuadrado negro “Roca estéril con fizz leve o moderada”.
+
+VALORES LEGIBLES:
+- Panel superior: texto “Todos Datos: γ = 1.1278x R² = -0.082; γ = 0.7021x + 8.67 R² = 0.5756”. Los puntos se concentran en x≈0–10, y≈3–22; hay puntos aislados aproximados en x≈23–25, y≈23–39; x≈37, y≈44; x≈51, y≈55 (sobre/cerca de la línea 1:1); x≈67, y≈34 (por debajo de la línea). No es posible leer coordenadas exactas de todos los puntos.
+- Panel inferior: texto “Subconjunto Data: γ = 1.0005x R² = 0.2799; γ = 0.6583x + 9.7778 R² = 0.5264”. Cuadrados negros aproximados: x≈3–15, y≈2–23; x≈20–25, y≈23–39; x≈36–37, y≈34–44; x≈50, y≈55 (cerca de la línea 1:1); x≈67, y≈34 (por debajo de la línea). No es posible leer coordenadas exactas de todos los puntos.
+
+ANOMALÍAS:
+- Inconsistencia de unidades/etiquetas: el eje y del panel superior parece leer “CaCO” sin subíndice 3, mientras el eje x y el panel inferior usan “CaCO₃/kT”.
+- Inconsistencia de idioma: panel superior en inglés (“Total Carbon NP”, “Modified Sobek NP”, “Todos Datos”/“Todos Datos” mixto, “Subconjunto Data” en inferior) y panel inferior en español.
+- El panel superior reporta “R² = -0.082”, valor poco plausible para una correlación y distinto del otro ajuste (“R² = 0.5756”); no hay explicación visible.
+- No se aprecia norma, límite de referencia, umbral o banda de aceptación en ninguno de los paneles.
+- La línea 1:1 aparece como referencia visual, pero no hay anotación de qué representa respecto a “NP” o a un criterio ambiental.
+- La leyenda superior incluye categorías con conteo entre paréntesis; no se verifica si los conteos suman el total de muestras ni si coinciden con el texto del informe.
+- No se observan fechas o coordenadas que no calcen con el encabezado; la fecha visible es 30-Sep-14 y página 40 de 72.

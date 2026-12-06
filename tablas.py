@@ -91,6 +91,16 @@ def tipo_observante(nombre):
     return ""
 
 
+def pas_lista(valor):
+    """'156/157', '155,156,157', 'PAS 160', '136;137' -> [156, 157]. Solo arts. 111-160 del D.S. 40."""
+    return sorted({int(x) for x in re.findall(r"(?<!\d)(1[1-6]\d)(?!\d)", str(valor or "")) if 111 <= int(x) <= 160})
+
+
+def explotar_pas(filas):
+    """Una fila por (observación, PAS) para tabular por artículo."""
+    return [dict(f, pas_art=a) for f in filas for a in pas_lista(f["pas"])]
+
+
 def normalizar(filas, ids):
     """Ajustes reproducibles sobre lo extraído por los agentes."""
     tardios = set()
@@ -101,6 +111,7 @@ def normalizar(filas, ids):
     vistos = set()
     for f in filas:
         f["tardio"] = "si" if f["folio_doc"] in tardios else ""
+        f["pas"] = ";".join(str(x) for x in pas_lista(f.get("pas", "")))
         if f["tipo_actor"] == "OAECA":
             f["organismo_norm"] = organismo_corto(f["organismo"], f["organismo_norm"])
         # luminosidad (componente agregado a la taxonomía después de la extracción)
@@ -251,6 +262,11 @@ def main(ids, nombre=None):
         matriz(oaeca, "organismo_norm", "ronda", out / "organismo_x_ronda.csv")
         matriz(oaeca, "organismo_norm", "sector", out / "organismo_x_sector.csv")
         matriz(oaeca, "componente", "capitulo_icsara", out / "componente_x_capitulo.csv")
+        por_pas = explotar_pas(oaeca)
+        if por_pas:
+            matriz(por_pas, "pas_art", "organismo_norm", out / "pas_x_organismo.csv")
+            matriz(por_pas, "pas_art", "ronda", out / "pas_x_ronda.csv")
+            matriz(por_pas, "pas_art", "gravedad", out / "pas_x_gravedad.csv")
         contar_por_proyecto(oaeca, "organismo_norm", out / "organismos_resumen.csv")
         normas_por_organismo(oaeca, out / "organismo_normas.csv")
         top_md(oaeca, "organismo_norm", "Qué levanta cada OAECA", out / "top_por_organismo.md")

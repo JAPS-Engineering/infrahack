@@ -1,0 +1,37 @@
+[Figura descrita por modelo de visión: Apéndice 6.1.A_seia.pdf, página 8]
+TIPO: mapa temático con simbología + tabla en imagen (Figura 3-1 y Tabla 3-2); no es gráfico de dispersión, serie temporal ni perfil/corte.
+
+TÍTULO Y NÚMERO:
+- Encabezado de página: “5158 EIA OPTIMIZACIÓN Y CONTINUIDAD OPERACIONAL MINERA CANDELARIA”.
+- Figura: “Figura 3-1: Distribución de caminos internos incluidos en el plan de humectación.”
+- Tabla: “Tabla 3-2. Longitud de Caminos correspondiente al Escenario Futuro”.
+- Fuente visible bajo la figura: “Fuente: Arcadis, 2020.” Fuente bajo la tabla: “Fuente: Arcadis, 2020.”
+- Página numerada “5”.
+
+EJES, ESCALAS Y UNIDADES:
+- Mapa: coordenadas UTM en metros; datum WGS84, huso 19S; imagen base “Imagery Arcgis 10.5”. Ticks superiores: 370.000, 372.000, 374.000 (estereo/easting, sin rótulo explícito). Ticks laterales izquierdos: 6.958.000, 6.956.000, 6.954.000, 6.952.000 (northing, sin rótulo explícito). Escala gráfica: 0 — 750 — 1.500 — 3.000 m. Flecha de norte. No hay rótulos de ejes “X/Y” ni unidades junto a los ticks.
+- Tabla: columnas “Intervalo Flujo veh/día”, “Longitud Km”, “Ancho m”, “Superficie m²”. No hay distintas escalas entre paneles; la tabla usa unidades propias.
+
+LEYENDA Y SÍMBOLOS:
+- “SIMBOLOGÍA” / “Rutas Operación 2025 - 2035”.
+- Línea roja: “< 300 Veh/día”.
+- Línea magenta: “> 300 Veh/día”.
+- Marcadores verdes con etiquetas de puntos/zonas: Garita Entrada - Alcaparrosa; Garita Entrada - Santos; Cancha de Recepción Pirquineros (Pecobre); Edificio de Recepción (Ore Pass); Deposito de Esteriles El Buitre F.11; Deposito de Esteriles El Buitre F.13; F11; F12; F13; Chancado Primario; Ore Sorting; Stock; Deposito de Esteriles Nantoco; Cancha de Recepción Pirquineros (Rajo La Espanola); La Espanola; Deposito Esteriles Sur-Sur.
+- Logos: ARCADIS y Candelaria (texto pequeño, parcialmente legible).
+
+VALORES LEGIBLES:
+- Tabla 3-2:
+  - Intervalo 0 - 300 veh/día: Longitud 16,4 km; Ancho 30 m; Superficie 491.911 m².
+  - Intervalo > 300 veh/día: Longitud 16,0 km; Ancho 30 m; Superficie 480.475 m².
+  - Total: Longitud 32,4 km; Ancho 30 m; Superficie 972.387 m².
+- Mapa: ticks de coordenadas y escala gráfica como arriba; no se leen valores numéricos asociados a los puntos verdes.
+
+ANOMALÍAS:
+- La tabla mezcla notación decimal: longitud en km con coma decimal (16,4 / 16,0 / 32,4) y superficie en m² con punto como separador de miles (491.911 / 480.475 / 972.387).
+- La superficie total no cuadra exactamente: 491.911 + 480.475 = 972.386, mientras la tabla indica 972.387 m² (diferencia de 1 m²).
+- El ancho “Total” repite 30 m en lugar de sumarse; es coherente solo si se interpreta como ancho común, no como suma.
+- Los ejes del mapa no tienen rótulos explícitos de easting/northing ni unidades junto a los ticks; solo el texto de coordenadas UTM lo indica.
+- El texto de la página remite a “Tabla 3-3” para flujos ponderados, pero esa tabla no aparece en la página.
+- No se observa norma, límite de referencia ni umbral regulatorio; solo la división <300 / >300 veh/día de la simbología.
+- El texto vertical a la derecha del mapa contiene una ruta de archivo parcialmente legible; no debe usarse como dato ambiental.
+- No hay coordenadas o fechas que contradigan claramente el texto, pero tampoco se leen coordenadas puntuales de cada punto verde.

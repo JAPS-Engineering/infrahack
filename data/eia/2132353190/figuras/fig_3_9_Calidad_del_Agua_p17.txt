@@ -1,0 +1,30 @@
+[Figura descrita por modelo de visión: 3.9 Calidad del Agua.pdf, página 17]
+TIPO: serie de tiempo (dos gráficos de evolución temporal con líneas verticales de eventos)
+
+TÍTULO Y NÚMERO:
+- Figura 3.9-13: “Gráfico de evolución de B.”
+- Figura 3.9-14: “Gráfico de evolución Cu.”
+Página con encabezado “COMPAÑÍA CONTRACTUAL MINERA OJOS DEL SALADO” y “ARCADIS CHILE”; pie: “4840-0000-MA-EIA-001_1”, “3.9 - Línea de Base Calidad de Agua Subterránea”, “Marzo, 2017”, “Página 17 de 35”.
+
+EJES, ESCALAS Y UNIDADES:
+- Figura 3.9-13: eje vertical “B (mg/l)”, escala logarítmica con marcas 0,1; 1,0; 10,0. Eje horizontal “Time”, fechas rotadas desde 01/95 hasta 01/16. No hay rótulo numérico de unidades en el eje x.
+- Figura 3.9-14: eje vertical “Cu (mg/l)”, escala lineal con marcas 0,0; 0,4; 0,8; 1,2; 1,6; 2,0. Eje horizontal “Time”, fechas rotadas desde 01/95 hasta 01/16.
+- Los dos paneles usan escalas y rangos distintos: B logarítmico (~0,1–10 mg/l) y Cu lineal (~0,0–2,0 mg/l).
+
+LEYENDA Y SÍMBOLOS:
+- WB1: línea roja con triángulos.
+- WB2: línea azul con círculos.
+- Líneas verticales amarillas con etiquetas romanas I, II, III y IV.
+- Caption de ambas figuras: “I) Inicio operación 2500 tpd (1996); II) Paralización operación (1998); III) Reinicio operación (2004); IV) Operación 4000 tpd (2005). Fuente: ARCADIS, 2017.”
+
+VALORES LEGIBLES:
+- Figura 3.9-13: series de B oscilan alrededor de ~1 mg/l; WB1 muestra picos aproximados de ~2–3 mg/l en algunos periodos (p. ej. cerca de 1998 y durante 2011–2014); WB2 permanece mayormente entre ~0,5 y ~2 mg/l, sin valores exactos legibles punto a punto.
+- Figura 3.9-14: WB1 tiene un pico aproximado de ~1,2 mg/l cerca de 1996 (coherente con texto: hasta 1,18 mg/l); WB2 muestra un pico abrupto cercano al extremo derecho (~2015/2016) de ~1,2–1,3 mg/l (coherente con texto: hasta 1,3 mg/l); el resto de los puntos está mayormente cerca de 0,0–0,2 mg/l, con WB1 algo mayor antes de 2012 y WB2 con valores mayores de 2012 a 2015 según el texto.
+- Texto entre figuras: Cu “principalmente entre 10 y 100 mg/l” (sic), WB1 mayor hasta 2012, mayoría de valores WB2 por debajo del límite de detección antes de 2012; de 2012 a 2015 mayores concentraciones de Cu en WB2; rango WB1 <0,01 a 1,18 mg/l; rango WB2 <0,01 a 1,3 mg/l; promedio 0,02 mg/l en WB1 y 0,01 mg/l en WB2.
+
+ANOMALÍAS:
+- Inconsistencia texto/figura en Cu: el párrafo dice “entre 10 y 100 mg/l”, pero el eje de la Figura 3.9-14 va de 0,0 a 2,0 mg/l y el rango citado es <0,01–1,18/1,3 mg/l; no calzan.
+- Figura 3.9-13 usa escala logarítmica y Figura 3.9-14 lineal; no son comparables visualmente sin ajuste.
+- No se observa línea de referencia, norma, límite de detección ni umbral de cumplimiento en ninguno de los paneles.
+- No hay tabla de datos ni valores exactos por muestra; los puntos no son legibles con precisión.
+- Las fechas de eventos (1996, 1998, 2004, 2005) y fuente “ARCADIS, 2017” son consistentes entre captions y texto; no se detectan fechas contradictorias.

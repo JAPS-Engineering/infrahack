@@ -1,0 +1,511 @@
+{
+ "entidad": "PAS 155",
+ "estadisticas": {
+  "observaciones": 185,
+  "proyectos_con_observaciones": 19,
+  "proyectos_analizados": 29,
+  "obs_por_proyecto": 9.7,
+  "por_ronda": {
+   "1": 115,
+   "2": 58,
+   "3": 9,
+   "4": 3
+  },
+  "gravedad": {
+   "alta": 40,
+   "baja": 21,
+   "media": 124
+  },
+  "pct_reiteracion": 3,
+  "componentes": [
+   [
+    "aguas_superficiales",
+    117
+   ],
+   [
+    "hidrogeologia",
+    53
+   ],
+   [
+    "geologia_geomorfologia",
+    6
+   ],
+   [
+    "medio_marino",
+    6
+   ],
+   [
+    "vialidad_transporte",
+    2
+   ],
+   [
+    "general",
+    1
+   ]
+  ],
+  "capitulos": [
+   [
+    "pas",
+    158
+   ],
+   [
+    "seguimiento",
+    7
+   ],
+   [
+    "descripcion_proyecto",
+    3
+   ],
+   [
+    "normativa",
+    3
+   ],
+   [
+    "medidas",
+    3
+   ],
+   [
+    "otro",
+    3
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    185
+   ]
+  ],
+  "normas": [
+   [
+    "Guía de Permisos Ambientales Sectoriales en el SEIA, punto 6",
+    8
+   ],
+   [
+    "Guía PAS 155",
+    7
+   ],
+   [
+    "RSEIA",
+    6
+   ],
+   [
+    "PAS 155",
+    6
+   ],
+   [
+    "RSEIA D.S. N°40/2012",
+    5
+   ],
+   [
+    "RCA N°13/2010",
+    5
+   ],
+   [
+    "Código de Aguas art. 294",
+    4
+   ],
+   [
+    "RSEIA art. 155",
+    3
+   ],
+   [
+    "PAS 156",
+    2
+   ],
+   [
+    "Reglamento SEIA art. 155",
+    2
+   ],
+   [
+    "art. 155",
+    1
+   ],
+   [
+    "Guía PAS 155 DGA-SEA",
+    1
+   ]
+  ],
+  "obras": [
+   [
+    "piscina PAR II",
+    15
+   ],
+   [
+    "PAS 155",
+    12
+   ],
+   [
+    "depósito de lamas",
+    12
+   ],
+   [
+    "tranque de relaves",
+    10
+   ],
+   [
+    "obras en cauce",
+    9
+   ],
+   [
+    "Variante 2 conducción aguas",
+    7
+   ],
+   [
+    "pozas de recepción de agua de mar",
+    6
+   ],
+   [
+    "pozas de evaporación",
+    6
+   ],
+   [
+    "Variante 2",
+    5
+   ],
+   [
+    "Canal Norte Superior",
+    5
+   ],
+   [
+    "canales de contorno",
+    4
+   ],
+   [
+    "canal de contorno",
+    4
+   ]
+  ],
+  "pas": [
+   [
+    "155",
+    185
+   ],
+   [
+    "157",
+    26
+   ],
+   [
+    "156",
+    14
+   ]
+  ]
+ },
+ "cobertura_pct": 100,
+ "checklist": [
+  {
+   "titulo": "Hidrogeología, infiltraciones y depósitos",
+   "componente": "hidrogeologia",
+   "pregunta": "¿Se caracteriza hidrogeológicamente el área, se evalúan infiltraciones y se definen medidas de control y seguimiento?",
+   "que_revisar": "Caracterización hidrogeológica, modelo/piezómetro, descripción de muro cortafuga/reinyección, umbrales y acciones de contingencia, cronograma de fugas, mapa de pozos y evaluación de efectos acumulativos.",
+   "senales_de_alerta": "Falta de modelo hidrogeológico, infiltraciones no acotadas, umbrales sin justificar, ausencia de cronograma de acciones o conexión depósito-acuífero no descrita.",
+   "normas": "Decreto 50/2015; RSEIA; normas técnicas hidrogeológicas",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Depósitos de relaves, lamas, arenas, muros cortafuga y barreras hidráulicas",
+   "observaciones": 39,
+   "proyectos": 9,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar plan de seguimiento acorde al PAS 155 y relacionado con el modelo hidrogeológico, aguas arriba y abajo",
+     "cita": "se solicita al titular presentar un plan acorde a las exigencia de este PAS. Asimismo, se solicita presentar un plan de seguimiento que guarde relación con el modelo hidrogeológico"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "4",
+     "resumen": "Resolver satisfactoriamente las observaciones de DGA y DOH asociadas a los PAS 155, 156 y 157 y evaluar impactos hídricos en la condición más desfavorable.",
+     "cita": "esta SEREMI del Medio Ambiente considera que deben ser resueltas satisfactoriamente las observaciones tanto de la Dirección General de Aguas como de la Dirección de Obras Hidráulicas (asociados a los PAS 155; 156 y 157)."
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "4",
+     "resumen": "Reiterar insuficiencia de información en PAS 155, 156 y 157 para resguardar el recurso hídrico.",
+     "cita": "Este Servicio se suma a las observaciones realizadas por la DGA y DOH, organismos pertenecientes al Ministerio de Obras Públicas, relativas a la insuficiencia de la información presentada en los PAS 155, 156 y 157, que permita resguardar el"
+    }
+   ]
+  },
+  {
+   "titulo": "Piscinas, pozas y depósitos: balance y diseño",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿Las piscinas y pozas presentan volumen, altura, balance de aguas, ubicación georreferenciada e impermeabilización?",
+   "que_revisar": "Tabla resumen con ubicación, volumen, altura de muro, impermeabilización, balance con precipitaciones extremas (T=100 años), coordenadas UTM, figura y justificación de dimensionamiento.",
+   "senales_de_alerta": "Volumen inconsistente, falta de coordenadas, balance sin precipitaciones extremas, ausencia de impermeabilización o falta de figura/mapa.",
+   "normas": "Decreto 50/2015; RSEIA; guía PAS 155",
+   "gravedad_tipica": "media",
+   "aplica_a": "Piscinas de relaves, pozas de evaporación, pozas de recepción de agua de mar, depósitos",
+   "observaciones": 30,
+   "proyectos": 9,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar dimensionamiento de obras según caudales de diseño y flujos esperados a almacenar.",
+     "cita": "se le solicita al Titular justificar el dimensionamiento de las obras de acuerdo a los caudales de diseño"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar cuadro de piscinas nuevas (identificación, volumen, altura) para descartar PAS 155.",
+     "cita": "Se solicita presentar para cada una de las nuevas piscinas a construir, un cuadro con su identificación, volumen hasta su coronamiento, y altura máxima..."
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Señalar profundidad de la piscina y si existirán afloramientos de aguas subterráneas por su construcción (nivel piezométrico 8-10 m).",
+     "cita": "se requiere señalar la profundidad de la piscina y señalar si existirán afloramiento de aguas subterráneas producto de la construcción de esta obra"
+    }
+   ]
+  },
+  {
+   "titulo": "Aplicabilidad y correcta identificación de PAS",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿Cada obra del proyecto se clasifica correctamente según el PAS 155/156/157 y la relación con el artículo 294?",
+   "que_revisar": "Cuadro resumen de PAS aplicables por obra, sin duplicar PAS para una misma obra y con justificación de la aplicabilidad según caudal de diseño.",
+   "senales_de_alerta": "Obras no declaradas en los PAS, duplicidad de PAS, obras de desvío >2 m³/s sin antecedentes, o falta de concordancia entre EIA y anexos.",
+   "normas": "Código de Aguas art. 294; Decreto 50/2015; RSEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con obras hidráulicas en cauces naturales o regularizados",
+   "observaciones": 13,
+   "proyectos": 9,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Rajo Inca",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Obras de regularización de cauces con caudal >2 m³/s (Canal de Contorno, Canal de Desvío DRPA, Canal desvío Empréstito N°1) deben presentarse según art. 155 RSEIA.",
+     "cita": "las obras de regularización de cauces naturales cuyo caudal de diseño sea superior a 2 m³/s, deberán presentarse en función de lo establecido por el artículo 155 del RSEIA"
+    },
+    {
+     "proyecto": "Rajo Inca",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar antecedentes PAS 155 para Canal de Contorno, Ataguía Q11 y Canal de desvío Q11.",
+     "cita": "...el titular deberá presentar en la más próxima Adenda los antecedentes de PAS 155 para dichas obras."
+    },
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar obras del Canal de Contorno Norte, caudal y aplicabilidad PAS 156/155",
+     "cita": "el Canal de Contorno Norte... se alarga y no tendría conexión con quebradas y debería corresponder la aplicabilidad del PAS 156 o el PAS 155"
+    }
+   ]
+  },
+  {
+   "titulo": "Hidráulica fluvial y dimensionamiento",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿Las obras hidráulicas se dimensionan con caudales de diseño justificados, periodo de retorno adecuado y análisis de socavación/crecidas?",
+   "que_revisar": "Hidrología con distribuciones de probabilidad válidas (≥50 años), caudales de diseño justificados, retorno 1.000 años (verificación 10.000), socavación general/local, aporte nival y archivos HEC-RAS.",
+   "senales_de_alerta": "Caudales sin respaldo estadístico, retorno insuficiente, falta de archivos de modelación, análisis de crecidas incompleto o topografía desactualizada.",
+   "normas": "Decreto 50/2015; guía hidráulica fluvial; NCh",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Canales, vertederos, regularización de cauces, desvíos y drenajes",
+   "observaciones": 38,
+   "proyectos": 8,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Operacional Faena Minera Caserones",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar medida para asegurar que flujos en exceso no se contacten con aguas del depósito.",
+     "cita": "el Titular deberá presentar en la próxima Adenda una medida que permita asegurar que, ante un flujo en exceso... los flujos de aguas conducidos por la obra Variante 2, no se contactarán con las aguas del Depósito de Lamas La Brea"
+    },
+    {
+     "proyecto": "Adecuación Operacional Faena Minera Caserones",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Incorporar área aportante A2 al análisis de crecidas o descartarla técnicamente",
+     "cita": "se reitera al Titular, incorporar al análisis de crecidas, el área aportante que se muestra en la Figura N°3..."
+    },
+    {
+     "proyecto": "Adecuación Operacional Faena Minera Caserones",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar estudio hidrológico de caudales diseño 100/150/200 años y metodología",
+     "cita": "se solicita al Titular presentar en la más próxima Adenda, el estudio hidrológico donde se han estimado los caudales de diseño..."
+    }
+   ]
+  },
+  {
+   "titulo": "Monitoreo y seguimiento de aguas superficiales",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El plan de monitoreo incluye puntos aguas arriba/abajo, frecuencia, parámetros, coordenadas y acciones de contingencia?",
+   "que_revisar": "Puntos de muestreo georreferenciados aguas arriba y abajo, parámetros NCh 1.333, monitoreo inicial basal, frecuencia (mensual/2 veces al año), registros fotográficos, informes a SMA y planes de contingencia ante derrames/crecidas.",
+   "senales_de_alerta": "Puntos sin coordenadas, frecuencia no definida, ausencia de condición basal, monitoreo no vinculado a las obras o sin acciones de contingencia.",
+   "normas": "NCh 1.333 Of 78; RSEIA; resoluciones SMA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Obras hidráulicas, depósitos, canales y desvíos",
+   "observaciones": 30,
+   "proyectos": 8,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "4",
+     "resumen": "Monitoreos presentados no se vinculan a las obras proyectadas; no presenta contenidos técnicos y formales del PAS 155.",
+     "cita": "los puntos de monitoreos presentados (literal e de la Guía PAS 155) en la tabla 101 de la Adenda Complementaria y tabla 13 del Anexo 13, se evidencia que éstos no se vinculan a las obras proyectadas."
+    },
+    {
+     "proyecto": "Adecuación Operacional Faena Minera Caserones",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Incluir medidas de monitoreo post-cierre hasta año 2109",
+     "cita": "Las medidas de monitoreo que serán contempladas en la etapa de post-cierre... el monitoreo post-cierre, a lo menos debe considerar hasta el año 2109"
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Precisar cómo se diferenciarán los resultados de monitoreo de calidad de aguas de las obras sujetas al PAS respecto a las demás obras.",
+     "cita": "se requiere precisar cómo se diferenciarán los resultados asociados al efecto en la calidad de las aguas monitoreadas de las obras en cuestión, respecto a las demás obras del proyecto."
+    }
+   ]
+  },
+  {
+   "titulo": "Contenido técnico y formal del PAS 155",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El PAS 155 incluye todos los antecedentes técnicos y formales exigidos (estudios, calidad de aguas, medidas, planes de seguimiento y contingencias) y está autocontenido y actualizado?",
+   "que_revisar": "Anexo PAS 155 completo, autosuficiente y autocontenido, con estudios, calidad de aguas, medidas, seguimiento y contingencias, referenciado al EIA y a las obras declaradas.",
+   "senales_de_alerta": "Anexos incompletos, referencias a otros documentos, falta de autosuficiencia o contenido desactualizado respecto al EIA.",
+   "normas": "RSEIA; Decreto 50/2015; guía PAS 155; Resolución SMA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con obras hidráulicas que intersecan cauces (minería)",
+   "observaciones": 16,
+   "proyectos": 8,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar contenidos técnicos y formales para PAS 155 por canales Interceptor 1 Norte, 1 Sur, 4 e 5 (>2 m3/s); y para resto de canales si superan 2 m3/s.",
+     "cita": "al proyecto le es aplicable el PAS 155 al menos por los canales: “Interceptor 1 Norte”, “Interceptor 1 Sur”, “Interceptor 4” e “Interceptor 5”, debiendo el titular presentar los contenidos técnicos y formales para su obtención."
+    },
+    {
+     "proyecto": "Obras complementarias de decantación y otras acciones, Proyecto Mina Invierno",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar acciones de seguimiento y contingencias asociadas a las obras del PAS 155",
+     "cita": "No se incluyen acciones de seguimiento y contingencias, asociados a las obras incluidas en este PAS, por lo que se solicita incorporar."
+    },
+    {
+     "proyecto": "Obras complementarias de decantación y otras acciones, Proyecto Mina Invierno",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Contar previo a ejecución del proyecto con la autorización de este Servicio",
+     "cita": "se hace presente que el titular deberá contar, previo a la ejecución del proyecto, con la autorización de este Servicio."
+    }
+   ]
+  },
+  {
+   "titulo": "Calidad de aguas y balance de aguas",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿Se analiza la calidad de aguas en condición sin/con proyecto y se presentan medidas para evitar alteración aguas abajo?",
+   "que_revisar": "Caracterización sin proyecto y con proyecto, balance de aguas completo (incluidas pozas), medidas de control de contaminación en construcción/operación, y caracterización química de materiales.",
+   "senales_de_alerta": "Falta de condición basal, balance incompleto, ausencia de medidas aguas abajo o materiales sin caracterización química.",
+   "normas": "NCh 1.333 Of 78; RSEIA; Decreto 50/2015",
+   "gravedad_tipica": "media",
+   "aplica_a": "Obras hidráulicas, depósitos, pozas y canales",
+   "observaciones": 14,
+   "proyectos": 7,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Operacional Faena Minera Caserones",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Reconocer efectos adversos y no descartar acumulación/sinergia con modificaciones",
+     "cita": "es necesario reconocer que la operación del depósito de lamas La Brea ha generado efectos adversos a la calidad del recurso hídrico..."
+    },
+    {
+     "proyecto": "Adecuación Operacional Faena Minera Caserones",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Servicio no puede pronunciarse: medidas no aseguran no generación de efectos adversos",
+     "cita": "este Servicio no puede pronunciarse al respecto."
+    },
+    {
+     "proyecto": "Modificación Fase de Cierre Pascua Lama",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar caracterización y análisis de calidad de aguas sin proyecto y con proyecto",
+     "cita": "este Servicio solicita al Titular que en la próxima Adenda presente la caracterización y un detallado análisis de la calidad de las aguas en la situación sin proyecto y con proyecto..."
+    }
+   ]
+  },
+  {
+   "titulo": "Otros temas (geología, plataforma, adendas)",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿Se justifican técnicamente las modificaciones de compromisos, disposición de lodos y protección de la obra?",
+   "que_revisar": "Justificación técnica de modificaciones (espesadores/relaves), incremento de volumen, disposición temporal de lodos, protección de plataforma y obra en superficie.",
+   "senales_de_alerta": "Modificaciones sin justificación técnica, lodos sin control de escorrentía, plataforma sin protección.",
+   "normas": "RSEIA; Decreto 50/2015",
+   "gravedad_tipica": "media",
+   "aplica_a": "Adendas y modificaciones de depósitos, obras mineras",
+   "observaciones": 5,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Operacional Faena Minera Caserones",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Determinar factibilidad técnica de desestimar compromiso de espesadores de la RCA N°13/2010",
+     "cita": "se sugiere que el Servicio de Evaluación Ambiental junto al OAECA competente en esta materia, determinen la factibilidad técnica de desestimar el compromiso establecido en la RCA N°13/2010, referido a la implementación de los espesadores."
+    },
+    {
+     "proyecto": "Adecuación Operacional Faena Minera Caserones",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Aclarar incremento en volumen a depositar en Depósito de Arenas por aumento de depósito de lamas",
+     "cita": "se solicita al Titular que aclare, a raíz del aumento proyectado del depósito de lamas cuál es el incremento en volumen a depositar en el Depósito de Arenas"
+    },
+    {
+     "proyecto": "Obras complementarias de decantación y otras acciones, Proyecto Mina Invierno",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Describir lugar de disposición de lodos para evitar escorrentías superficiales",
+     "cita": "el retiro de sólidos se hará mediante bombas que succionarán los sedimentos desde el fondo de esta y los depositará temporalmente a un costado de esta. Al respecto se solicita describir el lugar en donde serán dispuestos los lodos, con el f"
+    }
+   ]
+  }
+ ],
+ "reglamento": {
+  "art": 155,
+  "nombre": "Permiso para la construcción de ciertas obras hidráulicas.",
+  "tipo": "mixto",
+  "organismo": "DGA",
+  "norma_origen": "el artículo 294 del Decreto con Fuerza de Ley Nº 1.122, de 1981, del Ministerio de Justicia, Código de Aguas",
+  "requisitos_otorgamiento": "no producir contaminación de las aguas",
+  "contenidos_tecnicos_formales": "a) Descripción de la obra. b) Estudios generales de topografía, geología, hidrología, hidrogeología, hidráulica fluvial, hidrodinámica y balance de aguas. c) Análisis del comportamiento de la calidad de las aguas en la situación sin proyecto y con proyecto. d) Medidas que eviten la contaminación o alteración de la calidad de las aguas en las fases del proyecto. e) Planes de seguimiento y contingencias, incluyendo planes de control y monitoreo ambiental aguas arriba y aguas abajo de la obra. f) Planes de prevención. g) Planes de acción.",
+  "tramite_post_rca": "Aprobación de obras hidráulicas mayores (Código de Aguas, art. 294)",
+  "plazo_real_ref": "39 meses construcción + 22 meses recepción (cnep2025)"
+ }
+}

@@ -1,0 +1,12 @@
+[Figura descrita por modelo de visión: Cap_3.1.3_LB_Ruido_y_Vibraciones.bid.pdf, página 103]
+TIPO: esquema/tabla de registro (formulario de medición), con un pequeño diagrama triangular; no es un gráfico con ejes.
+
+TÍTULO Y NÚMERO: encabezado “FICHA DE MEDICIÓN DE NIVELES DE RUIDO”; subencabezado “REGISTRO DE MEDICIÓN DE RUIDO DE FUENTE EMISORA”; figura interna “Figura 1: Ejemplo medición int.”; número de página “74”. Identificación Receptor N°: R-18.
+
+EJES, ESCALAS Y UNIDADES: no hay ejes cartesianos ni escalas de gráfico. La Figura 1 muestra un triángulo con lados etiquetados “0,5 m” (lado izquierdo), “0,5 m” (lado derecho) y “0,5 m” (base). Los campos de datos están en columnas “NPSeq”, “NPSmín” y “NPSmáx” para “Punto 1”, “Punto 2” y “Punto 3”, con tres filas cada uno; no se indican unidades. En la sección “REGISTRO DE RUIDO DE FONDO” hay columnas de tiempo “5’”, “10’”, “15’”, “20’”, “25’” y “30 min.”, sin unidad de nivel.
+
+LEYENDA Y SÍMBOLOS: puntos rojos en los vértices; etiquetas “Punto 1”/“A” arriba, “Punto 2”/“C” abajo a la izquierda y “Punto 3”/“B” abajo a la derecha; borde discontinuo alrededor de la Figura 1; flechas horizontales desde “NPSeq” hacia “NPSmín” y desde “NPSmín” hacia “NPSmáx”; casillas de verificación “Medición Interna (tres puntos)” y “Medición Externa (un punto)”, ambas sin marcar; casillas “Si”/“No” para “Ruido de fondo afecta la medición”, ambas sin marcar.
+
+VALORES LEGIBLES: Receptor R-18; Figura 1: tres lados de 0,5 m; fecha “23-01-2018”; hora “16:41”; NPSeq: 5’ = 47; 10’ = 45; 15’, 20’, 25’ y 30 min. en blanco; observaciones: “Ruido contante de vehículos a lo lejos, ráfagas de viento de 0,6 m/s., tránsito de gente.” (transcripción aproximada según imagen). Los campos NPSmín/NPSmáx y las filas de puntos 1–3 están vacíos.
+
+ANOMALÍAS: ausencia de unidades para NPSeq, NPSmín y NPSmáx; ausencia de norma, límite o referencia de ruido; casillas de medición interna/externa y de ruido de fondo sin marcar; campos de datos mayormente en blanco; mezcla de etiquetas de tiempo (“5’”, “10’”, “15’”, “20’”, “25’” y “30 min.”); Figura 1 es solo ejemplo y no corresponde a datos medidos; no hay coordenadas ni fechas de medición de fuente emisora que calcen con la fecha/hora del fondo; la página no muestra ningún gráfico de serie, dispersión, mapa o perfil.

@@ -1,0 +1,30 @@
+[Figura descrita por modelo de visión: Cap_3.1.10_LB_Hidrologia.bid.pdf, página 24]
+TIPO: gráfico de líneas/serie de tiempo de frecuencia (análisis de frecuencia) + tabla en imagen
+TÍTULO Y NÚMERO: Figura N° 3.1.10.14. Análisis de Frecuencia Estaciones Meteorológicas [1958-2017]; Cuadro N° 3.1.10.4. Resumen de Resultados Análisis de Frecuencia [1990-2017]
+EJES, ESCALAS Y UNIDADES:
+- Figura: eje vertical “Precipitación máx anual en 24 h [mm]”, escala 0,0–120,0 con marcas cada 20; eje horizontal “Periodo de retorno (T=Años)”, escala 0–120 con marcas cada 20. Un solo panel, sin escalas distintas entre paneles.
+- Cuadro: no tiene ejes; columnas de estaciones y filas de periodo de retorno en años; valores en mm para precipitación máxima anual en 24 h.
+LEYENDA Y SÍMBOLOS:
+- Figura: líneas con marcadores circulares; leyenda: Almendral (azul claro), Monte Grande (naranja), Vicuña (INIA) (gris), Huanta (amarillo), Rivadavia (azul oscuro).
+- Cuadro: columnas ALMENDRAL, MONTE GRANDE, VICUÑA (INIA), HUANTA, RIVADAVIA; filas “PERÍODO DE RETORNO (AÑOS)”.
+VALORES LEGIBLES:
+- Cuadro, precipitación máxima anual en 24 h (mm):
+  - 2 años: Almendral 28,7; Monte Grande 23,3; Vicuña (INIA) 29,0; Huanta 16,7; Rivadavia 26,7
+  - 5 años: 48,9; 40,9; 48,8; 30,5; 44,6
+  - 10 años: 62,3; 52,5; 61,9; 41,9; 56,4
+  - 20 años: 75,1; 63,6; 74,5; 54,4; 67,8
+  - 25 años: 79,2; 67,1; 78,5; 58,7; 71,4
+  - 50 años: 91,7; 78,0; 90,8; 72,9; 82,5
+  - 100 años: 104,2; 88,7; 103,0; 88,7; 93,5
+- Cuadro, x2(calculado)=: Almendral 3,08; Monte Grande 0,27; Vicuña (INIA) 1,90; Huanta 2,23; Rivadavia 0,74
+- Cuadro, x2(0,05)=: 5,99 en todas las estaciones
+- Cuadro, Test: “Aceptado” en todas las estaciones
+- Figura: curvas ascendentes con marcadores en torno a T≈2, 5, 10, 20, 25, 50 y 100 años; valores exactos no rotulados en el gráfico, solo aproximables desde la tabla; rango visible aproximado de ~16–104 mm.
+- Fuente visible: “Fuente: ICASS, Elaborado para Compañía Minera Arqueros, 2018.” (figura y cuadro)
+ANOMALÍAS:
+- Inconsistencia de periodo: la figura dice [1958-2017] y el cuadro dice [1990-2017].
+- La leyenda incluye “Vicuña (INIA)” en gris, pero la línea gris no se distingue claramente en el gráfico; puede estar solapada por otras líneas.
+- En el cuadro, la columna “ALMENDRAL” aparece partida como “ALMENDRA L” por ajuste de celda; no afecta el valor.
+- Huanta y Monte Grande tienen el mismo valor a 100 años (88,7 mm), lo que puede ser correcto pero llama la atención.
+- No se muestra norma, límite de referencia ni criterio de aceptación más allá de x2(0,05)=5,99 y “Test Aceptado”.
+- No hay coordenadas ni fechas adicionales legibles; el pie de página indica “Capítulo 3.1.10 Línea Base Medio Físico Hidrología / Estudio de Impacto Ambiental / Proyecto Minero Arqueros”, página 20.

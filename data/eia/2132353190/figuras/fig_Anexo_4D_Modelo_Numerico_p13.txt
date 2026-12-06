@@ -1,0 +1,33 @@
+[Figura descrita por modelo de visión: Anexo 4D Modelo Numerico.pdf, página 13]
+TIPO: perfil/corte geológico/hidrológico esquemático con detalle ampliado (perfil/corte, no tabla ni serie de tiempo)
+
+TÍTULO Y NÚMERO: “Figura 3-8: Geometría Modelo SEEP/W para Perfil 28”; encabezado superior: “ANEXO 4D MODELO HIDROGEOLÓGICO Continuidad operacional MINA ALCAPARROSA”; pie: “Fuente: Elaboración propia”; número de página “12”.
+
+EJES, ESCALAS Y UNIDADES:
+- Panel inferior/principal: eje horizontal “Distancia”, con marcas visibles 373.700, 373.800, 373.900, 374.000, 374.100, 374.200, 374.300, 374.400, 374.500, 374.600, 374.700; extremos marcados “W” a la izquierda y “E” a la derecha. Sin unidad explícita para distancia.
+- Eje vertical “Elevación”, con marcas 0, 50, 100, 150, 200, 250, 300, 350, 400, 450, 500, 550; sin unidad explícita para elevación (el tooltip muestra “m”).
+- Panel superior/detalle: perfil estrecho sin ejes ni escalas visibles; contiene una elipse “Detalle” que enlaza con la zona central del panel inferior.
+- Los dos paneles no usan ejes comparables legibles: el superior es una vista general/detalle sin escala, el inferior sí tiene ejes.
+
+LEYENDA Y SÍMBOLOS:
+- Colores/regiones: verde menta claro para “Roca Sana”; verde lima para “Aluvial”.
+- Líneas: una línea magenta gruesa inclinada a la izquierda/centro; líneas naranja/marrón y azul/rosa a la derecha; una banda roja/marrón gruesa hacia la derecha.
+- Símbolos: tramos amarillos horizontales cortos asociados a “Infraestructuras”; flecha con texto “Fallas”; texto “Sondeos” a la derecha; símbolos de nivel freático (triángulos invertidos) en la zona aluvial, uno en el detalle superior y otro en el panel inferior derecho; texto “GE Nv200”.
+- No hay leyenda formal que explique colores, líneas o símbolos; los rótulos están colocados directamente sobre el dibujo.
+
+VALORES LEGIBLES:
+- Eje x: 373.700–374.700 (marcas cada 0.100).
+- Eje y: 0–550 (marcas cada 50).
+- Tooltip/etiqueta visible: “373.955,11, 408.4662 m” (texto pequeño; la separación exacta entre coordenadas no es completamente segura).
+- Texto “GE Nv200” cerca de x≈374.35–374.40, y≈160.
+- Símbolo de nivel freático inferior derecho alrededor de x≈374.63, y≈365; otro en el detalle superior.
+- No se leen cotas de estructuras, valores de concentración, caudales ni límites de referencia.
+
+ANOMALÍAS:
+- Ejes sin unidades explícitas (“Distancia” y “Elevación”); solo el tooltip indica “m”.
+- El panel superior no tiene ejes, escala ni coordenadas; es una vista de contexto/detalle sin referencia numérica.
+- No hay barra de escala, norte, retícula, norma, límite de referencia ni leyenda formal.
+- La etiqueta de coordenadas “373.955,11, 408.4662 m” es ambigua: usa coma y decimales de forma poco estándar y no se puede verificar contra el eje.
+- Las líneas de falla/sondeos no tienen etiquetas de valores; la geometría no permite leer inclinaciones, profundidades o continuidad con precisión.
+- El texto “Perfil 28” y “Figura 3-8” no se contrastan con datos tabulares dentro de la página; no hay fechas ni coordenadas adicionales que verifiquen el texto.
+- Posible inconsistencia visual: el detalle superior y el panel inferior muestran la misma zona con escala muy distinta, pero sin escala explícita.

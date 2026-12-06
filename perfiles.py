@@ -195,14 +195,23 @@ def main():
     ap.add_argument("--min-obs", type=int, default=15)
     ap.add_argument("--max-items", type=int, default=30)
     ap.add_argument("--excluir", action="append", default=[], help="expediente a dejar fuera (validación sin fuga)")
+    ap.add_argument("--por", choices=["entidad", "pas"], default="entidad",
+                    help="pas = un perfil por artículo PAS (observaciones OAECA con ese PAS)")
     ap.add_argument("entidades", nargs="*")
     a = ap.parse_args()
     filas = list(csv.DictReader(open(ROOT / "salida" / a.conjunto / "observaciones.csv", encoding="utf8")))
     filas = [f for f in filas if f["id_expediente"] not in set(a.excluir)]
     proyectos = {f["id_expediente"] for f in filas}
     filas = [f for f in filas if not f["repetida"]]
+    reglamento = {}
+    if a.por == "pas":
+        from tablas import pas_lista
+        cat = ROOT / "data" / "pas_catalogo.json"
+        reglamento = {f"PAS {p['art']}": p for p in json.loads(cat.read_text(encoding="utf8"))["pas"]} if cat.exists() else {}
+        filas = [dict(f, entidad=f"PAS {x}") for f in filas if f["tipo_actor"] == "OAECA" for x in pas_lista(f["pas"])]
     for f in filas:
-        f["entidad"] = f["organismo_norm"] if f["tipo_actor"] == "OAECA" else "PAC"
+        if a.por == "entidad":
+            f["entidad"] = f["organismo_norm"] if f["tipo_actor"] == "OAECA" else "PAC"
     cnt = Counter(f["entidad"] for f in filas)
     ents = a.entidades or [e for e, n in cnt.most_common() if n >= a.min_obs]
     out = ROOT / a.salida
@@ -218,10 +227,21 @@ def main():
         fs = [f for f in filas if f["entidad"] == ent]
         st = stats(fs, proyectos)
         items, cob = checklist(ent, fs, a.max_items)
+        reg = reglamento.get(ent)
+        extra = {"reglamento": {k: reg[k] for k in ("art", "nombre", "tipo", "organismo", "norma_origen",
+                                                     "requisitos_otorgamiento", "contenidos_tecnicos_formales",
+                                                     "tramite_post_rca", "plazo_real_ref")}} if reg else {}
         (out / f"{norm_ent(ent)}.json").write_text(json.dumps(
-            {"entidad": ent, "estadisticas": st, "cobertura_pct": cob, "checklist": items},
+            {"entidad": ent, "estadisticas": st, "cobertura_pct": cob, "checklist": items, **extra},
             ensure_ascii=False, indent=1), encoding="utf8")
-        (out / f"{norm_ent(ent)}.md").write_text(md(ent, st, items, cob), encoding="utf8")
+        texto = md(ent, st, items, cob)
+        if reg:
+            texto = texto.replace("\n\n", f"\n\n**Reglamento (D.S. 40, art. {reg['art']}, {reg['tipo']}):** {reg['nombre']} "
+                                  f"Otorga: {reg['organismo']}. Requisito: {reg['requisitos_otorgamiento']}\n\n"
+                                  f"**Contenidos técnicos y formales exigidos:** {reg['contenidos_tecnicos_formales'][:3000]}\n\n"
+                                  f"**Después de la RCA:** {reg.get('tramite_post_rca') or '—'} "
+                                  f"(plazo de referencia: {reg.get('plazo_real_ref') or 'sin dato'})\n\n", 1)
+        (out / f"{norm_ent(ent)}.md").write_text(texto, encoding="utf8")
         return ent, len(fs), len(items), cob
 
     with ThreadPoolExecutor(2) as ex:

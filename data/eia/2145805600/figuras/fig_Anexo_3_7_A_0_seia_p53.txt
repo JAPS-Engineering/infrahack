@@ -1,0 +1,34 @@
+[Figura descrita por modelo de visión: Anexo 3.7.A_0_seia.pdf, página 53]
+TIPO: gráfico de dispersión / ajuste de distribución de frecuencia en papel de probabilidad (dos paneles)
+
+TÍTULO Y NÚMERO:
+- Encabezado de página: “5158 EIA OPTIMIZACIÓN Y CONTINUIDAD OPERACIONAL MINERA CANDELARIA”
+- Figura 3.12.6: “Ajuste Distribución LogNormal III Análisis de Frecuencia Pp Puerto”; dentro del panel: “ANÁLISIS DE FRECUENCIA - LOGNORMAL III”
+- Figura 3.12.7: “Ajuste Distribución Gamma Análisis de Frecuencia Pp Puerto”; dentro del panel: “ANÁLISIS DE FRECUENCIA - GAMMA”
+- Fuente visible bajo la Figura 3.12.6: “Fuente: Elaboración HIDROMAS 2019”
+- Número de página visible: 53
+
+EJES, ESCALAS Y UNIDADES:
+- Figura 3.12.6: eje vertical “Precipitación (mm)” con marcas legibles 1000, 100, 10, 1 y una marca “0” cerca del borde inferior; eje horizontal “PROBABILIDAD DE EXCEDENCIA (%)” con marcas decrecientes de izquierda a derecha: 99, 90, 80, 70, 60, 50, 40, 30, 20, 10 y luego “1,0 2 0,5” (formato ambiguo). Escala visual de probabilidad/logarítmica; rejilla densa cyan/azul.
+- Figura 3.12.7: eje vertical “Precipitación (mm)” con marcas 1000, 100, 10, 1, 0 y otro “0” cerca del borde inferior; eje horizontal “PROBABILIDAD DE EXCEDENCIA (%)” con marcas similares: 99, 90, 80, 70, 60, 50, 40, 30, 20, 10 y luego “1,0 2 0,5”. Misma escala general que el panel anterior, pero el tramo inferior muestra marcas/líneas horizontales menos claras y una línea azul horizontal cerca de la zona baja.
+- Los dos paneles usan ejes con la misma etiqueta y unidades, pero no se puede verificar que sean idénticos en todos los tramos; la Figura 3.12.7 incluye además una curva roja de ajuste no presente en la Figura 3.12.6.
+
+LEYENDA Y SÍMBOLOS:
+- Sin leyenda formal de series.
+- Puntos negros pequeños: muestras/observaciones de precipitación.
+- En Figura 3.12.7: curva roja continua: ajuste/distribución Gamma.
+- Rejilla cyan y líneas azules/moradas: papel de probabilidad; no hay rótulo que explique su significado.
+
+VALORES LEGIBLES:
+- Figura 3.12.6: puntos negros dispersos, aproximadamente desde precipitación <1 mm a >100 mm, con la mayoría entre ~1 y ~25 mm; un punto alto cerca de 100–120 mm hacia el extremo derecho. No hay valores numéricos de puntos impresos.
+- Figura 3.12.7: puntos negros similares, aproximadamente entre <1 mm y ~120 mm; la curva roja sube desde por debajo de ~1 mm en la zona izquierda/baja hasta ~60–80 mm hacia la derecha; un punto negro alto cerca de 100–120 mm. No hay valores numéricos de puntos impresos.
+- No se leen cotas, coordenadas, fechas, muestras ni concentraciones.
+
+ANOMALÍAS:
+- Eje vertical muestra “0” en un esquema de escala tipo logarítmica/probabilidad, inconsistente con una lectura logarítmica estricta.
+- Etiquetas de probabilidad de excedencia ambiguas/mal formateadas en el extremo derecho (“1,0 2 0,5”); no calzan de forma inequívoca con una lectura decimal estándar.
+- Figura 3.12.6 no muestra curva de ajuste, solo puntos; Figura 3.12.7 sí muestra curva roja, lo que hace incomparable directamente la calidad de ajuste.
+- Ausencia de norma, límite de referencia, intervalo de confianza o criterio de aceptación del ajuste.
+- Sin tabla de datos, sin valores de parámetros de distribución (LogNormal III o Gamma), sin n de muestras ni fechas.
+- La fuente aparece solo bajo la primera figura; no se indica fuente para la segunda.
+- No hay coordenadas ni fechas que verifiquen la ubicación o el periodo de datos.
