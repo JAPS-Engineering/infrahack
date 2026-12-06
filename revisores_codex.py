@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Ejecuta los revisores (y opcionalmente el consolidador) de una prueba con agentes de Codex (`codex exec`).
 
-  python3 revisores_codex.py <carpeta_prueba> --grupos grupos.json [--paralelo 3] [--consolidar]
+  python3 revisores_codex.py <carpeta_prueba> --grupos grupos.json [--paralelo 3] [--consolidar] [--juez]
 
 grupos.json: {"G1_nombre": {"archivos": ["eia/a.txt", ...], "foco": "texto", "brief": "brief_revisor.md"}, ...}
 Mientras corren los revisores, <carpeta>/real se mueve fuera (prueba/_ocultos/) para que no se pueda leer.
@@ -37,6 +37,7 @@ def main():
     ap.add_argument("--grupos", required=True)
     ap.add_argument("--paralelo", type=int, default=3)
     ap.add_argument("--consolidar", action="store_true")
+    ap.add_argument("--juez", action="store_true", help="al final, juez con Codex (con real/ ya restaurado)")
     ap.add_argument("--solo", nargs="*", help="correr solo estos grupos")
     a = ap.parse_args()
     carpeta = Path(a.carpeta).resolve()
@@ -79,6 +80,13 @@ def main():
             shutil.move(str(oculto), str(carpeta / "real"))
         previo = json.loads((carpeta / "codex_uso.json").read_text()) if (carpeta / "codex_uso.json").exists() else []
         (carpeta / "codex_uso.json").write_text(json.dumps(previo + uso, ensure_ascii=False, indent=1), encoding="utf8")
+    if a.juez:
+        r = correr(carpeta, "juez", f"Lee y sigue al pie de la letra {carpeta / 'brief_juez.md'}. Escribe solo los archivos "
+                   "de salida que indica (evaluacion.md y evaluacion.json).", logs / "juez.log")
+        uso.append(r)
+        print(json.dumps(r, ensure_ascii=False), flush=True)
+        previo = json.loads((carpeta / "codex_uso.json").read_text())
+        (carpeta / "codex_uso.json").write_text(json.dumps(previo + [r], ensure_ascii=False, indent=1), encoding="utf8")
     tot = sum(u["tokens"] or 0 for u in uso)
     print(f"TOTAL tokens Codex: {tot:,} en {len(uso)} agentes")
 

@@ -35,7 +35,7 @@ ENTIDADES = {
                         "plan de cierre (Ley 20.551); PAS 135, 136, 137; seguridad minera (D.S. 132) con efecto ambiental; "
                         "vibraciones y tronaduras; patrimonio geológico",
         "no": "fauna, flora y suelo (SAG/CONAF); derechos de agua (DGA); arqueología (CMN); salud (SEREMI Salud)",
-        "lb": r"geolog|geomorf|riesgo|hidrogeolog|hidrolog|vibraci|calidad.{0,5}agua|sismic",
+        "lb": r"geolog|geomorf|riesgo|hidrogeolog|hidrolog|vibraci|calidad.{0,5}agua|sismic|hidroq|pozo|modelo.{0,6}(num|hg|hidro|concep)|estabilidad|geotec|botadero|relave|tronad",
     },
     "DGA": {
         "nombre": "Dirección General de Aguas (DGA)",
@@ -44,7 +44,7 @@ ENTIDADES = {
                         "abastecimiento, cauces y obras hidráulicas, vegas y bofedales en lo hídrico, seguimiento "
                         "hidrogeológico y planes de alerta; PAS 155, 156, 157, 158",
         "no": "fauna y flora (SAG/CONAF), geotecnia de botaderos (SERNAGEOMIN), salud (SEREMI Salud), arqueología (CMN)",
-        "lb": r"hidrolog|hidrogeolog|calidad.{0,5}agua|agua|clima|meteorol|vega|bofedal|humedal",
+        "lb": r"hidrolog|hidrogeolog|calidad.{0,5}agua|agua|clima|meteorol|vega|bofedal|humedal|hidroq|pozo|modelo.{0,6}(num|hg|hidro|concep)|caudal|crecida|cauce",
     },
     "SEREMI MMA": {
         "nombre": "Secretaría Regional Ministerial del Medio Ambiente (SEREMI MMA)",
@@ -265,6 +265,112 @@ def cmd_armar(a):
     print("carpeta:", carpeta)
 
 
+# ---------------------------------------------------------------- grupos automáticos con tope de tamaño
+
+TEMAS = [  # (grupo, regex sobre el nombre del archivo); gana el primero que calza
+    ("PAS", r"(?<![a-z])pas(?![a-z])|permiso|anexo_?9|cap(itulo)?[._ ]*0?9(?!\d)|normativa|cumplim"),
+    ("impactos", r"cap(itulo)?[._ ]*0?[45](?!\d)|impacto|predicc|art_?11|efectos|modelo"),
+    ("linea_base", r"cap(itulo)?[._ ]*0?3(?!\d)|l[ií]nea_?de_?base|lb_|clima|geolog|hidro|agua|vibrac|suelo|flora|fauna|aire|ruido"),
+    ("medidas_seguimiento", r"cap(itulo)?[._ ]*0?[678](?!\d)|medida|riesgo|contingen|emergenc|seguimiento|compromiso|cierre"),
+    ("descripcion", r"cap(itulo)?[._ ]*0?[12](?!\d)|ddp|descrip|area_?de_?influ|resumen|modificaci"),
+]
+LIM_GRUPO = 650_000   # caracteres por revisor (un agente de Codex lee esto en ~5 min)
+MIN_ARCH = 300
+
+
+def cmd_grupos(a):
+    carpeta = Path(a.carpeta).resolve()
+    ctx = json.loads((carpeta / "prueba.json").read_text(encoding="utf8"))
+    ent = ctx["entidad"]
+    lb = re.compile(ENTIDADES[ent]["lb"], re.I)
+    no_lb = re.compile(r"flora|fauna|vegeta|arqueolog|patrimonio_cultural|antropolog|medio_humano|socio|turismo|paisaje", re.I)
+    eia = carpeta / "eia"
+    txt = {p.name: p.stat().st_size for p in eia.glob("*.txt") if not p.name.startswith("fig_") and p.stat().st_size >= MIN_ARCH}
+    figs = sorted(p.name for p in eia.glob("fig_*.txt"))
+    anexo = re.compile(r"anexo|anx_|ap[eé]ndice|ap_ndice|apendice", re.I)
+    arts = ctx.get("pas_entidad") or []
+    rx_pas_ent = re.compile(r"(?<!\d)(" + "|".join(str(x) for x in arts) + r")(?!\d)") if arts else None
+
+    def cabeza(n):
+        return (eia / n).read_text(encoding="utf8", errors="replace")[:4000]
+
+    seccion = re.compile(r"(?=(?<!\d)(\d{1,2})[._ ](\d{1,2})(?!\d))")
+    secs = {f"{x}.{y}" for n in txt if not anexo.search(n) and lb.search(n) for x, y in seccion.findall(n)}
+
+    def relevante(n):
+        """Capítulos principales siempre; anexos solo si son de competencia de la entidad (nombre, sección o primeras líneas)."""
+        if not anexo.search(n):
+            return True
+        if lb.search(n) or (rx_pas_ent and rx_pas_ent.search(n)) or re.search(r"contingen|emergenc|cierre", n, re.I):
+            return True
+        if any(f"{x}.{y}" in secs for x, y in seccion.findall(n)):
+            return True
+        if no_lb.search(n):
+            return False
+        c = cabeza(n)
+        return len(lb.findall(c)) >= 3 or bool(rx_pas_ent and re.search(r"(?i)art[íi]culo\s*N?°?\s*(" + "|".join(str(x) for x in arts) + ")", c))
+
+    por_tema = {t: [] for t, _ in TEMAS}
+    asign = {}
+    for n in sorted(txt):
+        tema = next((t for t, rx in TEMAS if re.search(rx, n, re.I)), None)
+        if tema is None and (lb.search(n) or any(f"{x}.{y}" in secs for x, y in seccion.findall(n))):
+            tema = "linea_base"  # incluye anexos de una sección de línea de base relevante (p. ej. «Anexo 3.9 A»)
+        if tema == "linea_base" and not lb.search(n) and not any(f"{x}.{y}" in secs for x, y in seccion.findall(n)):
+            tema = None  # línea de base de otra competencia
+        if tema and not relevante(n):
+            tema = None
+        asign[n] = tema
+        if tema:
+            por_tema[tema].append(n)
+    if a.verbose:
+        for n, t in sorted(asign.items(), key=lambda x: (str(x[1]), x[0])):
+            print(f"  {str(t):20s} {txt[n] / 1e3:7.0f}k {n}")
+
+    def nucleo(f):  # fig_<slug del PDF>_p<N>.txt -> slug del PDF
+        return re.sub(r"_p\d+\.txt$", "", f[4:]).lower()[:40]
+
+    def figuras_de(archivos):
+        claves = [slug(Path(n).stem).lower() for n in archivos]
+        return [f for f in figs if nucleo(f) and any(nucleo(f) in k for k in claves)]
+
+    grupos = {}
+    for tema, archivos in por_tema.items():
+        if not archivos:
+            continue
+        lotes, lote, tam = [], [], 0
+        for n in sorted(archivos, key=lambda x: -txt[x]):
+            if lote and tam + txt[n] > LIM_GRUPO:
+                lotes.append(lote); lote, tam = [], 0
+            lote.append(n); tam += txt[n]
+        if lote:
+            lotes.append(lote)
+        for i, lote in enumerate(lotes, 1):
+            nombre = f"G_{tema}" + (f"_{i}" if len(lotes) > 1 else "")
+            foco = f"{tema.replace('_', ' ')} desde las competencias de {ent}"
+            if any(txt[n] > LIM_GRUPO for n in lote):
+                foco += ("; el archivo es muy largo: ubica con grep las secciones de competencia de la entidad y léelas "
+                         "completas, sin leer las ajenas")
+            grupos[nombre] = {"archivos": [f"eia/{n}" for n in sorted(lote)] + [f"eia/{f}" for f in figuras_de(lote)],
+                              "foco": foco}
+    # revisor de PAS: capítulo de PAS/normativa + anexos PAS + descripción (para detectar PAS faltantes)
+    if ctx.get("pas_entidad"):
+        base_pas = [n for n in por_tema["PAS"]] + [n for n in por_tema["descripcion"] if re.search(r"cap(itulo)?_?0?1(?!\d)|ddp|descrip", n, re.I)]
+        sel, tam = [], 0
+        for n in sorted(base_pas, key=lambda x: -txt[x]):
+            if tam + txt[n] <= LIM_GRUPO * 1.2:
+                sel.append(n); tam += txt[n]
+        grupos[f"GPAS_{slug(ent)}"] = {"archivos": [f"eia/{n}" for n in sorted(sel)],
+                                       "foco": "aplicabilidad y completitud de " + ", ".join(f"PAS {x}" for x in ctx["pas_entidad"])
+                                                + " contra el reglamento; PAS que faltan según las obras",
+                                       "brief": "brief_revisor_pas.md"}
+    (carpeta / "grupos.json").write_text(json.dumps(grupos, ensure_ascii=False, indent=1), encoding="utf8")
+    for k, g in grupos.items():
+        ch = sum((carpeta / x).stat().st_size for x in g["archivos"])
+        print(f"{k:28s} {len(g['archivos']):3d} archivos {ch / 1e3:7.0f} k car.")
+    print(f"{len(grupos)} grupos -> {carpeta / 'grupos.json'}")
+
+
 # ---------------------------------------------------------------- métricas
 
 def cmd_metricas(_):
@@ -300,9 +406,12 @@ def main():
     r.add_argument("id")
     r.add_argument("entidad")
     r.add_argument("--conjunto", default="mineria")
+    g = sp.add_parser("grupos")
+    g.add_argument("carpeta")
+    g.add_argument("-v", "--verbose", action="store_true")
     sp.add_parser("metricas")
     a = ap.parse_args()
-    {"eia": cmd_eia, "armar": cmd_armar, "metricas": cmd_metricas}[a.cmd](a)
+    {"eia": cmd_eia, "armar": cmd_armar, "grupos": cmd_grupos, "metricas": cmd_metricas}[a.cmd](a)
 
 
 if __name__ == "__main__":
