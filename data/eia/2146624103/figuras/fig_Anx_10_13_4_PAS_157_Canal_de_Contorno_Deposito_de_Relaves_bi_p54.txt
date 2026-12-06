@@ -1,0 +1,24 @@
+[Figura descrita por modelo de visión: Anx_10.13.4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves.bid.pdf, página 54]
+TIPO: otro — gráfico de probabilidad/frecuencia Gumbel con puntos y líneas, más tabla en imagen.
+
+TÍTULO Y NÚMERO: encabezado de figura: “ANALISIS DE FRECUENCIAS - DISTRIBUCION GUMBEL / PRECIPITACIONES ANUALES MAX 24 HRS.- ALMENDRAL 1958-2017”; pie de figura: “Figura 3.4. Análisis de frecuencia Gumbel Estación Almendral [1958-2017]”; pie de tabla: “Tabla 3.5. Resultados análisis de frecuencia de precipitaciones máximas anuales en 24 h Estación Monte Grande [1958-2017]”.
+
+EJES, ESCALAS Y UNIDADES: panel de figura: eje vertical izquierdo rotulado “Precipitación Max Anual 24 Hrs. (mm)”, con marcas visibles 0 y 250 y rejilla horizontal intermedia sin rótulos numéricos legibles; eje horizontal inferior rotulado “PROBABILIDAD DE EXCEDENCIA (%)”, con marcas decrecientes de izquierda a derecha: 99, 90, 80, 70, 60, 50, 40, 30, 20, 10, 1,0, 0,5, 0,2; escala horizontal no lineal/probabilística. Tabla: columnas de precipitación en mm por período de retorno en años; sin unidades adicionales en celdas.
+
+LEYENDA Y SÍMBOLOS: no hay leyenda visible. Se ven puntos/rombos azul oscuro, una línea verde continua y dos líneas rojas discontinuas (superior e inferior), sin rótulos que identifiquen qué representa cada uno.
+
+VALORES LEGIBLES: tabla exacta:
+Período de retorno (años) | Normal | Log-Normal | Pearson | Log-Pearson | Gumbel
+2 | 25 | 18 | 21 | 20 | 21,9
+5 | 42 | 38 | 39 | 39 | 40,9
+10 | 50 | 57 | 51 | 52 | 53,3
+20 | 57 | 78 | 62 | 64 | 65,3
+25 | 59 | 85 | 66 | 68 | 69,1
+50 | 65 | 111 | 76 | 79 | 80,7
+100 | 71 | 140 | 86 | 89 | 92,3
+χ2(calculado)= | 16,97 | 3,42 | 5,76 | 9,63 | 4,72
+χ2(0,05)= | 5,99 | 5,99 | 3,84 | 3,84 | 5,99
+Test | Rechazado | Aceptado | Rechazado | Rechazado | Aceptado
+En la figura no hay etiquetas numéricas de puntos; los rombos aumentan de izquierda a derecha y se concentran en la zona baja/media, con algunos puntos hacia la derecha por encima de la línea verde; no se pueden leer valores exactos.
+
+ANOMALÍAS: la figura corresponde a “Estación Almendral” mientras la tabla corresponde a “Estación Monte Grande”, pese a compartir el rango 1958-2017; no hay leyenda para los símbolos/líneas; el eje vertical de la figura tiene solo marcas 0 y 250 con rejilla intermedia sin rótulos; el eje horizontal usa porcentajes con coma decimal y decrece hacia la derecha, sin unidad explícita adicional; no se aprecia norma, límite de referencia ni umbral de aceptación en la figura; la tabla usa coma decimal (p. ej. 21,9) y muestra χ2 calculado/crítico y resultado “Rechazado/Aceptado”, pero la figura no muestra esos criterios; pie de página muestra www.icass.cl y página 11.

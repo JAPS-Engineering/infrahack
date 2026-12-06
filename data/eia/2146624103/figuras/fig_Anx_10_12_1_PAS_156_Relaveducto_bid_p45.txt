@@ -1,0 +1,21 @@
+[Figura descrita por modelo de visión: Anx_10.12.1_PAS_156_Relaveducto.bid.pdf, página 45]
+TIPO: gráfico de líneas/serie de tiempo por cuenca + tabla en imagen (no es mapa ni perfil)
+TÍTULO Y NÚMERO: Figura 3.10. “Caudales máximos estimados por distintos métodos y periodo de retorno en las cuatro cuencas aportantes” (en la imagen: “en las cuencas aportantes”); Tabla 3.16. “Resumen de resultados para T= 100 años”
+EJES, ESCALAS Y UNIDADES:
+- Cuatro paneles de líneas: títulos “Subcuenca CR1”, “Subcuenca CR3”, “Subcuenca CR2”, “Subcuenca CR4”. Eje x: categorías T=2, T=5, T=10, T=20, T=50, T=100; no se ve rótulo de unidad para T (años implícito por el texto). Eje y: “Caudal [m³/s]”.
+- Escalas y distintas entre paneles: CR1 aprox. 0,00–0,70; CR3 aprox. 0,00–2,50; CR2 aprox. 0,00/0,50–3,50; CR4 aprox. 0,00–0,60. No hay rótulos de unidades adicionales en x.
+- Tabla 3.16: columnas con unidades: Área [km2]; Pendiente media cuenca [%]; Altitud media [msnm]; Longitud del cauce principal [km]; Pp máx 24 hr [mm]; Coef. Escorrentia [C]; Tc (hr); I_t^T [mm/hr]; Caudal máximo [Q, m3/s] T=100.
+LEYENDA Y SÍMBOLOS: líneas con marcadores; leyenda visible en cada panel: “Método Racional” (azul), “DGA (DGA-AC) Med” (gris), “DGA (Vermi y King Modificado)” (azul oscuro), “DGA (DGA-AC) Min” (naranja), “DGA (DGA-AC) Max” (amarillo). Orden/posición de leyenda varía ligeramente entre paneles.
+VALORES LEGIBLES:
+- CR1: azul sube de ~0,13 a ~0,60 en T=100; naranja/gris/amarillo terminan aprox. 0,24–0,33; azul oscuro termina ~0,11.
+- CR3: azul sube de ~0,45 a ~1,95 en T=100; naranja/gris/amarillo terminan aprox. 0,65–0,85; azul oscuro termina ~0,40.
+- CR2: azul sube de ~0,65 a ~3,10 en T=100; naranja/gris/amarillo terminan aprox. 1,00–1,25; azul oscuro termina ~0,60.
+- CR4: azul sube de ~0,13 a ~0,57 en T=100; naranja/gris/amarillo terminan aprox. 0,18–0,24; azul oscuro termina ~0,09.
+- Tabla 3.16 (T=100): CR1: Área 0,143 km2; pendiente 16,2 %; altitud 1521,084 msnm; longitud 0,428 km; Pp máx 116 mm; C 0,63; Tc 0,47 hr; I_t^T 24,04 mm/hr; Método Racional; Q máx 0,597 m3/s. CR2: 1,028 km2; 13,7 %; 1542,307 msnm; 1,608 km; 116 mm; 0,63; 0,89 hr; 17,40 mm/hr; Método Racional; 3,10 m3/s. CR3: 0,552 km2; 23,0 %; 1553,743 msnm; 1,334 km; 117 mm; 0,66; 0,62 hr; 19,68 mm/hr; Método Racional; 2,00 m3/s. CR4: 0,127 km2; 18,8 %; 1476,886 msnm; 0,742 km; 116 mm; 0,64; 0,42 hr; 25,34 mm/hr; Método Racional; 0,571 m3/s.
+ANOMALÍAS:
+- Orden de paneles no secuencial: CR1, CR3, CR2, CR4.
+- Escalas y límites de eje y distintos entre paneles; no hay línea/norma/límite de referencia visible.
+- Eje x sin rótulo de unidad; “T” no se define explícitamente en los gráficos.
+- La figura compara varios métodos, pero la tabla solo reporta “Método Racional”.
+- Valores gráficos aproximados consistentes con tabla (CR1 ~0,60 vs 0,597; CR2 ~3,10 vs 3,10; CR3 ~1,95 vs 2,00; CR4 ~0,57 vs 0,571), sin etiquetas de datos.
+- Texto menciona “atraviesos del Relaveducto”; no se verifica en la página. Decimales con coma. No se ven coordenadas ni fechas.

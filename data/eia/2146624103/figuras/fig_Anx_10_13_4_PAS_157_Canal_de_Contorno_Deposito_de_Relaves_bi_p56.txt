@@ -1,0 +1,21 @@
+[Figura descrita por modelo de visión: Anx_10.13.4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves.bid.pdf, página 56]
+TIPO: tabla en imagen + gráfico de líneas/dispersión con marcadores (serie de frecuencia)
+TÍTULO Y NÚMERO: Tabla 3.6. “Resumen de resultados análisis de frecuencia [1958-2017]”; Figura 3.6. “Análisis de frecuencia Estaciones Meteorológicas [1958-2017]”. En el gráfico también aparece el título interno “Precipitación Máxima Anual en 24 h [1958 - 2017]”.
+EJES, ESCALAS Y UNIDADES:
+- Tabla: eje/columna vertical “Período de Retorno (años)”; columnas de datos “Precipitación Máxima Anual en 24 Horas (mm)” para Almendral, Monte Grande, Vicuña (INIA), Huanta y Rivadavia. Escala numérica en mm, con decimales con coma.
+- Figura: eje x “Periodo de retorno (T=Años)”, ticks visibles 0, 20, 40, 60, 80, 100, 120; eje y “Precipitación máx anual en 24 h [mm]”, ticks visibles 0,0 a 120,0 cada 20,0. Una sola escala por eje; no hay paneles con escalas distintas. Los datos terminan en T=100 aunque el eje x llega a 120.
+LEYENDA Y SÍMBOLOS: líneas con marcadores circulares; leyenda a la derecha: Almendral (azul claro), Monte Grande (naranja), Vicuña (INIA) (gris), Huanta (amarillo), Rivadavia (azul oscuro). La línea gris de Vicuña (INIA) aparece en la leyenda pero no se distingue de forma separada dentro del área de trazado.
+VALORES LEGIBLES:
+Tabla (mm):
+- T=2: Almendral 27,6; Monte Grande 21,9; Vicuña (INIA) 27,9; Huanta 16,8; Rivadavia 27,1
+- T=5: 44,8; 40,9; 46,4; 30,4; 45,6
+- T=10: 56,1; 53,3; 58,6; 41,5; 57,9
+- T=20: 67,1; 65,3; 70,4; 53,6; 69,7
+- T=25: 70,5; 69,1; 74,1; 57,8; 73,5
+- T=50: 81,2; 80,7; 85,6; 71,6; 85,0
+- T=100: 91,8; 92,3; 97,0; 86,8; 96,4
+- χ2(calculado)=: Almendral 2,64; Monte Grande 4,72; Vicuña (INIA) 2,13; Huanta 2,57; Rivadavia 1,28
+- χ2(0,05)=: 5,99 para todas las estaciones
+- Test: “Aceptado” para todas las estaciones
+Figura: puntos aproximadamente coherentes con la tabla; lectura aproximada por marcadores: Almendral/Rivadavia cerca de 26–28 a T=2, ~45–47 a T=5, ~56–59 a T=10, ~67–70 a T=20, ~70–74 a T=25, ~81–86 a T=50 y ~92–97 a T=100; Monte Grande ~22, ~41, ~53, ~65, ~69, ~81 y ~92; Huanta ~17, ~30, ~42, ~54, ~58, ~72 y ~87. Valores exactos solo legibles en la tabla.
+ANOMALÍAS: Vicuña (INIA) está en leyenda y en tabla, pero su línea gris no es visible/separable en el gráfico (posible solapamiento o ausencia de trazado distinguible). No se muestran norma, límite de referencia ni umbral ambiental; el único criterio estadístico es χ2(0,05)=5,99. El eje x del gráfico se extiende a 120 aunque los datos terminan en 100. No se observan inconsistencias de unidades entre tabla y figura; ambas usan mm y años. No hay fechas ni coordenadas adicionales legibles.

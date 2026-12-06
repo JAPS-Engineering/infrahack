@@ -1,0 +1,16 @@
+[Figura descrita por modelo de visión: Cap_3.1.13._LB_Calidad_Aguas_Subterraneas.bid.pdf, página 68]
+TIPO: serie de tiempo/líneas (cuatro paneles de líneas por muestra; no es diagrama de Stiff/Piper)
+TÍTULO Y NÚMERO: Figura 6-5. “Gráfico de variación de los cationes mayoritario durante las campañas.” Página 61; pie de página “www.icass.cl”; logotipo en esquina inferior izquierda. Los cuatro paneles llevan rótulos internos: SODIO, CALCIO, MAGNESIO, POTASIO.
+EJES, ESCALAS Y UNIDADES:
+- SODIO: eje y “Concentración [mg/L]”, escala 0–160 con rejilla cada 20; eje x “Muestras” (rótulo a la derecha), categorías DDAR 78D, DDAR 76B, DDAR 88, SHM-02, SHM-01, VE-10.
+- CALCIO: eje y “Concentración [mg/L]”, escala 0–160 con rejilla cada 20; mismo eje x.
+- MAGNESIO: eje y “Concentración [mg/L]”, escala 0–50 con rejilla cada 5; mismo eje x.
+- POTASIO: eje y “Concentración [mg/L]”, escala 0–14 con rejilla cada 2; mismo eje x.
+Los paneles usan escalas distintas en y (0–160, 0–160, 0–50, 0–14); el eje x es común en categorías pero no hay una escala numérica compartida.
+LEYENDA Y SÍMBOLOS: En cada panel, leyenda con tres campañas (Feb 2019, Mayo 2019, Julio 2019) en colores distintos y una línea negra con marcadores “Promedio”. Las líneas de campaña solo se ven claramente en las tres últimas muestras (SHM-02, SHM-01, VE-10); la línea negra “Promedio” recorre las seis muestras.
+VALORES LEGIBLES (aproximados, por lectura visual; no hay tabla de datos):
+- SODIO (promedio negro): DDAR 78D ≈123; DDAR 76B ≈67; DDAR 88 ≈49; SHM-02 ≈66; SHM-01 ≈56; VE-10 sale por encima del borde superior/oculto tras la leyenda. Campañas (solo SHM-02→VE-10): Feb 2019 ≈74→≈58→(VE-10 fuera de rango/oculto); Mayo 2019 ≈60→≈49→(VE-10 oculto); Julio 2019 apenas legible.
+- CALCIO (promedio negro): ≈134; ≈111; ≈79; ≈96; ≈90; ≈98. Feb 2019 (rojo): SHM-02 ≈94; SHM-01 ≈112; VE-10 ≈93. Mayo 2019 (amarillo): SHM-02 ≈99; SHM-01 ≈80; VE-10 ≈97. Julio 2019 (pálido): SHM-02 ≈95; SHM-01 ≈75; VE-10 ≈105.
+- MAGNESIO (promedio negro): ≈29; ≈15–16; ≈19; ≈13; ≈18; ≈29. Feb 2019 (azul oscuro): SHM-02 ≈17–18; SHM-01 ≈22–23; VE-10 ≈29. Mayo 2019 (cian): SHM-02 ≈13; SHM-01 ≈16–17; VE-10 ≈29. Julio 2019 (azul claro): SHM-02 ≈9–10; SHM-01 ≈14; VE-10 ≈30.
+- POTASIO (promedio negro): ≈1.6; ≈4.6; ≈3.2; ≈4.5; ≈4.8; ≈1.0. Feb 2019 (morado): SHM-02 ≈7.5; SHM-01 ≈5.8; VE-10 ≈1.0. Mayo 2019 (magenta): SHM-02 ≈4.4; SHM-01 ≈5.5; VE-10 ≈1.0. Julio 2019 (rosa): SHM-02 ≈1.8; SHM-01 ≈3.4; VE-10 ≈1.0.
+ANOMALÍAS: Las líneas de campaña no cubren las tres primeras muestras (DDAR 78D, DDAR 76B, DDAR 88), por lo que no se pueden leer valores de Feb/Mayo/Julio para ellas; solo el promedio negro. En SODIO, el punto VE-10 de las líneas de campaña y del promedio queda recortado/oculto por la leyenda y por el borde superior (>160 mg/L), sin valor legible. Las escalas de y difieren entre paneles (0–160 vs 0–50 vs 0–14), lo que exige comparar con cuidado. No se observa norma, límite de referencia, unidades alternativas ni tabla de datos; el rótulo del eje x “Muestras” aparece alineado a la derecha en vez de centrado. No hay fechas explícitas por muestra más allá de los rótulos de campaña (Feb/Mayo/Julio 2019).

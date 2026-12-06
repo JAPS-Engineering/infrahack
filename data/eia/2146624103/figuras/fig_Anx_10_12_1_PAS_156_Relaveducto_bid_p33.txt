@@ -1,0 +1,36 @@
+[Figura descrita por modelo de visión: Anx_10.12.1_PAS_156_Relaveducto.bid.pdf, página 33]
+TIPO: gráfico de dispersión/análisis de frecuencias en papel de probabilidad (con línea y bandas) + tabla en imagen.
+
+TÍTULO Y NÚMERO:
+- Figura: “ANALISIS DE FRECUENCIAS - DISTRIBUCION GUMBEL / PRECIPITACIONES ANUALES MAX 24 HRS.- ALMENDRAL 1958-2017”. Pie: “Figura 3.4. Análisis de frecuencia Gumbel Estación Almendral [1958-2017]”.
+- Tabla: “Tabla 3.4. Resultados análisis de frecuencia de precipitaciones máximas anuales en 24 h Estación Monte Grande [1958-2017]”.
+
+EJES, ESCALAS Y UNIDADES:
+- Gráfico: eje vertical “Precipitación Max Anual 24 Hrs. (mm)”, escala lineal visible de 0 a 250 mm, con cuadrícula horizontal; solo se leen claramente los rótulos 0 y 250. Eje horizontal “PROBABILIDAD DE EXCEDENCIA (%)”, escala de probabilidad/no lineal decreciente de izquierda a derecha, con rótulos 99, 90, 80, 70, 60, 50, 40, 30, 20, 10, 1,0, 0,5 y 0,2. No hay unidades para el eje x.
+- Tabla: no tiene ejes; columnas de período de retorno en años y precipitación máxima anual en 24 h en mm.
+
+LEYENDA Y SÍMBOLOS:
+- Sin leyenda visible. En el gráfico: puntos oscuros en forma de rombo/diamante, una línea verde continua y dos líneas rojas discontinuas (superior e inferior). No se identifican qué representan estas líneas ni los puntos más allá del título/pie.
+
+VALORES LEGIBLES:
+- Gráfico: no se leen coordenadas exactas de los puntos; los rombos siguen una tendencia creciente desde la zona baja-izquierda hasta la zona alta-derecha, con una desviación visible de un punto hacia arriba respecto de la línea verde en la zona de baja probabilidad de excedencia. La línea verde y las bandas rojas discontinuas también crecen de izquierda a derecha.
+- Tabla 3.4, filas de período de retorno (años) y valores en mm:
+  - 2: Normal 25; Log-Normal 18; Pearson 21; Log-Pearson 20; Gumbel 21,9
+  - 5: Normal 42; Log-Normal 38; Pearson 39; Log-Pearson 39; Gumbel 40,9
+  - 10: Normal 50; Log-Normal 57; Pearson 51; Log-Pearson 52; Gumbel 53,3
+  - 20: Normal 57; Log-Normal 78; Pearson 62; Log-Pearson 64; Gumbel 65,3
+  - 25: Normal 59; Log-Normal 85; Pearson 66; Log-Pearson 68; Gumbel 69,1
+  - 50: Normal 65; Log-Normal 111; Pearson 76; Log-Pearson 79; Gumbel 80,7
+  - 100: Normal 71; Log-Normal 140; Pearson 86; Log-Pearson 89; Gumbel 92,3
+- Filas de prueba:
+  - χ2(calculado)=: Normal 16,97; Log-Normal 3,42; Pearson 5,76; Log-Pearson 9,63; Gumbel 4,72
+  - χ2(0,05)=: Normal 5,99; Log-Normal 5,99; Pearson 3,84; Log-Pearson 3,84; Gumbel 5,99
+  - Test: Normal “Rechazado”; Log-Normal “Aceptado”; Pearson “Rechazado”; Log-Pearson “Rechazado”; Gumbel “Aceptado”
+
+ANOMALÍAS:
+- Inconsistencia de estación: la figura/título dice “Almendral”, mientras la tabla dice “Monte Grande”; ambos citan 1958-2017.
+- El eje x del gráfico mezcla rótulos enteros (99…10) con decimales con coma (1,0; 0,5; 0,2) y decrece de izquierda a derecha; no hay rótulo de unidad ni escala explícita.
+- El eje y solo muestra claramente 0 y 250 mm; las líneas intermedias de cuadrícula no tienen rótulos legibles.
+- No hay leyenda que identifique la línea verde, las bandas rojas discontinuas ni los rombos.
+- No se observa norma, límite de referencia o umbral de aceptación adicional más allá de los χ2 en la tabla.
+- No hay coordenadas geográficas ni fechas de muestreo legibles en la página; la página muestra pie con “www.icass.cl” y número “10”.

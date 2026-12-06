@@ -1,0 +1,17 @@
+[Figura descrita por modelo de visión: Anx_10.13.1_PAS_157_Canal_de_Contorno_Botadero_Sur.bid.pdf, página 47]
+TIPO: tabla en imagen (con texto previo; sin gráficos)
+TÍTULO Y NÚMERO: “Tabla 3.3. Resultados análisis de frecuencia de precipitaciones máximas anuales en 24 h Estación Almendral [1958-2017]”
+EJES, ESCALAS Y UNIDADES: no hay ejes ni escalas gráficas. Tabla con filas “Período de Retorno (años)” (2, 5, 10, 20, 25, 50, 100) y columnas de métodos: Normal, Log-Normal, Pearson, Log-Pearson, Gumbel. Unidad de precipitación: mm (“Precipitación Máxima Anual en 24 Horas (mm)”). No hay paneles con escalas distintas.
+LEYENDA Y SÍMBOLOS: columnas = distribuciones de frecuencia; filas = períodos de retorno; filas inferiores = “χ2(calculado)=”, “χ2(0,05)=” y “Test”; valores “Aceptado”/“Rechazado”. El texto menciona “test chi-cuadrado” y criterios de diseño de hidrología “(100-HI-CD-001 Rev B)”.
+VALORES LEGIBLES:
+- 2 años: Normal 30; Log-Normal 24; Pearson 28; Log-Pearson 29; Gumbel 27,6
+- 5 años: Normal 45; Log-Normal 48; Pearson 44; Log-Pearson 47; Gumbel 44,8
+- 10 años: Normal 53; Log-Normal 68; Pearson 54; Log-Pearson 55; Gumbel 56,1
+- 20 años: Normal 59; Log-Normal 91; Pearson 63; Log-Pearson 61; Gumbel 67,1
+- 25 años: Normal 61; Log-Normal 99; Pearson 66; Log-Pearson 63; Gumbel 70,5
+- 50 años: Normal 67; Log-Normal 126; Pearson 74; Log-Pearson 66; Gumbel 81,2
+- 100 años: Normal 71; Log-Normal 157; Pearson 82; Log-Pearson 69; Gumbel 91,8
+- χ2(calculado)=: Normal 4,09; Log-Normal 11,96; Pearson 1,90; Log-Pearson 4,02; Gumbel 2,64
+- χ2(0,05)=: Normal 5,99; Log-Normal 5,99; Pearson 3,84; Log-Pearson 3,84; Gumbel 5,99
+- Test: Normal Aceptado; Log-Normal Rechazado; Pearson Aceptado; Log-Pearson Rechazado; Gumbel Aceptado
+ANOMALÍAS: el texto previo remite a “Tabla 3.3, Tabla 3.4 y Tabla 3.5” y a “Figura 3.4 y Figura 3.5”, pero esta página solo muestra la Tabla 3.3, sin figuras ni gráficos. Los umbrales χ2(0,05) no son idénticos entre columnas (3,84 para Pearson/Log-Pearson frente a 5,99 para Normal/Log-Normal/Gumbel), sin explicación visible de grados de libertad. No hay ejes sin rótulo ni unidades inconsistentes; las unidades son mm en toda la tabla. No se observan coordenadas, fechas adicionales ni límites de referencia distintos del χ2.

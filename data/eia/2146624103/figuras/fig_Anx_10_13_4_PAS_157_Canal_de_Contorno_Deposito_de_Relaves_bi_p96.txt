@@ -1,0 +1,23 @@
+[Figura descrita por modelo de visión: Anx_10.13.4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves.bid.pdf, página 96]
+TIPO: gráfico log-log / diagrama de curvas (gráfico de velocidades admisibles), con tabla de clasificación inferior; no es un diagrama de Stiff/Piper ni un mapa.
+
+TÍTULO Y NÚMERO: “Figura 2.2. Velocidades Máximas Permisibles en Suelos No Cohesivos, MOP, 2018”. En el marco del gráfico se lee también “MANUAL DE CARRETERAS VOL. Nº 3 DISEÑO”, “VELOCIDADES MAXIMAS PERMISIBLES EN SUELOS NO COHESIVOS”, “DATOS U.S.B.R.”, “PROMEDIO DE TAMAÑO DE PARTÍCULAS (mm)” y referencia vertical tipo “3.705(31) A” / “Junio 2002” (parcialmente legible).
+
+EJES, ESCALAS Y UNIDADES:
+- Eje horizontal superior: tamaño de partícula promedio, en mm, escala logarítmica; marcas legibles aproximadamente: 0.001, 0.002, 0.005, 0.01, 0.02, 0.03, 0.05, 0.1, 0.2, 0.3, 0.5, 1, 2, 3, 4, 5, 6, 7, 8, 10, 20, 30, 40, 50, 70, 100.
+- Eje vertical izquierdo y derecho: “VELOCIDADES ADMISIBLES (m/seg)” / velocidad, escala logarítmica; marcas legibles aproximadamente 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.8, 1, 2, 3, 4, 5, 6, 8, 10, 20, 30. Los paneles izquierdo y derecho repiten la misma escala vertical.
+- Eje horizontal inferior: “VALORES DE TAMIZ STANDARD (USA)”, con valores numéricos pequeños parcialmente legibles (p. ej. 400, 270, 200, 140, 100, 70, 60, 50, 40, 30, 20, 16, 12, 10, 8, 6, 4, 3, 2.5, 2, 1.7, 1.4, 1.1, 0.7); no se aprecia unidad clara.
+- Tabla inferior de clasificación: “ARCILLAS LIMO”, “ARENA”, “GRAVA”, con subcolumnas F/M/G/MG; texto de clasificación: “MF: MUY FINA F: FINA M: MEDIANA G: GRUESA MG: MUY GRUESA”.
+
+LEYENDA Y SÍMBOLOS: no hay leyenda de series; una única curva continua ascendente. Inset pequeño con dos columnas: “COEFICIENTE DE CORRECCION” y “ALTURA DE AGUA (m)”, con valores impresos pero no todos legibles. No hay símbolos de puntos/muestras.
+
+VALORES LEGIBLES:
+- La curva sube de aprox. 0.16–0.18 m/s cerca del extremo izquierdo (tamaño ~0.015–0.02 mm), pasa por aprox. 0.25 m/s hacia ~0.1 mm, aprox. 0.4–0.5 m/s hacia ~0.4–0.5 mm, aprox. 0.6 m/s hacia ~1 mm, aprox. 0.8–1.0 m/s hacia ~5–8 mm, y alcanza aprox. 2.5 m/s cerca de 100 mm. Valores aproximados por lectura gráfica.
+- Texto bajo la figura: menciona “fuerza tractriz permisible”, “el USBR ha realizado experimentos…”, “Figura 2.3”, “kg/m²”, “0,8 veces el diámetro de la partícula (en cm)” y “25% del material en peso”.
+
+ANOMALÍAS:
+- El texto inferior cita “Figura 2.3” para fuerza tractriz, mientras que la figura mostrada es “Figura 2.2” y corresponde a velocidades máximas permisibles; no hay coincidencia directa de número de figura.
+- No se aprecia una norma, límite de referencia o línea de tolerancia sobre la curva; solo la curva y la malla logarítmica.
+- Los valores de tamiz inferior y algunos números del inset son parcialmente ilegibles; no deben usarse como datos exactos.
+- La página incluye pie con “www.icass.cl” y número “14”; el gráfico usa unidades mm y m/seg, mientras el texto cita kg/m² y cm, sin conversión explícita en la figura.
+- No se observan puntos de datos individuales; es una curva continua, no una serie de muestras.

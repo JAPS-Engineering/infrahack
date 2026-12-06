@@ -1,0 +1,28 @@
+[Figura descrita por modelo de visión: 7e6_Anx_10.4_PAS136.bid.pdf, página 39]
+TIPO: tabla en imagen (esquema de columna estratigráfica / “Schematic Drill Log”), con una columna lateral de unidades hidrogeológicas.
+
+TÍTULO Y NÚMERO: “Figura N° 2.5.15 Unidades Hidrogeológicas Definidas para el Área Mina”. Encabezado de página: “COMPAÑÍA MINERA ARQUEROS S.A.” / “INERCO”. Pie: “Anexo N°10.4 Permiso Sectorial Ambiental N°136 - Botadero Sur y Stock Pile / Estudio de Impacto Ambiental / Proyecto Minero Arqueros”, página 37. Fuente citada: “Modelo Hidrogeológico Mina. Proyecto Minero Arqueros. ICASS, 2019. Para mayores detalles revisar Apéndice C.”
+
+EJES, ESCALAS Y UNIDADES: No hay ejes cartesianos. La columna izquierda muestra “Depth (m)” con marcas legibles 0, 50, 100, 150, 200, 250, 300, 350, 400 y 450 (metros, profundidad). La tabla tiene columnas: “Lith Unit”, “Column”, “Sub-unit”, “Thickness (m)”, “Lithology”, “Description”, y una columna externa “Unidad Hidrogeológica”. La columna de espesor usa unidades en metros (m), con rangos. La columna de profundidad es única (izquierda); no hay eje derecho ni escalas distintas entre paneles. La columna de unidades hidrogeológicas no tiene escala numérica propia.
+
+LEYENDA Y SÍMBOLOS: No hay leyenda explícita de colores para la columna litológica (colores magenta, morado, verde, azul, etc., sin clave). Las subunidades se identifican por códigos (B0, B1 a/b, B2, B3, B4 t/u/v/w/x/y1/y2/y3/z). En la columna derecha, UH-1 (fondo verde) y UH-2 (fondo naranja). “Lith Unit” incluye B0, B1, B2, B3, B4.
+
+VALORES LEGIBLES:
+- UH-1: “Unidad Hidrogeológica de Baja Permeabilidad en Roca Fracturada”, Espesor 135-490 m.
+- UH-2: “Basamento Hidrogeológico”, Espesor 65-100 m.
+- B4 t: 35 ->75; basalt lava.
+- B4 u: 18 -100; volcanic conglomerate - sandstone / tuff; descripción “various texture and clast, generally low magnetic susceptibility”.
+- B4 v: 0 -19; basalt lava; “commonly coarse olivine phenocryst”.
+- B4 w: 0 -26; volcanic conglomerate - sandstone; “high magnetic susceptibility”.
+- B4 x: 0 -43; basaltic andesite lava; “abundant plagioclase phenocryst (<3mm)”.
+- B4 y1: 14 -50; basalt lava; “aphyric (olivine<1mm)”.
+- B4 y2: 0 -31; basalt lava; “olivine phenocryst >1mm”.
+- B4 y3: 12 -33; basalt lava; “olivine<1mm, coarse grained matrix”.
+- B4 z: 6 -28; volcanic sandstone / mudstone / conglomerate; “commonly hematite-rich”.
+- B3: 23 -47; ocoite lava; “plagioclase phenocryst ~10mm, partly strong chlorite-K-feldspar alteration”.
+- B2: 27 -41; calcareous sedimentary rocks; “see detailed table”.
+- B1 a: >21 ->46; ocoite lava; “similar to B3, plagioclase phenocryst <10mm”.
+- B1 b: 42 -50; basaltic andesite lava; “similar to B1a, plagioclase phenocryst <5mm”.
+- En la parte superior (profundidad ~0-40 m): volcanic conglomerate - sandstone / tuff; basalt lava; volcanic conglomerate - sandstone / tuff (sin espesor ni subunidad legible). En la base (B0, ~450 m): columna con estratos amarillo/marrón/morado, sin subunidad, espesor ni litología legible.
+
+ANOMALÍAS: El texto de UH-1 se rompe en líneas (“Unidad Hidrogeológica s de Baja Permeabilidad”), lo que sugiere ajuste tipográfico, no un dato distinto. Los rangos de espesor son inconsistentes entre sí y con la profundidad: p. ej. B4 t “35 ->75”, B1 a “>21 ->46” (notación “->” ambigua), y algunos valores “0 -19”, “0 -26”, “0 -31”, “0 -43” sugieren espesor nulo inferior, poco plausible como rango de espesor. Hay subunidades sin espesor (tramos superiores y B0). La columna derecha UH-1 abarca visualmente desde la superficie hasta ~280 m y UH-2 desde ~280 m hacia abajo, pero los espesores citados (135-490 m y 65-100 m) no se reconcilian con esa división visual ni con la escala de profundidad. No hay coordenadas, fechas ni límites de referencia/norma. No hay leyenda de colores. El encabezado “Schematic Drill Log” y “Arqueros Project” están en inglés mientras el resto del documento está en español.

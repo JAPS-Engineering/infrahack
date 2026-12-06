@@ -1,0 +1,14 @@
+[Figura descrita por modelo de visión: Anx_10.13.4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves.bid.pdf, página 69]
+TIPO: serie de tiempo / gráfico de líneas multipanel (cinco subgráficos), no diagrama de Stiff/Piper/mapa.
+TÍTULO Y NÚMERO: “Figura 3.11. Caudales máximos estimados por distintos métodos y periodo de retorno en las cuencas aportantes: ACT7 hasta ACT11”. Página con pie “www.icass.cl” y número “26”.
+EJES, ESCALAS Y UNIDADES:
+- Cada panel tiene eje x común: periodos de retorno etiquetados “T=2”, “T=5”, “T=10”, “T=20”, “T=50”, “T=100”; no se ve rótulo de unidad para x.
+- Eje y de cada panel: “Caudal (m3/s)” (m³/s). Escalas distintas por panel:
+  - Subcuenca ACT7: aprox. 0,00 a 1,40, paso 0,20.
+  - Subcuenca ACT10: aprox. 0,00 a 2,00, paso 0,20.
+  - Subcuenca ACT8: aprox. 0,00 a 1,60, paso 0,20.
+  - Subcuenca ACT11: aprox. 0,00 a 1,60, paso 0,20.
+  - Subcuenca ACT9: aprox. 0,00/1,00 a 8,00, paso 1,00.
+LEYENDA Y SÍMBOLOS: líneas con marcadores circulares; leyenda visible con entradas tipo “Método Racional”, “DGA (DGA-AC) Med”, “DGA (Venni y King Modificado)”, “DGA (DGA-AC) Min”, “DGA (DGA-AC) Max” y otra entrada “DGA (DGA-AC) Med” en gris. Colores pequeños/difíciles de distinguir con precisión; no se puede verificar con seguridad si hay duplicación o confusión entre “Med”.
+VALORES LEGIBLES: solo ticks y tendencias, no tabla de datos. En todos los paneles la serie “Método Racional” es la superior y crece con T: ACT7 desde ~0,25 en T=2 hasta ~1,30 en T=100; ACT10 desde ~0,40 hasta ~1,85; ACT8 desde ~0,30 hasta ~1,50; ACT11 desde ~0,30 hasta ~1,45; ACT9 desde ~1,50 hasta ~7,30. Las series DGA/Venni y King Modificado quedan mucho más bajas: en ACT7/ACT8/ACT11 terminan aproximadamente en ~0,45–0,70 según serie; en ACT10 en ~0,30–0,55; en ACT9 en ~1,70–2,40. Valores exactos de puntos no son legibles.
+ANOMALÍAS: escalas y rangos del eje y difieren entre paneles (ACT9 llega a 8,00 m³/s; los demás a 1,40–2,00 m³/s), lo que dificulta comparar visualmente sin normalizar; no hay rótulo de unidad para el eje x; no se aprecia línea de referencia, norma, límite de diseño ni umbral; la leyenda parece repetir “DGA (DGA-AC) Med” con entradas ambiguas; la página remite a “Tabla 3.20” para T=100 años, pero esa tabla no aparece en la imagen; la resolución hace ilegibles los valores puntuales exactos y algunas etiquetas finas.

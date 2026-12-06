@@ -1,0 +1,4848 @@
+{
+  "proyecto": "Proyecto Minero Arqueros",
+  "organismo": "SERNAGEOMIN",
+  "ronda": 1,
+  "fuentes": {
+    "r1": "real/SERNAGEOMIN_r1_2020-04-25-43_oficio.txt",
+    "filas": "real/SERNAGEOMIN_r1_filas.jsonl",
+    "r2": "real/SERNAGEOMIN_r2_2020-04-25-68_oficio.txt",
+    "r3": null,
+    "consolidado": "oficio_simulado.jsonl",
+    "oficio_md": "oficio_simulado.md",
+    "bruto": "sim/verificado.jsonl",
+    "eia": "eia/"
+  },
+  "metodologia": [
+    "Se leyeron los 71 resúmenes y el oficio R1 completo, el oficio R2, las 63 C y las 364 observaciones brutas; la verdad de referencia para cobertura es el oficio real y las filas según su orden.",
+    "Completa = mismo problema, componente/obra y finalidad de solicitud, incluidos los subpedidos materiales; no se exige igualdad de redacción. Parcial = problema técnico relacionado en el mismo componente o subpedido material no cubierto; compartir vocabulario, PAS o infraestructura sin el mismo problema no basta. No = no hay equivalencia defendible. Una R puede cubrirse entre varias C y una C puede cubrir varias R; cada R se suma una vez.",
+    "Se valoró de forma independiente el texto bruto, no solo los ids de origen, incluso los brutos descartados. Las justificaciones indican las diferencias cuando existen; en esta prueba no se encontró cambio de grado, aunque se perdieron detalles. Para evitar colisión del campo id G-1, etc., se identifica bruto por grupo+n, conforme ids_origen, excepto GPAS-n que ya es único.",
+    "Clasificación C exclusiva por unidad consolidada (no por subliterales): acierto_r1 cuando contiene una solicitud sustantivamente coincidente, aunque la R compuesta resulte parcial; anticipa_posterior cuando no hay un acierto R1 específico y coincide materialmente con un requerimiento nuevo de ronda posterior; valida_no_levantada cuando no hay esa coincidencia central pero hay defecto o brecha plausible específicamente verificable y pertinente a seguridad/geología/estabilidad minera; fuera_de_competencia cuando predomina materia de otro órgano sin nexo minero suficiente o pide resolver aplicabilidad de PAS ajeno; dudosa si no es verificable o la inferencia no sostiene la solicitud. Los enlaces R1 parciales accesorios en C válidas no se convierten automáticamente en acierto. R2 reiteraciones no son anticipaciones nuevas.",
+    "La precisión útil mide C con al menos un núcleo útil y no permite inferir que cada subsolicitud sea correcta. Se admiten observaciones de incidencia geotécnica/hidrogeológica sobre obras de PAS155–157 cuando expresamente limitadas a estabilidad de faena, no a otorgar permiso ajeno. Juicio de competencia para la prueba, no dictamen normativo.",
+    "Se hizo búsqueda independiente de citas de C en archivos EIA mencionados, normalizando solo espacios; las citas seleccionadas incluyen ruta y línea del texto extraído. Una cita no prueba automáticamente la inferencia; se explica el contraste por C. Las figuras son transcripciones automáticas, no inspección visual original. No se concluye ausencia de un documento del expediente real por falta en corpus. Porcentaje en escala 0–100, redondeado a 2 decimales."
+  ],
+  "observaciones_segmentacion": [
+    "La unidad de evaluación es la fila JSONL en orden, no el número reiniciado del oficio. Se contrastó con ORD. 3276/2020 firmado en diciembre de 2020; ronda 2 ORD. 0283/2022, enero de 2022. No se aportó ronda 3.",
+    "R8 y R11 repiten la petición de área y escala en dos secciones del oficio; R37 y R51 repiten revancha 1/5 m, aunque R51 añade operacional/final. Se conservan como filas distintas (no deduplicar el denominador).",
+    "R18–R21 separan correctamente los cuatro tramos/obras del literal LB 3g; el oficio repite el índice i) en el cuarto subliteral (camino acceso borde), normalizado a iv en R21. R24 aglutina dos fuentes bibliográficas de la misma petición.",
+    "R38, R39, R43, R46, R52, R53, R56, R63 y R64 contienen varios subpedidos oficiales en una fila (p. ej. R53 seis literales, R39 tres, R43 cuatro). Se exige satisfacerlos todos para completa; parciales aunque cubra uno muy bien. R43 resumen no explicita sitios arqueológicos pero sí el oficio; R63 incluye condiciones sectoriales, trazabilidad y monitoreo operación-cierre no íntegramente recogidas en el resumen.",
+    "R41 conserva la cifra escrita 19,11 m3 del oficio, aunque por contexto de capacidad parece 19,11 millones de m³; la exigencia inequívoca es explicar 1.879 m³ adicionales. No se corrige ni altera la referencia.",
+    "R35 menciona PAS 135 en el oficio original aunque pas y cita recortada no lo indiquen; se incluye en cobertura PAS. No se cuenta R36: solo DS 72/132. PAS135/136/137 son 29 filas de sección PAS más ese vínculo explícito.",
+    "El extracto de R31 no es una mera petición del respaldo de caudales: pide ambos anexos conceptuales 4.9/4.10. El capítulo 4 usa el número 4.9 para un informe de agua interceptada de mina, confundiendo nomenclatura; no hay crédito completo por C21. El corpus posee material hidrogeológico incorporado en otros archivos, lo que no prueba que los anexos originales estuvieran presentados.",
+    "En R30 el resumen dice reconozca/descargue; el original pide reconocer o descartar. Se juzgó según el texto del oficio. Los ordinales de ambas rondas se interpretaron con su sección."
+  ],
+  "metricas_estandar": {
+    "n_real": 71,
+    "n_sim": 63,
+    "completas": 9,
+    "parciales": 38,
+    "no": 24,
+    "cobertura_ponderada": 39.44,
+    "precision_util": 96.83,
+    "cobertura_pas": 35.0,
+    "r_cubiertas_por_figuras": 0
+  },
+  "metricas_bruto": {
+    "n_real": 71,
+    "completas": 9,
+    "parciales": 38,
+    "no": 24,
+    "cobertura_ponderada": 39.44,
+    "n_bruto": 364
+  },
+  "clasificacion_c": {
+    "valida_no_levantada": 44,
+    "acierto_r1": 16,
+    "anticipa_posterior": 1,
+    "fuera_de_competencia": 2,
+    "dudosa": 0
+  },
+  "temas": [
+    {
+      "tema": "Descripción, registros y dato freático",
+      "ids": [
+        "R1",
+        "R2"
+      ],
+      "consolidado": {
+        "n_real": 2,
+        "completas": 0,
+        "parciales": 0,
+        "no": 2,
+        "cobertura_ponderada": 0.0
+      },
+      "bruto": {
+        "n_real": 2,
+        "completas": 0,
+        "parciales": 0,
+        "no": 2,
+        "cobertura_ponderada": 0.0
+      }
+    },
+    {
+      "tema": "Área de influencia y cartografía geológica/geomorfológica",
+      "ids": [
+        "R3",
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8",
+        "R9",
+        "R10",
+        "R11",
+        "R17",
+        "R27"
+      ],
+      "consolidado": {
+        "n_real": 11,
+        "completas": 0,
+        "parciales": 9,
+        "no": 2,
+        "cobertura_ponderada": 40.91
+      },
+      "bruto": {
+        "n_real": 11,
+        "completas": 0,
+        "parciales": 9,
+        "no": 2,
+        "cobertura_ponderada": 40.91
+      }
+    },
+    {
+      "tema": "Peligros geológicos y exposición de obras",
+      "ids": [
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16",
+        "R18",
+        "R19",
+        "R20",
+        "R21",
+        "R22",
+        "R23",
+        "R24",
+        "R25",
+        "R26",
+        "R28",
+        "R29",
+        "R30"
+      ],
+      "consolidado": {
+        "n_real": 17,
+        "completas": 5,
+        "parciales": 9,
+        "no": 3,
+        "cobertura_ponderada": 55.88
+      },
+      "bruto": {
+        "n_real": 17,
+        "completas": 5,
+        "parciales": 9,
+        "no": 3,
+        "cobertura_ponderada": 55.88
+      }
+    },
+    {
+      "tema": "Hidrogeología y vertientes",
+      "ids": [
+        "R31",
+        "R32",
+        "R33",
+        "R34",
+        "R39",
+        "R40",
+        "R48"
+      ],
+      "consolidado": {
+        "n_real": 7,
+        "completas": 0,
+        "parciales": 5,
+        "no": 2,
+        "cobertura_ponderada": 35.71
+      },
+      "bruto": {
+        "n_real": 7,
+        "completas": 0,
+        "parciales": 5,
+        "no": 2,
+        "cobertura_ponderada": 35.71
+      }
+    },
+    {
+      "tema": "Normativa minera",
+      "ids": [
+        "R35",
+        "R36"
+      ],
+      "consolidado": {
+        "n_real": 2,
+        "completas": 0,
+        "parciales": 0,
+        "no": 2,
+        "cobertura_ponderada": 0.0
+      },
+      "bruto": {
+        "n_real": 2,
+        "completas": 0,
+        "parciales": 0,
+        "no": 2,
+        "cobertura_ponderada": 0.0
+      }
+    },
+    {
+      "tema": "PAS 135: diseño, operación y emplazamiento",
+      "ids": [
+        "R37",
+        "R38",
+        "R41",
+        "R42",
+        "R43",
+        "R44",
+        "R45",
+        "R46",
+        "R47",
+        "R49",
+        "R50",
+        "R51",
+        "R52",
+        "R54"
+      ],
+      "consolidado": {
+        "n_real": 14,
+        "completas": 2,
+        "parciales": 5,
+        "no": 7,
+        "cobertura_ponderada": 32.14
+      },
+      "bruto": {
+        "n_real": 14,
+        "completas": 2,
+        "parciales": 5,
+        "no": 7,
+        "cobertura_ponderada": 32.14
+      }
+    },
+    {
+      "tema": "PAS 136: botaderos y acopios",
+      "ids": [
+        "R55",
+        "R56",
+        "R57",
+        "R58",
+        "R59",
+        "R60",
+        "R61",
+        "R62"
+      ],
+      "consolidado": {
+        "n_real": 8,
+        "completas": 0,
+        "parciales": 5,
+        "no": 3,
+        "cobertura_ponderada": 31.25
+      },
+      "bruto": {
+        "n_real": 8,
+        "completas": 0,
+        "parciales": 5,
+        "no": 3,
+        "cobertura_ponderada": 31.25
+      }
+    },
+    {
+      "tema": "PAS 137: cierre y seguimiento",
+      "ids": [
+        "R63",
+        "R64",
+        "R65"
+      ],
+      "consolidado": {
+        "n_real": 3,
+        "completas": 1,
+        "parciales": 2,
+        "no": 0,
+        "cobertura_ponderada": 66.67
+      },
+      "bruto": {
+        "n_real": 3,
+        "completas": 1,
+        "parciales": 2,
+        "no": 0,
+        "cobertura_ponderada": 66.67
+      }
+    },
+    {
+      "tema": "Contingencias y emergencias",
+      "ids": [
+        "R53",
+        "R66",
+        "R67",
+        "R68",
+        "R69",
+        "R70",
+        "R71"
+      ],
+      "consolidado": {
+        "n_real": 7,
+        "completas": 1,
+        "parciales": 3,
+        "no": 3,
+        "cobertura_ponderada": 35.71
+      },
+      "bruto": {
+        "n_real": 7,
+        "completas": 1,
+        "parciales": 3,
+        "no": 3,
+        "cobertura_ponderada": 35.71
+      }
+    }
+  ],
+  "detalle_pas": {
+    "ids": [
+      "R35",
+      "R37",
+      "R38",
+      "R39",
+      "R40",
+      "R41",
+      "R42",
+      "R43",
+      "R44",
+      "R45",
+      "R46",
+      "R47",
+      "R48",
+      "R49",
+      "R50",
+      "R51",
+      "R52",
+      "R53",
+      "R54",
+      "R55",
+      "R56",
+      "R57",
+      "R58",
+      "R59",
+      "R60",
+      "R61",
+      "R62",
+      "R63",
+      "R64",
+      "R65"
+    ],
+    "consolidado": {
+      "n_real": 30,
+      "completas": 3,
+      "parciales": 15,
+      "no": 12,
+      "cobertura_ponderada": 35.0
+    },
+    "bruto": {
+      "n_real": 30,
+      "completas": 3,
+      "parciales": 15,
+      "no": 12,
+      "cobertura_ponderada": 35.0
+    },
+    "por_permiso": {
+      "135": {
+        "consolidado": {
+          "n_real": 19,
+          "completas": 2,
+          "parciales": 8,
+          "no": 9,
+          "cobertura_ponderada": 31.58
+        },
+        "bruto": {
+          "n_real": 19,
+          "completas": 2,
+          "parciales": 8,
+          "no": 9,
+          "cobertura_ponderada": 31.58
+        }
+      },
+      "136": {
+        "consolidado": {
+          "n_real": 8,
+          "completas": 0,
+          "parciales": 5,
+          "no": 3,
+          "cobertura_ponderada": 31.25
+        },
+        "bruto": {
+          "n_real": 8,
+          "completas": 0,
+          "parciales": 5,
+          "no": 3,
+          "cobertura_ponderada": 31.25
+        }
+      },
+      "137": {
+        "consolidado": {
+          "n_real": 3,
+          "completas": 1,
+          "parciales": 2,
+          "no": 0,
+          "cobertura_ponderada": 66.67
+        },
+        "bruto": {
+          "n_real": 3,
+          "completas": 1,
+          "parciales": 2,
+          "no": 0,
+          "cobertura_ponderada": 66.67
+        }
+      }
+    },
+    "solo_capitulo_pas": {
+      "n_real": 29,
+      "completas": 3,
+      "parciales": 15,
+      "no": 11,
+      "cobertura_ponderada": 36.21
+    }
+  },
+  "aporte_figuras": {
+    "consolidado_con_evidencia_fig": [
+      "C3",
+      "C58"
+    ],
+    "bruto_con_evidencia_fig": [
+      "G_PAS_2-8",
+      "G_PAS_6-18",
+      "G_descripcion_1-12",
+      "G_descripcion_1-14",
+      "G_impactos_1-18",
+      "G_linea_base_1-17",
+      "G_linea_base_3-12"
+    ],
+    "r_cubiertas_consolidado": [],
+    "r_cubiertas_bruto": [],
+    "criterio": "R con detección completa o parcial atribuible a una observación cuyo soporte incluye fig_*.txt; no alcanza que se cite una figura por número ni que el asunto de figura sea ajeno a R.",
+    "nota": "C3 y C58 se apoyan en figuras de piscina de decantación y captación P-3; no son R. G_linea_base_3-12 (omitida) contrasta datum/legibilidad en mapas hidrológicos, no en mapa de pendientes/riesgos R27; por tanto no cuenta."
+  },
+  "consolidacion": {
+    "n_bruto": 364,
+    "n_con_origen_en_c": 330,
+    "n_omitidos": 34,
+    "ids_omitidos": [
+      "G_PAS_3-10",
+      "G_PAS_3-12",
+      "G_PAS_3-8",
+      "G_PAS_3-9",
+      "G_PAS_5-5",
+      "G_PAS_6-18",
+      "G_PAS_6-9",
+      "G_PAS_7-1",
+      "G_PAS_7-10",
+      "G_PAS_7-2",
+      "G_PAS_7-3",
+      "G_PAS_7-9",
+      "G_descripcion_1-10",
+      "G_descripcion_1-14",
+      "G_descripcion_1-9",
+      "G_impactos_1-18",
+      "G_impactos_1-19",
+      "G_impactos_2-16",
+      "G_linea_base_1-11",
+      "G_linea_base_1-13",
+      "G_linea_base_1-14",
+      "G_linea_base_1-17",
+      "G_linea_base_2-3",
+      "G_linea_base_2-4",
+      "G_linea_base_3-11",
+      "G_linea_base_3-12",
+      "G_linea_base_3-14",
+      "G_linea_base_3-15",
+      "G_linea_base_4-12",
+      "G_linea_base_4-19",
+      "G_linea_base_4-20",
+      "G_linea_base_4-3",
+      "G_linea_base_4-4",
+      "G_linea_base_4-9"
+    ],
+    "r_con_perdida_de_grado": [],
+    "matriz_transicion": {
+      "completa": {
+        "completa": 9,
+        "parcial": 0,
+        "no": 0
+      },
+      "parcial": {
+        "completa": 0,
+        "parcial": 38,
+        "no": 0
+      },
+      "no": {
+        "completa": 0,
+        "parcial": 0,
+        "no": 24
+      }
+    }
+  },
+  "mapeo_r": [
+    {
+      "id": "R1",
+      "num_obs": "1",
+      "capitulo_icsara": "descripcion_proyecto",
+      "tema": "Descripción, registros y dato freático",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Llevar registro y medios de verificación de capacitaciones e inducciones ambientales y de seguridad minera, y de obras cubiertas en operación y cierre.",
+      "consolidado": {
+        "estado": "no",
+        "ids": []
+      },
+      "bruto": {
+        "estado": "no",
+        "ids": []
+      },
+      "justificacion": "No pide registros de capacitaciones, inducciones ni obras cubiertas a disposición de la autoridad."
+    },
+    {
+      "id": "R2",
+      "num_obs": "2",
+      "capitulo_icsara": "descripcion_proyecto",
+      "tema": "Descripción, registros y dato freático",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Aclarar el valor del nivel freático en el Cuadro N°2.4.1 para la componente hidrogeología.",
+      "consolidado": {
+        "estado": "no",
+        "ids": []
+      },
+      "bruto": {
+        "estado": "no",
+        "ids": []
+      },
+      "justificacion": "No identifica el valor omitido en la frase «a metros de profundidad» del Cuadro 2.4.1."
+    },
+    {
+      "id": "R3",
+      "num_obs": "AI-1",
+      "capitulo_icsara": "area_influencia",
+      "tema": "Área de influencia y cartografía geológica/geomorfológica",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Modificar o justificar el área de influencia de geología, geomorfología y peligros incluyendo las cuencas que contienen las obras.",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C4"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "G_descripcion_3-4",
+          "G_descripcion_3-5",
+          "G_linea_base_4-16"
+        ]
+      },
+      "justificacion": "Amplía geología, geomorfología y riesgos a laderas/cuencas y otras obras; no exige delimitar las tres componentes por subsubcuencas o justificar su exclusión."
+    },
+    {
+      "id": "R4",
+      "num_obs": "AI-2",
+      "capitulo_icsara": "area_influencia",
+      "tema": "Área de influencia y cartografía geológica/geomorfológica",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Aclarar base topográfica disponible y definir escala de trabajo 1:20.000 para mapas geológico, geomorfológico y de remociones en masa.",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C7"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "G_linea_base_4-14",
+          "G_linea_base_5-19",
+          "G_linea_base_4-13"
+        ]
+      },
+      "justificacion": "Pide origen y resolución del MDE y cartografía de detalle, pero no escala común 1:20.000 o equivalente para los tres mapas."
+    },
+    {
+      "id": "R5",
+      "num_obs": "LB-geo-1a",
+      "capitulo_icsara": "linea_base",
+      "tema": "Área de influencia y cartografía geológica/geomorfológica",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Ajustar mapa geológico a escala 1:20.000 y caracterizar la componente para el área de influencia definida.",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C7",
+          "C4"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "G_linea_base_5-19",
+          "G_descripcion_3-4"
+        ]
+      },
+      "justificacion": "Pide mapa geológico local y ampliar el área, no escala 1:20.000 o similar ni toda el área definida por cuencas."
+    },
+    {
+      "id": "R6",
+      "num_obs": "LB-geo-1b",
+      "capitulo_icsara": "linea_base",
+      "tema": "Área de influencia y cartografía geológica/geomorfológica",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Indicar escala de ajuste cartográfico de la figura 3.1.6.3 o precisar que corresponde al Mapa Geológico de Chile 1:1.000.000 sin modificaciones.",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C7"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "G_linea_base_5-19"
+        ]
+      },
+      "justificacion": "Detecta insuficiencia del mapa 1:1.000.000, pero no pide aclarar ajuste cartográfico y escala de mapeo de Figura 3.1.6.3."
+    },
+    {
+      "id": "R7",
+      "num_obs": "LB-geo-1c",
+      "capitulo_icsara": "linea_base",
+      "tema": "Área de influencia y cartografía geológica/geomorfológica",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Aclarar si el área relaves es la misma que área relaves espesados y dar homogeneidad al término.",
+      "consolidado": {
+        "estado": "no",
+        "ids": []
+      },
+      "bruto": {
+        "estado": "no",
+        "ids": []
+      },
+      "justificacion": "No detecta equivalencia terminológica área Relaves/Relaves espesados del marco geológico."
+    },
+    {
+      "id": "R8",
+      "num_obs": "LB-geo-1d",
+      "capitulo_icsara": "linea_base",
+      "tema": "Área de influencia y cartografía geológica/geomorfológica",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Indicar escala de trabajo y área de influencia de geología, geomorfología y riesgos.",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C4",
+          "C7",
+          "C8"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "G_descripcion_3-4",
+          "G_descripcion_3-5",
+          "G_linea_base_4-16",
+          "G_linea_base_5-19",
+          "G_linea_base_4-13",
+          "G_linea_base_5-23"
+        ]
+      },
+      "justificacion": "Amplía límites y pide detalle, sin declarar escala y área de influencia homologadas para las tres componentes."
+    },
+    {
+      "id": "R9",
+      "num_obs": "LB-geom-2a",
+      "capitulo_icsara": "linea_base",
+      "tema": "Área de influencia y cartografía geológica/geomorfológica",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Ajustar mapa geomorfológico a escala 1:20.000 y caracterizar la componente para el área de influencia.",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C7"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "G_linea_base_4-13"
+        ]
+      },
+      "justificacion": "Pide mapa geomorfológico local, sin explicitar escala 1:20.000 o equivalente ni toda el área por cuencas."
+    },
+    {
+      "id": "R10",
+      "num_obs": "LB-geom-2b",
+      "capitulo_icsara": "linea_base",
+      "tema": "Área de influencia y cartografía geológica/geomorfológica",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Diferenciar unidades de roca y depósitos no consolidados asociados a quebradas y conos de detritos en el mapa geomorfológico.",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C7"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "G_linea_base_4-13"
+        ]
+      },
+      "justificacion": "Distingue laderas, fondos de quebrada, depósitos aluviales/coluviales y terrazas; no exige separar roca y depósitos no consolidados/conos de detritos dentro de Cordillera Andina."
+    },
+    {
+      "id": "R11",
+      "num_obs": "LB-geom-2c",
+      "capitulo_icsara": "linea_base",
+      "tema": "Área de influencia y cartografía geológica/geomorfológica",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Indicar escala de trabajo y área de influencia de geología, geomorfología y riesgos.",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C4",
+          "C7",
+          "C8"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "G_descripcion_3-4",
+          "G_descripcion_3-5",
+          "G_linea_base_4-16",
+          "G_linea_base_5-19",
+          "G_linea_base_4-13",
+          "G_linea_base_5-23"
+        ]
+      },
+      "justificacion": "Reiteración de R8 en geomorfología; falta escala declarada común y área completa."
+    },
+    {
+      "id": "R12",
+      "num_obs": "LB-ris-3a",
+      "capitulo_icsara": "linea_base",
+      "tema": "Peligros geológicos y exposición de obras",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Aclarar la escala de análisis para cada peligro en la línea base de riesgos geológicos y geomorfológicos.",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C8"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "G_linea_base_5-23"
+        ]
+      },
+      "justificacion": "Pide mapa de remociones a escala adecuada, no aclarar la escala de análisis usada para cada peligro geológico."
+    },
+    {
+      "id": "R13",
+      "num_obs": "LB-ris-3b",
+      "capitulo_icsara": "linea_base",
+      "tema": "Peligros geológicos y exposición de obras",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Incluir el área de influencia en el análisis de remoción en masa y aclarar escala de trabajo y área de influencia.",
+      "consolidado": {
+        "estado": "completa",
+        "ids": [
+          "C4",
+          "C8"
+        ]
+      },
+      "bruto": {
+        "estado": "completa",
+        "ids": [
+          "G_descripcion_3-5",
+          "G_linea_base_5-23"
+        ]
+      },
+      "justificacion": "Incluye cuencas, origen, tránsito y alcance de peligros y zonas aguas abajo; exige mapa local de todas las obras."
+    },
+    {
+      "id": "R14",
+      "num_obs": "LB-ris-3c",
+      "capitulo_icsara": "linea_base",
+      "tema": "Peligros geológicos y exposición de obras",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Ampliar la información con descripción correcta de los peligros geológicos que afectan la zona (movimientos en masa, reptaciones, coluvios, desprendimientos, etc.).",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C8",
+          "C7"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "G_linea_base_5-23",
+          "G_linea_base_4-13"
+        ]
+      },
+      "justificacion": "Amplía a flujos, deslizamientos y caída de bloques; no cubre repertorio de reptaciones, mantos/corredores de coluvios, escombros de falda y derrumbes."
+    },
+    {
+      "id": "R15",
+      "num_obs": "LB-ris-3d",
+      "capitulo_icsara": "linea_base",
+      "tema": "Peligros geológicos y exposición de obras",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Describir y analizar por separado los peligros de procesos de ladera y flujos de barro y/o detritos (aluviones).",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C8"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "G_linea_base_5-23",
+          "G_linea_base_3-13"
+        ]
+      },
+      "justificacion": "Distingue tipos de remoción y flujo detrítico frente a crecida líquida, no exige análisis separados de ladera y flujo de barro/detritos."
+    },
+    {
+      "id": "R16",
+      "num_obs": "LB-ris-3e",
+      "capitulo_icsara": "linea_base",
+      "tema": "Peligros geológicos y exposición de obras",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Actualizar y complementar el catastro de flujos de barro/detritos con eventos recientes (mayo 2017 o anteriores).",
+      "consolidado": {
+        "estado": "no",
+        "ids": []
+      },
+      "bruto": {
+        "estado": "no",
+        "ids": []
+      },
+      "justificacion": "Ampliar análisis centrado en marzo de 2015 no equivale a actualizar el catastro histórico con mayo de 2017 u otros eventos."
+    },
+    {
+      "id": "R17",
+      "num_obs": "LB-ris-3f",
+      "capitulo_icsara": "linea_base",
+      "tema": "Área de influencia y cartografía geológica/geomorfológica",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Indicar la base topográfica para calcular la pendiente en la figura 3.1.7.14 y señalar la pendiente en grados.",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C7"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "G_linea_base_4-14"
+        ]
+      },
+      "justificacion": "Identifica Figura 3.1.7.14 y pide base topográfica/MDE y cálculo; omite expresar pendientes en grados tanto en figura como en texto."
+    },
+    {
+      "id": "R18",
+      "num_obs": "LB-ris-3g-i",
+      "capitulo_icsara": "linea_base",
+      "tema": "Peligros geológicos y exposición de obras",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Analizar y aclarar si el relaveducto atraviesa zonas expuestas a peligro de flujo de detritos.",
+      "consolidado": {
+        "estado": "completa",
+        "ids": [
+          "C8"
+        ]
+      },
+      "bruto": {
+        "estado": "completa",
+        "ids": [
+          "G_linea_base_5-23"
+        ]
+      },
+      "justificacion": "Pide identificar generación, tránsito y depósito de flujos de detritos y contrastarlos específicamente con el relaveducto."
+    },
+    {
+      "id": "R19",
+      "num_obs": "LB-ris-3g-ii",
+      "capitulo_icsara": "linea_base",
+      "tema": "Peligros geológicos y exposición de obras",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Analizar e identificar susceptibilidad a flujos de detritos y procesos de ladera en las cuencas de Quebradas Arqueros y San Antonio.",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C4",
+          "C8"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "G_descripcion_3-5",
+          "G_linea_base_5-23"
+        ]
+      },
+      "justificacion": "Amplía áreas y evalúa mina/portales, no individualiza cuencas Arqueros y San Antonio ni los dos procesos requeridos allí."
+    },
+    {
+      "id": "R20",
+      "num_obs": "LB-ris-3g-iii",
+      "capitulo_icsara": "linea_base",
+      "tema": "Peligros geológicos y exposición de obras",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Analizar y aclarar si acueducto y línea de transmisión tienen riesgo de aluvión en quebradas Marquesa, Las Canas y río Elqui.",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C8",
+          "C55"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "G_linea_base_5-24",
+          "G_PAS_3-7"
+        ]
+      },
+      "justificacion": "Evalúa acueducto y LTE frente a crecidas detríticas en Marquesa y atraviesos; no desarrolla explícitamente Las Canas y Elqui para ambas obras."
+    },
+    {
+      "id": "R21",
+      "num_obs": "LB-ris-3g-iv",
+      "capitulo_icsara": "linea_base",
+      "tema": "Peligros geológicos y exposición de obras",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Analizar y aclarar si el camino acceso borde por la quebrada Marquesa tiene susceptibilidad asociada.",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C8",
+          "C56"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "G_linea_base_5-23",
+          "G_PAS_7-4"
+        ]
+      },
+      "justificacion": "Evalúa exposición de caminos y atraviesos, sin individualizar camino acceso borde en el tramo de Marquesa."
+    },
+    {
+      "id": "R22",
+      "num_obs": "LB-ris-3h",
+      "capitulo_icsara": "linea_base",
+      "tema": "Peligros geológicos y exposición de obras",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Desarrollar metodología para evaluar susceptibilidad y peligro de remociones en masa, explicada con base bibliográfica y etapas.",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C8"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "G_linea_base_5-23"
+        ]
+      },
+      "justificacion": "Incluye factores y mapa, pero no metodología reproducible con bibliografía y etapas."
+    },
+    {
+      "id": "R23",
+      "num_obs": "LB-ris-3i",
+      "capitulo_icsara": "linea_base",
+      "tema": "Peligros geológicos y exposición de obras",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Realizar estudios y análisis propios de mayor detalle a escala que permita identificar peligros no visibilizados.",
+      "consolidado": {
+        "estado": "completa",
+        "ids": [
+          "C7",
+          "C8"
+        ]
+      },
+      "bruto": {
+        "estado": "completa",
+        "ids": [
+          "G_linea_base_5-19",
+          "G_linea_base_4-13",
+          "G_linea_base_5-23"
+        ]
+      },
+      "justificacion": "Exige reconocimiento de terreno, cartografía propia de detalle y evaluación local que supera antecedentes bibliográficos/2015."
+    },
+    {
+      "id": "R24",
+      "num_obs": "LB-ris-3j",
+      "capitulo_icsara": "linea_base",
+      "tema": "Peligros geológicos y exposición de obras",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Incorporar referencias bibliográficas Alfaro et al. 2018 y Plan Regulador Intercomunal Provincia de Elqui 2019.",
+      "consolidado": {
+        "estado": "no",
+        "ids": []
+      },
+      "bruto": {
+        "estado": "no",
+        "ids": []
+      },
+      "justificacion": "No solicita referencias específicas Alfaro/Pantoja/Brantt 2018 y PRI Elqui 2019."
+    },
+    {
+      "id": "R25",
+      "num_obs": "LB-ris-3k",
+      "capitulo_icsara": "linea_base",
+      "tema": "Peligros geológicos y exposición de obras",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Analizar y aclarar el riesgo asociado a quebradas Marquesa, Las Canas y río Elqui a escala 1:20.000.",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C8",
+          "C55"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "G_linea_base_5-24",
+          "G_PAS_3-7"
+        ]
+      },
+      "justificacion": "Analiza Marquesa y cruces, no conjuntamente Marquesa, Las Canas y Elqui a 1:20.000."
+    },
+    {
+      "id": "R26",
+      "num_obs": "LB-ris-3l",
+      "capitulo_icsara": "linea_base",
+      "tema": "Peligros geológicos y exposición de obras",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Aclarar y subsanar por estudio detallado los sectores de obras con susceptibilidad Alta de procesos de ladera.",
+      "consolidado": {
+        "estado": "completa",
+        "ids": [
+          "C8"
+        ]
+      },
+      "bruto": {
+        "estado": "completa",
+        "ids": [
+          "G_linea_base_5-23"
+        ]
+      },
+      "justificacion": "Exige estudio detallado de generación/alcance de movimientos de ladera y superposición con todas las obras para identificar y proteger las expuestas."
+    },
+    {
+      "id": "R27",
+      "num_obs": "LB-ris-3m",
+      "capitulo_icsara": "linea_base",
+      "tema": "Área de influencia y cartografía geológica/geomorfológica",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Corregir leyenda de mapas: legible, norte geográfico, escala, coordenadas; corregir leyenda de ráster en mapa de pendientes.",
+      "consolidado": {
+        "estado": "no",
+        "ids": []
+      },
+      "bruto": {
+        "estado": "no",
+        "ids": []
+      },
+      "justificacion": "No detecta leyenda ráster de pendientes ni requisitos de leyenda, norte, escala y coordenadas de mapas de riesgos. G_linea_base_3-12 revisa datum/legibilidad de mapas hidrológicos, no estos mapas."
+    },
+    {
+      "id": "R28",
+      "num_obs": "LB-ris-3n",
+      "capitulo_icsara": "linea_base",
+      "tema": "Peligros geológicos y exposición de obras",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Incorporar mapa de peligro de remociones en masa (procesos de ladera y flujos) a escala 1:20.000.",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C8"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "G_linea_base_5-23"
+        ]
+      },
+      "justificacion": "Pide mapa de susceptibilidad a escala adecuada con tipos de procesos y obras expuestas; no mapa de peligro a 1:20.000."
+    },
+    {
+      "id": "R29",
+      "num_obs": "LB-ris-3o",
+      "capitulo_icsara": "linea_base",
+      "tema": "Peligros geológicos y exposición de obras",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Ampliar y actualizar las conclusiones del capítulo 3.1.8 considerando mayor cantidad de antecedentes y observaciones.",
+      "consolidado": {
+        "estado": "no",
+        "ids": []
+      },
+      "bruto": {
+        "estado": "no",
+        "ids": []
+      },
+      "justificacion": "No exige actualizar conclusiones 3.1.8 con catastro ampliado y referencias; C8c trata el descarte de impactos del capítulo 4."
+    },
+    {
+      "id": "R30",
+      "num_obs": "LB-ris-3p",
+      "capitulo_icsara": "linea_base",
+      "tema": "Peligros geológicos y exposición de obras",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Realizar estudio a escala que reconozca/descargue remociones en masa; incorporar acciones de control en planes de contingencias o explicitado en conclusiones.",
+      "consolidado": {
+        "estado": "completa",
+        "ids": [
+          "C4",
+          "C8",
+          "C26",
+          "C56"
+        ]
+      },
+      "bruto": {
+        "estado": "completa",
+        "ids": [
+          "G_descripcion_3-5",
+          "G_linea_base_5-23",
+          "G_impactos_1-5",
+          "G_medidas_seguimiento-10",
+          "G_PAS_7-11"
+        ]
+      },
+      "justificacion": "Pide identificar remociones en obras y aguas abajo y vincula exposición a protección, contingencias e inspección de caminos/cruces."
+    },
+    {
+      "id": "R31",
+      "num_obs": "LB-hidro-4a",
+      "capitulo_icsara": "linea_base",
+      "tema": "Hidrogeología y vertientes",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Presentar anexos 4.9 y 4.10 Modelo Hidrogeológico Conceptual (Depósito de Relaves y Mina).",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C21"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "G_descripcion_2-10",
+          "G_descripcion_3-12"
+        ]
+      },
+      "justificacion": "C21a pide respaldo del estudio citado como 4.9 para caudales de mina; el bruto pide el informe. No son ambos modelos conceptuales 4.9 relaves y 4.10 mina citados en 3.1.11.3."
+    },
+    {
+      "id": "R32",
+      "num_obs": "LB-hidro-4b",
+      "capitulo_icsara": "linea_base",
+      "tema": "Hidrogeología y vertientes",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Presentar en mapa la distribución de unidades hidrogeológicas y señalar las UH sobre las que se emplaza el depósito de relaves.",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C5",
+          "C11"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "G_linea_base_5-6",
+          "G_linea_base_5-8",
+          "G_linea_base_5-9"
+        ]
+      },
+      "justificacion": "Pide mapas basados en UH, trayectorias y perfiles/ensayos del depósito, no mapa de distribución de todas las UH y superposición explícita de cubeta."
+    },
+    {
+      "id": "R33",
+      "num_obs": "LB-hidro-4c",
+      "capitulo_icsara": "linea_base",
+      "tema": "Hidrogeología y vertientes",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Presentar descripciones litológicas de pozos en depósito de relaves y área de mina (no legibles).",
+      "consolidado": {
+        "estado": "no",
+        "ids": []
+      },
+      "bruto": {
+        "estado": "no",
+        "ids": []
+      },
+      "justificacion": "Intervalos habilitados o perfiles piezométricos no equivalen a entregar descripciones litológicas ilegibles de pozos de ambos sectores."
+    },
+    {
+      "id": "R34",
+      "num_obs": "LB-hidro-4d",
+      "capitulo_icsara": "linea_base",
+      "tema": "Hidrogeología y vertientes",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Indicar a qué corresponden B4, B3, B2 y B1 y si las UH del área mina son correlacionables con las del depósito de relaves.",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C12"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "G_linea_base_5-13",
+          "G_linea_base_5-12"
+        ]
+      },
+      "justificacion": "Plantea correspondencia geológica/hidrogeológica de mina; nombra UH-1 B4/B3/B2 y B1/B5, no define las cuatro unidades ni correlaciona las UH de relaves."
+    },
+    {
+      "id": "R35",
+      "num_obs": "NORM-1",
+      "capitulo_icsara": "normativa",
+      "tema": "Normativa minera",
+      "pas": "135",
+      "menciona_pas": true,
+      "resumen": "Incorporar D.S. 248/2007 Reglamento para Aprobación de Proyectos de Diseño, Construcción, Operación y Cierre de Depósitos de Relaves en capítulo 10.",
+      "consolidado": {
+        "estado": "no",
+        "ids": []
+      },
+      "bruto": {
+        "estado": "no",
+        "ids": []
+      },
+      "justificacion": "No incorpora DS 248/2007 como ficha normativa con sus campos de cumplimiento y vínculo PAS 135."
+    },
+    {
+      "id": "R36",
+      "num_obs": "NORM-2",
+      "capitulo_icsara": "normativa",
+      "tema": "Normativa minera",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Tratar D.S. 132/2002 y D.S. 72/1985 como una sola norma, no por separado.",
+      "consolidado": {
+        "estado": "no",
+        "ids": []
+      },
+      "bruto": {
+        "estado": "no",
+        "ids": []
+      },
+      "justificacion": "No detecta doble tratamiento DS 132/2002 y DS 72/1985 en Cuadros 10.3.66–67."
+    },
+    {
+      "id": "R37",
+      "num_obs": "PASM-1a",
+      "capitulo_icsara": "pas",
+      "tema": "PAS 135: diseño, operación y emplazamiento",
+      "pas": "135",
+      "menciona_pas": true,
+      "resumen": "Aclarar diferencia en revancha mínima operacional (>1 vs 5 m) para el Depósito de Relaves Espesados.",
+      "consolidado": {
+        "estado": "completa",
+        "ids": [
+          "C31"
+        ]
+      },
+      "bruto": {
+        "estado": "completa",
+        "ids": [
+          "GPAS-2",
+          "G_PAS_1-4",
+          "G_descripcion_2-12",
+          "G_medidas_seguimiento-14"
+        ]
+      },
+      "justificacion": "Identifica exactamente revancha mínima operacional 1 vs 5 m y pide aclarar y unificar."
+    },
+    {
+      "id": "R38",
+      "num_obs": "PASM-1b",
+      "capitulo_icsara": "pas",
+      "tema": "PAS 135: diseño, operación y emplazamiento",
+      "pas": "135",
+      "menciona_pas": true,
+      "resumen": "Explicar operación, ubicación y graficar con UTM los sistemas de detección de fugas del relaveducto y acueducto de recirculación.",
+      "consolidado": {
+        "estado": "no",
+        "ids": []
+      },
+      "bruto": {
+        "estado": "no",
+        "ids": []
+      },
+      "justificacion": "Verificar estabilidad y ubicación de atraviesos no explica operación y ubicación UTM de los dos sistemas de detección de fugas."
+    },
+    {
+      "id": "R39",
+      "num_obs": "PASM-1c",
+      "capitulo_icsara": "pas",
+      "tema": "Hidrogeología y vertientes",
+      "pas": "135",
+      "menciona_pas": true,
+      "resumen": "Aclarar/rectificar nombre de 5 vertientes, título Cuadro 2.5.4.2 y periodo de muestreo/representatividad estacional.",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C11",
+          "C13"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "G_PAS_1-11",
+          "G_linea_base_5-7",
+          "G_linea_base_5-17"
+        ]
+      },
+      "justificacion": "Detecta coordenadas de vertientes y pide series estacionales; omite equivalencia VE-A–E/VE-1–5, título duplicado y período de los ocho afloramientos."
+    },
+    {
+      "id": "R40",
+      "num_obs": "PASM-1d",
+      "capitulo_icsara": "pas",
+      "tema": "Hidrogeología y vertientes",
+      "pas": "135",
+      "menciona_pas": true,
+      "resumen": "Fundamentar afirmación de que escurrimientos de agua subterránea no generan cauces superficiales.",
+      "consolidado": {
+        "estado": "no",
+        "ids": []
+      },
+      "bruto": {
+        "estado": "no",
+        "ids": []
+      },
+      "justificacion": "No cuestiona que las aguas afloradas se evaporan/reinfiltran sin formar cauces superficiales."
+    },
+    {
+      "id": "R41",
+      "num_obs": "PASM-1e",
+      "capitulo_icsara": "pas",
+      "tema": "PAS 135: diseño, operación y emplazamiento",
+      "pas": "135",
+      "menciona_pas": true,
+      "resumen": "Explicar qué situación de contingencia se consideró para el diseño del depósito (volumen adicional 1.879 m3, almacenamiento 19,11 m3).",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C29"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "GPAS-1",
+          "G_PAS_1-3"
+        ]
+      },
+      "justificacion": "Conciliar 19,109 Mm³ y capacidad/recalcular holguras no explica el escenario de contingencia específico de 1.879 m³ adicionales."
+    },
+    {
+      "id": "R42",
+      "num_obs": "PASM-1f",
+      "capitulo_icsara": "pas",
+      "tema": "PAS 135: diseño, operación y emplazamiento",
+      "pas": "135",
+      "menciona_pas": true,
+      "resumen": "Ampliar descripción de faena e incluir ley de mineral y ley residual estimada del relave.",
+      "consolidado": {
+        "estado": "no",
+        "ids": []
+      },
+      "bruto": {
+        "estado": "no",
+        "ids": []
+      },
+      "justificacion": "No pide ley de mineral y ley residual del relave; mineralogía o concentración de sólidos no son equivalentes."
+    },
+    {
+      "id": "R43",
+      "num_obs": "PASM-1g",
+      "capitulo_icsara": "pas",
+      "tema": "PAS 135: diseño, operación y emplazamiento",
+      "pas": "135",
+      "menciona_pas": true,
+      "resumen": "Presentar Plano Regulador Comunal, distancia depósito-Planta de Beneficio, mejorar resolución Figura 2.5.3.3 y aclarar parques nacionales/áreas protegidas.",
+      "consolidado": {
+        "estado": "no",
+        "ids": []
+      },
+      "bruto": {
+        "estado": "no",
+        "ids": []
+      },
+      "justificacion": "No pide PRC, distancia depósito–planta, resolución Figura 2.5.3.3 ni áreas protegidas/sitios arqueológicos."
+    },
+    {
+      "id": "R44",
+      "num_obs": "PASM-1h",
+      "capitulo_icsara": "pas",
+      "tema": "PAS 135: diseño, operación y emplazamiento",
+      "pas": "135",
+      "menciona_pas": true,
+      "resumen": "Indicar fecha estimada de cierre del depósito, equipos y otros (inicio a término de cierre definitivo).",
+      "consolidado": {
+        "estado": "no",
+        "ids": []
+      },
+      "bruto": {
+        "estado": "no",
+        "ids": []
+      },
+      "justificacion": "Estudios de cierre y plazo post cierre no fijan fecha de inicio y término del cierre definitivo del depósito y equipos."
+    },
+    {
+      "id": "R45",
+      "num_obs": "PASM-1i",
+      "capitulo_icsara": "pas",
+      "tema": "PAS 135: diseño, operación y emplazamiento",
+      "pas": "135",
+      "menciona_pas": true,
+      "resumen": "Incluir periodo de cierre en la determinación de vida útil en años del depósito.",
+      "consolidado": {
+        "estado": "no",
+        "ids": []
+      },
+      "bruto": {
+        "estado": "no",
+        "ids": []
+      },
+      "justificacion": "No incorpora explícitamente período de cierre al cálculo de vida útil del depósito."
+    },
+    {
+      "id": "R46",
+      "num_obs": "PASM-1j",
+      "capitulo_icsara": "pas",
+      "tema": "PAS 135: diseño, operación y emplazamiento",
+      "pas": "135",
+      "menciona_pas": true,
+      "resumen": "Presentar estudios de peligros geológicos y origen/características geoquímicas/mineralógicas del material de empréstito con potencial de drenaje ácido.",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C8",
+          "C30",
+          "C32"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "G_linea_base_5-23",
+          "G_PAS_1-1",
+          "G_PAS_1-2",
+          "GPAS-6"
+        ]
+      },
+      "justificacion": "Amplía remociones/sismo y cantidad/resistencia del empréstito; no cubre todos los peligros/vulnerabilidad ni origen y ensayos geoquímico-mineralógicos/DAM del empréstito."
+    },
+    {
+      "id": "R47",
+      "num_obs": "PASM-1k",
+      "capitulo_icsara": "pas",
+      "tema": "PAS 135: diseño, operación y emplazamiento",
+      "pas": "135",
+      "menciona_pas": true,
+      "resumen": "Ampliar antecedentes geotécnicos presentando cobertura orgánica, vegetal y tipos.",
+      "consolidado": {
+        "estado": "no",
+        "ids": []
+      },
+      "bruto": {
+        "estado": "no",
+        "ids": []
+      },
+      "justificacion": "No pide cobertura orgánica/vegetal y tipos en antecedentes geotécnicos del emplazamiento; cobertura artificial de cierre es otra materia."
+    },
+    {
+      "id": "R48",
+      "num_obs": "PASM-1l",
+      "capitulo_icsara": "pas",
+      "tema": "Hidrogeología y vertientes",
+      "pas": "135",
+      "menciona_pas": true,
+      "resumen": "Presentar caracterización detallada de hidrogeoquímica del agua subterránea y modelo hidrogeológico numérico.",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C15",
+          "C34"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "G_linea_base_1-2",
+          "G_linea_base_1-3",
+          "GPAS-3",
+          "G_PAS_1-13"
+        ]
+      },
+      "justificacion": "Amplía hidrogeoquímica y evaluación cuantitativa de flujo/solutos; C34 permite justificar descarte de modelación numérica en vez de exigirla."
+    },
+    {
+      "id": "R49",
+      "num_obs": "PASM-1m",
+      "capitulo_icsara": "pas",
+      "tema": "PAS 135: diseño, operación y emplazamiento",
+      "pas": "135",
+      "menciona_pas": true,
+      "resumen": "Incluir vertedero de emergencia en diagrama de flujo; si es obra de cierre, adjuntar segundo diagrama.",
+      "consolidado": {
+        "estado": "no",
+        "ids": []
+      },
+      "bruto": {
+        "estado": "no",
+        "ids": []
+      },
+      "justificacion": "C31b verifica etapa sin vertedero, no incorporación a diagrama de flujo ni segundo diagrama para cierre."
+    },
+    {
+      "id": "R50",
+      "num_obs": "PASM-1n",
+      "capitulo_icsara": "pas",
+      "tema": "PAS 135: diseño, operación y emplazamiento",
+      "pas": "135",
+      "menciona_pas": true,
+      "resumen": "Aclarar si existirán obras de control de infiltraciones e incluir caracterización si corresponde.",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C34",
+          "C35"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "GPAS-3",
+          "G_PAS_1-13",
+          "G_PAS_1-14"
+        ]
+      },
+      "justificacion": "Revisa infiltración y dren basal/pozo absorbente; no inventario y caracterización explícitos de todas las obras de infiltración en diagrama y plano general."
+    },
+    {
+      "id": "R51",
+      "num_obs": "PASM-1o",
+      "capitulo_icsara": "pas",
+      "tema": "PAS 135: diseño, operación y emplazamiento",
+      "pas": "135",
+      "menciona_pas": true,
+      "resumen": "Especificar y aclarar revancha operacional y final (1 m y 5 m).",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C31"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "GPAS-2",
+          "G_PAS_1-4",
+          "G_medidas_seguimiento-14"
+        ]
+      },
+      "justificacion": "Aclara 1 y 5 m y etapas; no distingue explícitamente valor operacional y final utilizado en distancia peligrosa."
+    },
+    {
+      "id": "R52",
+      "num_obs": "PASM-1p",
+      "capitulo_icsara": "pas",
+      "tema": "PAS 135: diseño, operación y emplazamiento",
+      "pas": "135",
+      "menciona_pas": true,
+      "resumen": "Presentar balance de masas del relave y aclarar sistema de impermeabilización del fondo de la cubeta.",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C29",
+          "C33",
+          "C34"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "GPAS-1",
+          "GPAS-4",
+          "G_PAS_1-3",
+          "G_PAS_1-12",
+          "G_PAS_1-13"
+        ]
+      },
+      "justificacion": "Reconcilia masa/volumen y balance hídrico/infiltración; falta balance de masas completo y aclarar impermeabilización del fondo de cubeta."
+    },
+    {
+      "id": "R53",
+      "num_obs": "PASM-1q",
+      "capitulo_icsara": "pas",
+      "tema": "Contingencias y emergencias",
+      "pas": "135",
+      "menciona_pas": true,
+      "resumen": "Robustecer Plan de Prevención de Contingencias y Emergencias según Guía PASM 135 (planos, monitoreo, planes de acción, capacitación, evacuación, alerta temprana).",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C26",
+          "C37",
+          "C62"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "G_PAS_1-21",
+          "GPAS-8",
+          "G_medidas_seguimiento-12",
+          "G_medidas_seguimiento-11",
+          "G_medidas_seguimiento-13",
+          "G_medidas_seguimiento-3",
+          "G_PAS_1-18"
+        ]
+      },
+      "justificacion": "Incluye afectación/zonas seguras, umbrales, medidas, evacuación, autoridades y filtraciones; omite capacitación, comunicación comunitaria de puntos de encuentro y simulacros."
+    },
+    {
+      "id": "R54",
+      "num_obs": "PASM-1r",
+      "capitulo_icsara": "pas",
+      "tema": "PAS 135: diseño, operación y emplazamiento",
+      "pas": "135",
+      "menciona_pas": true,
+      "resumen": "Aclarar cómo la obra del relave y muro de contención otorgan seguridad e impiden aluvión o desborde.",
+      "consolidado": {
+        "estado": "completa",
+        "ids": [
+          "C31",
+          "C32",
+          "C37",
+          "C59"
+        ]
+      },
+      "bruto": {
+        "estado": "completa",
+        "ids": [
+          "G_PAS_1-19",
+          "G_PAS_1-7",
+          "GPAS-8",
+          "G_PAS_2-11"
+        ]
+      },
+      "justificacion": "Verifica estabilidad del muro, riesgo de falla, rebose y funcionalidad hidráulica con eventos extraordinarios para seguridad aguas abajo."
+    },
+    {
+      "id": "R55",
+      "num_obs": "PASM-2a",
+      "capitulo_icsara": "pas",
+      "tema": "PAS 136: botaderos y acopios",
+      "pas": "136",
+      "menciona_pas": true,
+      "resumen": "Aclarar dualidad en nominaciones Stock Pile/Botadero Sur vs Acopio 1/Botadero 1.",
+      "consolidado": {
+        "estado": "no",
+        "ids": []
+      },
+      "bruto": {
+        "estado": "no",
+        "ids": []
+      },
+      "justificacion": "No detecta dualidad Stock Pile/Botadero Sur vs Acopio 1/Botadero 1. C41c solo detecta asignación cruzada de perfiles E-1/E-2."
+    },
+    {
+      "id": "R56",
+      "num_obs": "PASM-2b",
+      "capitulo_icsara": "pas",
+      "tema": "PAS 136: botaderos y acopios",
+      "pas": "136",
+      "menciona_pas": true,
+      "resumen": "Aclarar altura final de Stock Pile y Botadero Sur; actualizar análisis de estabilidad e indicar altura y ángulos de reposo.",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C41",
+          "C42"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "GPAS-14",
+          "G_PAS_4-1",
+          "G_descripcion_1-3",
+          "G_descripcion_2-3",
+          "G_PAS_4-7"
+        ]
+      },
+      "justificacion": "Coincide exactamente en alturas 27/30/40 y 30/40 m y actualizar estabilidad, pero no pide ángulos de reposo del material (fricción no es lo mismo)."
+    },
+    {
+      "id": "R57",
+      "num_obs": "PASM-2c",
+      "capitulo_icsara": "pas",
+      "tema": "PAS 136: botaderos y acopios",
+      "pas": "136",
+      "menciona_pas": true,
+      "resumen": "Actualizar fórmulas y cálculos de coeficiente sísmico y análisis de estabilidad (criterio 1993 obsoleto).",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C43"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "G_PAS_4-11",
+          "G_PAS_4-12"
+        ]
+      },
+      "justificacion": "Identifica Saragoni 1993 y pide memoria Kh/Kv y validez; no exige actualizar fórmulas con criterios más recientes."
+    },
+    {
+      "id": "R58",
+      "num_obs": "PASM-2d",
+      "capitulo_icsara": "pas",
+      "tema": "PAS 136: botaderos y acopios",
+      "pas": "136",
+      "menciona_pas": true,
+      "resumen": "Indicar pendiente basal del suelo de fundación para las nuevas instalaciones.",
+      "consolidado": {
+        "estado": "no",
+        "ids": []
+      },
+      "bruto": {
+        "estado": "no",
+        "ids": []
+      },
+      "justificacion": "No pide pendiente basal de fundación; espesores o pendiente de plataforma no equivalen."
+    },
+    {
+      "id": "R59",
+      "num_obs": "PASM-2e",
+      "capitulo_icsara": "pas",
+      "tema": "PAS 136: botaderos y acopios",
+      "pas": "136",
+      "menciona_pas": true,
+      "resumen": "Adjuntar figura de ubicación de Stock Pile y Botadero Sur respecto a fallas y estructuras, especialmente en fundación.",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C42"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "G_PAS_4-8",
+          "G_PAS_4-10"
+        ]
+      },
+      "justificacion": "Pide perfiles de fundación y discontinuidades, no figura en planta de las dos instalaciones en relación con fallas."
+    },
+    {
+      "id": "R60",
+      "num_obs": "PASM-2f",
+      "capitulo_icsara": "pas",
+      "tema": "PAS 136: botaderos y acopios",
+      "pas": "136",
+      "menciona_pas": true,
+      "resumen": "Indicar y justificar si Stock Pile y Botadero Sur tendrán capacidad de drenado (alto porcentaje fino bajo malla #200).",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C42",
+          "C43",
+          "C46"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "G_PAS_4-7",
+          "G_PAS_4-13",
+          "G_PAS_4-21",
+          "GPAS-18"
+        ]
+      },
+      "justificacion": "Solicita granulometría e infiltración/permeabilidad y contenido de finos, no capacidad de drenado ante porcentaje pasante #200; control eólico es distinto."
+    },
+    {
+      "id": "R61",
+      "num_obs": "PASM-2g",
+      "capitulo_icsara": "pas",
+      "tema": "PAS 136: botaderos y acopios",
+      "pas": "136",
+      "menciona_pas": true,
+      "resumen": "Incluir figura en planta de zonas seguras en emergencia y su relación con instalaciones evaluadas.",
+      "consolidado": {
+        "estado": "no",
+        "ids": []
+      },
+      "bruto": {
+        "estado": "no",
+        "ids": []
+      },
+      "justificacion": "No pide zonas seguras vinculadas a Stock Pile y Botadero Sur; C37 alude a relaves."
+    },
+    {
+      "id": "R62",
+      "num_obs": "PASM-2h",
+      "capitulo_icsara": "pas",
+      "tema": "PAS 136: botaderos y acopios",
+      "pas": "136",
+      "menciona_pas": true,
+      "resumen": "Actualizar el Informe del PASM 136 según observaciones precedentes.",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C41",
+          "C42",
+          "C43",
+          "C45",
+          "C46"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "G_PAS_4-1",
+          "G_PAS_4-7",
+          "G_PAS_4-8",
+          "G_PAS_4-12",
+          "G_PAS_4-19",
+          "G_PAS_4-21"
+        ]
+      },
+      "justificacion": "Varias correcciones obligan a actualizar datos PAS 136; no actualización integral del informe conforme a todos los literales oficiales."
+    },
+    {
+      "id": "R63",
+      "num_obs": "PASM-3a",
+      "capitulo_icsara": "pas",
+      "tema": "PAS 137: cierre y seguimiento",
+      "pas": "137",
+      "menciona_pas": true,
+      "resumen": "Incorporar Plan de Estabilidad Química para área mina, con monitoreo, seguimiento y control.",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C52",
+          "C62"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "GPAS-22",
+          "G_PAS_8-10",
+          "G_PAS_8-13",
+          "G_descripcion_2-14",
+          "G_medidas_seguimiento-3"
+        ]
+      },
+      "justificacion": "Pide seguimiento químico de mina, umbrales y medidas correctivas; no Plan de Estabilidad Química con guías, aprobación sectorial previa a operación, programa desde operación a cierre y trazabilidad."
+    },
+    {
+      "id": "R64",
+      "num_obs": "PASM-3b",
+      "capitulo_icsara": "pas",
+      "tema": "PAS 137: cierre y seguimiento",
+      "pas": "137",
+      "menciona_pas": true,
+      "resumen": "Aclarar 'hasta la estabilización de mediciones' e indicar acciones/medidas si parámetros salen del rango esperado.",
+      "consolidado": {
+        "estado": "completa",
+        "ids": [
+          "C52",
+          "C26"
+        ]
+      },
+      "bruto": {
+        "estado": "completa",
+        "ids": [
+          "G_PAS_8-14",
+          "G_medidas_seguimiento-11"
+        ]
+      },
+      "justificacion": "Exige condición estable comprobada, límites de desplazamiento/presión y acciones de respuesta; resuelve ambos subpedidos."
+    },
+    {
+      "id": "R65",
+      "num_obs": "PASM-3c",
+      "capitulo_icsara": "pas",
+      "tema": "PAS 137: cierre y seguimiento",
+      "pas": "137",
+      "menciona_pas": true,
+      "resumen": "Estabilidad química debe estar garantizada al momento del cierre, no durante etapa posterior.",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C50",
+          "C52"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "GPAS-21",
+          "G_PAS_8-8",
+          "G_PAS_8-15",
+          "GPAS-19"
+        ]
+      },
+      "justificacion": "Pide medidas de cierre y estabilidad química a largo plazo, no garantiza explícitamente la estabilidad al momento mismo del cierre y no durante post cierre."
+    },
+    {
+      "id": "R66",
+      "num_obs": "CONT-1",
+      "capitulo_icsara": "contingencias",
+      "tema": "Contingencias y emergencias",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Incorporar Riesgo 'Rotura de equipos de procesos' con descripción de medidas en el capítulo 8.",
+      "consolidado": {
+        "estado": "no",
+        "ids": []
+      },
+      "bruto": {
+        "estado": "no",
+        "ids": []
+      },
+      "justificacion": "No detecta riesgo Rotura de equipos de procesos sin medidas descritas en capítulo 8."
+    },
+    {
+      "id": "R67",
+      "num_obs": "CONT-2",
+      "capitulo_icsara": "contingencias",
+      "tema": "Contingencias y emergencias",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Subsanar inconsistencia en Cuadro 8.3.4.3 referida a sustancias peligrosas y componente agua.",
+      "consolidado": {
+        "estado": "no",
+        "ids": []
+      },
+      "bruto": {
+        "estado": "no",
+        "ids": []
+      },
+      "justificacion": "No detecta ausencia de medidas para agua en Cuadro 8.3.4.3 sobre sustancias/residuos peligrosos; derrame de relaves es diferente."
+    },
+    {
+      "id": "R68",
+      "num_obs": "CONT-3",
+      "capitulo_icsara": "contingencias",
+      "tema": "Contingencias y emergencias",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Aclarar/rectificar/ampliar cómo se generan aluviones por fuertes vientos y marejadas en las tres fases.",
+      "consolidado": {
+        "estado": "no",
+        "ids": []
+      },
+      "bruto": {
+        "estado": "no",
+        "ids": []
+      },
+      "justificacion": "Umbrales meteorológicos no corrigen aluviones por viento y marejadas en las tres fases."
+    },
+    {
+      "id": "R69",
+      "num_obs": "CONT-4a",
+      "capitulo_icsara": "contingencias",
+      "tema": "Contingencias y emergencias",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Incluir SERNAGEOMIN en Cuadro 8.4.1.1 Datos de Contacto Apoyo Externo.",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C26"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "G_medidas_seguimiento-16"
+        ]
+      },
+      "justificacion": "Bruto exige incluir SERNAGEOMIN entre organismos a notificar; C26e explicita coordinación y plazos; ninguno pide expresamente su inclusión en Cuadro 8.4.1.1 de apoyo externo."
+    },
+    {
+      "id": "R70",
+      "num_obs": "CONT-4b",
+      "capitulo_icsara": "contingencias",
+      "tema": "Contingencias y emergencias",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Definir plazo, materias y medio de comunicación para los tres Niveles de Emergencia.",
+      "consolidado": {
+        "estado": "parcial",
+        "ids": [
+          "C26",
+          "C37"
+        ]
+      },
+      "bruto": {
+        "estado": "parcial",
+        "ids": [
+          "G_medidas_seguimiento-16",
+          "G_PAS_1-21"
+        ]
+      },
+      "justificacion": "Pide responsables, canales, plazos y niveles de alerta; no materias del informe ni comunicación diferenciada para los tres niveles de emergencia."
+    },
+    {
+      "id": "R71",
+      "num_obs": "CONT-5",
+      "capitulo_icsara": "contingencias",
+      "tema": "Contingencias y emergencias",
+      "pas": null,
+      "menciona_pas": false,
+      "resumen": "Complementar Plan de Prevención de Contingencias y Emergencias con acciones/medidas para riesgos geológicos identificados.",
+      "consolidado": {
+        "estado": "completa",
+        "ids": [
+          "C4",
+          "C8",
+          "C26",
+          "C56"
+        ]
+      },
+      "bruto": {
+        "estado": "completa",
+        "ids": [
+          "G_descripcion_3-5",
+          "G_linea_base_5-23",
+          "G_medidas_seguimiento-10",
+          "G_PAS_7-11"
+        ]
+      },
+      "justificacion": "Vincula nuevos riesgos geológicos con contingencias, protección, inspección, suspensión y respuesta a riesgos en caminos/cruces."
+    }
+  ],
+  "mapeo_c": [
+    {
+      "id": "C1",
+      "n": 1,
+      "titulo": "Alcance de la modificación de la RCA N° 25/2016.",
+      "pas": null,
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [],
+      "posterior": null,
+      "justificacion": "Inventario/modificación y estabilidad de obras preexistentes: EIA reconoce extensión de vida útil y estado parcial del Botadero 2; comparar diseño aprobado/executado es pertinente a minería.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/419_Cap_1_DDP_bid.txt",
+          "linea_inicio": 1074,
+          "linea_fin": 1074,
+          "cita": "La vida útil será de 39 meses."
+        },
+        {
+          "archivo": "eia/419_Cap_1_DDP_bid.txt",
+          "linea_inicio": 5242,
+          "linea_fin": 5242,
+          "cita": "actualmente ocupa un área aproximada de 0,8 ha correspondiente a un almacenamiento"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 26,
+        "ocurrencias_citas_elegibles": 26,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_descripcion_1-1",
+        "G_descripcion_2-1",
+        "G_descripcion_3-1",
+        "G_descripcion_2-2",
+        "G_descripcion_3-2",
+        "G_impactos_1-1",
+        "G_impactos_2-1",
+        "G_linea_base_5-4"
+      ]
+    },
+    {
+      "id": "C2",
+      "n": 2,
+      "titulo": "Balance de estériles y relleno de labores.",
+      "pas": null,
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [],
+      "posterior": null,
+      "justificacion": "Balance de estéril y coherencia de sectores: el dato de 330 t/año requiere conciliación con destinos, volúmenes y etapas; cuestión de capacidad y seguridad, no prueba que el valor anual sea necesariamente falso.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Cap_12_Fichas_Resumen_bid.txt",
+          "linea_inicio": 1753,
+          "linea_fin": 1753,
+          "cita": "promedio 330 toneladas al año, equivalente a"
+        },
+        {
+          "archivo": "eia/419_Cap_1_DDP_bid.txt",
+          "linea_inicio": 11233,
+          "linea_fin": 11233,
+          "cita": "Mina Estéril 0 350.622 0"
+        },
+        {
+          "archivo": "eia/419_Cap_1_DDP_bid.txt",
+          "linea_inicio": 4927,
+          "linea_fin": 4927,
+          "cita": "Coordenadas Referenciales Accesos a Sectores de Explotación"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 15,
+        "ocurrencias_citas_elegibles": 15,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_descripcion_2-5",
+        "G_descripcion_1-4",
+        "G_descripcion_2-6",
+        "G_descripcion_1-5",
+        "G_descripcion_1-6"
+      ]
+    },
+    {
+      "id": "C3",
+      "n": 3,
+      "titulo": "Circuito de drenaje y recirculación de la mina.",
+      "pas": null,
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [],
+      "posterior": null,
+      "justificacion": "Drenaje mina: el compromiso de recirculación completa y máximo de diseño justifican comprobar excedentes y detenciones; abastecimiento externo solo es pertinente por su efecto hidrogeológico.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/419_Cap_1_DDP_bid.txt",
+          "linea_inicio": 14212,
+          "linea_fin": 14212,
+          "cita": "El sistema de drenaje está diseñado para manejar un caudal máximo de 25 l/s"
+        },
+        {
+          "archivo": "eia/419_Cap_1_DDP_bid.txt",
+          "linea_inicio": 14215,
+          "linea_fin": 14215,
+          "cita": "El 100 % del agua será recirculada mediante el sistema de drenaje"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 14,
+        "ocurrencias_citas_elegibles": 20,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_descripcion_1-11",
+        "G_descripcion_2-9",
+        "G_descripcion_3-11",
+        "G_impactos_1-9",
+        "G_impactos_2-5",
+        "G_descripcion_1-12",
+        "G_descripcion_1-13",
+        "G_descripcion_2-8"
+      ]
+    },
+    {
+      "id": "C4",
+      "n": 4,
+      "titulo": "Alcance espacial de geología, geomorfología y riesgos.",
+      "pas": null,
+      "clasificacion": "acierto_r1",
+      "r1_relacionadas": [
+        {
+          "id": "R3",
+          "grado": "parcial"
+        },
+        {
+          "id": "R5",
+          "grado": "parcial"
+        },
+        {
+          "id": "R8",
+          "grado": "parcial"
+        },
+        {
+          "id": "R11",
+          "grado": "parcial"
+        },
+        {
+          "id": "R13",
+          "grado": "completa"
+        },
+        {
+          "id": "R19",
+          "grado": "parcial"
+        },
+        {
+          "id": "R30",
+          "grado": "completa"
+        },
+        {
+          "id": "R71",
+          "grado": "completa"
+        }
+      ],
+      "posterior": null,
+      "justificacion": "R3/R13/R30/R71: ampliación de áreas de geología/geomorfología/riesgos y cuencas, exposición y contingencias; faltan delimitaciones y escala prescritas para R3.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Cap_2_A_769_rea_de_Influencia_bid.txt",
+          "linea_inicio": 1525,
+          "linea_fin": 1525,
+          "cita": "geográfico en el que se desarrollará la Mina Subterránea"
+        },
+        {
+          "archivo": "eia/Cap_2_A_769_rea_de_Influencia_bid.txt",
+          "linea_inicio": 1531,
+          "linea_fin": 1531,
+          "cita": "escarpe de terreno y/o movimientos de tierra menores no asociados al componente"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 12,
+        "ocurrencias_citas_elegibles": 12,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_descripcion_3-4",
+        "G_descripcion_3-5",
+        "G_linea_base_4-16",
+        "G_descripcion_3-6"
+      ]
+    },
+    {
+      "id": "C5",
+      "n": 5,
+      "titulo": "Delimitación hidrogeológica y receptores de mina y relaves.",
+      "pas": null,
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [
+        {
+          "id": "R32",
+          "grado": "parcial"
+        }
+      ],
+      "posterior": null,
+      "justificacion": "Área hidrogeológica restringida a huella de obras pese a vertientes/flujo aguas abajo; ampliarla por trayectorias es pertinente para evaluar efectos de mina y depósito.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Cap_3_1_11_LB_Hidrogeologia_bid.txt",
+          "linea_inicio": 169,
+          "linea_fin": 170,
+          "cita": "corresponde al espacio geográfico donde se desarrollan las partes, obras y acciones del Proyecto."
+        },
+        {
+          "archivo": "eia/Cap_3_1_11_LB_Hidrogeologia_bid.txt",
+          "linea_inicio": 441,
+          "linea_fin": 441,
+          "cita": "aproximadamente a 2 km aguas abajo del Depósito de Relaves"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 12,
+        "ocurrencias_citas_elegibles": 13,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_linea_base_5-6",
+        "G_descripcion_3-7",
+        "G_descripcion_3-8",
+        "G_descripcion_3-9"
+      ]
+    },
+    {
+      "id": "C6",
+      "n": 6,
+      "titulo": "Cuencas aportantes y calidad de aguas superficiales.",
+      "pas": null,
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [],
+      "posterior": null,
+      "justificacion": "Hidrología delimitada por huella y calidad por bocatoma; justificación de cuencas receptoras de relaves/botaderos sí incide en estabilidad y contaminación minera.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Cap_3_1_10_LB_Hidrologia_bid.txt",
+          "linea_inicio": 127,
+          "linea_fin": 128,
+          "cita": "El área de influencia del componente Hidrología, corresponde al espacio geográfico donde se desarrollan las partes, obras y acciones del Proyecto."
+        },
+        {
+          "archivo": "eia/Cap_2_A_769_rea_de_Influencia_bid.txt",
+          "linea_inicio": 1615,
+          "linea_fin": 1615,
+          "cita": "Superficiales, está asociada al cauce del río en el sector de la Bocatoma"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 11,
+        "ocurrencias_citas_elegibles": 11,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_linea_base_3-1",
+        "G_descripcion_3-10",
+        "G_linea_base_4-1",
+        "G_linea_base_3-2"
+      ]
+    },
+    {
+      "id": "C7",
+      "n": 7,
+      "titulo": "Cartografía geológica y geomorfológica de las obras.",
+      "pas": null,
+      "clasificacion": "acierto_r1",
+      "r1_relacionadas": [
+        {
+          "id": "R4",
+          "grado": "parcial"
+        },
+        {
+          "id": "R5",
+          "grado": "parcial"
+        },
+        {
+          "id": "R6",
+          "grado": "parcial"
+        },
+        {
+          "id": "R8",
+          "grado": "parcial"
+        },
+        {
+          "id": "R9",
+          "grado": "parcial"
+        },
+        {
+          "id": "R10",
+          "grado": "parcial"
+        },
+        {
+          "id": "R11",
+          "grado": "parcial"
+        },
+        {
+          "id": "R14",
+          "grado": "parcial"
+        },
+        {
+          "id": "R17",
+          "grado": "parcial"
+        },
+        {
+          "id": "R23",
+          "grado": "completa"
+        }
+      ],
+      "posterior": null,
+      "justificacion": "R4–R11, R14/R17/R23: cartografía geológica/geomorfológica y pendientes a detalle, no prescribe 1:20.000 ni los grados, unidades y metadatos específicos.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Cap_3_1_6_LB_Geologia_bid.txt",
+          "linea_inicio": 326,
+          "linea_fin": 327,
+          "cita": "Mapa Geológico de Chile escala 1:1.000.000 (SERNAGEOMIN, 2003)"
+        },
+        {
+          "archivo": "eia/Cap_3_1_7_LB_Geomorfologia_bid.txt",
+          "linea_inicio": 125,
+          "linea_fin": 125,
+          "cita": "satelitales (Google Earth) para contextualizar las geoformas, incluyendo además"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 11,
+        "ocurrencias_citas_elegibles": 11,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_linea_base_5-19",
+        "G_linea_base_4-13",
+        "G_linea_base_4-14",
+        "G_linea_base_4-15"
+      ]
+    },
+    {
+      "id": "C8",
+      "n": 8,
+      "titulo": "Susceptibilidad a remociones en masa y exposición de obras.",
+      "pas": null,
+      "clasificacion": "acierto_r1",
+      "r1_relacionadas": [
+        {
+          "id": "R8",
+          "grado": "parcial"
+        },
+        {
+          "id": "R11",
+          "grado": "parcial"
+        },
+        {
+          "id": "R12",
+          "grado": "parcial"
+        },
+        {
+          "id": "R13",
+          "grado": "completa"
+        },
+        {
+          "id": "R14",
+          "grado": "parcial"
+        },
+        {
+          "id": "R15",
+          "grado": "parcial"
+        },
+        {
+          "id": "R18",
+          "grado": "completa"
+        },
+        {
+          "id": "R19",
+          "grado": "parcial"
+        },
+        {
+          "id": "R20",
+          "grado": "parcial"
+        },
+        {
+          "id": "R21",
+          "grado": "parcial"
+        },
+        {
+          "id": "R22",
+          "grado": "parcial"
+        },
+        {
+          "id": "R23",
+          "grado": "completa"
+        },
+        {
+          "id": "R25",
+          "grado": "parcial"
+        },
+        {
+          "id": "R26",
+          "grado": "completa"
+        },
+        {
+          "id": "R28",
+          "grado": "parcial"
+        },
+        {
+          "id": "R30",
+          "grado": "completa"
+        },
+        {
+          "id": "R46",
+          "grado": "parcial"
+        },
+        {
+          "id": "R71",
+          "grado": "completa"
+        }
+      ],
+      "posterior": null,
+      "justificacion": "R12–R15/R18–R23/R25–R26/R28/R30/R71: analiza remociones y exposición de obras; no separa metodologías o catastro ni todos los lugares.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Cap_3_1_8_LB_Riesgos_Geologicos_y_Geomorfologicos_bid.txt",
+          "linea_inicio": 141,
+          "linea_fin": 143,
+          "cita": "se consultan mapas de áreas de riesgo establecidas por SERNAGEOMIN, asociados a flujos de detritos ocurridos por el evento meteorológico del año 2015"
+        },
+        {
+          "archivo": "eia/Cap_3_1_8_LB_Riesgos_Geologicos_y_Geomorfologicos_bid.txt",
+          "linea_inicio": 607,
+          "linea_fin": 609,
+          "cita": "el emplazamiento de alrededor de 7,5 km del trazado del ducto de agua y de la línea de transmisión eléctrica se asocian espacialmente con la quebrada Marquesa."
+        },
+        {
+          "archivo": "eia/Cap_3_1_8_LB_Riesgos_Geologicos_y_Geomorfologicos_bid.txt",
+          "linea_inicio": 495,
+          "linea_fin": 496,
+          "cita": "material detrítico, chubascos ocasionales torrenciales y laderas de más de 25% de pendiente."
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 12,
+        "ocurrencias_citas_elegibles": 13,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_linea_base_5-23",
+        "G_linea_base_5-24",
+        "G_linea_base_3-13",
+        "G_PAS_5-14",
+        "G_impactos_1-5"
+      ]
+    },
+    {
+      "id": "C9",
+      "n": 9,
+      "titulo": "Caracterización de la amenaza sísmica.",
+      "pas": null,
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [],
+      "posterior": null,
+      "justificacion": "Peligro sísmico: la equivalencia de 3,378 m/s² y 38,5 % g es aritméticamente errónea (3,378/9,81 = 34,4 %); no es el cálculo Saragoni de R57.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Cap_3_1_8_LB_Riesgos_Geologicos_y_Geomorfologicos_bid.txt",
+          "linea_inicio": 328,
+          "linea_fin": 329,
+          "cita": "3.378 m/s 2 (38.5% g)"
+        },
+        {
+          "archivo": "eia/Cap_3_1_8_LB_Riesgos_Geologicos_y_Geomorfologicos_bid.txt",
+          "linea_inicio": 278,
+          "linea_fin": 279,
+          "cita": "Luego, es razonable pensar que estos valores deben haber disminuido."
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 5,
+        "ocurrencias_citas_elegibles": 5,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_linea_base_5-22",
+        "G_linea_base_5-21"
+      ]
+    },
+    {
+      "id": "C10",
+      "n": 10,
+      "titulo": "Hidrología de diseño y variabilidad de precipitaciones.",
+      "pas": null,
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [],
+      "posterior": null,
+      "justificacion": "Cuenca reportada 7,96 vs 10,62 km² para relaves; puede obedecer a cuencas total/interceptada diferentes, pero la conciliación y criterios de lluvia son necesarios para diseño de estabilidad.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Cap_3_1_10_LB_Hidrologia_bid.txt",
+          "linea_inicio": 1281,
+          "linea_fin": 1281,
+          "cita": "de relaves de 7,96 km2 fue dividida en once (11) diferentes subcuencas menores"
+        },
+        {
+          "archivo": "eia/Anx_10_3_PAS135_bid.txt",
+          "linea_inicio": 3181,
+          "linea_fin": 3182,
+          "cita": "El área total aportante al depósito es de 10,62 km2 en la cual se encuentran quebradas con un cauce bien definido."
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 26,
+        "ocurrencias_citas_elegibles": 26,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_linea_base_3-3",
+        "G_linea_base_3-5",
+        "G_linea_base_3-6",
+        "G_linea_base_3-7",
+        "G_linea_base_3-8",
+        "G_linea_base_3-9",
+        "G_linea_base_3-10",
+        "G_linea_base_4-17",
+        "G_linea_base_4-18",
+        "G_linea_base_3-4",
+        "G_PAS_6-12"
+      ]
+    },
+    {
+      "id": "C11",
+      "n": 11,
+      "titulo": "Unidades hidrogeológicas del depósito de relaves y límites de flujo.",
+      "pas": null,
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [
+        {
+          "id": "R32",
+          "grado": "parcial"
+        },
+        {
+          "id": "R39",
+          "grado": "parcial"
+        }
+      ],
+      "posterior": null,
+      "justificacion": "UH-1 descrita con permeabilidad incompatible en las secciones del mismo EIA; precisa parámetros del modelo y coordenadas de vertientes. Es problema distinto de los nombres de R39.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Cap_3_1_11_LB_Hidrogeologia_bid.txt",
+          "linea_inicio": 792,
+          "linea_fin": 792,
+          "cita": "estos sedimentos son medianamente permeables a permeables"
+        },
+        {
+          "archivo": "eia/Cap_3_1_11_LB_Hidrogeologia_bid.txt",
+          "linea_inicio": 1984,
+          "linea_fin": 1985,
+          "cita": "UH-1, sedimentos no consolidados de baja permeabilidad"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 13,
+        "ocurrencias_citas_elegibles": 13,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_linea_base_5-8",
+        "G_linea_base_5-9",
+        "G_PAS_1-10",
+        "G_linea_base_5-7",
+        "G_PAS_1-11"
+      ]
+    },
+    {
+      "id": "C12",
+      "n": 12,
+      "titulo": "Unidades, estructuras y conductividades de la mina.",
+      "pas": null,
+      "clasificacion": "acierto_r1",
+      "r1_relacionadas": [
+        {
+          "id": "R34",
+          "grado": "parcial"
+        }
+      ],
+      "posterior": null,
+      "justificacion": "R34 parcial: correspondencia entre unidades geológicas/hidrogeológicas de mina sí coincide; amplía a B5, no solicita correlación mina–relaves.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Cap_3_1_6_LB_Geologia_bid.txt",
+          "linea_inicio": 700,
+          "linea_fin": 701,
+          "cita": "B4 y B5 pertenecientes a la Formación Quebrada Marquesa."
+        },
+        {
+          "archivo": "eia/Cap_3_1_11_LB_Hidrogeologia_bid.txt",
+          "linea_inicio": 1494,
+          "linea_fin": 1496,
+          "cita": "No se cuenta con datos de permeabilidad medida en ensayos hidráulicos de esta unidad, pero dado la similitud de B1 con B3, tendría conductividades hidráulicas menores a 1E-07 [cm/s]."
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 12,
+        "ocurrencias_citas_elegibles": 12,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_linea_base_5-11",
+        "G_linea_base_5-12",
+        "G_linea_base_5-13",
+        "G_linea_base_5-20",
+        "G_linea_base_5-14"
+      ]
+    },
+    {
+      "id": "C13",
+      "n": 13,
+      "titulo": "Representatividad de niveles piezométricos y tramos habilitados.",
+      "pas": null,
+      "clasificacion": "acierto_r1",
+      "r1_relacionadas": [
+        {
+          "id": "R39",
+          "grado": "parcial"
+        }
+      ],
+      "posterior": null,
+      "justificacion": "R39 iii parcial: series estacionales de niveles y caudales de vertientes; faltan nombres, título y período específico del inventario de ocho afloramientos.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Cap_3_1_11_LB_Hidrogeologia_bid.txt",
+          "linea_inicio": 1141,
+          "linea_fin": 1142,
+          "cita": "En la campaña de terreno de febrero de 2019, se midieron los niveles estáticos de los sondajes habilitados el 2016"
+        },
+        {
+          "archivo": "eia/Cap_3_1_11_LB_Hidrogeologia_bid.txt",
+          "linea_inicio": 1807,
+          "linea_fin": 1809,
+          "cita": "DDAR-82C atraviesa FR01, siendo su nivel piezómetrico una media entre los niveles al sur y al norte de FR01."
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 15,
+        "ocurrencias_citas_elegibles": 16,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_linea_base_5-10",
+        "G_linea_base_5-17",
+        "G_linea_base_1-9",
+        "G_linea_base_1-10",
+        "G_descripcion_1-19",
+        "G_descripcion_2-15"
+      ]
+    },
+    {
+      "id": "C14",
+      "n": 14,
+      "titulo": "Modelo conceptual y balance de la cuenca de mina.",
+      "pas": null,
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [],
+      "posterior": null,
+      "justificacion": "Recarga promediada 4,5 l/s a partir de estimaciones dispersas; cierre del balance con mina Tugal supuesto, amerita fundamentar recursos interceptados y estabilidad química.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Cap_3_1_11_LB_Hidrogeologia_bid.txt",
+          "linea_inicio": 1906,
+          "linea_fin": 1907,
+          "cita": "se obtiene una recarga media de aprox. 4,5 l/s"
+        },
+        {
+          "archivo": "eia/7e6_Anx_10_4_PAS136_bid.txt",
+          "linea_inicio": 12074,
+          "linea_fin": 12075,
+          "cita": "se estimaron recargas entre 1,2 a 10 l/s. Considerando el promedio de las 3 recargas obtenidas se adoptó un valor de recarga por precipitaciones de 4,5 l/s"
+        },
+        {
+          "archivo": "eia/7e6_Anx_10_4_PAS136_bid.txt",
+          "linea_inicio": 2283,
+          "linea_fin": 2283,
+          "cita": "supuesto que el balance se cierra con las aguas del drenaje de mina Tugal (QT = 1,4 l/s)."
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 14,
+        "ocurrencias_citas_elegibles": 14,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_linea_base_5-15",
+        "G_linea_base_5-16",
+        "G_descripcion_3-13",
+        "G_PAS_4-24",
+        "G_linea_base_5-18"
+      ]
+    },
+    {
+      "id": "C15",
+      "n": 15,
+      "titulo": "Caracterización hidroquímica basal de mina y relaves.",
+      "pas": null,
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [
+        {
+          "id": "R48",
+          "grado": "parcial"
+        }
+      ],
+      "posterior": null,
+      "justificacion": "Hidroquímica basal declarada sin intervención mientras se ejecutaba prospección: hace falta discriminar aportes, no prueba contaminación por sí sola; vinculado a monitoreo de faena.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Cap_3_1_13_LB_Calidad_Aguas_Subterraneas_bid.txt",
+          "linea_inicio": 1835,
+          "linea_fin": 1835,
+          "cita": "corresponden a aguas subterráneas sin intervención antropogénica."
+        },
+        {
+          "archivo": "eia/419_Cap_1_DDP_bid.txt",
+          "linea_inicio": 569,
+          "linea_fin": 569,
+          "cita": "Desde el año 2018, se han desarrollado labores de prospección minera, mediante sondajes"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 25,
+        "ocurrencias_citas_elegibles": 26,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_linea_base_1-1",
+        "G_linea_base_1-2",
+        "G_linea_base_1-3",
+        "G_linea_base_1-5",
+        "G_linea_base_1-12"
+      ]
+    },
+    {
+      "id": "C16",
+      "n": 16,
+      "titulo": "Calidad y representatividad de los datos hidroquímicos.",
+      "pas": null,
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [],
+      "posterior": null,
+      "justificacion": "Control analítico de aguas de mina/relaves: comprobar incoherencia de balance iónico SH-01 (cationes declarados 7,4 vs montos mayoritarios ≈2,1 meq/L); necesario para referencia de infiltraciones.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Cap_3_1_13_LB_Calidad_Aguas_Subterraneas_bid.txt",
+          "linea_inicio": 1194,
+          "linea_fin": 1194,
+          "cita": "SH-01 Área Relave 7,8 7,4 -2,5"
+        },
+        {
+          "archivo": "eia/Cap_3_1_13_LB_Calidad_Aguas_Subterraneas_bid.txt",
+          "linea_inicio": 1476,
+          "linea_fin": 1476,
+          "cita": "Na mg/L 41 59 39 35 58 46 45 40 35 36 45 56 45 42 51"
+        },
+        {
+          "archivo": "eia/Cap_3_1_13_LB_Calidad_Aguas_Subterraneas_bid.txt",
+          "linea_inicio": 1477,
+          "linea_fin": 1477,
+          "cita": "Mg mg/L 18 15 16 19 15 20 18 18 18 0 17 5 16 17 11"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 22,
+        "ocurrencias_citas_elegibles": 22,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_linea_base_1-4",
+        "G_linea_base_1-6",
+        "G_linea_base_1-7",
+        "G_linea_base_1-8",
+        "G_linea_base_1-15"
+      ]
+    },
+    {
+      "id": "C17",
+      "n": 17,
+      "titulo": "Caracterización de calidad de aguas superficiales.",
+      "pas": null,
+      "clasificacion": "fuera_de_competencia",
+      "r1_relacionadas": [],
+      "posterior": null,
+      "justificacion": "Verificación química genérica de dos campañas superficiales en entorno de bocatoma, sus certificados y técnicas; problema puede ser real, pero no se conecta aquí específicamente con estabilidad o fuentes mineras, competencia principal de aguas.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Cap_3_1_12_LB_Calidad_Aguas_Superficiales_bid.txt",
+          "linea_inicio": 276,
+          "linea_fin": 276,
+          "cita": "La Campaña 1, se desarrolló el 28 de Febrero de 2018, donde se analizaron dos (2)"
+        },
+        {
+          "archivo": "eia/Cap_3_1_12_LB_Calidad_Aguas_Superficiales_bid.txt",
+          "linea_inicio": 291,
+          "linea_fin": 291,
+          "cita": "La segunda campaña se desarrolló el 13 de septiembre de 2019 y se tomaron dos (2)"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 20,
+        "ocurrencias_citas_elegibles": 22,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_linea_base_4-2",
+        "G_linea_base_4-5",
+        "G_linea_base_4-6",
+        "G_linea_base_4-7",
+        "G_linea_base_4-8",
+        "G_linea_base_4-10",
+        "G_linea_base_4-11"
+      ]
+    },
+    {
+      "id": "C18",
+      "n": 18,
+      "titulo": "Línea de base de vibraciones en estructuras mineras.",
+      "pas": null,
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [],
+      "posterior": null,
+      "justificacion": "Mediciones de vibraciones extrapoladas de seis a 31 receptores; la parte pertinente al Servicio es estabilidad física de obras y macizo, no exposición humana general.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Cap_3_1_3_LB_Ruido_y_Vibraciones_bid.txt",
+          "linea_inicio": 1177,
+          "linea_fin": 1177,
+          "cita": "La proyección de los niveles basales, fue elaborada en función de información bibliográfica"
+        },
+        {
+          "archivo": "eia/Cap_3_1_3_LB_Ruido_y_Vibraciones_bid.txt",
+          "linea_inicio": 2099,
+          "linea_fin": 2099,
+          "cita": "Adicionalmente, se puede establecer que el nivel de vibraciones de los seis (6) puntos"
+        },
+        {
+          "archivo": "eia/Cap_3_1_3_LB_Ruido_y_Vibraciones_bid.txt",
+          "linea_inicio": 2100,
+          "linea_fin": 2100,
+          "cita": "analizados, se pueden homologar a la ubicación de los treinta y un (31) receptores sensibles"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 14,
+        "ocurrencias_citas_elegibles": 17,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_linea_base_2-1",
+        "G_linea_base_4-23",
+        "G_linea_base_2-5",
+        "G_linea_base_2-2",
+        "G_linea_base_2-6",
+        "G_linea_base_4-21"
+      ]
+    },
+    {
+      "id": "C19",
+      "n": 19,
+      "titulo": "Metodología y calificación de impactos.",
+      "pas": null,
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [],
+      "posterior": null,
+      "justificacion": "Calificación de geomorfología IGEO-01 y efectos hidrogeológicos: verificar evaluación faltante y evitar anulaciones de efectos mineros; no se atribuye al Servicio toda la valoración general de significancia.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Cap_4_Prediccio_769_n_y_Evaluacio_769_n_Impactos_bid.txt",
+          "linea_inicio": 569,
+          "linea_fin": 569,
+          "cita": "Sin importancia: El componente no se ve afectado por el impacto."
+        },
+        {
+          "archivo": "eia/Cap_4_Prediccio_769_n_y_Evaluacio_769_n_Impactos_bid.txt",
+          "linea_inicio": 700,
+          "linea_fin": 700,
+          "cita": "calificados como tipo de impacto “Alto”."
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 9,
+        "ocurrencias_citas_elegibles": 9,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_impactos_1-2",
+        "G_impactos_1-3",
+        "G_descripcion_3-18"
+      ]
+    },
+    {
+      "id": "C20",
+      "n": 20,
+      "titulo": "Subsidencia y alteración de estabilidad superficial. Se solicita al titular incorporar los resultados del estudio de subsidencia requerido para el PAS 137 a la matriz de impactos del Capítulo 4, evaluando intensidad, extensión, duración y reversibilidad de las deformaciones de terreno asociadas a las labores subterráneas existentes y proyectadas, en todas las fases. Fundamentar la calificación del impacto sobre las obras y el entorno, así como el descarte o reconocimiento de impactos significativos y las medidas que correspondan.",
+      "pas": null,
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [],
+      "posterior": null,
+      "justificacion": "Plan de cierre difiere constatación de subsidencia, mientras capítulo 4 descarta efectos en geología; evaluación antes de aprobar es preocupación minera válida.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Anx_10_5_PAS137_bid.txt",
+          "linea_inicio": 1662,
+          "linea_fin": 1662,
+          "cita": "verificación de áreas susceptibles a subsidencia."
+        },
+        {
+          "archivo": "eia/Cap_4_Prediccio_769_n_y_Evaluacio_769_n_Impactos_bid.txt",
+          "linea_inicio": 1064,
+          "linea_fin": 1066,
+          "cita": "No se proyecta afectación al presente componente en ninguna Geología No de las fases del Proyecto."
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 5,
+        "ocurrencias_citas_elegibles": 6,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_impactos_1-4",
+        "G_impactos_2-15"
+      ]
+    },
+    {
+      "id": "C21",
+      "n": 21,
+      "titulo": "Predicción de caudales interceptados por la mina (IHGO-01).",
+      "pas": null,
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [
+        {
+          "id": "R31",
+          "grado": "parcial"
+        }
+      ],
+      "posterior": null,
+      "justificacion": "Respaldo de estimación de caudales interceptados: capítulo 4 da 2–9 l/s como promedio y 9 como máximo; problema verificable. No equivale a los dos modelos faltantes de R31.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Cap_4_Prediccio_769_n_y_Evaluacio_769_n_Impactos_bid.txt",
+          "linea_inicio": 4756,
+          "linea_fin": 4758,
+          "cita": "promedio durante los 17 años de operación de la mina y este se define entre 2 y 9 l/s (Anexo 4.9 Estimación de agua interceptada por Mina Subterránea, Proyecto Arqueros Sector Mina, del presente Capítulo)."
+        },
+        {
+          "archivo": "eia/Cap_4_Prediccio_769_n_y_Evaluacio_769_n_Impactos_bid.txt",
+          "linea_inicio": 4791,
+          "linea_fin": 4792,
+          "cita": "los estudios muestran que en el mayor de los eventos el flujo no superará los 9 l/s"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 25,
+        "ocurrencias_citas_elegibles": 29,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_linea_base_5-25",
+        "G_descripcion_2-10",
+        "G_descripcion_3-12",
+        "G_impactos_1-6",
+        "G_impactos_2-2",
+        "G_impactos_1-7",
+        "G_impactos_1-8",
+        "G_impactos_2-4",
+        "G_impactos_1-10",
+        "G_impactos_2-6"
+      ]
+    },
+    {
+      "id": "C22",
+      "n": 22,
+      "titulo": "Predicción de calidad de aguas por infiltraciones de relaves (ICBO-01).",
+      "pas": null,
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [],
+      "posterior": null,
+      "justificacion": "Predicción ICBO-01 descarta infiltración relevante pese a que balance no considera precipitación; se requiere evaluar efecto químico/largo plazo, específico de depósito.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Cap_4_Prediccio_769_n_y_Evaluacio_769_n_Impactos_bid.txt",
+          "linea_inicio": 5155,
+          "linea_fin": 5155,
+          "cita": "el potencial de infiltración es mínimo."
+        },
+        {
+          "archivo": "eia/Anx_10_3_PAS135_bid.txt",
+          "linea_inicio": 6451,
+          "linea_fin": 6451,
+          "cita": "Este análisis no considera precipitaciones sobre el DR."
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 19,
+        "ocurrencias_citas_elegibles": 20,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_impactos_1-12",
+        "G_descripcion_1-16",
+        "G_impactos_2-10",
+        "G_impactos_1-13",
+        "G_impactos_1-14",
+        "G_impactos_1-11",
+        "G_impactos_2-7"
+      ]
+    },
+    {
+      "id": "C23",
+      "n": 23,
+      "titulo": "Impactos de botaderos, acopios y manejo de escorrentía.",
+      "pas": null,
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [],
+      "posterior": null,
+      "justificacion": "Fuentes omitidas o escorrentía alterada: análisis de estabilidad química de botaderos y cauces afectados por obras mineras, no sólo relaves; evidencia del alcance de impacto ICBO.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Cap_4_Prediccio_769_n_y_Evaluacio_769_n_Impactos_bid.txt",
+          "linea_inicio": 5061,
+          "linea_fin": 5061,
+          "cita": "Alteración de calidad de aguas subterráneas debido a la operación de"
+        },
+        {
+          "archivo": "eia/7e6_Anx_10_4_PAS136_bid.txt",
+          "linea_inicio": 2705,
+          "linea_fin": 2706,
+          "cita": "Ensayo de Lixiviación de Corto Plazo"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 11,
+        "ocurrencias_citas_elegibles": 11,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_impactos_1-16",
+        "G_impactos_2-14",
+        "G_impactos_1-17"
+      ]
+    },
+    {
+      "id": "C24",
+      "n": 24,
+      "titulo": "Impactos de vibraciones sobre obras y macizo rocoso.",
+      "pas": null,
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [],
+      "posterior": null,
+      "justificacion": "Estudio de vibraciones selecciona receptores humanos; comprobar respuesta del macizo y estructuras mineras evita un descarte no sustentado para esos receptores.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Anx_4_6_Estimacio_769_n_Vibraciones_bid.txt",
+          "linea_inicio": 355,
+          "linea_fin": 355,
+          "cita": "proyectadas, se consideraron los receptores humanos más cercanos a las obras, partes y/o"
+        },
+        {
+          "archivo": "eia/419_Cap_1_DDP_bid.txt",
+          "linea_inicio": 1044,
+          "linea_fin": 1044,
+          "cita": "Respecto de los botaderos, cabe señalar que el Botadero N°2 ya se encuentra construido,"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 10,
+        "ocurrencias_citas_elegibles": 10,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_linea_base_4-22",
+        "G_impactos_1-20",
+        "G_linea_base_2-7"
+      ]
+    },
+    {
+      "id": "C25",
+      "n": 25,
+      "titulo": "Fundamento del descarte de efectos significativos sobre aguas.",
+      "pas": null,
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [],
+      "posterior": null,
+      "justificacion": "Descartes de efectos significativos hídricos basados en bajo flujo y escasa representación de relaves; pertinencia minera por alumbramiento y estabilidad química, no dictamen general de significancia.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/851_Cap_5_Ana_769_lisis_Arti_769_culo_11_bid.txt",
+          "linea_inicio": 3411,
+          "linea_fin": 3411,
+          "cita": "el flujo hidrogeológico se ha considerado bajo"
+        },
+        {
+          "archivo": "eia/Cap_3_1_11_LB_Hidrogeologia_bid.txt",
+          "linea_inicio": 1907,
+          "linea_fin": 1907,
+          "cita": "aprox. 4,5 l/s (ver siguiente Figura Esquema Modelo Conceptual)."
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 11,
+        "ocurrencias_citas_elegibles": 11,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_impactos_2-3",
+        "G_impactos_2-11",
+        "G_impactos_2-8",
+        "G_medidas_seguimiento-9"
+      ]
+    },
+    {
+      "id": "C26",
+      "n": 26,
+      "titulo": "Umbrales de contingencias y respuesta ante eventos naturales.",
+      "pas": null,
+      "clasificacion": "acierto_r1",
+      "r1_relacionadas": [
+        {
+          "id": "R30",
+          "grado": "completa"
+        },
+        {
+          "id": "R53",
+          "grado": "parcial"
+        },
+        {
+          "id": "R64",
+          "grado": "completa"
+        },
+        {
+          "id": "R69",
+          "grado": "parcial"
+        },
+        {
+          "id": "R70",
+          "grado": "parcial"
+        },
+        {
+          "id": "R71",
+          "grado": "completa"
+        }
+      ],
+      "posterior": null,
+      "justificacion": "R53/R64/R69/R70/R71: umbrales, medidas y notificación SERNAGEOMIN, no especifica todas las exigencias de cada nivel ni corrige los errores de redacción R68.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Cap_8_Plan_de_Prevencio_769_n_de_Contingencias_y_Emergencias_bid.txt",
+          "linea_inicio": 1251,
+          "linea_fin": 1251,
+          "cita": "a la Oficina Regional de la Superintendencia de Medio Ambiente de la Región de Atacama"
+        },
+        {
+          "archivo": "eia/Anx_10_3_PAS135_bid.txt",
+          "linea_inicio": 33255,
+          "linea_fin": 33255,
+          "cita": "cuando exista pronóstico de lluvia."
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 12,
+        "ocurrencias_citas_elegibles": 12,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_medidas_seguimiento-10",
+        "G_medidas_seguimiento-11",
+        "G_medidas_seguimiento-13",
+        "G_medidas_seguimiento-15",
+        "G_medidas_seguimiento-16"
+      ]
+    },
+    {
+      "id": "C27",
+      "n": 27,
+      "titulo": "Contingencias aplicables a instalaciones remanentes.",
+      "pas": null,
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [],
+      "posterior": null,
+      "justificacion": "Plan inicial abarca construcción, operación y cierre; extender contingencias a las instalaciones remanentes según riesgos de post cierre sí incide en estabilidad minera.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Cap_8_Plan_de_Prevencio_769_n_de_Contingencias_y_Emergencias_bid.txt",
+          "linea_inicio": 232,
+          "linea_fin": 232,
+          "cita": "en sus fases de construcción, operación y cierre, abarcando a toda el área de influencia del"
+        },
+        {
+          "archivo": "eia/Anx_10_5_PAS137_bid.txt",
+          "linea_inicio": 2235,
+          "linea_fin": 2235,
+          "cita": "evolución de las variables ambientales, así como las medidas de seguridad, tras el cierre"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 3,
+        "ocurrencias_citas_elegibles": 3,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_medidas_seguimiento-17"
+      ]
+    },
+    {
+      "id": "C28",
+      "n": 28,
+      "titulo": "Respecto del PAS del artículo 125 del D.S. N° 40/2012 del Ministerio del Medio Ambiente y, exclusivamente, en lo que concierne a los efectos hidrogeológicos y geotécnicos de las obras mineras, sin sustituir el pronunciamiento del órgano otorgante, los antecedentes deben permitir acreditar la conservación del caudal y de la calidad de las aguas conforme a las letras a), b) y c). Aplicabilidad al alumbramiento de aguas en labores mineras.",
+      "pas": "125",
+      "clasificacion": "fuera_de_competencia",
+      "r1_relacionadas": [],
+      "posterior": null,
+      "justificacion": "Solicitud de determinar aplicabilidad PAS 125 y presentar antecedentes ante autoridad sanitaria; es una cuestión del órgano sanitario, no evaluación minera del PAS, aunque alumbramiento/estabilidad sí son pertinentes en C3/C21.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Cap_10_Lgislacion_Ambiental_Aplicable_bid.txt",
+          "linea_inicio": 6200,
+          "linea_fin": 6200,
+          "cita": "Artículo 125.- Permiso para la ejecución de labores No aplica. El Proyecto no guarda"
+        },
+        {
+          "archivo": "eia/419_Cap_1_DDP_bid.txt",
+          "linea_inicio": 14205,
+          "linea_fin": 14205,
+          "cita": "eventualmente el agua alumbrada que se encuentre en la mina"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 2,
+        "ocurrencias_citas_elegibles": 2,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "GPAS-26"
+      ]
+    },
+    {
+      "id": "C29",
+      "n": 29,
+      "titulo": "Respecto del PAS del artículo 135 del D.S. N° 40/2012 del Ministerio del Medio Ambiente, los antecedentes deben permitir acreditar la estabilidad física y química del depósito y su entorno conforme a las letras c), d), g) e i). Capacidad, programa de crecimiento y control de llenado de relaves.",
+      "pas": "135",
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [
+        {
+          "id": "R41",
+          "grado": "parcial"
+        },
+        {
+          "id": "R52",
+          "grado": "parcial"
+        }
+      ],
+      "posterior": null,
+      "justificacion": "Plan de llenado y bases de diseño difieren en tonelaje/volumen y concentración; conciliación y control válido. R41 comparte capacidad, pero no aborda los 1.879 m³ concretos de contingencia.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Anx_10_3_PAS135_bid.txt",
+          "linea_inicio": 2324,
+          "linea_fin": 2324,
+          "cita": "Relaves Totales 28,8 Mt"
+        },
+        {
+          "archivo": "eia/Anx_10_3_PAS135_bid.txt",
+          "linea_inicio": 5241,
+          "linea_fin": 5241,
+          "cita": "4.905.526 29.810.762 3.144.568 19.109.463"
+        },
+        {
+          "archivo": "eia/Anx_10_3_PAS135_bid.txt",
+          "linea_inicio": 5262,
+          "linea_fin": 5264,
+          "cita": "La holgura de 2,48 Mm3 se obtiene de la resta entre el volumen máximo de llenado de 20,98 Mm3 y el volumen estimado a los 17 años de operación de 18,5 Mm3."
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 21,
+        "ocurrencias_citas_elegibles": 22,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "GPAS-1",
+        "G_PAS_1-3",
+        "G_descripcion_2-11",
+        "G_PAS_5-1",
+        "GPAS-9",
+        "G_PAS_1-20",
+        "G_descripcion_3-14",
+        "G_impactos_2-9"
+      ]
+    },
+    {
+      "id": "C30",
+      "n": 30,
+      "titulo": "Respecto del PAS del artículo 135 del D.S. N° 40/2012 del Ministerio del Medio Ambiente, los antecedentes deben permitir acreditar la estabilidad física y química del depósito y su entorno conforme a las letras e), g) e i). Cubicaciones y procedencia de materiales del muro.",
+      "pas": "135",
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [
+        {
+          "id": "R46",
+          "grado": "parcial"
+        }
+      ],
+      "posterior": null,
+      "justificacion": "Cubicaciones de empréstito y proporciones del muro inconsistentes (253.122/523.122 y 70/30); verificar disponibilidad y material. R46 pide específicamente geoquímica y peligros, no esta cubicación.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Anx_10_3_PAS135_bid.txt",
+          "linea_inicio": 2867,
+          "linea_fin": 2867,
+          "cita": "398.520 42.498 253.122 20.331 82.569"
+        },
+        {
+          "archivo": "eia/Anx_10_3_PAS135_bid.txt",
+          "linea_inicio": 4872,
+          "linea_fin": 4872,
+          "cita": "etapa N°2, se obtendrá 523.122 m3 (considerando esponjamiento)"
+        },
+        {
+          "archivo": "eia/Anx_10_3_PAS135_bid.txt",
+          "linea_inicio": 2799,
+          "linea_fin": 2800,
+          "cita": "70 % empréstito y 30 % estéril"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 7,
+        "ocurrencias_citas_elegibles": 7,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_PAS_1-1",
+        "G_PAS_1-2",
+        "G_PAS_2-15"
+      ]
+    },
+    {
+      "id": "C31",
+      "n": 31,
+      "titulo": "Respecto del PAS del artículo 135 del D.S. N° 40/2012 del Ministerio del Medio Ambiente, los antecedentes deben permitir acreditar la estabilidad física y química del depósito y su entorno conforme a las letras d), g) e i). Revancha operacional y seguridad hidráulica por etapa.",
+      "pas": "135",
+      "clasificacion": "acierto_r1",
+      "r1_relacionadas": [
+        {
+          "id": "R37",
+          "grado": "completa"
+        },
+        {
+          "id": "R51",
+          "grado": "parcial"
+        },
+        {
+          "id": "R54",
+          "grado": "completa"
+        }
+      ],
+      "posterior": null,
+      "justificacion": "R37 completa y R51 parcial: discrepancia 1/5 m, también responde a seguridad frente a rebose de R54; el valor final de distancia peligrosa queda incompleto.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Anx_10_3_PAS135_bid.txt",
+          "linea_inicio": 5257,
+          "linea_fin": 5257,
+          "cita": "mantiene una revancha operacional mínima de 1 m"
+        },
+        {
+          "archivo": "eia/Anx_10_3_PAS135_bid.txt",
+          "linea_inicio": 5260,
+          "linea_fin": 5261,
+          "cita": "antes de alcanzar la revancha mínima de 5 m"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 21,
+        "ocurrencias_citas_elegibles": 23,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "GPAS-2",
+        "G_PAS_1-4",
+        "G_descripcion_2-12",
+        "G_medidas_seguimiento-14",
+        "G_PAS_1-19",
+        "G_PAS_5-2",
+        "G_PAS_5-3",
+        "G_PAS_5-4"
+      ]
+    },
+    {
+      "id": "C32",
+      "n": 32,
+      "titulo": "Respecto del PAS del artículo 135 del D.S. N° 40/2012 del Ministerio del Medio Ambiente, los antecedentes deben permitir acreditar la estabilidad física y química del depósito y su entorno conforme a las letras e) e i). Diseño sísmico y estabilidad del muro.",
+      "pas": "135",
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [
+        {
+          "id": "R46",
+          "grado": "parcial"
+        },
+        {
+          "id": "R54",
+          "grado": "completa"
+        }
+      ],
+      "posterior": null,
+      "justificacion": "Análisis dinámico indica MSC3 probabilístico y máximo creíble 0,965g; justificar representatividad, factores y fundación compete al diseño de relaves. R54 no formula ese específico análisis sísmico.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Anx_10_3_PAS135_bid.txt",
+          "linea_inicio": 6587,
+          "linea_fin": 6588,
+          "cita": "El sismo de diseño seleccionado, corresponde al denominado MSC3 (sismo probabilístico para 2.475 años de periodo de retorno)"
+        },
+        {
+          "archivo": "eia/Anx_10_3_PAS135_bid.txt",
+          "linea_inicio": 28370,
+          "linea_fin": 28370,
+          "cita": "El valor de PGA usado para el sismo máximo creíble es 0,965g"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 12,
+        "ocurrencias_citas_elegibles": 13,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "GPAS-6",
+        "G_PAS_1-6",
+        "G_PAS_1-7",
+        "G_PAS_1-8",
+        "G_PAS_1-9",
+        "G_PAS_1-22"
+      ]
+    },
+    {
+      "id": "C33",
+      "n": 33,
+      "titulo": "Respecto del PAS del artículo 135 del D.S. N° 40/2012 del Ministerio del Medio Ambiente, los antecedentes deben permitir acreditar la estabilidad física y química del depósito y su entorno conforme a las letras e), f) e i). Balance dinámico de aguas de la cubeta.",
+      "pas": "135",
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [
+        {
+          "id": "R52",
+          "grado": "parcial"
+        }
+      ],
+      "posterior": null,
+      "justificacion": "Balance de aguas excluye precipitaciones directas y piscina inconsistente; pertinente a estabilidad de relaves. No equivale al balance de masa e impermeabilización solicitado en R52.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Anx_10_3_PAS135_bid.txt",
+          "linea_inicio": 6451,
+          "linea_fin": 6451,
+          "cita": "Este análisis no considera precipitaciones sobre el DR."
+        },
+        {
+          "archivo": "eia/Anx_10_3_PAS135_bid.txt",
+          "linea_inicio": 6447,
+          "linea_fin": 6448,
+          "cita": "No se conforma laguna de aguas claras, asociado al relave descargado, sólo laguna de aguas precipitadas directamente sobre la superficie del DR."
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 6,
+        "ocurrencias_citas_elegibles": 7,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "GPAS-4",
+        "G_PAS_1-12",
+        "G_PAS_1-5"
+      ]
+    },
+    {
+      "id": "C34",
+      "n": 34,
+      "titulo": "Respecto del PAS del artículo 135 del D.S. N° 40/2012 del Ministerio del Medio Ambiente, los antecedentes deben permitir acreditar la estabilidad física y química del depósito y su entorno conforme a las letras e) e i). Infiltraciones y transporte en unidades fracturadas y aluviales.",
+      "pas": "135",
+      "clasificacion": "acierto_r1",
+      "r1_relacionadas": [
+        {
+          "id": "R48",
+          "grado": "parcial"
+        },
+        {
+          "id": "R50",
+          "grado": "parcial"
+        },
+        {
+          "id": "R52",
+          "grado": "parcial"
+        }
+      ],
+      "posterior": null,
+      "justificacion": "R48 parcial: evaluación cuantitativa de flujo/transporte, pero permite justificar descarte de modelación numérica en vez de exigirla.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Anx_10_3_PAS135_bid.txt",
+          "linea_inicio": 6536,
+          "linea_fin": 6537,
+          "cita": "unidad hidrogeológica UH-2 “Roca fracturada”"
+        },
+        {
+          "archivo": "eia/Anx_10_3_PAS135_bid.txt",
+          "linea_inicio": 6523,
+          "linea_fin": 6524,
+          "cita": "de las cuales cinco se presentan en el interior del área del depósito de relaves proyectado"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 5,
+        "ocurrencias_citas_elegibles": 5,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "GPAS-3",
+        "G_PAS_1-13"
+      ]
+    },
+    {
+      "id": "C35",
+      "n": 35,
+      "titulo": "Respecto del PAS del artículo 135 del D.S. N° 40/2012 del Ministerio del Medio Ambiente, los antecedentes deben permitir acreditar la estabilidad física y química del depósito y su entorno conforme a las letras e), f) e i). Dren basal, pozo absorbente y control antes de infiltrar.",
+      "pas": "135",
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [
+        {
+          "id": "R50",
+          "grado": "parcial"
+        }
+      ],
+      "posterior": null,
+      "justificacion": "Dren basal con pozo absorbente mezcla aportes: controlar calidad antes de infiltrar y validar capacidad es cuestión de estabilidad química; R50 pide existencia/caracterización general de obras, la coincidencia es secundaria.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Anx_10_3_PAS135_bid.txt",
+          "linea_inicio": 4603,
+          "linea_fin": 4604,
+          "cita": "se ha conectado al sistema de drenaje basal del muro"
+        },
+        {
+          "archivo": "eia/Anx_10_3_PAS135_bid.txt",
+          "linea_inicio": 4728,
+          "linea_fin": 4729,
+          "cita": "pozo absorbente o de infiltración"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 10,
+        "ocurrencias_citas_elegibles": 10,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_PAS_1-14",
+        "G_descripcion_1-17",
+        "G_PAS_1-23"
+      ]
+    },
+    {
+      "id": "C36",
+      "n": 36,
+      "titulo": "Respecto del PAS del artículo 135 del D.S. N° 40/2012 del Ministerio del Medio Ambiente, los antecedentes deben permitir acreditar la estabilidad física y química del depósito y su entorno conforme a las letras e) e i). Estabilidad química del relave y programa geoquímico.",
+      "pas": "135",
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [],
+      "posterior": null,
+      "justificacion": "Drenaje salino potencial medio-alto frente a narrativa de inocuidad/bajo DAM: programa geoquímico para estabilidad química es verificable.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Anx_10_3_PAS135_bid.txt",
+          "linea_inicio": 29870,
+          "linea_fin": 29870,
+          "cita": "habría un potencial medio-alto de generación de drenaje minero salino."
+        },
+        {
+          "archivo": "eia/Anx_10_3_PAS135_bid.txt",
+          "linea_inicio": 29915,
+          "linea_fin": 29915,
+          "cita": "Un medio-alto potencial de generación de drenaje salino típico por un depósito de"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 9,
+        "ocurrencias_citas_elegibles": 12,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_PAS_1-16",
+        "G_descripcion_1-18",
+        "G_descripcion_3-15",
+        "GPAS-5",
+        "G_PAS_1-17"
+      ]
+    },
+    {
+      "id": "C37",
+      "n": 37,
+      "titulo": "Respecto del PAS del artículo 135 del D.S. N° 40/2012 del Ministerio del Medio Ambiente, los antecedentes deben permitir acreditar la estabilidad física y química del depósito y su entorno conforme a las letras j) y k). Área de riesgo ante falla del depósito y manual de emergencia.",
+      "pas": "135",
+      "clasificacion": "acierto_r1",
+      "r1_relacionadas": [
+        {
+          "id": "R53",
+          "grado": "parcial"
+        },
+        {
+          "id": "R54",
+          "grado": "completa"
+        },
+        {
+          "id": "R70",
+          "grado": "parcial"
+        }
+      ],
+      "posterior": null,
+      "justificacion": "R53 parcialmente: mapa de área de afectación, procedimiento, zonas seguras, alertas y autoridades. R54 seguridad aguas abajo; no incluye capacitación y simulacros.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Anx_10_3_PAS135_bid.txt",
+          "linea_inicio": 32927,
+          "linea_fin": 32927,
+          "cita": "liberación de 421.710 m³ de relave."
+        },
+        {
+          "archivo": "eia/Anx_10_3_PAS135_bid.txt",
+          "linea_inicio": 32608,
+          "linea_fin": 32608,
+          "cita": "igual a 521.710 m³."
+        },
+        {
+          "archivo": "eia/Anx_10_3_PAS135_bid.txt",
+          "linea_inicio": 32616,
+          "linea_fin": 32616,
+          "cita": "igual a 97.000 m³"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 11,
+        "ocurrencias_citas_elegibles": 13,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "GPAS-7",
+        "G_PAS_1-24",
+        "GPAS-8",
+        "G_PAS_1-21",
+        "G_medidas_seguimiento-12"
+      ]
+    },
+    {
+      "id": "C38",
+      "n": 38,
+      "titulo": "Respecto del PAS del artículo 135 del D.S. N° 40/2012 del Ministerio del Medio Ambiente, los antecedentes deben permitir acreditar la estabilidad física y química del depósito y su entorno conforme a las letras e) e i). Estabilidad física del relaveducto y cruces de quebradas.",
+      "pas": "135",
+      "clasificacion": "anticipa_posterior",
+      "r1_relacionadas": [],
+      "posterior": {
+        "ronda": 2,
+        "oficio": "real/SERNAGEOMIN_r2_2020-04-25-68_oficio.txt",
+        "numeral": "Línea de Base 1j",
+        "grado": "parcial",
+        "solicitud": "Cuadro de obras de arte y mapa de kilometraje, ubicación y características; medidas y plan de trabajo para falla/corte del relaveducto."
+      },
+      "justificacion": "Anticipación parcial nueva de R2 línea base 1j: pide solución definitiva de obras de arte del relaveducto con perfiles y ubicación georreferenciada, paralela a cuadro/mapa y características de cruces; omite kilometraje y plan de trabajo para falla/corte. R18 de R1 pedía estudiar peligro de flujo detrítico, no esta conciliación de diseño.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Anx_10_12_1_PAS_156_Relaveducto_bid.txt",
+          "linea_inicio": 2415,
+          "linea_fin": 2416,
+          "cita": "la modificación de pendiente no se presenta de manera referencial, sino como necesaria,"
+        },
+        {
+          "archivo": "eia/419_Cap_1_DDP_bid.txt",
+          "linea_inicio": 8216,
+          "linea_fin": 8216,
+          "cita": "CR3 6.703.772 317.614 1.412 Alcantarilla 2,000"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 9,
+        "ocurrencias_citas_elegibles": 9,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_PAS_8-19",
+        "G_PAS_8-21",
+        "G_PAS_8-22"
+      ]
+    },
+    {
+      "id": "C39",
+      "n": 39,
+      "titulo": "Respecto del PAS del artículo 136 del D.S. N° 40/2012 del Ministerio del Medio Ambiente, los antecedentes deben permitir acreditar la estabilidad física y química de las acumulaciones y la seguridad de su construcción y crecimiento conforme a las letras a), b), c), d), e), f), g) e i). Aplicabilidad a todas las acumulaciones temporales de mineral.",
+      "pas": "136",
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [],
+      "posterior": null,
+      "justificacion": "El PAS 136 se limita a Botadero Sur y Stock Pile, mientras hay áreas de manejo/acopio adicionales; verificar alcance de estabilidad sin prejuzgar el permiso es legítimo.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/419_Cap_1_DDP_bid.txt",
+          "linea_inicio": 14456,
+          "linea_fin": 14458,
+          "cita": "se contará con un área de manejo de minerales, correspondiente a un área abierta cuya superficie será de aproximadamente 500 m2"
+        },
+        {
+          "archivo": "eia/7e6_Anx_10_4_PAS136_bid.txt",
+          "linea_inicio": 241,
+          "linea_fin": 242,
+          "cita": "el cumplimiento del Permiso Ambiental Sectorial N° 136 (PAS 136) para el Botadero Sur y Stock Pile"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 11,
+        "ocurrencias_citas_elegibles": 15,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "GPAS-10",
+        "G_descripcion_2-4",
+        "G_PAS_4-4",
+        "GPAS-11",
+        "GPAS-12"
+      ]
+    },
+    {
+      "id": "C40",
+      "n": 40,
+      "titulo": "Respecto del PAS del artículo 136 del D.S. N° 40/2012 del Ministerio del Medio Ambiente, los antecedentes deben permitir acreditar la estabilidad física y química de las acumulaciones y la seguridad de su construcción y crecimiento conforme a las letras b), c), d), e), h) e i). Alcance del permiso de los Botaderos N° 1 y N° 2.",
+      "pas": "136",
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [],
+      "posterior": null,
+      "justificacion": "Botaderos aprobados excluidos del nuevo PAS pese a extensión de vida útil; además revisar FS del Botadero 2 y canales es competencia minera específica.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/7e6_Anx_10_4_PAS136_bid.txt",
+          "linea_inicio": 650,
+          "linea_fin": 651,
+          "cita": "se extenderá la vida útil de las obras mencionadas aprobadas bajo el marco de la RCA Nº25/2016."
+        },
+        {
+          "archivo": "eia/7e6_Anx_10_4_PAS136_bid.txt",
+          "linea_inicio": 621,
+          "linea_fin": 621,
+          "cita": "de las obras descritas, por lo que no forman parte del presente permiso."
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 22,
+        "ocurrencias_citas_elegibles": 22,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "GPAS-13",
+        "G_PAS_4-3",
+        "G_descripcion_3-3",
+        "G_descripcion_1-2",
+        "G_linea_base_5-1",
+        "G_linea_base_5-2",
+        "G_linea_base_5-5",
+        "G_linea_base_5-3"
+      ]
+    },
+    {
+      "id": "C41",
+      "n": 41,
+      "titulo": "Respecto del PAS del artículo 136 del D.S. N° 40/2012 del Ministerio del Medio Ambiente, los antecedentes deben permitir acreditar la estabilidad física y química de las acumulaciones y la seguridad de su construcción y crecimiento conforme a las letras d), e) e i). Geometría y capacidad de Botadero Sur y Stock Pile.",
+      "pas": "136",
+      "clasificacion": "acierto_r1",
+      "r1_relacionadas": [
+        {
+          "id": "R56",
+          "grado": "parcial"
+        },
+        {
+          "id": "R62",
+          "grado": "parcial"
+        }
+      ],
+      "posterior": null,
+      "justificacion": "R56 parcial pero acierto sustantivo exacto en alturas contradictorias y actualización de estabilidad; falta ángulo de reposo, identifica además inversión de perfiles.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/7e6_Anx_10_4_PAS136_bid.txt",
+          "linea_inicio": 640,
+          "linea_fin": 640,
+          "cita": "Altura máxima 27 metros en un nivel"
+        },
+        {
+          "archivo": "eia/7e6_Anx_10_4_PAS136_bid.txt",
+          "linea_inicio": 1258,
+          "linea_fin": 1258,
+          "cita": "Altura máxima 30 m 40 m"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 22,
+        "ocurrencias_citas_elegibles": 31,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "GPAS-14",
+        "G_PAS_4-1",
+        "G_descripcion_1-3",
+        "G_descripcion_2-3",
+        "G_PAS_4-2",
+        "GPAS-15",
+        "G_PAS_4-5",
+        "G_descripcion_1-15"
+      ]
+    },
+    {
+      "id": "C42",
+      "n": 42,
+      "titulo": "Respecto del PAS del artículo 136 del D.S. N° 40/2012 del Ministerio del Medio Ambiente, los antecedentes deben permitir acreditar la estabilidad física y química de las acumulaciones y la seguridad de su construcción y crecimiento conforme a las letras e) e i). Caracterización y modelos geotécnicos de las acumulaciones.",
+      "pas": "136",
+      "clasificacion": "acierto_r1",
+      "r1_relacionadas": [
+        {
+          "id": "R56",
+          "grado": "parcial"
+        },
+        {
+          "id": "R59",
+          "grado": "parcial"
+        },
+        {
+          "id": "R60",
+          "grado": "parcial"
+        },
+        {
+          "id": "R62",
+          "grado": "parcial"
+        }
+      ],
+      "posterior": null,
+      "justificacion": "R59 parcial y apoyo R56/R60/R62: perfiles de fundación y fallas/discontinuidades, granulometría y estabilidad, sin figura de emplazamiento respecto de fallas ni pendiente basal.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/7e6_Anx_10_4_PAS136_bid.txt",
+          "linea_inicio": 1700,
+          "linea_fin": 1700,
+          "cita": "Roca Basal 2.4 30 35"
+        },
+        {
+          "archivo": "eia/7e6_Anx_10_4_PAS136_bid.txt",
+          "linea_inicio": 18755,
+          "linea_fin": 18755,
+          "cita": "Roca 25.5 Mohr-Coulomb 200 35"
+        },
+        {
+          "archivo": "eia/7e6_Anx_10_4_PAS136_bid.txt",
+          "linea_inicio": 16200,
+          "linea_fin": 16200,
+          "cita": "relaciones del Leps (1970) para enrocados, junto con valores típicos para este tipo de"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 15,
+        "ocurrencias_citas_elegibles": 15,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_PAS_4-6",
+        "G_PAS_4-7",
+        "G_PAS_4-8",
+        "G_PAS_4-9",
+        "G_PAS_4-10"
+      ]
+    },
+    {
+      "id": "C43",
+      "n": 43,
+      "titulo": "Respecto del PAS del artículo 136 del D.S. N° 40/2012 del Ministerio del Medio Ambiente, los antecedentes deben permitir acreditar la estabilidad física y química de las acumulaciones y la seguridad de su construcción y crecimiento conforme a las letras e) e i). Demanda sísmica y estabilidad de botaderos y acopios.",
+      "pas": "136",
+      "clasificacion": "acierto_r1",
+      "r1_relacionadas": [
+        {
+          "id": "R57",
+          "grado": "parcial"
+        },
+        {
+          "id": "R60",
+          "grado": "parcial"
+        },
+        {
+          "id": "R62",
+          "grado": "parcial"
+        }
+      ],
+      "posterior": null,
+      "justificacion": "R57 parcialmente: identifica Saragoni 1993, pide cálculo sísmico Kh/Kv y validez; no pide expresamente adoptar ecuaciones recientes.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/7e6_Anx_10_4_PAS136_bid.txt",
+          "linea_inicio": 16491,
+          "linea_fin": 16491,
+          "cita": "desarrolla utilizando las siguientes expresiones propuestas por Saragoni (1993):"
+        },
+        {
+          "archivo": "eia/7e6_Anx_10_4_PAS136_bid.txt",
+          "linea_inicio": 2411,
+          "linea_fin": 2411,
+          "cita": "horizontales máximas de 96,5% la aceleración de gravedad"
+        },
+        {
+          "archivo": "eia/7e6_Anx_10_4_PAS136_bid.txt",
+          "linea_inicio": 16485,
+          "linea_fin": 16485,
+          "cita": "una aceleración de 0,965g"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 11,
+        "ocurrencias_citas_elegibles": 11,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_PAS_4-11",
+        "G_PAS_4-12",
+        "G_PAS_4-13",
+        "G_PAS_4-23"
+      ]
+    },
+    {
+      "id": "C44",
+      "n": 44,
+      "titulo": "Respecto del PAS del artículo 136 del D.S. N° 40/2012 del Ministerio del Medio Ambiente, los antecedentes deben permitir acreditar la estabilidad física y química de las acumulaciones y la seguridad de su construcción y crecimiento conforme a las letras f) e i). Representatividad de ensayos y estabilidad química de mineral y estéril.",
+      "pas": "136",
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [],
+      "posterior": null,
+      "justificacion": "Lixiviados de compósitos 2 y 3 pH 9,26, rango indicado 6,5–8,5 pese a afirmación de cumplimiento; diferencia verificable y pertinente a estabilidad química stock pile.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/7e6_Anx_10_4_PAS136_bid.txt",
+          "linea_inicio": 2833,
+          "linea_fin": 2833,
+          "cita": "pH 7,5 9,26 9,26 6,5 - 8,5"
+        },
+        {
+          "archivo": "eia/7e6_Anx_10_4_PAS136_bid.txt",
+          "linea_inicio": 3743,
+          "linea_fin": 3744,
+          "cita": "los resultados de los ensayos de lixiviación de corto plazo demuestran una calidad que no sobrepasa los estándares de calidad de agua potable."
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 15,
+        "ocurrencias_citas_elegibles": 18,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "GPAS-16",
+        "G_PAS_4-14",
+        "G_PAS_4-15",
+        "G_PAS_4-16",
+        "G_PAS_4-17",
+        "G_PAS_4-18"
+      ]
+    },
+    {
+      "id": "C45",
+      "n": 45,
+      "titulo": "Respecto del PAS del artículo 136 del D.S. N° 40/2012 del Ministerio del Medio Ambiente, los antecedentes deben permitir acreditar la estabilidad física y química de las acumulaciones y la seguridad de su construcción y crecimiento conforme a las letras e), f) e i). Aguas de contacto e infiltraciones de acumulaciones de superficie.",
+      "pas": "136",
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [
+        {
+          "id": "R62",
+          "grado": "parcial"
+        }
+      ],
+      "posterior": null,
+      "justificacion": "Ambos depósitos descartan impermeabilización; revisar balance de aguas contactadas y seguimiento es pertinente a estabilidad química, sin confundir con drenaje por finos de R60.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/7e6_Anx_10_4_PAS136_bid.txt",
+          "linea_inicio": 3745,
+          "linea_fin": 3746,
+          "cita": "el Stock Pile no requiere sistema de impermeabilización."
+        },
+        {
+          "archivo": "eia/7e6_Anx_10_4_PAS136_bid.txt",
+          "linea_inicio": 3751,
+          "linea_fin": 3752,
+          "cita": "el Botadero Sur no requiere sistema de impermeabilización."
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 14,
+        "ocurrencias_citas_elegibles": 14,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "GPAS-17",
+        "G_PAS_4-19",
+        "G_PAS_4-20",
+        "G_medidas_seguimiento-8",
+        "G_PAS_6-17"
+      ]
+    },
+    {
+      "id": "C46",
+      "n": 46,
+      "titulo": "Respecto del PAS del artículo 136 del D.S. N° 40/2012 del Ministerio del Medio Ambiente, los antecedentes deben permitir acreditar la estabilidad física y química de las acumulaciones y la seguridad de su construcción y crecimiento conforme a las letras e) e i). Dispersión eólica de finos y estabilidad química.",
+      "pas": "136",
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [
+        {
+          "id": "R60",
+          "grado": "parcial"
+        },
+        {
+          "id": "R62",
+          "grado": "parcial"
+        }
+      ],
+      "posterior": null,
+      "justificacion": "La granulometría de calicatas de fundación no justifica ausencia de control de dispersión del mineral/estéril depositado; no es misma solicitud de drenaje de R60.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/7e6_Anx_10_4_PAS136_bid.txt",
+          "linea_inicio": 3540,
+          "linea_fin": 3540,
+          "cita": "M1-H1-C1 Calicata C-1"
+        },
+        {
+          "archivo": "eia/7e6_Anx_10_4_PAS136_bid.txt",
+          "linea_inicio": 3595,
+          "linea_fin": 3595,
+          "cita": "No se consideran obras u acciones debido a la granulometría de los materiales"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 4,
+        "ocurrencias_citas_elegibles": 4,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_PAS_4-21",
+        "GPAS-18"
+      ]
+    },
+    {
+      "id": "C47",
+      "n": 47,
+      "titulo": "Respecto del PAS del artículo 137 del D.S. N° 40/2012 del Ministerio del Medio Ambiente, los antecedentes deben permitir acreditar la estabilidad física y química de las instalaciones mineras al cierre y post cierre conforme a las letras a), b), c) y d). Alcance y entorno de faena en cierre.",
+      "pas": "137",
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [],
+      "posterior": null,
+      "justificacion": "Faena extiende obras preexistentes y plan de cierre debe inventariar y delimitar riesgo de las remanentes; R2 PAS137 actualización genérica no es anticipación específica.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/419_Cap_1_DDP_bid.txt",
+          "linea_inicio": 1041,
+          "linea_fin": 1042,
+          "cita": "se extenderá la vida útil de las obras descritas aprobadas bajo el marco de la RCA Nº25/2016."
+        },
+        {
+          "archivo": "eia/419_Cap_1_DDP_bid.txt",
+          "linea_inicio": 1047,
+          "linea_fin": 1048,
+          "cita": "Botadero N°1 aún no ha sido construido."
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 9,
+        "ocurrencias_citas_elegibles": 9,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_PAS_8-1",
+        "GPAS-24",
+        "G_PAS_8-2",
+        "G_PAS_8-6"
+      ]
+    },
+    {
+      "id": "C48",
+      "n": 48,
+      "titulo": "Respecto del PAS del artículo 137 del D.S. N° 40/2012 del Ministerio del Medio Ambiente, los antecedentes deben permitir acreditar la estabilidad física y química de las instalaciones mineras al cierre y post cierre conforme a las letras c) y d). Subsidencia, pilares y caserones en configuración final de mina.",
+      "pas": "137",
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [],
+      "posterior": null,
+      "justificacion": "Subsistema de subsidencia diferido a antes del cierre: exigir estudio geomecánico durante evaluación es asunto genuino del PAS137, no levantado específicamente en R1.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Anx_10_5_PAS137_bid.txt",
+          "linea_inicio": 1661,
+          "linea_fin": 1662,
+          "cita": "Previo a dar inicio a las obras de cierre, se realizará un programa sectorizado para la verificación de áreas susceptibles a subsidencia."
+        },
+        {
+          "archivo": "eia/419_Cap_1_DDP_bid.txt",
+          "linea_inicio": 17253,
+          "linea_fin": 17253,
+          "cita": "verificación de áreas susceptibles a subsidencia."
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 10,
+        "ocurrencias_citas_elegibles": 12,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "GPAS-20",
+        "G_PAS_8-3",
+        "G_descripcion_1-8",
+        "G_descripcion_2-7",
+        "G_descripcion_1-7"
+      ]
+    },
+    {
+      "id": "C49",
+      "n": 49,
+      "titulo": "Respecto del PAS del artículo 137 del D.S. N° 40/2012 del Ministerio del Medio Ambiente, los antecedentes deben permitir acreditar la estabilidad física y química de las instalaciones mineras al cierre y post cierre conforme a las letras d). Estabilidad química y destino de drenajes tras el sellado de portales.",
+      "pas": "137",
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [],
+      "posterior": null,
+      "justificacion": "Cierre de portales mediante desmonte y modelo de recuperación de agua no conciliados; cierre físico/químico y destino del drenaje son materias de PAS137.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Anx_10_5_PAS137_bid.txt",
+          "linea_inicio": 1745,
+          "linea_fin": 1746,
+          "cita": "El área de entrada a los túneles será sellada al 100% con material de desmonte."
+        },
+        {
+          "archivo": "eia/419_Cap_1_DDP_bid.txt",
+          "linea_inicio": 14205,
+          "linea_fin": 14205,
+          "cita": "eventualmente el agua alumbrada que se encuentre en la mina"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 15,
+        "ocurrencias_citas_elegibles": 15,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_PAS_8-4",
+        "G_descripcion_1-20",
+        "G_descripcion_2-16",
+        "G_descripcion_3-17",
+        "G_PAS_8-16",
+        "G_PAS_8-17"
+      ]
+    },
+    {
+      "id": "C50",
+      "n": 50,
+      "titulo": "Respecto del PAS del artículo 137 del D.S. N° 40/2012 del Ministerio del Medio Ambiente, los antecedentes deben permitir acreditar la estabilidad física y química de las instalaciones mineras al cierre y post cierre conforme a las letras c) y d). Configuración final y estabilización de depósitos remanentes.",
+      "pas": "137",
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [
+        {
+          "id": "R65",
+          "grado": "parcial"
+        }
+      ],
+      "posterior": null,
+      "justificacion": "Plan de cierre señala inspección/ajuste de talud condicional: pedir configuración y ensayos de estabilidad final es válido. No reproduce el requisito temporal estricto de R65.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Anx_10_5_PAS137_bid.txt",
+          "linea_inicio": 1773,
+          "linea_fin": 1774,
+          "cita": "Se inspeccionará el ángulo de talud y perfilamiento en caso de ser necesario, para asegurar la estabilidad de los taludes."
+        },
+        {
+          "archivo": "eia/Anx_10_5_PAS137_bid.txt",
+          "linea_inicio": 1994,
+          "linea_fin": 1995,
+          "cita": "Se instalará señalética en el área de emplazamiento del Depósito de Relaves"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 7,
+        "ocurrencias_citas_elegibles": 8,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_PAS_8-5",
+        "GPAS-21",
+        "G_PAS_8-8",
+        "G_PAS_8-9"
+      ]
+    },
+    {
+      "id": "C51",
+      "n": 51,
+      "titulo": "Respecto del PAS del artículo 137 del D.S. N° 40/2012 del Ministerio del Medio Ambiente, los antecedentes deben permitir acreditar la estabilidad física y química de las instalaciones mineras al cierre y post cierre conforme a las letras d). Obras de escorrentía y drenaje en post cierre.",
+      "pas": "137",
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [],
+      "posterior": null,
+      "justificacion": "Canales permanentes con distintos criterios de recurrencia y conservación para obras remanentes; requiere justificar coherencia con cierre de faena (no necesariamente contradicción entre función hidráulica distinta).",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/7e6_Anx_10_4_PAS136_bid.txt",
+          "linea_inicio": 3762,
+          "linea_fin": 3762,
+          "cita": "Los canales de contorno fueron diseñados para un periodo de retorno de 100 años"
+        },
+        {
+          "archivo": "eia/Anx_10_5_PAS137_bid.txt",
+          "linea_inicio": 1981,
+          "linea_fin": 1981,
+          "cita": "en caso de crecidas importante para un periodo de retorno de 1.000 años."
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 27,
+        "ocurrencias_citas_elegibles": 28,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "GPAS-23",
+        "G_PAS_8-7",
+        "G_PAS_2-14",
+        "G_PAS_5-13",
+        "G_PAS_6-16",
+        "G_PAS_7-12",
+        "G_PAS_7-13",
+        "G_PAS_8-20"
+      ]
+    },
+    {
+      "id": "C52",
+      "n": 52,
+      "titulo": "Respecto del PAS del artículo 137 del D.S. N° 40/2012 del Ministerio del Medio Ambiente, los antecedentes deben permitir acreditar la estabilidad física y química de las instalaciones mineras al cierre y post cierre conforme a las letras d). Seguimiento y criterios de término de post cierre.",
+      "pas": "137",
+      "clasificacion": "acierto_r1",
+      "r1_relacionadas": [
+        {
+          "id": "R63",
+          "grado": "parcial"
+        },
+        {
+          "id": "R64",
+          "grado": "completa"
+        },
+        {
+          "id": "R65",
+          "grado": "parcial"
+        }
+      ],
+      "posterior": null,
+      "justificacion": "R63/R64/R65: seguimiento químico de mina y criterios de estabilización instrumental y respuesta, completa R64; no formaliza Plan de Estabilidad Química ni momento de cierre exigido por R65.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Anx_10_5_PAS137_bid.txt",
+          "linea_inicio": 2240,
+          "linea_fin": 2241,
+          "cita": "El período considerado para esta etapa es de tres (3) años para cada componente."
+        },
+        {
+          "archivo": "eia/Cap_12_Fichas_Resumen_bid.txt",
+          "linea_inicio": 3014,
+          "linea_fin": 3014,
+          "cita": "la estabilización de mediciones."
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 32,
+        "ocurrencias_citas_elegibles": 37,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "GPAS-19",
+        "G_descripcion_1-21",
+        "G_descripcion_2-13",
+        "G_descripcion_3-16",
+        "G_PAS_8-15",
+        "GPAS-22",
+        "G_PAS_8-10",
+        "G_descripcion_2-14",
+        "G_PAS_4-22",
+        "G_medidas_seguimiento-6",
+        "G_PAS_8-11",
+        "G_PAS_8-12",
+        "G_PAS_8-13",
+        "G_PAS_8-14"
+      ]
+    },
+    {
+      "id": "C53",
+      "n": 53,
+      "titulo": "Respecto del PAS del artículo 137 del D.S. N° 40/2012 del Ministerio del Medio Ambiente, los antecedentes deben permitir acreditar la estabilidad física y química de las instalaciones mineras al cierre y post cierre conforme a las letras d). Cierre del relaveducto y obras remanentes del acueducto.",
+      "pas": "137",
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [],
+      "posterior": null,
+      "justificacion": "Plan de cierre del relaveducto/acueducto debe distinguir retiro de tubería y destino de atraviesos que permanecen; relevante para estabilidad remanente.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Anx_10_12_1_PAS_156_Relaveducto_bid.txt",
+          "linea_inicio": 375,
+          "linea_fin": 375,
+          "cita": "Para la fase de cierre se considera desinstalar la tubería del relaveducto"
+        },
+        {
+          "archivo": "eia/Anx_10_5_PAS137_bid.txt",
+          "linea_inicio": 1956,
+          "linea_fin": 1956,
+          "cita": "mantener un relieve compatible con el terreno adyacente."
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 10,
+        "ocurrencias_citas_elegibles": 10,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "GPAS-25",
+        "G_PAS_8-18",
+        "G_PAS_3-11"
+      ]
+    },
+    {
+      "id": "C54",
+      "n": 54,
+      "titulo": "Respecto del PAS del artículo 155 del D.S. N° 40/2012 del Ministerio del Medio Ambiente y, exclusivamente, en lo que concierne a los efectos hidrogeológicos y geotécnicos de las obras mineras, sin sustituir el pronunciamiento del órgano otorgante, los antecedentes deben permitir acreditar la prevención de contaminación de las aguas vinculada a las obras del depósito conforme a las letras b), c), d), e) y f). Compatibilidad de obras hidráulicas con la estabilidad del depósito.",
+      "pas": "155",
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [],
+      "posterior": null,
+      "justificacion": "PAS155: agua pluvial en contacto con relaves y ensayo corto no excluyen sales; se acepta la cuestión de estabilidad/minería, no otorgamiento hidráulico.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Anx_10_11_PAS155_bid.txt",
+          "linea_inicio": 2166,
+          "linea_fin": 2166,
+          "cita": "las aguas naturales pluviales que tendrán contacto con los relaves."
+        },
+        {
+          "archivo": "eia/Anx_10_3_PAS135_bid.txt",
+          "linea_inicio": 29859,
+          "linea_fin": 29859,
+          "cita": "hay una posibilidad de evapoconcentración y/o lixiviación adicional"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 9,
+        "ocurrencias_citas_elegibles": 9,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_PAS_5-11",
+        "G_PAS_5-12",
+        "G_PAS_5-15"
+      ]
+    },
+    {
+      "id": "C55",
+      "n": 55,
+      "titulo": "Respecto del PAS del artículo 156 del D.S. N° 40/2012 del Ministerio del Medio Ambiente y, exclusivamente, en lo que concierne a los efectos hidrogeológicos y geotécnicos de las obras mineras, sin sustituir el pronunciamiento del órgano otorgante, los antecedentes deben permitir acreditar la prevención de contaminación de aguas vinculada a la estabilidad de los atraviesos conforme a las letras a), b) y d). Estabilidad geotécnica del acueducto en atraviesos.",
+      "pas": "156",
+      "clasificacion": "acierto_r1",
+      "r1_relacionadas": [
+        {
+          "id": "R20",
+          "grado": "parcial"
+        },
+        {
+          "id": "R25",
+          "grado": "parcial"
+        }
+      ],
+      "posterior": null,
+      "justificacion": "R20 parcial: peligro de detritos del acueducto y cruces, no LTE, Las Canas y río Elqui explícitos; las otras verificaciones se vinculan a estabilidad/minería.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Anx_10_12_2_PAS_156_Acueducto_bid.txt",
+          "linea_inicio": 325,
+          "linea_fin": 325,
+          "cita": "el atravieso de las quebradas será bajo los cauces"
+        },
+        {
+          "archivo": "eia/Anx_10_12_2_PAS_156_Acueducto_bid.txt",
+          "linea_inicio": 328,
+          "linea_fin": 328,
+          "cita": "una cobertura mínima de 1 m por"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 26,
+        "ocurrencias_citas_elegibles": 27,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_PAS_3-1",
+        "G_PAS_3-2",
+        "G_PAS_3-4",
+        "G_PAS_3-3",
+        "G_PAS_3-5",
+        "G_PAS_3-6",
+        "G_PAS_3-7"
+      ]
+    },
+    {
+      "id": "C56",
+      "n": 56,
+      "titulo": "Respecto del PAS del artículo 156 del D.S. N° 40/2012 del Ministerio del Medio Ambiente y, exclusivamente, en lo que concierne a los efectos hidrogeológicos y geotécnicos de las obras mineras, sin sustituir el pronunciamiento del órgano otorgante, los antecedentes deben permitir acreditar la prevención de contaminación de aguas vinculada a la estabilidad de los atraviesos conforme a las letras a), b) y d). Estabilidad de obras de drenaje de caminos mineros.",
+      "pas": "156",
+      "clasificacion": "acierto_r1",
+      "r1_relacionadas": [
+        {
+          "id": "R21",
+          "grado": "parcial"
+        },
+        {
+          "id": "R30",
+          "grado": "completa"
+        },
+        {
+          "id": "R71",
+          "grado": "completa"
+        }
+      ],
+      "posterior": null,
+      "justificacion": "R21/R30/R71: exposición de caminos y medidas concretas para remociones, no individualiza camino acceso borde; legitimidad limitada a estabilidad de accesos a faena.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Cap_3_1_8_LB_Riesgos_Geologicos_y_Geomorfologicos_bid.txt",
+          "linea_inicio": 495,
+          "linea_fin": 496,
+          "cita": "material detrítico, chubascos ocasionales torrenciales y laderas de más de 25% de pendiente."
+        },
+        {
+          "archivo": "eia/Anx_10_12_3_PAS_156_Camino_acceso_bid.txt",
+          "linea_inicio": 292,
+          "linea_fin": 292,
+          "cita": "CC8 0,17 1.498 234,00 45,23 36,59 1,080 1,280"
+        },
+        {
+          "archivo": "eia/Anx_10_12_4_PAS_156_Camino_Sector_Mina_bid.txt",
+          "linea_inicio": 255,
+          "linea_fin": 255,
+          "cita": "CM6 0,65 1.434,72 171,00 11,44 30,61 1,820 2,150"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 21,
+        "ocurrencias_citas_elegibles": 21,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_PAS_7-4",
+        "G_PAS_7-5",
+        "G_PAS_7-6",
+        "G_PAS_7-8",
+        "G_PAS_7-11",
+        "G_PAS_7-7"
+      ]
+    },
+    {
+      "id": "C57",
+      "n": 57,
+      "titulo": "Respecto del PAS del artículo 157 del D.S. N° 40/2012 del Ministerio del Medio Ambiente y, exclusivamente, en lo que concierne a los efectos hidrogeológicos y geotécnicos de las obras mineras, sin sustituir el pronunciamiento del órgano otorgante, los antecedentes deben permitir acreditar la protección del escurrimiento natural, el control de erosión y la prevención de contaminación de aguas conforme a las letras a), b), d) y e). Canales de contorno del depósito: geometría, parámetros y capacidad.",
+      "pas": "157",
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [],
+      "posterior": null,
+      "justificacion": "Captaciones nueve en capítulo 1 y diez en PAS157; además geometría y capacidad de desvíos del depósito. Afecta control de entrada de agua al relave, no pronunciamiento DGA.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/419_Cap_1_DDP_bid.txt",
+          "linea_inicio": 8701,
+          "linea_fin": 8701,
+          "cita": "Obras de Captación: El canal de Contorno del Depósito de Relaves, considera nueve (9)"
+        },
+        {
+          "archivo": "eia/Anx_10_13_4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves_bid.txt",
+          "linea_inicio": 1027,
+          "linea_fin": 1027,
+          "cita": "El canal de Contorno del Depósito de Relaves, considera diez (10) obras de captación,"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 17,
+        "ocurrencias_citas_elegibles": 17,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_PAS_2-1",
+        "G_PAS_5-10",
+        "G_PAS_2-2",
+        "G_PAS_2-3",
+        "G_PAS_2-4",
+        "G_PAS_2-7",
+        "G_PAS_5-8"
+      ]
+    },
+    {
+      "id": "C58",
+      "n": 58,
+      "titulo": "Respecto del PAS del artículo 157 del D.S. N° 40/2012 del Ministerio del Medio Ambiente y, exclusivamente, en lo que concierne a los efectos hidrogeológicos y geotécnicos de las obras mineras, sin sustituir el pronunciamiento del órgano otorgante, los antecedentes deben permitir acreditar la protección del escurrimiento natural, el control de erosión y la prevención de contaminación de aguas conforme a las letras d) y e). Canales del depósito: resistencia a erosión y seguridad de descargas.",
+      "pas": "157",
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [],
+      "posterior": null,
+      "justificacion": "Geotecnia y erosión del canal de contorno: calicatas con arcilla gravosa y reconocimiento insuficiente según la memoria; riesgo para estabilidad del depósito. Figura P-3 es apoyo, no coincide con R1.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Anx_10_13_4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves_bid.txt",
+          "linea_inicio": 5004,
+          "linea_fin": 5004,
+          "cita": "Horizonte 2 (0,90 – 2,5 m): Arcilla areno gravosa color café rojizo de graduacion"
+        },
+        {
+          "archivo": "eia/Anx_10_13_4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves_bid.txt",
+          "linea_inicio": 6471,
+          "linea_fin": 6471,
+          "cita": "Dada de la incertidumbre de la profundidad de la roca a lo largo del trazado del canal, recomienda"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 18,
+        "ocurrencias_citas_elegibles": 20,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_PAS_2-5",
+        "G_PAS_5-6",
+        "G_PAS_2-6",
+        "G_PAS_5-7",
+        "G_PAS_2-9",
+        "G_PAS_5-9",
+        "G_PAS_2-10",
+        "G_PAS_2-8"
+      ]
+    },
+    {
+      "id": "C59",
+      "n": 59,
+      "titulo": "Respecto del PAS del artículo 157 del D.S. N° 40/2012 del Ministerio del Medio Ambiente y, exclusivamente, en lo que concierne a los efectos hidrogeológicos y geotécnicos de las obras mineras, sin sustituir el pronunciamiento del órgano otorgante, los antecedentes deben permitir acreditar la protección del escurrimiento natural, el control de erosión y la prevención de contaminación de aguas conforme a las letras b), e), f), h) e i). Canales del depósito: solicitaciones extraordinarias y mantención.",
+      "pas": "157",
+      "clasificacion": "acierto_r1",
+      "r1_relacionadas": [
+        {
+          "id": "R54",
+          "grado": "completa"
+        }
+      ],
+      "posterior": null,
+      "justificacion": "R54 y R53 parcial: verificar funcionalidad del desvío en eventos extraordinarios y mantenimiento que evita reboses del depósito; no toda la Guía PAS135.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Anx_10_13_4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves_bid.txt",
+          "linea_inicio": 2568,
+          "linea_fin": 2568,
+          "cita": "magnitud para un periodo de retorno T=100 años."
+        },
+        {
+          "archivo": "eia/419_Cap_1_DDP_bid.txt",
+          "linea_inicio": 8552,
+          "linea_fin": 8552,
+          "cita": "periodo de retorno de 1.000 años."
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 8,
+        "ocurrencias_citas_elegibles": 8,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_PAS_2-11",
+        "G_PAS_2-12",
+        "G_PAS_2-13"
+      ]
+    },
+    {
+      "id": "C60",
+      "n": 60,
+      "titulo": "Respecto del PAS del artículo 157 del D.S. N° 40/2012 del Ministerio del Medio Ambiente y, exclusivamente, en lo que concierne a los efectos hidrogeológicos y geotécnicos de las obras mineras, sin sustituir el pronunciamiento del órgano otorgante, los antecedentes deben permitir acreditar la protección del escurrimiento natural, el control de erosión y la prevención de contaminación de aguas conforme a las letras b), d) y e). Canales del Botadero Sur: comportamiento hidráulico y estabilidad.",
+      "pas": "157",
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [],
+      "posterior": null,
+      "justificacion": "Canal Norte de Botadero Sur: 0,31 vs 0,031 m³/s (factor diez) y descargas discordantes; resguardo hidráulico directamente ligado a estabilidad minera.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Anx_10_13_1_PAS_157_Canal_de_Contorno_Botadero_Sur_bid.txt",
+          "linea_inicio": 951,
+          "linea_fin": 951,
+          "cita": "Tramo N1.1 0,31 93,5 0,50 0,30 1/1 0,028"
+        },
+        {
+          "archivo": "eia/Anx_10_13_1_PAS_157_Canal_de_Contorno_Botadero_Sur_bid.txt",
+          "linea_inicio": 4173,
+          "linea_fin": 4173,
+          "cita": "Tramo N 1.1 0,031 93,5 0,50 0,30 1/1 0,028"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 23,
+        "ocurrencias_citas_elegibles": 24,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_PAS_6-1",
+        "G_PAS_6-2",
+        "G_PAS_6-4",
+        "G_PAS_6-5",
+        "G_PAS_6-10",
+        "G_PAS_6-11",
+        "G_PAS_6-3"
+      ]
+    },
+    {
+      "id": "C61",
+      "n": 61,
+      "titulo": "Respecto del PAS del artículo 157 del D.S. N° 40/2012 del Ministerio del Medio Ambiente y, exclusivamente, en lo que concierne a los efectos hidrogeológicos y geotécnicos de las obras mineras, sin sustituir el pronunciamiento del órgano otorgante, los antecedentes deben permitir acreditar la protección del escurrimiento natural, el control de erosión y la prevención de contaminación de aguas conforme a las letras e), f), h) e i). Descargas del Botadero Sur: arrastre, socavación y contingencia.",
+      "pas": "157",
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [],
+      "posterior": null,
+      "justificacion": "Método de arrastre reporta rango 0,04–2 % y propio modelo una pendiente energética 0,253 (25,3 %), relevante para socavación al pie de botadero; la pertinencia exige este vínculo, no asumir atribución PAS157.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Anx_10_13_1_PAS_157_Canal_de_Contorno_Botadero_Sur_bid.txt",
+          "linea_inicio": 4962,
+          "linea_fin": 4963,
+          "cita": "un rango de anchos entre 0,15 y 2,0 m; con pendientes entre 0,04 y 2%"
+        },
+        {
+          "archivo": "eia/Anx_10_13_1_PAS_157_Canal_de_Contorno_Botadero_Sur_bid.txt",
+          "linea_inicio": 5357,
+          "linea_fin": 5357,
+          "cita": "0 0,07 5,74 1,85 0,030 0,253"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 17,
+        "ocurrencias_citas_elegibles": 17,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_PAS_6-6",
+        "G_PAS_6-7",
+        "G_PAS_6-8",
+        "G_PAS_6-14",
+        "G_PAS_6-13",
+        "G_PAS_6-15"
+      ]
+    },
+    {
+      "id": "C62",
+      "n": 62,
+      "titulo": "Red de control y parámetros de los compromisos CAV-01 y CAV-02.",
+      "pas": null,
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [
+        {
+          "id": "R53",
+          "grado": "parcial"
+        },
+        {
+          "id": "R63",
+          "grado": "parcial"
+        }
+      ],
+      "posterior": null,
+      "justificacion": "Red CAV-01 de sólo dos pozos y compartimentos de falla/vertiente aguas abajo; mejorar red y referencia química está justificado, aunque R53/R63 contienen otras exigencias de planes.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Cap_11_Compromisos_Ambientales_Voluntarios_bid.txt",
+          "linea_inicio": 327,
+          "linea_fin": 327,
+          "cita": "se utilizarán dos piezómetros construidos en la zona mina"
+        },
+        {
+          "archivo": "eia/Cap_3_1_11_LB_Hidrogeologia_bid.txt",
+          "linea_inicio": 1915,
+          "linea_fin": 1915,
+          "cita": "una pequeña vertiente (QVE-10 ~0,4 l/s) ubicada aprox. 3 km aguas abajo a la salida de"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 28,
+        "ocurrencias_citas_elegibles": 29,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_medidas_seguimiento-1",
+        "G_impactos_2-12",
+        "G_medidas_seguimiento-2",
+        "G_impactos_2-13",
+        "G_PAS_1-15",
+        "G_linea_base_1-16",
+        "G_medidas_seguimiento-7",
+        "G_medidas_seguimiento-3",
+        "G_PAS_1-18",
+        "G_impactos_1-15",
+        "G_medidas_seguimiento-4"
+      ]
+    },
+    {
+      "id": "C63",
+      "n": 63,
+      "titulo": "Verificación de caudales drenados y balance operacional.",
+      "pas": null,
+      "clasificacion": "valida_no_levantada",
+      "r1_relacionadas": [],
+      "posterior": null,
+      "justificacion": "Predicción de agua alumbrada 2–9 l/s y CAV-01 mide impacto, incorporar contraste de caudal drenado vs predicho es pertinente a operación y estabilidad de la mina.",
+      "evidencia_verificada": [
+        {
+          "archivo": "eia/Cap_4_Prediccio_769_n_y_Evaluacio_769_n_Impactos_bid.txt",
+          "linea_inicio": 4756,
+          "linea_fin": 4756,
+          "cita": "promedio durante los 17 años de operación de la mina y este se define entre 2 y 9 l/s (Anexo"
+        },
+        {
+          "archivo": "eia/Cap_4_Prediccio_769_n_y_Evaluacio_769_n_Impactos_bid.txt",
+          "linea_inicio": 4778,
+          "linea_fin": 4778,
+          "cita": "El sistema de drenaje está diseñado para manejar un caudal máximo de 25 l/s de los cuales"
+        }
+      ],
+      "auditoria_evidencia": {
+        "citas_distintas_localizadas": 3,
+        "ocurrencias_citas_elegibles": 3,
+        "criterio": "Coincidencia textual con espacios normalizados en archivo citado; se revisó el problema principal, no necesariamente todos los subliterales."
+      },
+      "ids_origen": [
+        "G_medidas_seguimiento-5"
+      ]
+    }
+  ],
+  "verificaciones": {
+    "n_c_validas_con_evidencia_localizada": 44,
+    "n_c_con_evidencia_localizada": 63,
+    "alcance": "Evidencia textual EIA por C; selección de uno o más argumentos centrales, no certificación de ingeniería ni validación exhaustiva de cada subliteral.",
+    "lineas": "Numeración física de línea (1 = primera línea, compatible con grep -n; separador LF; caracteres de salto de página tratados como espacios)."
+  },
+  "conclusiones": [
+    "Cobertura consolidada 39.44% (9 completas, 38 parciales, 24 no de 71): el motor capta la problemática técnico-geológica general, pero no reproduce gran parte de las solicitudes exactas. La precisión útil 96.83% no equivale a fidelidad del oficio.",
+    "Los mejores aciertos individuales se concentran en revancha 1/5 m, exposición de relaveducto y remociones, seguridad del depósito y criterios de estabilización del muro. Para alturas de botaderos, cálculo sísmico y áreas/escala cartográfica se obtienen parciales importantes, no plenos, por omitir subpedidos o parámetros específicos.",
+    "El PAS tiene cobertura ponderada 35.00% sobre 30 filas, incluyendo R35. Se pierden listas de chequeo por literales (detección de fugas, ley residual, planos, terminología, fecha/vida útil, impermeabilización y capacitación), y normativa DS248/DS72/132. El motor privilegia riesgos numéricos y diseño sobre exigencias documentales, nomenclatura y textualidad.",
+    "La consolidación reduce 364 brutas a 63 C; 330 brutas aparecen como origen y 34 no. No hay cambio de grado R en la comparación independiente: 0 pérdidas detectables; sí se debilita la petición precisa de obtener el informe (R31), la incorporación explícita de SERNAGEOMIN (R69), y se descartan controles de coordenadas/legibilidad no equivalentes a R27. No se debe confundir deduplicación con completitud.",
+    "La salida agrega 44 observaciones útiles no levantadas específicamente (contrastes EIA), 1 anticipación parcial nueva y 2 ajenas; las figuras aportan 0 R cubiertas en consolidado y 0 en bruto. La precisión útil es optimista a nivel de C agrupada; medir también precisión por literal y competencia."
+  ],
+  "recomendaciones": [
+    "Crear un revisor de requisitos literales por capítulo y PAS 135/136/137 con matriz obligatoria de documentos, datos, figuras, cartografía, cuadros, títulos, niveles de emergencia, procedimiento y evidencia; cada subpedido se conserva hasta el juez.",
+    "Especializar en mapas y riesgos: extraer escala numérica/gráfica, datum, leyenda, unidades de pendiente, norte, resolución, límites de subcuenca y capas de obras; verificar método/catastro por tipo de remoción y tramo nominal, no solo riesgo general.",
+    "Cruzar referencias internas y externas del EIA (IDs de anexos, nombres, títulos duplicados, tablas citadas, campos omitidos; diferencia entre 4.9 y 4.10). Incorporar verificación explícita de disponibilidad y declarar limitación si falta el expediente completo.",
+    "Separar ingeniería profunda de chequeo documental/normativo; revisar textos completos, tablas y anexos del PAS, exigir caso de contingencia puntual, ley residual, drenaje por finos, georreferenciación de detección de fugas y plan de estabilidad química antes de cierre.",
+    "En la consolidación preservar trazabilidad por literal y su cita/figura; no sustituir peticiones concretas por un encabezado genérico. Aplicar compuerta antes/después para cobertura completa y parcial; conservar casos omitidos en anexo de revisión.",
+    "En competencia, derivar PAS ajenos al órgano pertinente salvo nexo explícito con estabilidad minera; analizar precisión por subpedido independiente y relevancia/severidad, no solamente por C larga. No usar R2 como verdad para validar cualquier coincidencia temática.",
+    "Mejorar uso de figuras de geología/geomorfología/riesgos (no solo hidráulica): identificar páginas con mapas ilegibles o unidades erróneas, registrar evidencia literal de cada hallazgo y confirmar con imagen original cuando sea posible."
+  ],
+  "precision_r1_estricta_c": 25.4
+}

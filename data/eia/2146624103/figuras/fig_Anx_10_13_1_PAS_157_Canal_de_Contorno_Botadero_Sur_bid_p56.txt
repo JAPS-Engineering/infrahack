@@ -1,0 +1,20 @@
+[Figura descrita por modelo de visión: Anx_10.13.1_PAS_157_Canal_de_Contorno_Botadero_Sur.bid.pdf, página 56]
+TIPO: tabla en imagen + gráfico de líneas (curvas IDF)
+TÍTULO Y NÚMERO: Tabla 3.12. “Resumen de resultados de intensidades de diseño”; Figura 3.8. “Curvas IDF Estación Almendral”
+EJES, ESCALAS Y UNIDADES:
+- Tabla 3.12: columnas Nombre, Área [km2], Hi [m]*, Tc (hr) Adoptado, e I_t^T [mm/hr] con subcolumnas T=2, T=5, T=10, T=20, T=50, T=100. Escala numérica decimal con coma.
+- Figura 3.8: eje x “Duración [horas]”, marcas de 0 a 26 en pasos de 2; eje y “Intensidad [mm/hr]”, marcas de 0 a 40 en pasos de 5; retícula gris; curvas terminan visualmente en x≈24 aunque el eje llega a 26.
+LEYENDA Y SÍMBOLOS:
+- Tabla: *Hi: Altitud media de la cuenca aportante. I_t^T [mm/hr] agrupa las intensidades para distintas recurrencias T.
+- Figura: puntos/punteado T=200; línea fina negra T=100; línea fina gris T=50; línea gruesa negra T=25; línea discontinua gris claro T=5; línea discontinua gruesa negra T=2.
+VALORES LEGIBLES:
+- Tabla: SUBCUENCA ABS-1: Área 0,021 km2; Hi 1544,7 m; Tc 0,17 hr; T=2 11,5; T=5 18,8; T=10 23,4; T=20 27,9; T=50 33,8; T=100 38,2 mm/hr.
+- Tabla: SUBCUENCA ABS-2: Área 0,017 km2; Hi 1545,9 m; Tc 0,21 hr; T=2 10,9; T=5 17,8; T=10 22,2; T=20 26,4; T=50 32,0; T=100 36,2 mm/hr.
+- Tabla: SUBCUENCA ABS-3: Área 0,005 km2; Hi 1537,9 m; Tc 0,17 hr; T=2 11,5; T=5 18,8; T=10 23,4; T=20 27,9; T=50 33,8; T=100 38,2 mm/hr.
+- Figura 3.8 (lecturas aproximadas, no exactas): todas las curvas decrecen con la duración; cerca del inicio, T=200 ≈23–24 mm/hr, T=100/T=50/T=25 ≈17–19 mm/hr, T=5 ≈10–11 mm/hr, T=2 ≈6 mm/hr; hacia 24 h, T=200 ≈6 mm/hr, T=100/T=50/T=25 ≈5 mm/hr, T=5 ≈3 mm/hr, T=2 ≈2–2,5 mm/hr.
+ANOMALÍAS:
+- La tabla solo reporta T=2, 5, 10, 20, 50 y 100, mientras la figura incluye T=200 y T=25; T=200 y T=25 no aparecen en la tabla.
+- El texto dice que la Figura 3.8 corresponde a duraciones de 24 h y que la Figura 3.9 muestra curvas para duraciones menores a 1 h, pero solo se muestra la Figura 3.8; no hay Figura 3.9 en la página.
+- Unidad escrita como “mm/hr” y área como “km2” en lugar de km²; sin norma o límite de referencia visible.
+- Eje x de la figura llega a 26 h aunque las curvas se ven hasta 24 h; no hay coordenadas ni fechas.
+- ABS-1 y ABS-3 tienen idénticos valores de intensidad y Tc, pese a áreas distintas; posible repetición/error de transcripción a verificar.

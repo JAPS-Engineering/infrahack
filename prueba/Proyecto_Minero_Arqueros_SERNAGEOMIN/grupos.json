@@ -1,0 +1,375 @@
+{
+ "G_PAS_1": {
+  "archivos": [
+   "eia/Anx_10_3_PAS135_bid.txt",
+   "eia/fig_Anx_10_3_PAS135_bid_p20.txt",
+   "eia/fig_Anx_10_3_PAS135_bid_p32.txt",
+   "eia/fig_Anx_10_3_PAS135_bid_p35.txt",
+   "eia/fig_Anx_10_3_PAS135_bid_p38.txt",
+   "eia/fig_Anx_10_3_PAS135_bid_p39.txt",
+   "eia/fig_Anx_10_3_PAS135_bid_p40.txt",
+   "eia/fig_Anx_10_3_PAS135_bid_p41.txt",
+   "eia/fig_Anx_10_3_PAS135_bid_p42.txt",
+   "eia/fig_Anx_10_3_PAS135_bid_p43.txt",
+   "eia/fig_Anx_10_3_PAS135_bid_p46.txt",
+   "eia/fig_Anx_10_3_PAS135_bid_p49.txt",
+   "eia/fig_Anx_10_3_PAS135_bid_p51.txt",
+   "eia/fig_Anx_10_3_PAS135_bid_p52.txt",
+   "eia/fig_Anx_10_3_PAS135_bid_p61.txt",
+   "eia/fig_Anx_10_3_PAS135_bid_p63.txt",
+   "eia/fig_Anx_10_3_PAS135_bid_p64.txt",
+   "eia/fig_Anx_10_3_PAS135_bid_p65.txt",
+   "eia/fig_Anx_10_3_PAS135_bid_p66.txt",
+   "eia/fig_Anx_10_3_PAS135_bid_p67.txt",
+   "eia/fig_Anx_10_3_PAS135_bid_p68.txt",
+   "eia/fig_Anx_10_3_PAS135_bid_p69.txt",
+   "eia/fig_Anx_10_3_PAS135_bid_p70.txt",
+   "eia/fig_Anx_10_3_PAS135_bid_p78.txt",
+   "eia/fig_Anx_10_3_PAS135_bid_p80.txt",
+   "eia/fig_Anx_10_3_PAS135_bid_p91.txt"
+  ],
+  "foco": "PAS desde las competencias de SERNAGEOMIN; el archivo es muy largo: ubica con grep las secciones de competencia de la entidad y léelas completas, sin leer las ajenas"
+ },
+ "G_PAS_2": {
+  "archivos": [
+   "eia/Anx_10_13_4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves_bid.txt",
+   "eia/fig_Anx_10_13_4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves_bi_p17.txt",
+   "eia/fig_Anx_10_13_4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves_bi_p18.txt",
+   "eia/fig_Anx_10_13_4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves_bi_p20.txt",
+   "eia/fig_Anx_10_13_4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves_bi_p21.txt",
+   "eia/fig_Anx_10_13_4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves_bi_p22.txt",
+   "eia/fig_Anx_10_13_4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves_bi_p31.txt",
+   "eia/fig_Anx_10_13_4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves_bi_p32.txt",
+   "eia/fig_Anx_10_13_4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves_bi_p34.txt",
+   "eia/fig_Anx_10_13_4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves_bi_p35.txt",
+   "eia/fig_Anx_10_13_4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves_bi_p48.txt",
+   "eia/fig_Anx_10_13_4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves_bi_p49.txt",
+   "eia/fig_Anx_10_13_4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves_bi_p52.txt",
+   "eia/fig_Anx_10_13_4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves_bi_p54.txt",
+   "eia/fig_Anx_10_13_4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves_bi_p55.txt",
+   "eia/fig_Anx_10_13_4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves_bi_p56.txt",
+   "eia/fig_Anx_10_13_4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves_bi_p57.txt",
+   "eia/fig_Anx_10_13_4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves_bi_p63.txt",
+   "eia/fig_Anx_10_13_4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves_bi_p68.txt",
+   "eia/fig_Anx_10_13_4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves_bi_p69.txt",
+   "eia/fig_Anx_10_13_4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves_bi_p87.txt",
+   "eia/fig_Anx_10_13_4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves_bi_p88.txt",
+   "eia/fig_Anx_10_13_4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves_bi_p9.txt",
+   "eia/fig_Anx_10_13_4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves_bi_p94.txt",
+   "eia/fig_Anx_10_13_4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves_bi_p95.txt",
+   "eia/fig_Anx_10_13_4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves_bi_p96.txt"
+  ],
+  "foco": "PAS desde las competencias de SERNAGEOMIN; el archivo es muy largo: ubica con grep las secciones de competencia de la entidad y léelas completas, sin leer las ajenas"
+ },
+ "G_PAS_3": {
+  "archivos": [
+   "eia/Anx_10_12_2_PAS_156_Acueducto_bid.txt"
+  ],
+  "foco": "PAS desde las competencias de SERNAGEOMIN; el archivo es muy largo: ubica con grep las secciones de competencia de la entidad y léelas completas, sin leer las ajenas"
+ },
+ "G_PAS_4": {
+  "archivos": [
+   "eia/7e6_Anx_10_4_PAS136_bid.txt",
+   "eia/fig_7e6_Anx_10_4_PAS136_bid_p13.txt",
+   "eia/fig_7e6_Anx_10_4_PAS136_bid_p17.txt",
+   "eia/fig_7e6_Anx_10_4_PAS136_bid_p18.txt",
+   "eia/fig_7e6_Anx_10_4_PAS136_bid_p21.txt",
+   "eia/fig_7e6_Anx_10_4_PAS136_bid_p28.txt",
+   "eia/fig_7e6_Anx_10_4_PAS136_bid_p32.txt",
+   "eia/fig_7e6_Anx_10_4_PAS136_bid_p35.txt",
+   "eia/fig_7e6_Anx_10_4_PAS136_bid_p36.txt",
+   "eia/fig_7e6_Anx_10_4_PAS136_bid_p39.txt",
+   "eia/fig_7e6_Anx_10_4_PAS136_bid_p46.txt",
+   "eia/fig_7e6_Anx_10_4_PAS136_bid_p47.txt",
+   "eia/fig_7e6_Anx_10_4_PAS136_bid_p65.txt",
+   "eia/fig_7e6_Anx_10_4_PAS136_bid_p68.txt",
+   "eia/fig_7e6_Anx_10_4_PAS136_bid_p69.txt",
+   "eia/fig_7e6_Anx_10_4_PAS136_bid_p70.txt",
+   "eia/fig_7e6_Anx_10_4_PAS136_bid_p71.txt",
+   "eia/fig_7e6_Anx_10_4_PAS136_bid_p72.txt",
+   "eia/fig_7e6_Anx_10_4_PAS136_bid_p75.txt",
+   "eia/fig_7e6_Anx_10_4_PAS136_bid_p76.txt",
+   "eia/fig_7e6_Anx_10_4_PAS136_bid_p78.txt",
+   "eia/fig_7e6_Anx_10_4_PAS136_bid_p79.txt",
+   "eia/fig_7e6_Anx_10_4_PAS136_bid_p85.txt",
+   "eia/fig_7e6_Anx_10_4_PAS136_bid_p86.txt",
+   "eia/fig_7e6_Anx_10_4_PAS136_bid_p88.txt",
+   "eia/fig_7e6_Anx_10_4_PAS136_bid_p91.txt"
+  ],
+  "foco": "PAS desde las competencias de SERNAGEOMIN; el archivo es muy largo: ubica con grep las secciones de competencia de la entidad y léelas completas, sin leer las ajenas"
+ },
+ "G_PAS_5": {
+  "archivos": [
+   "eia/Anx_10_11_PAS155_bid.txt"
+  ],
+  "foco": "PAS desde las competencias de SERNAGEOMIN"
+ },
+ "G_PAS_6": {
+  "archivos": [
+   "eia/Anx_10_13_1_PAS_157_Canal_de_Contorno_Botadero_Sur_bid.txt",
+   "eia/fig_Anx_10_13_1_PAS_157_Canal_de_Contorno_Botadero_Sur_bid_p13.txt",
+   "eia/fig_Anx_10_13_1_PAS_157_Canal_de_Contorno_Botadero_Sur_bid_p14.txt",
+   "eia/fig_Anx_10_13_1_PAS_157_Canal_de_Contorno_Botadero_Sur_bid_p16.txt",
+   "eia/fig_Anx_10_13_1_PAS_157_Canal_de_Contorno_Botadero_Sur_bid_p23.txt",
+   "eia/fig_Anx_10_13_1_PAS_157_Canal_de_Contorno_Botadero_Sur_bid_p25.txt",
+   "eia/fig_Anx_10_13_1_PAS_157_Canal_de_Contorno_Botadero_Sur_bid_p26.txt",
+   "eia/fig_Anx_10_13_1_PAS_157_Canal_de_Contorno_Botadero_Sur_bid_p27.txt",
+   "eia/fig_Anx_10_13_1_PAS_157_Canal_de_Contorno_Botadero_Sur_bid_p28.txt",
+   "eia/fig_Anx_10_13_1_PAS_157_Canal_de_Contorno_Botadero_Sur_bid_p29.txt",
+   "eia/fig_Anx_10_13_1_PAS_157_Canal_de_Contorno_Botadero_Sur_bid_p30.txt",
+   "eia/fig_Anx_10_13_1_PAS_157_Canal_de_Contorno_Botadero_Sur_bid_p42.txt",
+   "eia/fig_Anx_10_13_1_PAS_157_Canal_de_Contorno_Botadero_Sur_bid_p43.txt",
+   "eia/fig_Anx_10_13_1_PAS_157_Canal_de_Contorno_Botadero_Sur_bid_p45.txt",
+   "eia/fig_Anx_10_13_1_PAS_157_Canal_de_Contorno_Botadero_Sur_bid_p46.txt",
+   "eia/fig_Anx_10_13_1_PAS_157_Canal_de_Contorno_Botadero_Sur_bid_p47.txt",
+   "eia/fig_Anx_10_13_1_PAS_157_Canal_de_Contorno_Botadero_Sur_bid_p48.txt",
+   "eia/fig_Anx_10_13_1_PAS_157_Canal_de_Contorno_Botadero_Sur_bid_p49.txt",
+   "eia/fig_Anx_10_13_1_PAS_157_Canal_de_Contorno_Botadero_Sur_bid_p50.txt",
+   "eia/fig_Anx_10_13_1_PAS_157_Canal_de_Contorno_Botadero_Sur_bid_p51.txt",
+   "eia/fig_Anx_10_13_1_PAS_157_Canal_de_Contorno_Botadero_Sur_bid_p56.txt",
+   "eia/fig_Anx_10_13_1_PAS_157_Canal_de_Contorno_Botadero_Sur_bid_p58.txt",
+   "eia/fig_Anx_10_13_1_PAS_157_Canal_de_Contorno_Botadero_Sur_bid_p60.txt",
+   "eia/fig_Anx_10_13_1_PAS_157_Canal_de_Contorno_Botadero_Sur_bid_p77.txt",
+   "eia/fig_Anx_10_13_1_PAS_157_Canal_de_Contorno_Botadero_Sur_bid_p78.txt",
+   "eia/fig_Anx_10_13_1_PAS_157_Canal_de_Contorno_Botadero_Sur_bid_p9.txt"
+  ],
+  "foco": "PAS desde las competencias de SERNAGEOMIN"
+ },
+ "G_PAS_7": {
+  "archivos": [
+   "eia/Anx_10_12_3_PAS_156_Camino_acceso_bid.txt",
+   "eia/Anx_10_12_4_PAS_156_Camino_Sector_Mina_bid.txt"
+  ],
+  "foco": "PAS desde las competencias de SERNAGEOMIN"
+ },
+ "G_PAS_8": {
+  "archivos": [
+   "eia/Anx_10_12_1_PAS_156_Relaveducto_bid.txt",
+   "eia/Anx_10_12_5_PAS_156_Camino_Muro_de_Relaves_bid.txt",
+   "eia/Anx_10_12_PAS_156_Portada_bid.txt",
+   "eia/Anx_10_13_PAS_157_Portada_bid.txt",
+   "eia/Anx_10_5_PAS137_bid.txt",
+   "eia/Cap_9_Plan_de_Seguimiento_bid.txt",
+   "eia/fig_Anx_10_12_1_PAS_156_Relaveducto_bid_p10.txt",
+   "eia/fig_Anx_10_12_1_PAS_156_Relaveducto_bid_p13.txt",
+   "eia/fig_Anx_10_12_1_PAS_156_Relaveducto_bid_p15.txt",
+   "eia/fig_Anx_10_12_1_PAS_156_Relaveducto_bid_p28.txt",
+   "eia/fig_Anx_10_12_1_PAS_156_Relaveducto_bid_p29.txt",
+   "eia/fig_Anx_10_12_1_PAS_156_Relaveducto_bid_p31.txt",
+   "eia/fig_Anx_10_12_1_PAS_156_Relaveducto_bid_p33.txt",
+   "eia/fig_Anx_10_12_1_PAS_156_Relaveducto_bid_p34.txt",
+   "eia/fig_Anx_10_12_1_PAS_156_Relaveducto_bid_p35.txt",
+   "eia/fig_Anx_10_12_1_PAS_156_Relaveducto_bid_p36.txt",
+   "eia/fig_Anx_10_12_1_PAS_156_Relaveducto_bid_p41.txt",
+   "eia/fig_Anx_10_12_1_PAS_156_Relaveducto_bid_p42.txt",
+   "eia/fig_Anx_10_12_1_PAS_156_Relaveducto_bid_p43.txt",
+   "eia/fig_Anx_10_12_1_PAS_156_Relaveducto_bid_p45.txt",
+   "eia/fig_Anx_10_12_1_PAS_156_Relaveducto_bid_p66.txt",
+   "eia/fig_Anx_10_12_1_PAS_156_Relaveducto_bid_p67.txt",
+   "eia/fig_Anx_10_12_1_PAS_156_Relaveducto_bid_p70.txt",
+   "eia/fig_Anx_10_12_1_PAS_156_Relaveducto_bid_p71.txt",
+   "eia/fig_Anx_10_12_1_PAS_156_Relaveducto_bid_p74.txt",
+   "eia/fig_Anx_10_12_1_PAS_156_Relaveducto_bid_p8.txt",
+   "eia/fig_Anx_10_12_1_PAS_156_Relaveducto_bid_p9.txt",
+   "eia/fig_Anx_10_12_5_PAS_156_Camino_Muro_de_Relaves_bid_p12.txt",
+   "eia/fig_Anx_10_12_5_PAS_156_Camino_Muro_de_Relaves_bid_p9.txt",
+   "eia/fig_Anx_10_5_PAS137_bid_p14.txt",
+   "eia/fig_Anx_10_5_PAS137_bid_p15.txt",
+   "eia/fig_Anx_10_5_PAS137_bid_p17.txt",
+   "eia/fig_Anx_10_5_PAS137_bid_p18.txt",
+   "eia/fig_Anx_10_5_PAS137_bid_p19.txt",
+   "eia/fig_Anx_10_5_PAS137_bid_p20.txt",
+   "eia/fig_Anx_10_5_PAS137_bid_p21.txt",
+   "eia/fig_Anx_10_5_PAS137_bid_p23.txt",
+   "eia/fig_Anx_10_5_PAS137_bid_p25.txt",
+   "eia/fig_Anx_10_5_PAS137_bid_p28.txt",
+   "eia/fig_Anx_10_5_PAS137_bid_p30.txt",
+   "eia/fig_Anx_10_5_PAS137_bid_p32.txt",
+   "eia/fig_Anx_10_5_PAS137_bid_p33.txt",
+   "eia/fig_Anx_10_5_PAS137_bid_p37.txt"
+  ],
+  "foco": "PAS desde las competencias de SERNAGEOMIN"
+ },
+ "G_impactos_1": {
+  "archivos": [
+   "eia/Cap_4_Prediccio_769_n_y_Evaluacio_769_n_Impactos_bid.txt",
+   "eia/fig_Cap_4_Prediccio_769_n_y_Evaluacio_769_n_Impactos_bid_p117.txt",
+   "eia/fig_Cap_4_Prediccio_769_n_y_Evaluacio_769_n_Impactos_bid_p139.txt",
+   "eia/fig_Cap_4_Prediccio_769_n_y_Evaluacio_769_n_Impactos_bid_p143.txt",
+   "eia/fig_Cap_4_Prediccio_769_n_y_Evaluacio_769_n_Impactos_bid_p152.txt",
+   "eia/fig_Cap_4_Prediccio_769_n_y_Evaluacio_769_n_Impactos_bid_p158.txt"
+  ],
+  "foco": "impactos desde las competencias de SERNAGEOMIN"
+ },
+ "G_impactos_2": {
+  "archivos": [
+   "eia/851_Cap_5_Ana_769_lisis_Arti_769_culo_11_bid.txt"
+  ],
+  "foco": "impactos desde las competencias de SERNAGEOMIN"
+ },
+ "G_linea_base_1": {
+  "archivos": [
+   "eia/Cap_3_1_13_LB_Calidad_Aguas_Subterraneas_bid.txt",
+   "eia/fig_Cap_3_1_13_LB_Calidad_Aguas_Subterraneas_bid_p12.txt",
+   "eia/fig_Cap_3_1_13_LB_Calidad_Aguas_Subterraneas_bid_p13.txt",
+   "eia/fig_Cap_3_1_13_LB_Calidad_Aguas_Subterraneas_bid_p16.txt",
+   "eia/fig_Cap_3_1_13_LB_Calidad_Aguas_Subterraneas_bid_p17.txt",
+   "eia/fig_Cap_3_1_13_LB_Calidad_Aguas_Subterraneas_bid_p37.txt",
+   "eia/fig_Cap_3_1_13_LB_Calidad_Aguas_Subterraneas_bid_p38.txt",
+   "eia/fig_Cap_3_1_13_LB_Calidad_Aguas_Subterraneas_bid_p40.txt",
+   "eia/fig_Cap_3_1_13_LB_Calidad_Aguas_Subterraneas_bid_p41.txt",
+   "eia/fig_Cap_3_1_13_LB_Calidad_Aguas_Subterraneas_bid_p42.txt",
+   "eia/fig_Cap_3_1_13_LB_Calidad_Aguas_Subterraneas_bid_p43.txt",
+   "eia/fig_Cap_3_1_13_LB_Calidad_Aguas_Subterraneas_bid_p46.txt",
+   "eia/fig_Cap_3_1_13_LB_Calidad_Aguas_Subterraneas_bid_p47.txt",
+   "eia/fig_Cap_3_1_13_LB_Calidad_Aguas_Subterraneas_bid_p49.txt",
+   "eia/fig_Cap_3_1_13_LB_Calidad_Aguas_Subterraneas_bid_p51.txt",
+   "eia/fig_Cap_3_1_13_LB_Calidad_Aguas_Subterraneas_bid_p52.txt",
+   "eia/fig_Cap_3_1_13_LB_Calidad_Aguas_Subterraneas_bid_p53.txt",
+   "eia/fig_Cap_3_1_13_LB_Calidad_Aguas_Subterraneas_bid_p56.txt",
+   "eia/fig_Cap_3_1_13_LB_Calidad_Aguas_Subterraneas_bid_p58.txt",
+   "eia/fig_Cap_3_1_13_LB_Calidad_Aguas_Subterraneas_bid_p60.txt",
+   "eia/fig_Cap_3_1_13_LB_Calidad_Aguas_Subterraneas_bid_p61.txt",
+   "eia/fig_Cap_3_1_13_LB_Calidad_Aguas_Subterraneas_bid_p62.txt",
+   "eia/fig_Cap_3_1_13_LB_Calidad_Aguas_Subterraneas_bid_p67.txt",
+   "eia/fig_Cap_3_1_13_LB_Calidad_Aguas_Subterraneas_bid_p68.txt",
+   "eia/fig_Cap_3_1_13_LB_Calidad_Aguas_Subterraneas_bid_p9.txt"
+  ],
+  "foco": "linea base desde las competencias de SERNAGEOMIN; el archivo es muy largo: ubica con grep las secciones de competencia de la entidad y léelas completas, sin leer las ajenas"
+ },
+ "G_linea_base_2": {
+  "archivos": [
+   "eia/Cap_3_1_3_LB_Ruido_y_Vibraciones_bid.txt",
+   "eia/fig_Cap_3_1_3_LB_Ruido_y_Vibraciones_bid_p103.txt",
+   "eia/fig_Cap_3_1_3_LB_Ruido_y_Vibraciones_bid_p107.txt",
+   "eia/fig_Cap_3_1_3_LB_Ruido_y_Vibraciones_bid_p111.txt",
+   "eia/fig_Cap_3_1_3_LB_Ruido_y_Vibraciones_bid_p115.txt",
+   "eia/fig_Cap_3_1_3_LB_Ruido_y_Vibraciones_bid_p119.txt",
+   "eia/fig_Cap_3_1_3_LB_Ruido_y_Vibraciones_bid_p123.txt",
+   "eia/fig_Cap_3_1_3_LB_Ruido_y_Vibraciones_bid_p127.txt",
+   "eia/fig_Cap_3_1_3_LB_Ruido_y_Vibraciones_bid_p131.txt",
+   "eia/fig_Cap_3_1_3_LB_Ruido_y_Vibraciones_bid_p35.txt",
+   "eia/fig_Cap_3_1_3_LB_Ruido_y_Vibraciones_bid_p39.txt",
+   "eia/fig_Cap_3_1_3_LB_Ruido_y_Vibraciones_bid_p43.txt",
+   "eia/fig_Cap_3_1_3_LB_Ruido_y_Vibraciones_bid_p47.txt",
+   "eia/fig_Cap_3_1_3_LB_Ruido_y_Vibraciones_bid_p51.txt",
+   "eia/fig_Cap_3_1_3_LB_Ruido_y_Vibraciones_bid_p55.txt",
+   "eia/fig_Cap_3_1_3_LB_Ruido_y_Vibraciones_bid_p59.txt",
+   "eia/fig_Cap_3_1_3_LB_Ruido_y_Vibraciones_bid_p63.txt",
+   "eia/fig_Cap_3_1_3_LB_Ruido_y_Vibraciones_bid_p67.txt",
+   "eia/fig_Cap_3_1_3_LB_Ruido_y_Vibraciones_bid_p71.txt",
+   "eia/fig_Cap_3_1_3_LB_Ruido_y_Vibraciones_bid_p75.txt",
+   "eia/fig_Cap_3_1_3_LB_Ruido_y_Vibraciones_bid_p79.txt",
+   "eia/fig_Cap_3_1_3_LB_Ruido_y_Vibraciones_bid_p83.txt",
+   "eia/fig_Cap_3_1_3_LB_Ruido_y_Vibraciones_bid_p87.txt",
+   "eia/fig_Cap_3_1_3_LB_Ruido_y_Vibraciones_bid_p91.txt",
+   "eia/fig_Cap_3_1_3_LB_Ruido_y_Vibraciones_bid_p95.txt",
+   "eia/fig_Cap_3_1_3_LB_Ruido_y_Vibraciones_bid_p99.txt"
+  ],
+  "foco": "linea base desde las competencias de SERNAGEOMIN; el archivo es muy largo: ubica con grep las secciones de competencia de la entidad y léelas completas, sin leer las ajenas"
+ },
+ "G_linea_base_3": {
+  "archivos": [
+   "eia/Cap_3_1_10_LB_Hidrologia_bid.txt",
+   "eia/Cap_3_1_9_LB_Suelo_bid.txt",
+   "eia/fig_Cap_3_1_10_LB_Hidrologia_bid_p11.txt",
+   "eia/fig_Cap_3_1_10_LB_Hidrologia_bid_p12.txt",
+   "eia/fig_Cap_3_1_10_LB_Hidrologia_bid_p13.txt",
+   "eia/fig_Cap_3_1_10_LB_Hidrologia_bid_p17.txt",
+   "eia/fig_Cap_3_1_10_LB_Hidrologia_bid_p18.txt",
+   "eia/fig_Cap_3_1_10_LB_Hidrologia_bid_p19.txt",
+   "eia/fig_Cap_3_1_10_LB_Hidrologia_bid_p20.txt",
+   "eia/fig_Cap_3_1_10_LB_Hidrologia_bid_p21.txt",
+   "eia/fig_Cap_3_1_10_LB_Hidrologia_bid_p22.txt",
+   "eia/fig_Cap_3_1_10_LB_Hidrologia_bid_p24.txt",
+   "eia/fig_Cap_3_1_10_LB_Hidrologia_bid_p28.txt"
+  ],
+  "foco": "linea base desde las competencias de SERNAGEOMIN"
+ },
+ "G_linea_base_4": {
+  "archivos": [
+   "eia/Anx_4_6_Estimacio_769_n_Vibraciones_bid.txt",
+   "eia/Cap_3_1_12_LB_Calidad_Aguas_Superficiales_bid.txt",
+   "eia/Cap_3_1_1_LB_Clima_y_Meteorologia_bid.txt",
+   "eia/Cap_3_1_7_LB_Geomorfologia_bid.txt",
+   "eia/fig_Cap_3_1_12_LB_Calidad_Aguas_Superficiales_bid_p10.txt",
+   "eia/fig_Cap_3_1_12_LB_Calidad_Aguas_Superficiales_bid_p13.txt",
+   "eia/fig_Cap_3_1_12_LB_Calidad_Aguas_Superficiales_bid_p14.txt"
+  ],
+  "foco": "linea base desde las competencias de SERNAGEOMIN"
+ },
+ "G_linea_base_5": {
+  "archivos": [
+   "eia/Anexo_1_3_RE_138_2018_Serganeomin_Botadero_2_bid.txt",
+   "eia/Cap_3_1_11_LB_Hidrogeologia_bid.txt",
+   "eia/Cap_3_1_2_LB_Calidad_del_Aire.txt",
+   "eia/Cap_3_1_4_LB_Luminosidad_bid.txt",
+   "eia/Cap_3_1_5_LB_Campos_Electromagne_769_ticos_bid.txt",
+   "eia/Cap_3_1_6_LB_Geologia_bid.txt",
+   "eia/Cap_3_1_8_LB_Riesgos_Geologicos_y_Geomorfologicos_bid.txt"
+  ],
+  "foco": "linea base desde las competencias de SERNAGEOMIN"
+ },
+ "G_medidas_seguimiento": {
+  "archivos": [
+   "eia/Cap_11_Compromisos_Ambientales_Voluntarios_bid.txt",
+   "eia/Cap_6_Riesgos_Para_la_Salud_bid.txt",
+   "eia/Cap_7_Plan_de_Medidas_bid.txt",
+   "eia/Cap_8_Plan_de_Prevencio_769_n_de_Contingencias_y_Emergencias_bid.txt"
+  ],
+  "foco": "medidas seguimiento desde las competencias de SERNAGEOMIN"
+ },
+ "G_descripcion_1": {
+  "archivos": [
+   "eia/419_Cap_1_DDP_bid.txt",
+   "eia/fig_419_Cap_1_DDP_bid_p101.txt",
+   "eia/fig_419_Cap_1_DDP_bid_p103.txt",
+   "eia/fig_419_Cap_1_DDP_bid_p104.txt",
+   "eia/fig_419_Cap_1_DDP_bid_p49.txt",
+   "eia/fig_419_Cap_1_DDP_bid_p55.txt",
+   "eia/fig_419_Cap_1_DDP_bid_p57.txt",
+   "eia/fig_419_Cap_1_DDP_bid_p59.txt",
+   "eia/fig_419_Cap_1_DDP_bid_p61.txt",
+   "eia/fig_419_Cap_1_DDP_bid_p64.txt",
+   "eia/fig_419_Cap_1_DDP_bid_p66.txt",
+   "eia/fig_419_Cap_1_DDP_bid_p68.txt",
+   "eia/fig_419_Cap_1_DDP_bid_p76.txt",
+   "eia/fig_419_Cap_1_DDP_bid_p77.txt",
+   "eia/fig_419_Cap_1_DDP_bid_p78.txt",
+   "eia/fig_419_Cap_1_DDP_bid_p79.txt",
+   "eia/fig_419_Cap_1_DDP_bid_p80.txt",
+   "eia/fig_419_Cap_1_DDP_bid_p81.txt",
+   "eia/fig_419_Cap_1_DDP_bid_p86.txt",
+   "eia/fig_419_Cap_1_DDP_bid_p87.txt",
+   "eia/fig_419_Cap_1_DDP_bid_p89.txt",
+   "eia/fig_419_Cap_1_DDP_bid_p90.txt",
+   "eia/fig_419_Cap_1_DDP_bid_p92.txt",
+   "eia/fig_419_Cap_1_DDP_bid_p94.txt",
+   "eia/fig_419_Cap_1_DDP_bid_p99.txt"
+  ],
+  "foco": "descripcion desde las competencias de SERNAGEOMIN; el archivo es muy largo: ubica con grep las secciones de competencia de la entidad y léelas completas, sin leer las ajenas"
+ },
+ "G_descripcion_2": {
+  "archivos": [
+   "eia/Cap_12_Fichas_Resumen_bid.txt"
+  ],
+  "foco": "descripcion desde las competencias de SERNAGEOMIN; el archivo es muy largo: ubica con grep las secciones de competencia de la entidad y léelas completas, sin leer las ajenas"
+ },
+ "G_descripcion_3": {
+  "archivos": [
+   "eia/Cap_2_A_769_rea_de_Influencia_bid.txt",
+   "eia/Modificacio_769_n_de_un_Proyecto_o_Actividad.txt",
+   "eia/Resumen_Ejecutivo_bid.txt"
+  ],
+  "foco": "descripcion desde las competencias de SERNAGEOMIN"
+ },
+ "GPAS_SERNAGEOMIN": {
+  "archivos": [
+   "eia/Anx_10_11_PAS155_bid.txt",
+   "eia/Anx_10_12_1_PAS_156_Relaveducto_bid.txt",
+   "eia/Anx_10_13_PAS_157_Portada_bid.txt"
+  ],
+  "foco": "aplicabilidad y completitud de PAS 135, PAS 136, PAS 137 contra el reglamento; PAS que faltan según las obras",
+  "brief": "brief_revisor_pas.md"
+ }
+}

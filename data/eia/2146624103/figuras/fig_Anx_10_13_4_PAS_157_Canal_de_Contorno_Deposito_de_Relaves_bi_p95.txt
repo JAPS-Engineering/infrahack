@@ -1,0 +1,23 @@
+[Figura descrita por modelo de visión: Anx_10.13.4_PAS_157_Canal_de_Contorno_Deposito_de_Relaves.bid.pdf, página 95]
+TIPO: tabla en imagen
+TÍTULO Y NÚMERO: “Tabla 2.4. Velocidades y Fuerzas Tractrices Máximas Permisibles”
+EJES, ESCALAS Y UNIDADES: no hay ejes ni paneles gráficos; es una tabla. Columnas: “Tipo de terreno”; “Agua clara” con subcolumnas “V (m/s)” y “τ (kg/m2)”; “Agua con sedimentos coloidales (*)” con subcolumnas “V (m/s)” y “τ (kg/m2)”. Las unidades impresas son m/s para velocidad y kg/m2 para τ; no se indica escala gráfica.
+LEYENDA Y SÍMBOLOS: τ se interpreta como fuerza tractriz máxima permisible, según el título; (*) “Por partículas coloidales se entienden aquellas de diámetro menos de a 2 micrones en las cuales los efectos de las fuerzas de superficie prevalecen sobre las de las fuerzas gravitacionales.”; (**) “Valores tomados como referenciales.” Fuente impresa: “Tabla 3.705.301.A del Manual de Carreteras (MOP, 2018)”. Debajo de la tabla se cita texto: “Otros datos correspondientes a la experiencia USBR para suelos no cohesivos se presentan en la Figura 2.2, cuyos valores se aplican a canales rectos y se recomienda reducirlos en 5% para canales levemente sinuosos, 13% en canales sinuosos y 22% en canales muy sinuosos.”
+VALORES LEGIBLES:
+- Arena fina Coloidal: Agua clara 0,45 m/s / 0,13 kg/m2; Agua con sedimentos coloidales 0,75 m/s / 0,37 kg/m2
+- Limo Arenoso no coloidal: 0,50 / 0,18; 0,75 / 0,37
+- Sedimentos limosos: 0,60 / 0,23; 0,90 / 0,54
+- Sedimentos aluviales no coloidal: 0,60 / 0,23; 1,00 / 0,73
+- Limo: 0,75 / 0,37; 1,00 / 0,73
+- Ceniza Volcánica: 0,75 / 0,37; 1,00 / 0,73
+- Arcilla dura: 1,15 / 1,27; 1,50 / 2,25
+- Sedimentos aluviales coloidal: 1,15 / 1,27; 1,50 / 2,25
+- Pizarras: 1,80 / 3,27; 1,80 / 3,27
+- Grava: 0,75 / 0,37; 1,50 / 1,56
+- Limo a ripio, suelos no coloidales: 1,15 / 1,86; 1,50 / 3,23
+- Limo a ripio, suelo coloidal: 1,20 / 2,10; 1,60 / 3,91
+- Grava gruesa: 1,20 / 1,47; 1,80 / 3,27
+- Bolones: 1,50 / 4,44; 1,60 / 5,38
+- Roca sedimentaria (**): 3,00 / -; 3,00 / -
+- Roca ígnéa (**): 6,00 / -; 6,00 / -
+ANOMALÍAS: no hay figura gráfica en la página, aunque el texto remite a “Figura 2.2”, que no aparece aquí. La unidad “kg/m2” para τ se imprime tal cual, sin aclarar si corresponde a kgf/m2 o unidad equivalente. Hay filas repetidas/idénticas entre sí (p. ej. Limo y Ceniza Volcánica; Arcilla dura y Sedimentos aluviales coloidal; Pizarras con valores iguales para agua clara y agua con sedimentos coloidales). Para Roca sedimentaria y Roca ígnéa, τ aparece como “-”. No se observan líneas de límite/norma adicionales más allá de la fuente MOP 2018 y las notas (*) y (**); el pie de página muestra “www.icass.cl” y número de página “13”.
