@@ -56,9 +56,9 @@ def metricas(juicio: dict, n_real: int, n_sim: int) -> dict:
             "clases": {k: clases.count(k) for k in sorted(set(clases))}}
 
 
-def evaluar(carpeta: Path, proyecto: dict, ruta: Path | None = None) -> dict:
-    """carpeta: la de la corrida. Escribe evaluacion/<ENT>.json y evaluacion/resumen.json."""
-    salida = carpeta / "evaluacion"
+def evaluar(carpeta: Path, proyecto: dict, ruta: Path | None = None, nombre: str = "evaluacion") -> dict:
+    """carpeta: la de la corrida. Escribe <nombre>/<ENT>.json y <nombre>/resumen.json (otro juez, otra carpeta)."""
+    salida = carpeta / nombre
     salida.mkdir(exist_ok=True)
     resumen = {}
     for oficio in sorted((carpeta / "organismos").glob("*/oficio.jsonl")):

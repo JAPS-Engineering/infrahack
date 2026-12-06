@@ -35,6 +35,8 @@ def main(argv=None):
     v = sub.add_parser("evaluar", help="comparar el oficio simulado de cada organismo con el real (a ciegas)")
     v.add_argument("proyecto")
     v.add_argument("corrida", nargs="?", help="por defecto, la última")
+    v.add_argument("--juez", choices=("inkling", "claude"), default="inkling",
+                   help="modelo que juzga; con claude el resultado va a evaluacion-claude/")
     a = ap.parse_args(argv)
     if a.cmd == "servidor":
         import uvicorn
@@ -56,7 +58,10 @@ def main(argv=None):
         if not info.get("ciego"):
             raise SystemExit("la evaluación solo aplica a proyectos creados a ciegas por id del SEIA")
         carpeta = base / "corridas" / (a.corrida or sorted(p.name for p in (base / "corridas").iterdir())[-1])
-        print(json.dumps(evaluar(carpeta, info), ensure_ascii=False, indent=1))
+        import os
+        os.environ["LLM_BACKEND"] = a.juez
+        nombre = "evaluacion" if a.juez == "inkling" else f"evaluacion-{a.juez}"
+        print(json.dumps(evaluar(carpeta, info, nombre=nombre), ensure_ascii=False, indent=1))
         return 0
     if a.cmd == "revisar":
         from extraer_api import cargar_env
