@@ -4,6 +4,7 @@
   python -m marlos proyecto --pdf a.pdf b.zip --nombre "Mina X" [--sector Mineria --region "Región de ..."]
   python -m marlos revisar seia-2149563100 [--motor inkling|falso] [--organismos SAG DGA ...] [--tope-grupos N]
   python -m marlos evaluar seia-2149563100 [CORRIDA]                   comparar con lo real (solo a ciegas)
+  python -m marlos servidor [--puerto 8770]                            API y SSE (y la app si está compilada)
 """
 import argparse
 import json
@@ -29,10 +30,21 @@ def main(argv=None):
     r.add_argument("--motor", default="inkling", choices=MOTORES)
     r.add_argument("--organismos", nargs="+", help="por defecto, los sugeridos")
     r.add_argument("--tope-grupos", type=int, help="máximo de grupos por organismo (corridas de prueba)")
+    s = sub.add_parser("servidor", help="API y SSE de Marlos en http://127.0.0.1:8770")
+    s.add_argument("--puerto", type=int, default=8770)
     v = sub.add_parser("evaluar", help="comparar el oficio simulado de cada organismo con el real (a ciegas)")
     v.add_argument("proyecto")
     v.add_argument("corrida", nargs="?", help="por defecto, la última")
     a = ap.parse_args(argv)
+    if a.cmd == "servidor":
+        import uvicorn
+
+        from extraer_api import cargar_env
+
+        from .app import app
+        cargar_env()
+        uvicorn.run(app, host="127.0.0.1", port=a.puerto)
+        return 0
     if a.cmd == "evaluar":
         from extraer_api import cargar_env
 

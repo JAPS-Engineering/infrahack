@@ -87,11 +87,15 @@ hallazgo sin citas verificadas baja a confianza `baja` y la interfaz no dibuja s
 | `GET /api/proyectos/{p}/docs/{doc}/paginas/{n}` | texto de la página |
 | `GET /api/proyectos/{p}/eventos` | SSE de la ingesta |
 | `POST /api/proyectos/{p}/estimar` | `{motor, organismos}` → `{agentes, tokens, minutos}` |
-| `POST /api/proyectos/{p}/corridas` | `{motor, organismos[]}` → `{corrida}` |
-| `GET /api/corridas/{c}/eventos` | SSE (`?ritmo=1|10|0` para reproducir) |
-| `POST /api/corridas/{c}/cancelar` | |
-| `GET /api/corridas/{c}/icsara?formato=md|json` | ICSARA consolidado |
-| `GET /api/corridas/{c}/evaluacion` | métricas a ciegas |
+| `POST /api/proyectos/{p}/corridas` | `{motor, organismos[], tope_grupos?}` → `{corrida}` |
+| `GET /api/proyectos/{p}/corridas/{c}` | `corrida.json` (estado, agentes, hallazgos, uso) |
+| `GET /api/proyectos/{p}/corridas/{c}/eventos` | SSE; `Last-Event-ID` reanuda; `?ritmo=1|10|0` reproduce |
+| `POST /api/proyectos/{p}/corridas/{c}/cancelar` | |
+| `GET /api/proyectos/{p}/corridas/{c}/hallazgos` | hallazgos verificados |
+| `GET /api/proyectos/{p}/corridas/{c}/icsara?formato=md|json` | ICSARA consolidado |
+| `GET /api/proyectos/{p}/corridas/{c}/evaluacion` | métricas a ciegas (tras `python -m marlos evaluar`) |
+
+Servidor: `python -m marlos servidor` (127.0.0.1:8770); sirve también `marlos-web/dist` si existe.
 
 ## Motores
 `Motor.revisar(tarea, emitir, cancelado)`; `tarea` trae organismo, perfil, archivos del grupo, carpeta aislada y
