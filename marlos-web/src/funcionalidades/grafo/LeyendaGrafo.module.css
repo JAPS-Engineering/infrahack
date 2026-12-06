@@ -1,0 +1,14 @@
+.leyenda {
+  position: absolute; left: var(--e-4); right: 72px; bottom: var(--e-4); z-index: 2; max-width: 660px;
+  display: grid; grid-template-columns: repeat(5, auto); justify-content: start; gap: 6px 22px;
+  background: color-mix(in srgb, var(--panel) 94%, transparent); border: 1px solid var(--linea); border-radius: var(--r-2);
+  padding: 10px 14px; font-size: var(--t-xs); color: var(--tinta-2);
+}
+.leyenda span { display: inline-flex; align-items: center; gap: 8px; }
+.leyenda svg { flex: none; }
+.plegar { grid-column: 1 / -1; justify-self: start; border: 0; background: none; padding: 0; font-size: var(--t-xs); color: var(--tinta); font-weight: 600; text-decoration: underline; text-decoration-color: var(--linea-fuerte); text-underline-offset: 3px; min-height: 24px; }
+.boton { position: absolute; left: var(--e-4); bottom: var(--e-4); z-index: 2; display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 0 12px; border: 1px solid var(--linea-fuerte); border-radius: var(--r-2); background: var(--panel); font-size: var(--t-s); color: var(--tinta-2); }
+.boton:hover { color: var(--tinta); }
+.muestras { display: inline-flex; gap: 2px; align-items: center; }
+@media (max-width: 1280px) { .leyenda { grid-template-columns: repeat(3, auto); } }
+@media (max-width: 720px) { .leyenda, .boton { display: none; } }

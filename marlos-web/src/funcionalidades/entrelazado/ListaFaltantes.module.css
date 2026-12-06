@@ -1,0 +1,14 @@
+.cabeza { padding: var(--e-4) var(--e-5) var(--e-3); border-bottom: 1px solid var(--linea); }
+.fila { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.titulo { font-family: var(--f-voz); font-weight: 500; font-size: var(--t-xl); letter-spacing: -.01em; }
+.titulo span { color: var(--faltante); font-variant-numeric: tabular-nums; }
+.nota { font-size: var(--t-xs); color: var(--tinta-3); }
+.texto { margin-top: 6px; font-size: var(--t-s); color: var(--tinta-2); line-height: 1.45; }
+.lista { list-style: none; padding: 0; overflow: auto; flex: 1; }
+.lista li { display: grid; grid-template-columns: 28px 1fr; gap: 14px; padding: 14px var(--e-5); border-bottom: 1px solid var(--linea); }
+.icono { width: 28px; height: 28px; border-radius: 50%; border: 1.5px dashed var(--faltante); background: var(--faltante-suave); color: var(--faltante); display: grid; place-items: center; font-weight: 700; font-size: var(--t-s); }
+.nombre { font-size: var(--t-xs); color: var(--tinta-3); }
+.nombre b { font-size: var(--t-m); font-weight: 600; color: var(--tinta); margin-right: 2px; }
+.cita { display: block; font-style: italic; font-size: var(--t-cita); line-height: 1.4; color: var(--tinta-2); margin-top: 4px; quotes: "\201C" "\201D"; overflow-wrap: anywhere; }
+.donde { font-size: var(--t-xs); color: var(--tinta-3); margin-top: 6px; }
+@media (max-width: 720px) { .cabeza { padding: var(--e-4); } .lista li { padding: 14px var(--e-4); } }

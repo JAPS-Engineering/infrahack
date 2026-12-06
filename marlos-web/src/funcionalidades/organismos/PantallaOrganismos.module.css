@@ -1,0 +1,14 @@
+.bloque { margin-top: var(--e-5); }
+.texto { font-size: var(--t-s); color: var(--tinta-2); line-height: 1.5; }
+.derecha { display: flex; flex-direction: column; padding: var(--e-5); min-height: 100%; overflow: auto; }
+.accion { margin-top: auto; padding-top: var(--e-5); display: grid; gap: 8px; }
+.nota { font-size: var(--t-xs); color: var(--tinta-3); text-align: center; }
+.error { font-size: var(--t-xs); color: var(--hallazgo); font-weight: 600; }
+.pieMovil, .volver { display: none; }
+@media (max-width: 720px) {
+  .pieMovil { display: grid; gap: 8px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 5; background: var(--panel); border-top: 1px solid var(--linea-fuerte); padding: 10px var(--e-4) 14px; font-size: var(--t-s); }
+  .pieMovil p { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+  .cambiar { margin-left: auto; border: 0; background: none; font-weight: 600; text-decoration: underline; min-height: var(--tocable); color: var(--tinta); }
+  .derecha { padding: var(--e-4); }
+  .volver { display: block; text-align: left; border: 0; background: none; padding: 0; min-height: var(--tocable); font-weight: 600; color: var(--tinta); }
+}

@@ -1,0 +1,4 @@
+.bloque { margin-top: var(--e-5); }
+.obs { font-family: var(--f-voz); font-size: var(--t-m); line-height: 1.45; overflow-wrap: anywhere; }
+.texto { font-size: var(--t-s); color: var(--tinta-2); line-height: 1.5; }
+.acciones { margin-top: var(--e-5); }

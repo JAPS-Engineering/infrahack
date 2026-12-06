@@ -1,0 +1,4 @@
+.boton { border: 0; background: none; padding: 0; text-align: left; display: grid; gap: 6px; color: var(--tinta); }
+.meta { display: flex; gap: 12px; align-items: center; font-size: var(--t-xs); }
+.n { margin-left: auto; color: var(--tinta-3); font-variant-numeric: tabular-nums; }
+.obs { font-family: var(--f-voz); font-size: var(--t-m); line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }

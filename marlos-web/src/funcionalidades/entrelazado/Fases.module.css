@@ -1,0 +1,9 @@
+.fases { list-style: none; padding: 0; }
+.fases li { display: grid; grid-template-columns: 18px 1fr auto; gap: 6px 10px; align-items: center; padding: 8px 0; font-size: var(--t-s); border-bottom: 1px solid var(--linea); }
+.marca { width: 14px; height: 14px; border-radius: 50%; border: 1.5px solid var(--linea-fuerte); }
+.hecha .marca { background: var(--tinta); border-color: var(--tinta); }
+.encurso .marca { border: 2px solid var(--tinta); background: conic-gradient(var(--tinta) 0 66%, transparent 66% 100%); }
+.encurso .nombre { font-weight: 600; }
+.pendiente { color: var(--tinta-3); }
+.cifra { font-size: var(--t-xs); color: var(--tinta-2); font-variant-numeric: tabular-nums; }
+.pista { grid-column: 2 / 4; }

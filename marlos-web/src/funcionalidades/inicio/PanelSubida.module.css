@@ -1,0 +1,11 @@
+.panel { display: grid; gap: var(--e-2); padding: var(--e-6) var(--e-5); }
+.rotulo { font-size: var(--t-2xs); font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--tinta-3); margin-bottom: var(--e-3); }
+.etiqueta { font-weight: 600; font-size: var(--t-s); }
+.campo { height: 44px; border: 1px solid var(--linea-fuerte); border-radius: var(--r-2); background: var(--superficie); padding: 0 12px; font-size: var(--t-m); }
+.cuentas { border-top: 1px solid var(--tinta); margin: var(--e-4) 0 var(--e-4); }
+.cuentas div { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid var(--linea); font-size: var(--t-s); }
+.cuentas dd { margin: 0; font-weight: 700; font-variant-numeric: tabular-nums; }
+.malo { color: var(--hallazgo); }
+.razon { font-size: var(--t-xs); color: var(--tinta-3); line-height: 1.45; }
+.error { font-size: var(--t-xs); color: var(--hallazgo); font-weight: 600; }
+@media (max-width: 720px) { .panel { padding: var(--e-5) var(--e-4); } }

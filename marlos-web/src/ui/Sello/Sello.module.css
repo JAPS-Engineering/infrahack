@@ -1,0 +1,3 @@
+.sello { display: inline-flex; align-items: center; gap: 5px; font-weight: 700; font-size: 11.5px; white-space: nowrap; }
+.ok { color: var(--verificada); }
+.no { color: var(--faltante); }

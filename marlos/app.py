@@ -4,6 +4,7 @@ Cada trabajo (ingesta o corrida) corre en un hilo y solo escribe su eventos.json
 con Last-Event-ID y reproduce una corrida terminada a su ritmo original (`?ritmo=1`), acelerado (`10`) o de golpe (`0`).
 """
 import asyncio
+import csv
 import json
 import shutil
 import threading
@@ -17,7 +18,7 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 from starlette.datastructures import UploadFile  # el formulario entrega el de Starlette
 
-from . import ROOT, SALIDA, corrida, ingesta
+from . import ROOT, SALIDA, corrida, evaluar, ingesta, seleccion
 from .eventos import leer
 from .motores import MOTORES
 
@@ -207,6 +208,40 @@ def ver_evaluacion(p: str, c: str):
     if not f.exists():
         raise HTTPException(404, "sin evaluación (solo a ciegas, al terminar: python -m marlos evaluar)")
     return leer_json(f)
+
+
+@app.get("/api/proyectos/{p}/corridas/{c}/evaluacion/reales")
+def reales_por_organismo(p: str, c: str):
+    """Observaciones reales de ronda 1 por organismo. Solo a ciegas y con la corrida terminada (la Comparación)."""
+    d = corrida_dir(p, c)
+    info = leer_json(proyecto_dir(p) / "proyecto.json")
+    if not info.get("ciego") or leer_json(d / "corrida.json").get("estado") != "terminada":
+        raise HTTPException(404, "los oficios reales se abren solo al terminar una corrida a ciegas")
+    conteo: dict[str, int] = {}
+    with open(seleccion.OBSERVACIONES, encoding="utf8") as fh:
+        for r in csv.DictReader(fh):
+            if r["id_expediente"] == info["seia_id"] and r["ronda"] == "1" and r["tipo_actor"] == "OAECA" \
+                    and not r.get("repetida"):
+                conteo[r["organismo_norm"]] = conteo.get(r["organismo_norm"], 0) + 1
+    return dict(sorted(conteo.items(), key=lambda kv: (-kv[1], kv[0])))
+
+
+@app.get("/api/proyectos/{p}/corridas/{c}/evaluacion/detalle/{entidad}")
+def detalle_evaluacion(p: str, c: str, entidad: str):
+    """Juicio de un organismo, observación real por observación real, con su texto de ronda 1."""
+    f = corrida_dir(p, c) / "evaluacion" / f"{entidad.replace(' ', '_')}.json"
+    if ".." in entidad or "/" in entidad or not f.exists():
+        raise HTTPException(404, f"sin evaluación de {entidad}")
+    datos = leer_json(f)
+    info = leer_json(proyecto_dir(p) / "proyecto.json")
+    r1, _ = evaluar.reales(info.get("seia_id") or "", entidad, seleccion.OBSERVACIONES)
+    reales = []
+    for j in (datos.get("juicio") or {}).get("reales", []):
+        n = int(j["id"][1:]) if str(j.get("id", "")).startswith("R") and j["id"][1:].isdigit() else 0
+        fila = r1[n - 1] if 0 < n <= len(r1) else {}
+        reales.append({**j, "capitulo_icsara": fila.get("capitulo_icsara"), "componente": fila.get("componente"),
+                       "resumen": fila.get("resumen")})
+    return {"entidad": entidad, "metricas": datos.get("metricas"), "reales": reales}
 
 
 # ---------------------------------------------------------------- eventos (SSE)

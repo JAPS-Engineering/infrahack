@@ -1,0 +1,5 @@
+.hoja { display: none; }
+@media (max-width: 720px) {
+  .hoja { display: grid; gap: var(--e-2); position: absolute; left: 0; right: 0; bottom: 0; z-index: 4; background: var(--panel); border-top: 1px solid var(--linea-fuerte); border-radius: var(--r-3) var(--r-3) 0 0; padding: 18px var(--e-4) var(--e-4); box-shadow: var(--sombra-2); }
+  .asa { position: absolute; top: 7px; left: 50%; width: 36px; height: 4px; margin-left: -18px; border-radius: 2px; background: var(--linea-fuerte); }
+}

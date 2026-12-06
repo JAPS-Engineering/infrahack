@@ -1,0 +1,5 @@
+.bitacora { list-style: none; padding: 0; font-size: var(--t-xs); }
+.bitacora li { padding: 7px 0; border-bottom: 1px solid var(--linea); color: var(--tinta-2); line-height: 1.35; overflow-wrap: anywhere; }
+.bitacora li b { color: var(--tinta); font-weight: 600; }
+.falta b { color: var(--faltante) !important; }
+.vacio { font-size: var(--t-xs); color: var(--tinta-3); font-style: italic; }

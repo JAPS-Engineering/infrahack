@@ -1,0 +1,10 @@
+.bloque { margin-top: var(--e-5); }
+.franjaMovil { display: none; }
+.hojaTexto { font-size: var(--t-s); color: var(--tinta-2); }
+.hojaTexto b { color: var(--faltante); }
+.hojaNota { font-size: var(--t-xs); color: var(--tinta-3); }
+.volver { display: none; }
+@media (max-width: 720px) {
+  .franjaMovil { display: grid; gap: 8px; position: absolute; top: 0; left: 0; right: 0; z-index: 4; background: var(--panel); padding: 10px var(--e-4) 12px; border-bottom: 1px solid var(--linea); font-size: var(--t-s); }
+  .volver { display: block; text-align: left; border: 0; border-bottom: 1px solid var(--linea); background: var(--panel); padding: 0 var(--e-4); min-height: var(--tocable); font-weight: 600; color: var(--tinta); }
+}

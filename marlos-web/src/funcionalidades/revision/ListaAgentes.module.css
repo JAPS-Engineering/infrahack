@@ -1,0 +1,13 @@
+.agentes { list-style: none; padding: 0; }
+.agentes li { display: grid; grid-template-columns: 34px minmax(0, 1fr) auto; gap: 10px; align-items: center; padding: 7px 0; border-bottom: 1px solid var(--linea); }
+.agentes li:last-child { border-bottom: 0; }
+.que { font-size: var(--t-s); line-height: 1.25; min-width: 0; }
+.que b { font-weight: 600; display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.que b small { font-weight: 400; color: var(--tinta-3); font-size: var(--t-xs); }
+.que > span { color: var(--tinta-3); font-size: var(--t-xs); display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.punto { display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--color-org); margin-right: 5px; vertical-align: 1px; }
+.n { font-size: var(--t-s); font-weight: 700; font-variant-numeric: tabular-nums; color: var(--tinta-2); }
+.listo .que b { color: var(--tinta-2); }
+.error .que > span { color: var(--hallazgo); font-weight: 600; white-space: normal; }
+.cola .que b { color: var(--tinta-2); font-weight: 500; }
+.fichaCola { width: 34px; height: 34px; border-radius: 50%; border: 1.5px dashed var(--linea-fuerte); display: grid; place-items: center; font-size: var(--t-2xs); font-weight: 700; color: var(--tinta-3); }

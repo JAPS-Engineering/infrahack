@@ -1,0 +1,2 @@
+.espera { position: absolute; inset: 0; display: grid; place-content: center; gap: var(--e-2); text-align: center; color: var(--tinta-2); padding: var(--e-5); }
+.titulo { font-family: var(--f-voz); font-size: var(--t-xl); color: var(--tinta); }

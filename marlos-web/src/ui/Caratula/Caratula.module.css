@@ -1,0 +1,16 @@
+.caratula { border: 1px solid var(--tinta); background: var(--superficie); }
+.titulo { padding: 12px 14px 10px; border-bottom: 1px solid var(--tinta); }
+.ante { font-size: var(--t-2xs); color: var(--tinta-3); letter-spacing: .06em; text-transform: uppercase; font-weight: 700; }
+.anteHallazgo { color: var(--hallazgo); }
+.nombre { font-family: var(--f-voz); font-weight: 500; font-size: var(--t-caratula); line-height: 1.12; margin-top: 4px; letter-spacing: -.01em; }
+.celdas { display: grid; grid-template-columns: 1fr 1fr; }
+.celdas > div { padding: 7px 14px 8px; border-bottom: 1px solid var(--linea); min-width: 0; }
+.celdas > div:nth-child(odd):not(.ancho) { border-right: 1px solid var(--linea); }
+.celdas > div.ancho { grid-column: 1 / -1; }
+.celdas > div:last-child { border-bottom: 0; }
+.celdas dt { font-size: var(--t-2xs); color: var(--tinta-3); letter-spacing: .04em; text-transform: uppercase; font-weight: 700; }
+.celdas dd { margin: 1px 0 0; font-size: var(--t-s); font-weight: 500; overflow-wrap: anywhere; }
+.cifra { font-family: var(--f-voz); font-size: var(--t-cifra) !important; font-weight: 500; line-height: 1.1; font-variant-numeric: tabular-nums lining-nums; }
+.faltante { color: var(--faltante); }
+.hallazgo { color: var(--hallazgo); }
+.pie { display: flex; gap: 8px; align-items: flex-start; padding: 9px 14px; font-size: var(--t-xs); color: var(--tinta-2); background: var(--hundido); border-top: 1px solid var(--linea); }

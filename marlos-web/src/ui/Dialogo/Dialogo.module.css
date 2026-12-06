@@ -1,0 +1,8 @@
+.dialogo {
+  border: 1px solid var(--linea-fuerte); border-radius: var(--r-3); background: var(--superficie); color: var(--tinta);
+  padding: var(--e-5); width: min(440px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); box-shadow: var(--sombra-2);
+}
+.dialogo::backdrop { background: var(--velo); }
+.titulo { font-family: var(--f-voz); font-weight: 500; font-size: var(--t-xl); line-height: 1.15; }
+.cuerpo { margin-top: var(--e-3); color: var(--tinta-2); }
+.acciones { display: flex; flex-wrap: wrap; gap: var(--e-2); justify-content: flex-end; margin-top: var(--e-5); }

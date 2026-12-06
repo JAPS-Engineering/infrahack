@@ -1,0 +1,21 @@
+.mesa { position: absolute; inset: 0; overflow: auto; padding: 72px var(--e-6) var(--e-7) var(--e-6); }
+.hoja { max-width: 660px; margin: 0 0 0 var(--e-3); }
+.rotulo { font-size: var(--t-2xs); font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--tinta-3); }
+.titular { font-family: var(--f-voz); font-weight: 500; font-size: var(--t-xxl); line-height: 1.1; letter-spacing: -.012em; margin-top: 8px; }
+.texto { color: var(--tinta-2); margin-top: 10px; line-height: 1.5; }
+.cifras { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 2px solid var(--tinta); border-bottom: 1px solid var(--linea); margin-top: var(--e-5); }
+.cifras div { padding: var(--e-3) var(--e-4) var(--e-4) 0; }
+.cifras div + div { border-left: 1px solid var(--linea); padding-left: var(--e-4); }
+.cifras dt { font-family: var(--f-voz); font-size: 38px; font-weight: 500; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.cifras dt small { font-size: var(--t-l); color: var(--tinta-2); }
+.cifras dd { margin: 4px 0 0; font-size: var(--t-s); color: var(--tinta-2); line-height: 1.35; }
+.subtitulo { font-family: var(--f-voz); font-weight: 500; font-size: var(--t-xl); margin: var(--e-6) 0 var(--e-3); }
+.volver { display: none; }
+@media (max-width: 720px) {
+  .mesa { position: static; padding: var(--e-4); overflow: visible; }
+  .hoja { margin: 0; }
+  .titular { font-size: 30px; }
+  .cifras { grid-template-columns: 1fr; }
+  .cifras div + div { border-left: 0; border-top: 1px solid var(--linea); padding-left: 0; }
+  .volver { display: block; border: 0; background: none; padding: 0; min-height: var(--tocable); font-weight: 600; color: var(--tinta); }
+}

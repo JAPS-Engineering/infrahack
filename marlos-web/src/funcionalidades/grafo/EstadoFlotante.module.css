@@ -1,0 +1,3 @@
+.estado { position: absolute; top: var(--e-4); right: var(--e-4); z-index: 3; background: var(--panel); border: 1px solid var(--linea); border-radius: var(--r-2); padding: 8px 12px; font-size: var(--t-xs); color: var(--tinta-2); box-shadow: var(--sombra-1); display: flex; gap: 12px; align-items: center; font-variant-numeric: tabular-nums; }
+.estado b { color: var(--tinta); font-weight: 700; }
+@media (max-width: 720px) { .estado { top: 12px; right: 12px; left: 12px; justify-content: space-between; } }

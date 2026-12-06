@@ -1,0 +1,27 @@
+.app { display: grid; grid-template-rows: var(--alto-barra) auto 1fr; height: 100dvh; }
+.franja { min-width: 0; }
+.cuerpo { display: grid; grid-template-columns: var(--ancho-izq) minmax(0, 1fr) var(--ancho-der); min-height: 0; }
+.sinDerecha { grid-template-columns: var(--ancho-izq) minmax(0, 1fr); }
+.izq { border-right: 1px solid var(--linea); overflow: auto; padding: var(--e-5) var(--e-5) var(--e-6); min-height: 0; }
+.der { border-left: 1px solid var(--linea); overflow: hidden; display: flex; flex-direction: column; min-height: 0; }
+.centro { position: relative; background: var(--lienzo); min-width: 0; min-height: 0; overflow: hidden; }
+.cuadricula { background-image: radial-gradient(var(--punto) 1px, transparent 1.2px); background-size: 22px 22px; }
+
+@media (max-width: 1100px) {
+  .cuerpo { grid-template-columns: 260px minmax(0, 1fr) 340px; }
+  .sinDerecha { grid-template-columns: 260px minmax(0, 1fr); }
+}
+@media (max-width: 720px) {
+  .app { grid-template-rows: var(--alto-barra-movil) auto 1fr; }
+  .conPestanas { grid-template-rows: var(--alto-barra-movil) auto 1fr var(--alto-pestanas-movil); }
+  .cuerpo, .sinDerecha { grid-template-columns: minmax(0, 1fr); }
+  .izq, .der, .centro { display: none; border: 0; }
+  .cuerpo[data-movil='izq'] .izq { display: block; padding: var(--e-4) var(--e-4) var(--e-5); }
+  .cuerpo[data-movil='centro'] .centro { display: block; }
+  .cuerpo[data-movil='der'] .der { display: flex; }
+  .cuerpo[data-movil='apilado'] { display: flex; flex-direction: column; overflow: auto; }
+  .cuerpo[data-movil='apilado'] > * { display: block; flex: none; overflow: visible; }
+  .cuerpo[data-movil='apilado'] .centro { order: 1; }
+  .cuerpo[data-movil='apilado'] .der { order: 2; display: flex; border-top: 1px solid var(--linea); }
+  .cuerpo[data-movil='apilado'] .izq { order: 3; padding: var(--e-4); border-top: 1px solid var(--linea); }
+}

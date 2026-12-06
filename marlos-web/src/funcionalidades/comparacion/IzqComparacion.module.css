@@ -1,0 +1,3 @@
+.bloque { margin-top: var(--e-5); }
+.texto { font-size: var(--t-s); color: var(--tinta-2); line-height: 1.5; margin-bottom: 8px; }
+.texto b { color: var(--tinta); font-weight: 600; }

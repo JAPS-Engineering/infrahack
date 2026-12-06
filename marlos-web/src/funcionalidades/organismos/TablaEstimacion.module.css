@@ -1,0 +1,8 @@
+.caja { margin-top: var(--e-4); }
+.caja dl { border: 1px solid var(--tinta); background: var(--superficie); }
+.caja dl div { display: flex; justify-content: space-between; align-items: baseline; padding: 10px 14px; border-bottom: 1px solid var(--linea); font-size: var(--t-s); }
+.caja dl div:last-child { border-bottom: 0; }
+.caja dd { margin: 0; font-variant-numeric: tabular-nums; font-weight: 600; }
+.grande { font-family: var(--f-voz); font-size: var(--t-l); font-weight: 500 !important; }
+.tenue { color: var(--tinta-3); font-weight: 400; }
+.nota { margin-top: 8px; font-size: var(--t-xs); color: var(--tinta-3); }

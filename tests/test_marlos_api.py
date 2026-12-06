@@ -78,3 +78,34 @@ def test_crear_por_id_no_descargado_y_por_subida(cliente, proyecto, monkeypatch)
     evs = eventos_sse(cliente, f"/api/proyectos/{pid}/eventos")
     assert evs[-1]["tipo"] in ("ingesta_estado", "error")
     assert (proyecto.parent / pid / "subidas" / "cap1.pdf").exists()
+
+
+def test_comparacion_reales_y_detalle_por_organismo(cliente, proyecto, monkeypatch, tmp_path):  # noqa: F811
+    from marlos import seleccion
+    info = json.loads((proyecto / "proyecto.json").read_text())
+    info.update(ciego=True, seia_id="999")
+    (proyecto / "proyecto.json").write_text(json.dumps(info))
+    c = proyecto / "corridas" / "20990101-000000-falso"
+    (c / "evaluacion").mkdir(parents=True)
+    (c / "corrida.json").write_text(json.dumps({"id": c.name, "estado": "revisando"}))
+    juicio = {"reales": [{"id": "R2", "cobertura": "parcial", "por": ["C1"], "nota": "cubre a medias"},
+                         {"id": "R1", "cobertura": "no", "por": [], "nota": "nadie"}]}
+    (c / "evaluacion" / "SEREMI_Salud.json").write_text(json.dumps({"metricas": {"n_real": 2}, "juicio": juicio}))
+    obs = tmp_path / "observaciones.csv"
+    filas = [("999", "1", "OAECA", "SEREMI Salud", "", "residuos", "Falta plan de residuos"),
+             ("999", "1", "OAECA", "SEREMI Salud", "", "aire", "Falta modelo de aire"),
+             ("999", "1", "OAECA", "SAG", "", "flora", "Falta flora"),
+             ("999", "2", "OAECA", "SAG", "", "flora", "Ronda dos"),
+             ("999", "1", "OAECA", "SAG", "si", "flora", "Repetida"),
+             ("888", "1", "OAECA", "SAG", "", "flora", "Otro proyecto")]
+    obs.write_text("id_expediente,ronda,tipo_actor,organismo_norm,repetida,componente,resumen,capitulo_icsara\n"
+                   + "".join(",".join(f) + ",linea_base\n" for f in filas))
+    monkeypatch.setattr(seleccion, "OBSERVACIONES", obs)
+    base = f"/api/proyectos/mina-sintetica/corridas/{c.name}/evaluacion"
+    assert cliente.get(f"{base}/reales").status_code == 404  # sin terminar, los oficios siguen ocultos
+    (c / "corrida.json").write_text(json.dumps({"id": c.name, "estado": "terminada"}))
+    assert cliente.get(f"{base}/reales").json() == {"SEREMI Salud": 2, "SAG": 1}
+    d = cliente.get(f"{base}/detalle/SEREMI Salud").json()
+    assert [(r["id"], r["cobertura"], r["resumen"]) for r in d["reales"]] == [
+        ("R2", "parcial", "Falta modelo de aire"), ("R1", "no", "Falta plan de residuos")]
+    assert cliente.get(f"{base}/detalle/DGA").status_code == 404

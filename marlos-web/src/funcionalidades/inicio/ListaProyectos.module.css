@@ -1,0 +1,8 @@
+.vacio { border: 1px solid var(--linea-fuerte); background: var(--superficie); padding: var(--e-4); font-size: var(--t-s); color: var(--tinta-2); }
+.vacioTitulo { font-family: var(--f-voz); font-weight: 500; font-size: var(--t-l); color: var(--tinta); margin-bottom: 4px; }
+.lista { list-style: none; padding: 0; border-top: 1px solid var(--linea); }
+.lista li { border-bottom: 1px solid var(--linea); }
+.lista a { display: flex; flex-direction: column; gap: 1px; padding: 10px 0; text-decoration: none; color: var(--tinta-2); font-size: var(--t-xs); min-height: var(--tocable); }
+.lista a b { font-family: var(--f-voz); font-weight: 500; font-size: var(--t-m); color: var(--tinta); line-height: 1.25; }
+.lista a:hover b { text-decoration: underline; text-decoration-color: var(--linea-fuerte); text-underline-offset: 3px; }
+.estado { color: var(--tinta-3); }

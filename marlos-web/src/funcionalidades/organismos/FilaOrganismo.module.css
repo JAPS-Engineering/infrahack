@@ -1,0 +1,18 @@
+.fila { display: grid; grid-template-columns: 24px 40px minmax(0, 1fr) 150px; gap: 18px; align-items: start; padding: 16px var(--e-4) 16px var(--e-4); border-bottom: 1px solid var(--linea); }
+.casilla { width: 20px; height: 20px; margin: 10px 0 0 2px; accent-color: var(--tinta); cursor: pointer; }
+.desmarcado .que label b { color: var(--tinta-2); }
+.que { min-width: 0; }
+.que label { cursor: pointer; display: block; font-size: var(--t-s); color: var(--tinta-3); }
+.que label b { font-size: var(--t-m); font-weight: 600; color: var(--tinta); margin-right: 4px; }
+.motivos { list-style: none; padding: 0; margin-top: 4px; font-size: var(--t-s); color: var(--tinta-2); display: grid; gap: 2px; line-height: 1.45; }
+.mas { border: 0; background: none; padding: 0; margin-top: 4px; font-size: var(--t-xs); font-weight: 600; color: var(--tinta); text-decoration: underline; text-decoration-color: var(--linea-fuerte); text-underline-offset: 3px; min-height: 24px; }
+.puntaje { display: grid; gap: 6px; justify-items: end; padding-top: 4px; }
+.cifra { font-family: var(--f-voz); font-size: var(--t-l); font-weight: 500; font-variant-numeric: tabular-nums; }
+.barra { position: relative; width: 150px; height: 5px; background: var(--hundido); box-shadow: inset 0 0 0 1px var(--linea); }
+.barra b { position: absolute; inset: 0; background: var(--tinta); transform: scaleX(var(--p)); transform-origin: left; }
+.barra i { position: absolute; top: -4px; bottom: -4px; width: 2px; left: calc(var(--min) * 100%); background: var(--hallazgo); }
+@media (max-width: 720px) {
+  .fila { grid-template-columns: 24px 40px minmax(0, 1fr); gap: 12px; padding: 14px var(--e-4); }
+  .puntaje { grid-column: 3; display: flex; align-items: center; gap: 12px; justify-content: flex-start; }
+  .barra { flex: 1; width: auto; }
+}

@@ -1,0 +1,26 @@
+.lector {
+  position: absolute; top: var(--e-4); right: var(--e-4); bottom: var(--e-4); width: min(var(--ancho-lector), calc(100% - 32px)); z-index: 5;
+  background: var(--superficie); border: 1px solid var(--linea); border-radius: var(--r-2); box-shadow: var(--sombra-2);
+  display: flex; flex-direction: column; min-height: 0; animation: entrar var(--d-panel) var(--curva-salida) both;
+}
+@keyframes entrar { from { opacity: 0; transform: translateX(var(--mov-lector)); } }
+.cabeza { display: grid; grid-template-columns: 1fr auto; gap: 10px var(--e-3); padding: var(--e-4) var(--e-4) var(--e-3) var(--e-4); border-bottom: 1px solid var(--linea); }
+.volver { display: none; }
+.titulo h2 { font-family: var(--f-voz); font-weight: 500; font-size: 19px; line-height: 1.22; margin-top: 2px; }
+.rotulo { font-size: var(--t-2xs); font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--tinta-3); }
+.cerrar { width: 36px; height: 36px; border: 0; background: none; border-radius: var(--r-2); display: grid; place-items: center; color: var(--tinta-2); }
+.cerrar:hover { background: var(--hundido); }
+.paginas { grid-column: 1 / -1; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-size: var(--t-s); color: var(--tinta-2); font-variant-numeric: tabular-nums; }
+.paginas > button:not(.irCita) { width: 36px; height: 36px; border: 1px solid var(--linea-fuerte); border-radius: var(--r-2); background: var(--superficie); display: grid; place-items: center; }
+.paginas > button:disabled { opacity: .4; cursor: not-allowed; }
+.paginas b { color: var(--tinta); }
+.paginas > :last-child:not(button) { margin-left: auto; }
+.irCita { margin-left: auto; border: 0; background: none; font-size: var(--t-xs); font-weight: 600; text-decoration: underline; text-decoration-color: var(--linea-fuerte); text-underline-offset: 3px; min-height: 32px; }
+.cuerpo { overflow: auto; padding: var(--e-5) var(--e-5) var(--e-6); flex: 1; min-height: 0; }
+.cargando, .error { font-size: var(--t-s); color: var(--tinta-3); font-style: italic; }
+@media (max-width: 720px) {
+  .lector { position: fixed; inset: 0; width: auto; border: 0; border-radius: 0; z-index: 20; }
+  .volver { display: block; grid-column: 1 / -1; text-align: left; border: 0; background: none; padding: 0; min-height: var(--tocable); font-weight: 600; color: var(--tinta); font-size: var(--t-s); }
+  .cerrar { display: none; }
+  .cuerpo { padding: var(--e-4); }
+}

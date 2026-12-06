@@ -1,0 +1,92 @@
+/* Marlos: única fuente de valores (DESIGN.md 3.1, portado de bocetos/marlos.css). */
+:root {
+  color-scheme: light;
+  --lienzo: #E6E9E8;      /* mesa del grafo: gris mineral */
+  --panel: #F6F7F6;       /* columnas laterales y barra superior */
+  --superficie: #FFFFFF;  /* fichas, lector, hoja del ICSARA */
+  --hundido: #EEF0EF;     /* campos, pistas */
+  --tinta: #1A1C1F;
+  --tinta-2: #454A52;
+  --tinta-3: #5F656E;
+  --linea: #C9CFD3;       /* filete decorativo, nunca único borde de un control */
+  --linea-fuerte: #7D858E;/* bordes de control, 3:1 o más */
+  --hallazgo: #B9381A;    /* bermellón: solo problemas encontrados */
+  --hallazgo-suave: #F7E4DD;
+  --sobre-hallazgo: #FFFFFF;
+  --anillo-burbuja: #E6E9E8;
+  --faltante: #8A5A00;    /* ocre: documento citado que no está, cita sin verificar */
+  --faltante-suave: #F4EBD6;
+  --verificada: #2C6B3F;
+  --foco: #1F5FA8;
+  --punto: rgba(26, 28, 31, .07);
+  --velo: rgba(26, 28, 31, .18);
+
+  /* organismos, por familia de materia (mismos valores en claro y oscuro) */
+  --o-dga: #1F5FA8; --o-doh: #2A6E8F;
+  --o-sag: #5E6E12; --o-conaf: #16695A; --o-mma: #2F7A3E;
+  --o-sernageomin: #8A4B1C;
+  --o-salud: #93306F;
+  --o-cmn: #7A5C1A;
+  --o-gore: #5A4A99; --o-muni: #2E6C74; --o-minvu: #6B5560; --o-mop: #3E5A86;
+  --o-agri: #80622A; --o-transportes: #6A4E7E; --o-conadi: #7D4B4B;
+  --o-subpesca: #4B5D73; --o-vialidad: #4F5B66; --o-energia: #6E5A2E; --o-directemar: #33566E; --o-mds: #62566E;
+  --o-otro: #4B5D73;
+  --sobre-organismo: #FFFFFF;
+
+  /* tipografía: una sola familia sin serifa */
+  --f-voz: 'Source Sans 3', system-ui, sans-serif;
+  --f-ui: 'Source Sans 3', 'Segoe UI', system-ui, sans-serif;
+  --t-2xs: 11px; --t-xs: 12px; --t-s: 13px; --t-m: 15px; --t-obs: 16.5px; --t-l: 18px; --t-xl: 24px; --t-xxl: 34px; --t-portada: 44px;
+  --t-cita: 14.5px; --t-cifra: 22px; --t-caratula: 21px;
+  --interlinea-obs: 1.38;
+
+  /* espacio, radios, sombras */
+  --e-1: 4px; --e-2: 8px; --e-3: 12px; --e-4: 16px; --e-5: 24px; --e-6: 32px; --e-7: 48px;
+  --r-1: 3px; --r-2: 6px; --r-3: 10px;
+  --sombra-1: 0 1px 0 rgba(26, 28, 31, .06), 0 1px 3px rgba(26, 28, 31, .08);
+  --sombra-2: 0 2px 4px rgba(26, 28, 31, .06), 0 12px 28px -8px rgba(26, 28, 31, .22);
+
+  /* armazón */
+  --alto-barra: 56px; --alto-barra-movil: 52px; --alto-pestanas-movil: 60px;
+  --ancho-izq: 296px; --ancho-der: 404px; --ancho-lector: 452px;
+  --tocable: 44px; --control: 40px; --control-compacto: 32px;
+
+  /* motion */
+  --d-control: 160ms; --d-panel: 280ms; --d-entrada: 520ms; --d-nuevo: 6s;
+  --curva-salida: cubic-bezier(0.16, 1, 0.3, 1);
+  --mov-desplazamiento: 12px; --mov-lector: 16px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --mov-desplazamiento: 0px; --mov-lector: 0px; --d-control: 0ms; --d-panel: 0ms; --d-entrada: 0ms; }
+}
+
+/* modo oscuro: sigue al sistema salvo que la página fije el tema */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-tema="claro"]) {
+    color-scheme: dark;
+    --lienzo: #141518; --panel: #1B1D21; --superficie: #24272C; --hundido: #202328;
+    --tinta: #ECEDEF; --tinta-2: #BFC3C9; --tinta-3: #9AA0A8;
+    --linea: #34383F; --linea-fuerte: #6A717B;
+    --hallazgo: #FF7A57; --hallazgo-suave: #3A211B; --sobre-hallazgo: #141518; --anillo-burbuja: #BFC3C9;
+    --faltante: #E0A84A; --faltante-suave: #33291A;
+    --verificada: #7CC98F; --foco: #8DB8F0;
+    --sombra-1: 0 1px 0 rgba(0, 0, 0, .3);
+    --sombra-2: 0 12px 28px -8px rgba(0, 0, 0, .6);
+    --punto: rgba(236, 237, 239, .06);
+    --velo: rgba(0, 0, 0, .4);
+  }
+}
+:root[data-tema="oscuro"] {
+  color-scheme: dark;
+  --lienzo: #141518; --panel: #1B1D21; --superficie: #24272C; --hundido: #202328;
+  --tinta: #ECEDEF; --tinta-2: #BFC3C9; --tinta-3: #9AA0A8;
+  --linea: #34383F; --linea-fuerte: #6A717B;
+  --hallazgo: #FF7A57; --hallazgo-suave: #3A211B; --sobre-hallazgo: #141518; --anillo-burbuja: #BFC3C9;
+  --faltante: #E0A84A; --faltante-suave: #33291A;
+  --verificada: #7CC98F; --foco: #8DB8F0;
+  --sombra-1: 0 1px 0 rgba(0, 0, 0, .3);
+  --sombra-2: 0 12px 28px -8px rgba(0, 0, 0, .6);
+  --punto: rgba(236, 237, 239, .06);
+  --velo: rgba(0, 0, 0, .4);
+}

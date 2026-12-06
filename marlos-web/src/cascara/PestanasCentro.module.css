@@ -1,0 +1,9 @@
+.contenedor { position: absolute; top: var(--e-4); left: var(--e-4); z-index: 3; }
+.pestanas { display: flex; gap: 2px; padding: 3px; background: var(--panel); border: 1px solid var(--linea); border-radius: var(--r-2); box-shadow: var(--sombra-1); }
+.pestanas button { border: 0; background: transparent; padding: 6px 14px; border-radius: 4px; font-size: var(--t-s); color: var(--tinta-2); min-height: var(--control-compacto); }
+.pestanas button:hover:not([aria-selected='true']):not(.deshabilitada) { background: var(--hundido); }
+.pestanas button[aria-selected='true'] { background: var(--tinta); color: var(--panel); font-weight: 600; }
+.deshabilitada { color: var(--tinta-3) !important; cursor: not-allowed !important; text-decoration: line-through; text-decoration-color: var(--linea-fuerte); }
+.cuenta { font-variant-numeric: tabular-nums; opacity: .85; margin-left: 5px; }
+.explica { margin-top: 6px; max-width: 280px; background: var(--superficie); border: 1px solid var(--linea-fuerte); border-radius: var(--r-1); padding: 6px 10px; font-size: var(--t-xs); color: var(--tinta-2); box-shadow: var(--sombra-1); }
+@media (max-width: 720px) { .contenedor { display: none; } }

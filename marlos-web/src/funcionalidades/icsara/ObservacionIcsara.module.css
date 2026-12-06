@@ -1,0 +1,10 @@
+.obs { display: grid; grid-template-columns: 50px minmax(0, 1fr); gap: 0; padding: 14px 0 16px; border-bottom: 1px solid var(--linea); }
+.obs:last-child { border-bottom: 0; }
+.numero { font-family: var(--f-voz); font-size: var(--t-l); color: var(--tinta-2); font-variant-numeric: tabular-nums; }
+.texto { font-family: var(--f-voz); font-size: var(--t-obs); line-height: 1.5; overflow-wrap: anywhere; }
+.meta { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 8px; font-size: var(--t-xs); color: var(--tinta-2); }
+.marca { font-size: var(--t-2xs); font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--hallazgo); margin-bottom: 4px; }
+.nueva { position: relative; }
+.nueva::before { content: ""; position: absolute; inset: 0 -24px; background: var(--hallazgo-suave); z-index: -1; animation: apagar var(--d-nuevo) linear both; }
+@keyframes apagar { 70% { opacity: 1; } to { opacity: 0; } }
+@media (max-width: 720px) { .obs { grid-template-columns: 40px minmax(0, 1fr); } .nueva::before { inset: 0 -16px; } }

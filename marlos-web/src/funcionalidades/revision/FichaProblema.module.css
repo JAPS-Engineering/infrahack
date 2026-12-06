@@ -1,0 +1,20 @@
+.prob { padding: 14px var(--e-5) 16px; border-bottom: 1px solid var(--linea); position: relative; background: var(--panel); }
+.abrir { display: block; width: 100%; text-align: left; border: 0; background: none; padding: 0; color: inherit; }
+.abrir:focus-visible { outline-offset: 4px; }
+.abrir:hover .obs { text-decoration: underline; text-decoration-color: var(--linea-fuerte); text-underline-offset: 4px; }
+.meta { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; align-items: start; font-size: var(--t-xs); color: var(--tinta-2); }
+.metaIzq { display: flex; align-items: center; gap: 4px 12px; flex-wrap: wrap; min-width: 0; }
+.cap { color: var(--tinta-2); }
+.numero { color: var(--tinta-3); font-variant-numeric: tabular-nums; white-space: nowrap; line-height: 18px; }
+.obs { display: block; font-family: var(--f-voz); font-size: var(--t-obs); line-height: var(--interlinea-obs); margin-top: 7px; color: var(--tinta); overflow-wrap: anywhere; }
+.mas { font-size: var(--t-xs); color: var(--tinta-3); margin-top: 8px; }
+.confianza { font-size: var(--t-xs); color: var(--tinta-3); margin-top: 8px; }
+.activa { background: var(--superficie); box-shadow: inset 0 0 0 2px var(--tinta); }
+.prob > * { position: relative; z-index: 1; }
+.nueva { animation: entrar var(--d-panel) var(--curva-salida) both; animation-delay: var(--edad); }
+.nueva::after { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none; background: linear-gradient(90deg, var(--hallazgo-suave), transparent 85%); animation: apagar var(--d-nuevo) linear both; animation-delay: var(--edad); }
+.nueva::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; z-index: 1; background: var(--hallazgo); animation: apagar var(--d-nuevo) linear both; animation-delay: var(--edad); }
+@keyframes entrar { from { opacity: 0; transform: translateY(calc(var(--mov-desplazamiento) * -1)); } }
+@keyframes apagar { from { opacity: 1; } 70% { opacity: 1; } to { opacity: 0; } }
+.activa.nueva::after, .activa.nueva::before { display: none; }
+@media (max-width: 720px) { .prob { padding: 14px var(--e-4) 16px; } }

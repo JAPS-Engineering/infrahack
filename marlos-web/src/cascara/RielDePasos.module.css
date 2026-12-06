@@ -1,0 +1,13 @@
+.riel { flex: 1; display: flex; align-items: center; justify-content: center; min-width: 0; }
+.riel ol { list-style: none; padding: 0; display: flex; align-items: center; }
+.riel li { display: flex; align-items: center; gap: 8px; font-size: var(--t-s); color: var(--tinta-3); white-space: nowrap; }
+.riel li + li::before { content: ""; width: 36px; height: 1px; background: var(--linea-fuerte); margin: 0 10px; }
+.hecho + li::before { background: var(--tinta) !important; }
+.n { width: 22px; height: 22px; border-radius: 50%; border: 1.5px solid var(--linea-fuerte); display: grid; place-items: center; font-size: 11px; font-weight: 700; }
+.hecho { color: var(--tinta-2) !important; }
+.hecho .n { background: var(--tinta); border-color: var(--tinta); color: var(--panel); }
+.actual { color: var(--tinta) !important; font-weight: 600; }
+.actual .n { border-color: var(--tinta); border-width: 2px; }
+@media (max-width: 1560px) { .riel li + li::before { width: 22px; margin: 0 8px; } }
+@media (max-width: 1360px) { .riel li + li::before { width: 12px; margin: 0 5px; } .riel li { gap: 5px; } }
+@media (max-width: 1180px) { .riel { display: none; } }

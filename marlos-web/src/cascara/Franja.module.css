@@ -1,0 +1,4 @@
+.franja { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e-2) var(--e-4); padding: 7px var(--e-5); font-size: var(--t-s); border-bottom: 1px solid var(--linea); }
+.hundido { background: var(--hundido); color: var(--tinta-2); }
+.faltante { background: var(--faltante-suave); color: var(--faltante); font-weight: 600; }
+@media (max-width: 720px) { .franja { padding: 7px var(--e-4); } }

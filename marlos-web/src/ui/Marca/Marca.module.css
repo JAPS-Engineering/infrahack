@@ -1,0 +1,3 @@
+.marca { color: var(--tinta); text-decoration: none; display: flex; align-items: center; gap: 10px; font-family: var(--f-voz); font-size: 23px; font-weight: 600; letter-spacing: -.01em; flex: none; min-height: var(--tocable); }
+.marca svg { display: block; }
+@media (max-width: 720px) { .marca { font-size: 20px; } .palabraEscritorio { display: none; } }

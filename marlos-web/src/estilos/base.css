@@ -1,0 +1,19 @@
+/* Reinicio, cuerpo y foco. Ningún componente vive aquí. */
+*, *::before, *::after { box-sizing: border-box; }
+html, body, #raiz { margin: 0; height: 100%; }
+body {
+  background: var(--panel); color: var(--tinta);
+  font-family: var(--f-ui); font-size: var(--t-m); line-height: 1.45;
+  -webkit-font-smoothing: antialiased; overflow: hidden;
+}
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+p, h1, h2, h3, h4, ol, ul, dl, dd, figure { margin: 0; }
+h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--foco); outline-offset: 2px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 1ms !important; scroll-behavior: auto !important; }
+}

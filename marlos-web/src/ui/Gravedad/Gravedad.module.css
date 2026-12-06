@@ -1,0 +1,10 @@
+.grav { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; color: var(--tinta); white-space: nowrap; }
+.barras { display: inline-flex; gap: 2px; align-items: flex-end; height: 11px; }
+.barras b { width: 3px; background: var(--linea-fuerte); border-radius: 1px; }
+.barras b:nth-child(1) { height: 5px; }
+.barras b:nth-child(2) { height: 8px; }
+.barras b:nth-child(3) { height: 11px; }
+.alta { color: var(--hallazgo); }
+.alta .barras b { background: var(--hallazgo); }
+.media .barras b:nth-child(-n+2) { background: var(--tinta); }
+.baja .barras b:nth-child(1) { background: var(--tinta); }

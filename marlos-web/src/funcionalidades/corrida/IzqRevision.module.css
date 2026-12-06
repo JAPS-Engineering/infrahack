@@ -1,0 +1,5 @@
+.bloque { margin-top: var(--e-5); }
+.uso div { display: flex; justify-content: space-between; gap: 12px; padding: 6px 0; border-bottom: 1px solid var(--linea); font-size: var(--t-s); }
+.uso dt { color: var(--tinta-3); }
+.uso dd { margin: 0; font-weight: 600; font-variant-numeric: tabular-nums; text-align: right; }
+.uso i { font-weight: 400; color: var(--tinta-3); }

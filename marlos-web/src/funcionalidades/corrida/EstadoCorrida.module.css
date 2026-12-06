@@ -1,0 +1,5 @@
+.estado { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; }
+.punto { width: 7px; height: 7px; border-radius: 50%; background: var(--tinta); animation: latir 1.6s ease-in-out infinite; }
+@keyframes latir { 50% { opacity: .35; } }
+@media (prefers-reduced-motion: reduce) { .punto { animation: none; } }
+.repro { font-size: var(--t-xs); font-weight: 700; color: var(--tinta); border: 1px solid var(--linea-fuerte); border-radius: var(--r-1); padding: 1px 6px; }
