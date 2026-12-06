@@ -9,6 +9,14 @@ import pytest
 import cerebro
 
 
+@pytest.fixture(autouse=True)
+def entorno_limpio(monkeypatch):
+    """cerebro carga .env al importarse: las pruebas no deben ver la clave de inkling ni modos de la máquina."""
+    for var in ("OPENAI_API_KEY", "OPENAI_BASE_URL", "INKLING_MODEL", "CEREBRO_LOCAL", "CEREBRO_CHAT",
+                "CEREBRO_EMBED_CPU", "LITELLM_BASE_URL", "LITELLM_API_KEY", "LLAMA_SERVER_BASE_URL"):
+        monkeypatch.delenv(var, raising=False)
+
+
 @pytest.fixture
 def datos(tmp_path, monkeypatch):
     data = tmp_path / "data"
@@ -120,17 +128,24 @@ def gbrain_falso(tmp_path, monkeypatch):
     exe.parent.mkdir()
     exe.write_text(f"""#!/usr/bin/env python3
 import json, os, sys
-open({str(log)!r}, "a").write(json.dumps({{"args": sys.argv[1:], "home": os.environ.get("GBRAIN_HOME")}}) + "\\n")
+open({str(log)!r}, "a").write(json.dumps({{"args": sys.argv[1:], "home": os.environ.get("GBRAIN_HOME"),
+                                         "llama": os.environ.get("LLAMA_SERVER_BASE_URL"),
+                                         "litellm": [os.environ.get("LITELLM_BASE_URL"), os.environ.get("LITELLM_API_KEY")]}}) + "\\n")
 if sys.argv[1:3] == ["init", "--pglite"]:
     d = os.path.join(os.environ["GBRAIN_HOME"], ".gbrain"); os.makedirs(d, exist_ok=True)
-    open(os.path.join(d, "config.json"), "w").write("{{}}")
+    c = os.path.join(d, "config.json")
+    cfg = json.load(open(c)) if os.path.exists(c) else {{}}
+    if "--embedding-model" in sys.argv:
+        cfg["embedding_model"] = sys.argv[sys.argv.index("--embedding-model") + 1]
+    json.dump(cfg, open(c, "w"))
 home = os.path.join(os.environ.get("GBRAIN_HOME", ""), ".gbrain")
 pack = os.path.join(home, "schema-packs", "seia", "pack.json")
 if sys.argv[1:3] == ["schema", "fork"]:
     os.makedirs(os.path.dirname(pack), exist_ok=True)
     json.dump({{"page_types": [], "link_types": []}}, open(pack, "w"))
 if sys.argv[1:3] == ["schema", "use"]:
-    json.dump({{"schema_pack": sys.argv[3]}}, open(os.path.join(home, "config.json"), "w"))
+    c = os.path.join(home, "config.json"); cfg = json.load(open(c)); cfg["schema_pack"] = sys.argv[3]
+    json.dump(cfg, open(c, "w"))
 if sys.argv[1:3] in (["schema", "add-type"], ["schema", "add-link-type"]):
     d = json.load(open(pack)); d["page_types" if sys.argv[2] == "add-type" else "link_types"].append({{"name": sys.argv[3]}})
     json.dump(d, open(pack, "w"))
@@ -139,7 +154,7 @@ if sys.argv[1] == "dream":
 """, encoding="utf8")
     exe.chmod(exe.stat().st_mode | stat.S_IEXEC)
     monkeypatch.setenv("PATH", f"{exe.parent}:{__import__('os').environ['PATH']}")
-    monkeypatch.delenv("CEREBRO_EMBED", raising=False)
+    monkeypatch.delenv("CEREBRO_LOCAL", raising=False)
     return lambda: [json.loads(linea) for linea in log.read_text(encoding="utf8").splitlines()]
 
 
@@ -181,3 +196,97 @@ def test_sin_gbrain_genera_markdown_y_no_falla(datos, monkeypatch, capsys):
     assert cerebro.main(["dream"]) == 0
     assert (datos / "proyectos" / "111.md").exists()
     assert "gbrain no está instalado" in capsys.readouterr().err
+
+
+def test_preset_con_chat_local_sirve_embeddings_y_chat_sin_razonamiento(datos, monkeypatch):
+    monkeypatch.setenv("CEREBRO_CHAT", "local")
+    ini = cerebro.preset().read_text(encoding="utf8")
+    assert ("[qwen3-embedding]\nn-gpu-layers = 99\nhf-repo = Qwen/Qwen3-Embedding-0.6B-GGUF:Q8_0\n"
+            "embeddings = true\npooling = last") in ini
+    assert "[qwen3.5-9b]" in ini and "reasoning = off" in ini
+
+
+def test_modo_local_configura_embeddings_y_chat_de_llama_server(datos, gbrain_falso, monkeypatch):
+    monkeypatch.setenv("CEREBRO_LOCAL", "1")
+    monkeypatch.setattr(cerebro, "servidor_arriba", lambda: True)
+    assert cerebro.main(["111", "--gbrain", "--dream"]) == 0
+    monkeypatch.delenv("CEREBRO_LOCAL")  # la segunda vez el modo sale de la configuración del cerebro
+    assert cerebro.main(["111", "--gbrain"]) == 0
+    llamadas = gbrain_falso()
+    args = [c["args"] for c in llamadas]
+    assert args[0] == ["init", "--pglite", "--non-interactive", "--db-only",
+                       "--embedding-model", "llama-server:qwen3-embedding", "--embedding-dimensions", "1024"]
+    assert sum(a[0] == "init" for a in args) == 1
+    for clave in cerebro.TIERS:
+        assert args.count(["config", "set", clave, "llama-server:qwen3.5-9b"]) == 1
+    assert args.count(["import", str(datos.resolve())]) == 2  # con embeddings: sin --no-embed
+    assert ["embed", "--stale", "--catch-up"] in args
+    assert {c["llama"] for c in llamadas} == {"http://127.0.0.1:8090/v1"}
+
+
+def test_pasar_a_modo_local_un_cerebro_ya_importado_reinicia_sin_db_only(datos, gbrain_falso, monkeypatch):
+    monkeypatch.setattr(cerebro, "servidor_arriba", lambda: True)
+    assert cerebro.main(["111", "--gbrain"]) == 0
+    monkeypatch.setenv("CEREBRO_LOCAL", "1")
+    assert cerebro.main(["111", "--gbrain"]) == 0
+    inits = [c["args"] for c in gbrain_falso() if c["args"][0] == "init"]
+    assert inits[0][-1] == "--no-embedding"
+    assert inits[1] == ["init", "--pglite", "--non-interactive", "--embedding-model", "llama-server:qwen3-embedding",
+                        "--embedding-dimensions", "1024", "--force"]
+
+
+def test_servidor_local_levanta_llama_server_y_lo_apaga(datos, tmp_path, monkeypatch):
+    import os
+    import socket
+
+    with socket.socket() as s:
+        s.bind(("127.0.0.1", 0))
+        puerto = s.getsockname()[1]
+    falso = tmp_path / "bin2" / "llama-server"
+    falso.parent.mkdir()
+    falso.write_text("""#!/usr/bin/env python3
+import http.server, sys
+puerto = int(sys.argv[sys.argv.index("--port") + 1])
+class H(http.server.BaseHTTPRequestHandler):
+    def do_GET(self):
+        self.send_response(200); self.end_headers(); self.wfile.write(b'{"data": []}')
+    def log_message(self, *a):
+        pass
+http.server.HTTPServer(("127.0.0.1", puerto), H).serve_forever()
+""", encoding="utf8")
+    falso.chmod(falso.stat().st_mode | stat.S_IEXEC)
+    monkeypatch.setenv("PATH", f"{falso.parent}:{os.environ['PATH']}")
+    monkeypatch.setenv("CEREBRO_LOCAL", "1")
+    monkeypatch.setattr(cerebro, "LLAMA_URL", f"http://127.0.0.1:{puerto}")
+    assert not cerebro.servidor_arriba()
+    with cerebro.servidor_local(espera=20):
+        assert cerebro.servidor_arriba()
+    assert not cerebro.servidor_arriba()  # lo apagó al salir: la GPU queda libre
+
+
+def test_chat_con_inkling_y_embeddings_locales_sin_modelo_de_chat_en_la_gpu(datos, gbrain_falso, monkeypatch):
+    monkeypatch.setenv("OPENAI_BASE_URL", "https://inkling.example/v1/")
+    monkeypatch.setenv("OPENAI_API_KEY", "clave-de-prueba")
+    monkeypatch.setenv("INKLING_MODEL", "inkling-2-mini")
+    monkeypatch.setenv("CEREBRO_LOCAL", "1")
+    monkeypatch.setattr(cerebro, "servidor_arriba", lambda: True)
+    assert cerebro.main(["111", "--gbrain"]) == 0
+    llamadas = gbrain_falso()
+    args = [c["args"] for c in llamadas]
+    for clave in cerebro.TIERS:
+        assert ["config", "set", clave, "litellm:inkling-2-mini"] in args
+    assert not any("llama-server:qwen3.5-9b" in a for a in args)
+    assert "--embedding-model" in args[0] and "llama-server:qwen3-embedding" in args[0]
+    assert {tuple(c["litellm"]) for c in llamadas} == {("https://inkling.example/v1", "clave-de-prueba")}
+    ini = cerebro.preset().read_text(encoding="utf8")
+    assert "[qwen3-embedding]" in ini and "qwen3.5-9b" not in ini
+
+
+def test_embeddings_en_cpu_dejan_la_gpu_libre(datos, monkeypatch):
+    monkeypatch.setenv("CEREBRO_EMBED_CPU", "1")
+    assert "[qwen3-embedding]\nn-gpu-layers = 0\n" in cerebro.preset().read_text(encoding="utf8")
+
+
+def test_sin_clave_ni_modo_local_no_configura_chat(datos, gbrain_falso):
+    assert cerebro.main(["111", "--gbrain"]) == 0
+    assert not any(a[:2] == ["config", "set"] and a[2] in cerebro.TIERS for a in (c["args"] for c in gbrain_falso()))

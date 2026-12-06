@@ -16,14 +16,24 @@ consolidación, embed, huérfanos; las fases con LLM solo corren si hay clave co
 
 El cerebro vive en GBRAIN_HOME=salida/gbrain (PGLite, sin servidor), aparte de ~/.gbrain.
 
+Modelos:
+  chat (fases LLM de dream, think, expansión de consultas): inkling si .env trae OPENAI_BASE_URL y OPENAI_API_KEY
+    (gbrain lo usa como `litellm:<INKLING_MODEL>`); con CEREBRO_CHAT=local, Qwen3.5-9B en la GPU vía llama-server.
+  embeddings (búsqueda semántica; inkling no los ofrece): CEREBRO_LOCAL=1 la primera vez, luego se detecta solo.
+    Qwen3-Embedding-0.6B con llama-server en modo router (http://127.0.0.1:8090); CEREBRO_EMBED_CPU=1 lo corre en
+    CPU y deja la GPU libre. Si el servidor no está arriba, cerebro.py lo levanta y lo apaga al terminar;
+    `python3 cerebro.py servidor` lo deja corriendo para consultar seguido.
+
 Uso:
   python3 cerebro.py 2159410455 [otro_id ...]     solo genera Markdown (todos los ids si no hay)
   python3 cerebro.py 2159410455 --gbrain          + gbrain init (si falta) + gbrain import
   python3 cerebro.py 2159410455 --gbrain --dream  + gbrain dream
   python3 cerebro.py dream [--dry-run]            solo el ciclo dream (cron: 0 3 * * *)
   python3 cerebro.py gbrain search "franja 30 m"  cualquier comando de gbrain sobre este cerebro
+  python3 cerebro.py servidor                     llama-server con los modelos locales, en primer plano
 """
 import argparse
+import contextlib
 import csv
 import json
 import os
@@ -31,13 +41,20 @@ import re
 import shutil
 import subprocess
 import sys
+import time
 import unicodedata
+import urllib.error
+import urllib.parse
+import urllib.request
 from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
+from extraer_api import cargar_env  # noqa: E402
 from tablas import organismo_corto  # noqa: E402
+
+cargar_env()  # .env (no versionado): OPENAI_BASE_URL / OPENAI_API_KEY / INKLING_MODEL de inkling
 
 DATA = Path(os.environ.get("INFRAHACK_DATA") or ROOT / "data")  # data/text no se versiona: un worktree apunta al principal
 CEREBRO = Path(os.environ.get("CEREBRO_DIR") or ROOT / "salida" / "cerebro")
@@ -298,9 +315,125 @@ def generar(ids, con_eia=False):
 
 # ---------------------------------------------------------------- gbrain
 
+LLAMA_URL = os.environ.get("CEREBRO_LLAMA_URL") or "http://127.0.0.1:8090"
+EMBED = ("qwen3-embedding", "Qwen/Qwen3-Embedding-0.6B-GGUF:Q8_0", 1024)  # alias, repo HF, dimensiones
+CHAT = ("qwen3.5-9b", os.environ.get("CEREBRO_CHAT_HF") or "unsloth/Qwen3.5-9B-GGUF:Q4_K_M")
+TIERS = ["models.default", "models.tier.utility", "models.tier.reasoning", "models.tier.deep", "models.tier.subagent"]
+
+
+def config_gbrain():
+    p = GBRAIN_HOME / ".gbrain" / "config.json"
+    try:
+        return json.loads(p.read_text(encoding="utf8"))
+    except (OSError, json.JSONDecodeError):
+        return {}
+
+
+def modo_local():
+    """Pedido con CEREBRO_LOCAL=1, o ya configurado: el cerebro embebe con llama-server."""
+    return os.environ.get("CEREBRO_LOCAL") == "1" or str(config_gbrain().get("embedding_model", "")).startswith("llama-server:")
+
+
+def chat_inkling():
+    return os.environ.get("CEREBRO_CHAT") != "local" and bool(os.environ.get("OPENAI_API_KEY") and os.environ.get("OPENAI_BASE_URL"))
+
+
+def chat_local():
+    return not chat_inkling() and (os.environ.get("CEREBRO_CHAT") == "local" or modo_local())
+
+
+def modelo_chat():
+    """Modelo de gbrain para los niveles de chat, o None (sin LLM: las fases que lo usan se omiten)."""
+    if chat_inkling():
+        return f"litellm:{os.environ.get('INKLING_MODEL') or 'inkling-2-mini'}"
+    if chat_local():
+        return f"llama-server:{CHAT[0]}"
+    return None
+
+
 def entorno():
     env = dict(os.environ, GBRAIN_HOME=str(GBRAIN_HOME.resolve()))
+    if modo_local() or chat_local():
+        env["LLAMA_SERVER_BASE_URL"] = LLAMA_URL.rstrip("/") + "/v1"
+    if chat_inkling():  # inkling es compatible con OpenAI: gbrain lo alcanza con su receta litellm
+        env["LITELLM_BASE_URL"] = os.environ["OPENAI_BASE_URL"].rstrip("/")
+        env["LITELLM_API_KEY"] = os.environ["OPENAI_API_KEY"]
     return env
+
+
+def preset():
+    """Preset del router de llama-server: un proceso por modelo, cargados bajo demanda."""
+    p = GBRAIN_HOME / "llama" / "modelos.ini"
+    p.parent.mkdir(parents=True, exist_ok=True)
+    alias_e, repo_e, _ = EMBED
+    alias_c, repo_c = CHAT
+    capas = 0 if os.environ.get("CEREBRO_EMBED_CPU") == "1" else 99
+    ini = f"""version = 1
+
+[{alias_e}]
+n-gpu-layers = {capas}
+hf-repo = {repo_e}
+embeddings = true
+pooling = last
+# El KV es compartido entre los 4 slots: con 8192, fragmentos largos en paralelo superan el contexto.
+ctx-size = 32768
+ubatch-size = 8192
+"""
+    if chat_local():  # con inkling el router no carga el modelo de chat y la GPU queda para los embeddings
+        ini += f"""
+[{alias_c}]
+hf-repo = {repo_c}
+n-gpu-layers = 99
+ctx-size = 16384
+# Qwen3.5 razona por defecto y gasta el presupuesto de tokens antes de responder; gbrain espera la respuesta directa.
+reasoning = off
+"""
+    escribir(p, ini)
+    return p
+
+
+def comando_servidor():
+    puerto = urllib.parse.urlparse(LLAMA_URL).port or 8090
+    return [shutil.which("llama-server") or "llama-server", "--host", "127.0.0.1", "--port", str(puerto),
+            "--models-preset", str(preset()), "--models-max", "2"]
+
+
+def servidor_arriba():
+    try:
+        urllib.request.urlopen(LLAMA_URL.rstrip("/") + "/models", timeout=2).close()
+    except urllib.error.HTTPError:
+        return True  # responde: hay un servidor escuchando
+    except (urllib.error.URLError, OSError):
+        return False
+    return True
+
+
+@contextlib.contextmanager
+def servidor_local(espera=90):
+    """En modo local, asegura llama-server: usa el que esté corriendo o levanta uno y lo apaga al salir (libera la GPU)."""
+    if not (modo_local() or chat_local()) or servidor_arriba():
+        yield
+        return
+    if not shutil.which("llama-server"):
+        raise SystemExit("modo local sin llama-server en el PATH (paquete llama.cpp)")
+    log_path = GBRAIN_HOME / "llama" / "servidor.log"
+    log_path.parent.mkdir(parents=True, exist_ok=True)
+    with open(log_path, "a", encoding="utf8") as log:
+        proc = subprocess.Popen(comando_servidor(), stdout=log, stderr=subprocess.STDOUT)
+        try:
+            limite = time.time() + espera
+            while not servidor_arriba():
+                if proc.poll() is not None or time.time() > limite:
+                    raise SystemExit(f"llama-server no respondió en {LLAMA_URL}; ver {log_path}")
+                time.sleep(0.5)
+            print(f"llama-server levantado en {LLAMA_URL} (pid {proc.pid})", flush=True)
+            yield
+        finally:
+            proc.terminate()
+            try:
+                proc.wait(30)
+            except subprocess.TimeoutExpired:
+                proc.kill()
 
 
 def ejecutable():
@@ -355,16 +488,37 @@ def iniciar():
     marca = GBRAIN_HOME / ".cerebro-iniciado"
     if not marca.exists():
         GBRAIN_HOME.mkdir(parents=True, exist_ok=True)
-        args = ["init", "--pglite", "--non-interactive", "--db-only"]
-        if not os.environ.get("CEREBRO_EMBED"):
-            args.append("--no-embedding")
-        if (GBRAIN_HOME / ".gbrain" / "config.json").exists():
-            args.append("--force")
-        gbrain(*args)
+        gbrain(*args_init(force=(GBRAIN_HOME / ".gbrain" / "config.json").exists()))
         # «- emitido_por [[organismos/x]]» como arista tipada (los verbos los declara esquema()).
         gbrain("config", "set", "line_grammar.enabled", "true")
         marca.write_text(datetime.now().isoformat(timespec="seconds") + "\n", encoding="utf8")
     esquema()
+    modelos()
+
+
+def args_init(force=False):
+    """--db-only solo antes del primer import: después la carpeta salida/cerebro ya es la fuente registrada del
+    cerebro y gbrain se niega a soltarla en un init --force con --db-only."""
+    args = ["init", "--pglite", "--non-interactive"]
+    if not (GBRAIN_HOME / ".cerebro-importado").exists():
+        args.append("--db-only")
+    if modo_local():
+        args += ["--embedding-model", f"llama-server:{EMBED[0]}", "--embedding-dimensions", str(EMBED[2])]
+    else:
+        args.append("--no-embedding")
+    return args + (["--force"] if force else [])
+
+
+def modelos():
+    """Embeddings (llama-server en modo local) y niveles de chat (inkling o local). Idempotente."""
+    if modo_local() and config_gbrain().get("embedding_model") != f"llama-server:{EMBED[0]}":
+        gbrain(*args_init(force=True))  # cambia el proveedor de embeddings conservando páginas y esquema
+    modelo = modelo_chat()
+    marca = GBRAIN_HOME / ".cerebro-chat"
+    if modelo and (not marca.exists() or marca.read_text(encoding="utf8").strip() != modelo):
+        for clave in TIERS:
+            gbrain("config", "set", clave, modelo)
+        marca.write_text(modelo + "\n", encoding="utf8")
 
 
 def esquema():
@@ -391,9 +545,12 @@ def esquema():
 
 def importar():
     args = ["import", CEREBRO.resolve()]
-    if not os.environ.get("CEREBRO_EMBED"):
+    if not modo_local():
         args.append("--no-embed")
     gbrain(*args)
+    (GBRAIN_HOME / ".cerebro-importado").write_text(datetime.now().isoformat(timespec="seconds") + "\n", encoding="utf8")
+    if modo_local():  # lo que import no alcanzó a embeber (p. ej. páginas sin cambios de antes del modo local)
+        gbrain("embed", "--stale", "--catch-up")
 
 
 def dream(dry_run=False):
@@ -423,15 +580,19 @@ def dream(dry_run=False):
 # ---------------------------------------------------------------- CLI
 
 def main(argv):
+    if argv and argv[0] == "servidor":
+        return subprocess.run(comando_servidor(), check=False).returncode
     if argv and argv[0] == "gbrain":
         if not disponible():
             return 1
-        return gbrain(*argv[1:], check=False).returncode
+        with servidor_local():
+            return gbrain(*argv[1:], check=False).returncode
     if argv and argv[0] == "dream":
         if not disponible():
             return 0  # el pipeline sigue sin gbrain; disponible() ya avisó cómo instalarlo
-        iniciar()
-        dream(dry_run="--dry-run" in argv[1:])
+        with servidor_local():
+            iniciar()
+            dream(dry_run="--dry-run" in argv[1:])
         return 0
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("ids", nargs="*", help="expedientes (por defecto, todos los que tienen data/meta/<id>)")
@@ -441,10 +602,11 @@ def main(argv):
     a = ap.parse_args(argv)
     generar(a.ids or ids_locales(), con_eia=a.eia)
     if (a.gbrain or a.dream) and disponible():
-        iniciar()
-        importar()
-        if a.dream:
-            dream()
+        with servidor_local():
+            iniciar()
+            importar()
+            if a.dream:
+                dream()
     return 0
 
 
