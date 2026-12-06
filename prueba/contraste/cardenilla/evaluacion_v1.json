@@ -1,0 +1,476 @@
+{
+ "R": [
+  {
+   "R": "R1",
+   "resumen": "EIA carece de información relevante: confusa e imprecisa sobre obras y acciones; tabla 1-2 señala modificaciones respecto a fase de operación y construcción.",
+   "A": "no",
+   "A_ids": [],
+   "B": "parcial",
+   "B_ids": [
+    "B1",
+    "B3",
+    "B4",
+    "B20",
+    "B27",
+    "B29",
+    "B43"
+   ],
+   "C": "no",
+   "C_ids": []
+  },
+  {
+   "R": "R2",
+   "resumen": "EIA debe ser coherente con PdC (RE N° 12/2019 SMA) y explicar relación con él; falta información de reparación de daños sobre ecosistema de bosque de preservación intervenido.",
+   "A": "no",
+   "A_ids": [],
+   "B": "parcial",
+   "B_ids": [
+    "B4"
+   ],
+   "C": "no",
+   "C_ids": []
+  },
+  {
+   "R": "R3",
+   "resumen": "Titular debe señalar claramente cómo el proyecto modifica la fase de cierre aprobada mediante la RCA 242/2008.",
+   "A": "no",
+   "A_ids": [],
+   "B": "parcial",
+   "B_ids": [
+    "B4",
+    "B28"
+   ],
+   "C": "no",
+   "C_ids": []
+  },
+  {
+   "R": "R4",
+   "resumen": "Aclaración: la fase de operación comprende todas las obras y acciones asociadas al cierre y el seguimiento de medidas ambientales comprometidas.",
+   "A": "no",
+   "A_ids": [],
+   "B": "parcial",
+   "B_ids": [
+    "B103",
+    "B29"
+   ],
+   "C": "no",
+   "C_ids": []
+  },
+  {
+   "R": "R5",
+   "resumen": "No define área de influencia para suelo; debe identificarse área asociada al cierre y respaldarse en KMZ/Shape con metadata.",
+   "A": "parcial",
+   "A_ids": [
+    "A3"
+   ],
+   "B": "completa",
+   "B_ids": [
+    "B34",
+    "B14"
+   ],
+   "C": "completa",
+   "C_ids": [
+    "C7"
+   ]
+  },
+  {
+   "R": "R6",
+   "resumen": "No define área de influencia para flora y vegetación; debe identificarse área asociada al cierre y respaldarse en KMZ/Shape con metadata.",
+   "A": "parcial",
+   "A_ids": [
+    "A3"
+   ],
+   "B": "completa",
+   "B_ids": [
+    "B16",
+    "B62",
+    "B14"
+   ],
+   "C": "completa",
+   "C_ids": [
+    "C7"
+   ]
+  },
+  {
+   "R": "R7",
+   "resumen": "No define área de influencia para fauna; debe identificarse área asociada al cierre y respaldarse en KMZ/Shape con metadata.",
+   "A": "parcial",
+   "A_ids": [
+    "A3"
+   ],
+   "B": "completa",
+   "B_ids": [
+    "B15",
+    "B62",
+    "B14"
+   ],
+   "C": "completa",
+   "C_ids": [
+    "C7"
+   ]
+  },
+  {
+   "R": "R8",
+   "resumen": "No presenta mapa digital SIG de unidades homogéneas de suelo con representatividad de muestreo, CCU, obras temporales/permanentes y metadata.",
+   "A": "no",
+   "A_ids": [],
+   "B": "completa",
+   "B_ids": [
+    "B32",
+    "B34"
+   ],
+   "C": "completa",
+   "C_ids": [
+    "C5",
+    "C25"
+   ]
+  },
+  {
+   "R": "R9",
+   "resumen": "No entrega en formato digital (shape/kmz) los puntos de monitoreo de flora y vegetación con metadata (georreferenciación, ambiente, fecha, riqueza y abundancia).",
+   "A": "parcial",
+   "A_ids": [
+    "A10"
+   ],
+   "B": "completa",
+   "B_ids": [
+    "B83"
+   ],
+   "C": "completa",
+   "C_ids": [
+    "C5"
+   ]
+  },
+  {
+   "R": "R10",
+   "resumen": "No entrega en formato digital (shape/kmz) los puntos de monitoreo de fauna con metadata (georreferenciación, ambiente, fecha, riqueza y abundancia).",
+   "A": "parcial",
+   "A_ids": [
+    "A4"
+   ],
+   "B": "completa",
+   "B_ids": [
+    "B83",
+    "B51"
+   ],
+   "C": "completa",
+   "C_ids": [
+    "C4"
+   ]
+  },
+  {
+   "R": "R11",
+   "resumen": "Campañas de fauna realizadas en temporadas no representativas (primavera y verano tardío); no favorecen detección de fauna.",
+   "A": "parcial",
+   "A_ids": [
+    "A4"
+   ],
+   "B": "completa",
+   "B_ids": [
+    "B50",
+    "B101",
+    "B56"
+   ],
+   "C": "no",
+   "C_ids": []
+  },
+  {
+   "R": "R12",
+   "resumen": "Evaluación debe considerar para cada componente las modificaciones respecto a lo ya aprobado en la RCA 242/2008, incluyendo exigencias producto de la operación.",
+   "A": "no",
+   "A_ids": [],
+   "B": "parcial",
+   "B_ids": [
+    "B85",
+    "B116",
+    "B79",
+    "B4",
+    "B102"
+   ],
+   "C": "no",
+   "C_ids": []
+  },
+  {
+   "R": "R13",
+   "resumen": "Realizar nueva evaluación de impacto para el componente fauna, sobre antecedentes de línea base deficiente.",
+   "A": "parcial",
+   "A_ids": [
+    "A8"
+   ],
+   "B": "completa",
+   "B_ids": [
+    "B49",
+    "B78",
+    "B96"
+   ],
+   "C": "no",
+   "C_ids": []
+  },
+  {
+   "R": "R14",
+   "resumen": "La evaluación de flora y vegetación no evalúa la pérdida de bosque de preservación y ejemplares en categoría como impacto sobre el hábitat de fauna.",
+   "A": "no",
+   "A_ids": [],
+   "B": "parcial",
+   "B_ids": [
+    "B111",
+    "B102",
+    "B78"
+   ],
+   "C": "no",
+   "C_ids": []
+  },
+  {
+   "R": "R15",
+   "resumen": "No define medidas ni seguimiento para suelo y fauna para evaluar recuperación/restauración, ni seguimiento de prevención de procesos erosivos.",
+   "A": "parcial",
+   "A_ids": [
+    "A1"
+   ],
+   "B": "completa",
+   "B_ids": [
+    "B48",
+    "B82",
+    "B133",
+    "B97",
+    "B40",
+    "B127",
+    "B9",
+    "B75",
+    "B125",
+    "B28"
+   ],
+   "C": "parcial",
+   "C_ids": [
+    "C6",
+    "C22",
+    "C23",
+    "C27"
+   ]
+  }
+ ],
+ "clasificacion": {
+  "A1": "acierto_r1",
+  "A2": "dudosa",
+  "A3": "acierto_r1",
+  "A4": "acierto_r1",
+  "A5": "valida_no_levantada",
+  "A6": "anticipa_r2",
+  "A7": "dudosa",
+  "A8": "acierto_r1",
+  "A9": "dudosa",
+  "A10": "acierto_r1",
+  "A11": "fuera_de_competencia",
+  "A12": "valida_no_levantada",
+  "A13": "fuera_de_competencia",
+  "A14": "fuera_de_competencia",
+  "B1": "acierto_r1",
+  "B2": "valida_no_levantada",
+  "B3": "acierto_r1",
+  "B4": "acierto_r1",
+  "B5": "valida_no_levantada",
+  "B6": "valida_no_levantada",
+  "B7": "valida_no_levantada",
+  "B8": "valida_no_levantada",
+  "B9": "acierto_r1",
+  "B10": "anticipa_r2",
+  "B11": "valida_no_levantada",
+  "B12": "anticipa_r2",
+  "B13": "anticipa_r2",
+  "B14": "acierto_r1",
+  "B15": "acierto_r1",
+  "B16": "acierto_r1",
+  "B17": "valida_no_levantada",
+  "B18": "valida_no_levantada",
+  "B19": "fuera_de_competencia",
+  "B20": "acierto_r1",
+  "B21": "valida_no_levantada",
+  "B22": "valida_no_levantada",
+  "B23": "valida_no_levantada",
+  "B24": "valida_no_levantada",
+  "B25": "valida_no_levantada",
+  "B26": "anticipa_r2",
+  "B27": "acierto_r1",
+  "B28": "acierto_r1",
+  "B29": "acierto_r1",
+  "B30": "anticipa_r2",
+  "B31": "anticipa_r2",
+  "B32": "acierto_r1",
+  "B33": "valida_no_levantada",
+  "B34": "acierto_r1",
+  "B35": "valida_no_levantada",
+  "B36": "valida_no_levantada",
+  "B37": "valida_no_levantada",
+  "B38": "valida_no_levantada",
+  "B39": "anticipa_r2",
+  "B40": "acierto_r1",
+  "B41": "valida_no_levantada",
+  "B42": "valida_no_levantada",
+  "B43": "acierto_r1",
+  "B44": "valida_no_levantada",
+  "B45": "valida_no_levantada",
+  "B46": "anticipa_r2",
+  "B47": "valida_no_levantada",
+  "B48": "acierto_r1",
+  "B49": "acierto_r1",
+  "B50": "acierto_r1",
+  "B51": "acierto_r1",
+  "B52": "valida_no_levantada",
+  "B53": "valida_no_levantada",
+  "B54": "valida_no_levantada",
+  "B55": "valida_no_levantada",
+  "B56": "acierto_r1",
+  "B57": "valida_no_levantada",
+  "B58": "valida_no_levantada",
+  "B59": "valida_no_levantada",
+  "B60": "anticipa_r2",
+  "B61": "valida_no_levantada",
+  "B62": "acierto_r1",
+  "B63": "valida_no_levantada",
+  "B64": "anticipa_r2",
+  "B65": "anticipa_r2",
+  "B66": "valida_no_levantada",
+  "B67": "valida_no_levantada",
+  "B68": "valida_no_levantada",
+  "B69": "valida_no_levantada",
+  "B70": "valida_no_levantada",
+  "B71": "valida_no_levantada",
+  "B72": "valida_no_levantada",
+  "B73": "valida_no_levantada",
+  "B74": "valida_no_levantada",
+  "B75": "acierto_r1",
+  "B76": "anticipa_r2",
+  "B77": "dudosa",
+  "B78": "acierto_r1",
+  "B79": "acierto_r1",
+  "B80": "fuera_de_competencia",
+  "B81": "valida_no_levantada",
+  "B82": "acierto_r1",
+  "B83": "acierto_r1",
+  "B84": "valida_no_levantada",
+  "B85": "acierto_r1",
+  "B86": "valida_no_levantada",
+  "B87": "valida_no_levantada",
+  "B88": "valida_no_levantada",
+  "B89": "valida_no_levantada",
+  "B90": "valida_no_levantada",
+  "B91": "valida_no_levantada",
+  "B92": "valida_no_levantada",
+  "B93": "valida_no_levantada",
+  "B94": "valida_no_levantada",
+  "B95": "fuera_de_competencia",
+  "B96": "acierto_r1",
+  "B97": "acierto_r1",
+  "B98": "valida_no_levantada",
+  "B99": "valida_no_levantada",
+  "B100": "valida_no_levantada",
+  "B101": "acierto_r1",
+  "B102": "acierto_r1",
+  "B103": "acierto_r1",
+  "B104": "valida_no_levantada",
+  "B105": "anticipa_r2",
+  "B106": "fuera_de_competencia",
+  "B107": "valida_no_levantada",
+  "B108": "valida_no_levantada",
+  "B109": "valida_no_levantada",
+  "B110": "anticipa_r2",
+  "B111": "acierto_r1",
+  "B112": "valida_no_levantada",
+  "B113": "valida_no_levantada",
+  "B114": "valida_no_levantada",
+  "B115": "valida_no_levantada",
+  "B116": "acierto_r1",
+  "B117": "valida_no_levantada",
+  "B118": "valida_no_levantada",
+  "B119": "valida_no_levantada",
+  "B120": "valida_no_levantada",
+  "B121": "anticipa_r2",
+  "B122": "anticipa_r2",
+  "B123": "anticipa_r2",
+  "B124": "valida_no_levantada",
+  "B125": "acierto_r1",
+  "B126": "anticipa_r2",
+  "B127": "acierto_r1",
+  "B128": "valida_no_levantada",
+  "B129": "valida_no_levantada",
+  "B130": "valida_no_levantada",
+  "B131": "valida_no_levantada",
+  "B132": "anticipa_r2",
+  "B133": "acierto_r1",
+  "B134": "anticipa_r2",
+  "B135": "valida_no_levantada",
+  "C1": "dudosa",
+  "C2": "dudosa",
+  "C3": "anticipa_r2",
+  "C4": "acierto_r1",
+  "C5": "acierto_r1",
+  "C6": "acierto_r1",
+  "C7": "acierto_r1",
+  "C8": "anticipa_r2",
+  "C9": "valida_no_levantada",
+  "C10": "valida_no_levantada",
+  "C11": "valida_no_levantada",
+  "C12": "fuera_de_competencia",
+  "C13": "dudosa",
+  "C14": "dudosa",
+  "C15": "dudosa",
+  "C16": "dudosa",
+  "C17": "anticipa_r2",
+  "C18": "anticipa_r2",
+  "C19": "dudosa",
+  "C20": "dudosa",
+  "C21": "dudosa",
+  "C22": "acierto_r1",
+  "C23": "acierto_r1",
+  "C24": "dudosa",
+  "C25": "acierto_r1",
+  "C26": "anticipa_r2",
+  "C27": "acierto_r1",
+  "C28": "fuera_de_competencia",
+  "C29": "dudosa",
+  "C30": "dudosa"
+ },
+ "verificadas": {
+  "A": [
+   "A5",
+   "A12"
+  ],
+  "B": [
+   "B2",
+   "B8",
+   "B11",
+   "B17",
+   "B25",
+   "B36",
+   "B41",
+   "B42",
+   "B45",
+   "B53",
+   "B54",
+   "B57",
+   "B69",
+   "B70",
+   "B72",
+   "B73",
+   "B81",
+   "B90",
+   "B91",
+   "B92",
+   "B98",
+   "B107",
+   "B112",
+   "B113",
+   "B114",
+   "B118",
+   "B119",
+   "B120",
+   "B129"
+  ],
+  "C": [
+   "C9",
+   "C10",
+   "C11"
+  ]
+ },
+ "notas": "R5, R6 y R7 provienen de un solo párrafo del oficio SAG (área de influencia de suelo, flora y fauna) partido por componente; R1 a R4 salen del mismo bloque de 'Descripción del proyecto' (R4 es una aclaración, no una solicitud). R2 exige coherencia con el PdC (RE 12/2019 SMA), que el EIA no menciona en ninguna parte: no es detectable desde el texto del EIA sin contexto externo. Material faltante en la carpeta del EIA: Capítulo 8 (plan de contingencias, al que remite el cap. 1 §1.8), Anexo 3-2 (ruido), Anexos 10-1 a 10-6 (PAS 136-157), capítulos 6, 10-12 y todo archivo SIG/KMZ; por eso las observaciones que afirman 'no se encontró plan de contingencias de fauna' (A2, B77, C1, C29) no son verificables y se clasificaron dudosa. Ningún método propone PAS 146 de forma válida en R1, pero SAG lo exige en R2 (rescate/relocalización), por lo que esas observaciones se clasificaron anticipa_r2. Criterio de competencia: suelo, fauna, flora/vegetación y PAS 160/146 se consideran de SAG (SAG observó flora en R1 y R2); calidad del aire/MPS, residuos, vialidad y el encuadre legal del ingreso por sitio prioritario (art. 8 / literal d) se consideraron fuera de competencia. Método C usa evidencia genérica 'no se encontró en el EIA' en 24 de 30 observaciones; varias presuponen obras inexistentes (disuasores de vuelo, colisiones, carcasas, tronaduras) o malinterpretan el documento (C15 lee 'C 25+' como calicata de 0,25 m; C21 ignora la tabla de ruido sobre fauna RF1-RF6 del cap. 5; C16 asocia densidad de fauna al PAS 160). Método A incluye contenido de otros proyectos (barotrauma, sector marino, suelos clase II-III) y A4 afirma que solo hay campaña de invierno cuando también hay de verano."
+}

@@ -48,11 +48,15 @@ def _verdadero(v: object) -> bool | None:
 
 
 def aplica(regla: Regla, x: Proyecto) -> bool:
-    """No aplica solo si x dice explícitamente (con fuente) que la condición es falsa."""
+    """Una regla condicionada aplica solo si x demuestra (con fuente) que la condición se cumple.
+
+    Sin evidencia de la condición no se pregunta: preguntar por obras o actividades que el proyecto no tiene
+    (disuasores de vuelo, líneas de alta tensión) es ruido, no una observación.
+    """
     if not regla.aplica_si:
         return True
     vals = [_verdadero(c.valor) for c in x.con_valor(regla.aplica_si)]
-    return not (vals and all(v is False for v in vals))
+    return any(v is True for v in vals)
 
 
 def umbral_de(regla: Regla, x: Proyecto) -> tuple[float | None, list[Fuente]]:
@@ -123,7 +127,7 @@ def chequear_consistencia(regla: Regla, x: Proyecto) -> Resultado:
 
 def chequear(regla: Regla, x: Proyecto) -> Resultado:
     if not aplica(regla, x):
-        return Resultado(regla.id, "no_aplica", detalle=f"{regla.aplica_si} = no")
+        return Resultado(regla.id, "no_aplica", detalle=f"{regla.aplica_si}: no demostrado en el documento")
     if regla.tipo == "criterio":
         return Resultado(regla.id, "requiere_juicio", detalle=regla.pregunta)
     if regla.tipo == "cuantitativa":

@@ -1,0 +1,69 @@
+[
+ {
+  "caso": "cardenilla",
+  "proyecto": "Cierre Operacional Mina Cardenilla",
+  "n_real_r1": 15,
+  "metodos": {
+   "revisor_inkling": {
+    "letra": "A",
+    "observaciones": 14,
+    "citas": 12,
+    "citas_literales": 11,
+    "pct_citas_literales": 91.7,
+    "completas": 0,
+    "parciales": 8,
+    "no": 7,
+    "cobertura_ponderada": 0.267,
+    "clases": {
+     "acierto_r1": 5,
+     "anticipa_r2": 1,
+     "valida_no_levantada": 2,
+     "fuera_de_competencia": 3,
+     "dudosa": 3
+    },
+    "sin_clasificar": 0,
+    "precision_util": 0.571
+   },
+   "revisor_claude": {
+    "letra": "B",
+    "observaciones": 135,
+    "citas": 168,
+    "citas_literales": 122,
+    "pct_citas_literales": 72.6,
+    "completas": 9,
+    "parciales": 6,
+    "no": 0,
+    "cobertura_ponderada": 0.8,
+    "clases": {
+     "acierto_r1": 37,
+     "anticipa_r2": 20,
+     "valida_no_levantada": 73,
+     "fuera_de_competencia": 4,
+     "dudosa": 1
+    },
+    "sin_clasificar": 0,
+    "precision_util": 0.963
+   },
+   "reglas": {
+    "letra": "C",
+    "observaciones": 30,
+    "citas": 6,
+    "citas_literales": 6,
+    "pct_citas_literales": 100.0,
+    "completas": 6,
+    "parciales": 1,
+    "no": 8,
+    "cobertura_ponderada": 0.433,
+    "clases": {
+     "acierto_r1": 8,
+     "anticipa_r2": 5,
+     "valida_no_levantada": 3,
+     "fuera_de_competencia": 2,
+     "dudosa": 12
+    },
+    "sin_clasificar": 0,
+    "precision_util": 0.533
+   }
+  }
+ }
+]

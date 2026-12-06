@@ -25,12 +25,22 @@ def docs_de(rutas: list[str]) -> list[Path]:
     return [q for d in rutas for q in (sorted(Path(d).glob("*.txt")) if Path(d).is_dir() else [Path(d)])]
 
 
-def obtener_x(reglas: list[Regla], docs: list[Path], ruta: Path, version: str, rehacer: bool) -> Proyecto:
+def obtener_x(reglas: list[Regla], docs: list[Path], ruta: Path, version: str, rehacer: bool,
+              confirmar: bool = True) -> Proyecto:
     if ruta.exists() and not rehacer:
-        return extraer_x.cargar(ruta)
-    x, stats = extraer_x.extraer(reglas, docs, version)
-    extraer_x.guardar(x, stats, ruta)
-    print(f"  x ({version}): {stats}", flush=True)
+        x = extraer_x.cargar(ruta)
+    else:
+        x, stats = extraer_x.extraer(reglas, docs, version)
+        extraer_x.guardar(x, stats, ruta)
+        print(f"  x ({version}): {stats}", flush=True)
+    if not confirmar:
+        return x
+    ruta2 = ruta.with_name(ruta.stem + "_confirmado.json")
+    if ruta2.exists() and not rehacer:
+        return extraer_x.cargar(ruta2)
+    x, st2 = extraer_x.confirmar_ausencias(reglas, docs, x, version)
+    extraer_x.guardar(x, st2, ruta2)
+    print(f"  confirmación de ausencias ({version}): {st2}", flush=True)
     return x
 
 
@@ -56,13 +66,14 @@ def main() -> None:
     ap.add_argument("--con-juicio", action="store_true", help="incluir reglas de criterio como preguntas")
     ap.add_argument("--rehacer", action="store_true", help="volver a extraer x aunque exista")
     ap.add_argument("--sin-redaccion", action="store_true", help="no llamar al LLM para redactar")
+    ap.add_argument("--sin-confirmar", action="store_true", help="v1: sin segunda pasada sobre ausencias")
     a = ap.parse_args()
     t0 = time.time()
     out = Path(a.salida)
     out.mkdir(parents=True, exist_ok=True)
     reglas = [r for p in a.reglas for r in cargar_reglas(Path(p))]
     docs = docs_de(a.docs)
-    x = obtener_x(reglas, docs, out / "x_eia.json", "eia", a.rehacer)
+    x = obtener_x(reglas, docs, out / "x_eia.json", "eia", a.rehacer, not a.sin_confirmar)
     registro = []
     r1 = chequear_todas(reglas, x)
     registro.append({"iteracion": 1, "etapa": "ingreso", "huella": huella(r1), "resumen": resumen(r1),
@@ -73,7 +84,7 @@ def main() -> None:
     filas = icsara.redactar(a.entidad, reglas, sel, nombres, "REGLAS", not a.sin_redaccion)
     icsara.escribir(filas, out / "icsara_r1.jsonl")
     if a.adenda:
-        xa = obtener_x(reglas, docs_de(a.adenda), out / "x_adenda.json", "adenda", a.rehacer)
+        xa = obtener_x(reglas, docs_de(a.adenda), out / "x_adenda.json", "adenda", a.rehacer, not a.sin_confirmar)
         x2, marcas = combinar(x, xa, reglas)
         r2 = chequear_todas(reglas, x2) + marcas
         antes = {r.regla: r for r in r1}

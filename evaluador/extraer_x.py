@@ -175,3 +175,64 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+
+# ---------------------------------------------------------------- segunda pasada: confirmar ausencias
+
+CLAVES = """Para cada atributo que un programa no encontró en un EIA, da entre 4 y 8 palabras o frases cortas (en
+español, como aparecerían en el documento) para buscarlo. Incluye sinónimos, nombres de tablas o secciones típicas.
+Responde SOLO JSON: {{"claves": {{"<atributo>": ["...", "..."]}}}}
+
+Atributos (id | qué buscar):
+{atributos}"""
+
+PAGS_POR_ATRIBUTO = 6
+
+
+def _puntaje_pagina(texto: str, claves: list[str]) -> int:
+    t = norm(texto)
+    return sum(t.count(norm(c)) for c in claves if len(norm(c)) >= 4)
+
+
+def confirmar_ausencias(reglas: list[Regla], docs: list[Path], x: Proyecto, version: str = "eia") -> tuple[Proyecto, dict]:
+    """Antes de declarar una omisión, busca de nuevo cada atributo ausente en las páginas que más lo mencionan.
+
+    El LLM propone palabras clave y vuelve a extraer solo sobre esas páginas; el código elige las páginas y
+    verifica las citas igual que en la primera pasada.
+    """
+    spec = especificacion(reglas)
+    faltan = {a: s for a, s in spec.items() if not x.con_valor(a)}
+    if not faltan:
+        return x, {"ausentes": 0, "recuperados": 0}
+    pags = paginas(docs)
+    lista = "\n".join(f"{a} | {s['que']}" for a, s in faltan.items())
+    res = pedir_json(CLAVES.format(atributos=lista), 8_000)
+    claves = res.get("claves", {}) if isinstance(res, dict) else {}
+
+    def uno(a: str) -> list[dict[str, Any]]:
+        cl = [str(c) for c in claves.get(a, [])] + a.split("_")
+        mejores = sorted(pags, key=lambda p: -_puntaje_pagina(p.texto, cl))[:PAGS_POR_ATRIBUTO]
+        mejores = [p for p in mejores if _puntaje_pagina(p.texto, cl) > 0]
+        if not mejores:
+            return []
+        s = faltan[a]
+        texto = "".join(f"\n[[doc={p.doc} pag={p.numero}]]\n{p.texto}" for p in sorted(mejores, key=lambda p: (p.doc, p.numero)))
+        r = pedir_json(PROMPT.format(atributos=f"{a} | {s['tipo']} | {s['unidad'] or '-'} | {s['que']}", k=1, n=1,
+                                     texto=texto[:TROZO]), 8_000)
+        return list(r.get("datos", [])) if isinstance(r, dict) else []
+
+    with ThreadPoolExecutor(8) as ex:
+        crudos = [d for ds in ex.map(uno, sorted(faltan)) for d in ds]
+    recuperados = 0
+    for d in crudos:
+        a = re.sub(r"[^a-z0-9_]", "", str(d.get("atributo", "")).lower())
+        if a not in faltan:
+            continue
+        pag = d.get("pagina")
+        f = ubicar(str(d.get("cita", "")), pags, str(d.get("doc", "")), int(str(pag)) if str(pag).isdigit() else None)
+        if f is None:
+            continue
+        x.agregar(Campo(a, str(d.get("sujeto", "")), d.get("valor"), str(d.get("unidad", "")), f, version))
+        recuperados += 1
+    atributos_recuperados = sum(1 for a in faltan if x.con_valor(a))
+    return x, {"ausentes": len(faltan), "recuperados": recuperados, "atributos_recuperados": atributos_recuperados}

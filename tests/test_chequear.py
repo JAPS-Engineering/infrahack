@@ -68,10 +68,12 @@ def test_consistencia_superficie_de_corta():
 def test_contenido_y_criterio_y_aplicabilidad():
     kmz = Regla.desde_dict({"id": "SAG-K", "tipo": "contenido", "atributo": "kmz_area_influencia_fauna",
                             "aplica_si": "interviene_habitat_fauna"})
-    assert chequear(kmz, Proyecto()).estado == "falla"
+    assert chequear(kmz, Proyecto()).estado == "no_aplica"  # condición no demostrada: no se pregunta
     x = x_con(Campo("interviene_habitat_fauna", "", "no", "", F1))
     assert chequear(kmz, x).estado == "no_aplica"
-    x = x_con(Campo("kmz_area_influencia_fauna", "", True, "", F1))
+    si = Campo("interviene_habitat_fauna", "", "sí", "", F1)
+    assert chequear(kmz, x_con(si)).estado == "falla"
+    x = x_con(si, Campo("kmz_area_influencia_fauna", "", True, "", F1))
     assert chequear(kmz, x).estado == "cumple"
     crit = Regla.desde_dict({"id": "SAG-J", "tipo": "criterio", "atributo": "dano", "pregunta": "¿Genera daño?"})
     assert chequear(crit, Proyecto()).estado == "requiere_juicio"
