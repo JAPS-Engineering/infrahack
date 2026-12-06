@@ -1,4 +1,4 @@
-/* Marlos, bocetos: mapa del expediente con la geometría real de Argos (datos-argos.js).
+/* Argos, bocetos: mapa del expediente con la geometría real de la demo de origen (datos-argos.js).
    Fija la gramática del mapa (capas, trazos, cifras, selección); la app lo dibuja igual en SVG.
    dibujarMapa(contenedor, { ver: 0 | 1 | 2, sel: 'c10' | null, caja: 'amplia' | 'camino10', etiquetas: true, rotulos: true }) */
 (function () {

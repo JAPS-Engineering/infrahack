@@ -60,7 +60,7 @@ export function HallazgosMapa({ mapa, cargando, midiendo }: Props) {
         </div>
         <Muestra className={estilos.muestra}>{HONESTIDAD.cabeza}</Muestra>
       </div>
-      {cargando ? <p className={barra.vacio}>Leyendo la sesión de Argos.</p>
+      {cargando ? <p className={barra.vacio}>Leyendo los hallazgos del mapa.</p>
         : !visibles.length ? (
           <div className={barra.vacio}><p>Ningún hallazgo con ese filtro en {NOMBRE_VERSION[mapa.version]}.</p><Boton onClick={() => setFiltro(SIN)}>Quitar filtro</Boton></div>
         ) : (

@@ -1,7 +1,7 @@
-/* Redacción de Marlos sobre los textos de Argos: tildes, nombres de objeto y documentos como en un oficio. Las cifras
-   no se tocan: salen tal cual de sesion.json. */
+/* Redacción de Argos sobre los textos de la demo de origen del mapa (sesion.json): tildes, nombres de objeto y
+   documentos como en un oficio. Las cifras no se tocan: salen tal cual de sesion.json. */
 
-/** Palabras que Argos escribe sin tilde (solo las que aparecen en sus salidas). */
+/** Palabras que la demo de origen escribe sin tilde (solo las que aparecen en sus salidas). */
 const TILDES: [RegExp, string][] = [
   [/\blinea(s)?\b/g, 'línea$1'], [/\besta a\b/g, 'está a'], [/\bestan\b/g, 'están'], [/\bcambio de\b/g, 'cambió de'],
   [/\balejo\b/g, 'alejó'], [/\breemplazo\b/g, 'reemplazó'], [/\bo mas\b/g, 'o más'], [/\bmedicion\b/g, 'medición'],

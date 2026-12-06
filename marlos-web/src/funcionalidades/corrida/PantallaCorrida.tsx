@@ -98,7 +98,7 @@ export function PantallaCorrida({ ruta, navegar }: { ruta: RutaCorrida; navegar:
   return (
     <ProveedorDocs nodos={grafo?.nodes ?? []}>
       <Cascara
-        barra={<BarraSuperior paso={paso} nombre={proyecto.nombre} subtitulo={`Expediente ${proyecto.seia_id ?? 'subido'}${ciego ? ', a ciegas' : ''}${enMapa ? ', con datos de Argos' : ''}`}
+        barra={<BarraSuperior paso={paso} nombre={proyecto.nombre} subtitulo={`Expediente ${proyecto.seia_id ?? 'subido'}${ciego ? ', a ciegas' : ''}${enMapa ? ', con mapa de muestra' : ''}`}
           estado={<EstadoCorrida estado={estado.estado} motor={nombreMotor} modo={modo} ritmo={ruta.ritmo} />}
           acciones={enMapa ? <Boton onClick={() => ir({ vista: 'iteracion', h: null })}>Ver iteración</Boton>
             : <AccionesCorrida p={p} c={c} estado={estado.estado} modo={modo} alReproducir={() => ir({ ritmo: 10, h: null })} />} />}

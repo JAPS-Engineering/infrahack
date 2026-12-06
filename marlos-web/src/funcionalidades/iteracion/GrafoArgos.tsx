@@ -7,7 +7,7 @@ import estilos from './GrafoArgos.module.css'
 
 interface Props { modelo: ModeloEvaluacion; animar: boolean; velocidad: number; escalaEtiquetas: number; etapa: string }
 
-/** Grafo de la evaluación (force-graph, gramática de Marlos). Enfocable: + y - zoom, 0 encuadra. */
+/** Grafo de la evaluación (force-graph, gramática de Argos). Enfocable: + y - zoom, 0 encuadra. */
 export function GrafoArgos({ modelo, animar, velocidad, escalaEtiquetas, etapa }: Props) {
   const lienzo = useRef<HTMLDivElement>(null)
   const reducido = useMovimientoReducido()

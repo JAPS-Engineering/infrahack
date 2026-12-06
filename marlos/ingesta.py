@@ -1,4 +1,4 @@
-"""Crear un proyecto de Marlos: EIA a texto, índice de páginas, entrelazado y organismos sugeridos.
+"""Crear un proyecto de Argos: EIA a texto, índice de páginas, entrelazado y organismos sugeridos.
 
 Entrada por id del SEIA ya descargado (data/eia/<id>/) o por PDFs subidos. Con un id, la corrida es **a ciegas**:
 solo se copian los textos del EIA; los oficios, el ICSARA (data/text/<id>) y data/meta/<id>/relevantes.csv no se

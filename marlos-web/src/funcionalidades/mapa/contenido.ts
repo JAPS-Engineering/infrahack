@@ -1,18 +1,21 @@
 /* Textos del Mapa y la Iteración (DESIGN.md 12). Las cifras del dibujo salen de R (geometria.json) y de sesion.json;
-   aquí solo viven los textos y los pocos datos del expediente que Argos no exporta, con su fuente. */
+   aquí solo viven los textos y los pocos datos del expediente que la demo de origen no exporta, con su fuente.
+   El rótulo de honestidad dice qué es de muestra y qué es real sin nombrar otra herramienta (DESIGN.md 12). */
 import type { VersionMapa } from '../../dominio/iteracion'
 
 export const HONESTIDAD = {
   largo: 'Real: geometría y cifras. Simulado: ICSARA y respuestas del titular.',
-  rotulo: 'Datos de Argos, mockup.',
-  corto: 'Datos de Argos, mockup',
-  cabeza: 'Datos de Argos, mockup. Real: geometría y cifras; simulado: ICSARA y respuestas',
+  rotulo: 'Mapa de muestra.',
+  corto: 'Mapa de muestra',
+  cabeza: 'Mapa de muestra. Real: geometría y cifras; simulado: ICSARA y respuestas',
+  iteracion: 'Iteración de muestra. Real: geometría y cifras; simulado: ICSARA y respuestas',
+  iteracionCorto: 'Iteración de muestra',
 }
 
 export const VERSIONES: { v: VersionMapa; nombre: string; fecha: string; titulo: string }[] = [
   { v: 0, nombre: 'EIA', fecha: 'jun. 2024', titulo: 'EIA, jun. 2024' },
   { v: 1, nombre: 'Adenda 1', fecha: 'mar. 2025', titulo: 'Adenda 1, mar. 2025' },
-  { v: 2, nombre: 'Propuesta', fecha: 'reparación de Argos', titulo: 'Propuesta de Argos' },
+  { v: 2, nombre: 'Propuesta', fecha: 'reparación sugerida', titulo: 'Propuesta de reparación' },
 ]
 
 export type CapaId = 'bosque' | 'bosqueEia' | 'franja' | 'caminos' | 'reemplazados' | 'cauces' | 'zonas'

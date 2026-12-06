@@ -22,7 +22,7 @@ export function PanelSubida({ nombre, alNombre, archivos, subiendo, error, alEnt
       </dl>
       <Boton variante="primario" tamano="grande" ancho disabled={!!razon || subiendo} aria-busy={subiendo}
         aria-describedby={`${uid}-razon`} onClick={alEntrelazar}>{subiendo ? 'Subiendo' : 'Subir y entrelazar'}</Boton>
-      <p id={`${uid}-razon`} className={estilos.razon}>{razon ?? 'Sube todo en una sola vez; al terminar, Marlos los pasa a texto y los conecta.'}</p>
+      <p id={`${uid}-razon`} className={estilos.razon}>{razon ?? 'Sube todo en una sola vez; al terminar, Argos los pasa a texto y los conecta.'}</p>
       {error && <p className={estilos.error} role="alert">{error}</p>}
       <Boton variante="fantasma" onClick={alAgregar} disabled={subiendo}>Agregar más archivos</Boton>
     </div>

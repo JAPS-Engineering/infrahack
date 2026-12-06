@@ -1,4 +1,4 @@
-"""Marlos: subir un EIA sin ICSARA, entrelazarlo, revisarlo con agentes por organismo y generar el ICSARA.
+"""Argos (paquete interno marlos): subir un EIA sin ICSARA, entrelazarlo, revisarlo con agentes por organismo y generar el ICSARA.
 
 Contratos en docs/marlos/diseno.md.
 """

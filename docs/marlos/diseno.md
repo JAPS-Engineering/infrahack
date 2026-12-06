@@ -1,6 +1,6 @@
-# Marlos: diseño del backend
+# Argos: diseño del backend
 
-Marlos recibe un EIA sin ICSARA, entrelaza sus documentos, lo revisa con un agente por organismo y consolida lo que
+Argos recibe un EIA sin ICSARA, entrelaza sus documentos, lo revisa con un agente por organismo y consolida lo que
 encuentran en un ICSARA. Este documento fija los contratos que cumplen el backend (`marlos/`), el frontend
 (`marlos-web/`) y las pruebas. Plan aprobado el 06-12-2026.
 

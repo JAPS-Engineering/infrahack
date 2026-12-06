@@ -9,7 +9,7 @@ const VERBO: Record<string, string> = { parte_de: 'es parte de', remite_a: 'remi
 /** Las relaciones más nuevas, con su motivo. */
 export function UltimasRelaciones({ enlaces, docs }: { enlaces: EnlaceApi[]; docs: Record<string, NodoApi> }) {
   const ultimas = enlaces.slice(-4).reverse()
-  if (!ultimas.length) return <p className={estilos.vacio}>Las relaciones aparecen aquí apenas Marlos las encuentra.</p>
+  if (!ultimas.length) return <p className={estilos.vacio}>Las relaciones aparecen aquí apenas Argos las encuentra.</p>
   return (
     <ul className={estilos.bitacora} aria-live="off">
       {ultimas.map((e, i) => {

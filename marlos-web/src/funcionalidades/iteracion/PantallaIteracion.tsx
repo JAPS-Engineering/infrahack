@@ -30,7 +30,7 @@ export function PantallaIteracion({ argos, seia, alVolver }: Props) {
   const barra = (
     <BarraSuperior paso={5} sinRiel nombre={`Iteración de la evaluación${nombre && !movil ? `, ${nombre}` : ''}`}
       subtitulo={`Expediente ${seia ?? ''}, del EIA a la RCA`}
-      acciones={<><Muestra className={estilos.muestraBarra}>{HONESTIDAD.cabeza}</Muestra><Boton onClick={alVolver}>Volver a la corrida</Boton></>}
+      acciones={<><Muestra className={estilos.muestraBarra}>{HONESTIDAD.iteracion}</Muestra><Boton onClick={alVolver}>Volver a la corrida</Boton></>}
       menuMovil={<Boton variante="fantasma" onClick={alVolver} aria-label="Volver a la corrida">Volver</Boton>} />
   )
   return (
@@ -71,7 +71,7 @@ function Iteracion({ it, argos, movil }: { it: IteracionArgos; argos: DatosArgos
         <GrafoArgos modelo={modelo} animar={animar} velocidad={reloj.velocidad} escalaEtiquetas={movil ? 1.3 : 1} etapa={etapa} />
         <div className={estilos.cab}>
           <span className={estilos.titulo}><b>Grafo</b>{modelo.nodos.length} nodos, {modelo.aristas.length} relaciones</span>
-          <Muestra className={estilos.muestraMovil}>Mockup de Argos</Muestra>
+          <Muestra className={estilos.muestraMovil}>{HONESTIDAD.iteracionCorto}</Muestra>
         </div>
         <LeyendaEvaluacion />
       </section>

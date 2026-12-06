@@ -1,4 +1,4 @@
-"""API de Marlos (FastAPI, solo 127.0.0.1). Contratos en docs/marlos/diseno.md.
+"""API de Argos (FastAPI, solo 127.0.0.1). Contratos en docs/marlos/diseno.md.
 
 Cada trabajo (ingesta o corrida) corre en un hilo y solo escribe su eventos.jsonl; el SSE sigue ese archivo, se reanuda
 con Last-Event-ID y reproduce una corrida terminada a su ritmo original (`?ritmo=1`), acelerado (`10`) o de golpe (`0`).
@@ -22,7 +22,7 @@ from . import ROOT, SALIDA, argos, corrida, evaluar, ingesta, seleccion
 from .eventos import leer
 from .motores import MOTORES
 
-app = FastAPI(title="Marlos", version="0.1")
+app = FastAPI(title="Argos", version="0.1")
 CANCELAR: dict[str, threading.Event] = {}
 FINALES_CORRIDA = {"terminada", "cancelada", "error"}
 
@@ -110,11 +110,11 @@ def ver_proyecto(p: str):
 
 @app.get("/api/proyectos/{p}/argos/{archivo}")
 def datos_argos(p: str, archivo: str):
-    """geometria, sesion o iteracion de Argos (mapa e iteración); 404 si el proyecto no tiene esos datos."""
+    """geometria, sesion o iteracion del mapa y la iteración de Penco; 404 si el proyecto no tiene esos datos."""
     nombre = f"{archivo}.json"
     d = argos.carpeta(leer_json(proyecto_dir(p) / "proyecto.json").get("seia_id"))
     if d is None or nombre not in argos.FUENTES:
-        raise HTTPException(404, f"el proyecto {p} no tiene datos de Argos ({archivo})")
+        raise HTTPException(404, f"el proyecto {p} no tiene datos de mapa e iteración ({archivo})")
     return FileResponse(d / nombre, media_type="application/json")
 
 

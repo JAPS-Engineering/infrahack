@@ -1,4 +1,4 @@
-"""Marlos, hito 3: API y SSE con el motor falso (TestClient)."""
+"""Argos, hito 3: API y SSE con el motor falso (TestClient)."""
 import json
 import time
 

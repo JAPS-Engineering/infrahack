@@ -1,7 +1,9 @@
-"""Datos de Argos (demo del equipo sobre Tierras Raras Penco) para las vistas Mapa e Iteración de Marlos.
+"""Mapa e iteración de Penco (Tierras Raras Penco) para las vistas Mapa e Iteración de Argos.
 
-Argos (repo octavioaguila/hack-infra-gato-andino) cruza el diseño de obra con la línea de base, detecta choques (un
-camino a menos de 30 m de bosque nativo) y propone el cambio mínimo. Marlos no corre su motor: importa su salida.
+Vienen de la demo de Octavio Aguila (repo octavioaguila/hack-infra-gato-andino), que antes también se llamaba Argos:
+cruza el diseño de obra con la línea de base, detecta choques (un camino a menos de 30 m de bosque nativo) y propone
+el cambio mínimo. Este paquete no corre ese motor: importa su salida. Los nombres internos (módulo argos, carpeta
+datos/argos/, FormatoArgos) se refieren a esa demo.
 
   python -m marlos argos importar <repo-argos> [--proyecto 2161730166]
 
@@ -57,7 +59,7 @@ def validar(geometria: dict, sesion: dict, iteracion: dict) -> dict:
         if k not in iteracion:
             faltan.append(f"iteracion.{k}")
     if faltan:
-        raise FormatoArgos("faltan claves que usa Marlos: " + ", ".join(faltan))
+        raise FormatoArgos("faltan claves que usa la interfaz: " + ", ".join(faltan))
     if len(iteracion["etapas"]) != len(iteracion["inicio_etapa"]):
         raise FormatoArgos("iteracion: etapas e inicio_etapa no tienen el mismo largo")
     hallazgos = [h for p in sesion["pasos"] for h in p.get("hallazgos", [])]
@@ -86,21 +88,21 @@ def importar(repo: Path, seia_id: str = "2161730166") -> Path:
     destino.mkdir(parents=True, exist_ok=True)
     for nombre, datos in (("geometria.json", geometria), ("sesion.json", sesion), ("iteracion.json", iteracion)):
         (destino / nombre).write_text(json.dumps(datos, ensure_ascii=False, separators=(",", ":")), encoding="utf8")
-    (destino / "PROCEDENCIA.md").write_text(f"""# Procedencia: datos de Argos para el expediente {seia_id}
+    (destino / "PROCEDENCIA.md").write_text(f"""# Procedencia: mapa e iteración de Penco para el expediente {seia_id}
 
-Importado el {datetime.now():%Y-%m-%d %H:%M} con `python -m marlos argos importar` desde el repositorio del equipo
-`octavioaguila/hack-infra-gato-andino` (privado), commit {commit(repo)}.
+Importado el {datetime.now():%Y-%m-%d %H:%M} con `python -m marlos argos importar` desde la demo de Octavio Aguila,
+repositorio `octavioaguila/hack-infra-gato-andino` (privado), commit {commit(repo)}.
 
-| Archivo | Origen en Argos |
+| Archivo | Origen en la demo |
 |---|---|
 """ + "".join(f"| `{k}` | `{v}` |\n" for k, v in FUENTES.items()) + f"""
-**Qué es real y qué es simulado** (según el README de Argos): real la geometría (cartografía pública del expediente)
+**Qué es real y qué es simulado** (según el README de la demo): real la geometría (cartografía pública del expediente)
 y las cifras ({resumen['cifras']['eia_min_d']} m; {resumen['cifras']['d_ad_eia']} m al rodal C159;
 {resumen['cifras']['ha_eia']} a {resumen['cifras']['ha_ad']} ha; propuesta de máximo {resumen['cifras']['best_max']} m
 que deja el camino a {resumen['cifras']['best_d']} m; tramo de {resumen['cifras']['tramo']} m) y los textos citados;
 simulados la ronda ICSARA, las respuestas de la iteración (`iteracion.json` es un mock) y algunas reglas DGA.
 
-No se copian las fuentes, los logos ni el código de la demo: Marlos dibuja el mapa y la iteración con su propio sistema
+No se copian las fuentes, los logos ni el código de la demo: Argos dibuja el mapa y la iteración con su propio sistema
 de diseño. Resumen de la importación: {resumen['pasos']} pasos, {resumen['hallazgos']} hallazgos,
 {resumen['eventos']} eventos en {resumen['total_s']} s ({', '.join(resumen['etapas'])}).
 """, encoding="utf8")

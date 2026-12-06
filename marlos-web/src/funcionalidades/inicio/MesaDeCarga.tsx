@@ -23,7 +23,7 @@ export function MesaDeCarga({ alSoltar, children, conArchivos }: Props) {
             <p className={estilos.paso}>Paso 1, material</p>
             <h1 className={estilos.titular}>{encima ? 'Suéltalos.' : 'Suelta aquí el EIA completo.'}</h1>
             <PilaHojas />
-            <p className={estilos.texto}>PDF o ZIP, con capítulos, anexos y apéndices. Marlos convierte cada documento a texto, lo conecta
+            <p className={estilos.texto}>PDF o ZIP, con capítulos, anexos y apéndices. Argos convierte cada documento a texto, lo conecta
               con los demás y te avisa qué cita el EIA que no viene en el material.</p>
             <div className={estilos.acciones}>
               <Boton variante="primario" tamano="grande" onClick={() => entrada.current?.click()}>Elegir archivos</Boton>

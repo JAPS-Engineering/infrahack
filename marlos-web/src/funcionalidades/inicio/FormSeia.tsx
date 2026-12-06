@@ -46,7 +46,7 @@ export function FormSeia({ existentes, alCrear }: Props) {
       <label className={estilos.casilla}>
         <input type="checkbox" checked={ciego} onChange={(e) => setCiego(e.target.checked)} aria-describedby={`${uid}-ciego`} />
         <span><b>Correr a ciegas</b>
-          <span id={`${uid}-ciego`}>Oculta los oficios y el ICSARA real del expediente para compararlos al final con lo que encuentre Marlos.</span>
+          <span id={`${uid}-ciego`}>Oculta los oficios y el ICSARA real del expediente para compararlos al final con lo que encuentre Argos.</span>
         </span>
       </label>
       {aviso && <p className={estilos.aviso} role="alert">{aviso}</p>}

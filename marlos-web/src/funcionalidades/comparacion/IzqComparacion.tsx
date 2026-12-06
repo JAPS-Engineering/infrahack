@@ -18,8 +18,8 @@ export function IzqComparacion({ corrida, estado, nombreMotor, proyecto }: { cor
         ]} />
       <section className={estilos.bloque} aria-labelledby="t-mide">
         <Rotulo id="t-mide">Cómo se mide</Rotulo>
-        <p className={estilos.texto}><b>Cobertura</b>: de las observaciones reales, cuántas encontró Marlos; una completa vale 1 y una parcial 0,5.</p>
-        <p className={estilos.texto}><b>Precisión útil</b>: de lo que dijo Marlos, cuánto coincide con lo real, lo anticipa una ronda posterior o es
+        <p className={estilos.texto}><b>Cobertura</b>: de las observaciones reales, cuántas encontró Argos; una completa vale 1 y una parcial 0,5.</p>
+        <p className={estilos.texto}><b>Precisión útil</b>: de lo que dijo Argos, cuánto coincide con lo real, lo anticipa una ronda posterior o es
           válido aunque nadie lo pidió.</p>
         <p className={estilos.texto}>Las juzga un modelo comparando cada oficio simulado con el real; los números se pueden revisar uno por uno a la derecha.</p>
       </section>

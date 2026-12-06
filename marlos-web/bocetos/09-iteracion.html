@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Marlos, iteración de la evaluación</title>
+<title>Argos, iteración de la evaluación</title>
 <link rel="stylesheet" href="marlos.css">
 <link rel="stylesheet" href="mapa.css">
 <script>if (location.search.includes('oscuro')) document.documentElement.dataset.tema = 'oscuro';</script>
@@ -46,7 +46,7 @@
 <div class="app">
   <header class="barra" id="barra">
     <div class="acciones">
-      <span class="muestra ocultar-movil">Datos de Argos, mockup. Real: geometría y cifras. Simulado: ICSARA y respuestas</span>
+      <span class="muestra ocultar-movil">Iteración de muestra. Real: geometría y cifras; simulado: ICSARA y respuestas</span>
       <button class="btn ocultar-movil">Volver a la corrida</button>
       <button class="btn fantasma solo-movil" aria-label="Más acciones" style="min-width:44px;padding:0">
         <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="4" cy="10" r="1.8" fill="currentColor"/><circle cx="10" cy="10" r="1.8" fill="currentColor"/><circle cx="16" cy="10" r="1.8" fill="currentColor"/></svg></button>
@@ -59,7 +59,7 @@
       <div class="escala solo-escritorio" aria-hidden="true" style="right:16px"><i id="barra-escala"></i>100 m</div>
     </section>
     <section class="it-panel grafo-p" aria-label="Grafo de la evaluación">
-      <div class="it-cab"><span class="titulo-p"><b>Grafo</b>24 nodos, 31 relaciones</span><span class="muestra solo-movil">Mockup de Argos</span></div>
+      <div class="it-cab"><span class="titulo-p"><b>Grafo</b>24 nodos, 31 relaciones</span><span class="muestra solo-movil">Iteración de muestra</span></div>
       <div class="grafo-it" id="grafo"></div>
       <div class="leyenda-it" id="leyenda"></div>
     </section>
@@ -78,10 +78,10 @@
 <script>
   const movil = matchMedia('(max-width: 720px)').matches;
   document.getElementById('barra').insertAdjacentHTML('afterbegin',
-    `<a class="marca" href="#" aria-label="Marlos, inicio">${marcaSVG}<span class="palabra">Marlos</span></a>
+    `<a class="marca" href="#" aria-label="Argos, inicio">${marcaSVG}<span class="palabra">Argos</span></a>
      <div class="proyecto" style="flex:1"><b>Iteración de la evaluación${movil ? '' : ', Tierras Raras Penco'}</b><span>Expediente 2161730166, del EIA a la RCA</span></div>`);
 
-  /* ---------- línea de tiempo: 6 etapas, 80 s (iteracion-mock.json de Argos) ---------- */
+  /* ---------- línea de tiempo: 6 etapas, 80 s (iteracion-mock.json de la demo de origen) ---------- */
   const ET = [['EIA', 0, 12], ['ICSARA 1', 12, 40], ['Adenda 1', 40, 52], ['ICSARA 2', 52, 60], ['Adenda 2', 60, 70], ['RCA', 70, 80]];
   const T = 63.6, mmss = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
   document.getElementById('lt').innerHTML = `
@@ -107,7 +107,7 @@
     ['g', 'Adenda 2', 'en curso'],
     ['e', 66.5, 'Verificador', 'Vuelve a medir: cumple CONAF-01, 31,1 m sobre 30 m exigidos.', { sigue: 1 }],
     ['e', 63, 'Titular', 'Adenda 2: el tramo de 247 m se mueve 17,4 m y queda a 31,1 m del bosque. No cruza cauces nuevos.', { actual: 1, sim: 1, res: ok('Resuelve N.º 9') }],
-    ['e', 60, 'Titular', 'Responde con la Adenda 2, que aplica la propuesta de Argos.', { sim: 1 }],
+    ['e', 60, 'Titular', 'Responde con la Adenda 2, que aplica la propuesta de reparación.', { sim: 1 }],
     ['g', 'ICSARA 2', '3 eventos'],
     ['e', 57.5, 'SEA', 'ICSARA 2 consolida 1 observación.', {}],
     ['e', 56, 'DGA', 'No objeta los cauces de la Adenda 1.', { sim: 1 }],
@@ -128,7 +128,7 @@
       <p class="tx">${tx}</p>${o.res ? `<div class="res">${o.res}</div>` : ''}</div></li>`;
   }).join('');
 
-  /* ---------- grafo de la evaluación (gramática de Marlos, posiciones fijas del boceto) ---------- */
+  /* ---------- grafo de la evaluación (gramática de Argos, posiciones fijas del boceto) ---------- */
   const NS = 'http://www.w3.org/2000/svg';
   const el = (t, a, p) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); if (p) p.appendChild(e); return e; };
   const N = {

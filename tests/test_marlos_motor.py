@@ -1,4 +1,4 @@
-"""Marlos: ficha de competencias, filtro de observaciones fuera de competencia y motor inkling (sin llamar al modelo)."""
+"""Argos: ficha de competencias, filtro de observaciones fuera de competencia y motor inkling (sin llamar al modelo)."""
 import json
 import threading
 from collections import Counter

@@ -1,4 +1,4 @@
-/* Llamadas a la API de Marlos (127.0.0.1:8770, por el proxy /api en desarrollo). */
+/* Llamadas a la API de Argos (127.0.0.1:8770, por el proxy /api en desarrollo). */
 import type { Corrida, DetalleEvaluacion, Estimacion, Evaluacion, GrafoApi, Hallazgo, ObservacionIcsara, Proyecto,
   ProyectoBase } from './tipos'
 

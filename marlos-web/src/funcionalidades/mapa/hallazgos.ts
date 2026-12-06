@@ -65,7 +65,7 @@ function cita(h: HallazgoArgos, hechos: HechoArgos[]): HallazgoMapa['cita'] {
 function texto(h: HallazgoArgos, hechos: HechoArgos[]): string {
   if (/resuelto al aplicar/i.test(h.explicacion)) {
     const regla = hechos.find((x) => x.objeto === `regla:${h.regla}`)?.cita?.texto.replace(/^[A-Z0-9-]+:\s*/, '')
-    if (regla) return `${limpiar(regla)}: se resuelve al aplicar los cambios del módulo DGA de Argos.`
+    if (regla) return `${limpiar(regla)}: se resuelve al aplicar los cambios del módulo DGA.`
   }
   return limpiar(h.explicacion)
 }
@@ -73,7 +73,7 @@ function texto(h: HallazgoArgos, hechos: HechoArgos[]): string {
 function propuestaPropia(h: HallazgoArgos): Propuesta | null {
   const p = h.propuesta
   if (!p) return null
-  if (/parcelas/i.test(p.accion)) return { texto: 'Aportar parcelas nuevas. Mientras no lleguen, Marlos mide contra el bosque de ambas versiones.', deArgos: false, verEnPropuesta: null }
+  if (/parcelas/i.test(p.accion)) return { texto: 'Aportar parcelas nuevas. Mientras no lleguen, Argos mide contra el bosque de ambas versiones.', deArgos: false, verEnPropuesta: null }
   if (/mover/i.test(p.accion)) return null
   return { texto: limpiar(p.detalle), deArgos: false, verEnPropuesta: null }
 }

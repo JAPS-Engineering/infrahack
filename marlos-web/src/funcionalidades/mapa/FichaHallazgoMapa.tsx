@@ -20,7 +20,7 @@ export const FichaHallazgoMapa = memo(function FichaHallazgoMapa({ h, activa, mi
         </span>
         <span className={estilos.obs} aria-hidden="true">{h.texto}</span>
       </button>
-      {h.ilustrativo && <p className={estilos.etiqueta}>Ilustrativo: proyecto DGA reconstruido a mano por Argos</p>}
+      {h.ilustrativo && <p className={estilos.etiqueta}>Ilustrativo: proyecto DGA reconstruido a mano</p>}
       {!h.enMapa && <p className={estilos.etiqueta}>Sin objeto en el mapa: falta el dato</p>}
       {h.medida && <MedidaHallazgo m={h.medida} midiendo={midiendo} />}
       {activa && h.cita && (
@@ -31,7 +31,7 @@ export const FichaHallazgoMapa = memo(function FichaHallazgoMapa({ h, activa, mi
       )}
       {h.propuesta && (
         <div className={estilos.propuesta}>
-          <span className={estilos.rotulo}>{activa ? 'Propuesta de Argos' : 'Propuesta'}</span>
+          <span className={estilos.rotulo}>{activa ? 'Propuesta de reparación' : 'Propuesta'}</span>
           {h.propuesta.texto}
           {activa && h.propuesta.verEnPropuesta && (
             <div className={estilos.acciones}><Boton tamano="compacto" onClick={() => alVerPropuesta(h.propuesta!.verEnPropuesta!)}>Ver en Propuesta</Boton></div>

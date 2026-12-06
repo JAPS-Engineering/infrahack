@@ -1,4 +1,4 @@
-# Marlos: diseño de la vista
+# Argos: diseño de la vista
 
 Contrato de diseño para implementar `marlos-web/` (Vite, React y TypeScript, sin librería de componentes). Lo leen el
 implementador y quien audite. Cada decisión se puede comprobar en las capturas de `bocetos/capturas/`. Fecha: 06-12-2026.
@@ -15,7 +15,7 @@ implementador y quien audite. Cada decisión se puede comprobar en las capturas 
 
 ## 2. Dirección
 
-**Concepto: la mesa del revisor.** Marlos es la mesa donde un evaluador del SEA extiende el expediente, cada organismo
+**Concepto: la mesa del revisor.** Argos es la mesa donde un evaluador del SEA extiende el expediente, cada organismo
 llega con su lápiz de color y marca lo que falta. Tres objetos del mundo físico del evaluador ordenan todo:
 
 1. **La carátula del expediente** (cajetín de plano): la ficha del proyecto con celdas, filetes y cifras en peso 500.
@@ -255,7 +255,7 @@ En 390: barra de 52 px (marca y nombre), una sola vista y, desde la Revisión, b
 | 4. Revisión en vivo | Carátula, lista de agentes con estado (leyendo documento y página, terminó, en cola) y su cuenta; motor y tokens | Grafo con burbujas, líneas de lectura y destello; estado "6 leyendo, 2 terminaron, 4 en cola"; leyenda plegada | Problemas 10, resumen por gravedad, filtros, lista de fichas de oficio, la más nueva arriba con fondo bermellón suave | Grafo encuadrado en las burbujas, hoja inferior con el último problema, barra inferior |
 | 5. Detalle de un problema | Ficha del problema (gravedad, tipo, organismo, agente, capítulo ICSARA, componente, confianza, citas) y las relaciones del documento | Grafo atenuado con el documento resaltado y sus vecinos; lector flotante de 452 px con la página citada y la cita marcada | La ficha activa con borde `tinta` de 2 px | Lector a pantalla completa con "Volver a problemas" |
 | 6. ICSARA | Índice por capítulo con su cuenta y cuenta por organismo | Hoja blanca del borrador, membrete, capítulos numerados en el orden del brief, observaciones 1.1, 2.1, con organismo, componente y página; capítulos vacíos escritos; descargas .md y .json | Problemas (sin citas, para no repetir) | La hoja en una columna |
-| 7. Comparación (a ciegas) | Corrida terminada y "Cómo se mide" | Titular con la conclusión, tres cifras, tabla por organismo con reales, barra, Marlos, cobertura y precisión útil | Detalle del organismo seleccionado, observación real por observación real, con Completa, Parcial o No | Cifras apiladas y tabla sin columnas de barra |
+| 7. Comparación (a ciegas) | Corrida terminada y "Cómo se mide" | Titular con la conclusión, tres cifras, tabla por organismo con reales, barra, Argos, cobertura y precisión útil | Detalle del organismo seleccionado, observación real por observación real, con Completa, Parcial o No | Cifras apiladas y tabla sin columnas de barra |
 
 Orden de capítulos del ICSARA (fijo): Descripción del proyecto, Área de influencia, Línea de base, Normativa ambiental
 aplicable, Permisos ambientales sectoriales, Efectos, características o circunstancias del art. 11, Predicción y
@@ -324,7 +324,7 @@ un resumen cada 10 s ("2 problemas nuevos, 1 alta"); los eventos de lectura no s
 | Terminada | Estado "Revisión terminada"; pestaña Comparación se habilita si es a ciegas | |
 | Cita sin verificar | Filete punteado ocre, sello "Sin verificar", sin arista en el grafo | |
 | Capítulo del ICSARA vacío | "Sin observaciones todavía." en itálica | |
-| Sin JavaScript | Página estática con el mensaje de que Marlos necesita JavaScript | |
+| Sin JavaScript | Página estática con el mensaje de que Argos necesita JavaScript | |
 | Sin canvas | El grafo cae a una lista de documentos por capítulo con sus relaciones; la barra de problemas sigue igual | |
 
 ### 7.1 Foco y teclado
@@ -364,7 +364,7 @@ un resumen cada 10 s ("2 problemas nuevos, 1 alta"); los eventos de lectura no s
 | Texto de la página 21 del Cap. 2 en el lector | `salida/marlos/seia-2149563100/eia/` |
 | Problemas N.º 1 a 10 | Ejemplo ilustrativo tomado de oficios reales (`data/obs/2149563100/r1_*.jsonl`): organismo, gravedad, capítulo y componente reales; la redacción sigue la cita del oficio; cada cita del EIA se buscó literal en el texto del EIA con su página |
 | 226 observaciones reales de 14 organismos, por organismo | `data/obs/2149563100/r1_OBSERVACIONES_*.jsonl` |
-| SAG: 15 observaciones reales, inkling 0 completas, 8 parciales, 7 no, cobertura 0,267, precisión útil 0,714, 14 observaciones | `prueba/loo_2149563100/evaluacion.md` (contraste previo, no una corrida de Marlos) |
+| SAG: 15 observaciones reales, inkling 0 completas, 8 parciales, 7 no, cobertura 0,267, precisión útil 0,714, 14 observaciones | `prueba/loo_2149563100/evaluacion.md` (contraste previo, no una corrida de Argos) |
 | Tokens, minutos, problemas totales de la corrida, cobertura y precisión de los demás organismos | Por confirmar |
 | Estados de subida (porcentajes, el corte de Anexo 3.3) | Ilustrativos; nombres y páginas de archivo reales |
 
@@ -402,26 +402,28 @@ No hay kit; estas piezas se crean desde los tokens:
 | `ListaAgentes` | Ficha circular del organismo, documento y página, cuenta |
 | `Lector` | Página por página desde `GET /docs/{doc}/paginas/{n}`, marca de la cita con `<mark>` |
 | `HojaIcsara` | Capítulos fijos, numeración por capítulo, descargas |
-| `TablaComparacion` | Reales, barra, Marlos, cobertura, precisión; colspan "por confirmar" |
+| `TablaComparacion` | Reales, barra, Argos, cobertura, precisión; colspan "por confirmar" |
 | `Grafo` | `force-graph` con `nodeCanvasObject` para formas, `linkCanvasObject` para estilos, capa propia para burbujas, destellos y etiquetas; `linkDirectionalParticles` solo en aristas agente a documento |
 | `MesaDeCarga` | Zona de soltar con marcas de corte; lista de archivos con estados |
 
 Pruebas visuales mínimas al implementar: las nueve láminas en 1440 y 390 lado a lado con estas capturas, Tab completo
 con foco visible, modo oscuro, reduced motion y la revisión reproducida con `?ritmo=10` desde un `eventos.jsonl` real.
 
-## 12. Mapa e Iteración (Penco, mockup con datos de Argos)
+## 12. Mapa e Iteración (Penco, mapa de muestra)
 
 Anexo del 06-12-2026. Dos vistas nuevas dentro del sistema aprobado, solo para el caso Tierras Raras Penco (expediente
-2161730166), con la geometría y las cifras de Argos (demo de un compañero; repo `hack-infra-gato-andino`). No cambia
+2161730166), con la geometría y las cifras de la demo de origen. El mapa y la iteración de Penco vienen de la demo de
+Octavio Aguila, repo `hack-infra-gato-andino`. No cambia
 ningún token: todo lo nuevo son alias de la sección 3.1 (`bocetos/mapa.css`). Láminas `bocetos/08-mapa.html` y
 `bocetos/09-iteracion.html`; geometría en `bocetos/datos-argos.js` (capas de `demo-modulo/data.js` simplificadas a 0,4 m)
 y dibujo en `bocetos/mapa-argos.js`, que fija la gramática del mapa igual que `grafo.js` fija la del grafo.
 
-**Rótulo de honestidad, siempre visible** (borde punteado `.muestra`, como el de los ejemplos ilustrativos): "Datos de
-Argos, mockup. Real: geometría y cifras. Simulado: ICSARA y respuestas del titular." Va en el pie del cajetín del mapa,
-en la cabeza de Hallazgos del mapa y en la barra superior de la Iteración; en 390, abreviado a "Datos de Argos, mockup"
-sobre el mapa. Cada evento simulado de la bitácora lleva "simulado" en itálica junto al organismo, y el hallazgo DGA
-reconstruido a mano por Argos lleva "Ilustrativo".
+**Rótulo de honestidad, siempre visible** (borde punteado `.muestra`, como el de los ejemplos ilustrativos): "Mapa de
+muestra. Real: geometría y cifras. Simulado: ICSARA y respuestas del titular." Dice qué es de muestra y qué es real sin
+nombrar otra herramienta. Va en el pie del cajetín del mapa y en la cabeza de Hallazgos del mapa; en la barra superior
+de la Iteración dice "Iteración de muestra" con el mismo detalle. En 390, abreviado a "Mapa de muestra" sobre el mapa e
+"Iteración de muestra" sobre el grafo. Cada evento simulado de la bitácora lleva "simulado" en itálica junto al
+organismo, y el hallazgo DGA reconstruido a mano lleva "Ilustrativo".
 
 ### 12.1 Qué es real y qué no
 
@@ -429,10 +431,10 @@ reconstruido a mano por Argos lleva "Ilustrativo".
 |---|---|---|
 | Bosque nativo de preservación EIA y Adenda, caminos EIA (33) y Adenda (KMZ 01-15), red hídrica, zonas de extracción | `demo-modulo/data.js` desde la cartografía pública del expediente | Real |
 | 0,1 m y 15,9 m (caminos A a D a C290); 8 de 33 caminos a menos de 30 m; 14,1 m al rodal C159; 41,5 m solo contra la Adenda; 4,42 a 3,62 ha; 67,8 m | `R` de `data.js` y `solucion2-grafo/salida/sesion.json` | Real |
-| Propuesta: tramo de 247 m, mueve 17,4 m (V3) y 16,3 m (V2), queda a 31,1 m, 0 cruces nuevos | Motor de Argos (cálculo propio) | Real como cálculo; no es diseño del titular |
+| Propuesta: tramo de 247 m, mueve 17,4 m (V3) y 16,3 m (V2), queda a 31,1 m, 0 cruces nuevos | Motor de la demo de origen (cálculo propio) | Real como cálculo; no es diseño del titular |
 | Citas: "franja de seguridad desde el límite..." (EIA Cap. 1, pág. 91) y "para ciertos límites de los rodales CO41, C052, C156..." (CONAF, ORD. 18-EA/2025, pág. 3) | `sesion.json`, hechos con cita | Real |
 | Observaciones de la iteración, ICSARA 1 y 2, respuestas del titular, Adenda 2 y RCA de la animación | `demo-interactivo/iteracion-mock.json` (50 eventos en 80 s) | Simulado |
-| Hallazgos DGA (DGA-03 y siguientes) | Proyecto DGA reconstruido a mano por Argos | Ilustrativo |
+| Hallazgos DGA (DGA-03 y siguientes) | Proyecto DGA reconstruido a mano en la demo de origen | Ilustrativo |
 | La realidad tuvo 3 ICSARA y 3 Adendas; la animación tiene 2 rondas | `CASO.md` | Se dice en la ayuda de la vista |
 
 ### 12.2 Gramática del mapa
@@ -444,7 +446,7 @@ reutiliza un significado que el sistema ya tiene; ninguna inventa color.
 | Capa | Trazo | Token (alias en `mapa.css`) | Por qué |
 |---|---|---|---|
 | Bosque nativo de preservación, versión vigente | Relleno de puntos (r 1,35 px cada 7 px) sobre fondo verde al 20 %, borde 1,3 px | `--m-bosque` = `--o-conaf` | Verde de biodiversidad; es lo que CONAF cuida |
-| Bosque del EIA que la Adenda ya no dibuja | Relleno verde al 8 %, borde punteado 4 y 3 | `--m-bosque-eia` | Sigue contando: Marlos mide contra la unión de ambas versiones (B*) |
+| Bosque del EIA que la Adenda ya no dibuja | Relleno verde al 8 %, borde punteado 4 y 3 | `--m-bosque-eia` | Sigue contando: Argos mide contra la unión de ambas versiones (B*) |
 | Franja de 30 m | Rayado a 45 grados, 1,1 px cada 7 px | `--m-franja` = `linea-fuerte` | Neutra: es un compromiso, no una señal. Se dibuja como trazo de 60 m centrado en el borde del bosque, que tapa la mitad interior |
 | Caminos existentes (versión vista) | Sólido, ancho real | `--m-camino` = `tinta` | La obra es tinta, como el documento |
 | Caminos del EIA reemplazados | Contorno punteado 5 y 4, 1,2 px | `tinta-3` | Lo que ya no está, sin borrarlo |
@@ -468,7 +470,7 @@ sobre un trazo. Por versión:
 |---|---|---|---|
 | EIA, jun. 2024 | Caminos A a D y C290 | "0,1 m" en bermellón con aro, "caminos B, C y D a C290"; "Camino A" a "D"; "15,9 m a C290" | Caminos a menos de 30 m: 8 de 33; C290 9,64 ha |
 | Adenda 1, mar. 2025 | Camino 10 y C159 | "14,1 m" en bermellón, "al rodal C159 del EIA; exige 30 m"; "Camino 10, Adenda 1"; "C159: 4,42 ha en el EIA, redibujado a 3,62 ha (C156)" en verde | 14,1 m de 30 (bermellón); 41,5 m solo contra la Adenda; 4,42 a 3,62 ha; camino A frente a C290 67,8 m (verde) |
-| Propuesta (reparación de Argos) | Tramo de 247 m | "31,1 m" en verde, "cumple 30 m contra B*"; "mueve 17,4 m"; "tramo de 247 m" | 31,1 m de 30 (verde); mueve 17,4 m; 0 cruces nuevos con cauces; tramo 247 m |
+| Propuesta (reparación sugerida) | Tramo de 247 m | "31,1 m" en verde, "cumple 30 m contra B*"; "mueve 17,4 m"; "tramo de 247 m" | 31,1 m de 30 (verde); mueve 17,4 m; 0 cruces nuevos con cauces; tramo 247 m |
 
 El cajetín es la carátula del plano: borde `tinta`, filetes, cifras en 16 px peso 600 con `tabular-nums`, y el rótulo
 de honestidad en el pie. Escala gráfica de 100 m y norte abajo a la derecha, junto a los controles de zoom.
@@ -483,22 +485,22 @@ de honestidad en el pie. Escala gráfica de 100 m y norte abajo a la derecha, ju
   titular, Cap. 1 pág. 91"). Las dos últimas filas (distancia que no cumple, tramo propuesto) no tienen casilla: son
   señales, no capas. Al final, "De dónde sale" con la fuente de la cartografía.
 - **Centro:** pestañas Grafo, Mapa, ICSARA, Comparación arriba a la izquierda; selector de versión arriba a la derecha
-  (`fieldset` con tres radios: "EIA jun. 2024", "Adenda 1 mar. 2025", "Propuesta reparación de Argos"; la activa en
+  (`fieldset` con tres radios: "EIA jun. 2024", "Adenda 1 mar. 2025", "Propuesta reparación sugerida"; la activa en
   `tinta`, sin píldoras); el mapa ocupa toda la mesa; cajetín abajo a la izquierda; escala y zoom abajo a la derecha.
 - **Derecha: Hallazgos del mapa** con cuenta, "en la Adenda 1", resumen (4 abiertos en bermellón, 2 resueltos en verde,
   gravedad por barras), filtros Todos, Abiertos, CONAF 5, DGA 1, y la lista de fichas. Cada ficha es la de la sección 5.1
   más tres piezas: **estado** a la derecha de la meta (aro vacío y "Abierto", o visto y "Resuelto en la Adenda 1" en
   verde), **medida** (cifra medida en bermellón o verde, "de 30 m exigidos", pista de 8 px con el tramo medido y una marca
-  `tinta` de 2 px en lo exigido) y **propuesta** (bloque `hundido` con filete `tinta`, rótulo "Propuesta de Argos", texto
+  `tinta` de 2 px en lo exigido) y **propuesta** (bloque `hundido` con filete `tinta`, rótulo "Propuesta de reparación", texto
   y botón "Ver en Propuesta", que cambia la versión y encuadra el tramo). La ficha activa usa el borde `tinta` de 2 px.
   Fichas sin geometría escriben "Sin objeto en el mapa: falta el dato" y no encuadran nada.
 - **Clic en un hallazgo:** la cámara del mapa va a la caja de sus objetos (`viewBox` interpolado 600 ms con la curva de
   salida); si el hallazgo es de otra versión, primero cambia la versión (fundido de capas 280 ms) y luego encuadra.
   Enter con foco en la ficha hace lo mismo; Esc vuelve al encuadre del proyecto.
 
-390: la pestaña **Mapa entra en la barra inferior solo si el proyecto trae datos de Argos**; queda Grafo, Mapa,
+390: la pestaña **Mapa entra en la barra inferior solo si el proyecto trae datos de mapa**; queda Grafo, Mapa,
 Problemas, ICSARA (cuatro de 97,5 px, mismo alto de 60). Selector de versión a todo el ancho arriba (alto 44), rótulo
-"Datos de Argos, mockup" bajo él, mapa a pantalla completa con las cifras de la versión dibujadas (sin cajetín) y hoja
+"Mapa de muestra" bajo él, mapa a pantalla completa con las cifras de la versión dibujadas (sin cajetín) y hoja
 inferior con el hallazgo seleccionado (gravedad, CONAF, regla, estado, una línea y la medida). Tocar la hoja abre la
 pestaña Problemas filtrada en los hallazgos del mapa.
 
@@ -562,7 +564,7 @@ usuario puede igual reproducir), y el estado al terminar es idéntico.
 | Estado | Aspecto | Foco después |
 |---|---|---|
 | Cargando geometría | Papel del mapa con el encuadre y el cajetín ya puestos; al centro "Cargando la cartografía del expediente" y la lista de capas con "Capas 3 de 7" y su pista; la columna de hallazgos muestra sus fichas sin medida ("midiendo") | Se mantiene |
-| Sin datos de Argos | La pestaña Mapa no existe (ni en escritorio ni en la barra inferior, que vuelve a tres pestañas) y "Ver iteración" no aparece; no se muestra deshabilitada porque no es un estado que el usuario pueda cambiar | |
+| Sin datos de mapa | La pestaña Mapa no existe (ni en escritorio ni en la barra inferior, que vuelve a tres pestañas) y "Ver iteración" no aparece; no se muestra deshabilitada porque no es un estado que el usuario pueda cambiar | |
 | Capa vacía en una versión | La fila de la capa escribe "sin datos en esta versión" en itálica `tinta-3` y su casilla queda deshabilitada | |
 | Hallazgo sin geometría | "Sin objeto en el mapa: falta el dato"; clic no mueve la cámara | La ficha |
 | Error de geometría | Franja `hundido` sobre el mapa: "No se pudo leer la cartografía (archivo). Los hallazgos siguen disponibles." y Reintentar | Reintentar |
@@ -590,14 +592,14 @@ usuario puede igual reproducir), y el estado al terminar es idéntico.
 | Pieza | Nota |
 |---|---|
 | `MapaProyecto` | SVG con `viewBox` en metros (y invertida, como `data.js`); una capa `<g>` por fila de la tabla 12.2; patrones de puntos y rayado en `userSpaceOnUse` con tamaño en píxeles dividido por la escala; franja como trazo de 60 m; rótulos y cotas recalculados al cambiar la escala. Referencia: `bocetos/mapa-argos.js` |
-| `SelectorVersion` | `fieldset` con tres radios; deshabilita Propuesta si Argos no trae reparación |
+| `SelectorVersion` | `fieldset` con tres radios; deshabilita Propuesta si los datos no traen reparación |
 | `CajetinMapa` | Cifras por versión desde `R` y `sesion.json`; pie con el rótulo de honestidad |
 | `CapasMapa` | Leyenda con casillas; estado por versión |
 | `FichaHallazgoMapa` | `FichaProblema` más `Estado`, `Medida` (pista con marca de lo exigido) y `Propuesta`; datos de `sesion.json` (servicio, severidad, valor medido y requerido, propuesta, estado) |
 | `GrafoEvaluacion` | Mismo `force-graph` con `nodeCanvasObject` para los seis tipos nuevos; aristas de observación según estado |
 | `LineaDeTiempo` | Reloj propio que despacha los eventos de `iteracion-mock.json` según `t` y la velocidad; slider accesible |
 | `Bitacora` | Lista agrupada por etapa, evento actual, siguiente y plegado |
-| Datos | `datos-argos.js` es copia simplificada; la app lee las capas desde la salida de Argos y no debe editar cifras a mano |
+| Datos | `datos-argos.js` es copia simplificada; la app lee las capas desde la salida importada de la demo de origen y no debe editar cifras a mano |
 
 Capturas de este anexo en `bocetos/capturas/`:
 

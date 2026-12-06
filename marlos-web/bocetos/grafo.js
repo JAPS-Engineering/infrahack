@@ -215,7 +215,7 @@
 
   window.cascara = function (paso, sub) {
     const pasos = ['Material', 'Entrelazado', 'Organismos', 'Revisión', 'ICSARA'];
-    return `<a class="marca${sub === null ? ' solo' : ''}" href="#" aria-label="Marlos, inicio">${window.marcaSVG}<span class="palabra">Marlos</span></a>` +
+    return `<a class="marca${sub === null ? ' solo' : ''}" href="#" aria-label="Argos, inicio">${window.marcaSVG}<span class="palabra">Argos</span></a>` +
       (sub !== null ? `<div class="proyecto"><b>Cierre Operacional Mina Cardenilla</b><span>${sub || 'Expediente 2149563100, a ciegas'}</span></div>` : '') +
       `<nav class="riel" aria-label="Pasos"><ol>${pasos.map((p, i) => `<li class="${i + 1 < paso ? 'hecho' : i + 1 === paso ? 'actual' : ''}"${i + 1 === paso ? ' aria-current="step"' : ''}><span class="n">${i + 1}</span>${p}</li>`).join('')}</ol></nav>`;
   };

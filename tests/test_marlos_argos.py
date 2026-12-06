@@ -1,4 +1,4 @@
-"""Argos en Marlos: importación de la salida de Argos (Penco) y rutas de la API."""
+"""Mapa e iteración de Penco: importación de la salida de la demo hack-infra-gato-andino y rutas de la API."""
 import json
 
 import pytest

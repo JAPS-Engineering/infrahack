@@ -1,4 +1,4 @@
-"""Marlos, hito 2: grupos por organismo, verificación de citas, ICSARA consolidado y corrida con el motor falso."""
+"""Argos, hito 2: grupos por organismo, verificación de citas, ICSARA consolidado y corrida con el motor falso."""
 import json
 from collections import Counter
 

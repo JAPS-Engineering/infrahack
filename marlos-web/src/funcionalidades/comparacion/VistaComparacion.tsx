@@ -32,7 +32,7 @@ export function VistaComparacion({ p, c, proyecto, corrida, elegido, alElegir, a
         <h1 className={estilos.titular}>{r.titular}</h1>
         <p className={estilos.texto}>Los oficios reales estuvieron ocultos durante la corrida. Al abrirlos, {r.sugeridosConOficio} de
           los {r.sugeridos} organismos sugeridos sí observaron este EIA{r.faltaron.length ? `; ${r.faltaron.length} que observaron no estaban en la lista` : ''}.
-          {cobertura != null && ` En los ${r.revisadosEvaluados.length} organismos revisados, Marlos cubrió ${cobertura} % de lo que pidieron.`}</p>
+          {cobertura != null && ` En los ${r.revisadosEvaluados.length} organismos revisados, Argos cubrió ${cobertura} % de lo que pidieron.`}</p>
         <dl className={estilos.cifras}>
           <div><dt>{r.totalReales}</dt><dd>observaciones reales en los oficios de la ronda 1, de {r.organismosConOficio} organismos</dd></div>
           <div><dt>{r.sugeridosConOficio} <small>de {r.sugeridos}</small></dt>

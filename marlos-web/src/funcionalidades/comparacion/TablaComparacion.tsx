@@ -9,7 +9,7 @@ const EN: Record<FilaComparacion['enCorrida'], string> = { revisado: 'Revisado',
 
 interface Props { filas: FilaComparacion[]; maximo: number; elegido: string | null; alElegir: (e: string) => void }
 
-/** Por organismo: reales con barra, Marlos, cobertura y precisión útil; lo que no se midió se escribe. */
+/** Por organismo: reales con barra, Argos, cobertura y precisión útil; lo que no se midió se escribe. */
 export function TablaComparacion({ filas, maximo, elegido, alElegir }: Props) {
   return (
     <table className={estilos.tabla}>
@@ -17,7 +17,7 @@ export function TablaComparacion({ filas, maximo, elegido, alElegir }: Props) {
         <tr>
           <th scope="col">Organismo</th><th scope="col" className={estilos.corrida}>En la corrida</th>
           <th scope="col" className={estilos.num}>Reales</th><th scope="col" className={estilos.barraCol}><span className="sr">Barra</span></th>
-          <th scope="col" className={estilos.num}>Marlos</th><th scope="col" className={estilos.num}>Cobertura</th><th scope="col" className={estilos.num}>Precisión útil</th>
+          <th scope="col" className={estilos.num}>Argos</th><th scope="col" className={estilos.num}>Cobertura</th><th scope="col" className={estilos.num}>Precisión útil</th>
         </tr>
       </thead>
       <tbody>
