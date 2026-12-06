@@ -1,5 +1,52 @@
 [
  {
+  "caso": "alcaparrosa",
+  "proyecto": "Continuidad Operacional Mina Alcaparrosa",
+  "n_real_r1": 46,
+  "metodos": {
+   "revisor_claude": {
+    "letra": "A",
+    "observaciones": 39,
+    "citas": 111,
+    "citas_literales": 74,
+    "pct_citas_literales": 66.7,
+    "completas": 13,
+    "parciales": 14,
+    "no": 19,
+    "cobertura_ponderada": 0.435,
+    "clases": {
+     "acierto_r1": 18,
+     "anticipa_r2": 0,
+     "valida_no_levantada": 16,
+     "fuera_de_competencia": 3,
+     "dudosa": 2
+    },
+    "sin_clasificar": 0,
+    "precision_util": 0.872
+   },
+   "reglas": {
+    "letra": "B",
+    "observaciones": 13,
+    "citas": 19,
+    "citas_literales": 19,
+    "pct_citas_literales": 100.0,
+    "completas": 1,
+    "parciales": 2,
+    "no": 43,
+    "cobertura_ponderada": 0.043,
+    "clases": {
+     "acierto_r1": 3,
+     "anticipa_r2": 0,
+     "valida_no_levantada": 0,
+     "fuera_de_competencia": 0,
+     "dudosa": 10
+    },
+    "sin_clasificar": 0,
+    "precision_util": 0.231
+   }
+  }
+ },
+ {
   "caso": "cardenilla",
   "proyecto": "Cierre Operacional Mina Cardenilla",
   "n_real_r1": 15,
@@ -67,49 +114,69 @@
   }
  },
  {
-  "caso": "alcaparrosa",
-  "proyecto": "Continuidad Operacional Mina Alcaparrosa",
-  "n_real_r1": 46,
+  "caso": "penco",
+  "proyecto": "Extracción de Arcillas para Concentrado de Tierras Raras (Penco)",
+  "n_real_r1": 71,
   "metodos": {
    "revisor_claude": {
     "letra": "A",
-    "observaciones": 39,
-    "citas": 111,
-    "citas_literales": 74,
-    "pct_citas_literales": 66.7,
-    "completas": 13,
-    "parciales": 14,
-    "no": 19,
-    "cobertura_ponderada": 0.435,
+    "observaciones": 58,
+    "citas": 60,
+    "citas_literales": 43,
+    "pct_citas_literales": 71.7,
+    "completas": 30,
+    "parciales": 31,
+    "no": 10,
+    "cobertura_ponderada": 0.641,
     "clases": {
-     "acierto_r1": 18,
-     "anticipa_r2": 0,
-     "valida_no_levantada": 16,
-     "fuera_de_competencia": 3,
-     "dudosa": 2
+     "acierto_r1": 45,
+     "anticipa_r2": 2,
+     "valida_no_levantada": 6,
+     "fuera_de_competencia": 5,
+     "dudosa": 0
     },
     "sin_clasificar": 0,
-    "precision_util": 0.872
+    "precision_util": 0.914
    },
    "reglas": {
     "letra": "B",
-    "observaciones": 13,
-    "citas": 19,
-    "citas_literales": 19,
+    "observaciones": 16,
+    "citas": 25,
+    "citas_literales": 25,
     "pct_citas_literales": 100.0,
-    "completas": 1,
-    "parciales": 2,
-    "no": 43,
-    "cobertura_ponderada": 0.043,
+    "completas": 0,
+    "parciales": 4,
+    "no": 67,
+    "cobertura_ponderada": 0.028,
     "clases": {
-     "acierto_r1": 3,
+     "acierto_r1": 5,
      "anticipa_r2": 0,
      "valida_no_levantada": 0,
-     "fuera_de_competencia": 0,
+     "fuera_de_competencia": 1,
      "dudosa": 10
     },
     "sin_clasificar": 0,
-    "precision_util": 0.231
+    "precision_util": 0.312
+   },
+   "reglas_geo": {
+    "letra": "C",
+    "observaciones": 21,
+    "citas": 30,
+    "citas_literales": 30,
+    "pct_citas_literales": 100.0,
+    "completas": 2,
+    "parciales": 5,
+    "no": 64,
+    "cobertura_ponderada": 0.063,
+    "clases": {
+     "acierto_r1": 9,
+     "anticipa_r2": 0,
+     "valida_no_levantada": 0,
+     "fuera_de_competencia": 1,
+     "dudosa": 11
+    },
+    "sin_clasificar": 0,
+    "precision_util": 0.429
    }
   }
  }

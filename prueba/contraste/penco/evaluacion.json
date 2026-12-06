@@ -1,0 +1,1211 @@
+{
+ "R": [
+  {
+   "R": "R1",
+   "organismo": "CONAF",
+   "resumen": "Corregir Figura 1-1 que señala \"Bosque nativo\" como producto final de la operación",
+   "A": "no",
+   "A_ids": [],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "Nadie observa la Figura 1-1 (\"bosque nativo\" como producto)."
+  },
+  {
+   "R": "R2",
+   "organismo": "CONAF",
+   "resumen": "Verificar y corregir sectores de no intervención de bosque nativo de preservación y distancias de 30 m en ampliación de caminos",
+   "A": "parcial",
+   "A_ids": [
+    "A28",
+    "A15"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "completa",
+   "C_ids": [
+    "C17"
+   ],
+   "justificacion": "C mide caminos con ampliación a 0-9 m de BNP dentro de la franja de 30 m y pide rediseñar o justificar; A solo pide demostrar que ninguna obra está a menos de 30 m, sin detectar la infracción."
+  },
+  {
+   "R": "R3",
+   "organismo": "CONAF",
+   "resumen": "Señalar en shapefiles y kmz el tramo actual y su modificación del oleoducto (1,22 km vs 1.514 m)",
+   "A": "parcial",
+   "A_ids": [
+    "A1"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A pide shp/KMZ y datum del nuevo tramo del oleoducto, pero no detecta la diferencia de longitud (1,22 km frente a 1.514 m)."
+  },
+  {
+   "R": "R4",
+   "organismo": "CONAF",
+   "resumen": "Aportar ubicación de obras hidráulicas (4.012 m2) y canales de evacuación (27.712 m2) en shapefiles/KMZ y señalar intervención de vegetación",
+   "A": "parcial",
+   "A_ids": [
+    "A34",
+    "A39",
+    "A22",
+    "A1"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A pide obras hidráulicas en shp/kmz (cita 4.012 y 27.712 m2), pero no la intervención de vegetación."
+  },
+  {
+   "R": "R5",
+   "organismo": "CONAF",
+   "resumen": "Aclarar procedimiento para evitar germinación de semillas exóticas invasoras en suelo vegetal acopiado y en caminos",
+   "A": "no",
+   "A_ids": [],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "Ningún método trata las semillas exóticas invasoras en el suelo acopiado."
+  },
+  {
+   "R": "R6",
+   "organismo": "CONAF",
+   "resumen": "Señalar cómo se hará la revegetación en la Zona de disposición Neptuno (no considerada en las cuatro etapas)",
+   "A": "parcial",
+   "A_ids": [
+    "A23",
+    "A7"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A pide acreditar la viabilidad de revegetar taludes de la ZD; no menciona la compactación."
+  },
+  {
+   "R": "R7",
+   "organismo": "CONAF",
+   "resumen": "Aclarar periodicidad de inspecciones y limpiezas de canales de contorno y aportar medios de respaldo",
+   "A": "parcial",
+   "A_ids": [
+    "A37",
+    "A57"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A pide inspecciones antes y después de lluvias con registro, en el marco de contingencias y cierre."
+  },
+  {
+   "R": "R8",
+   "organismo": "CONAF",
+   "resumen": "Proponer programa de abandono detallado: especies, densidades, labores silviculturales, monitoreos, cartografía",
+   "A": "completa",
+   "A_ids": [
+    "A7"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A7 pide especies, densidades, método, sectores, indicadores y cronograma de revegetación y cierre (MR-01 y §1.12)."
+  },
+  {
+   "R": "R9",
+   "organismo": "CONAF",
+   "resumen": "Aclarar casos en que interviene especies en categoría de conservación (descepado y relocalización de 24 individuos de Citronella mucronata)",
+   "A": "parcial",
+   "A_ids": [
+    "A5",
+    "A2",
+    "A28"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A señala que el Cap. 1 reconoce afectación de individuos en categoría y el Cap. 5 la descarta, y que hay Citronella intervenidas; no pide explicitar los casos en todo el EIA."
+  },
+  {
+   "R": "R10",
+   "organismo": "CONAF",
+   "resumen": "Aclarar ZE Luna traspasada a CEMARC y presentar tabla explicativa de superficies afectadas coincidente con el EIA",
+   "A": "completa",
+   "A_ids": [
+    "A7",
+    "A23",
+    "A57",
+    "A50",
+    "A10"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A trata el traspaso de ZE Luna a CEMARC y su exclusión del cierre, y pide un cuadro único de superficies."
+  },
+  {
+   "R": "R11",
+   "organismo": "CONAF",
+   "resumen": "Revisar y corregir diferencias en cuantificación de recursos naturales renovables (126,6 ha vs 42,45 ha)",
+   "A": "completa",
+   "A_ids": [
+    "A10"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A10: 126,6 + 42,45 ha no suman 169,19 ha; pide un cuadro único. El B1/C1 equivalente es dudoso (compara ha con m2)."
+  },
+  {
+   "R": "R12",
+   "organismo": "CONAF",
+   "resumen": "Actualizar altura máxima de acumulación de material en ZD y ZAV y toda la documentación asociada",
+   "A": "no",
+   "A_ids": [],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "Nadie pide la altura máxima de la ZD ni de la ZAV."
+  },
+  {
+   "R": "R13",
+   "organismo": "CONAF",
+   "resumen": "Aclarar superficie de corta (126,6 ha) vs PAS 149 y verificar coincidencia con toda la información y cartografía",
+   "A": "parcial",
+   "A_ids": [
+    "A10",
+    "A3"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A pide conciliar la superficie de corta con el PAS, sin detectar la cifra de 103,02 ha."
+  },
+  {
+   "R": "R14",
+   "organismo": "CONAF",
+   "resumen": "Actualizar documentación con zonas de exclusión y manejo limitado, cursos de agua y medidas de protección según DS 82/2010",
+   "A": "parcial",
+   "A_ids": [
+    "A3",
+    "A19"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A menciona la zona de protección de riberas y los cursos de agua, sin el DS 82/2010 ni las zonas de exclusión y de manejo limitado."
+  },
+  {
+   "R": "R15",
+   "organismo": "CONAF",
+   "resumen": "Presentar PAS 150 por alteración de hábitat de Gomortega keule, Pitavia punctata y Citronella mucronata (obras a <30 m)",
+   "A": "parcial",
+   "A_ids": [
+    "A2",
+    "A28"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "parcial",
+   "C_ids": [
+    "C17",
+    "C18",
+    "C20",
+    "C21"
+   ],
+   "justificacion": "A pide acreditar la pertinencia de los PAS 148 a 151 (por individuos intervenidos); C detecta obras a menos de 30 m del BNP, pero no pide el PAS 150."
+  },
+  {
+   "R": "R16",
+   "organismo": "CONAF",
+   "resumen": "Corregir superficie de corta (103,02 ha) vs reforestación (102,75 ha) en PAS 149",
+   "A": "no",
+   "A_ids": [],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "Nadie detecta la diferencia entre corta (103,02 ha) y reforestación (102,75 ha)."
+  },
+  {
+   "R": "R17",
+   "organismo": "CONAF",
+   "resumen": "Señalar porcentaje de cada especie y especies dominantes en ambos tipos forestales de reforestación",
+   "A": "parcial",
+   "A_ids": [
+    "A7"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A7 pide especies concretas y densidades, pero para la revegetación MR-01, no para la reforestación del PAS 149."
+  },
+  {
+   "R": "R18",
+   "organismo": "CONAF",
+   "resumen": "Justificar densidad de plantación de 1.100 ind/ha y proporción de especies tolerantes a sombra y menores requerimientos hídricos",
+   "A": "parcial",
+   "A_ids": [
+    "A7"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A7 pide densidades y la fuente de agua frente a la sequía, para la revegetación; no justifica las 1.100 ind/ha."
+  },
+  {
+   "R": "R19",
+   "organismo": "CONAF",
+   "resumen": "Actualizar superficie de corta en función de plantaciones en pie en Victoria Norte y Planta de procesamiento",
+   "A": "no",
+   "A_ids": [],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "Nadie detecta que Victoria Norte y la Planta ya están cosechadas."
+  },
+  {
+   "R": "R20",
+   "organismo": "CONAF",
+   "resumen": "Llenar formulario PAS 149 con toda la información; predio a reforestar debe cumplir Art 33 reglamento D.L 701",
+   "A": "completa",
+   "A_ids": [
+    "A2"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A2 pide el formulario oficial completo con predios, rol, régimen y rodales; no cita el art. 33."
+  },
+  {
+   "R": "R21",
+   "organismo": "CONAF",
+   "resumen": "Proponer nueva prospección en todas las áreas del proyecto para cuantificar Asplenium trilobum",
+   "A": "completa",
+   "A_ids": [
+    "A15"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A15: Asplenium solo tiene una parcela; pide censo y cuantificación."
+  },
+  {
+   "R": "R22",
+   "organismo": "CONAF",
+   "resumen": "Aclarar variables y fuentes bibliográficas empleadas para analizar cambios que afecten la reproducción de ECC en BNP",
+   "A": "parcial",
+   "A_ids": [
+    "A5",
+    "A17"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A critica la base bibliográfica y pide evaluar amenazas a la continuidad; no habla de la reproducción."
+  },
+  {
+   "R": "R23",
+   "organismo": "CONAF",
+   "resumen": "Aclarar por qué no se consideraron los procesos secundarios del efecto borde (solo mortalidad)",
+   "A": "parcial",
+   "A_ids": [
+    "A5",
+    "A17"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A pide evaluar otros vectores (polvo, viento, invasoras) y la fragmentación; no los procesos secundarios del efecto borde."
+  },
+  {
+   "R": "R24",
+   "organismo": "CONAF",
+   "resumen": "Justificar representatividad de sitios de medición y ampliar antecedentes del tiempo desde la fragmentación",
+   "A": "completa",
+   "A_ids": [
+    "A5"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A5(ii) pide justificar la representatividad de los sitios análogos (bordes actuales, cantera); no pide el tiempo desde la fragmentación."
+  },
+  {
+   "R": "R25",
+   "organismo": "CONAF",
+   "resumen": "Ampliar período de recolección de datos para capturar variabilidad interanual y estudios a largo plazo",
+   "A": "parcial",
+   "A_ids": [
+    "A5"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A5 menciona el período de microclima (jun-22 a ago-23) como limitación, sin pedir datos interanuales."
+  },
+  {
+   "R": "R26",
+   "organismo": "CONAF",
+   "resumen": "Incluir mediciones ecofisiológicas para Citronella mucronata y Pitavia punctata y datos de individuos",
+   "A": "parcial",
+   "A_ids": [
+    "A5"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A5 nota que la ecofisiología solo se midió en queules; no pide medirla en Citronella ni Pitavia."
+  },
+  {
+   "R": "R27",
+   "organismo": "CONAF",
+   "resumen": "Usar referencias bibliográficas pertinentes al contexto bioclimático y autoecología de las ECC",
+   "A": "parcial",
+   "A_ids": [
+    "A5"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A5 nota el uso de literatura internacional sin umbrales oficiales; no pide referencias pertinentes."
+  },
+  {
+   "R": "R28",
+   "organismo": "CONAF",
+   "resumen": "Ajustar enfoque a presencia/ausencia de alteración de hábitat y presentar umbrales de significancia omitidos",
+   "A": "parcial",
+   "A_ids": [
+    "A5"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A5(i) trata el enfoque dicotómico y los umbrales, pero en sentido contrario a CONAF (pide evaluar la significancia)."
+  },
+  {
+   "R": "R29",
+   "organismo": "CONAF",
+   "resumen": "Evaluar impacto por efecto borde de obras a <30 m de BNP e indicar ubicación de franja de seguridad en KMZ/SHP",
+   "A": "parcial",
+   "A_ids": [
+    "A28",
+    "A13"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "completa",
+   "C_ids": [
+    "C17",
+    "C18",
+    "C20",
+    "C21"
+   ],
+   "justificacion": "C mide caminos, ZE Victoria Norte y canales a menos de 30 m del BNP y pide actualizar la evaluación; A pide demostrarlo y formalizar la franja con cartografía."
+  },
+  {
+   "R": "R30",
+   "organismo": "CONAF",
+   "resumen": "Evaluar nuevamente el impacto de material particulado en BNP y BN aledaños a caminos",
+   "A": "completa",
+   "A_ids": [
+    "A20"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A20 pide completar el análisis del MPS sobre la flora (receptores con especies en categoría, norma de referencia, control de polvo)."
+  },
+  {
+   "R": "R31",
+   "organismo": "CONAF",
+   "resumen": "Evaluar impacto por efecto borde y material particulado en bosque nativo (Anexo 5-2 solo BNP)",
+   "A": "parcial",
+   "A_ids": [
+    "A20"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A20 amplía los receptores de MPS, pero no extiende el análisis al bosque nativo no BNP."
+  },
+  {
+   "R": "R32",
+   "organismo": "CONAF",
+   "resumen": "Actualizar y delimitar superficie de corta en función de plantaciones en pie para todas las obras",
+   "A": "no",
+   "A_ids": [],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "Nadie actualiza la superficie de corta según las plantaciones en pie."
+  },
+  {
+   "R": "R33",
+   "organismo": "CONAF",
+   "resumen": "Corregir cantidad de Citronella mucronata; nuevo inventario forestal y microruteos; georreferenciar individuos",
+   "A": "completa",
+   "A_ids": [
+    "A15",
+    "A11"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A pide censo y georreferenciación de todos los individuos en categoría y resolver 606 frente a 258."
+  },
+  {
+   "R": "R34",
+   "organismo": "CONAF",
+   "resumen": "Aportar formaciones vegetacionales en shapefiles/kmz y señalar etapa de intervención en tabla de atributos",
+   "A": "completa",
+   "A_ids": [
+    "A3"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A3 pide un cuadro por obra y fase de las formaciones intervenidas, con cartografía digital."
+  },
+  {
+   "R": "R35",
+   "organismo": "CONAF",
+   "resumen": "Señalar razones de omisión de Asplenium trilobum en Tabla 4-115 y actualizar medidas y cartografía",
+   "A": "completa",
+   "A_ids": [
+    "A11",
+    "A13",
+    "A4"
+   ],
+   "B": "parcial",
+   "B_ids": [
+    "B3"
+   ],
+   "C": "parcial",
+   "C_ids": [
+    "C3"
+   ],
+   "justificacion": "A11: Asplenium es significativo y no figura en la Tabla 4-115. B y C solo notan la incoherencia de especies significativas (Gardoquia)."
+  },
+  {
+   "R": "R36",
+   "organismo": "CONAF",
+   "resumen": "Actualizar inventario y microruteos; relocalización en proporción 1:5 errónea",
+   "A": "completa",
+   "A_ids": [
+    "A12",
+    "A16",
+    "A13"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A: la proporción 1:5 y la «ganancia de 20 más» son ambiguas; pide aclararlas. B4/C4 es dudosa."
+  },
+  {
+   "R": "R37",
+   "organismo": "CONAF",
+   "resumen": "Incorporar 4 ejemplares adicionales; relocalizar 24 individuos y otros; sobrevivencia 100% a 2 años; monitoreo anual e informe al SEA y CONAF",
+   "A": "parcial",
+   "A_ids": [
+    "A16",
+    "A18"
+   ],
+   "B": "parcial",
+   "B_ids": [
+    "B8",
+    "B10"
+   ],
+   "C": "parcial",
+   "C_ids": [
+    "C8",
+    "C10"
+   ],
+   "justificacion": "Todos piden más seguimiento o un indicador de 100% en especies en categoría; ninguno conoce los 4 ejemplares de terreno ni exige sobrevivencia 2 años tras el cierre."
+  },
+  {
+   "R": "R38",
+   "organismo": "CONAF",
+   "resumen": "Incorporar Anexo 8-1 Plan de protección de incendios y mejorarlo considerando mega incendio de la región",
+   "A": "completa",
+   "A_ids": [
+    "A14"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A14 pide completar el Anexo 8-1 y hacerlo coherente con el plan de contingencias del Cap. 1."
+  },
+  {
+   "R": "R39",
+   "organismo": "CONAF",
+   "resumen": "Aportar programa detallado de conservación de germoplasma de Gomortega keule, Citronella mucronata y Pitavia punctata",
+   "A": "no",
+   "A_ids": [],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "Nadie trata el CAV-05 de germoplasma."
+  },
+  {
+   "R": "R40",
+   "organismo": "CONAF",
+   "resumen": "Complementar CAV-07 con número mínimo de parcelas permanentes y monitoreo por período no menor al horizonte de planificación",
+   "A": "completa",
+   "A_ids": [
+    "A18"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A18 pide monitorear el BNP con puntos georreferenciados durante toda la vida útil (no cita el CAV-07). B8 se refiere a otra medida."
+  },
+  {
+   "R": "R41",
+   "organismo": "DGA",
+   "resumen": "Aclarar fuentes de abastecimiento de agua industrial y sus respectivos usos.",
+   "A": "completa",
+   "A_ids": [
+    "A32",
+    "A33"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A32 pide identificar las fuentes (PTAS Biobío o CEMARC) y sus usos. B2/C2 es dudosa (el proyecto no extrae agua)."
+  },
+  {
+   "R": "R42",
+   "organismo": "DGA",
+   "resumen": "Presentar antecedentes sobre procedencia y usos de piscinas de aguas no contaminadas (864 m3 y 288 m3).",
+   "A": "completa",
+   "A_ids": [
+    "A56",
+    "A10",
+    "A52"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A56(d) pide describir la piscina de aguas no contactadas (864 m3): volumen, destino y control."
+  },
+  {
+   "R": "R43",
+   "organismo": "DGA",
+   "resumen": "Identificar titular de obra existente (oleoducto Hualpén-San Fernando) sujeta a modificación y autorizaciones.",
+   "A": "completa",
+   "A_ids": [
+    "A50"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A50 pide las RCA y permisos del oleoducto ENAP y las implicancias de depender de su titular."
+  },
+  {
+   "R": "R44",
+   "organismo": "DGA",
+   "resumen": "Evaluar fundadamente el impacto sobre la red de drenaje en fase de cierre y justificar valores asignados.",
+   "A": "completa",
+   "A_ids": [
+    "A49"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A49(f): la Tabla 4-81 valoriza el cierre (16) aunque se dice que no hay impacto; pide evaluar el cierre."
+  },
+  {
+   "R": "R45",
+   "organismo": "DGA",
+   "resumen": "Evaluar impacto sobre calidad de aguas superficiales en fases de operación y cierre.",
+   "A": "completa",
+   "A_ids": [
+    "A49"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A49(d) pide evaluar la operación y el cierre de IH-02, hoy descartados."
+  },
+  {
+   "R": "R46",
+   "organismo": "DGA",
+   "resumen": "Identificar tramos de cauce afectados por obras permanentes y mejorar figuras de línea de base.",
+   "A": "completa",
+   "A_ids": [
+    "A19",
+    "A34"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A pide un inventario de quebradas y cauces interceptados, con la obra que los intercepta."
+  },
+  {
+   "R": "R47",
+   "organismo": "DGA",
+   "resumen": "Evaluar impacto de cambio o eliminación de cuerpo de agua en fases de construcción, operación y cierre.",
+   "A": "parcial",
+   "A_ids": [
+    "A58",
+    "A35"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A trata la intercepción y el desvío de escorrentía, pero no pide el impacto «cambio o eliminación de cuerpo de agua»."
+  },
+  {
+   "R": "R48",
+   "organismo": "DGA",
+   "resumen": "Definir área de influencia hidrogeológica y modelo numérico-conceptual; informar manejo de aguas aflorentes por desconfinamiento.",
+   "A": "completa",
+   "A_ids": [
+    "A43",
+    "A45",
+    "A46",
+    "A38"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A pide justificar el AI hidrogeológica (UH1-UH3), cuantificar agotamientos y afloramientos y completar el modelo conceptual."
+  },
+  {
+   "R": "R49",
+   "organismo": "DGA",
+   "resumen": "Evaluar y describir medidas para evitar/controlar derrames y aguas de contacto en subcuenca del Estero Penco.",
+   "A": "completa",
+   "A_ids": [
+    "A37",
+    "A52"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A37 cubre los derrames de combustible y reactivos, incluido el camino junto al Estero Penco, con contención y aviso."
+  },
+  {
+   "R": "R50",
+   "organismo": "DGA",
+   "resumen": "Reformular predicción y evaluación de impactos y determinar significancia según art. 6 DS 40/2012.",
+   "A": "completa",
+   "A_ids": [
+    "A49"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A49(a) pide justificar la significancia según el art. 6 RSEIA."
+  },
+  {
+   "R": "R51",
+   "organismo": "DGA",
+   "resumen": "Justificar emplazamiento de canales de contorno y evacuadores; presentar figura de flujo sobre DEM.",
+   "A": "parcial",
+   "A_ids": [
+    "A56",
+    "A44",
+    "A22"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A pide diseño, dimensionamiento y coordenadas de los canales; no pide su emplazamiento sobre el DEM."
+  },
+  {
+   "R": "R52",
+   "organismo": "DGA",
+   "resumen": "Aclarar si hubo revisión de la red hidrográfica definida.",
+   "A": "no",
+   "A_ids": [],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "Nadie pregunta por la revisión de la red hidrográfica."
+  },
+  {
+   "R": "R53",
+   "organismo": "DGA",
+   "resumen": "Analizar cómo acciones y obras no generan efectos en calidad de aguas; aclarar composición química del material sobrante.",
+   "A": "completa",
+   "A_ids": [
+    "A49",
+    "A53",
+    "A55",
+    "A51"
+   ],
+   "B": "parcial",
+   "B_ids": [
+    "B13"
+   ],
+   "C": "parcial",
+   "C_ids": [
+    "C13"
+   ],
+   "justificacion": "A49(c) cuestiona que las superficies sean «inertes» por el eluato de la ZD; A55 pide la geoquímica. B13/C13 solo pide la línea base de calidad."
+  },
+  {
+   "R": "R54",
+   "organismo": "DGA",
+   "resumen": "Profundizar análisis de infiltración/recarga en zonas de disposición, acopio y extracción.",
+   "A": "parcial",
+   "A_ids": [
+    "A48",
+    "A46",
+    "A53"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A cita la misma frase de no impermeabilización, pero se enfoca en la infiltración contaminante y la recarga regional."
+  },
+  {
+   "R": "R55",
+   "organismo": "DGA",
+   "resumen": "Identificar sectores de agotamiento de napa; presentar plan de agotamiento y evaluar afectación al acuífero; incluir actividades en análisis de niveles de agua subterránea.",
+   "A": "completa",
+   "A_ids": [
+    "A45"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A45 pide comparar la cota de excavación con la napa y cuantificar caudales, destino y descensos del agotamiento."
+  },
+  {
+   "R": "R56",
+   "organismo": "DGA",
+   "resumen": "Aclarar si el proyecto genera alteración de cauce y riberas más allá de las obras hidráulicas proyectadas.",
+   "A": "parcial",
+   "A_ids": [
+    "A35",
+    "A19"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A cuestiona las declaraciones de no intervención de cauces y pide evaluar las riberas."
+  },
+  {
+   "R": "R57",
+   "organismo": "DGA",
+   "resumen": "Aclarar aseveración de que el proyecto no modifica la red de drenaje.",
+   "A": "completa",
+   "A_ids": [
+    "A35"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A35(d) pide corregir la afirmación de que se mantiene la red de drenaje."
+  },
+  {
+   "R": "R58",
+   "organismo": "DGA",
+   "resumen": "Indicar capacidad de arrastre de sólidos de las cuencas y efectos de arrastre de sedimentos.",
+   "A": "parcial",
+   "A_ids": [
+    "A49",
+    "A44"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A pide cuantificar los sólidos resuspendidos y el gasto sólido, no la capacidad de arrastre por cuenca."
+  },
+  {
+   "R": "R59",
+   "organismo": "DGA",
+   "resumen": "Presentar antecedentes sobre interacción de ZAV con cauce identificado y aplicabilidad de PAS.",
+   "A": "parcial",
+   "A_ids": [
+    "A34"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A34 pregunta qué PAS aplica a las obras de ZE, ZD y ZAV, sin el cauce interior de la ZAV."
+  },
+  {
+   "R": "R60",
+   "organismo": "DGA",
+   "resumen": "Identificar claramente los puntos de descarga de los canales de contorno.",
+   "A": "completa",
+   "A_ids": [
+    "A56"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A56(a) pide las coordenadas de cada punto de descarga y su cauce receptor."
+  },
+  {
+   "R": "R61",
+   "organismo": "DGA",
+   "resumen": "Incluir análisis detallado del cambio de red hidrográfica considerando situación sin y con proyecto.",
+   "A": "parcial",
+   "A_ids": [
+    "A58",
+    "A35"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A58 pide caudales sin y con proyecto, no el cambio de la red."
+  },
+  {
+   "R": "R62",
+   "organismo": "DGA",
+   "resumen": "a) Aportar antecedentes de cumplimiento NCh 1.333 Of 78 y monitoreo mensual SMA; b) caracterizar manejo de residuos líquidos RLD en cierre; c) rectificar conclusión sobre riesgo para salud.",
+   "A": "completa",
+   "A_ids": [
+    "A52"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A52 cubre el efluente de las PTAS frente a NCh 1.333 y DS 90 y los residuos líquidos del cierre."
+  },
+  {
+   "R": "R63",
+   "organismo": "DGA",
+   "resumen": "Incorporar al análisis del Art. 11 y Artículos 5 a 10 RSEIA todos los impactos sobre recurso hídrico.",
+   "A": "parcial",
+   "A_ids": [
+    "A49"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A49 pide la significancia según el art. 6, no la incorporación al análisis del art. 11 (Cap. 5)."
+  },
+  {
+   "R": "R64",
+   "organismo": "DGA",
+   "resumen": "Presentar en formato KMZ red hidrográfica con extensión definida en línea de base.",
+   "A": "parcial",
+   "A_ids": [
+    "A39"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A39 pide en kmz las obras y las áreas hídricas, no la red hidrográfica completa."
+  },
+  {
+   "R": "R65",
+   "organismo": "DGA",
+   "resumen": "Analizar aplicabilidad del PAS 156 en zonas de rutas modificadas/proyectadas.",
+   "A": "parcial",
+   "A_ids": [
+    "A34"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A34 concilia el número de atraviesos y pide el PAS de cada obra; no trata los cruces de rutas con líneas de flujo. B12/C12 es dudosa."
+  },
+  {
+   "R": "R66",
+   "organismo": "DGA",
+   "resumen": "Revisar resultados de caudales de diseño en Tabla 2-5 (OAT22-9 vs OAT22-8).",
+   "A": "completa",
+   "A_ids": [
+    "A41"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A41(e) es idéntica: OAT 22-9 frente a 22-8."
+  },
+  {
+   "R": "R67",
+   "organismo": "DGA",
+   "resumen": "Informar velocidades máximas admisibles que soportan las obras proyectadas.",
+   "A": "parcial",
+   "A_ids": [
+    "A44",
+    "A56"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A44 cita 10,20 m/s y pide socavación y protecciones; A56 pide velocidades admisibles de los canales."
+  },
+  {
+   "R": "R68",
+   "organismo": "DGA",
+   "resumen": "Evaluar aplicabilidad del PAS 157 o presentar como plan de manejo de aguas lluvias; identificar puntos de descarga y antecedentes técnicos/formales.",
+   "A": "completa",
+   "A_ids": [
+    "A34"
+   ],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "A34(c) pregunta si las obras corresponden al PAS 157 o al 155."
+  },
+  {
+   "R": "R69",
+   "organismo": "DGA",
+   "resumen": "Manifestar conocimiento sobre residuos sólidos enviados a sitio autorizado no deben contener sustancias peligrosas; mantener registro en obras.",
+   "A": "no",
+   "A_ids": [],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "Nadie trata los residuos de excavación con sustancias peligrosas."
+  },
+  {
+   "R": "R70",
+   "organismo": "DGA",
+   "resumen": "Aclarar si las zonas de extracción operarán de forma simultánea.",
+   "A": "no",
+   "A_ids": [],
+   "B": "no",
+   "B_ids": [],
+   "C": "no",
+   "C_ids": [],
+   "justificacion": "Nadie pregunta por la simultaneidad de las ZE."
+  },
+  {
+   "R": "R71",
+   "organismo": "DGA",
+   "resumen": "Incluir plan de seguimiento para la componente agua.",
+   "A": "completa",
+   "A_ids": [
+    "A36",
+    "A42",
+    "A47"
+   ],
+   "B": "parcial",
+   "B_ids": [
+    "B14"
+   ],
+   "C": "parcial",
+   "C_ids": [
+    "C14"
+   ],
+   "justificacion": "A propone seguimiento superficial y subterráneo; B14/C14 pide un plan de alerta temprana de pozos con plantilla ajena («cese de extracción»)."
+  }
+ ],
+ "clasificacion": {
+  "A1": "acierto_r1",
+  "A2": "acierto_r1",
+  "A3": "acierto_r1",
+  "A4": "acierto_r1",
+  "A5": "acierto_r1",
+  "A6": "valida_no_levantada",
+  "A7": "acierto_r1",
+  "A8": "valida_no_levantada",
+  "A9": "anticipa_r2",
+  "A10": "acierto_r1",
+  "A11": "acierto_r1",
+  "A12": "acierto_r1",
+  "A13": "acierto_r1",
+  "A14": "acierto_r1",
+  "A15": "acierto_r1",
+  "A16": "acierto_r1",
+  "A17": "acierto_r1",
+  "A18": "acierto_r1",
+  "A19": "acierto_r1",
+  "A20": "acierto_r1",
+  "A21": "valida_no_levantada",
+  "A22": "acierto_r1",
+  "A23": "acierto_r1",
+  "A24": "valida_no_levantada",
+  "A25": "anticipa_r2",
+  "A26": "fuera_de_competencia",
+  "A27": "fuera_de_competencia",
+  "A28": "acierto_r1",
+  "A29": "fuera_de_competencia",
+  "A30": "fuera_de_competencia",
+  "A31": "fuera_de_competencia",
+  "A32": "acierto_r1",
+  "A33": "acierto_r1",
+  "A34": "acierto_r1",
+  "A35": "acierto_r1",
+  "A36": "acierto_r1",
+  "A37": "acierto_r1",
+  "A38": "acierto_r1",
+  "A39": "acierto_r1",
+  "A40": "valida_no_levantada",
+  "A41": "acierto_r1",
+  "A42": "acierto_r1",
+  "A43": "acierto_r1",
+  "A44": "acierto_r1",
+  "A45": "acierto_r1",
+  "A46": "acierto_r1",
+  "A47": "acierto_r1",
+  "A48": "acierto_r1",
+  "A49": "acierto_r1",
+  "A50": "acierto_r1",
+  "A51": "acierto_r1",
+  "A52": "acierto_r1",
+  "A53": "acierto_r1",
+  "A54": "valida_no_levantada",
+  "A55": "acierto_r1",
+  "A56": "acierto_r1",
+  "A57": "acierto_r1",
+  "A58": "acierto_r1",
+  "B1": "dudosa",
+  "B2": "dudosa",
+  "B3": "acierto_r1",
+  "B4": "dudosa",
+  "B5": "dudosa",
+  "B6": "dudosa",
+  "B7": "dudosa",
+  "B8": "acierto_r1",
+  "B9": "fuera_de_competencia",
+  "B10": "acierto_r1",
+  "B11": "dudosa",
+  "B12": "dudosa",
+  "B13": "acierto_r1",
+  "B14": "acierto_r1",
+  "B15": "dudosa",
+  "B16": "dudosa",
+  "C1": "dudosa",
+  "C2": "dudosa",
+  "C3": "acierto_r1",
+  "C4": "dudosa",
+  "C5": "dudosa",
+  "C6": "dudosa",
+  "C7": "dudosa",
+  "C8": "acierto_r1",
+  "C9": "fuera_de_competencia",
+  "C10": "acierto_r1",
+  "C11": "dudosa",
+  "C12": "dudosa",
+  "C13": "acierto_r1",
+  "C14": "acierto_r1",
+  "C15": "dudosa",
+  "C16": "dudosa",
+  "C17": "acierto_r1",
+  "C18": "acierto_r1",
+  "C19": "dudosa",
+  "C20": "acierto_r1",
+  "C21": "acierto_r1"
+ },
+ "verificadas": {
+  "A": [
+   "A4",
+   "A5",
+   "A6",
+   "A8",
+   "A9",
+   "A14",
+   "A17",
+   "A20",
+   "A21",
+   "A24",
+   "A25",
+   "A36",
+   "A40",
+   "A54"
+  ],
+  "B": [
+   "B1",
+   "B2",
+   "B3",
+   "B4",
+   "B5",
+   "B6",
+   "B7",
+   "B8",
+   "B9",
+   "B10",
+   "B11",
+   "B12",
+   "B13",
+   "B14",
+   "B15",
+   "B16"
+  ],
+  "C": [
+   "C1",
+   "C2",
+   "C3",
+   "C4",
+   "C5",
+   "C6",
+   "C7",
+   "C8",
+   "C9",
+   "C10",
+   "C11",
+   "C12",
+   "C13",
+   "C14",
+   "C15",
+   "C16",
+   "C17",
+   "C18",
+   "C19",
+   "C20",
+   "C21"
+  ]
+ },
+ "notas": "Filas reales: R1-R40 vienen de CONAF (ORD 32-EA/2024) y R41-R71 de DGA (ORD 918/2024). La obs. DGA 29 (abstención sobre los PAS) no tiene fila propia y R69 corresponde a la obs. 30; la cita de R2 trae una coordenada truncada (592251). Los dos oficios DGA de la ronda 2 (104 y 106) son el mismo ORD 485. En la ronda 2, CONAF pide justificar el 'bosque asilvestrado', el control de exóticas invasoras, la rodalización y delimitación del BNP y más detalle de CAV-05 y CAV-07; DGA pide coordenadas y kmz de los pozos, captación de sedimentos, impactos hidrogeológicos por desconfinamiento de UH-2 y un protocolo de afloramientos. B1-B16 y C1-C16 son textualmente idénticas; C solo añade C17-C21 (mediciones geométricas en la cartografía: KMZ del Anexo 1-2 frente al shp del Anexo 3B-17). Se verificó la cita del Anexo 5-2 (franja de 30 m, p. 26, línea 755) y se aceptó la medición como dato. C19 se califica dudosa porque trata como obra el 'tramo referencial R152' (ruta pública de acceso). Varias B/C son dudosas por plantilla: comparan cifras que no se contradicen (ha frente a m2, predio de 549 ha frente a 36,62 ha, AI frente a la distancia al PN Nonguén, densidad de arbustos frente a la cantidad de hongos, agua potable frente a caudales de pruebas de bombeo), dicen que falta información que sí está (destino de desechos de destronque; revegetación MR-01 de 222,73 ha) o piden contenidos de minería metálica que no aplican (pit lake, caudal que dejará de extraerse). B12 afirma que las coordenadas de OAT 7-4 difieren, pero son idénticas en PAS 156, LB y Cap. 4. A: A20(i) malinterpreta el EIA ('año 6' y 'año 4 de operación' son el mismo año), aunque el resto de la observación es válido; A5(i) argumenta en sentido contrario a CONAF sobre el carácter dicotómico de la alteración de hábitat. Se verificó en el EIA: Tabla 4-105 con promedios erróneos y Fr=0 y Gardoquia significativa fuera de la lista de 3 especies (A4); caudales idénticos en las Tablas 4-14 y 4-15 de Penco y El Cabrito (A40); relocalización de fauna en el PN Nonguén (A24); 515, 516 y 559 puntos y comentario residual sobre Acacia melanoxylon (A9); ausencia de calidad de agua subterránea en el Anexo 3A-14 (A54); Cap. 9 sin variables hídricas (A36). Las observaciones de fauna (A26, A29, A30), áreas protegidas, humedales y art. 8 (A27), taxonomía de hongos, líquenes y fauna (A31) y hongos (B9/C9) se consideran fuera de la competencia de CONAF y DGA. Material faltante: el EIA no incluye el Cap. 3 de ecosistemas acuáticos ni el de calidad de aguas, el Anexo 10-11 (formulario del PAS 149), los KMZ y shp, ni el Cap. 13 de CAV. Por eso R16, R19, R32, R39 y R40 (CAV) son difíciles de detectar solo con los textos."
+}

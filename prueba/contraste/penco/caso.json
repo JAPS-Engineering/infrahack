@@ -1,0 +1,18 @@
+{
+ "proyecto": "Extracción de Arcillas para Concentrado de Tierras Raras (Penco)",
+ "id_expediente": "2161730166",
+ "entidades": [
+  "CONAF",
+  "DGA"
+ ],
+ "n_real_r1": 71,
+ "eia": [
+  "prueba/penco/eia_CONAF",
+  "prueba/penco/eia_DGA"
+ ],
+ "metodos": [
+  "A",
+  "B",
+  "C"
+ ]
+}
