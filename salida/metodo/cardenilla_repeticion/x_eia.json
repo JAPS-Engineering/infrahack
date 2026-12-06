@@ -1,0 +1,2132 @@
+{
+ "stats": {
+  "atributos": 59,
+  "paginas": 526,
+  "trozos": 16,
+  "propuestos": 169,
+  "verificados": 163,
+  "cita_no_literal": 0,
+  "atributo_desconocido": 0
+ },
+ "campos": [
+  {
+   "atributo": "caracterizacion_suelo_calicatas_pauta_sag_2011_y_ccu",
+   "sujeto": "Línea base de suelo (Anexo 3-3)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "anx3-3_suelo",
+    "pagina": 10,
+    "cita": "Se realizaron un total de 20 observaciones (calicatas y perfiles) en 84,4 hectáreas, es decir, una"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "caracterizacion_suelo_calicatas_pauta_sag_2011_y_ccu",
+   "sujeto": "Suelos del área del proyecto (20 calicatas, CCU VII y VIII)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "anx3-3_suelo",
+    "pagina": 40,
+    "cita": "Tabla 3-144 Modificada Sobre la Base del Documento “·SAG: Pauta para el Estudio de Suelos"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "caracterizacion_suelo_calicatas_pauta_sag_2011_y_ccu",
+   "sujeto": "Capacidad del suelo de sustentar biodiversidad",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "anx3-3_suelo",
+    "pagina": 41,
+    "cita": "función de la Pauta para Estudios de Suelos del SAG (2011), permiten una aproximación de la"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "caracterizacion_suelo_calicatas_pauta_sag_2011_y_ccu",
+   "sujeto": "Línea de base de suelo (20 calicatas, Pauta SAG 2011)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 47,
+    "cita": "Cabe señalar que La descripción física y morfológica se realizó a partir de 20 calicatas, y su"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "cartografia_sig_obras_instalaciones_y_tablas_superficie_pas",
+   "sujeto": "Bodegas RSAD y RESPEL (PAS 160)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "anx10-7_pas160",
+    "pagina": 8,
+    "cita": "Las coordenadas de referenciales para la ubicación de las bodegas de residuos son las que se indican"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_linea_base_fauna_flora_entre_capitulos",
+   "sujeto": "Número de formaciones vegetacionales (fotointerpretación)",
+   "valor": "13 formaciones vegetacionales",
+   "unidad": "",
+   "fuente": {
+    "doc": "anx3-8_flora",
+    "pagina": 21,
+    "cita": "13 formaciones Vegetacionales, las que se observan de manera resumida en la Figura 5."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_linea_base_fauna_flora_entre_capitulos",
+   "sujeto": "Número de formaciones vegetacionales (aplicación COT)",
+   "valor": "9 tipos de formaciones vegetales",
+   "unidad": "",
+   "fuente": {
+    "doc": "anx3-8_flora",
+    "pagina": 22,
+    "cita": "Se identificó 9 tipos de formaciones vegetales en el área de estudio, correspondientes a"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_linea_base_fauna_flora_entre_capitulos",
+   "sujeto": "Porcentaje de especies endémicas (sección 5.3.2)",
+   "valor": "37 especies endémicas (59,7%) de 62",
+   "unidad": "",
+   "fuente": {
+    "doc": "anx3-8_flora",
+    "pagina": 44,
+    "cita": "37 corresponden a especies endémicas (59.7%), 19 corresponden a"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_linea_base_fauna_flora_entre_capitulos",
+   "sujeto": "Referencia a tabla de especies en categoría de conservación (cita Tabla 9; la tabla es la Tabla 23)",
+   "valor": "6 especies en categoría de conservación; remite a Tabla 9",
+   "unidad": "",
+   "fuente": {
+    "doc": "anx3-8_flora",
+    "pagina": 47,
+    "cita": "De las 6 especies en categoría de conservación (ver Tabla 9), 3 corresponden a especies"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_linea_base_fauna_flora_entre_capitulos",
+   "sujeto": "Porcentaje de especies endémicas (Conclusiones)",
+   "valor": "37 especies endémicas (66,1%)",
+   "unidad": "",
+   "fuente": {
+    "doc": "anx3-8_flora",
+    "pagina": 55,
+    "cita": "existen 37 especies que son endémicas (66,1%)"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_linea_base_fauna_flora_entre_capitulos",
+   "sujeto": "Familias con 3 especies (Conclusiones; sección 5.3.1 indica 2 especies para Fabaceae y Rhamnaceae)",
+   "valor": "Fabaceae y Rhamnaceae con 3 especies cada una",
+   "unidad": "",
+   "fuente": {
+    "doc": "anx3-8_flora",
+    "pagina": 55,
+    "cita": "Por otra parte, existen 1 familias con 3 especies cada una (Fabaceae y Rhamnaceae) y"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_linea_base_fauna_flora_entre_capitulos",
+   "sujeto": "Número de transectos (informe de invierno vs. informe de verano)",
+   "valor": "Invierno: 24 transectos; verano: 25 transectos (T1 a T25)",
+   "unidad": "",
+   "fuente": {
+    "doc": "anx3-9_fauna_invierno",
+    "pagina": 35,
+    "cita": "de los 24 transectos, que es 1,962."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_linea_base_fauna_flora_entre_capitulos",
+   "sujeto": "Riqueza de aves en el informe de invierno (Discusión vs. Conclusiones)",
+   "valor": "Discusión: 26 especies de aves; Conclusiones: 25 especies de aves",
+   "unidad": "",
+   "fuente": {
+    "doc": "anx3-9_fauna_invierno",
+    "pagina": 36,
+    "cita": "El grupo de aves fue el más representativo, observándose 26 especies."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_linea_base_fauna_flora_entre_capitulos",
+   "sujeto": "Riqueza de aves en las Conclusiones del informe de invierno",
+   "valor": "25 especies de aves",
+   "unidad": "",
+   "fuente": {
+    "doc": "anx3-9_fauna_invierno",
+    "pagina": 39,
+    "cita": "con 4 especies, Aves con 25 especies y mamiferos con 3 especies."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_linea_base_fauna_flora_entre_capitulos",
+   "sujeto": "Estado de conservación de Lycalopex culpaeus (informe de invierno vs. tabla de verano)",
+   "valor": "Invierno: Vulnerable; verano (Tabla 4-4): LC, excepto VU para Lycalopex culpaeus lycoides",
+   "unidad": "",
+   "fuente": {
+    "doc": "anx3-9_fauna_invierno",
+    "pagina": 40,
+    "cita": "clasificado como Vulnerable según los distintos procesos de clasificación de especies"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_linea_base_fauna_flora_entre_capitulos",
+   "sujeto": "Número de transectos en el informe de verano",
+   "valor": "25 transectos",
+   "unidad": "",
+   "fuente": {
+    "doc": "anx3-9_fauna_verano",
+    "pagina": 8,
+    "cita": "En total, se recorrieron 25 transectos, considerando los distintos ambientes presentes"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_linea_base_fauna_flora_entre_capitulos",
+   "sujeto": "riqueza total de vertebrados (índices comunitarios, Tabla 4-12)",
+   "valor": "33 especies observadas (Tabla 4-12: riqueza 33, abundancia 163)",
+   "unidad": "",
+   "fuente": {
+    "doc": "anx3-9_fauna_verano",
+    "pagina": 35,
+    "cita": "de las 33 especies observadas, 6 especies (2 de reptiles y 4 de aves) se encuentran"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_linea_base_fauna_flora_entre_capitulos",
+   "sujeto": "riqueza total de vertebrados (conclusiones, Tabla 6-1)",
+   "valor": "34 especies de vertebrados (6 reptiles, 25 aves, 3 mamíferos)",
+   "unidad": "",
+   "fuente": {
+    "doc": "anx3-9_fauna_verano",
+    "pagina": 39,
+    "cita": "En total se identificaron34 especies de vertebrados, representados en 13 órdenes y 23"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_linea_base_fauna_flora_entre_capitulos",
+   "sujeto": "Riqueza total de vertebrados en línea base de fauna terrestre",
+   "valor": "34 especies de vertebrados",
+   "unidad": "",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 62,
+    "cita": "Considerando la línea de base realizada para fauna terrestre (Anexo 3-9), en total se identificaron 34"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_linea_base_fauna_flora_entre_capitulos",
+   "sujeto": "Riqueza de especies mencionada en el análisis de índices comunitarios",
+   "valor": "33 especies observadas",
+   "unidad": "",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 63,
+    "cita": "En general, la variación en los índices comunitarios se explica principalmente en que de las 33"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_linea_base_fauna_flora_entre_capitulos",
+   "sujeto": "Riqueza total de vertebrados (línea base fauna)",
+   "valor": "34 especies de vertebrados",
+   "unidad": "",
+   "fuente": {
+    "doc": "cap05_art11",
+    "pagina": 28,
+    "cita": "identificaron 34 especies de vertebrados, representados en 13 órdenes y 23 familias. La clase"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "coherencia_datos_linea_base_fauna_flora_entre_capitulos",
+   "sujeto": "Riqueza de especies observadas (misma sección)",
+   "valor": "33 especies observadas",
+   "unidad": "",
+   "fuente": {
+    "doc": "cap05_art11",
+    "pagina": 29,
+    "cita": "En general, la variación en los índices comunitarios se explica principalmente en que de las 33"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "duracion_minima_seguimiento_flora_relocalizada_y_disuasores_anios",
+   "sujeto": "Seguimiento de sobrevivencia de individuos trasplantados (Tabla 9-2)",
+   "valor": 4,
+   "unidad": "años",
+   "fuente": {
+    "doc": "cap09_seguimiento",
+    "pagina": 5,
+    "cita": "Duración o frecuencia 4 años.\nde seguimiento"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "duracion_minima_seguimiento_flora_relocalizada_y_disuasores_anios",
+   "sujeto": "Seguimiento de plantas plantadas (número de plantas vivas, altura y vigor)",
+   "valor": 4,
+   "unidad": "años",
+   "fuente": {
+    "doc": "cap09_seguimiento",
+    "pagina": 10,
+    "cita": "Anual durante 4 años posteriores al año de la plantación"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "evaluacion_impactos_fauna_flora_avifauna_cuantificada",
+   "sujeto": "Guayacán (Porlieria chilensis), ejemplares eliminados en construcción (flora; fauna sin cuantificación de individuos)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 54,
+    "cita": "“Preservación” (Ley de Bosque Nativo) porque hay presencia de ejemplares de la especie vulnerable"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "indicador_exito_rescate_sobrevivencia_flora_porcentaje",
+   "sujeto": "Sobrevivencia de ejemplares trasplantados de Porlieria chilensis",
+   "valor": 100,
+   "unidad": "%",
+   "fuente": {
+    "doc": "cap07_medidas",
+    "pagina": 7,
+    "cita": "Se espera un 100% de sobrevivencia de los ejemplares."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "linea_base_y_evaluacion_material_particulado_sedimentable",
+   "sujeto": "MPS, receptores asociados a guayacanes (Tabla 4-22)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 36,
+    "cita": "contraste con los límites establecidos por el D.S. 4/1992, receptores asociados a presencia de"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "linea_base_y_evaluacion_material_particulado_sedimentable",
+   "sujeto": "Modelación CALPUFF de MPS con receptores agrícolas y silvestres y suma aporte + línea base (Tabla 4-55)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 78,
+    "cita": "se consideraron como receptores áreas representativas de actividades agrícolas, así como silvestres,"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "linea_base_y_evaluacion_material_particulado_sedimentable",
+   "sujeto": "Evaluación MPS aporte + línea base frente a norma Suiza y Huasco",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "cap05_art11",
+    "pagina": 18,
+    "cita": "R2 0,094 0,153 0,08% 0,15% 102,02 102,173 51,09% 102,17%"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "medidas_compensacion_indicadores_y_plan_seguimiento_cuantificable",
+   "sujeto": "Medidas M-C-FV-01 a M-C-FV-04 y su plan de seguimiento",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "cap07_medidas",
+    "pagina": 12,
+    "cita": "Obtener un prendiemiento mínimo del 75%, es decir 675 plantas vivas"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "metodologia_linea_base_fauna_esfuerzo_estacionalidad_y_especies",
+   "sujeto": "Campaña de invierno de fauna vertebrada terrestre (fechas)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "anx3-9_fauna_invierno",
+    "pagina": 3,
+    "cita": "correspondiente a la campaña de invierno realizada los días 01, 02, 03 y 04 de julio del año 2019."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "metodologia_linea_base_fauna_esfuerzo_estacionalidad_y_especies",
+   "sujeto": "Diseño y esfuerzo de muestreo por transectos",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "anx3-9_fauna_invierno",
+    "pagina": 6,
+    "cita": "En total, se recorrieron 24 transectos, considerando los distintos ambientes presentes"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "metodologia_linea_base_fauna_esfuerzo_estacionalidad_y_especies",
+   "sujeto": "Campañas de fauna (fechas y diseño muestreal)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "anx3-9_fauna_verano",
+    "pagina": 6,
+    "cita": "La prospección tuvo una duración de 6 días: 4 y 5 de diciembre"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "metodologia_linea_base_fauna_esfuerzo_estacionalidad_y_especies",
+   "sujeto": "Trampeo de micromamíferos (esfuerzo)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "anx3-9_fauna_verano",
+    "pagina": 14,
+    "cita": "trampeos nocturnos asistemáticos y dirigidos, utilizando 50 trampas Sherman de 8 x 9"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "metodologia_linea_base_fauna_esfuerzo_estacionalidad_y_especies",
+   "sujeto": "línea base de fauna vertebrada terrestre, campaña de verano (aves, reptiles, mamíferos)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "anx3-9_fauna_verano",
+    "pagina": 30,
+    "cita": "Como resultado de las campañas de terreno fue posible registrar la presencia de 25"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "metodologia_linea_base_flora_vegetacion",
+   "sujeto": "Campañas de flora y vegetación",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "anx3-8_flora",
+    "pagina": 11,
+    "cita": "entre los días 27 y 30 de noviembre de 2018 y la 3era campaña tuvo lugar del 24 al 26 de"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "metodologia_linea_base_flora_vegetacion",
+   "sujeto": "Método de cuantificación de cobertura (Braun-Blanquet)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "anx3-8_flora",
+    "pagina": 11,
+    "cita": "se recopiló información florística basada en inventarios con cuantificaciones mediante el método Braun-Blanquet."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "nivel_ruido_proyectado_receptores_fauna_db",
+   "sujeto": "RF2",
+   "valor": 68,
+   "unidad": "dB",
+   "fuente": {
+    "doc": "cap05_art11",
+    "pagina": 38,
+    "cita": "RF1 78 85 Cumple RF2 68 85 Cumple"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "nivel_ruido_proyectado_receptores_fauna_db",
+   "sujeto": "RF3",
+   "valor": 72,
+   "unidad": "dB",
+   "fuente": {
+    "doc": "cap05_art11",
+    "pagina": 38,
+    "cita": "RF3 72 85 Cumple RF4 81 85 Cumple"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "nivel_ruido_proyectado_receptores_fauna_db",
+   "sujeto": "RF6",
+   "valor": 76,
+   "unidad": "dB",
+   "fuente": {
+    "doc": "cap05_art11",
+    "pagina": 38,
+    "cita": "RF5 80 85 Cumple RF6 76 85 Cumple"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "nivel_ruido_proyectado_receptores_fauna_db",
+   "sujeto": "RF1",
+   "valor": 78,
+   "unidad": "dB",
+   "fuente": {
+    "doc": "cap05_art11",
+    "pagina": 38,
+    "cita": "RF1 78 85 Cumple RF2 68 85 Cumple"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "nivel_ruido_proyectado_receptores_fauna_db",
+   "sujeto": "RF5",
+   "valor": 80,
+   "unidad": "dB",
+   "fuente": {
+    "doc": "cap05_art11",
+    "pagina": 38,
+    "cita": "RF5 80 85 Cumple RF6 76 85 Cumple"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "nivel_ruido_proyectado_receptores_fauna_db",
+   "sujeto": "RF4",
+   "valor": 81,
+   "unidad": "dB",
+   "fuente": {
+    "doc": "cap05_art11",
+    "pagina": 38,
+    "cita": "RF3 72 85 Cumple RF4 81 85 Cumple"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "profundidad_calicatas_suelo_m",
+   "sujeto": "Calicata 6 (sector bodegas PAS 160)",
+   "valor": 25,
+   "unidad": "cm",
+   "fuente": {
+    "doc": "anx10-7_pas160",
+    "pagina": 16,
+    "cita": "C 25+cm Grava fina y media en una matriz arcillosa. Sin reacción"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "profundidad_calicatas_suelo_m",
+   "sujeto": "Calicata 4 (Misceláneo Quebrada)",
+   "valor": 60,
+   "unidad": "cm",
+   "fuente": {
+    "doc": "anx3-3_suelo",
+    "pagina": 14,
+    "cita": "C 30- 60+ Grava fina y media en una matriz arcillosa. Sin reacción"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "profundidad_calicatas_suelo_m",
+   "sujeto": "Calicata 1",
+   "valor": 47,
+   "unidad": "cm",
+   "fuente": {
+    "doc": "anx3-3_suelo",
+    "pagina": 20,
+    "cita": "C 47+ Grava fina y media en una matriz arcillosa. Sin reacción"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "profundidad_calicatas_suelo_m",
+   "sujeto": "Calicata 2",
+   "valor": 60,
+   "unidad": "cm",
+   "fuente": {
+    "doc": "anx3-3_suelo",
+    "pagina": 21,
+    "cita": "C 30- 60 Grava fina y media en una matriz arcillosa. Sin reacción"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "profundidad_calicatas_suelo_m",
+   "sujeto": "Calicata 3",
+   "valor": 80,
+   "unidad": "cm",
+   "fuente": {
+    "doc": "anx3-3_suelo",
+    "pagina": 22,
+    "cita": "C 80+ Grava fina y media en una matriz arcillosa. Sin reacción"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "profundidad_calicatas_suelo_m",
+   "sujeto": "Calicata 4",
+   "valor": 60,
+   "unidad": "cm",
+   "fuente": {
+    "doc": "anx3-3_suelo",
+    "pagina": 23,
+    "cita": "C 30- 60+ Grava fina y media en una matriz arcillosa. Sin reacción"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "profundidad_calicatas_suelo_m",
+   "sujeto": "Calicata 5",
+   "valor": 25,
+   "unidad": "cm",
+   "fuente": {
+    "doc": "anx3-3_suelo",
+    "pagina": 24,
+    "cita": "C 25+ Grava fina y media en una matriz arcillosa. Sin reacción"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "profundidad_calicatas_suelo_m",
+   "sujeto": "Calicata 6",
+   "valor": 25,
+   "unidad": "cm",
+   "fuente": {
+    "doc": "anx3-3_suelo",
+    "pagina": 25,
+    "cita": "C 25+ Grava fina y media en una matriz arcillosa. Sin reacción"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "profundidad_calicatas_suelo_m",
+   "sujeto": "Calicata 7",
+   "valor": 80,
+   "unidad": "cm",
+   "fuente": {
+    "doc": "anx3-3_suelo",
+    "pagina": 26,
+    "cita": "R 0 – 80 muy oscuro (10YR 5/3). Clase textural Arcillosa extremadamente gravosa."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "profundidad_calicatas_suelo_m",
+   "sujeto": "Calicata 8",
+   "valor": 100,
+   "unidad": "cm",
+   "fuente": {
+    "doc": "anx3-3_suelo",
+    "pagina": 27,
+    "cita": "Descripción del horizonte R 0 – 100+ Estrato rocoso."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "profundidad_calicatas_suelo_m",
+   "sujeto": "Calicata 9",
+   "valor": 100,
+   "unidad": "cm",
+   "fuente": {
+    "doc": "anx3-3_suelo",
+    "pagina": 28,
+    "cita": "Descripción del horizonte R 0 – 100+ Estrato rocoso."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "profundidad_calicatas_suelo_m",
+   "sujeto": "Calicata 10",
+   "valor": 100,
+   "unidad": "cm",
+   "fuente": {
+    "doc": "anx3-3_suelo",
+    "pagina": 29,
+    "cita": "Descripción del horizonte R 0 – 100+ Estrato rocoso."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "profundidad_calicatas_suelo_m",
+   "sujeto": "Calicata 11",
+   "valor": 100,
+   "unidad": "cm",
+   "fuente": {
+    "doc": "anx3-3_suelo",
+    "pagina": 30,
+    "cita": "Descripción del horizonte R 0 – 100+ Estrato rocoso."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "profundidad_calicatas_suelo_m",
+   "sujeto": "Calicata 12",
+   "valor": 100,
+   "unidad": "cm",
+   "fuente": {
+    "doc": "anx3-3_suelo",
+    "pagina": 31,
+    "cita": "Descripción del horizonte R 0 – 100+ Estrato rocoso."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "profundidad_calicatas_suelo_m",
+   "sujeto": "Calicata 13",
+   "valor": 100,
+   "unidad": "cm",
+   "fuente": {
+    "doc": "anx3-3_suelo",
+    "pagina": 32,
+    "cita": "Descripción del horizonte R 0 – 100+ Estrato rocoso."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "profundidad_calicatas_suelo_m",
+   "sujeto": "Calicata 14",
+   "valor": 100,
+   "unidad": "cm",
+   "fuente": {
+    "doc": "anx3-3_suelo",
+    "pagina": 33,
+    "cita": "Descripción del horizonte R 0 – 100+ Estrato rocoso."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "profundidad_calicatas_suelo_m",
+   "sujeto": "Calicata 15",
+   "valor": 100,
+   "unidad": "cm",
+   "fuente": {
+    "doc": "anx3-3_suelo",
+    "pagina": 34,
+    "cita": "Descripción del horizonte R 0 – 100+ Estrato rocoso."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "profundidad_calicatas_suelo_m",
+   "sujeto": "Calicata 16",
+   "valor": 100,
+   "unidad": "cm",
+   "fuente": {
+    "doc": "anx3-3_suelo",
+    "pagina": 35,
+    "cita": "Descripción del horizonte R 0 – 100+ Estrato rocoso."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "profundidad_calicatas_suelo_m",
+   "sujeto": "Calicata 17",
+   "valor": 100,
+   "unidad": "cm",
+   "fuente": {
+    "doc": "anx3-3_suelo",
+    "pagina": 36,
+    "cita": "Descripción del horizonte R 0 – 100+ Estrato rocoso."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "profundidad_calicatas_suelo_m",
+   "sujeto": "Calicata 18",
+   "valor": 100,
+   "unidad": "cm",
+   "fuente": {
+    "doc": "anx3-3_suelo",
+    "pagina": 37,
+    "cita": "Descripción del horizonte R 0 – 100+ Estrato rocoso."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "profundidad_calicatas_suelo_m",
+   "sujeto": "Calicata 19",
+   "valor": 100,
+   "unidad": "cm",
+   "fuente": {
+    "doc": "anx3-3_suelo",
+    "pagina": 38,
+    "cita": "Descripción del horizonte R 0 – 100+ Estrato rocoso."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "profundidad_calicatas_suelo_m",
+   "sujeto": "Calicata 20",
+   "valor": 100,
+   "unidad": "cm",
+   "fuente": {
+    "doc": "anx3-3_suelo",
+    "pagina": 39,
+    "cita": "Descripción del horizonte R 0 – 100+ Estrato rocoso."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_compromete_indicador_calidad_aire",
+   "sujeto": "Emisiones de MP10 y modelación de calidad del aire",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 68,
+    "cita": "calidad del aire de cada uno de los componentes (MP10), con lo cual se evaluó si el Proyecto genera"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_contempla_rescate_relocalizacion_flora",
+   "sujeto": "Porlieria chilensis (M-M-FV-01)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "cap07_medidas",
+    "pagina": 5,
+    "cita": "Se realizará el rescate y trasplante de 9 ejemplares de Porlieria chilensis."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_emite_material_particulado_sedimentable",
+   "sujeto": "Proyecto Cierre Operacional Mina Cardenilla, fase de cierre",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "cap01_descripcion",
+    "pagina": 73,
+    "cita": "Total 0,00081 4,65349 0,00078 1,62826 2,02786 7,99245 14,53359"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_emite_material_particulado_sedimentable",
+   "sujeto": "Proyecto (fases de construcción y cierre)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "cap02_area_influencia",
+    "pagina": 14,
+    "cita": "generan emisiones de MP10, MP2,5 y MPS a la atmósfera, y que se presentan durante la fase de"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_emite_material_particulado_sedimentable",
+   "sujeto": "Proyecto Cierre Operacional Mina Cardenilla (fase de construcción)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 3,
+    "cita": "Tabla 4-20. Inventario de Emisiones de MPS de la Fase de Construcción (ton/año)."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_emite_material_particulado_sedimentable",
+   "sujeto": "Proyecto",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 35,
+    "cita": "Tal como se ha mencionado, el Proyecto generará emisiones de material particulado producto de las"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_emite_material_particulado_sedimentable",
+   "sujeto": "Fase de cierre (impacto C-CA-4)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 78,
+    "cita": "Tal como se ha mencionado, el Proyecto generará emisiones de material particulado producto de las"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_emite_material_particulado_sedimentable",
+   "sujeto": "Proyecto (fases de construcción y cierre)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "cap05_art11",
+    "pagina": 10,
+    "cita": "se ha considerado las actividades generadoras de emisiones de MPS, MP10, MP2,5 y gases de combustión (Anexo 3-1)."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_emite_material_particulado_sedimentable",
+   "sujeto": "Proyecto (construcción y cierre)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "cap05_art11",
+    "pagina": 17,
+    "cita": "emisiones de MPS asociadas a la fase de construcción y fase de cierre en su conjunto (peor escenario), cuyo"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_escarpa_suelo_vegetal",
+   "sujeto": "Canales de contorno",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "cap01_descripcion",
+    "pagina": 23,
+    "cita": "escarpar toda la franja de 2 m de ancho del trazado longitudinal de los canales de contorno"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_escarpa_suelo_vegetal",
+   "sujeto": "Fuente de emisión Escarpe, fase de cierre",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "cap01_descripcion",
+    "pagina": 73,
+    "cita": "Escarpe 0,00000 0,00000 0,00000 0,00000 0,46620 0,46620 0,46620"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_escarpa_suelo_vegetal",
+   "sujeto": "Inventario de emisiones fase de construcción (fuente Escarpe)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 23,
+    "cita": "Escarpe 0,00000 0,00000 0,00000 0,00000"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_escarpa_suelo_vegetal",
+   "sujeto": "Construcción de canales de contorno",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 25,
+    "cita": "movimiento de material producto de la construcción de canales de contorno (Escarpe,"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_escarpa_suelo_vegetal",
+   "sujeto": "Proyecto (fase de construcción)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "cap05_art11",
+    "pagina": 8,
+    "cita": "Las actividades a desarrollar durante la fase de construcción del Proyecto incluyen escarpe,excavación, carga y"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_genera_ruido_sobre_habitat_de_fauna",
+   "sujeto": "Proyecto",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "cap02_area_influencia",
+    "pagina": 16,
+    "cita": "construcción (91 dB a 10 m) y un límite de 85 dB. El cálculo desarrollado con igual software que el"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_genera_ruido_sobre_habitat_de_fauna",
+   "sujeto": "Proyecto (construcción y cierre)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "cap05_art11",
+    "pagina": 37,
+    "cita": "La siguiente tabla resume los niveles de ruido estimados sobre los puntos de fauna"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_suelo",
+   "sujeto": "Proyecto Cierre Operacional Mina Cardenilla",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "anx10-7_pas160",
+    "pagina": 14,
+    "cita": "Cómo resultado principal, se indica que los suelos que ocupará el proyecto corresponden en su"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_suelo",
+   "sujeto": "Proyecto Cierre Operacional Mina Cardenilla",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "anx3-3_suelo",
+    "pagina": 42,
+    "cita": "Respecto del área a intervenir por este proyecto, esta componente no provee servicios"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_suelo",
+   "sujeto": "Excavación de canales de contorno",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "cap01_descripcion",
+    "pagina": 23,
+    "cita": "Las 5.000 t de material de suelo rocoso producto de la excavación de los canales serán depositadas"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_suelo",
+   "sujeto": "Elemento Suelo, fase construcción",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "cap02_area_influencia",
+    "pagina": 10,
+    "cita": "Suelo Si Construcción Excavación producto de las obras"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_suelo",
+   "sujeto": "Proyecto",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "cap02_area_influencia",
+    "pagina": 22,
+    "cita": "superficies en las que los suelos serán removidos, tapados, como es el caso de zonas de tronaduras"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_suelo",
+   "sujeto": "Impacto C-SU-1 (Edafología)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 22,
+    "cita": "Pérdida de recurso natural suelo. Construcción C-SU-1"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_suelo",
+   "sujeto": "Proyecto",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 48,
+    "cita": "Como se indicó, el impacto sobre el suelo se materializa en la fase de construcción del Proyecto como"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_suelo",
+   "sujeto": "Actividades constructivas (despeje, movimiento de tierra, excavaciones)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 61,
+    "cita": "movimiento de tierra, habilitación de instalación de faenas, excavaciones, entre otras."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_interviene_suelo",
+   "sujeto": "Construcción de canales de contorno",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "cap05_art11",
+    "pagina": 25,
+    "cita": "La intervención sobre la componente suelo, se resume en la superficie directa donde se"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "proyecto_rescata_relocaliza_flora",
+   "sujeto": "Porlieria chilensis (M-M-FV-01)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "cap07_medidas",
+    "pagina": 5,
+    "cita": "Se realizará el rescate y trasplante de 9 ejemplares de Porlieria chilensis."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "rango_cobertura_minimo_discriminado_flora_pct",
+   "sujeto": "Categorías de cubrimiento COT",
+   "valor": 5,
+   "unidad": "%",
+   "fuente": {
+    "doc": "anx3-8_flora",
+    "pagina": 13,
+    "cita": "Cobertura (%) Densidad Índice 1 -5 Muy escasa 1 5 – 10 Escasa 2"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "rescate_relocalizacion_flora_sig_justificacion_y_plan_contingente",
+   "sujeto": "Número de ejemplares a trasplantar, Porlieria chilensis",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "cap07_medidas",
+    "pagina": 5,
+    "cita": "Se realizará el rescate y trasplante de 9 ejemplares de Porlieria chilensis."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "rescate_relocalizacion_flora_sig_justificacion_y_plan_contingente",
+   "sujeto": "Georreferenciación de ejemplares trasplantados (seguimiento)",
+   "valor": true,
+   "unidad": "",
+   "fuente": {
+    "doc": "cap09_seguimiento",
+    "pagina": 5,
+    "cita": "Coordenadas GPS de los individuos transplantados."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Servidumbre legal minera (superficie de ocupación de la faena)",
+   "valor": 131,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "anx10-7_pas160",
+    "pagina": 5,
+    "cita": "servidumbre legal minera de 131 hectáreas, y comprende la cantera Cardenilla, cantera Lumbrera,"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Bodega de residuos peligrosos (RESPEL)",
+   "valor": 25,
+   "unidad": "m2",
+   "fuente": {
+    "doc": "anx10-7_pas160",
+    "pagina": 6,
+    "cita": "una superficie final de instalación de 25 m2 aproximadamente."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Patio de RISES",
+   "valor": 467,
+   "unidad": "m2",
+   "fuente": {
+    "doc": "anx10-7_pas160",
+    "pagina": 6,
+    "cita": "aproximadamente 467 m2, y contempla:"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Superficie total solicitada PAS 160",
+   "valor": 55,
+   "unidad": "m2",
+   "fuente": {
+    "doc": "anx10-7_pas160",
+    "pagina": 7,
+    "cita": "Por lo tanto, se solicita el PAS Art. 160 por una superficie total de 55 m2."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Bodega de residuos sólidos domésticos (RSAD)",
+   "valor": 30,
+   "unidad": "m2",
+   "fuente": {
+    "doc": "anx10-7_pas160",
+    "pagina": 8,
+    "cita": "Bodega de residuos sólidos domésticos (RSAD), superficie aproximada en 30 m2."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Área de influencia suelo (introducción)",
+   "valor": 80,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "anx3-3_suelo",
+    "pagina": 3,
+    "cita": "calicatas y perfiles expuestos por cortes de camino, distribuidos en 80 hectáreas, una escala de 1:"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Área de influencia suelo (sección 3.3)",
+   "valor": 80,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "anx3-3_suelo",
+    "pagina": 4,
+    "cita": "el área de influencia de la Línea de Base de Suelos presenta una superficie total de 80 ha."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Área de muestreo de suelo (trabajo de terreno)",
+   "valor": 84.4,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "anx3-3_suelo",
+    "pagina": 10,
+    "cita": "Se realizaron un total de 20 observaciones (calicatas y perfiles) en 84,4 hectáreas, es decir, una"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Área de influencia flora y vegetación",
+   "valor": "389,83",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "anx3-8_flora",
+    "pagina": 7,
+    "cita": "Dicha área de influencia abarca una superficie aproximada de 389,83 hectáreas y para su"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Área de influencia (microcuenca) flora y vegetación",
+   "valor": "389,83",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "anx3-8_flora",
+    "pagina": 9,
+    "cita": "de 389,83 ha que rodea el área del proyecto (ver Figura 2)."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Bosque (recubrimiento de suelo) en el área de estudio",
+   "valor": "175,93",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "anx3-8_flora",
+    "pagina": 23,
+    "cita": "superficie en el área de estudio correspondiente al 38,3% (175,93 ha), esto principalmente"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Área de Proyecto, Área de Influencia y total (Tabla 9)",
+   "valor": "Área de Proyecto 68,91 ha; Área de Influencia 320,92 ha; total 389,83 ha",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "anx3-8_flora",
+    "pagina": 23,
+    "cita": "TOTAL 68,91 320,92 389,83"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Bosque abierto de Lithrea caustica y Quillaja saponaria (texto: 11,02 ha; Tabla 9: 11,03 ha)",
+   "valor": "11,02",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "anx3-8_flora",
+    "pagina": 25,
+    "cita": "superficie de 11,02 ha y ambos polígonos que la conforman poseen pendientes de 30-35%"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Bosque muy abierto de Lithrea caustica y Acacia caven (texto: 10,35 ha; Tabla 9: 11,57 ha)",
+   "valor": "10,35",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "anx3-8_flora",
+    "pagina": 27,
+    "cita": "vegetacional posee una superficie de 10,35 ha con una pendiente de 0-5%. Ver Foto 5."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Matorral denso de Flourensia thurífera y Colliguaja odorifera (texto: 21,64 ha; Tabla 9: 21,65 ha)",
+   "valor": "21,64",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "anx3-8_flora",
+    "pagina": 37,
+    "cita": "Posee una superficie total de 21,64 ha con una"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Botadero de estéril (RCA 242/2008, Tabla 1-2)",
+   "valor": "12.300 m2",
+   "unidad": "m2",
+   "fuente": {
+    "doc": "cap01_descripcion",
+    "pagina": 11,
+    "cita": "Botadero de estéril: 12.300 m2."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Superficie total del Proyecto (Tabla 1-6)",
+   "valor": 43.6502,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "cap01_descripcion",
+    "pagina": 18,
+    "cita": "Patio de RISES 0,0467 (467 m2) Superficie Total 43,6502"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Patio de RISES (texto 1.5.1.2.3; la Tabla 1-6 indica 467 m2)",
+   "valor": "454,5 m2",
+   "unidad": "m2",
+   "fuente": {
+    "doc": "cap01_descripcion",
+    "pagina": 26,
+    "cita": "El patio de RISES tendrá una superficie aproximada de 454,5 m2 y en su interior contempla seis"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Botadero El Zorro (área superior a compactar y cubrir)",
+   "valor": 0.65,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "cap01_descripcion",
+    "pagina": 69,
+    "cita": "Botadero El Zorro es de 6.550 m2 (0,65"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Botadero Cardenilla (área superior a compactar y cubrir)",
+   "valor": 3.36,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "cap01_descripcion",
+    "pagina": 69,
+    "cita": "Botadero Cardenilla es 33.600 m2 (3,36"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Campamento administrativo (superficie a compactar)",
+   "valor": 1.04,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "cap01_descripcion",
+    "pagina": 70,
+    "cita": "Superficie a compactar: 1,04 ha"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Plataforma de encarpado (superficie a compactar)",
+   "valor": 0.065,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "cap01_descripcion",
+    "pagina": 71,
+    "cita": "Superficie a compactar: 0,065 ha"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Piscina de neutralización (superficie a compactar)",
+   "valor": 0.0851,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "cap01_descripcion",
+    "pagina": 71,
+    "cita": "Superficie a compactar: 0,0851 ha"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Caminos de tránsito (perfilado)",
+   "valor": 14.88,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "cap01_descripcion",
+    "pagina": 71,
+    "cita": "Se realizará perfilado de caminos 14,88"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Área de influencia Geomorfología",
+   "valor": 377,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "cap02_area_influencia",
+    "pagina": 20,
+    "cita": "Él área de influencia tiene una superficie de 377 ha y sus drenes irrigan en dirección hacia un fértil"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Área de influencia Riesgos naturales (cuenca)",
+   "valor": 377,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "cap02_area_influencia",
+    "pagina": 21,
+    "cita": "superficie de 377 ha, es pequeña y cerrada, es decir, en su parte más baja tiende a confluir hacia"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Área de influencia Suelo (línea de base)",
+   "valor": 80,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "cap02_area_influencia",
+    "pagina": 22,
+    "cita": "el área de influencia de la Línea de Base de Suelos presenta una superficie total de 80 ha."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Flora y vegetación: segunda componente (también rotulada 'área de influencia de proyecto')",
+   "valor": 320.92,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "cap02_area_influencia",
+    "pagina": 30,
+    "cita": "de influencia de proyecto un total de 320,92 ha de superficie."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Área de influencia total Flora y vegetación",
+   "valor": 389.39,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "cap02_area_influencia",
+    "pagina": 30,
+    "cita": "de 389,39 ha de superficie, siendo el área de influencia de proyecto un total de 68,91 ha y el área"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Flora y vegetación: primera componente (rotulada 'área de influencia de proyecto')",
+   "valor": 68.91,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "cap02_area_influencia",
+    "pagina": 30,
+    "cita": "de 389,39 ha de superficie, siendo el área de influencia de proyecto un total de 68,91 ha y el área"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Mina Cardenilla, superficie directa / predial (Medio Humano)",
+   "valor": 81,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "cap02_area_influencia",
+    "pagina": 44,
+    "cita": "área de 81 has de superficie directa."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Área de influencia del proyecto (suelo)",
+   "valor": 80,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 46,
+    "cita": "proyecto, la cual corresponde a 80 ha (ver Anexo 3-3),"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Canales de contorno, superficie total a intervenir (Tabla 4-31)",
+   "valor": 6468,
+   "unidad": "m2",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 48,
+    "cita": "Tabla 4-31. Superficie a intervenir por construcción de canales de contorno"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Alteración de suelo por construcción de canales (intensidad C-SU-1)",
+   "valor": 0.6,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 49,
+    "cita": "construcción de canales alterará la condición basal del suelo en 0,6 ha, a"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Superficie afectada por las obras del Proyecto (extensión C-SU-1)",
+   "valor": 0.6,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 49,
+    "cita": "La superficie afectada por las obras del Proyecto es de 0,6 ha, en consecuencia,"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Alteración de suelo por obras del Proyecto (criticidad C-SU-1)",
+   "valor": 2.7,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 49,
+    "cita": "superficie de 2,7 ha, no obstante,, de modo que no presentan alteración crítica"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Bosque de preservación a intervenir (red de canales de contorno, tala rasa)",
+   "valor": 2.45,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 55,
+    "cita": "consistirá en tala rasa (corta) en una superficie de 2,45ha de bosque con presencia de Guayacán."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Bosque de preservación a despejar (PAS 150)",
+   "valor": 2.45,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 58,
+    "cita": "Para la construcción de las obras asociadas al proyecto se requerirá despejar 2,45 ha de bosque de"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Alteración de hábitat de guayacán (área de 15 m en torno a cada ejemplar)",
+   "valor": 1.34,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 60,
+    "cita": "una alteración del hábitat en 1,34 ha de guayacán ."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Vegetación nativa a intervenir (Tabla 4-43, total 2,70 ha; difiere de las 2,45 ha de bosque de preservación)",
+   "valor": 2.7,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 61,
+    "cita": "Tabla 4-43. Superficie Vegetación nativa a intervenir"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Vegetación natural afectada por las obras (impacto C-FA-1)",
+   "valor": 2.7,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 63,
+    "cita": "aproximadamente 2,7 ha, correspondiente a sectores con vegetación"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Área de influencia para ruido del Proyecto (impacto CI-RU-1)",
+   "valor": ">100",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 87,
+    "cita": "aumentarán dentro del área de influencia para ruido del proyecto, el cual se estima es mayor a las 100 ha."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Extensión del impacto por vibraciones (CI-VI-1)",
+   "valor": "no más de 10",
+   "unidad": "ha",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 91,
+    "cita": "no se extendería más allá de 10 ha."
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Superficie de suelo a intervenir por construcción de canales de contorno",
+   "valor": 6468,
+   "unidad": "m2",
+   "fuente": {
+    "doc": "cap05_art11",
+    "pagina": 25,
+    "cita": "Interceptor 5 740 2 1.480 TOTAL 3.234 6.468"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Superficie de bosque de preservación a talar por canales de contorno",
+   "valor": 2.45,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "cap05_art11",
+    "pagina": 26,
+    "cita": "que consistirá en tala rasa (corta) en una superficie de 2,45 ha de bosque con presencia de"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Superficie de vegetación nativa a intervenir por canales (tabla fauna)",
+   "valor": 2.7,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "cap05_art11",
+    "pagina": 28,
+    "cita": "Interceptor 5 799 8 0,64 Total 3.393 2,70"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Tala rasa de bosque de preservación para canales de contorno",
+   "valor": 2.45,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "cap05_art11",
+    "pagina": 46,
+    "cita": "intervención que consistirá en tala rasa (corta) en una superficie de 2,45 ha de bosque de"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "superficies_obras_pas_area_influencia_y_ambientes_ha",
+   "sujeto": "Área de Intervención Directa (base de la reforestación M-C-FV-04)",
+   "valor": 2.7,
+   "unidad": "ha",
+   "fuente": {
+    "doc": "cap07_medidas",
+    "pagina": 13,
+    "cita": "Intervención Directa, correspondiente a 2,7 ha. Esta plantación tendrá las"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "umbral_ruido_referencia_especie_db",
+   "sujeto": "Fauna (EPA), límite para definir el área de influencia de ruido",
+   "valor": 85,
+   "unidad": "dB",
+   "fuente": {
+    "doc": "cap02_area_influencia",
+    "pagina": 16,
+    "cita": "construcción (91 dB a 10 m) y un límite de 85 dB. El cálculo desarrollado con igual software que el"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "umbral_ruido_referencia_especie_db",
+   "sujeto": "Límite máximo general para fauna (Guía SAG 2019 / EPA 1971)",
+   "valor": 85,
+   "unidad": "dB",
+   "fuente": {
+    "doc": "cap05_art11",
+    "pagina": 37,
+    "cita": "general de la utilización de un límite máximo de 85 dB en base a los antecedentes definidos en"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "valor_total_esperado_material_particulado_porcentaje_de_la_norma",
+   "sujeto": "MP10 diaria, Estación Nuevo Amanecer (aporte + línea base)",
+   "valor": 44.86,
+   "unidad": "% de la norma",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 27,
+    "cita": "Nuevo 0,175 0,288 0,19% 67 67,288 44,86%"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "valor_total_esperado_material_particulado_porcentaje_de_la_norma",
+   "sujeto": "MP10 diaria, Estación Catemu (aporte + línea base)",
+   "valor": 88.05,
+   "unidad": "% de la norma",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 27,
+    "cita": "0,042 0,068 0,05% 132 132,068 88,05%"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "valor_total_esperado_material_particulado_porcentaje_de_la_norma",
+   "sujeto": "MP10 anual, Estación Nuevo Amanecer (aporte + línea base)",
+   "valor": 93.36,
+   "unidad": "% de la norma",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 27,
+    "cita": "Nuevo 0,061 0,099 0,20% 46,58 46,679 93,36%"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "valor_total_esperado_material_particulado_porcentaje_de_la_norma",
+   "sujeto": "MP10 anual, Estación Corrales (aporte + línea base)",
+   "valor": 109.83,
+   "unidad": "% de la norma",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 28,
+    "cita": "0,027 0,044 0,09% 54,87 54,914 109,83%"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "valor_total_esperado_material_particulado_porcentaje_de_la_norma",
+   "sujeto": "MP10 anual, Estación Catemu (aporte + línea base)",
+   "valor": 138.05,
+   "unidad": "% de la norma",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 28,
+    "cita": "0,017 0,027 0,05% 69 69,027 138,05%"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "valor_total_esperado_material_particulado_porcentaje_de_la_norma",
+   "sujeto": "MP2,5 diaria, Estación Nuevo Amanecer (aporte + línea base)",
+   "valor": 42.1,
+   "unidad": "% de la norma",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 31,
+    "cita": "Amanecer 0,051 0,10% 21 21,051 42,10%"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "valor_total_esperado_material_particulado_porcentaje_de_la_norma",
+   "sujeto": "MP2,5 anual, Estación Nuevo Amanecer (aporte + línea base)",
+   "valor": 64.18,
+   "unidad": "% de la norma",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 32,
+    "cita": "Amanecer 0,017 0,08% 12,82 12,837 64,18%"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "valor_total_esperado_material_particulado_porcentaje_de_la_norma",
+   "sujeto": "MPS receptor R22 (aporte + línea base, norma Huasco)",
+   "valor": 67.61,
+   "unidad": "% de la norma",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 37,
+    "cita": "R22 0,040 0,066 0,03% 0,07% 67,54 67,606 67,61%"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "valor_total_esperado_material_particulado_porcentaje_de_la_norma",
+   "sujeto": "MP10 diario, Estación Nuevo Amanecer (aporte + línea base)",
+   "valor": 44.86,
+   "unidad": "% de la norma",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 69,
+    "cita": "Nuevo 0,175 0,288 0,19% 67 67,288 44,86%"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "valor_total_esperado_material_particulado_porcentaje_de_la_norma",
+   "sujeto": "MP10 diario, Estación Lo Campo (aporte + línea base)",
+   "valor": 45.35,
+   "unidad": "% de la norma",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 69,
+    "cita": "0,014 0,024 0,02% 68 68,024 45,35%"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "valor_total_esperado_material_particulado_porcentaje_de_la_norma",
+   "sujeto": "MP10 diario, Estación Corrales (aporte + línea base)",
+   "valor": 58.74,
+   "unidad": "% de la norma",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 69,
+    "cita": "0,071 0,116 0,08% 88 88,116 58,74%"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "valor_total_esperado_material_particulado_porcentaje_de_la_norma",
+   "sujeto": "MP10 diario, Estación Catemu (aporte + línea base)",
+   "valor": 88.05,
+   "unidad": "% de la norma",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 69,
+    "cita": "0,042 0,068 0,05% 132 132,068 88,05%"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "valor_total_esperado_material_particulado_porcentaje_de_la_norma",
+   "sujeto": "MP10 anual, Estación Lo Campo (aporte + línea base)",
+   "valor": 78.02,
+   "unidad": "% de la norma",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 70,
+    "cita": "0,006 0,009 0,02% 39 39,009 78,02%"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "valor_total_esperado_material_particulado_porcentaje_de_la_norma",
+   "sujeto": "MP2,5 diario, Estación Nuevo Amanecer (aporte + línea base)",
+   "valor": 42.1,
+   "unidad": "% de la norma",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 74,
+    "cita": "Amanecer 0,051 0,10% 21 21,051 42,10%"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "valor_total_esperado_material_particulado_porcentaje_de_la_norma",
+   "sujeto": "MPS, incremento del Proyecto en fase de cierre (no se informa línea base + proyecto)",
+   "valor": 0,
+   "unidad": "% de la norma",
+   "fuente": {
+    "doc": "cap04_impactos",
+    "pagina": 82,
+    "cita": "dado que el incremento es equivalente al 0% del valor límite"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "valor_total_esperado_material_particulado_porcentaje_de_la_norma",
+   "sujeto": "MPS receptor R2, % sobre norma Huasco (aporte + línea base)",
+   "valor": 102.17,
+   "unidad": "% de la norma",
+   "fuente": {
+    "doc": "cap05_art11",
+    "pagina": 18,
+    "cita": "R2 0,094 0,153 0,08% 0,15% 102,02 102,173 51,09% 102,17%"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "valor_total_esperado_material_particulado_porcentaje_de_la_norma",
+   "sujeto": "MPS receptor R2, % sobre norma Suiza (aporte + línea base)",
+   "valor": 51.09,
+   "unidad": "% de la norma",
+   "fuente": {
+    "doc": "cap05_art11",
+    "pagina": 18,
+    "cita": "R2 0,094 0,153 0,08% 0,15% 102,02 102,173 51,09% 102,17%"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "valor_total_esperado_material_particulado_porcentaje_de_la_norma",
+   "sujeto": "MPS receptor R22, % sobre norma Suiza (aporte + línea base)",
+   "valor": 33.8,
+   "unidad": "% de la norma",
+   "fuente": {
+    "doc": "cap05_art11",
+    "pagina": 19,
+    "cita": "R22 0,040 0,066 0,03% 0,07% 67,54 67,606 33,80% 67,61%"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  },
+  {
+   "atributo": "valor_total_esperado_material_particulado_porcentaje_de_la_norma",
+   "sujeto": "MPS receptor R22, % sobre norma Huasco (aporte + línea base)",
+   "valor": 67.61,
+   "unidad": "% de la norma",
+   "fuente": {
+    "doc": "cap05_art11",
+    "pagina": 19,
+    "cita": "R22 0,040 0,066 0,03% 0,07% 67,54 67,606 33,80% 67,61%"
+   },
+   "version": "eia",
+   "ilustrativo": false
+  }
+ ]
+}

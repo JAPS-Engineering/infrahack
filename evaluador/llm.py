@@ -33,7 +33,9 @@ def backend() -> str:
 
 def _clave(prompt: str, max_tokens: int) -> str:
     modelo = os.environ.get("INKLING_MODEL", "") if backend() == "inkling" else os.environ.get("CLAUDE_MODEL", "")
-    return hashlib.sha256(f"{backend()}|{modelo}|{max_tokens}|{prompt}".encode()).hexdigest()
+    semilla = os.environ.get("LLM_SEMILLA", "")  # otra semilla = otra corrida (para medir reproducibilidad)
+    base = f"{backend()}|{modelo}|{max_tokens}|{prompt}"
+    return hashlib.sha256((base if not semilla else f"{semilla}|{base}").encode()).hexdigest()
 
 
 def _inkling(prompt: str, max_tokens: int) -> tuple[str, dict[str, int]]:
