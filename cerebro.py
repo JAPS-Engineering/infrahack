@@ -135,6 +135,12 @@ def meta(id_exp):
     return {"id_expediente": str(id_exp)}
 
 
+def fecha_expediente(id_exp):
+    """Fecha de presentación; si el expediente no tiene metadatos (p. ej. Alcaparrosa), la de su primer documento."""
+    f = fecha_iso(meta(id_exp).get("fecha_presentacion"))
+    return f or min((d for d in (fecha_iso(r.get("fecha")) for r in relevantes(id_exp)) if d), default=None)
+
+
 def relevantes(id_exp):
     p = DATA / "meta" / str(id_exp) / "relevantes.csv"
     if not p.exists():
@@ -177,7 +183,9 @@ def pagina_documento(id_exp, fila, archivo, principal, ocr):
     corto, sede = organismo(fila.get("emisor", ""))
     titulo = titulo_documento(fila, archivo, principal)
     fm = frontmatter({
-        "type": "documento", "title": titulo, "expediente": str(id_exp), "clase": fila.get("clase"),
+        "type": "documento", "title": titulo,
+        "date": fecha_iso(fila.get("fecha")) or fecha_expediente(id_exp),
+        "expediente": str(id_exp), "clase": fila.get("clase"),
         "ronda": int(fila["ronda"]) if (fila.get("ronda") or "").isdigit() else fila.get("ronda"),
         "fecha": fecha_iso(fila.get("fecha")), "folio": fila.get("folio"), "numero": fila.get("numero"),
         "tipo_documento": fila.get("tipo"), "emisor": fila.get("emisor"), "organismo": corto, "sede": sede,
@@ -200,21 +208,25 @@ def titulo_archivo(stem):
 def pagina_eia(id_exp, txt):
     cuerpo, n = paginas_md(txt.read_text(encoding="utf8", errors="replace"))
     titulo = titulo_archivo(txt.stem)
-    fm = frontmatter({"type": "eia", "title": titulo, "expediente": str(id_exp),
+    fm = frontmatter({"type": "eia", "title": titulo, "date": fecha_expediente(id_exp),
+                      "expediente": str(id_exp),
                       "archivo": f"data/eia/{id_exp}/txt/{txt.name}", "paginas": n})
     return f"{fm}\n\n# {titulo}\n\n- capitulo_de [[proyectos/{id_exp}]]\n\n{cuerpo}"
 
 
 def pagina_proyecto(id_exp, m, orgs, docs, eia):
-    fm = frontmatter({"type": "proyecto", "title": m.get("proyecto") or str(id_exp), "expediente": str(id_exp),
+    fm = frontmatter({"type": "proyecto", "title": m.get("proyecto") or str(id_exp),
+                      "date": fecha_expediente(id_exp), "expediente": str(id_exp),
                       **{k: m.get(k) for k in ("tipo_presentacion", "sector", "tipologia", "region", "comuna",
                                                "titular", "inversion_musd", "estado", "conjuntos")},
                       "fecha_presentacion": fecha_iso(m.get("fecha_presentacion")),
                       "fecha_calificacion": fecha_iso(m.get("fecha_calificacion")),
                       "url": f"https://seia.sea.gob.cl/expediente/expedientesEvaluacion.php?id_expediente={id_exp}"})
-    lineas = [fm, "", f"# {m.get('proyecto') or id_exp}", "",
-              f"Expediente SEIA {id_exp}. {m.get('tipo_presentacion', '')} de {m.get('titular', '')}, "
-              f"{m.get('region', '')} ({m.get('comuna', '')}).", "", "## Organismos que se pronunciaron", ""]
+    resumen = " ".join(x for x in (
+        f"Expediente SEIA {id_exp}.",
+        f"{m.get('tipo_presentacion') or 'Presentación'} de {m['titular']}." if m.get("titular") else "",
+        f"{m['region']} ({m.get('comuna') or 's/comuna'})." if m.get("region") else "") if x)
+    lineas = [fm, "", f"# {m.get('proyecto') or id_exp}", "", resumen, "", "## Organismos que se pronunciaron", ""]
     lineas += [f"- evaluado_por [[organismos/{slug(o)}]]" for o in sorted(set(orgs))] or ["_(sin pronunciamientos descargados)_"]
     lineas += ["", "## Documentos", ""]
     lineas += [f"- [[documentos/{id_exp}/{s}]] — {t}" for s, t in sorted(docs)] or ["_(no generados: cerebro.py {id_exp})_"]
@@ -224,13 +236,14 @@ def pagina_proyecto(id_exp, m, orgs, docs, eia):
 
 
 def pagina_organismo(corto, apariciones):
-    """apariciones: lista de (id_exp, sede, clase)."""
-    sedes = sorted({s for _, s, _ in apariciones if s})
-    fm = frontmatter({"type": "organismo", "title": corto, "sedes": sedes})
+    """apariciones: lista de (id_exp, sede, clase, fecha ISO). date = su primer pronunciamiento con fecha."""
+    sedes = sorted({s for _, s, _, _ in apariciones if s})
+    fechas = sorted(f for _, _, _, f in apariciones if f)
+    fm = frontmatter({"type": "organismo", "title": corto, "date": fechas[0] if fechas else None, "sedes": sedes})
     lineas = [fm, "", f"# {corto}", "", "Órgano de la administración del Estado con competencia ambiental "
               "(OAECA) que se pronuncia en el SEIA.", "", "## Expedientes", ""]
     por_exp = {}
-    for id_exp, _, clase in apariciones:
+    for id_exp, _, clase, _ in apariciones:
         por_exp.setdefault(id_exp, []).append(clase)
     # La línea de relación termina en el enlace: si sigue texto, gbrain la lee como oración y no tipa la arista.
     lineas += [f"- se_pronuncio_en [[proyectos/{id_exp}]]" for id_exp in sorted(por_exp)]
@@ -270,7 +283,7 @@ def generar(ids, con_eia=False):
             if not archivos:
                 continue
             corto, sede = organismo(fila.get("emisor", ""))
-            apariciones.setdefault(corto, []).append((id_exp, sede, fila.get("clase", "")))
+            apariciones.setdefault(corto, []).append((id_exp, sede, fila.get("clase", ""), fecha_iso(fila.get("fecha"))))
             orgs.append(corto)
             docs += [(slug(a), titulo_documento(fila, a, archivos[0])) for a in archivos
                      if (CEREBRO / "documentos" / id_exp / f"{slug(a)}.md").exists()]
@@ -290,8 +303,17 @@ def entorno():
     return env
 
 
-def gbrain(*args, check=True, capturar=False):
+def ejecutable():
+    """gbrain en el PATH o donde lo deja `bun install -g` (~/.bun/bin), que muchas shells no agregan al PATH."""
     exe = shutil.which("gbrain")
+    if exe:
+        return exe
+    bun = Path(os.environ.get("BUN_INSTALL") or Path.home() / ".bun") / "bin" / "gbrain"
+    return str(bun) if bun.is_file() and os.access(bun, os.X_OK) else None
+
+
+def gbrain(*args, check=True, capturar=False):
+    exe = ejecutable()
     if not exe:
         raise FileNotFoundError("gbrain")
     return subprocess.run([exe, *map(str, args)], env=entorno(), check=check, text=True,
@@ -299,26 +321,72 @@ def gbrain(*args, check=True, capturar=False):
 
 
 def disponible():
-    if shutil.which("gbrain"):
+    if ejecutable():
         return True
     print("gbrain no está instalado: se generó el Markdown, pero no se indexó.\n"
-          "  Instalar: sudo pacman -S bun && bun install -g github:garrytan/gbrain#stable\n"
+          "  Instalar: sudo pacman -S bun && bun install -g github:garrytan/gbrain#stable  (queda en ~/.bun/bin)\n"
           f"  Luego:    python3 cerebro.py --gbrain   (cerebro en {GBRAIN_HOME}/.gbrain)", file=sys.stderr)
     return False
 
 
+PACK = "seia"
+TIPOS = [  # (tipo, primitiva de gbrain, prefijo, extra)
+    ("proyecto", "concept", "proyectos/", []),
+    ("organismo", "entity", "organismos/", ["--expert"]),  # gbrain lo usa para «quién sabe de X»
+    ("documento", "temporal", "documentos/", []),
+    ("eia", "media", "eia/", []),
+]
+VERBOS = [  # (verbo, desde, hacia, inverso)
+    ("pertenece_a", "documento", "proyecto", None),
+    ("emitido_por", "documento", "organismo", None),
+    ("anexo_de", "documento", "documento", None),
+    ("capitulo_de", "eia", "proyecto", None),
+    ("evaluado_por", "proyecto", "organismo", "se_pronuncio_en"),
+    ("se_pronuncio_en", "organismo", "proyecto", "evaluado_por"),
+]
+
+
 def iniciar():
-    """gbrain init local (PGLite, sin embeddings) en GBRAIN_HOME, una sola vez; activa las líneas de relación."""
-    GBRAIN_HOME.mkdir(parents=True, exist_ok=True)
-    if (GBRAIN_HOME / ".gbrain" / "config.json").exists():
-        return
-    args = ["init", "--pglite", "--non-interactive"]
-    if not os.environ.get("CEREBRO_EMBED"):
-        args.append("--no-embedding")
-    gbrain(*args)
-    # «- emitido_por [[organismos/x]]» como arista tipada; los verbos son propios de este cerebro.
-    gbrain("config", "set", "line_grammar.enabled", "true")
-    gbrain("config", "set", "line_grammar.allow_undeclared_types", "true")
+    """gbrain init local (PGLite, sin embeddings) en GBRAIN_HOME una sola vez, y el esquema «seia».
+
+    --db-only: la fuente de verdad es el Markdown de salida/cerebro, así que gbrain no necesita su propia carpeta de
+    contenido (además se niega a crearla dentro de un repositorio git). La marca se escribe solo si todo terminó, para
+    que un init fallido a medias (que igual deja config.json) se repita con --force."""
+    marca = GBRAIN_HOME / ".cerebro-iniciado"
+    if not marca.exists():
+        GBRAIN_HOME.mkdir(parents=True, exist_ok=True)
+        args = ["init", "--pglite", "--non-interactive", "--db-only"]
+        if not os.environ.get("CEREBRO_EMBED"):
+            args.append("--no-embedding")
+        if (GBRAIN_HOME / ".gbrain" / "config.json").exists():
+            args.append("--force")
+        gbrain(*args)
+        # «- emitido_por [[organismos/x]]» como arista tipada (los verbos los declara esquema()).
+        gbrain("config", "set", "line_grammar.enabled", "true")
+        marca.write_text(datetime.now().isoformat(timespec="seconds") + "\n", encoding="utf8")
+    esquema()
+
+
+def esquema():
+    """Pack «seia» (fork de gbrain-base-v2) con los tipos y verbos del cerebro. Idempotente: agrega solo lo que falta.
+    Sin esto el lint de dream marca cada página como type-undeclared y los verbos no se validan contra los tipos."""
+    home = GBRAIN_HOME / ".gbrain"
+    archivo = home / "schema-packs" / PACK / "pack.json"
+    if not archivo.exists():
+        gbrain("schema", "fork", "gbrain-base-v2", PACK)
+    config = json.loads((home / "config.json").read_text(encoding="utf8"))
+    if config.get("schema_pack") != PACK:
+        gbrain("schema", "use", PACK)
+    pack = json.loads(archivo.read_text(encoding="utf8"))
+    tipos = {t.get("name") for t in pack.get("page_types", [])}
+    verbos = {v.get("name") for v in pack.get("link_types", [])}
+    for tipo, primitiva, prefijo, extra in TIPOS:
+        if tipo not in tipos:
+            gbrain("schema", "add-type", tipo, "--primitive", primitiva, "--prefix", prefijo, *extra)
+    for verbo, desde, hacia, inverso in VERBOS:
+        if verbo not in verbos:
+            gbrain("schema", "add-link-type", verbo, "--page-type", desde, "--target-type", hacia,
+                   *(["--inverse", inverso] if inverso else []))
 
 
 def importar():

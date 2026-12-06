@@ -79,6 +79,7 @@ def test_generar_escribe_paginas_con_enlaces_que_resuelven(datos):
     doc = (datos / "documentos" / "111" / "r1-obs-conaf.md").read_text(encoding="utf8")
     assert doc.startswith("---\ntype: \"documento\"")
     assert '"fecha": ' not in doc and 'fecha: "2020-08-03"' in doc
+    assert 'date: "2020-08-03"' in doc  # gbrain lint exige una fecha en el frontmatter (missing-created)
     assert 'ocr: "inkling"' in doc and "paginas: 2" in doc
     assert "- pertenece_a [[proyectos/111]]" in doc and "- emitido_por [[organismos/conaf]]" in doc
     anexo = (datos / "documentos" / "111" / "r1-obs-conaf-anexo1.md").read_text(encoding="utf8")
@@ -87,11 +88,23 @@ def test_generar_escribe_paginas_con_enlaces_que_resuelven(datos):
     assert "- evaluado_por [[organismos/conaf]]" in proyecto and "- evaluado_por [[organismos/sea]]" in proyecto
     assert "organismos/dga" not in proyecto  # sin archivos descargados no hay pronunciamiento que enlazar
     assert "[[eia/111/00-cap-3-linea-de-base]]" in proyecto
+    assert 'date: "2020-03-03"' in proyecto
     organismo = (datos / "organismos" / "conaf.md").read_text(encoding="utf8")
+    assert 'date: "2020-08-03"' in organismo
+    for pagina in datos.rglob("*.md"):
+        assert re.search(r'^date: "\d{4}-\d{2}-\d{2}"$', pagina.read_text(encoding="utf8"), re.M), pagina
     assert "- se_pronuncio_en [[proyectos/111]]\n" in organismo  # la línea termina en el enlace: arista tipada
     paginas = {str(p.relative_to(datos).with_suffix("")) for p in datos.rglob("*.md")}
     destinos = {t for p in datos.rglob("*.md") for t in re.findall(r"\[\[([^\]|]+)\]\]", p.read_text(encoding="utf8"))}
     assert destinos <= paginas
+
+
+def test_expediente_sin_metadatos_toma_la_fecha_del_primer_documento(datos):
+    (cerebro.DATA / "meta" / "111" / "meta.json").write_text(json.dumps({"id_expediente": "111", "proyecto": ""}))
+    cerebro.generar(["111"])
+    proyecto = (datos / "proyectos" / "111.md").read_text(encoding="utf8")
+    assert 'date: "2020-08-03"' in proyecto
+    assert "Expediente SEIA 111.\n" in proyecto  # sin «de ,  ()» cuando faltan titular y región
 
 
 def test_generar_es_idempotente(datos):
@@ -111,6 +124,16 @@ open({str(log)!r}, "a").write(json.dumps({{"args": sys.argv[1:], "home": os.envi
 if sys.argv[1:3] == ["init", "--pglite"]:
     d = os.path.join(os.environ["GBRAIN_HOME"], ".gbrain"); os.makedirs(d, exist_ok=True)
     open(os.path.join(d, "config.json"), "w").write("{{}}")
+home = os.path.join(os.environ.get("GBRAIN_HOME", ""), ".gbrain")
+pack = os.path.join(home, "schema-packs", "seia", "pack.json")
+if sys.argv[1:3] == ["schema", "fork"]:
+    os.makedirs(os.path.dirname(pack), exist_ok=True)
+    json.dump({{"page_types": [], "link_types": []}}, open(pack, "w"))
+if sys.argv[1:3] == ["schema", "use"]:
+    json.dump({{"schema_pack": sys.argv[3]}}, open(os.path.join(home, "config.json"), "w"))
+if sys.argv[1:3] in (["schema", "add-type"], ["schema", "add-link-type"]):
+    d = json.load(open(pack)); d["page_types" if sys.argv[2] == "add-type" else "link_types"].append({{"name": sys.argv[3]}})
+    json.dump(d, open(pack, "w"))
 if sys.argv[1] == "dream":
     print(json.dumps({{"status": "ok", "phases": [{{"phase": "lint", "status": "ok", "summary": "0 issues"}}]}}))
 """, encoding="utf8")
@@ -125,9 +148,16 @@ def test_gbrain_init_import_y_dream_en_su_propio_home(datos, gbrain_falso, tmp_p
     assert cerebro.main(["111", "--gbrain"]) == 0  # segunda vez: no repite init
     llamadas = gbrain_falso()
     args = [c["args"] for c in llamadas]
-    assert args[0] == ["init", "--pglite", "--non-interactive", "--no-embedding"]
+    assert args[0] == ["init", "--pglite", "--non-interactive", "--db-only", "--no-embedding"]
     assert ["config", "set", "line_grammar.enabled", "true"] in args
-    assert ["config", "set", "line_grammar.allow_undeclared_types", "true"] in args
+    assert ["schema", "fork", "gbrain-base-v2", "seia"] in args and ["schema", "use", "seia"] in args
+    assert ["schema", "add-type", "organismo", "--primitive", "entity", "--prefix", "organismos/", "--expert"] in args
+    assert ["schema", "add-link-type", "evaluado_por", "--page-type", "proyecto", "--target-type", "organismo",
+            "--inverse", "se_pronuncio_en"] in args
+    # el esquema se arma una sola vez aunque iniciar() corra en cada llamada
+    assert sum(a[:2] == ["schema", "add-type"] for a in args) == len(cerebro.TIPOS)
+    assert sum(a[:2] == ["schema", "add-link-type"] for a in args) == len(cerebro.VERBOS)
+    assert args.index(["schema", "use", "seia"]) < args.index(["import", str(datos.resolve()), "--no-embed"])
     assert args.count(["import", str(datos.resolve()), "--no-embed"]) == 2
     assert ["dream", "--dir", str(datos.resolve()), "--json"] in args
     assert sum(a[0] == "init" for a in args) == 1
@@ -136,8 +166,17 @@ def test_gbrain_init_import_y_dream_en_su_propio_home(datos, gbrain_falso, tmp_p
     assert len(informes) == 1 and json.loads(informes[0].read_text())["status"] == "ok"
 
 
+def test_init_fallido_a_medias_se_repite_con_force(datos, gbrain_falso, tmp_path):
+    config = tmp_path / "gbrain" / ".gbrain" / "config.json"
+    config.parent.mkdir(parents=True)
+    config.write_text("{}")  # lo que deja un init que falló después de escribir la configuración
+    assert cerebro.main(["111", "--gbrain"]) == 0
+    assert gbrain_falso()[0]["args"][-1] == "--force"
+    assert (tmp_path / "gbrain" / ".cerebro-iniciado").exists()
+
+
 def test_sin_gbrain_genera_markdown_y_no_falla(datos, monkeypatch, capsys):
-    monkeypatch.setattr(cerebro.shutil, "which", lambda _: None)
+    monkeypatch.setattr(cerebro, "ejecutable", lambda: None)
     assert cerebro.main(["111", "--gbrain", "--dream"]) == 0
     assert cerebro.main(["dream"]) == 0
     assert (datos / "proyectos" / "111.md").exists()
