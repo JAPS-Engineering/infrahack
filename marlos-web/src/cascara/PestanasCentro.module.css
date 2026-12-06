@@ -6,4 +6,10 @@
 .deshabilitada { color: var(--tinta-3) !important; cursor: not-allowed !important; text-decoration: line-through; text-decoration-color: var(--linea-fuerte); }
 .cuenta { font-variant-numeric: tabular-nums; opacity: .85; margin-left: 5px; }
 .explica { margin-top: 6px; max-width: 280px; background: var(--superficie); border: 1px solid var(--linea-fuerte); border-radius: var(--r-1); padding: 6px 10px; font-size: var(--t-xs); color: var(--tinta-2); box-shadow: var(--sombra-1); }
+/* Mesa muy angosta (840): las pestañas no caben; se recorren con desplazamiento horizontal en vez de cortarse. */
+@container mesa (max-width: 440px) {
+  .contenedor { right: var(--e-4); }
+  .pestanas { overflow-x: auto; scrollbar-width: thin; }
+  .pestanas button { padding: 6px 10px; flex: none; white-space: nowrap; }
+}
 @media (max-width: 720px) { .contenedor { display: none; } }

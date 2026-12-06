@@ -21,7 +21,7 @@ export function HallazgosMapa({ mapa, cargando, midiendo }: Props) {
   const servicios = [...new Set(hs.map((h) => h.servicio))]
   const cuenta = (f: (h: HallazgoMapa) => boolean) => hs.filter(f).length
   const activo = mapa.activo?.id ?? null
-  const nAbiertos = cuenta((h) => h.abierto), nResueltos = hs.length - nAbiertos
+  const nAbiertos = cuenta((h) => h.estado === 'abierto'), nResueltos = cuenta((h) => h.estado === 'resuelto')
 
   useEffect(() => {
     if (activo) lista.current?.querySelector(`[data-hallazgo="${activo}"]`)?.scrollIntoView({ block: 'nearest' })

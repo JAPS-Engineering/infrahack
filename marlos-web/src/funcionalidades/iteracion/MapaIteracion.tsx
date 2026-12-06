@@ -6,6 +6,7 @@ import { TODAS_LAS_CAPAS } from '../mapa/contenido'
 import { cajaDeObjetos, type Derivada } from '../mapa/geometria'
 import { MapaArgos } from '../mapa/MapaArgos'
 import { cifra } from '../mapa/redaccion'
+import { EscalaIteracion } from './EscalaIteracion'
 import { useMezcla } from './useMezcla'
 import estilos from './PantallaIteracion.module.css'
 
@@ -15,7 +16,8 @@ const DESPLAZAR_MOVIL: [number, number] = [0, 0.08]
 
 interface Props { G: GeometriaArgos; D: Derivada; s: EstadoIteracion; animar: boolean; velocidad: number; movil: boolean }
 
-/** Mapa de la iteración: la versión que toca a la etapa, encuadrado en el objeto del último evento, con su cifra viva. */
+/** Mapa de la iteración: la versión que toca a la etapa, encuadrado en el objeto del último evento, con su cifra viva y
+    la escala gráfica de 100 m. */
 export function MapaIteracion({ G, D, s, animar, velocidad, movil }: Props) {
   const mezcla = useMezcla(s.aplicado, animar, 1300 / velocidad)
   const c10Abierta = Object.values(s.observaciones).some((o) => o.objetivos.includes('camino:adenda-10') && o.resueltaEn == null)
@@ -40,6 +42,7 @@ export function MapaIteracion({ G, D, s, animar, velocidad, movil }: Props) {
         <span className={estilos.titulo}><b>Mapa</b>{TITULO[s.etapa]}</span>
         {chip && <span className={clases(estilos.chip, chip.bien ? estilos.chipBien : estilos.chipMal)} role="status">{chip.cifra && <b>{chip.cifra}</b>}{chip.texto}</span>}
       </div>
+      <EscalaIteracion />
     </MapaArgos>
   )
 }

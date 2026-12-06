@@ -7,7 +7,7 @@ export const HONESTIDAD = {
   largo: 'Real: geometría y cifras. Simulado: ICSARA y respuestas del titular.',
   rotulo: 'Mapa de muestra.',
   corto: 'Mapa de muestra',
-  cabeza: 'Mapa de muestra. Real: geometría y cifras; simulado: ICSARA y respuestas',
+  cabeza: 'Mapa de muestra. Real: geometría y cifras; simulado: ICSARA y respuestas del titular',
   iteracion: 'Iteración de muestra. Real: geometría y cifras; simulado: ICSARA y respuestas',
   iteracionCorto: 'Iteración de muestra',
 }

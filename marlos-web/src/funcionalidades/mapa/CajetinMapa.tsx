@@ -28,16 +28,16 @@ function filas(G: GeometriaArgos, v: VersionMapa): { rotulo: string; filas: Fila
 }
 
 /** Carátula del plano: cifras de la versión desde R de Argos y, al pie, el rótulo de honestidad. */
-export function CajetinMapa({ G, v }: { G: GeometriaArgos; v: VersionMapa }) {
+export function CajetinMapa({ G, v, medir }: { G: GeometriaArgos; v: VersionMapa; medir?: (el: HTMLElement | null) => void }) {
   const { rotulo, filas: f } = filas(G, v)
   const titulo = VERSIONES[v]!.titulo
   return (
-    <section className={estilos.cajetin} aria-label={`Cifras de ${titulo}`}>
+    <section ref={medir} className={estilos.cajetin} aria-label={`Cifras de ${titulo}`}>
       <div className={estilos.cab}><span className={estilos.voz}>{titulo}</span><span className={estilos.rotulo}>{rotulo}</span></div>
       <dl>
         {f.map(([dt, dd, tono]) => <div key={dt}><dt>{dt}</dt><dd className={clases(tono && estilos[tono])}>{dd}</dd></div>)}
       </dl>
-      <p className={estilos.pie}><b>{HONESTIDAD.rotulo}</b> {HONESTIDAD.largo}</p>
+      <p className={estilos.pie}><b>{HONESTIDAD.rotulo}</b> <span className={estilos.largo}>{HONESTIDAD.largo}</span></p>
     </section>
   )
 }

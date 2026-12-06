@@ -22,6 +22,7 @@ import { Boton } from '../../ui'
 import { AccionesCorrida } from './AccionesCorrida'
 import { CentroCorrida } from './CentroCorrida'
 import { IzquierdaCorrida } from './IzquierdaCorrida'
+import { enfocarVistaNueva } from './enfocarContenido'
 import { aplicarEnEscena } from './escenaRevision'
 import { EstadoCorrida } from './EstadoCorrida'
 import { FranjaCorrida } from './FranjaCorrida'
@@ -73,12 +74,14 @@ export function PantallaCorrida({ ruta, navegar }: { ruta: RutaCorrida; navegar:
   // Mapa e Iteración no existen sin datos de Argos: la ruta cae al Grafo
   const sinArgos = !!proyecto && !conArgos && (vista === 'mapa' || vista === 'iteracion')
   useEffect(() => { if (sinArgos) ir({ vista: 'grafo' }, true) }, [sinArgos, ir])
+  // al cambiar de vista con un botón que se va, el foco pasa a la vista nueva (no a body)
+  const irEnfocando = useCallback((cambio: Partial<RutaCorrida>) => { ir(cambio); enfocarVistaNueva() }, [ir])
   const abrir = useCallback((x: Hallazgo, cita?: number) => {
     ir({ h: x.id }); lectura.abrirCita(x, cita ?? null); setMovilProblemas(false)
   }, [ir, lectura])
 
   if (!proyecto) return <PantallaEspera error={errorProyecto ?? datos.error} paso={4} />
-  if (vista === 'iteracion' && conArgos) return <PantallaIteracion argos={argos} seia={proyecto.seia_id} alVolver={() => ir({ vista: 'mapa' })} />
+  if (vista === 'iteracion' && conArgos) return <PantallaIteracion argos={argos} seia={proyecto.seia_id} alVolver={() => irEnfocando({ vista: 'mapa' })} />
   const final = esFinal(estado.estado)
   const ciego = !!(corrida?.ciego ?? proyecto.ciego)
   const nombreMotor = (estado.motor ?? corrida?.motor ?? 'motor').replace('claude', 'Claude').replace('codex', 'Codex')
@@ -100,8 +103,8 @@ export function PantallaCorrida({ ruta, navegar }: { ruta: RutaCorrida; navegar:
       <Cascara
         barra={<BarraSuperior paso={paso} nombre={proyecto.nombre} subtitulo={`Expediente ${proyecto.seia_id ?? 'subido'}${ciego ? ', a ciegas' : ''}${enMapa ? ', con mapa de muestra' : ''}`}
           estado={<EstadoCorrida estado={estado.estado} motor={nombreMotor} modo={modo} ritmo={ruta.ritmo} />}
-          acciones={enMapa ? <Boton onClick={() => ir({ vista: 'iteracion', h: null })}>Ver iteración</Boton>
-            : <AccionesCorrida p={p} c={c} estado={estado.estado} modo={modo} alReproducir={() => ir({ ritmo: 10, h: null })} />} />}
+          acciones={enMapa ? <Boton onClick={() => irEnfocando({ vista: 'iteracion', h: null })}>Ver iteración</Boton>
+            : <AccionesCorrida p={p} c={c} estado={estado.estado} modo={modo} alReproducir={() => irEnfocando({ ritmo: 10, h: null })} />} />}
         franja={<FranjaCorrida conexion={datos.conexion} modo={modo} ritmo={ruta.ritmo} final={final} fugas={estado.fugas}
           alVerFinal={() => ir({ ritmo: null })} />}
         movil={h && lectura.actual ? 'centro' : movilProblemas ? 'der' : 'centro'}

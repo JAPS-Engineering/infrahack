@@ -8,6 +8,8 @@
 .celdas > div:nth-child(odd):not(.ancho) { border-right: 1px solid var(--linea); }
 .celdas > div.ancho { grid-column: 1 / -1; }
 .celdas > div:last-child { border-bottom: 0; }
+/* la cifra de 22 px con interlínea 1,1 desborda ~4 px su caja: la última celda suma ese aire para no quedar a 5 px del filete */
+.celdas > div:last-child:has(.cifra) { padding-bottom: 11px; }
 .celdas dt { font-size: var(--t-2xs); color: var(--tinta-3); letter-spacing: .04em; text-transform: uppercase; font-weight: 700; }
 .celdas dd { margin: 1px 0 0; font-size: var(--t-s); font-weight: 500; overflow-wrap: anywhere; }
 .cifra { font-family: var(--f-voz); font-size: var(--t-cifra) !important; font-weight: 500; line-height: 1.1; font-variant-numeric: tabular-nums lining-nums; }

@@ -24,6 +24,10 @@ export interface PropsMapa {
   capas: Set<CapaId>
   caja: Caja
   desplazar?: [number, number]
+  /** Píxeles que tapan los controles arriba (pestañas y versión) y el cajetín abajo: en la mesa angosta el encuadre se
+      ajusta al alto libre entre ambos y se corre según el alto del cajetín. */
+  reservaArriba?: number
+  reservaAbajo?: number
   seleccion: string[] | null
   rotulos: OpcionesRotulos
   fallan: boolean
@@ -38,6 +42,9 @@ export interface PropsMapa {
   children?: ReactNode
 }
 
+/** Ancho de mesa bajo el cual el cajetín se compacta y la escala sube sobre el zoom (igual que el @container de los CSS). */
+const MESA_ANGOSTA = 700
+
 const PASO: Record<string, [number, number]> = { ArrowRight: [0.1, 0], ArrowLeft: [-0.1, 0], ArrowUp: [0, -0.1], ArrowDown: [0, 0.1] }
 
 export function MapaArgos(p: PropsMapa) {
@@ -47,7 +54,18 @@ export function MapaArgos(p: PropsMapa) {
   const id = useId().replace(/:/g, '')
   const ids = useMemo(() => ({ bosque: `${id}-b`, franja: `${id}-f` }), [id])
   const [zoom, setZoom] = useState({ f: 1, dx: 0, dy: 0 })
-  const base = useMemo(() => (w && h ? ajustarCaja(p.caja, w / h, p.desplazar) : null), [p.caja, p.desplazar, w, h])
+  // en la mesa ancha (1440) el encuadre es el de la lámina; las reservas solo corren el mapa en la mesa angosta
+  const angosta = w > 0 && w <= MESA_ANGOSTA
+  const arriba = angosta ? p.reservaArriba ?? 0 : 0, abajo = angosta ? p.reservaAbajo ?? 0 : 0
+  const base = useMemo((): Caja | null => {
+    if (!w || !h) return null
+    const libre = Math.max(h - arriba - abajo, h * 0.5)
+    const sobra = h - libre, alto = arriba + abajo
+    const sobre = alto ? (sobra * arriba) / alto : 0 // px sobre la zona libre
+    const [x, y, bw, bh] = ajustarCaja(p.caja, w / libre, p.desplazar)
+    const m = bh / libre // metros por px
+    return [x, y - sobre * m, bw, h * m]
+  }, [p.caja, p.desplazar, w, h, arriba, abajo])
   useEffect(() => { setZoom({ f: 1, dx: 0, dy: 0 }) }, [base])
   const objetivo = useMemo((): Caja | null => {
     if (!base) return null
@@ -101,7 +119,7 @@ export function MapaArgos(p: PropsMapa) {
       <p id={`${id}-ayuda`} className="sr">Más y menos hacen zoom, cero encuadra todo, las flechas desplazan el encuadre y Esc vuelve al encuadre del proyecto. Las cifras del mapa también están escritas en el cajetín y en las fichas.</p>
       {p.controles && (
         <>
-          <EscalaMapa k={k} />
+          <EscalaMapa k={k} maxPx={angosta ? 60 : 110} />
           <ControlesGrafo alAcercar={() => setZoom((z) => ({ ...z, f: Math.min(z.f * 1.3, 12) }))}
             alAlejar={() => setZoom((z) => ({ ...z, f: Math.max(z.f / 1.3, 0.25) }))} alEncuadrar={() => setZoom({ f: 1, dx: 0, dy: 0 })}
             etiqueta="Controles del mapa" textoEncuadrar="Encuadrar todo el proyecto" />

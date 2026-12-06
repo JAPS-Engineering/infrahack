@@ -1,5 +1,6 @@
 /* Aristas y rótulos del grafo de la evaluación: parte_de, remite_a, "exige" como la curva punteada de trata_tema,
    autoría en el color del organismo al 55 % y las observaciones (abierta, resuelta, recién resuelta). */
+import type { Caja, Lado } from '../grafo/etiquetas'
 import { grosor } from '../grafo/pintar'
 import { DUR_ARISTA, type AristaEscena, type NodoEscena, type PaletaEvaluacion } from './pintarEvaluacion'
 
@@ -54,29 +55,28 @@ export function pintarArista(ctx: CanvasRenderingContext2D, e: AristaEscena, k: 
   ctx.restore()
 }
 
-/** Rótulo de una observación ("N.º 8" a 62 % del recorrido; "N.º 9 resuelta" al medio). */
-export function rotuloArista(ctx: CanvasRenderingContext2D, e: AristaEscena, k: number, p: PaletaEvaluacion, escala: number): void {
+/** Ancla del rótulo de una observación: "N.º 8" a 62 % del recorrido; "N.º 9 resuelta" al medio, junto al sello. */
+export function anclaRotuloArista(e: AristaEscena, corrida = 0): { x: number; y: number; r: number } | null {
   const q = extremos(e)
-  if (!q || !e.texto) return
-  const f = e.estilo === 'abierta' ? 0.62 : 0.5
-  const x = q.x1 + (q.x2 - q.x1) * f + 9 / k, y = q.y1 + (q.y2 - q.y1) * f + 4 / k
-  ctx.save()
-  ctx.font = `700 ${(10.5 * escala) / k}px ${p.fuente}`; ctx.textAlign = 'left'; ctx.textBaseline = 'middle'
-  ctx.lineJoin = 'round'; ctx.lineWidth = 4 / k; ctx.strokeStyle = p.lienzo; ctx.strokeText(e.texto, x, y)
-  ctx.fillStyle = e.estilo === 'abierta' ? p.hallazgo : p.verificada; ctx.fillText(e.texto, x, y)
-  ctx.restore()
+  if (!q || !e.texto) return null
+  // `corrida`: si el lugar de siempre está tomado, el rótulo se corre a lo largo de su arista
+  const f = Math.min(Math.max((e.estilo === 'abierta' ? 0.62 : 0.5) + corrida, 0.2), 0.85)
+  return { x: q.x1 + (q.x2 - q.x1) * f, y: q.y1 + (q.y2 - q.y1) * f, r: e.estilo === 'abierta' ? 4 : 7.5 }
 }
 
-/** Etiqueta de un nodo con halo del color de la mesa; a la izquierda si el nodo está en el 15 % derecho. */
-export function rotuloNodo(ctx: CanvasRenderingContext2D, n: NodoEscena, k: number, p: PaletaEvaluacion, izquierda: boolean, escala: number): void {
-  if (n.forma === 'org') return
-  const doc = n.forma === 'doc' || n.forma === 'rca'
-  const separacion = (n.forma === 'compromiso' ? 14 : n.forma === 'rca' ? n.r + 7 : n.r) + 5 / k
+/** Fuente de un rótulo en píxeles de pantalla (se divide por k al pintar en unidades del grafo). */
+export function fuenteRotulo(tipo: 'arista' | 'doc' | 'nodo', escala: number, p: PaletaEvaluacion, k = 1): string {
+  const [peso, px] = tipo === 'arista' ? [700, 10.5] : tipo === 'doc' ? [700, 12.5] : [600, 11]
+  return `${peso} ${(px * escala) / k}px ${p.fuente}`
+}
+
+/** Pinta un rótulo ya ubicado (etiquetas.ts) en su caja, con halo del color de la mesa. */
+export function pintarRotulo(ctx: CanvasRenderingContext2D, texto: string, caja: Caja, lado: Lado, k: number, p: PaletaEvaluacion, fuente: string, color: string): void {
   ctx.save()
-  ctx.font = `${doc ? 700 : 600} ${((doc ? 12.5 : 11) * escala) / k}px ${p.fuente}`
-  ctx.textAlign = izquierda ? 'right' : 'left'; ctx.textBaseline = 'middle'
-  const x = (n.x ?? 0) + (izquierda ? -1 : 1) * separacion, y = n.y ?? 0
-  ctx.lineJoin = 'round'; ctx.lineWidth = 4 / k; ctx.strokeStyle = p.lienzo; ctx.strokeText(n.etiqueta, x, y)
-  ctx.fillStyle = n.forma === 'norma' ? p.tinta2 : p.tinta; ctx.fillText(n.etiqueta, x, y)
+  ctx.font = fuente; ctx.textBaseline = 'middle'
+  ctx.textAlign = lado === 'der' ? 'left' : lado === 'izq' ? 'right' : 'center'
+  const x = lado === 'der' ? caja.x0 : lado === 'izq' ? caja.x1 : (caja.x0 + caja.x1) / 2, y = (caja.y0 + caja.y1) / 2
+  ctx.lineJoin = 'round'; ctx.lineWidth = 4 / k; ctx.strokeStyle = p.lienzo; ctx.strokeText(texto, x, y)
+  ctx.fillStyle = color; ctx.fillText(texto, x, y)
   ctx.restore()
 }

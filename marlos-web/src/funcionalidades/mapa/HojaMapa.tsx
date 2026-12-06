@@ -12,7 +12,7 @@ export function HojaMapa({ h, alAbrir }: { h: HallazgoMapa; alAbrir: () => void 
     <HojaInferior>
       <button type="button" className={estilos.boton} onClick={alAbrir} aria-label={`Hallazgo elegido: ${h.servicio}, ${h.regla}. ${linea} Ver los hallazgos del mapa`}>
         <span className={estilos.meta}><Gravedad valor={h.severidad} /><PuntoOrganismo entidad={h.servicio} /><span className={estilos.regla}>{h.regla}</span>
-          <EstadoHallazgo abierto={h.abierto} nota={h.abierto ? null : 'Resuelto'} /></span>
+          <EstadoHallazgo estado={h.estado} nota={h.estado === 'resuelto' ? 'Resuelto' : h.nota} /></span>
         <span className={estilos.obs}>{linea}</span>
       </button>
       {h.medida && <MedidaHallazgo m={h.medida} />}

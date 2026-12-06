@@ -8,5 +8,7 @@
 @keyframes fundir { from { opacity: 0; } }
 .escala { position: absolute; right: 64px; bottom: var(--e-4); z-index: 3; display: flex; align-items: center; gap: 10px; font-size: var(--t-xs); color: var(--tinta-2); background: color-mix(in srgb, var(--panel) 90%, transparent); border: 1px solid var(--linea); border-radius: var(--r-1); padding: 5px 10px; }
 .escala i { display: block; height: 6px; border: 1.5px solid var(--tinta); border-top: 0; }
+/* Mesa angosta: la escala sube sobre los botones de zoom para no tocar el cajetín. */
+@container mesa (max-width: 700px) { .escala { right: var(--e-4); bottom: calc(var(--e-4) + 124px); } }
 @media (prefers-reduced-motion: reduce) { .version { animation: none; } }
 @media (max-width: 720px) { .escala { display: none; } }

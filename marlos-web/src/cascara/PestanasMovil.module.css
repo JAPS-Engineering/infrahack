@@ -6,7 +6,7 @@
   .barra button[aria-selected='true'] { color: var(--tinta); font-weight: 700; }
   .barra button[aria-selected='true']::before { content: ""; position: absolute; top: -1px; left: 28%; right: 28%; height: 3px; background: var(--tinta); border-radius: 0 0 2px 2px; }
 }
-.globo, .globoLate { position: absolute; top: 8px; left: calc(50% + 10px); background: var(--hallazgo); color: var(--sobre-hallazgo); font-size: 10.5px; font-weight: 700; border-radius: 9px; padding: 0 6px; line-height: 17px; font-variant-numeric: tabular-nums; }
+.globo, .globoLate { position: absolute; top: 8px; left: calc(50% + 10px); background: var(--hallazgo); color: var(--sobre-hallazgo); font-size: 11px; font-weight: 700; border-radius: 9px; padding: 0 6px; line-height: 18px; font-variant-numeric: tabular-nums; }
 .globoLate { animation: latir 300ms var(--curva-salida); }
 @keyframes latir { 50% { transform: scale(1.15); } }
 @media (prefers-reduced-motion: reduce) { .globoLate { animation: none; } }

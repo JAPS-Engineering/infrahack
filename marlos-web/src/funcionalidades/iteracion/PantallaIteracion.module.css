@@ -16,6 +16,8 @@
 .chipMal { border-color: var(--hallazgo); }
 .chipMal b { color: var(--hallazgo); }
 .muestraBarra { max-width: 520px; }
+/* la escala de MapaArgos deja 64 px para los controles de zoom, que la iteración no lleva: se corre a 16 px del borde */
+.escala { position: absolute; inset: 0 -48px 0 0; pointer-events: none; }
 .muestraMovil { display: none !important; }
 .tira { display: none; }
 .quien { display: inline-flex; gap: 6px; align-items: center; font-size: 11.5px; font-weight: 700; color: var(--tinta); }

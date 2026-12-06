@@ -4,7 +4,10 @@
 .sinDerecha { grid-template-columns: var(--ancho-izq) minmax(0, 1fr); }
 .izq { border-right: 1px solid var(--linea); overflow: auto; padding: var(--e-5) var(--e-5) var(--e-6); min-height: 0; }
 .der { border-left: 1px solid var(--linea); overflow: hidden; display: flex; flex-direction: column; min-height: 0; }
-.centro { position: relative; background: var(--lienzo); min-width: 0; min-height: 0; overflow: hidden; }
+/* La mesa es contenedor: los controles flotantes del centro se acomodan a su ancho, no al de la ventana. */
+.centro { position: relative; background: var(--lienzo); min-width: 0; min-height: 0; overflow: hidden; container: mesa / inline-size; }
+/* main recibe el foco al cambiar de vista (tabindex -1): sin anillo sobre toda la mesa. */
+:global(main[tabindex='-1']:focus) { outline: none; }
 .cuadricula { background-image: radial-gradient(var(--punto) 1px, transparent 1.2px); background-size: 22px 22px; }
 
 @media (max-width: 1100px) {

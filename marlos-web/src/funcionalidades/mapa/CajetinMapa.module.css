@@ -9,4 +9,18 @@
 .bien { color: var(--verificada); }
 .pie { padding: 7px 12px 8px; font-size: 11.5px; color: var(--tinta-2); background: var(--hundido); line-height: 1.35; }
 .pie b { color: var(--tinta); }
+/* Mesa angosta: cajetín compacto de 220 con las dos primeras cifras y el rótulo de muestra; bajo 300, sin cajetín
+   (como en 390) y el rótulo "Mapa de muestra" va solo. */
+@container mesa (max-width: 700px) {
+  .cajetin { width: 220px; }
+  .cab { padding: 6px 10px 5px; }
+  .voz { font-size: 15px; }
+  .cab .rotulo { display: none; }
+  .cajetin dl > div { grid-template-columns: 1fr; gap: 0; padding: 5px 10px; font-size: var(--t-xs); }
+  .cajetin dl > div:nth-child(n + 3) { display: none; }
+  .cajetin dd { font-size: 15px; }
+  .pie { padding: 5px 10px 6px; }
+  .largo { display: none; }
+}
+@container mesa (max-width: 300px) { .cajetin { display: none; } }
 @media (max-width: 720px) { .cajetin { display: none; } }
