@@ -20,7 +20,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
-from extraer_api import cargar_env, llamar  # noqa: E402
+from extraer_api import cargar_env  # noqa: E402
 
 PROMPT = """Eres analista de evaluación ambiental en Chile (SEIA). Recibes observaciones reales que la entidad
 «{ent}» hizo en ICSARA de {np} proyectos distintos. Cada línea: id | sector | componente | gravedad | pregunta.
@@ -95,9 +95,9 @@ Responde SOLO un JSON (sin ```):
 
 
 def pedir_json(prompt, max_tokens=80_000, intentos=3):
+    from evaluador.llm import texto
     for k in range(intentos):
-        d, _ = llamar([{"role": "user", "content": prompt}], max_tokens)
-        txt = d["choices"][0]["message"].get("content") or ""
+        txt = texto(prompt if k == 0 else f"{prompt}\n\n(Intento {k + 1}: responde SOLO JSON válido.)", max_tokens)
         try:
             return json.loads(txt[txt.find("{"): txt.rfind("}") + 1])
         except json.JSONDecodeError:
@@ -194,9 +194,11 @@ def main():
     ap.add_argument("--salida", default="perfiles")
     ap.add_argument("--min-obs", type=int, default=15)
     ap.add_argument("--max-items", type=int, default=30)
+    ap.add_argument("--excluir", action="append", default=[], help="expediente a dejar fuera (validación sin fuga)")
     ap.add_argument("entidades", nargs="*")
     a = ap.parse_args()
     filas = list(csv.DictReader(open(ROOT / "salida" / a.conjunto / "observaciones.csv", encoding="utf8")))
+    filas = [f for f in filas if f["id_expediente"] not in set(a.excluir)]
     proyectos = {f["id_expediente"] for f in filas}
     filas = [f for f in filas if not f["repetida"]]
     for f in filas:

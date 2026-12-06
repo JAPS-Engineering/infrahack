@@ -118,6 +118,15 @@ wheels = [
 ]
 
 [[package]]
+name = "defusedxml"
+version = "0.7.1"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/0f/d5/c66da9b79e5bdb124974bfe172b4daf3c984ebd9c2a06e2b8a4dc7331c72/defusedxml-0.7.1.tar.gz", hash = "sha256:1bb3032db185915b62d7c6209c5a8792be6a32ab2fedacc84e01b52c51aa3e69", size = 75520, upload-time = "2021-03-08T10:59:26.269Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/07/6c/aa3f2f849e01cb6a001cd8554a88d4c77c5c1a31c95bdf1cf9301e6d9ef4/defusedxml-0.7.1-py2.py3-none-any.whl", hash = "sha256:a352e7e428770286cc899e2542b6cdaedb2b4953ff269a210103ec58f6198a61", size = 25604, upload-time = "2021-03-08T10:59:24.45Z" },
+]
+
+[[package]]
 name = "dill"
 version = "0.4.1"
 source = { registry = "https://pypi.org/simple" }
@@ -203,10 +212,12 @@ name = "infrahack"
 version = "0.2.0"
 source = { virtual = "." }
 dependencies = [
+    { name = "defusedxml" },
     { name = "networkx" },
     { name = "numpy" },
     { name = "openpyxl" },
     { name = "pyproj" },
+    { name = "pyshp" },
     { name = "salib" },
     { name = "scipy" },
     { name = "shapely" },
@@ -221,10 +232,12 @@ dev = [
 
 [package.metadata]
 requires-dist = [
+    { name = "defusedxml", specifier = ">=0.7.1" },
     { name = "networkx", specifier = ">=3.3" },
     { name = "numpy", specifier = ">=2" },
     { name = "openpyxl", specifier = ">=3.1" },
     { name = "pyproj", specifier = ">=3.6" },
+    { name = "pyshp", specifier = ">=3.1.11" },
     { name = "salib", specifier = ">=1.5" },
     { name = "scipy", specifier = ">=1.13" },
     { name = "shapely", specifier = ">=2.0" },
@@ -787,6 +800,15 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/e1/1b/244c7b710031ada80f27e579ec20d28a2285dfc318fed0339866b1047f12/pyright-1.1.414.tar.gz", hash = "sha256:523c0a97c60da6333234955c277730c9cf4f5bd6d5399e7b7d2b0fc5d3599524", size = 4154638, upload-time = "2026-09-10T12:26:53.181Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/d7/ba/18b6e682ead424ad24bcc134339ae5d1b931cd9ae260540592a058a91279/pyright-1.1.414-py3-none-any.whl", hash = "sha256:2a6b4b3298c9eec174c5ed83bd338de6eee82df2992f3e1930e6199d381be36f", size = 6225049, upload-time = "2026-09-10T12:26:51.427Z" },
+]
+
+[[package]]
+name = "pyshp"
+version = "3.1.11"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/ca/45/aad73599be35183c402d72a104c22347dc9005210556914d8f1b0b60bfb8/pyshp-3.1.11.tar.gz", hash = "sha256:0af49e3eb51479567b9ca47bcf65a914cda6bf2883807f9e38c4e73af974c164", size = 2274449, upload-time = "2026-12-01T19:02:23.165Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/ab/a9/5c05f15802f9d0d15718cd92b3ac2c108ea29bf9b372c599a62989dfcac5/pyshp-3.1.11-py3-none-any.whl", hash = "sha256:0271689ce4921d076ba01973b9a2838bcdbeafb8cb329049cc394d7207bae636", size = 77211, upload-time = "2026-12-01T19:02:21.774Z" },
 ]
 
 [[package]]

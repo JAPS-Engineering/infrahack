@@ -18,3 +18,7 @@ __pycache__/
 # Secretos y registros locales
 .env
 .japs-registro-pendiente.json
+data/eia/*/*/pdf/
+data/eia/*/*/zip/
+data/eia/*/*/capas/
+salida/cache_llm/

@@ -17,7 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
-from extraer_api import cargar_env, llamar  # noqa: E402
+from extraer_api import cargar_env  # noqa: E402
 from perfiles import norm_ent  # noqa: E402
 
 TROZO = 80_000
@@ -60,10 +60,11 @@ def json_de(d):
 
 def pedir(prompt, max_tokens, intentos=3):
     """Llama y parsea JSON; reintenta si el modelo devuelve JSON inválido."""
+    from evaluador.llm import texto
     for k in range(intentos):
-        d, _ = llamar([{"role": "user", "content": prompt}], max_tokens)
+        t = texto(prompt if k == 0 else f"{prompt}\n\n(Intento {k + 1}: responde SOLO JSON válido.)", max_tokens)
         try:
-            return json_de(d)
+            return json.loads(t[t.find("{"): t.rfind("}") + 1])
         except json.JSONDecodeError:
             print(f"  JSON inválido, reintento {k + 1}", file=sys.stderr, flush=True)
     return {}

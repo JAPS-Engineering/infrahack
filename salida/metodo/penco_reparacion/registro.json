@@ -1,0 +1,2082 @@
+{
+ "O0017": {
+  "obra": {
+   "id": "O0017",
+   "capa": "Accesos existentes para acceder al proyecto/Tramo referencial R152 desde donde se accede al proyecto",
+   "nombre": "Tramo referencial Ruta 152",
+   "fija": true
+  },
+  "grafo": {
+   "alcance": {
+    "B05": 1,
+    "RED": 1,
+    "O0026": 1,
+    "O0031": 1,
+    "O0032": 1,
+    "O0033": 1,
+    "O0019": 2,
+    "O0047": 2,
+    "O1050": 2,
+    "O0034": 2
+   },
+   "conflictos": [
+    "B05"
+   ],
+   "contactos_fijos": [
+    "O0026",
+    "O0031",
+    "O0032",
+    "O0033"
+   ]
+  },
+  "manijas": [
+   {
+    "id": "M01",
+    "x": 680687.9768417928,
+    "y": 5929867.665082436,
+    "distancia": 23.72
+   },
+   {
+    "id": "M02",
+    "x": 680704.3189922142,
+    "y": 5929848.748409967,
+    "distancia": 4.18
+   },
+   {
+    "id": "M03",
+    "x": 680721.131628043,
+    "y": 5929830.25155805,
+    "distancia": 4.33
+   },
+   {
+    "id": "M04",
+    "x": 680738.9448829744,
+    "y": 5929812.729154642,
+    "distancia": 3.67
+   },
+   {
+    "id": "M05",
+    "x": 680758.3641291364,
+    "y": 5929796.997299443,
+    "distancia": 3.44
+   },
+   {
+    "id": "M06",
+    "x": 680779.2782347936,
+    "y": 5929783.325399661,
+    "distancia": 3.52
+   },
+   {
+    "id": "M07",
+    "x": 680801.4976674813,
+    "y": 5929771.904984095,
+    "distancia": 5.11
+   },
+   {
+    "id": "M08",
+    "x": 680824.6521669718,
+    "y": 5929762.505565897,
+    "distancia": 15.01
+   },
+   {
+    "id": "M09",
+    "x": 680848.6768255323,
+    "y": 5929755.7059408715,
+    "distancia": 36.61
+   }
+  ],
+  "iteraciones": [
+   {
+    "iteracion": 1,
+    "resultados": [
+     {
+      "regla": "CONAF-01",
+      "estado": "falla",
+      "s": -0.888328,
+      "valor": 3.35,
+      "umbral": 30.0,
+      "detalle": "distancia mínima al bosque de preservación 3.4 m",
+      "fuentes": []
+     },
+     {
+      "regla": "FORMA-01",
+      "estado": "cumple",
+      "s": null,
+      "valor": 16.1,
+      "umbral": 16.1,
+      "detalle": "polígono válido, ancho y superficie conservados",
+      "fuentes": []
+     },
+     {
+      "regla": "TOPO-01",
+      "estado": "cumple",
+      "s": null,
+      "valor": 42.8,
+      "umbral": 42.8,
+      "detalle": "no se superpone con otras obras más que el original",
+      "fuentes": []
+     },
+     {
+      "regla": "DGA-03",
+      "estado": "falla",
+      "s": null,
+      "valor": true,
+      "umbral": null,
+      "detalle": "intercepta línea de flujo sin atravieso",
+      "fuentes": []
+     }
+    ],
+    "operaciones": []
+   }
+  ],
+  "estado_final": "requiere decisión del diseñador: obra existente fija (no se puede mover)",
+  "H_total_m": 0.0,
+  "adenda_real": {
+   "distancia_al_camino_EIA_m": 0.0,
+   "distancia_bosque_m": 221.2,
+   "cruza_red": false
+  }
+ },
+ "O0018": {
+  "obra": {
+   "id": "O0018",
+   "capa": "Caminos internos/Área de Intervención Caminos Mineros",
+   "nombre": "Caminos Existentes Sin Intervención",
+   "fija": true
+  },
+  "grafo": {
+   "alcance": {
+    "B04": 1,
+    "B08": 1,
+    "B09": 1,
+    "O0019": 1,
+    "O0021": 1,
+    "RED": 2,
+    "O0026": 2,
+    "O0049": 2,
+    "O0027": 2
+   },
+   "conflictos": [
+    "B04",
+    "B08",
+    "B09"
+   ],
+   "contactos_fijos": [
+    "O0019",
+    "O0021"
+   ]
+  },
+  "manijas": [
+   {
+    "id": "M01",
+    "x": 680930.7711999217,
+    "y": 5929140.801600004,
+    "distancia": 5.02
+   },
+   {
+    "id": "M02",
+    "x": 680922.1451626329,
+    "y": 5929186.2645519795,
+    "distancia": 2.46
+   },
+   {
+    "id": "M03",
+    "x": 680913.2118326332,
+    "y": 5929209.496995148,
+    "distancia": 7.68
+   },
+   {
+    "id": "M04",
+    "x": 680896.3293343614,
+    "y": 5929227.71169917,
+    "distancia": 7.87
+   },
+   {
+    "id": "M05",
+    "x": 680921.4770845105,
+    "y": 5929161.840115932,
+    "distancia": 1.97
+   }
+  ],
+  "iteraciones": [
+   {
+    "iteracion": 1,
+    "resultados": [
+     {
+      "regla": "CONAF-01",
+      "estado": "falla",
+      "s": -0.995753,
+      "valor": 0.13,
+      "umbral": 30.0,
+      "detalle": "distancia mínima al bosque de preservación 0.1 m",
+      "fuentes": []
+     },
+     {
+      "regla": "FORMA-01",
+      "estado": "cumple",
+      "s": null,
+      "valor": 6.51,
+      "umbral": 6.51,
+      "detalle": "polígono válido, ancho y superficie conservados",
+      "fuentes": []
+     },
+     {
+      "regla": "TOPO-01",
+      "estado": "cumple",
+      "s": null,
+      "valor": 0.0,
+      "umbral": 0.0,
+      "detalle": "no se superpone con otras obras más que el original",
+      "fuentes": []
+     },
+     {
+      "regla": "DGA-03",
+      "estado": "cumple",
+      "s": null,
+      "valor": false,
+      "umbral": null,
+      "detalle": "intercepta línea de flujo: no",
+      "fuentes": []
+     }
+    ],
+    "operaciones": []
+   }
+  ],
+  "estado_final": "requiere decisión del diseñador: obra existente fija (no se puede mover)",
+  "H_total_m": 0.0,
+  "adenda_real": {
+   "distancia_al_camino_EIA_m": 170.9,
+   "distancia_bosque_m": 14.2,
+   "cruza_red": true
+  }
+ },
+ "O0019": {
+  "obra": {
+   "id": "O0019",
+   "capa": "Caminos internos/Área de Intervención Caminos Mineros",
+   "nombre": "Caminos Existentes con Ampliación",
+   "fija": false
+  },
+  "grafo": {
+   "alcance": {
+    "B09": 1,
+    "RED": 1,
+    "O0018": 1,
+    "O0026": 1,
+    "O0049": 1,
+    "B04": 2,
+    "B08": 2,
+    "O0021": 2,
+    "O0017": 2,
+    "O0031": 2,
+    "O0047": 2,
+    "O0050": 2
+   },
+   "conflictos": [
+    "B09"
+   ],
+   "contactos_fijos": [
+    "O0018",
+    "O0026",
+    "O0049"
+   ]
+  },
+  "manijas": [
+   {
+    "id": "M01",
+    "x": 680968.6137365977,
+    "y": 5929113.15394045,
+    "distancia": 28.33
+   },
+   {
+    "id": "M02",
+    "x": 680946.5544185747,
+    "y": 5929121.257307064,
+    "distancia": 15.43
+   },
+   {
+    "id": "M03",
+    "x": 680934.3194984033,
+    "y": 5929141.385691747,
+    "distancia": 8.6
+   },
+   {
+    "id": "M04",
+    "x": 680991.9541291451,
+    "y": 5929100.670940087,
+    "distancia": 43.84
+   }
+  ],
+  "iteraciones": [
+   {
+    "iteracion": 1,
+    "resultados": [
+     {
+      "regla": "CONAF-01",
+      "estado": "falla",
+      "s": -0.995871,
+      "valor": 0.12,
+      "umbral": 30.0,
+      "detalle": "distancia mínima al bosque de preservación 0.1 m",
+      "fuentes": []
+     },
+     {
+      "regla": "FORMA-01",
+      "estado": "cumple",
+      "s": null,
+      "valor": 21.4,
+      "umbral": 21.4,
+      "detalle": "polígono válido, ancho y superficie conservados",
+      "fuentes": []
+     },
+     {
+      "regla": "TOPO-01",
+      "estado": "cumple",
+      "s": null,
+      "valor": 0.0,
+      "umbral": 0.0,
+      "detalle": "no se superpone con otras obras más que el original",
+      "fuentes": []
+     },
+     {
+      "regla": "DGA-03",
+      "estado": "falla",
+      "s": null,
+      "valor": true,
+      "umbral": null,
+      "detalle": "intercepta línea de flujo sin atravieso",
+      "fuentes": []
+     }
+    ],
+    "operaciones": []
+   }
+  ],
+  "estado_final": "requiere decisión del diseñador: conflicto de topología: el empalme con O0018 Caminos Existentes Sin Intervención, O0026 Caminos Proyectados, O0049 Caminos Proyectados está a 0.1 m del bosque; ningún desvío que conserve el empalme cumple CONAF-01 (cambiar alcance o reubicar el empalme)",
+  "H_total_m": 0.0,
+  "adenda_real": {
+   "distancia_al_camino_EIA_m": 8.1,
+   "distancia_bosque_m": 14.2,
+   "cruza_red": true
+  }
+ },
+ "O0020": {
+  "obra": {
+   "id": "O0020",
+   "capa": "Caminos internos/Área de Intervención Caminos Mineros",
+   "nombre": "Caminos Existentes con Ampliación",
+   "fija": false
+  },
+  "grafo": {
+   "alcance": {
+    "B09": 1,
+    "RED": 1,
+    "O0016": 1,
+    "O0022": 1,
+    "O0025": 1,
+    "O0027": 1,
+    "O0028": 2,
+    "O1102": 2,
+    "O1028": 2,
+    "O0021": 2
+   },
+   "conflictos": [
+    "B09"
+   ],
+   "contactos_fijos": [
+    "O0016",
+    "O0022",
+    "O0025",
+    "O0027"
+   ]
+  },
+  "manijas": [
+   {
+    "id": "M01",
+    "x": 680488.3011021232,
+    "y": 5928994.130675437,
+    "distancia": 37.3
+   },
+   {
+    "id": "M02",
+    "x": 680484.8866638943,
+    "y": 5928969.365384129,
+    "distancia": 34.29
+   },
+   {
+    "id": "M03",
+    "x": 680480.3259092781,
+    "y": 5928944.796505811,
+    "distancia": 41.21
+   },
+   {
+    "id": "M04",
+    "x": 680490.722759743,
+    "y": 5928910.489684799,
+    "distancia": 37.03
+   },
+   {
+    "id": "M05",
+    "x": 680507.2521905696,
+    "y": 5929007.07983034,
+    "distancia": 27.91
+   },
+   {
+    "id": "M06",
+    "x": 680513.3411663385,
+    "y": 5929031.250248659,
+    "distancia": 33.34
+   }
+  ],
+  "iteraciones": [
+   {
+    "iteracion": 1,
+    "resultados": [
+     {
+      "regla": "CONAF-01",
+      "estado": "falla",
+      "s": -0.468563,
+      "valor": 15.94,
+      "umbral": 30.0,
+      "detalle": "distancia mínima al bosque de preservación 15.9 m",
+      "fuentes": []
+     },
+     {
+      "regla": "FORMA-01",
+      "estado": "cumple",
+      "s": null,
+      "valor": 24.1,
+      "umbral": 24.1,
+      "detalle": "polígono válido, ancho y superficie conservados",
+      "fuentes": []
+     },
+     {
+      "regla": "TOPO-01",
+      "estado": "cumple",
+      "s": null,
+      "valor": 0.2,
+      "umbral": 0.2,
+      "detalle": "no se superpone con otras obras más que el original",
+      "fuentes": []
+     },
+     {
+      "regla": "DGA-03",
+      "estado": "falla",
+      "s": null,
+      "valor": true,
+      "umbral": null,
+      "detalle": "intercepta línea de flujo sin atravieso",
+      "fuentes": []
+     }
+    ],
+    "operaciones": [
+     {
+      "operacion": {
+       "nombre": "A",
+       "tipo": "desplazar",
+       "descripcion": "Desviar el trazado el mínimo posible para sacarlo de la franja de protección del bosque nativo de preservación, sin tocar los empalmes con caminos existentes ni la planta. No se modifica el bosque de la línea de base: reducirlo solo valdría con parcelas y muestreo nuevos.",
+       "evitar_capa": "bosque",
+       "parametros": {
+        "desplazamiento": "minimo",
+        "mantener_empalmes_caminos_existentes": true,
+        "mantener_planta": true,
+        "modificar_linea_base_bosque": false
+       },
+       "origen": "llm"
+      },
+      "morris_evaluaciones": 390,
+      "morris": [
+       {
+        "variable": "M02_dx",
+        "mu": -0.4528753897099754,
+        "mu_star": 0.4528753897099754,
+        "sigma": 0.30422331647743756
+       },
+       {
+        "variable": "M05_dx",
+        "mu": -0.4123337696882913,
+        "mu_star": 0.4123337696882913,
+        "sigma": 0.2737131457519421
+       },
+       {
+        "variable": "M03_dx",
+        "mu": -0.40928853760019046,
+        "mu_star": 0.40928853760019046,
+        "sigma": 0.358078991189339
+       },
+       {
+        "variable": "M01_dx",
+        "mu": -0.3559271688120228,
+        "mu_star": 0.3559271688120228,
+        "sigma": 0.2238129142517873
+       },
+       {
+        "variable": "M04_dx",
+        "mu": -0.20025751805113928,
+        "mu_star": 0.20025751805113928,
+        "sigma": 0.27280747281286355
+       },
+       {
+        "variable": "M06_dy",
+        "mu": 0.19515978882221166,
+        "mu_star": 0.19809004033465344,
+        "sigma": 0.2953099906270895
+       },
+       {
+        "variable": "M06_dx",
+        "mu": -0.15549678553342536,
+        "mu_star": 0.15549678553342536,
+        "sigma": 0.24311184100247532
+       },
+       {
+        "variable": "M01_dy",
+        "mu": 0.1120327496452362,
+        "mu_star": 0.11964793302191118,
+        "sigma": 0.13029979812537287
+       }
+      ],
+      "variables_descartadas": [],
+      "probados": 60,
+      "validos": 15,
+      "etapas": [
+       {
+        "cota_m": 15,
+        "probados": 30,
+        "validos": 0
+       },
+       {
+        "cota_m": 30,
+        "probados": 30,
+        "validos": 15
+       }
+      ],
+      "resultado": "aplicada",
+      "H_m": 46.74,
+      "desplazamiento_manijas_m": {
+       "M01": 20.8,
+       "M02": 22.9,
+       "M03": 23.1,
+       "M04": 21.8,
+       "M05": 7.7,
+       "M06": 12.6
+      },
+      "distancia_bosque_m": 30.62
+     }
+    ]
+   },
+   {
+    "iteracion": 2,
+    "resultados": [
+     {
+      "regla": "CONAF-01",
+      "estado": "cumple",
+      "s": 0.020637,
+      "valor": 30.62,
+      "umbral": 30.0,
+      "detalle": "distancia mínima al bosque de preservación 30.6 m",
+      "fuentes": []
+     },
+     {
+      "regla": "FORMA-01",
+      "estado": "cumple",
+      "s": null,
+      "valor": 23.42,
+      "umbral": 24.1,
+      "detalle": "polígono válido, ancho y superficie conservados",
+      "fuentes": []
+     },
+     {
+      "regla": "TOPO-01",
+      "estado": "cumple",
+      "s": null,
+      "valor": 0.2,
+      "umbral": 0.2,
+      "detalle": "no se superpone con otras obras más que el original",
+      "fuentes": []
+     },
+     {
+      "regla": "DGA-03",
+      "estado": "falla",
+      "s": null,
+      "valor": true,
+      "umbral": null,
+      "detalle": "intercepta línea de flujo sin atravieso",
+      "fuentes": []
+     }
+    ],
+    "operaciones": [
+     {
+      "operacion": {
+       "nombre": "A",
+       "tipo": "rodear",
+       "descripcion": "Rodear la cabecera de la quebrada para que el camino deje de interceptar la línea de flujo. Solo es válido si el rodeo no entra a otra franja de protección (por ejemplo, la de bosque nativo) ni alarga el camino sin sentido.",
+       "evitar_capa": "drenaje",
+       "parametros": {
+        "objetivo": "cabecera_quebrada",
+        "no_entrar_otra_franja_proteccion": true,
+        "sin_alargue_injustificado": true
+       },
+       "origen": "llm"
+      },
+      "morris_evaluaciones": 390,
+      "morris": [
+       {
+        "variable": "M05_dx",
+        "mu": -0.49086773115067095,
+        "mu_star": 0.49086773115067095,
+        "sigma": 0.2885118398772363
+       },
+       {
+        "variable": "M02_dx",
+        "mu": -0.4666038093235303,
+        "mu_star": 0.4666038093235303,
+        "sigma": 0.3187692066854969
+       },
+       {
+        "variable": "M03_dx",
+        "mu": -0.4435993277620764,
+        "mu_star": 0.4435993277620764,
+        "sigma": 0.37052507671381557
+       },
+       {
+        "variable": "M01_dx",
+        "mu": -0.3918834263752775,
+        "mu_star": 0.3918834263752775,
+        "sigma": 0.23906620356828912
+       },
+       {
+        "variable": "M06_dy",
+        "mu": 0.24288085301160914,
+        "mu_star": 0.2467002369196372,
+        "sigma": 0.33130970675112187
+       },
+       {
+        "variable": "M06_dx",
+        "mu": -0.2456482514447234,
+        "mu_star": 0.2456482514447234,
+        "sigma": 0.3197429239574219
+       },
+       {
+        "variable": "M04_dx",
+        "mu": -0.19682413858413092,
+        "mu_star": 0.19682413858413092,
+        "sigma": 0.28660742682436285
+       },
+       {
+        "variable": "M05_dy",
+        "mu": 0.1330119152769373,
+        "mu_star": 0.15017964049132462,
+        "sigma": 0.18120428571485062
+       }
+      ],
+      "variables_descartadas": [],
+      "probados": 4000,
+      "validos": 0,
+      "etapas": [
+       {
+        "cota_m": 15,
+        "probados": 800,
+        "validos": 0
+       },
+       {
+        "cota_m": 30,
+        "probados": 800,
+        "validos": 0
+       },
+       {
+        "cota_m": 45,
+        "probados": 800,
+        "validos": 0
+       },
+       {
+        "cota_m": 60,
+        "probados": 800,
+        "validos": 0
+       },
+       {
+        "cota_m": 90,
+        "probados": 800,
+        "validos": 0
+       }
+      ],
+      "resultado": "inviable: 0 de 4000 alternativas cumplen todas las reglas"
+     },
+     {
+      "operacion": {
+       "nombre": "B",
+       "tipo": "atravieso",
+       "descripcion": "Proyectar una obra de atravieso (cajón o alcantarilla) en el punto de cruce, dimensionada para la crecida de diseño de T = 100 años e incluida en el PAS 156. Se intenta cuando rodear la cabecera no es factible.",
+       "evitar_capa": "",
+       "parametros": {
+        "obra": [
+         "cajon",
+         "alcantarilla"
+        ],
+        "periodo_retorno_anios": 100,
+        "pas": 156
+       },
+       "origen": "llm"
+      },
+      "resultado": "aplicada",
+      "atraviesos": [
+       {
+        "tipo": "cajon",
+        "x": 680309.2,
+        "y": 5929088.4,
+        "area_cuenca_km2": 0.9,
+        "area_fuente": "0,9 km² (ilustrativo)",
+        "caudal_m3s": 6.29,
+        "seccion_minima_m2": 1.57,
+        "lado_m": 1.3,
+        "velocidad_ms": 3.72
+       },
+       {
+        "tipo": "cajon",
+        "x": 680477.6,
+        "y": 5928934.2,
+        "area_cuenca_km2": 1.672,
+        "area_fuente": "cuenca de la Adenda (real)",
+        "caudal_m3s": 11.69,
+        "seccion_minima_m2": 2.92,
+        "lado_m": 1.8,
+        "velocidad_ms": 3.61
+       },
+       {
+        "tipo": "cajon",
+        "x": 680450.5,
+        "y": 5929080.3,
+        "area_cuenca_km2": 0.037,
+        "area_fuente": "cuenca de la Adenda (real)",
+        "caudal_m3s": 0.26,
+        "seccion_minima_m2": 0.07,
+        "lado_m": 0.3,
+        "velocidad_ms": 2.9
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "iteracion": 3,
+    "resultados": [
+     {
+      "regla": "CONAF-01",
+      "estado": "cumple",
+      "s": 0.020637,
+      "valor": 30.62,
+      "umbral": 30.0,
+      "detalle": "distancia mínima al bosque de preservación 30.6 m",
+      "fuentes": []
+     },
+     {
+      "regla": "FORMA-01",
+      "estado": "cumple",
+      "s": null,
+      "valor": 23.42,
+      "umbral": 24.1,
+      "detalle": "polígono válido, ancho y superficie conservados",
+      "fuentes": []
+     },
+     {
+      "regla": "TOPO-01",
+      "estado": "cumple",
+      "s": null,
+      "valor": 0.2,
+      "umbral": 0.2,
+      "detalle": "no se superpone con otras obras más que el original",
+      "fuentes": []
+     },
+     {
+      "regla": "DGA-03",
+      "estado": "cumple",
+      "s": null,
+      "valor": true,
+      "umbral": null,
+      "detalle": "intercepta línea de flujo con atravieso tipo cajón (PAS 156)",
+      "fuentes": []
+     }
+    ],
+    "operaciones": []
+   }
+  ],
+  "estado_final": "todas las reglas cumplen",
+  "x": [
+   -20.586,
+   3.157,
+   -22.472,
+   4.488,
+   -3.418,
+   -22.809,
+   -16.108,
+   -14.717,
+   -3.028,
+   7.072,
+   -12.534,
+   1.366
+  ],
+  "H_total_m": 46.74,
+  "adenda_real": {
+   "distancia_al_camino_EIA_m": 0.0,
+   "distancia_bosque_m": 120.1,
+   "cruza_red": false
+  }
+ },
+ "O0021": {
+  "obra": {
+   "id": "O0021",
+   "capa": "Caminos internos/Área de Intervención Caminos Mineros",
+   "nombre": "Caminos Existentes con Ampliación",
+   "fija": false
+  },
+  "grafo": {
+   "alcance": {
+    "B09": 1,
+    "RED": 1,
+    "O0018": 1,
+    "O0027": 1,
+    "B04": 2,
+    "B08": 2,
+    "O0019": 2,
+    "O0020": 2,
+    "O0022": 2
+   },
+   "conflictos": [
+    "B09"
+   ],
+   "contactos_fijos": [
+    "O0018",
+    "O0027"
+   ]
+  },
+  "manijas": [
+   {
+    "id": "M01",
+    "x": 680731.7670480363,
+    "y": 5929264.425753341,
+    "distancia": 22.27
+   },
+   {
+    "id": "M02",
+    "x": 680755.7250186964,
+    "y": 5929257.283384003,
+    "distancia": 0.5
+   },
+   {
+    "id": "M03",
+    "x": 680780.3336233341,
+    "y": 5929255.844147239,
+    "distancia": 0.5
+   },
+   {
+    "id": "M04",
+    "x": 680805.2270165065,
+    "y": 5929253.907129666,
+    "distancia": 0.5
+   },
+   {
+    "id": "M05",
+    "x": 680829.368595345,
+    "y": 5929247.6828570515,
+    "distancia": 0.5
+   },
+   {
+    "id": "M06",
+    "x": 680852.9920504616,
+    "y": 5929239.534377185,
+    "distancia": 0.5
+   },
+   {
+    "id": "M07",
+    "x": 680876.0988810248,
+    "y": 5929230.0287592,
+    "distancia": 0.5
+   },
+   {
+    "id": "M08",
+    "x": 680791.346578335,
+    "y": 5929278.714642445,
+    "distancia": 23.54
+   },
+   {
+    "id": "M09",
+    "x": 680769.9834848404,
+    "y": 5929290.25828484,
+    "distancia": 34.81
+   },
+   {
+    "id": "M10",
+    "x": 680745.0234262242,
+    "y": 5929289.877556514,
+    "distancia": 33.54
+   }
+  ],
+  "iteraciones": [
+   {
+    "iteracion": 1,
+    "resultados": [
+     {
+      "regla": "CONAF-01",
+      "estado": "falla",
+      "s": -0.997042,
+      "valor": 0.09,
+      "umbral": 30.0,
+      "detalle": "distancia mínima al bosque de preservación 0.1 m",
+      "fuentes": []
+     },
+     {
+      "regla": "FORMA-01",
+      "estado": "cumple",
+      "s": null,
+      "valor": 28.09,
+      "umbral": 28.09,
+      "detalle": "polígono válido, ancho y superficie conservados",
+      "fuentes": []
+     },
+     {
+      "regla": "TOPO-01",
+      "estado": "cumple",
+      "s": null,
+      "valor": 0.0,
+      "umbral": 0.0,
+      "detalle": "no se superpone con otras obras más que el original",
+      "fuentes": []
+     },
+     {
+      "regla": "DGA-03",
+      "estado": "falla",
+      "s": null,
+      "valor": true,
+      "umbral": null,
+      "detalle": "intercepta línea de flujo sin atravieso",
+      "fuentes": []
+     }
+    ],
+    "operaciones": []
+   }
+  ],
+  "estado_final": "requiere decisión del diseñador: conflicto de topología: el empalme con O0018 Caminos Existentes Sin Intervención, O0027 Caminos Proyectados está a 0.1 m del bosque; ningún desvío que conserve el empalme cumple CONAF-01 (cambiar alcance o reubicar el empalme)",
+  "H_total_m": 0.0,
+  "adenda_real": {
+   "distancia_al_camino_EIA_m": 0.0,
+   "distancia_bosque_m": 71.6,
+   "cruza_red": false
+  }
+ },
+ "O0036": {
+  "obra": {
+   "id": "O0036",
+   "capa": "Caminos internos/Área de Intervención Caminos Mineros",
+   "nombre": "Caminos Existentes con Ampliación",
+   "fija": false
+  },
+  "grafo": {
+   "alcance": {
+    "B02": 1,
+    "O0035": 1,
+    "O0037": 1,
+    "O0038": 1,
+    "O1027": 1,
+    "O0034": 2,
+    "B01": 2,
+    "B06": 2,
+    "RED": 2,
+    "O0039": 2
+   },
+   "conflictos": [
+    "B02"
+   ],
+   "contactos_fijos": [
+    "O0035",
+    "O0037",
+    "O0038",
+    "O1027"
+   ]
+  },
+  "manijas": [
+   {
+    "id": "M01",
+    "x": 681017.4592072108,
+    "y": 5930450.255230518,
+    "distancia": 34.89
+   },
+   {
+    "id": "M02",
+    "x": 681007.7489163307,
+    "y": 5930427.218381105,
+    "distancia": 33.02
+   },
+   {
+    "id": "M03",
+    "x": 680998.2309113336,
+    "y": 5930404.102311382,
+    "distancia": 41.7
+   },
+   {
+    "id": "M04",
+    "x": 681005.3158548279,
+    "y": 5930374.243654212,
+    "distancia": 34.35
+   },
+   {
+    "id": "M05",
+    "x": 681042.3133813398,
+    "y": 5930466.055431586,
+    "distancia": 38.09
+   }
+  ],
+  "iteraciones": [
+   {
+    "iteracion": 1,
+    "resultados": [
+     {
+      "regla": "CONAF-01",
+      "estado": "falla",
+      "s": -0.350523,
+      "valor": 19.48,
+      "umbral": 30.0,
+      "detalle": "distancia mínima al bosque de preservación 19.5 m",
+      "fuentes": []
+     },
+     {
+      "regla": "FORMA-01",
+      "estado": "cumple",
+      "s": null,
+      "valor": 12.64,
+      "umbral": 12.64,
+      "detalle": "polígono válido, ancho y superficie conservados",
+      "fuentes": []
+     },
+     {
+      "regla": "TOPO-01",
+      "estado": "cumple",
+      "s": null,
+      "valor": 0.1,
+      "umbral": 0.1,
+      "detalle": "no se superpone con otras obras más que el original",
+      "fuentes": []
+     },
+     {
+      "regla": "DGA-03",
+      "estado": "cumple",
+      "s": null,
+      "valor": false,
+      "umbral": null,
+      "detalle": "intercepta línea de flujo: no",
+      "fuentes": []
+     }
+    ],
+    "operaciones": [
+     {
+      "operacion": {
+       "nombre": "A",
+       "tipo": "desplazar",
+       "descripcion": "Desviar el trazado el mínimo posible para sacarlo de la franja de protección del bosque nativo de preservación, sin tocar los empalmes con caminos existentes ni la planta. No se modifica el bosque de la línea de base: reducirlo solo valdría con parcelas y muestreo nuevos.",
+       "evitar_capa": "bosque",
+       "parametros": {
+        "desplazamiento": "minimo",
+        "mantener_empalmes_caminos_existentes": true,
+        "mantener_planta": true,
+        "modificar_linea_base_bosque": false
+       },
+       "origen": "llm"
+      },
+      "morris_evaluaciones": 330,
+      "morris": [
+       {
+        "variable": "M02_dx",
+        "mu": -0.5486821834076722,
+        "mu_star": 0.5486821834076722,
+        "sigma": 0.31036672396420945
+       },
+       {
+        "variable": "M03_dx",
+        "mu": -0.4241488876228404,
+        "mu_star": 0.4241488876228404,
+        "sigma": 0.30963072617254883
+       },
+       {
+        "variable": "M01_dx",
+        "mu": -0.3155202589170634,
+        "mu_star": 0.3155202589170634,
+        "sigma": 0.2620009155824193
+       },
+       {
+        "variable": "M01_dy",
+        "mu": 0.2975567088197501,
+        "mu_star": 0.29928412820644507,
+        "sigma": 0.3402164437068213
+       },
+       {
+        "variable": "M05_dx",
+        "mu": -0.2940088767141363,
+        "mu_star": 0.2940088767141363,
+        "sigma": 0.2725679202853253
+       },
+       {
+        "variable": "M04_dx",
+        "mu": -0.2598354138197932,
+        "mu_star": 0.2598354138197932,
+        "sigma": 0.33153770753298306
+       },
+       {
+        "variable": "M02_dy",
+        "mu": 0.18622990362777184,
+        "mu_star": 0.21134909252623169,
+        "sigma": 0.235308692870779
+       },
+       {
+        "variable": "M05_dy",
+        "mu": 0.1704369114335207,
+        "mu_star": 0.17335795764152942,
+        "sigma": 0.2603777063887318
+       }
+      ],
+      "variables_descartadas": [],
+      "probados": 60,
+      "validos": 21,
+      "etapas": [
+       {
+        "cota_m": 15,
+        "probados": 30,
+        "validos": 9
+       },
+       {
+        "cota_m": 30,
+        "probados": 30,
+        "validos": 12
+       }
+      ],
+      "resultado": "aplicada",
+      "H_m": 24.45,
+      "desplazamiento_manijas_m": {
+       "M01": 13.0,
+       "M02": 14.3,
+       "M03": 4.8,
+       "M04": 8.8,
+       "M05": 11.1
+      },
+      "distancia_bosque_m": 30.67
+     }
+    ]
+   },
+   {
+    "iteracion": 2,
+    "resultados": [
+     {
+      "regla": "CONAF-01",
+      "estado": "cumple",
+      "s": 0.022237,
+      "valor": 30.67,
+      "umbral": 30.0,
+      "detalle": "distancia mínima al bosque de preservación 30.7 m",
+      "fuentes": []
+     },
+     {
+      "regla": "FORMA-01",
+      "estado": "cumple",
+      "s": null,
+      "valor": 12.58,
+      "umbral": 12.64,
+      "detalle": "polígono válido, ancho y superficie conservados",
+      "fuentes": []
+     },
+     {
+      "regla": "TOPO-01",
+      "estado": "cumple",
+      "s": null,
+      "valor": 0.1,
+      "umbral": 0.1,
+      "detalle": "no se superpone con otras obras más que el original",
+      "fuentes": []
+     },
+     {
+      "regla": "DGA-03",
+      "estado": "cumple",
+      "s": null,
+      "valor": false,
+      "umbral": null,
+      "detalle": "intercepta línea de flujo: no",
+      "fuentes": []
+     }
+    ],
+    "operaciones": []
+   }
+  ],
+  "estado_final": "todas las reglas cumplen",
+  "x": [
+   -12.976,
+   0.451,
+   -12.087,
+   7.681,
+   -4.547,
+   1.615,
+   -8.82,
+   0.48,
+   -7.837,
+   7.845
+  ],
+  "H_total_m": 24.45,
+  "adenda_real": {
+   "distancia_al_camino_EIA_m": 0.0,
+   "distancia_bosque_m": 30.0,
+   "cruza_red": false
+  }
+ },
+ "O0041": {
+  "obra": {
+   "id": "O0041",
+   "capa": "Caminos internos/Área de Intervención Caminos Mineros",
+   "nombre": "Caminos Existentes con Ampliación",
+   "fija": false
+  },
+  "grafo": {
+   "alcance": {
+    "B07": 1,
+    "RED": 1,
+    "O0040": 1,
+    "O0042": 1,
+    "O0039": 2,
+    "O0043": 2
+   },
+   "conflictos": [
+    "B07"
+   ],
+   "contactos_fijos": [
+    "O0040",
+    "O0042"
+   ]
+  },
+  "manijas": [
+   {
+    "id": "M01",
+    "x": 681806.3806893921,
+    "y": 5930609.6712864395,
+    "distancia": 26.23
+   },
+   {
+    "id": "M02",
+    "x": 681829.2116253973,
+    "y": 5930618.78294881,
+    "distancia": 16.85
+   },
+   {
+    "id": "M03",
+    "x": 681849.1878772962,
+    "y": 5930605.271447294,
+    "distancia": 21.34
+   },
+   {
+    "id": "M04",
+    "x": 681853.7709147395,
+    "y": 5930580.923030856,
+    "distancia": 28.04
+   },
+   {
+    "id": "M05",
+    "x": 681866.2163484273,
+    "y": 5930559.932708747,
+    "distancia": 31.36
+   },
+   {
+    "id": "M06",
+    "x": 681889.7950915892,
+    "y": 5930553.87699609,
+    "distancia": 25.41
+   },
+   {
+    "id": "M07",
+    "x": 681914.7787689866,
+    "y": 5930554.762028314,
+    "distancia": 18.91
+   },
+   {
+    "id": "M08",
+    "x": 681939.691145629,
+    "y": 5930552.968746257,
+    "distancia": 15.01
+   },
+   {
+    "id": "M09",
+    "x": 681964.2878638802,
+    "y": 5930548.607761064,
+    "distancia": 15.32
+   },
+   {
+    "id": "M10",
+    "x": 681888.735890753,
+    "y": 5930579.805300672,
+    "distancia": 2.35
+   },
+   {
+    "id": "M11",
+    "x": 681875.3438159818,
+    "y": 5930600.325672616,
+    "distancia": 0.08
+   },
+   {
+    "id": "M12",
+    "x": 681773.1408517618,
+    "y": 5930608.14131868,
+    "distancia": 37.83
+   }
+  ],
+  "iteraciones": [
+   {
+    "iteracion": 1,
+    "resultados": [
+     {
+      "regla": "CONAF-01",
+      "estado": "falla",
+      "s": -0.99945,
+      "valor": 0.02,
+      "umbral": 30.0,
+      "detalle": "distancia mínima al bosque de preservación 0.0 m",
+      "fuentes": []
+     },
+     {
+      "regla": "FORMA-01",
+      "estado": "cumple",
+      "s": null,
+      "valor": 17.26,
+      "umbral": 17.26,
+      "detalle": "polígono válido, ancho y superficie conservados",
+      "fuentes": []
+     },
+     {
+      "regla": "TOPO-01",
+      "estado": "cumple",
+      "s": null,
+      "valor": 0.0,
+      "umbral": 0.0,
+      "detalle": "no se superpone con otras obras más que el original",
+      "fuentes": []
+     },
+     {
+      "regla": "DGA-03",
+      "estado": "falla",
+      "s": null,
+      "valor": true,
+      "umbral": null,
+      "detalle": "intercepta línea de flujo sin atravieso",
+      "fuentes": []
+     }
+    ],
+    "operaciones": []
+   }
+  ],
+  "estado_final": "requiere decisión del diseñador: conflicto de topología: el empalme con O0040 Caminos Proyectados, O0042 Caminos Proyectados está a 0.1 m del bosque; ningún desvío que conserve el empalme cumple CONAF-01 (cambiar alcance o reubicar el empalme)",
+  "H_total_m": 0.0,
+  "adenda_real": {
+   "distancia_al_camino_EIA_m": 218.9,
+   "distancia_bosque_m": 52.7,
+   "cruza_red": false
+  }
+ },
+ "O0042": {
+  "obra": {
+   "id": "O0042",
+   "capa": "Caminos internos/Área de Intervención Caminos Mineros",
+   "nombre": "Caminos Proyectados",
+   "fija": false
+  },
+  "grafo": {
+   "alcance": {
+    "B07": 1,
+    "O0041": 1,
+    "O0043": 1,
+    "RED": 2,
+    "O0040": 2,
+    "O0044": 2
+   },
+   "conflictos": [
+    "B07"
+   ],
+   "contactos_fijos": [
+    "O0041",
+    "O0043"
+   ]
+  },
+  "manijas": [
+   {
+    "id": "M01",
+    "x": 682078.0371999191,
+    "y": 5930562.662800002,
+    "distancia": 2.49
+   },
+   {
+    "id": "M02",
+    "x": 682059.6322228967,
+    "y": 5930579.2026709905,
+    "distancia": 2.82
+   },
+   {
+    "id": "M03",
+    "x": 682038.4929713288,
+    "y": 5930592.543612619,
+    "distancia": 26.29
+   },
+   {
+    "id": "M04",
+    "x": 682014.168331739,
+    "y": 5930595.311204699,
+    "distancia": 19.61
+   },
+   {
+    "id": "M05",
+    "x": 681995.2193578756,
+    "y": 5930579.9274306055,
+    "distancia": 0.24
+   },
+   {
+    "id": "M06",
+    "x": 681976.8762077027,
+    "y": 5930563.457844427,
+    "distancia": 2.19
+   },
+   {
+    "id": "M07",
+    "x": 682016.8026721178,
+    "y": 5930559.432160481,
+    "distancia": 29.84
+   },
+   {
+    "id": "M08",
+    "x": 682041.4448966128,
+    "y": 5930555.454069559,
+    "distancia": 31.83
+   },
+   {
+    "id": "M09",
+    "x": 682055.753186185,
+    "y": 5930537.455259316,
+    "distancia": 34.53
+   },
+   {
+    "id": "M10",
+    "x": 682060.8705723499,
+    "y": 5930513.233232459,
+    "distancia": 28.03
+   },
+   {
+    "id": "M11",
+    "x": 682073.1882162794,
+    "y": 5930491.505638594,
+    "distancia": 21.96
+   },
+   {
+    "id": "M12",
+    "x": 682083.0896468915,
+    "y": 5930468.596749579,
+    "distancia": 23.87
+   },
+   {
+    "id": "M13",
+    "x": 682095.9887028915,
+    "y": 5930447.213954129,
+    "distancia": 21.83
+   },
+   {
+    "id": "M14",
+    "x": 682112.4422844261,
+    "y": 5930428.4201229885,
+    "distancia": 15.45
+   },
+   {
+    "id": "M15",
+    "x": 682130.2671346302,
+    "y": 5930411.022496441,
+    "distancia": 20.36
+   },
+   {
+    "id": "M16",
+    "x": 682151.0325240042,
+    "y": 5930397.322172689,
+    "distancia": 30.73
+   },
+   {
+    "id": "M17",
+    "x": 682097.7063692019,
+    "y": 5930486.8135814555,
+    "distancia": 2.28
+   },
+   {
+    "id": "M18",
+    "x": 682088.6898562367,
+    "y": 5930510.07772846,
+    "distancia": 0.23
+   },
+   {
+    "id": "M19",
+    "x": 682085.2927748836,
+    "y": 5930534.829938078,
+    "distancia": 5.09
+   }
+  ],
+  "iteraciones": [
+   {
+    "iteracion": 1,
+    "resultados": [
+     {
+      "regla": "CONAF-01",
+      "estado": "falla",
+      "s": -0.999661,
+      "valor": 0.01,
+      "umbral": 30.0,
+      "detalle": "distancia mínima al bosque de preservación 0.0 m",
+      "fuentes": []
+     },
+     {
+      "regla": "FORMA-01",
+      "estado": "cumple",
+      "s": null,
+      "valor": 21.69,
+      "umbral": 21.69,
+      "detalle": "polígono válido, ancho y superficie conservados",
+      "fuentes": []
+     },
+     {
+      "regla": "TOPO-01",
+      "estado": "cumple",
+      "s": null,
+      "valor": 0.0,
+      "umbral": 0.0,
+      "detalle": "no se superpone con otras obras más que el original",
+      "fuentes": []
+     },
+     {
+      "regla": "DGA-03",
+      "estado": "cumple",
+      "s": null,
+      "valor": false,
+      "umbral": null,
+      "detalle": "intercepta línea de flujo: no",
+      "fuentes": []
+     }
+    ],
+    "operaciones": []
+   }
+  ],
+  "estado_final": "requiere decisión del diseñador: conflicto de topología: el empalme con O0041 Caminos Existentes con Ampliación, O0043 Caminos Existentes con Ampliación está a 1.4 m del bosque; ningún desvío que conserve el empalme cumple CONAF-01 (cambiar alcance o reubicar el empalme)",
+  "H_total_m": 0.0,
+  "adenda_real": {
+   "distancia_al_camino_EIA_m": 79.1,
+   "distancia_bosque_m": 52.7,
+   "cruza_red": false
+  }
+ },
+ "O0043": {
+  "obra": {
+   "id": "O0043",
+   "capa": "Caminos internos/Área de Intervención Caminos Mineros",
+   "nombre": "Caminos Existentes con Ampliación",
+   "fija": false
+  },
+  "grafo": {
+   "alcance": {
+    "B07": 1,
+    "O0042": 1,
+    "O0044": 1,
+    "O0041": 2,
+    "O0045": 2,
+    "O1101": 2
+   },
+   "conflictos": [
+    "B07"
+   ],
+   "contactos_fijos": [
+    "O0042",
+    "O0044"
+   ]
+  },
+  "manijas": [
+   {
+    "id": "M01",
+    "x": 682187.6894999183,
+    "y": 5930300.696300001,
+    "distancia": 37.07
+   },
+   {
+    "id": "M02",
+    "x": 682195.8583329471,
+    "y": 5930324.20810382,
+    "distancia": 36.16
+   },
+   {
+    "id": "M03",
+    "x": 682202.6401549455,
+    "y": 5930348.269637761,
+    "distancia": 30.92
+   },
+   {
+    "id": "M04",
+    "x": 682206.6503876911,
+    "y": 5930372.867181312,
+    "distancia": 32.86
+   },
+   {
+    "id": "M05",
+    "x": 682197.9147637952,
+    "y": 5930395.61048611,
+    "distancia": 19.71
+   },
+   {
+    "id": "M06",
+    "x": 682176.4184402918,
+    "y": 5930408.077390932,
+    "distancia": 17.45
+   },
+   {
+    "id": "M07",
+    "x": 682153.7910865567,
+    "y": 5930418.703597874,
+    "distancia": 9.29
+   },
+   {
+    "id": "M08",
+    "x": 682158.1588533698,
+    "y": 5930394.368834683,
+    "distancia": 33.61
+   },
+   {
+    "id": "M09",
+    "x": 682163.0817294392,
+    "y": 5930284.747808177,
+    "distancia": 31.73
+   }
+  ],
+  "iteraciones": [
+   {
+    "iteracion": 1,
+    "resultados": [
+     {
+      "regla": "CONAF-01",
+      "estado": "falla",
+      "s": -0.692783,
+      "valor": 9.22,
+      "umbral": 30.0,
+      "detalle": "distancia mínima al bosque de preservación 9.2 m",
+      "fuentes": []
+     },
+     {
+      "regla": "FORMA-01",
+      "estado": "cumple",
+      "s": null,
+      "valor": 15.02,
+      "umbral": 15.02,
+      "detalle": "polígono válido, ancho y superficie conservados",
+      "fuentes": []
+     },
+     {
+      "regla": "TOPO-01",
+      "estado": "cumple",
+      "s": null,
+      "valor": 0.0,
+      "umbral": 0.0,
+      "detalle": "no se superpone con otras obras más que el original",
+      "fuentes": []
+     },
+     {
+      "regla": "DGA-03",
+      "estado": "cumple",
+      "s": null,
+      "valor": false,
+      "umbral": null,
+      "detalle": "intercepta línea de flujo: no",
+      "fuentes": []
+     }
+    ],
+    "operaciones": []
+   }
+  ],
+  "estado_final": "requiere decisión del diseñador: conflicto de topología: el empalme con O0042 Caminos Proyectados, O0044 Caminos Proyectados está a 9.2 m del bosque; ningún desvío que conserve el empalme cumple CONAF-01 (cambiar alcance o reubicar el empalme)",
+  "H_total_m": 0.0,
+  "adenda_real": {
+   "distancia_al_camino_EIA_m": 71.6,
+   "distancia_bosque_m": 52.7,
+   "cruza_red": false
+  }
+ },
+ "O1027": {
+  "obra": {
+   "id": "O1027",
+   "capa": "Zonas de Extracción/Zonas de Extracción",
+   "nombre": "Victoria Norte",
+   "fija": false
+  },
+  "grafo": {
+   "alcance": {
+    "B01": 1,
+    "B06": 1,
+    "RED": 1,
+    "O0036": 1,
+    "O0037": 1,
+    "O0038": 1,
+    "O0039": 1,
+    "B02": 2,
+    "O0035": 2,
+    "O0040": 2
+   },
+   "conflictos": [
+    "B01",
+    "B06"
+   ],
+   "contactos_fijos": [
+    "O0036",
+    "O0037",
+    "O0038",
+    "O0039"
+   ]
+  },
+  "manijas": [
+   {
+    "id": "M01",
+    "x": 681064.064170256,
+    "y": 5930832.757883417,
+    "distancia": 44.52
+   },
+   {
+    "id": "M02",
+    "x": 681064.2750883518,
+    "y": 5930807.960574178,
+    "distancia": 32.67
+   },
+   {
+    "id": "M03",
+    "x": 681068.0273412096,
+    "y": 5930783.252908002,
+    "distancia": 25.23
+   },
+   {
+    "id": "M04",
+    "x": 681066.5884823243,
+    "y": 5930758.490281775,
+    "distancia": 6.81
+   },
+   {
+    "id": "M05",
+    "x": 681058.9570374751,
+    "y": 5930734.698325733,
+    "distancia": 4.81
+   },
+   {
+    "id": "M06",
+    "x": 681045.4159084732,
+    "y": 5930714.11948125,
+    "distancia": 2.85
+   },
+   {
+    "id": "M07",
+    "x": 681030.3747228283,
+    "y": 5930695.304272817,
+    "distancia": 15.73
+   },
+   {
+    "id": "M08",
+    "x": 681030.4603314295,
+    "y": 5930670.340025685,
+    "distancia": 40.52
+   },
+   {
+    "id": "M09",
+    "x": 681084.2343802295,
+    "y": 5930474.4072717605,
+    "distancia": 34.76
+   },
+   {
+    "id": "M10",
+    "x": 681109.071832832,
+    "y": 5930477.206782244,
+    "distancia": 43.43
+   },
+   {
+    "id": "M11",
+    "x": 681448.6932805649,
+    "y": 5930945.528934298,
+    "distancia": 42.88
+   },
+   {
+    "id": "M12",
+    "x": 681433.0873231811,
+    "y": 5930964.23403165,
+    "distancia": 29.67
+   },
+   {
+    "id": "M13",
+    "x": 681432.5066716182,
+    "y": 5930989.1514163595,
+    "distancia": 14.68
+   },
+   {
+    "id": "M14",
+    "x": 681428.7400320474,
+    "y": 5931013.835085869,
+    "distancia": 16.48
+   },
+   {
+    "id": "M15",
+    "x": 681443.0450972107,
+    "y": 5931032.097859015,
+    "distancia": 12.3
+   },
+   {
+    "id": "M16",
+    "x": 681464.1044675772,
+    "y": 5931045.544900532,
+    "distancia": 2.24
+   },
+   {
+    "id": "M17",
+    "x": 681475.0702873196,
+    "y": 5931066.93809863,
+    "distancia": 3.66
+   },
+   {
+    "id": "M18",
+    "x": 681463.4346029677,
+    "y": 5931088.03316173,
+    "distancia": 8.98
+   },
+   {
+    "id": "M19",
+    "x": 681466.6285575117,
+    "y": 5931127.735072049,
+    "distancia": 33.26
+   },
+   {
+    "id": "M20",
+    "x": 681467.7328169043,
+    "y": 5931152.477453238,
+    "distancia": 30.43
+   },
+   {
+    "id": "M21",
+    "x": 681481.3473273554,
+    "y": 5931173.020576229,
+    "distancia": 33.62
+   },
+   {
+    "id": "M22",
+    "x": 681503.1144771732,
+    "y": 5931185.206792314,
+    "distancia": 35.0
+   }
+  ],
+  "iteraciones": [
+   {
+    "iteracion": 1,
+    "resultados": [
+     {
+      "regla": "CONAF-01",
+      "estado": "falla",
+      "s": -0.969887,
+      "valor": 0.9,
+      "umbral": 30.0,
+      "detalle": "distancia mínima al bosque de preservación 0.9 m",
+      "fuentes": []
+     },
+     {
+      "regla": "FORMA-01",
+      "estado": "cumple",
+      "s": null,
+      "valor": 214.34,
+      "umbral": 214.34,
+      "detalle": "polígono válido, ancho y superficie conservados",
+      "fuentes": []
+     },
+     {
+      "regla": "TOPO-01",
+      "estado": "cumple",
+      "s": null,
+      "valor": 6256.9,
+      "umbral": 6256.9,
+      "detalle": "no se superpone con otras obras más que el original",
+      "fuentes": []
+     },
+     {
+      "regla": "DGA-03",
+      "estado": "falla",
+      "s": null,
+      "valor": true,
+      "umbral": null,
+      "detalle": "intercepta línea de flujo sin atravieso",
+      "fuentes": []
+     }
+    ],
+    "operaciones": [
+     {
+      "operacion": {
+       "nombre": "A",
+       "tipo": "desplazar",
+       "descripcion": "Desviar el trazado el mínimo posible para sacarlo de la franja de protección del bosque nativo de preservación, sin tocar los empalmes con caminos existentes ni la planta. No se modifica el bosque de la línea de base: reducirlo solo valdría con parcelas y muestreo nuevos.",
+       "evitar_capa": "bosque",
+       "parametros": {
+        "desplazamiento": "minimo",
+        "mantener_empalmes_caminos_existentes": true,
+        "mantener_planta": true,
+        "modificar_linea_base_bosque": false
+       },
+       "origen": "llm"
+      },
+      "morris_evaluaciones": 1350,
+      "morris": [
+       {
+        "variable": "M16_dx",
+        "mu": -0.0362379171279905,
+        "mu_star": 0.0362379171279905,
+        "sigma": 0.11706081293510036
+       },
+       {
+        "variable": "M16_dy",
+        "mu": 0.03383232687618572,
+        "mu_star": 0.03383232687618572,
+        "sigma": 0.13087118454015267
+       },
+       {
+        "variable": "M18_dx",
+        "mu": -0.02977486210940246,
+        "mu_star": 0.02977486210940246,
+        "sigma": 0.08318472760883018
+       },
+       {
+        "variable": "M17_dx",
+        "mu": -0.02664457184769538,
+        "mu_star": 0.02664457184769538,
+        "sigma": 0.0844911080383696
+       },
+       {
+        "variable": "M15_dy",
+        "mu": 0.02046033838006227,
+        "mu_star": 0.022534752018231463,
+        "sigma": 0.0844124874755107
+       },
+       {
+        "variable": "M13_dx",
+        "mu": -0.01715511110665413,
+        "mu_star": 0.01715511110665413,
+        "sigma": 0.05890376302131846
+       },
+       {
+        "variable": "M12_dx",
+        "mu": -0.015365996492637191,
+        "mu_star": 0.015365996492637191,
+        "sigma": 0.07918768124263936
+       },
+       {
+        "variable": "M08_dy",
+        "mu": -0.014305407757264422,
+        "mu_star": 0.014305407757264422,
+        "sigma": 0.05604183293632666
+       }
+      ],
+      "variables_descartadas": [
+       "M04_dx",
+       "M22_dx",
+       "M20_dy",
+       "M05_dx",
+       "M19_dx",
+       "M13_dy",
+       "M20_dx",
+       "M05_dy",
+       "M01_dx",
+       "M01_dy",
+       "M02_dx",
+       "M02_dy",
+       "M03_dx",
+       "M06_dx",
+       "M08_dx",
+       "M09_dx",
+       "M09_dy",
+       "M10_dx",
+       "M11_dx",
+       "M12_dy",
+       "M21_dx",
+       "M22_dy"
+      ],
+      "probados": 150,
+      "validos": 0,
+      "etapas": [
+       {
+        "cota_m": 15,
+        "probados": 30,
+        "validos": 0
+       },
+       {
+        "cota_m": 30,
+        "probados": 30,
+        "validos": 0
+       },
+       {
+        "cota_m": 45,
+        "probados": 30,
+        "validos": 0
+       },
+       {
+        "cota_m": 60,
+        "probados": 30,
+        "validos": 0
+       },
+       {
+        "cota_m": 90,
+        "probados": 30,
+        "validos": 0
+       }
+      ],
+      "resultado": "inviable: 0 de 150 alternativas cumplen todas las reglas"
+     }
+    ]
+   }
+  ],
+  "estado_final": "requiere decisión del diseñador: sin alternativa factible para CONAF-01",
+  "x": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "H_total_m": 0.0,
+  "adenda_real": {
+   "distancia_al_camino_EIA_m": 0.0,
+   "distancia_bosque_m": 30.2,
+   "cruza_red": false
+  }
+ }
+}
