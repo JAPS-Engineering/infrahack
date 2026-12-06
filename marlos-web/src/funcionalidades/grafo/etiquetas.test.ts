@@ -123,3 +123,12 @@ describe('recortarEtiqueta', () => {
     expect(t.length).toBeLessThanOrEqual(18)
   })
 })
+
+describe('ubicarEtiquetas: forzada sin lado libre', () => {
+  it('va al lado que tapa menos nodos, no al primero de la lista', () => {
+    // a la derecha tapa dos nodos y a la izquierda uno: se queda a la izquierda
+    const obst: Obstaculo[] = [{ id: 'd1', x: 20, y: 0, r: 3 }, { id: 'd2', x: 35, y: 0, r: 3 }, { id: 'i1', x: -20, y: 0, r: 3 }]
+    const [u] = ubicarEtiquetas([cand('cap', 0, 0, 60, ['der', 'izq'], { forzada: true })], obst, SEP)
+    expect(u?.lado).toBe('izq')
+  })
+})

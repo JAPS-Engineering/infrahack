@@ -46,9 +46,12 @@ export function ubicarEtiquetas(candidatas: Candidata[], obstaculos: Obstaculo[]
       elegida = { id: c.id, lado, caja }
       break
     }
-    // forzada: si ningún lado está libre, va al primero que quepa en el lienzo aunque roce otros nodos
+    // forzada: si ningún lado está libre, va al que quepa en el lienzo tapando menos nodos
     if (!elegida && c.forzada) {
-      const lado = c.lados.find((l) => !limites || dentro(cajaEn(c, l, sep), limites)) ?? c.lados[0]
+      const tapa = (l: Lado) => obstaculos.filter((o) => o.id !== c.id && Math.hypot(o.x - c.x, o.y - c.y) > c.r && tocaCirculo(cajaEn(c, l, sep), o)).length
+      const caben = c.lados.filter((l) => (!limites || dentro(cajaEn(c, l, sep), limites)) && !puestas.some((p) => chocan(p.caja, cajaEn(c, l, sep))))
+      const lado = caben.reduce<Lado | undefined>((m, l) => (m == null || tapa(l) < tapa(m) ? l : m), undefined)
+        ?? c.lados.find((l) => !limites || dentro(cajaEn(c, l, sep), limites)) ?? c.lados[0]
       const caja = lado ? cajaEn(c, lado, sep) : null
       if (lado && caja && !puestas.some((p) => chocan(p.caja, caja))) elegida = { id: c.id, lado, caja }
       else if (lado && caja && c.prioridad >= 90) elegida = { id: c.id, lado, caja }

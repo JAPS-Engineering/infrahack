@@ -1,5 +1,6 @@
 .lector {
-  position: absolute; top: var(--e-4); right: var(--e-4); bottom: var(--e-4); width: min(var(--ancho-lector), calc(100% - 32px)); z-index: 5;
+  /* empieza bajo la fila de pestañas del centro (alto: control compacto, 3 px de relleno y 1 px de borde por lado) */
+  position: absolute; top: calc(var(--e-4) + var(--control-compacto) + 8px + var(--e-2)); right: var(--e-4); bottom: var(--e-4); width: min(var(--ancho-lector), calc(100% - 32px)); z-index: 5;
   background: var(--superficie); border: 1px solid var(--linea); border-radius: var(--r-2); box-shadow: var(--sombra-2);
   display: flex; flex-direction: column; min-height: 0; animation: entrar var(--d-panel) var(--curva-salida) both;
 }

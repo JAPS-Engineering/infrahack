@@ -1,5 +1,6 @@
 /* Fichas de puntero: el motivo de cada relación con su cita literal, y el resumen de un documento. */
 import { nombreCorto } from '../../dominio/documentos'
+import { textoLegible } from '../../dominio/textos'
 import { idDe, type EnlaceGrafo, type NodoGrafo } from './modelo'
 
 const escapar = (t: string) => t.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!)
@@ -14,7 +15,7 @@ export function textoEnlace(e: EnlaceGrafo, nodos: Map<string, NodoGrafo>): stri
   const pas = e.verbo === 'pas' ? (/PAS\s*(\d+)/.exec(e.motivo)?.[0] ?? 'PAS') : null
   const titulo = pas ? `${pas}: ${de} y ${al}` : `${de} ${VERBOS[e.verbo] ?? e.verbo} ${al}${b?.faltante ? ', que falta' : ''}`
   const cuenta = e.cuenta > 1 ? ` (${e.cuenta} relaciones)` : ''
-  const motivos = e.motivos.slice(0, 3).map((m) => `<span>${escapar(m)}</span>`).join('<br>')
+  const motivos = e.motivos.slice(0, 3).map((m) => `<span>${escapar(textoLegible(m))}</span>`).join('<br>')
   const resto = e.motivos.length > 3 ? `<br><span>y ${e.motivos.length - 3} motivos más</span>` : ''
   return `<b>${escapar(titulo + cuenta)}</b><br>${motivos}${resto}`
 }

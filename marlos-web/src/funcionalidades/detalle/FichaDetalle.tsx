@@ -3,6 +3,7 @@ import type { EnlaceApi, Hallazgo } from '../../api/tipos'
 import { nombreCapitulo, nombreComponente, nombreTipo } from '../../dominio/capitulos'
 import { fichaOrganismo, nombreEntidad, nombreGrupo } from '../../dominio/organismos'
 import { numeroHallazgo } from '../../dominio/revision'
+import { etiquetaPas, textoLegible } from '../../dominio/textos'
 import { Boton, Caratula, Rotulo } from '../../ui'
 import { useDocs } from '../proyecto/contextoDocs'
 import { Cita } from '../revision/Cita'
@@ -28,14 +29,14 @@ export function FichaDetalle({ h, enlaces, motor, alAbrirCita }: Props) {
         celdas={[
           { rotulo: 'Organismo', valor: nombreEntidad(h.entidad) },
           { rotulo: 'Agente', valor: `${fichaOrganismo(h.entidad).sigla}, ${nombreGrupo(h.grupo)}, ${motor}` },
-          { rotulo: 'Capítulo ICSARA', valor: h.pas ? `PAS ${h.pas}` : nombreCapitulo(h.capitulo_icsara) },
+          { rotulo: 'Capítulo ICSARA', valor: h.pas ? etiquetaPas(h.pas) : nombreCapitulo(h.capitulo_icsara) },
           { rotulo: 'Componente', valor: nombreComponente(h.componente) || 'por confirmar' },
           { rotulo: 'Confianza', valor: h.confianza.charAt(0).toUpperCase() + h.confianza.slice(1) },
           { rotulo: 'Citas', valor: `${verificadas} de ${h.citas.length} ${verificadas === 1 ? 'verificada' : 'verificadas'}` },
         ]} />
       <section className={estilos.bloque} aria-labelledby="t-obs">
         <Rotulo id="t-obs">Observación</Rotulo>
-        <p className={estilos.obs}>{h.observacion}</p>
+        <p className={estilos.obs}>{textoLegible(h.observacion)}</p>
         {h.citas.map((c, i) => <Cita key={i} cita={c} alAbrir={() => alAbrirCita(i)} />)}
       </section>
       {doc && nodo(doc) && (

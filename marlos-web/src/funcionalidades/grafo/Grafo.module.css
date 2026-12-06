@@ -1,6 +1,7 @@
 .grafo { position: absolute; inset: 0; }
 .lienzo { position: absolute; inset: 0; outline: none; }
-.lienzo:focus-visible { box-shadow: inset 0 0 0 2px var(--foco); }
+/* el contorno se pinta encima del canvas; la sombra interior quedaba tapada por él */
+.lienzo:focus-visible { outline: 2px solid var(--foco); outline-offset: -2px; }
 .lienzo :global(.graph-tooltip) {
   background: var(--superficie) !important; color: var(--tinta-2) !important; border: 1px solid var(--linea-fuerte);
   border-radius: var(--r-1) !important; padding: 7px 10px !important; font-family: var(--f-ui) !important;

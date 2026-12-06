@@ -1,6 +1,6 @@
 /* Gramática visual del grafo (DESIGN.md 4.1 y 4.2; fuente: bocetos/grafo.js) dibujada en canvas. */
 import { factorCuenta } from './agrupacion'
-import { formaNodo, nodoDe, type EnlaceGrafo, type NodoGrafo } from './modelo'
+import { formaNodo, fuenteNumero, nodoDe, radioDibujado, type EnlaceGrafo, type NodoGrafo } from './modelo'
 import type { Caja, Lado } from './etiquetas'
 import type { Paleta } from './paleta'
 
@@ -17,7 +17,8 @@ export interface EstadoNodo { ahora: number; opacidad: number; resaltado: boolea
 export function pintarNodo(ctx: CanvasRenderingContext2D, n: NodoGrafo, k: number, pal: Paleta, e: EstadoNodo): void {
   const x = n.x ?? 0, y = n.y ?? 0
   const t = n.nace == null || e.reducido ? 1 : salida((e.ahora - n.nace) / DUR_NODO)
-  const r = n.r * (0.6 + 0.4 * t)
+  const rd = radioDibujado(n, k)
+  const r = rd * (0.6 + 0.4 * t)
   ctx.save()
   ctx.globalAlpha = e.opacidad * t
   const forma = formaNodo(n)
@@ -28,14 +29,14 @@ export function pintarNodo(ctx: CanvasRenderingContext2D, n: NodoGrafo, k: numbe
       ctx.beginPath(); ctx.arc(x, y, r + 3.2, 0, Math.PI * 2); ctx.lineWidth = grosor(1, k); ctx.strokeStyle = pal.tinta3; ctx.stroke()
     }
     ctx.fillStyle = pal.lienzo
-    ctx.font = `700 ${Math.max(10, r * 0.72)}px ${pal.fuente}`
+    ctx.font = `700 ${fuenteNumero(r, k)}px ${pal.fuente}`
     ctx.textAlign = 'center'; ctx.textBaseline = 'middle'
     ctx.fillText(String(n.capitulo ?? ''), x, y + r * 0.04)
   } else if (forma === 'parte') {
     ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fillStyle = pal.tinta2; ctx.fill()
     ctx.fillStyle = pal.lienzo
     const sigla = n.sigla ?? ''
-    ctx.font = `700 ${Math.max(6, r * (sigla.length > 1 ? 0.72 : 0.9))}px ${pal.fuente}`
+    ctx.font = `700 ${Math.max(fuenteNumero(r, k), sigla.length > 1 ? 0 : r * 0.9)}px ${pal.fuente}`
     ctx.textAlign = 'center'; ctx.textBaseline = 'middle'
     ctx.fillText(sigla, x, y + r * 0.04)
   } else if (forma === 'anexo' || forma === 'portada') {
@@ -67,28 +68,29 @@ export function pintarNodo(ctx: CanvasRenderingContext2D, n: NodoGrafo, k: numbe
       const s = salida(ta)
       ctx.globalAlpha = e.opacidad * (1 - ta)
       ctx.lineWidth = grosor(1.2, k); ctx.strokeStyle = pal.tinta
-      ctx.beginPath(); ctx.arc(x, y, n.r + 6 * s, 0, Math.PI * 2); ctx.globalAlpha *= 0.55; ctx.stroke()
+      ctx.beginPath(); ctx.arc(x, y, rd + 6 * s, 0, Math.PI * 2); ctx.globalAlpha *= 0.55; ctx.stroke()
       ctx.globalAlpha = e.opacidad * (1 - ta) * 0.22
-      ctx.beginPath(); ctx.arc(x, y, n.r + 12 * s, 0, Math.PI * 2); ctx.stroke()
+      ctx.beginPath(); ctx.arc(x, y, rd + 12 * s, 0, Math.PI * 2); ctx.stroke()
     }
   }
   ctx.globalAlpha = 1
-  if (e.resaltado) { ctx.beginPath(); ctx.arc(x, y, n.r + 7, 0, Math.PI * 2); ctx.lineWidth = grosor(2.2, k); ctx.strokeStyle = pal.tinta; ctx.stroke() }
-  if (e.foco) { ctx.beginPath(); ctx.arc(x, y, n.r + 5 + 4 / k, 0, Math.PI * 2); ctx.lineWidth = 2 / k; ctx.strokeStyle = pal.foco; ctx.stroke() }
+  if (e.resaltado) { ctx.beginPath(); ctx.arc(x, y, rd + 7, 0, Math.PI * 2); ctx.lineWidth = grosor(2.2, k); ctx.strokeStyle = pal.tinta; ctx.stroke() }
+  if (e.foco) { ctx.beginPath(); ctx.arc(x, y, rd + 5 + 4 / k, 0, Math.PI * 2); ctx.lineWidth = 2 / k; ctx.strokeStyle = pal.foco; ctx.stroke() }
   ctx.restore()
 }
 
 export interface EstadoEnlace { ahora: number; opacidad: number; tocaResaltado: boolean; reciente: boolean; reducido: boolean }
 
-function extremos(e: EnlaceGrafo) {
+function extremos(e: EnlaceGrafo, k: number) {
   const a = nodoDe(e.source), b = nodoDe(e.target)
   if (!a || !b || a.x == null || b.x == null || a.y == null || b.y == null) return null
   const dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy) || 1
-  return { a, b, dx, dy, d, x1: a.x + dx / d * (a.r + 2), y1: a.y + dy / d * (a.r + 2), x2: b.x - dx / d * (b.r + 3), y2: b.y - dy / d * (b.r + 3) }
+  const ra = radioDibujado(a, k), rb = radioDibujado(b, k)
+  return { a, b, dx, dy, d, x1: a.x + dx / d * (ra + 2), y1: a.y + dy / d * (ra + 2), x2: b.x - dx / d * (rb + 3), y2: b.y - dy / d * (rb + 3) }
 }
 
 export function pintarEnlace(ctx: CanvasRenderingContext2D, e: EnlaceGrafo, k: number, pal: Paleta, est: EstadoEnlace): void {
-  const p = extremos(e)
+  const p = extremos(e, k)
   if (!p) return
   const { b, dx, dy, d, x1, y1, x2, y2 } = p
   const t = e.nace == null || est.reducido ? 1 : (est.ahora - e.nace) / DUR_ENLACE
@@ -132,24 +134,28 @@ export function pintarEnlace(ctx: CanvasRenderingContext2D, e: EnlaceGrafo, k: n
 
 /** Área de puntero de una arista (para la ficha con su motivo). */
 export function areaEnlace(ctx: CanvasRenderingContext2D, e: EnlaceGrafo, color: string, k: number): void {
-  const p = extremos(e)
+  const p = extremos(e, k)
   if (!p) return
   ctx.strokeStyle = color; ctx.lineWidth = 8 / k
   ctx.beginPath(); ctx.moveTo(p.x1, p.y1); ctx.lineTo(p.x2, p.y2); ctx.stroke()
 }
 
-/** Etiqueta ya ubicada por `ubicarEtiquetas` (caja en unidades del grafo). */
+/** Etiqueta ya ubicada por `ubicarEtiquetas` (caja en unidades del grafo). Se dibuja en píxeles de pantalla: una fuente
+ *  de 11/k unidades escalada por el zoom deja el trazo del halo y el relleno desalineados (el texto se ve doble). */
 export function pintarEtiqueta(ctx: CanvasRenderingContext2D, texto: string, caja: Caja, lado: Lado, k: number, pal: Paleta,
   e: { capitulo: boolean; faltante: boolean; opacidad: number }): void {
-  const tam = (e.capitulo ? 12.5 : 11) / k
+  const gx = lado === 'der' ? caja.x0 : lado === 'izq' ? caja.x1 : (caja.x0 + caja.x1) / 2
+  const gy = (caja.y0 + caja.y1) / 2
+  const m = ctx.getTransform()
+  const dpr = m.a / k || 1
+  const x = m.a * gx + m.c * gy + m.e, y = m.b * gx + m.d * gy + m.f
   ctx.save()
+  ctx.setTransform(1, 0, 0, 1, 0, 0)
   ctx.globalAlpha = e.opacidad
-  ctx.font = `${e.capitulo ? 600 : 500} ${tam}px ${pal.fuente}`
+  ctx.font = `${e.capitulo ? 600 : 500} ${(e.capitulo ? 12.5 : 11) * dpr}px ${pal.fuente}`
   ctx.textBaseline = 'middle'
   ctx.textAlign = lado === 'der' ? 'left' : lado === 'izq' ? 'right' : 'center'
-  const x = lado === 'der' ? caja.x0 : lado === 'izq' ? caja.x1 : (caja.x0 + caja.x1) / 2
-  const y = (caja.y0 + caja.y1) / 2
-  ctx.lineJoin = 'round'; ctx.lineWidth = 4 / k; ctx.strokeStyle = pal.lienzo
+  ctx.lineJoin = 'round'; ctx.lineWidth = 4 * dpr; ctx.strokeStyle = pal.lienzo
   ctx.strokeText(texto, x, y)
   ctx.fillStyle = e.faltante ? pal.faltante : pal.tinta2
   ctx.fillText(texto, x, y)

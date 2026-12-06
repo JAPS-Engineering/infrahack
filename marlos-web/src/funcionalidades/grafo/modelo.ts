@@ -65,3 +65,17 @@ export function formaNodo(n: Pick<NodoGrafo, 'tipo' | 'faltante' | 'portada'> & 
   if (n.tipo === 'apendice') return 'apendice'
   return 'suelto'
 }
+
+/** Piso en pantalla (px) del radio de capítulos, centros y partes: con el grafo alejado su número sigue legible. */
+export const PISO_RADIO = 9
+/** Piso en pantalla (px) del número o la sigla dentro del círculo. */
+export const PISO_NUMERO = 10
+
+/** Radio con que se dibuja el nodo con zoom `k`: capítulos, centros y partes no bajan de PISO_RADIO px en pantalla. */
+export function radioDibujado(n: Pick<NodoGrafo, 'r' | 'tipo' | 'faltante' | 'portada'> & Partial<Pick<NodoGrafo, 'papel' | 'virtual'>>, k: number): number {
+  const f = formaNodo(n)
+  return f === 'capitulo' || f === 'centro' || f === 'parte' ? Math.max(n.r, PISO_RADIO / k) : n.r
+}
+
+/** Tamaño (unidades del grafo) del número o la sigla dentro de un círculo de radio `r`: nunca menos de PISO_NUMERO px. */
+export const fuenteNumero = (r: number, k: number) => Math.max(PISO_NUMERO / k, r * 0.72)

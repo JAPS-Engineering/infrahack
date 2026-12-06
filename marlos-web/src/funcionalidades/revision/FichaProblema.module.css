@@ -1,7 +1,7 @@
 .prob { padding: 14px var(--e-5) 16px; border-bottom: 1px solid var(--linea); position: relative; background: var(--panel); }
 .abrir { display: block; width: 100%; text-align: left; border: 0; background: none; padding: 0; color: inherit; }
 .abrir:focus-visible { outline-offset: 4px; }
-.abrir:hover .obs { text-decoration: underline; text-decoration-color: var(--linea-fuerte); text-underline-offset: 4px; }
+.prob:not(.activa) .abrir:is(:hover, :focus-visible) .obs { text-decoration: underline; text-decoration-color: var(--linea-fuerte); text-underline-offset: 4px; }
 .meta { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; align-items: start; font-size: var(--t-xs); color: var(--tinta-2); }
 .metaIzq { display: flex; align-items: center; gap: 4px 12px; flex-wrap: wrap; min-width: 0; }
 .cap { color: var(--tinta-2); }

@@ -1,5 +1,5 @@
 /* Burbujas de agentes, líneas de lectura, partículas y destellos (DESIGN.md 4.3 y 6). Todo sale de eventos. */
-import type { NodoGrafo } from './modelo'
+import { radioDibujado, type NodoGrafo } from './modelo'
 import type { Paleta } from './paleta'
 
 const R = 19
@@ -91,7 +91,7 @@ export class Burbujas {
       return otros[0]!.angulo + 0.95 * Math.ceil(i / 2) * (i % 2 ? 1 : -1)
     }
     const base = Math.atan2(n.y ?? 0, n.x ?? 0)
-    const d = n.r + DIST / k
+    const d = radioDibujado(n, k) + DIST / k
     let mejor = -Infinity, elegido = base
     for (let s = 0; s < 24; s++) {
       const a = (s / 24) * Math.PI * 2
@@ -113,7 +113,7 @@ export class Burbujas {
   private posEn(doc: string | null, angulo: number, k: number): { x: number; y: number } | null {
     const n = doc ? this.entorno.nodo(doc) : undefined
     if (!n) return null
-    const d = n.r + DIST / k
+    const d = radioDibujado(n, k) + DIST / k
     return { x: (n.x ?? 0) + Math.cos(angulo) * d, y: (n.y ?? 0) + Math.sin(angulo) * d }
   }
 
@@ -152,7 +152,7 @@ export class Burbujas {
     pal: Paleta, ahora: number, quieto: boolean): void {
     const dx = (n.x ?? 0) - p.x, dy = (n.y ?? 0) - p.y, d = Math.hypot(dx, dy) || 1
     const x1 = p.x + dx / d * (R + 2) / k, y1 = p.y + dy / d * (R + 2) / k
-    const x2 = (n.x ?? 0) - dx / d * (n.r + 3), y2 = (n.y ?? 0) - dy / d * (n.r + 3)
+    const x2 = (n.x ?? 0) - dx / d * (radioDibujado(n, k) + 3), y2 = (n.y ?? 0) - dy / d * (radioDibujado(n, k) + 3)
     ctx.save()
     ctx.strokeStyle = color; ctx.lineWidth = 2 / k; ctx.lineCap = 'round'
     ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke()
@@ -206,22 +206,23 @@ export class Burbujas {
     ctx.save()
     ctx.strokeStyle = pal.hallazgo
     if (reducido || t < DESTELLO) {
-      ctx.lineWidth = 3 / k; ctx.beginPath(); ctx.arc(x, y, n.r + 5 / k, 0, Math.PI * 2); ctx.stroke()
+      ctx.lineWidth = 3 / k; ctx.beginPath(); ctx.arc(x, y, radioDibujado(n, k) + 5 / k, 0, Math.PI * 2); ctx.stroke()
     }
     if (!reducido && t < DESTELLO) {
       const s = salida(t / DESTELLO)
       ctx.globalAlpha = 0.5 * (1 - t / DESTELLO); ctx.lineWidth = 1.6 / k
-      ctx.beginPath(); ctx.arc(x, y, n.r + (13 * s) / k, 0, Math.PI * 2); ctx.stroke()
+      ctx.beginPath(); ctx.arc(x, y, radioDibujado(n, k) + (13 * s) / k, 0, Math.PI * 2); ctx.stroke()
       ctx.globalAlpha = 0.22 * (1 - t / DESTELLO); ctx.lineWidth = 1 / k
-      ctx.beginPath(); ctx.arc(x, y, n.r + (22 * s) / k, 0, Math.PI * 2); ctx.stroke()
+      ctx.beginPath(); ctx.arc(x, y, radioDibujado(n, k) + (22 * s) / k, 0, Math.PI * 2); ctx.stroke()
     }
     ctx.globalAlpha = 1
     if (!etiqueta) { ctx.restore(); return }
     const texto = `N.º ${d.numero} encontrado`
     ctx.font = `700 ${11.5 / k}px ${pal.fuente}`
     const w = ctx.measureText(texto).width + 16 / k, h = 22 / k
-    const izq = x - n.r - w - 8 / k
-    const bx = this.entorno.visible(izq, y) ? izq : x + n.r + 8 / k, by = y - n.r - h - 6 / k
+    const rn = radioDibujado(n, k)
+    const izq = x - rn - w - 8 / k
+    const bx = this.entorno.visible(izq, y) ? izq : x + rn + 8 / k, by = y - rn - h - 6 / k
     ctx.fillStyle = pal.hallazgo; ctx.beginPath(); ctx.roundRect(bx, by, w, h, 3 / k); ctx.fill()
     ctx.fillStyle = pal.sobreHallazgo; ctx.textAlign = 'left'; ctx.textBaseline = 'middle'
     ctx.fillText(texto, bx + 8 / k, by + h / 2 + 0.5 / k)

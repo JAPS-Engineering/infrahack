@@ -8,7 +8,7 @@ import { agrupar, CAPAS_INICIALES, fundirEnlaces, opacidadNivel } from './agrupa
 import { Burbujas } from './burbujas'
 import { asignarAnclas, fuerzaAncla, fuerzaColision, posicionRecordada, recordarPosiciones, type FaltantesRacimo } from './disposicion'
 import { recortarEtiqueta, ubicarEtiquetas, type Candidata, type Lado, type Obstaculo } from './etiquetas'
-import { idDe, radioCentro, radioNodo, radioParte, type EnlaceGrafo, type NodoGrafo } from './modelo'
+import { idDe, radioCentro, radioDibujado, radioNodo, radioParte, type EnlaceGrafo, type NodoGrafo } from './modelo'
 import { areaEnlace, DUR_AROS, DUR_ENLACE, fuenteEtiqueta, pintarEnlace, pintarEtiqueta, pintarNodo } from './pintar'
 import { leerPaleta, type Paleta } from './paleta'
 import { textoEnlace, textoNodo } from './textos'
@@ -18,6 +18,11 @@ export interface OpcionesEscena {
   reducido: boolean
   alElegirDoc: (doc: string) => void
 }
+
+/** Fracción del ancho de las etiquetas de capítulo que cuenta el encuadre general. */
+const MEDIA_ETIQUETA = 0.5
+/** Tope del acercamiento al elegir un racimo: deja contexto alrededor. */
+const ZOOM_RACIMO = 2.4
 
 const N = (x: NodeObject) => x as unknown as NodoGrafo
 const L = (x: LinkObject) => x as unknown as EnlaceGrafo
@@ -65,7 +70,7 @@ export class EscenaGrafo {
       .cooldownTime(5000).d3AlphaDecay(0.03).d3VelocityDecay(0.35)
       .nodeId('id')
       .nodeCanvasObject((n, ctx, k) => this.pintarNodo(N(n), ctx, k))
-      .nodePointerAreaPaint((n, color, ctx) => { const m = N(n); ctx.fillStyle = color; ctx.beginPath(); ctx.arc(m.x ?? 0, m.y ?? 0, m.r + 4, 0, Math.PI * 2); ctx.fill() })
+      .nodePointerAreaPaint((n, color, ctx, k) => { const m = N(n); ctx.fillStyle = color; ctx.beginPath(); ctx.arc(m.x ?? 0, m.y ?? 0, radioDibujado(m, k) + 4, 0, Math.PI * 2); ctx.fill() })
       .nodeLabel((n) => textoNodo(N(n), this.enlaces))
       .linkVisibility((l) => this.nivelEnlace(L(l)) > 0)
       .linkCanvasObjectMode(() => 'replace')
@@ -198,11 +203,11 @@ export class EscenaGrafo {
   zoomActual(): number { return this.k }
   todos(): NodoGrafo[] { return [...this.nodos.values()] }
 
-  /** Clic o Enter: un documento abre el lector; el centro de un capítulo agrupado acerca sus partes. */
+  /** Clic o Enter: un documento abre el lector; el centro de un capítulo agrupado encuadra su racimo entero. */
   elegir(id: string): void {
     const n = this.nodos.get(id)
     if (!n) return
-    if (n.virtual) { this.tocado = true; this.encuadrarDocs([n.id, ...(n.partes ?? [])], 600); return }
+    if (n.virtual) { this.tocado = true; this.encuadrarRacimo(n.racimo, 600); return }
     this.o.alElegirDoc(id)
   }
 
@@ -232,7 +237,8 @@ export class EscenaGrafo {
     this.vecinos = doc ? this.vecinosDe(doc) : new Set()
   }
 
-  /** Encuadre general: entra todo el anillo con las etiquetas de los capítulos hacia afuera, sin cortarse. */
+  /** Encuadre general: entra todo el anillo. Cuenta media etiqueta de cada capítulo: la que no cabe hacia afuera se
+   *  ubica hacia adentro del anillo, que tiene aire, y el grafo no se achica por el largo de los textos. */
   encuadrar(ms = 600): void {
     if (!this.g || !this.el || !this.nodos.size) return
     const ns = [...this.nodos.values()].filter((n) => n.x != null && n.y != null)
@@ -245,25 +251,41 @@ export class EscenaGrafo {
       ctx.font = fuenteEtiqueta(true, 1, this.pal)
       for (const n of ns) if (n.papel === 'centro') anchoEtiqueta.set(n.id, ctx.measureText(recortarEtiqueta(n.nombre, 34)).width + 8)
     }
-    const y0 = Math.min(...ns.map((n) => n.y! - n.r)), y1 = Math.max(...ns.map((n) => n.y! + n.r))
-    let k = 1, x0 = 0, x1 = 0
+    let k = 1, x0 = 0, x1 = 0, y0 = 0, y1 = 0
     for (let i = 0; i < 4; i++) {
-      x0 = Infinity; x1 = -Infinity
+      x0 = Infinity; x1 = -Infinity; y0 = Infinity; y1 = -Infinity
       for (const n of ns) {
-        const w = (anchoEtiqueta.get(n.id) ?? 0) / k, r = this.radioConPartes(n)
+        const w = (anchoEtiqueta.get(n.id) ?? 0) * MEDIA_ETIQUETA / k, r = this.radioConPartes(n, k)
         x0 = Math.min(x0, n.x! - r - (n.x! < 0 ? w : 0))
         x1 = Math.max(x1, n.x! + r + (n.x! >= 0 ? w : 0))
+        y0 = Math.min(y0, n.y! - r); y1 = Math.max(y1, n.y! + r)
       }
-      k = Math.min((W - (this.compacto() ? 24 : 32)) / Math.max(x1 - x0, 1), (H - 96) / Math.max(y1 - y0, 1), 4)
+      // arriba quedan las pestañas y abajo la leyenda, que flotan sobre el lienzo
+      k = Math.min((W - (this.compacto() ? 24 : 32)) / Math.max(x1 - x0, 1), (H - (this.compacto() ? 96 : 136)) / Math.max(y1 - y0, 1), 4)
     }
     const t = this.o.reducido ? 0 : ms
     this.g.centerAt((x0 + x1) / 2, (y0 + y1) / 2, t)
     this.g.zoom(Math.max(k, 0.05), t)
   }
 
-  encuadrarDocs(docs: string[], ms = 600): void {
-    const set = new Set(docs)
-    if (this.g && docs.length) this.g.zoomToFit(this.o.reducido ? 0 : ms, 70, (n) => set.has(N(n).id))
+  /** Encuadra el racimo de un capítulo (centro, partes, anexos y faltantes) con aire alrededor y zoom tope ZOOM_RACIMO. */
+  encuadrarRacimo(racimo: number, ms = 600): void {
+    if (!this.g || !this.el) return
+    const ns = [...this.nodos.values()].filter((n) => n.racimo === racimo && n.x != null && n.y != null)
+    if (!ns.length) return
+    const W = this.el.clientWidth, H = this.el.clientHeight
+    let k = this.k, x0 = 0, x1 = 0, y0 = 0, y1 = 0
+    for (let i = 0; i < 3; i++) {
+      const rs = ns.map((n) => radioDibujado(n, k))
+      x0 = Math.min(...ns.map((n, j) => n.x! - rs[j]!)); x1 = Math.max(...ns.map((n, j) => n.x! + rs[j]!))
+      y0 = Math.min(...ns.map((n, j) => n.y! - rs[j]!)); y1 = Math.max(...ns.map((n, j) => n.y! + rs[j]!))
+      // margen para las etiquetas a los lados y para las pestañas y la leyenda arriba y abajo
+      const mx = this.compacto() ? 48 : 180, my = this.compacto() ? 120 : 160
+      k = Math.min((W - mx) / Math.max(x1 - x0, 1), (H - my) / Math.max(y1 - y0, 1), ZOOM_RACIMO)
+    }
+    const t = this.o.reducido ? 0 : ms
+    this.g.centerAt((x0 + x1) / 2, (y0 + y1) / 2, t)
+    this.g.zoom(Math.max(k, 0.2), t)
   }
 
   /** Centra el documento; `tapadoDerecha` son los px de pantalla que cubre el lector a la derecha. */
@@ -374,16 +396,27 @@ export class EscenaGrafo {
     return null
   }
 
+  private centroDe = new Map<number, NodoGrafo>()
+
   private compacto(): boolean { return (this.el?.clientWidth ?? 1000) < 560 }
 
   /** Radio que ocupa un nodo con sus satélites: la etiqueta del centro de un capítulo va por fuera de sus partes. */
-  private radioConPartes(n: NodoGrafo): number {
-    if (!n.virtual || !n.partes?.length) return n.r
+  private radioConPartes(n: NodoGrafo, k: number): number {
+    const r = radioDibujado(n, k)
+    if (!n.virtual || !n.partes?.length) return r
     const cx = n.x ?? 0, cy = n.y ?? 0
-    return Math.max(n.r + 3, ...n.partes.map((id) => { const p = this.nodos.get(id); return p ? Math.hypot((p.x ?? 0) - cx, (p.y ?? 0) - cy) + p.r : 0 }))
+    return Math.max(r + 3, ...n.partes.map((id) => { const p = this.nodos.get(id); return p ? Math.hypot((p.x ?? 0) - cx, (p.y ?? 0) - cy) + radioDibujado(p, k) : 0 }))
   }
 
-  private lados(x: number, y: number): Lado[] {
+  private lados(x: number, y: number, n?: NodoGrafo): Lado[] {
+    // una parte lleva su etiqueta hacia afuera de su capítulo: dos partes vecinas no cruzan sus textos
+    const c = n?.papel === 'parte' ? this.centroDe.get(n.racimo) : undefined
+    if (c && n) {
+      const dx = (n.x ?? 0) - (c.x ?? 0), dy = (n.y ?? 0) - (c.y ?? 0)
+      const h: Lado = dx >= 0 ? 'der' : 'izq', v: Lado = dy >= 0 ? 'abajo' : 'arriba'
+      const resto = (['der', 'izq', 'abajo', 'arriba'] as Lado[]).filter((l) => l !== h && l !== v)
+      return Math.abs(dx) >= Math.abs(dy) ? [h, v, ...resto] : [v, h, ...resto]
+    }
     const ancho = this.el?.clientWidth ?? 0
     const sx = this.g ? this.g.graph2ScreenCoords(x, y).x : 0
     const izquierda = sx > ancho * 0.85 || x < -1
@@ -394,9 +427,10 @@ export class EscenaGrafo {
     const leidos = this.burbujas.docsLeidos()
     const candidatas: (Candidata & { texto: string; capitulo: boolean; faltante: boolean; opacidad: number })[] = []
     const obstaculos: Obstaculo[] = []
+    this.centroDe = new Map([...this.nodos.values()].filter((n) => n.virtual).map((n) => [n.racimo, n]))
     ctx.save()
     for (const n of this.nodos.values()) {
-      obstaculos.push({ id: n.id, x: n.x ?? 0, y: n.y ?? 0, r: n.r + 1.5 })
+      obstaculos.push({ id: n.id, x: n.x ?? 0, y: n.y ?? 0, r: radioDibujado(n, k) + 1.5 })
       const prioridad = this.prioridad(n, k, leidos)
       if (prioridad == null) continue
       const op = this.opacidadNodo(n.id)
@@ -407,8 +441,8 @@ export class EscenaGrafo {
       const texto = prioridad >= 90 ? base : recortarEtiqueta(base, this.compacto() && k < 1 ? 18 : 34)
       ctx.font = fuenteEtiqueta(capitulo, k, this.pal)
       const alto = ((capitulo ? 12.5 : 11) * 1.3) / k
-      candidatas.push({ id: n.id, x: n.x ?? 0, y: n.y ?? 0, r: this.radioConPartes(n), ancho: ctx.measureText(texto).width, alto,
-        prioridad, lados: this.lados(n.x ?? 0, n.y ?? 0), forzada: prioridad >= 60, texto, capitulo, faltante: n.faltante, opacidad: op * t })
+      candidatas.push({ id: n.id, x: n.x ?? 0, y: n.y ?? 0, r: this.radioConPartes(n, k), ancho: ctx.measureText(texto).width, alto,
+        prioridad, lados: this.lados(n.x ?? 0, n.y ?? 0, n), forzada: prioridad >= 60, texto, capitulo, faltante: n.faltante, opacidad: op * t })
     }
     // los faltantes de cada racimo llevan un solo rótulo "Faltan N" mientras sus etiquetas propias no se ven
     if (k < 2.2) for (const g of this.faltantes) {
@@ -416,7 +450,7 @@ export class EscenaGrafo {
       if (!ns.length) continue
       if (this.resaltado && !ns.some((n) => this.vecinos.has(n.id))) continue
       const cx = ns.reduce((s, n) => s + (n.x ?? 0), 0) / ns.length, cy = ns.reduce((s, n) => s + (n.y ?? 0), 0) / ns.length
-      const r = Math.max(...ns.map((n) => Math.hypot((n.x ?? 0) - cx, (n.y ?? 0) - cy) + n.r))
+      const r = Math.max(...ns.map((n) => Math.hypot((n.x ?? 0) - cx, (n.y ?? 0) - cy) + radioDibujado(n, k)))
       const texto = ns.length === 1 ? 'Falta 1' : `Faltan ${ns.length}`
       ctx.font = fuenteEtiqueta(false, k, this.pal)
       const t = Math.min(...ns.map((n) => (n.nace == null || this.o.reducido ? 1 : Math.min((ahora - n.nace) / DUR_AROS, 1))))

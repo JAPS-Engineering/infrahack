@@ -1,11 +1,11 @@
 import { memo, type CSSProperties } from 'react'
 import type { Agente } from '../../dominio/revision'
-import { colorOrganismo, letraGrupo, nombreEntidad, nombreGrupo } from '../../dominio/organismos'
+import { colorOrganismo, nombreEntidad, nombreGrupo } from '../../dominio/organismos'
 import { FichaCircular, Rotulo, clases } from '../../ui'
 import { useDocs } from '../proyecto/contextoDocs'
 import estilos from './ListaAgentes.module.css'
 
-const Fila = memo(function Fila({ a, conLetra }: { a: Agente; conLetra: boolean }) {
+const Fila = memo(function Fila({ a }: { a: Agente }) {
   const { nombre } = useDocs()
   const pags = a.pagIni != null ? (a.pagFin && a.pagFin !== a.pagIni ? `, págs. ${a.pagIni} a ${a.pagFin}` : `, pág. ${a.pagIni}`) : ''
   const que = a.estado === 'termino' ? `Terminó${a.segundos != null ? ` en ${Math.round(a.segundos)} s` : ''}`
@@ -15,7 +15,8 @@ const Fila = memo(function Fila({ a, conLetra }: { a: Agente; conLetra: boolean 
   return (
     <li className={clases(a.estado === 'termino' && estilos.listo, a.estado === 'error' && estilos.error)}
       style={{ '--color-org': colorOrganismo(a.entidad) } as CSSProperties}>
-      <FichaCircular entidad={a.entidad} letra={conLetra ? letraGrupo(a.grupo) : null} />
+      {/* sin la letra del grupo: el grupo va escrito al lado y la sigla queda en una sola línea */}
+      <FichaCircular entidad={a.entidad} />
       <span className={estilos.que}>
         <b>{nombreEntidad(a.entidad)} <small>{nombreGrupo(a.grupo)}</small></b>
         <span title={que}>{(a.estado === 'leyendo' || a.estado === 'busca') && <i className={estilos.punto} aria-hidden="true" />}{que}</span>
@@ -25,15 +26,19 @@ const Fila = memo(function Fila({ a, conLetra }: { a: Agente; conLetra: boolean 
   )
 })
 
-interface Props { agentes: Agente[]; enCola: number; total: number | null; listos: number; conLetra: (e: string) => boolean }
+interface Props {
+  agentes: Agente[]; enCola: number; total: number | null; listos: number
+  /** Lo usa la burbuja del grafo; en la lista el grupo ya va escrito. */
+  conLetra?: (e: string) => boolean
+}
 
 /** Agentes con estado escrito: leyendo documento y página, terminó, en cola. */
-export function ListaAgentes({ agentes, enCola, total, listos, conLetra }: Props) {
+export function ListaAgentes({ agentes, enCola, total, listos }: Props) {
   return (
     <section aria-labelledby="t-agentes">
       <Rotulo id="t-agentes" extra={`${listos} de ${total ?? agentes.length} listos`}>Agentes</Rotulo>
       <ul className={estilos.agentes}>
-        {agentes.map((a) => <Fila key={a.id} a={a} conLetra={conLetra(a.entidad)} />)}
+        {agentes.map((a) => <Fila key={a.id} a={a} />)}
         {enCola > 0 && (
           <li className={estilos.cola}>
             <span className={estilos.fichaCola} aria-hidden="true">+{enCola}</span>

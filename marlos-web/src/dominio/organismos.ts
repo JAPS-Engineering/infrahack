@@ -37,8 +37,14 @@ export const nombreEntidad = (entidad: string) => entidad.replace('Energia', 'En
 /** Letra del grupo temático bajo la sigla, cuando un organismo tiene más de un agente. */
 export const letraGrupo = (grupo: string) => grupo.charAt(0)
 
+/** Nombres legibles de los grupos temáticos del backend ("linea_base_2" da "Línea de base 2"). */
 const GRUPOS: Record<string, string> = {
-  descripcion: 'descripción', linea_base: 'línea de base', impactos: 'impactos',
-  medidas_seguimiento: 'medidas y seguimiento', normativa_pas: 'normativa y PAS',
+  descripcion: 'Descripción', linea_base: 'Línea de base', impactos: 'Impactos',
+  medidas_seguimiento: 'Medidas y seguimiento', normativa_pas: 'Normativa y PAS', reglas: 'Reglas',
 }
-export const nombreGrupo = (grupo: string) => GRUPOS[grupo] ?? grupo.replace(/_/g, ' ')
+export function nombreGrupo(grupo: string): string {
+  const m = /^(.*?)(?:_(\d+))?$/.exec(grupo.trim())
+  const base = (m?.[1] ?? grupo).toLowerCase(), n = m?.[2]
+  const nombre = GRUPOS[base] ?? (base.replace(/_/g, ' ').replace(/^./, (c) => c.toUpperCase()))
+  return n ? `${nombre} ${n}` : nombre
+}
