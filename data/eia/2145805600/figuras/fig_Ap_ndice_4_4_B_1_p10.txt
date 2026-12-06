@@ -1,0 +1,12 @@
+[Figura descrita por modelo de visión: Apéndice 4.4.B.1.pdf, página 10]
+TIPO: esquema / diagrama conceptual (no es gráfico de datos)
+
+TÍTULO Y NÚMERO: Figura 2.1 — “Modelo hidrológico conceptual de los DE de Mina Candelaria”. Cabecera del documento: “Modelación de balance de agua 1D para Depósitos de Estériles de Mina Candelaria”; “Memo Técnico”; logo “GSA GeoSystems Analysis, Inc.”.
+
+EJES, ESCALAS Y UNIDADES: No hay ejes, escalas ni coordenadas. No hay paneles con escalas distintas. Único valor dimensional legible: “100 m de Columna de Agua Simulado en el modelo”. El resto de flujos (evaporación, precipitación, escorrentía, recarga, filtración, percolación neta) no tiene unidades ni magnitudes.
+
+LEYENDA Y SÍMBOLOS: triángulo azul = “Almacenamiento”; texto “Percolación Neta” dentro del cuerpo del depósito; flechas negras = “Evaporación” (hacia arriba), “Precipitación” (hacia abajo), “Recarga subterránea” (hacia abajo) y “Filtración” (dentro del cilindro); flecha gris grande = “Escorrentía”; línea negra inclinada = “Nivel de agua Subterránea”; cilindro vertical = columna de agua/filtración; llave/corchete junto al cilindro; texto en rojo = “Gradiente unitario”.
+
+VALORES LEGIBLES: “Figura 2.1”; “100 m”; página “112”; fecha “Febrero 2020”; etiquetas de condiciones de borde: “Condición de Borde Superior: Condiciones Atmosféricas”, “Condición de Borde Inferior: Condiciones Atmosféricas” (escorrentía/nivel de agua) y “Condición de Borde Inferior: Gradiente unitario” (filtración). No se leen puntos, muestras, cotas, concentraciones ni coordenadas.
+
+ANOMALÍAS: ausencia de ejes, unidades, escalas y valores numéricos de flujo; no hay norma, límite de referencia ni umbrales; no hay datos de series temporales ni dispersión; “100 m” es la única dimensión explícita y no se relaciona con una escala gráfica; no se verifican fechas ni coordenadas contra el texto; el diagrama mezcla condiciones de borde superiores/inferiores para procesos distintos sin una tabla de parámetros; no se aprecian valores fuera de rango porque no hay datos cuantitativos.

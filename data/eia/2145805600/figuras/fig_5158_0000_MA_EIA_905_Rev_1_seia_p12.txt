@@ -1,0 +1,27 @@
+[Figura descrita por modelo de visión: 5158-0000-MA-EIA-905_Rev. 1_seia.pdf, página 12]
+TIPO: mapa/plano de ubicación (esquema cartográfico con tabla de vértices y inset de ubicación), no diagrama de Stiff/Piper ni serie temporal.
+
+TÍTULO Y NÚMERO: “Figura 2.2-5: Ubicación Fosa Dren Área Puerto en Instalación de faena Planta Desalinizadora.” (sección 2.2.3 “Fosas Dren Área Puerto”; encabezado de página: “5158 EIA OPTIMIZACIÓN Y CONTINUIDAD OPERACIONAL MINERA CANDELARIA”; fuente: “Arcadis, 2020”).
+
+EJES, ESCALAS Y UNIDADES:
+- Mapa principal: ejes de coordenadas UTM en metros; rótulos superiores “317.175” y “317.190” (ESTE) y rótulos laterales derechos verticales “7.006.130” y “7.006.110” (NORTE), con rejilla gris. Norte indicado por flecha “N”. Escala gráfica 0–5–10 m. Pie del mapa: “Coordenadas UTM en metros / Datum: WGS84, Huso 19S / Imagen Base: Imagery Arcgis 10.5”.
+- Tabla de vértices: ESTE y NORTE en UTM WGS 84 H19s; Superficie en m2.
+- Inset “UBICACIÓN”: mapa regional sin ejes ni escala legible.
+- Los distintos paneles no comparten escala numérica: el inset es regional sin escala visible; el mapa principal usa 0–10 m; la tabla usa unidades UTM/m2.
+
+LEYENDA Y SÍMBOLOS:
+- “SIMBOLOGÍA”: círculo rojo con cruz = “Vértice”; rectángulo rojo = “Fosa Dren Instalación de faena Planta Desalinizadora”; rectángulo gris/blanco = “Obras Proyecto”.
+- En el mapa: vértices etiquetados V1, V2, V3, V4 alrededor de un rectángulo alargado rayado en rojo (fosa dren); líneas negras de obras/proyecto; flecha norte; marcas de coordenadas en bordes.
+
+VALORES LEGIBLES:
+- Tabla: V1 ESTE 317176, NORTE 7006120; V2 ESTE 317178, NORTE 7006119; V3 ESTE 317173, NORTE 7006114; V4 ESTE 317172, NORTE 7006116; Superficie “15” (m2) aparece como celda única/agrupada junto a los vértices.
+- Mapa: marcas superiores 317.175 y 317.190; laterales 7.006.130 y 7.006.110; barra de escala 0, 5, 10 m.
+- Texto lateral derecho vertical (parcialmente legible): “CAVI SIGARCADIS|Especialidad Cartografía - PY5158O3 PRODUCTO|03|MXD|Permiso|138/Rev 05158-20200214 Fosa Dren Instalación de faena Planta Desalinizadora.mxd”.
+
+ANOMALÍAS:
+- La celda de “Superficie” con valor “15” no está claramente asociada a un único vértice (parece abarcar V1–V4); no se puede verificar si corresponde a cada fosa o al polígono total.
+- Los rótulos laterales “7.006.130”/“7.006.110” usan separador de miles ambiguo y no coinciden exactamente con el formato NORTE de la tabla (7006120/7006119/7006114/7006116); se lee como 7006130 y 7006110, pero no está explícito.
+- No se aprecia norma, límite de referencia ni umbral ambiental; no hay concentraciones ni cotas de nivel freático/agua.
+- El inset de ubicación no tiene escala, coordenadas ni rótulo de norte legible; la flecha negra sobre el inset no tiene leyenda.
+- El texto de encabezado/fuente menciona “Figura 2.2-5” y “Tabla 2.2-3” en el párrafo, pero solo se muestra la figura; la tabla de vértices es parte de la figura, no la Tabla 2.2-3 citada.
+- No se leen valores fuera de rango claros; la escala gráfica y las coordenadas son consistentes en magnitud (ESTE ~317.17x, NORTE ~700611x), aunque la superficie 15 m2 no se verifica geométricamente desde la imagen.

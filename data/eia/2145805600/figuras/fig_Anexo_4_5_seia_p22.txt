@@ -1,0 +1,40 @@
+[Figura descrita por modelo de visión: Anexo 4.5_seia.pdf, página 22]
+TIPO: serie de tiempo (múltiples paneles apilados) con flechas de dirección; no es un diagrama de Stiff/Piper ni un mapa.
+
+TÍTULO Y NÚMERO: sección “4.3.2.1 Resultados Invierno”; figura “Figura 4-1”; subtítulos/captions dentro de la página: “Captacion: Exceso salinidad y corrientes” y “Captacion: Parametros de oleaje”. Pie de figura: “Figura 4-1: series de tiempo en invierno de exceso de salinidad (en escala logarítmica), velocidad de corriente y elevación superficie libre en la captación. También se muestran parámetros de oleaje.”
+
+EJES, ESCALAS Y UNIDADES:
+- Panel superior de captación: eje y “Exceso salinidad [%]”, escala logarítmica con marcas 0.001, 0.005, 0.050, 0.500, 5.000; eje x compartido con fechas 1980-07-03, 07-08, 07-13, 07-18, 07-23, 07-28 y etiquetas “00:00”.
+- Segundo panel: “Velocidad corriente [m/s]”, escala lineal, marcas 0.00, 0.10, 0.20, 0.30, 0.40.
+- Tercer panel: “Direccion corriente [deg]”, escala lineal, marcas 0, 90, 180, 270, 360.
+- Cuarto panel: “Superficie Libre [m NHS]”, escala lineal, marcas 0.0, 0.4, 0.8, 1.2, 1.6.
+- Panel de oleaje superior: “Hm0 [m]”, escala lineal, marcas 0.0, 1.0, 2.0; eje x compartido con las mismas fechas.
+- Panel de oleaje inferior: “Tp [s]”, escala lineal, marcas 0, 5, 10, 15, 20, 25.
+- Los paneles de captación comparten el mismo eje x temporal; los dos paneles de oleaje también comparten un eje x temporal con fechas similares. No todos los paneles usan la misma escala vertical.
+
+LEYENDA Y SÍMBOLOS:
+- “Fondo [PSU]”: línea azul/negra oscura.
+- “Intermedio [PSU]”: línea azul/violeta.
+- “Superficie [PSU]”: línea cian.
+- “Limite [PSU]”: línea roja discontinua horizontal.
+- En oleaje: “Hm0 [m]”: línea verde; “Dm [deg]”: flechas verdes.
+
+VALORES LEGIBLES:
+- Límite rojo discontinuo en el panel de exceso de salinidad, horizontal en la marca 5.000.
+- En exceso de salinidad: línea oscura aproximadamente entre 0.02 y 0.05, con valores cercanos a 0.05 hacia 07-08 y hacia el final; línea violeta/azul mayormente cerca de 0.001–0.01; línea cian mayormente cerca de 0.001–0.01 con ascenso hacia ~0.02–0.03 cerca de 07-26/07-28.
+- Velocidad de corriente: curvas oscura/violeta/cian mayormente entre ~0.03 y ~0.13 m/s; pico cian cercano a ~0.20 m/s alrededor de 07-26.
+- Dirección de corriente: oscura/violeta alrededor de 90–110 deg; cian oscila ampliamente, con excursiones hacia 0–60 deg y picos hacia 270–360 deg alrededor de 07-13; hacia el final hay picos violeta/azul hacia ~180–200 deg y cian hacia ~0–30 deg.
+- Superficie libre: línea cian oscilante aproximadamente entre 0.3 y 1.6 m NHS durante todo el periodo.
+- Hm0: línea verde ~0.3 m al inicio, ~0.4–0.5 m cerca de 07-08, ~0.2–0.3 m en el centro, ~0.6–0.7 m cerca de 07-19, pico ~1.1 m cerca de 07-26 y descenso a ~0.3 m al final.
+- Tp: línea verde ~12–18 s; valores ~17–18 s cerca de 07-04 y 07-17, ~9–10 s cerca de 07-14, caída abrupta a ~5 s cerca de 07-25 y recuperación a ~11–15 s hacia el final.
+- Flechas verdes de Dm: múltiples flechas a lo largo de la parte inferior del panel Hm0; orientación variable, sin escala numérica legible.
+
+ANOMALÍAS:
+- Inconsistencia de unidades: la leyenda dice “[PSU]” para Fondo/Intermedio/Superficie/Limite, pero el eje vertical es “Exceso salinidad [%]” y el límite aparece como 5.000 en ese eje; no queda claro si 5.000 es % o PSU.
+- El texto verde pequeño en la parte superior derecha es ilegible; no debe usarse como dato.
+- El eje x repite “00:00” sobre cada fecha y no muestra una escala continua de horas; las fechas son legibles pero no se pueden reconstruir valores puntuales exactos sin datos subyacentes.
+- No hay rótulos numéricos sobre los puntos ni tabla de datos; los valores son aproximaciones visuales.
+- Las flechas Dm no tienen escala ni unidad numérica asociada más allá de “[deg]”.
+- El límite de referencia es único y horizontal (5.000); no se aprecian otras normas, umbrales o rangos de referencia.
+- Títulos/captions usan “Captacion” y “Parametros” sin acentos; no es una anomalía técnica mayor pero sí ortográfica.
+- Footer indica “Pág. 18 / 24”, “C2196-1-RP-CE-001-R2”, “Estudio de dilución”, “Documento impreso no controlado”; no hay discrepancia de fechas con el texto visible.

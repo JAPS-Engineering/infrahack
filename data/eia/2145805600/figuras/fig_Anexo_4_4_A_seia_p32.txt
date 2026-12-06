@@ -1,0 +1,17 @@
+[Figura descrita por modelo de visión: Anexo 4.4.A_seia.pdf, página 32]
+TIPO: gráfico de dispersión con dos paneles (correlación), con línea de tendencia punteada en cada panel.
+
+TÍTULO Y NÚMERO: “Figura 7.3 Correlación series de precipitación anual para estaciones de control”. Cabecera: “MODELO HIDROGEOLÓGICO CONCEPTUAL – PROYECTO CANDELARIA 2040”, con logos “flo solutions” y “DHI”. Pie: “Fuente: Elaboración propia”; página “30”; “Enero 2020”.
+
+EJES, ESCALAS Y UNIDADES:
+- Panel superior (“Correlación Estación Copiapó - Mina”): eje x “Precipitación [mm]”, rango visible 0–60, marcas cada 10; eje y “Precipitación [mm]”, rango visible 0–80, marcas cada 10.
+- Panel inferior (“Correlación Estación Elibor - Mina”): eje x “Precipitación [mm]”, rango visible 0–80, marcas cada 10; eje y “Precipitación [mm]”, rango visible 0–80, marcas cada 10.
+- Los dos paneles usan unidades mm, pero el rango x difiere (60 arriba vs 80 abajo) y la cuadrícula inferior es más fina/densa que la superior.
+
+LEYENDA Y SÍMBOLOS: no hay leyenda formal. En cada panel se ven cuadrados de color (naranja en Copiapó; verde en Elibor) como puntos de datos y una línea punteada (verde en Copiapó; naranja en Elibor) como tendencia. No hay símbolos diferenciados por categoría ni línea 1:1.
+
+VALORES LEGIBLES:
+- Panel superior: texto en gráfico “y = 1.0316x + 0.9608” y “R² = 0.7743”. Puntos aproximados (x,y) en mm: (0,6), (0,3), (0,1), (1,0), (3,0), (4,5), (5,6), (9,3), (9,10), (16,21), (16,40), (17,15), (19,14), (24,27), (28,18), (36,33), (42,30), (50,69). Línea de tendencia sube de ~(0,1) a ~(50,51).
+- Panel inferior: texto en gráfico “y = 0.9836x + 7.1049” y “R² = 0.679”. Puntos aproximados (x,y) en mm: (0,0), (0,19), (3,11), (3,4), (4,1), (4,5), (5,9), (6,5), (11,19), (15,56), (15,26), (19,42), (22,19), (26,20), (30,41), (33,55), (40,50), (69,61). Línea de tendencia sube de ~(0,7) a ~(69,75).
+
+ANOMALÍAS: ejes x con rangos distintos entre paneles (0–60 vs 0–80) aunque ambos rotulados igual; sin línea de referencia 1:1 ni límites/normas de precipitación; valores de “precipitación anual” en mm muy bajos para precipitación anual (máximos leídos ~69–75 mm), posiblemente inconsistentes con el concepto de serie anual; no hay unidades explícitas de año ni rango temporal; no hay leyenda ni referencia de estación/mina más allá del título; algunos puntos se solapan cerca del origen y no son totalmente separables; sin valores exactos tabulados, solo aproximaciones gráficas.

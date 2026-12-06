@@ -1,0 +1,35 @@
+[Figura descrita por modelo de visión: 5158-0000-MA-EIA-303_1_seia.pdf, página 14]
+TIPO: mapa/cartografía temática (ubicación de receptores de ruido), con imagen base satelital y simbología.
+
+TÍTULO Y NÚMERO: “Figura 3.3-4: Ubicación de receptores ruido en Área Puerto – vista sector Caldera.” Encabezado de página: “5158 EIA OPTIMIZACIÓN Y CONTINUIDAD OPERACIONAL MINERA CANDELARIA”. Pie de página: “14”.
+
+EJES, ESCALAS Y UNIDADES:
+- Eje horizontal superior: marcas 316.000, 318.000 y 320.000; texto inferior indica “Coordenadas UTM en metros”. No se aprecia rótulo de eje ni unidad explícita en el borde superior.
+- Eje vertical izquierdo: marcas 7.006.000 y 7.004.000; misma referencia UTM en metros. No se aprecia rótulo de eje ni unidad explícita en el borde izquierdo.
+- Escala gráfica: barra 0–1–2 con unidad “Km”.
+- Datos de proyección/base: “Datum: WGS84, Huso 19S”; “Imagen Base: Imagery Arcgis 10.5”; “Fuente: Arcadis, 2020.”
+- No hay paneles múltiples ni escalas distintas por panel; es un único mapa.
+
+LEYENDA Y SÍMBOLOS:
+- “SIMBOLOGÍA”
+- “Obras Proyecto”: contorno azul.
+- “Caso Base”: mancha gris.
+- “Receptores”: punto magenta = “Receptor Fauna”; punto verde = “Receptor Humano”.
+- “Cartografía Base”: cuadrado negro = “Localidad”; línea = “Red Vial”.
+- Flecha de norte en esquina superior derecha.
+
+VALORES LEGIBLES:
+- Puntos magenta (fauna): R6-FP, R7-FP, R8-FP.
+- Puntos verdes (humanos): R35-P, R36-P, R37-P, R38-P, R45-P, R40-P, R43-P, R44-P, R46-P, R41-P, R39-P, R42-P.
+- Etiquetas geográficas visibles: “Océano Pacífico”, “Punta Pedreros” (tenue), “Caldera”, “Comuna de Caldera”, “Ruta 5”, “C-314”, “C-354”.
+- Texto inferior: “En la Tabla 3.3-3, se presenta las coordenadas de ubicación, junto con una breve descripción de los puntos de registros continuos para evaluación del tránsito vehicular y su distribución se muestra en la Figura 3.3-1 y en la Figura 3.3-3.”
+- Texto vertical derecho, parcialmente legible: “C:\AT\SIGARCADIS\Especialidad Cartografía - PY15\15803 PRODUCTO31 MXDI\Ruido\Rev 015158-20200203 Rudo - Puntos AP.mxd” (última parte puede leerse como “Rudo”/“Ruido”; no se garantiza exactitud).
+
+ANOMALÍAS:
+- Los ejes no tienen rótulos explícitos ni unidades en los bordes; solo ticks y el texto general de coordenadas UTM.
+- Solo se leen dos marcas verticales (7.006.000 y 7.004.000) y tres horizontales (316.000, 318.000, 320.000); no hay tabla de coordenadas en la figura.
+- No se muestran valores de ruido, niveles, límites normativos o de referencia; solo ubicación de receptores.
+- Varios puntos verdes están muy próximos y sus etiquetas se solapan (R45-P/R40-P/R43-P/R44-P), dificultando lectura individual.
+- El texto inferior remite a Tabla 3.3-3 y Figuras 3.3-1 y 3.3-3, que no aparecen en esta página; no se puede verificar consistencia.
+- Posible inconsistencia tipográfica en la ruta de archivo vertical (“Rudo” vs “Ruido”); no se puede confirmar sin ampliar la imagen.
+- No hay anomalías de unidades evidentes más allá de la ausencia de rótulos de ejes; la escala está en Km y las coordenadas en metros UTM.

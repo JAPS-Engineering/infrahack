@@ -1,0 +1,12 @@
+[Figura descrita por modelo de visión: Anexo 4.4.A_seia.pdf, página 39]
+TIPO: gráfico de dispersión (con línea de tendencia)
+
+TÍTULO Y NÚMERO: “Figura 7.8 Correlación entre la Recarga Hidrológica del Modelo DGA-HIDROMAS 2013 y Caudal Anual en Copiapó en la Puerta (m3/s)”. Encabezado de página: “MODELO HIDROGEOLÓGICO CONCEPTUAL – PROYECTO CANDELARIA 2040”. Fuente citada bajo la figura: “Hidromas (2019)”.
+
+EJES, ESCALAS Y UNIDADES: un solo panel. Eje x: “Caudal en Copiapó en La Puerta (m³/s)”, escala 0 a 7, ticks enteros visibles (0,1,2,3,4,5,6,7). Eje y: “Recarga hidrológica modelo DGA 2013 (m³/s)”, escala 0 a 7, ticks enteros visibles (0,1,2,3,4,5,6,7). Ambos ejes usan la misma escala numérica 0–7 y la misma unidad m³/s; no hay paneles múltiples con escalas distintas.
+
+LEYENDA Y SÍMBOLOS: sin leyenda de series. Puntos azules circulares y una línea de tendencia punteada. Caja de ecuación dentro del gráfico: “y = 0.5105x + 1.2609” y “R² = 0.9038”.
+
+VALORES LEGIBLES: no se imprimen coordenadas individuales de cada punto. Se leen: ecuación y R²; ticks 0–7 en ambos ejes; puntos aproximados visualmente: grupo denso en x≈0,75–2,6 con y≈1,5–2,6; un punto aislado en x≈3,6, y≈3,4; un punto en x≈6,0, y≈4,3. El texto inferior menciona caudales medios de 1,67 m³/s y 0,55 m³/s para el tramo La Puerta – Canal Mal Paso, pero esos valores no aparecen como puntos ni cotas en el gráfico.
+
+ANOMALÍAS: sin leyenda ni línea de referencia 1:1 ni límites de aceptación/norma; la línea de tendencia no pasa por el origen (intercepto 1,2609) y la pendiente es <1 pese a que ambos ejes comparten unidades y escala; la recarga se expresa en m³/s, unidad de caudal, lo que no calza conceptualmente con una tasa de recarga; las coordenadas/fechas del texto (1,67 y 0,55 m³/s; Hidromas 2019; DGA 2013) no están codificadas en el gráfico; página 37, Enero 2020. Sin valores claramente fuera de rango.

@@ -1,0 +1,21 @@
+[Figura descrita por modelo de visión: Anexo 4.9_seia.pdf, página 20]
+TIPO: mapa/esquema cartográfico (dos paneles de ubicación y flujos), no gráfico de datos
+TÍTULO Y NÚMERO: “5158 EIA OPTIMIZACIÓN Y CONTINUIDAD OPERACIONAL MINERA CANDELARIA”; “Figura 5-2: Esquema de Flujos aportados por el Proyecto en la Fase de Construcción”
+EJES, ESCALAS Y UNIDADES:
+- Panel izquierdo: ejes UTM en metros; marcas superiores 360.000, 370.000 y 380.000; marcas laterales 6.970.000, 6.960.000 y 6.950.000. Barra de escala 0–5–10 km. Nota: “Coordenadas UTM en metros; Datum: WGS84, Huso 19S; Imagen Base: Imagery Arcgis 10.5”.
+- Panel derecho: marcas superiores 318.000, 320.000 y 322.000; marcas laterales derechas 7.006.000, 7.004.000 y 7.002.000. Barra de escala 0–1–2 km.
+- Los dos paneles usan escalas y extents distintos; no comparten la misma grilla ni la misma unidad de longitud visual.
+LEYENDA Y SÍMBOLOS:
+- SIMBOLOGÍA / Etapa de Construcción (Veh/dia): línea fina púrpura 0–50; línea media 51–100; línea más gruesa 101–150; línea más gruesa 151–200.
+- Cartografía Base: Área de Intervención (puntos/trama punteada), Obras Proyecto (contorno azul), Caso Base (relleno gris), Límite Comunal (línea de trazo-punto), Red Vial (línea gris).
+- Flechas de norte en ambos paneles; logos ARCADIS y Candelaria; fuente: “Ingeniar, sobre información aportada por el Titular.”
+VALORES LEGIBLES:
+- Panel izquierdo: comunas “Comuna de Copiapo” y “Comuna de Tierra Amarilla”; rutas/vías rotuladas “Ruta 30”, “C-33” y “C-204” (este último parcialmente legible); flecha norte; barra 0/5/10 km.
+- Panel derecho: “Comuna de Caldera”; vías/tramos rotulados “Camino Chileno Blanco” (vertical), “C-324” y “C-314”; flecha norte; barra 0/1/2 km.
+- Texto vertical de borde derecho parcialmente legible como referencia de archivo/producto; no se transcribe con seguridad.
+ANOMALÍAS:
+- Escalas y extents distintos entre paneles (izquierdo ~10 km; derecho ~2 km), sin indicación explícita de que sean zooms/regiones distintas.
+- No hay valores numéricos de flujos por tramo, solo rangos de legenda (0–50, 51–100, 101–150, 151–200 veh/día).
+- No se observan límites de referencia, umbrales ni norma asociada a los flujos.
+- Algunas etiquetas viales y el texto vertical de borde derecho son parcialmente ilegibles; no se deben usar como datos exactos.
+- No se leen coordenadas de puntos/muestras ni fechas; la única fecha aparente está en el texto vertical de archivo, no confirmada.

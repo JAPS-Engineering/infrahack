@@ -1,0 +1,38 @@
+[Figura descrita por modelo de visión: CAND_FLODHI_291109_Anexo_1.pdf, página 24]
+TIPO: tabla en imagen combinada con gráfico de barras (diagrama de barras horizontales) por figura; esquema de ensayo de packer.
+
+TÍTULO Y NÚMERO: "MODELO HIDROGEOLÓGICO CONCEPTUAL - DISTRITO CANDELARIA" (encabezado). Figuras: "Figura 4.12 Resultados ensayo tramo 51 m - 56 m" y "Figura 4.13 Resultados ensayo tramo 145 m - 150 m". Página 23, Noviembre 2019. Logo "fld solutions".
+
+EJES, ESCALAS Y UNIDADES:
+- Cada figura combina una tabla (sin ejes) y un gráfico de barras horizontales titulado "GRAFICO DE PATRON DE RESULTADOS PARA LA SELECCIÓN DE UNIDADES LUGEON".
+- Figura 4.12: eje x del gráfico "U.L." con escala 0,00–0,25 (ticks cada 0,05); eje y "ETAPA" con categorías 1–5. La tabla usa tiempo en minuto (0–10), presión P_w en Bars (2,00 / 3,00 / 4,00 / 3,00 / 2,00), caudal en l/min, q en l, G en l/min, Q en l/min/m, P_pr en bars, K en m/sec, U L.
+- Figura 4.13: eje x del gráfico "U.L." con escala 0,00–0,10 (ticks cada 0,02); eje y "ETAPA" 1–5. La tabla usa tiempo en minuto (0–10), P_w en Bars (5,00 / 7,50 / 10,00 / 7,50 / 5,00), caudal, q en l, G en l/min, Q en l/min/m, P_pr en bars, K en m/sec, U L.
+- Las escalas del eje x difieren entre paneles (0,25 vs 0,10), por lo que las barras no son comparables visualmente entre figuras.
+
+LEYENDA Y SÍMBOLOS: columnas de la tabla agrupadas por P_w (Bars), con subcolumnas "LECTURA CAUDAL." y "q (l)"; filas inferiores: q t(l), G (l/min), Q (l/min/m), Δp (bars), P_pr (bars), K (m/sec), U L. En el gráfico, barras azules horizontales por etapa (1–5). Texto rojo: "UNIDAD LUGEON SELECCIONADA" y "k (PERMEABILIDAD)".
+
+VALORES LEGIBLES:
+Figura 4.12 (tramo 51–56 m), por columna P_w:
+- P_w=2,00: lecturas 304,0→316,0; q t(l)=12,00; G=1,20 l/min; Q=0,24 l/min/m; P_pr=12,38 bars; K=2,2E-08 m/sec; U L=0,19.
+- P_w=3,00: lecturas 318,0→327,0; q t(l)=9,00; G=0,90; Q=0,18; P_pr=13,38; K=1,5E-08; U L=0,13.
+- P_w=4,00: lecturas 329,0→336,0; q t(l)=7,00; G=0,70; Q=0,14; P_pr=14,38; K=1,1E-08; U L=0,10.
+- P_w=3,00: lecturas 338,0→346,0; q t(l)=8,00; G=0,80; Q=0,16; P_pr=13,38; K=1,4E-08; U L=0,12.
+- P_w=2,00: lecturas 347,0→356,0; q t(l)=9,00; G=0,90; Q=0,18; P_pr=12,38; K=1,7E-08; U L=0,15.
+- Resumen rojo: UNIDAD LUGEON SELECCIONADA 0,14 U L; k (PERMEABILIDAD) 1,6E-03 m/día. Barras aproximadas (lectura visual): etapa 1 ≈0,20; etapa 2 ≈0,155; etapa 3 ≈0,115; etapa 4 ≈0,135; etapa 5 ≈0,155.
+Figura 4.13 (tramo 145–150 m):
+- P_w=5,00: lecturas 222,0→224,0; q t(l)=2,00; G=0,20; Q=0,04; P_pr=16,45; K=2,8E-09; U L=0,02.
+- P_w=7,50: lecturas 250,0→258,0; q t(l)=8,00; G=0,80; Q=0,16; P_pr=18,95; K=9,7E-09; U L=0,08.
+- P_w=10,00: lecturas 274,0→275,0; q t(l)=1,00; G=0,10; Q=0,02; P_pr=21,45; K=1,1E-09; U L=0,01.
+- P_w=7,50: lecturas 283,0→285,0; q t(l)=2,00; G=0,20; Q=0,04; P_pr=18,95; K=2,4E-09; U L=0,02.
+- P_w=5,00: lecturas 291,0→295,0; q t(l)=4,00; G=0,40; Q=0,08; P_pr=16,45; K=5,6E-09; U L=0,05.
+- Resumen rojo: UNIDAD LUGEON SELECCIONADA 0,04 U L; k (PERMEABILIDAD) 4,2E-04 m/día. Barras aproximadas: etapa 1 ≈0,035; etapa 2 ≈0,075; etapa 3 ≈0,012; etapa 4 ≈0,030; etapa 5 ≈0,055.
+- El párrafo introductorio menciona el ensayo final de packer en el tramo 111 m–116 m b.n.t. (cámara admite solo 2 litros) y referencia a la Figura 4.17.
+
+ANOMALÍAS:
+- Inconsistencia de unidades de permeabilidad: la tabla reporta K en m/sec (p. ej. 2,2E-08 m/sec) mientras el texto rojo reporta k en m/día (1,6E-03 m/día y 4,2E-04 m/día); no hay conversión explícita ni verificación.
+- La fila Δp (bars) aparece vacía en ambas tablas.
+- El párrafo de texto describe el tramo 111–116 m y cita la Figura 4.17, pero las figuras de la página son 4.12 (tramo 51–56 m) y 4.13 (tramo 145–150 m): no calzan con la narrativa.
+- Escalas del eje x de los gráficos difieren entre figuras (0,25 vs 0,10), dificultando comparación visual.
+- Los valores de barras en los gráficos no tienen rótulos numéricos; solo se leen de forma aproximada.
+- No se indica norma, límite de referencia ni criterio de selección de unidad Luegeon más allá del valor rojo seleccionado; la selección (0,14 y 0,04) no se explica explícitamente.
+- Sin unidades explícitas para "ETAPA" en el eje y de los gráficos.

@@ -1,0 +1,27 @@
+[Figura descrita por modelo de visión: Anexo 3.19.A Caract Vial_1_seia.pdf, página 28]
+TIPO: gráfico de línea titulado como histograma + tabla en imagen (página de informe, no mapa/perfil/serie de tiempo formal).
+
+TÍTULO Y NÚMERO:
+- Encabezado de página: “5158 EIA OPTIMIZACIÓN Y CONTINUIDAD OPERACIONAL MINERA CANDELARIA”.
+- Figura 5.2-8: “Histograma de Flujos empalme de ruta S/R (Centinela Blanco) con ruta C-364 (Veq / hora)”. Fuente: Ingeniar, 2019.
+- Tabla 5.2-2: “Periodización de flujo Empalme ruta S/R (Centinela Blanco) con ruta C-364 (Veq/hora)”. Fuente: Ingeniar, 2019.
+- Página 28.
+
+EJES, ESCALAS Y UNIDADES:
+- Figura 5.2-8: eje vertical etiquetado “Flujo vehicular (Veq/h)”, escala 0–600 en incrementos de 100, con líneas de cuadrícula horizontales. Eje horizontal etiquetado “Hora”, marcas visibles de 8:00 a 20:00, rotadas, aproximadamente cada hora. No se aprecia leyenda ni unidades distintas por panel; es un único panel.
+- Tabla 5.2-2: no tiene ejes; columnas “Hora” (dividida en dos subcolumnas) y “Vehículos Equivalentes”. Unidad indicada en el título: Veq/hora.
+
+LEYENDA Y SÍMBOLOS:
+- Sin leyenda. Una sola línea azul en la figura. En la tabla, la fila 7:30/8:30 aparece resaltada/negra en negrita (487). No hay símbolos de puntos ni marcadores de muestras visibles.
+
+VALORES LEGIBLES:
+- Figura 5.2-8 (aproximados, sin marcadores exactos): inicia cerca de 330 hacia 8:00; sube a un pico de aproximadamente 480–490 alrededor de 8:45–9:00; baja a ~290 hacia 9:30–10:00; ~235–250 en la zona de 11:00–12:30; sube a ~350 entre 13:30 y 15:00 con pequeñas oscilaciones; baja a ~255 hacia 16:00; permanece ~250–260 hasta ~17:30; sube a ~360 hacia 18:45–19:00; termina cerca de ~295 hacia 20:00.
+- Tabla 5.2-2 (exactas): 7:00–8:00 = 336; 7:15–8:15 = 460; 7:30–8:30 = 487; 7:45–8:45 = 469; 8:00–9:00 = 375; 8:15–9:15 = 299; 8:30–9:30 = 299; 8:45–9:45 = 285.
+- Texto asociado: período más relevante “Punta Mañana” en torno a las 08:30; mayor flujo registrado entre 07:30 y 08:30.
+
+ANOMALÍAS:
+- La figura se titula “Histograma” pero muestra una línea continua, sin barras ni distribución de frecuencia; tipo de gráfico inconsistente con el rótulo.
+- El gráfico cubre 8:00–20:00, mientras la tabla y el texto se concentran en 07:00–09:45; no hay marcas de datos exactos en la curva, solo lectura aproximada.
+- En la tabla, la columna “Hora” aparece dividida en dos subcolumnas (p. ej. 7:00 | 8:00) sin rótulo explícito de qué representan; la interpretación como intervalos no está aclarada.
+- No se aprecia norma, límite de referencia, umbral de congestión ni unidades alternativas; solo “Veq/h” y “Veq/hora”, que son equivalentes.
+- Sin coordenadas, fechas ni valores fuera de rango legibles; no hay evidencia de inconsistencia numérica entre la fila máxima de la tabla (487) y el pico aproximado del gráfico (~480–490), pero la figura no permite confirmarlo con precisión.

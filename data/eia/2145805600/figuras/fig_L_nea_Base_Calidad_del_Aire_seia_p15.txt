@@ -1,0 +1,26 @@
+[Figura descrita por modelo de visión: Línea Base Calidad del Aire_seia.pdf, página 15]
+TIPO: gráfico de dispersión/serie de tiempo por días (dos paneles), no mapa ni perfil.
+
+TÍTULO Y NÚMERO:
+- Figura 3.4: Concentraciones diarias de MP10 (µg/m³N), 2014-2018, estación Caldera
+- Figura 3.5: Concentraciones diarias de MP10 (µg/m³N), 2018, estación Tierra Amarilla (ENAMI)
+Página con logo GEOAIRE y pie de página: “14”, “La Concepción 191, Oficina 508 – Providencia – Santiago – CHILE”, sitio web y contacto.
+
+EJES, ESCALAS Y UNIDADES:
+- Figura 3.4: eje vertical “MP10 (µg/m³N)” con marcas visibles 0, 50, 100, 150, 200, 250 y 300; eje horizontal con marcas mensuales “01-Ene”, “01-Feb”, …, “01-Dic”. Línea horizontal roja en 150 con rótulo “Valor Norma Primaria”. Escala vertical distinta de la Figura 3.5.
+- Figura 3.5: eje vertical “MP10 (µg/m³N)” con marcas visibles 0, 25, 50, 75, 100, 125, 150, 175, 200 y 225; eje horizontal con marcas mensuales “01-Ene” … “01-Dic”. Línea horizontal roja en 150 con rótulo “Valor Norma Primaria”. Escala vertical distinta de la Figura 3.4.
+
+LEYENDA Y SÍMBOLOS:
+- Ambos gráficos muestran leyenda inferior con cinco entradas: “Año 2014” (azul), “Año 2015” (negro), “Año 2016” (verde), “Año 2017” (naranja) y “Año 2018” (violeta/gris). Los puntos son pequeños, sin etiquetas numéricas. En la Figura 3.5 la leyenda repite los cinco años aunque el título indica solo 2018; los puntos visibles aparecen casi todos del mismo color violeta/azul.
+
+VALORES LEGIBLES:
+- Figura 3.4: nube densa de puntos diarios mayoritariamente entre ~15 y ~40 µg/m³N; algunos puntos aislados hacia ~60-90 µg/m³N; al menos un punto cerca de ~125 µg/m³N y uno alto cerca de ~255-260 µg/m³N (alrededor de abril). Línea de referencia en 150 µg/m³N. No se pueden leer valores exactos día a día.
+- Figura 3.5: puntos diarios dispersos aproximadamente entre ~25 y ~125 µg/m³N, con un punto alto cercano a ~185-190 µg/m³N (hacia octubre) y otros alrededor de ~110-140 µg/m³N. Línea de referencia en 150 µg/m³N. No se pueden leer valores exactos día a día.
+
+ANOMALÍAS:
+- Escalas verticales distintas entre paneles (máx. ~300 vs ~225) y marcas distintas (50 vs 25), lo que dificulta comparar visualmente.
+- Figura 3.5 tiene leyenda de cinco años pese a ser “2018”; posible inconsistencia o reutilización de plantilla.
+- En Figura 3.4 hay puntos claramente por encima de la línea de 150 (p. ej. ~255), mientras que en Figura 3.5 solo se aprecia un punto claramente por encima de 150 (~185-190); no hay tabla ni rótulos que confirmen valores.
+- Los ejes horizontales no muestran años por marca; solo meses, y la distinción entre años depende de la leyenda de colores, poco legible.
+- No se aprecia unidad de referencia adicional ni tabla de cumplimiento; la única referencia visible es la línea roja “Valor Norma Primaria” en 150 µg/m³N.
+- No se leen coordenadas, fechas exactas ni concentraciones puntuales; solo aproximaciones por posición respecto a la rejilla.

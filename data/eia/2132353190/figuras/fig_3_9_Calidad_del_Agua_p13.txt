@@ -1,0 +1,27 @@
+[Figura descrita por modelo de visión: 3.9 Calidad del Agua.pdf, página 13]
+TIPO: serie de tiempo / gráfico de evolución temporal (dos paneles de líneas con marcadores)
+
+TÍTULO Y NÚMERO: Figura 3.9-6: Gráfico de evolución de SO₄. / Figura 3.9-7: Gráfico de evolución de Cl. Página 13 de 35; pie: “3.9 - Línea de Base Calidad de Agua Subterránea”, “4840-0000-MA-EIA-001_1”, “Marzo, 2017”.
+
+EJES, ESCALAS Y UNIDADES:
+- Figura 3.9-6: eje Y “SO4 (mg/l)” en escala logarítmica con marcas visibles 100, 1000 y 10000; eje X “Time” con marcas temporales rotatas aproximadamente desde 01/96 hasta 01/16. Hay una línea horizontal punteada en 1000 mg/l.
+- Figura 3.9-7: eje Y “Cl (mg/l)” con marcas visibles 0, 1, 10, 100 y 1000 (aparentemente logarítmico, pero con marca 0); eje X “Time” con marcas rotatas aproximadamente desde 01/95 hasta 01/16.
+- Los dos paneles usan escalas Y distintas en contenido, aunque ambas son logarítmicas/con marcas por décadas; los ejes X son temporales pero no muestran unidades adicionales.
+
+LEYENDA Y SÍMBOLOS:
+- Figura 3.9-6: WB1 = línea roja con triángulos; WB2 = línea azul con círculos.
+- Figura 3.9-7: WB1 = línea roja con triángulos; WB2 = línea azul con triángulos invertidos.
+- Líneas verticales amarillas con rótulos romanos I, II, III y IV; leyenda de eventos: I) Inicio operación 2500 tpd (1996); II) Paralización operación (1998); III) Reinicio operación (2004); IV) Operación 4000 tpd (2005). Fuente: ARCADIS, 2017.
+
+VALORES LEGIBLES:
+- Figura 3.9-6: WB1 (rojo) se mantiene visualmente alrededor de ~600–800 mg/l antes de ~2006 y luego sube a rangos cercanos a ~1200–1600 mg/l, con picos algo mayores hacia 2009–2010; WB2 (azul) oscila principalmente entre ~400 y ~1100 mg/l, con descensos hacia ~250–300 mg/l y algunos picos cerca de ~1000–1100 mg/l. Línea de referencia punteada en 1000 mg/l.
+- Figura 3.9-7 (texto e imagen): concentraciones de Cl similares en WB1 y WB2; mínimos 48 mg/l (WB1) y <0,01 mg/l (WB2); máximos 543 mg/l en ambos casos; promedio 219 mg/l para WB1 y 158 mg/l para WB2; mínimo de WB2 (<0,01) en 2011; tendencia estable alrededor de 100 mg/l hasta 2004, aumento paulatino hasta 2009 (543 mg/l) y descenso posterior hacia ~100 mg/l en 2015.
+- En el gráfico de Cl, WB1 y WB2 parten cerca de ~100 mg/l a comienzos de década, suben hacia ~400–600 mg/l alrededor de 2008–2009, y luego bajan hacia ~100–150 mg/l hacia 2015; WB2 muestra un valle abrupto cercano a 0,5–1 mg/l en 2011.
+
+ANOMALÍAS:
+- En Figura 3.9-7 el eje Y incluye marca “0” pese a apariencia logarítmica; 0 no es válido en escala logarítmica.
+- El eje X de Cl comienza en 01/95 mientras la leyenda de eventos sitúa el inicio de operación en 1996; el eje X de SO4 aparece centrado desde 01/96, sin rótulo de unidades.
+- Los marcadores de WB2 difieren entre figuras (círculos en SO4 vs triángulos invertidos en Cl).
+- No se aprecia una norma o límite de referencia explícito para Cl; en SO4 solo se ve una línea punteada en 1000 mg/l, sin rótulo que lo identifique como límite.
+- Los valores exactos de puntos individuales no están etiquetados; solo se leen rangos aproximados y los valores textuales citados.
+- Las fechas/rótulos del eje X están muy inclinados y algunos son difíciles de verificar con certeza.

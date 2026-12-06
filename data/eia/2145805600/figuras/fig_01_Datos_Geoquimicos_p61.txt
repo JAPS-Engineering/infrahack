@@ -1,0 +1,38 @@
+[Figura descrita por modelo de visión: 01 Datos Geoquimicos.pdf, página 61]
+TIPO: serie de tiempo / gráfico de dispersión multipanel (6 paneles, 2 filas x 3 columnas), con marcadores sin líneas continuas visibles.
+
+TÍTULO Y NÚMERO: encabezado “INFORME TÉCNICO / Informe Resumen de Datos Geoquímicos”; documento “No. de Documento: 5C13033-3600-R-C-002 – Rev E”; “Depósito de Relaves Los Diques”; “Fecha: 30-Sep-14”; “Página: 55 de 72”; pie de figura: “Figura 17 – Resultados de Ensayos de Celda Húmeda, pH de Lixiviado y Concentraciones de Alcalinidad Total”.
+
+EJES, ESCALAS Y UNIDADES:
+- Fila superior: ejes y “pH (s.u.)”, escala 4–10 con marcas 4, 6, 8, 10. Eje x “Tiempo (semana)”.
+  - Panel superior izquierdo: x 0–30, marcas 0, 10, 20, 30.
+  - Panel superior central: x 0–60, marcas 0, 20, 40, 60.
+  - Panel superior derecho: x 0–60, marcas 0, 20, 40, 60.
+- Fila inferior: ejes y “Total Alc (mg/L CaCO₃)”, escala 0–50 con marcas 0, 10, 20, 30, 40, 50. Eje x “Tiempo (semana)”.
+  - Panel inferior izquierdo: x 0–30, marcas 0, 10, 20, 30.
+  - Panel inferior central: x 0–60, marcas 0, 20, 40, 60.
+  - Panel inferior derecho: x 0–60, marcas 0, 20, 40, 60.
+- Escalas distintas por columna: izquierda usa 0–30 semanas; central y derecha usan 0–60 semanas. Los valores de pH y alcalinidad comparten la misma escala por fila.
+
+LEYENDA Y SÍMBOLOS:
+- Panel izquierdo (superior e inferior), título “pH PAG/Non-PAG Muestras” y “Alcalinidad PAG/Non-PAG Muestras”: HC-1 RU 30 (8 cic), HC-3 RU 30 (8 cic), HC-10 RU 30 (28 cic), HC-15 RU 30 (28 cic), HC-17 RU 40 (8 cic), HC-4 RU 61 (28 cic), HC-7 RU 61 (8 cic). Marcadores: rombos azul oscuro, cuadrados rojo, x azul claro, círculos naranja, signos “+” negro, triángulos verdes y triángulos verde claro.
+- Panel central (superior e inferior), título “pH PAG Muestras” y “Alcalinidad PAG Muestras”: HC-9 RU 30, HC-13 RU 30, HC-2 RU 69. Marcadores: estrellas/rombos azul verdoso, rombos azul claro y cuadrados amarillos.
+- Panel derecho (superior e inferior), título “pH PAG Muestras” y “Alcalinidad PAG Muestras”: HC-5 RU 40, HC-8 RU 40, HC-11 RU 40, HC-14 RU 40, HC-6 RU 61, HC-12 RU 61, HC-16 RU 61. Marcadores: círculos melocotón/rosa/naranja/azul claro, triángulos abiertos, triángulos negros rellenos y triángulos grises rellenos.
+
+VALORES LEGIBLES:
+- No hay tabla numérica; los valores son aproximados por posición de marcadores.
+- Superior izquierdo (pH, 0–30 sem): mayoría de series entre ~7.1 y ~9.3; HC-3 rojo y HC-1 azul oscuro cerca de ~8.8–9.3 al inicio; HC-15 naranja ~9.0 inicial bajando a ~7.5–7.8; HC-4/HC-7 verde ~7.0–8.0; HC-17 “+” negro alrededor de ~8.0; HC-10 x azul claro ~8.3 inicial a ~7.8.
+- Superior central (pH, 0–60 sem): HC-13 azul claro inicia ~8.8–9.0 y cae a ~7.2–7.4; HC-9 azul verdoso ~7.5–7.7 inicial a ~7.1–7.3; HC-2 amarillo ~7.4–7.6 inicial a ~6.9–7.1.
+- Superior derecho (pH, 0–60 sem): HC-11 naranja/marrón ~8.7–9.0 casi plano hasta ~38 sem; HC-14 azul claro ~8.6–8.8 inicial a ~7.3–7.5; HC-5/HC-8 melocotón/rosa ~7.6–7.8 inicial a ~6.4–6.6; HC-6/HC-12 triángulos abiertos/negros ~7.6–7.9 inicial a ~6.8–7.1; HC-16 gris desciende desde ~7.4–7.6 a ~4.5 hacia 60 sem.
+- Inferior izquierdo (alcalinidad, 0–30 sem): “+” negro HC-17 alto, ~45–47 al inicio y ~25 en semanas intermedias; naranja HC-15 ~39 inicial y ~12–17 en meseta; azul oscuro HC-1 ~22–25 inicial a ~11–13; rojo HC-3 ~15–24 en semanas tempranas; x azul claro HC-10 ~22 inicial a ~8–10; triángulos verdes HC-4/HC-7 ~9 inicial a ~2–4.
+- Inferior central (alcalinidad, 0–60 sem): azul claro HC-13 inicia ~22–23 y baja a ~8–10; azul verdoso HC-9 ~13–15 inicial a ~4–6; amarillo HC-2 ~11–13 inicial a ~3–4.
+- Inferior derecho (alcalinidad, 0–60 sem): negro HC-12 tiene pico ~37–38 muy temprano y luego ~7–10; naranja HC-11 ~27–29 inicial a ~8–10; azul claro HC-14 ~16–18 inicial a ~9–11; melocotón/rosa HC-5/HC-8 ~15–17 inicial a ~7–9; triángulos abiertos HC-6 ~11–13 inicial a ~5–7; negros HC-12 ~10–12 inicial a ~4; grises HC-16 ~8–10 inicial a ~2.
+
+ANOMALÍAS:
+- Los títulos de los paneles central y derecho son idénticos (“pH PAG Muestras” / “Alcalinidad PAG Muestras”) aunque representan conjuntos de muestras distintos; el panel izquierdo sí distingue “PAG/Non-PAG”, pero la leyenda no identifica explícitamente qué series son PAG y cuáles Non-PAG.
+- Escalas de tiempo inconsistentes entre columnas: izquierda 0–30 semanas frente a central/derecha 0–60 semanas; no se indica por qué.
+- No se observan líneas de referencia, límites de norma, umbrales o bandas de aceptación en ningún panel.
+- No hay tabla de datos ni coordenadas; solo marcadores aproximados, por lo que no deben tomarse como valores exactos.
+- Las unidades de pH son “s.u.” y la alcalinidad “mg/L CaCO₃”; no hay unidad para “RU” ni “cic” más allá de su uso en leyenda.
+- En el panel inferior derecho hay un pico negro muy temprano (~37–38 mg/L CaCO₃) que se separa claramente de la tendencia posterior; no se explica en la figura.
+- La página no muestra incertidumbre, n de réplicas, fechas de muestreo ni coordenadas; solo semana y series RU.

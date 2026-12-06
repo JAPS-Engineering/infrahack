@@ -1,0 +1,17 @@
+[Figura descrita por modelo de visión: 3.1 Clima y Meterología_seia.pdf, página 24]
+TIPO: serie de tiempo / gráfico de distribución por horas (línea con banda de rango sombreada), dos paneles apilados verticalmente
+
+TÍTULO Y NÚMERO: Figura 2.9: «Distribución del ciclo diario completo, Velocidad del viento (m/s), estación Tierra Amarilla (TAMA), periodo enero 2014 – diciembre 2018»; Figura 2.10: «Distribución del ciclo diario completo, Velocidad del viento (m/s), estación Paipote, periodo enero 2018 – diciembre 2018». Encabezado de página: logotipo GEOAIRE (Air Quality Modeling & Data Analysis). Pie de página: número 23 y datos de contacto (La Concepción 191, Oficina 508 – Providencia – Santiago – CHILE; http://www.geoaire.cl; contacto@geoaire.cl; +56 2 22093838; 09883-6590).
+
+EJES, ESCALAS Y UNIDADES:
+- Figura 2.9 (superior): eje X «Horas», marcas 0 a 23; eje Y «Velocidad del viento (m/s)», marcas 0 a 6.
+- Figura 2.10 (inferior): eje X «Horas», marcas 0 a 23; eje Y «Velocidad del viento (m/s)», marcas 0 a 10.
+- Los dos paneles usan escalas Y distintas (0–6 m/s vs 0–10 m/s) para la misma variable; no hay rótulos de unidades adicionales ni líneas de referencia.
+
+LEYENDA Y SÍMBOLOS: línea azul oscura = «Media»; banda sombreada lila con marcadores de diamante = «Rango 90%». Marca de agua «Highcharts.com» en la esquina inferior derecha de cada gráfico.
+
+VALORES LEGIBLES (aproximados, sin etiquetas de datos):
+- Figura 2.9: media ≈1.5 m/s (h 0–8), sube a ≈3.8 m/s entre h 14–16, baja a ≈1.6 m/s a h 23. Banda inferior ≈0.3–0.5 m/s (h 0–11), ≈2.2 m/s en h 14–17, ≈0.3 m/s a h 23. Banda superior ≈2.7 m/s (h 0), ≈4.8 m/s en h 15–16, ≈2.8 m/s a h 23.
+- Figura 2.10: media ≈2.9 m/s (h 0), ≈2.4 m/s (h 2–9), ≈5.0 m/s en h 16, ≈3.2 m/s a h 23. Banda inferior ≈0.9–1.0 m/s (h 0–10), ≈2.4 m/s en h 14–17, ≈1.1 m/s a h 23. Banda superior ≈5.2 m/s (h 0), ≈8.3 m/s en h 16, ≈5.8 m/s a h 23.
+
+ANOMALÍAS: escalas Y inconsistentes entre paneles (0–6 vs 0–10 m/s) que dificultan comparar visualmente las medias; sin valores numéricos etiquetados ni tabla de datos; sin norma, límite de referencia o umbral de calidad del aire; sin coordenadas de estaciones; periodos distintos (2014–2018 vs 2018); valores leídos son estimaciones visuales, no datos exactos.

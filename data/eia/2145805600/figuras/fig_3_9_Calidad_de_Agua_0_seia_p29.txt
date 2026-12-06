@@ -1,0 +1,31 @@
+[Figura descrita por modelo de visión: 3.9 Calidad de Agua_0_seia.pdf, página 29]
+TIPO: figura compuesta con boxplot/diagrama de caja (panel a), tabla resumen (panel b) y gráfico de dispersión temporal (panel c)
+
+TÍTULO Y NÚMERO: “Figura 3.9.15: Variación Espacial y Temporal del Cobre en Sector Quebrada de Nantoco”. Cabecera de página: “5158 EIA OPTIMIZACIÓN Y CONTINUIDAD OPERACIONAL MINERA CANDELARIA”; sección “k. Cobre”; pie: “Fuente: Elaboración HIDROMAS 2019”; página 29.
+
+EJES, ESCALAS Y UNIDADES:
+- Panel a) “Variación Espacial”: eje y “Cobre Total (mg/L)”, marcas visibles 0, 0,05, 0,1, 0,15 y 0,2; eje x categórico con categorías “Pozo B1”, “WM4”, “WM16” y “WM15” (sin escala numérica).
+- Panel b) “Tabla Resumen”: no tiene ejes; columnas ID, MIN (mg/L), P25 (mg/L), P50 (mg/L), P75 (mg/L), MAX (mg/L).
+- Panel c) “Variación Temporal”: eje y “Cobre Total (mg/L)”, marcas visibles 0, 0,05, 0,1, 0,15 y 0,2; eje x “Fecha de Muestreo”, marcas 2013, 2014, 2015, 2016, 2017, 2018 y 2019.
+- Los paneles a y c usan la misma escala de y (0 a 0,2 mg/L); el eje x difiere: categórico en a y temporal en c.
+
+LEYENDA Y SÍMBOLOS:
+- Tabla “Simbología Temporal”: Pozo B1 = círculo azul; WM4 = triángulo verde claro; WM15 = cuadrado naranja; WM16 = rombo marrón.
+- En panel c también aparece una línea vertical discontinua azul alrededor de 2015, con etiqueta vertical parcialmente legible tipo “RCA … 2015” (no se lee con seguridad el código completo).
+
+VALORES LEGIBLES:
+- Tabla resumen:
+  - Pozo B1: MIN 0,01; P25 0,0100; P50 0,0700; P75 0,0700; MAX 0,0800 mg/L.
+  - WM4: MIN 0,01; P25 0,0118; P50 0,0250; P75 0,0580; MAX 0,2000 mg/L.
+  - WM15: MIN 0,00162; P25 0,0063; P50 0,0131; P75 0,0221; MAX 0,0650 mg/L.
+  - WM16: MIN 0,00162; P25 0,0099; P50 0,0100; P75 0,0200; MAX 0,0500 mg/L.
+- Panel a: WM4 muestra caja baja con varios puntos/outliers hacia arriba y whisker/outlier hasta ~0,2 mg/L; Pozo B1 concentra valores aproximadamente entre 0 y 0,08 mg/L; WM16 y WM15 se mantienen bajos, con WM15 incluyendo valores alrededor de 0,06–0,07 mg/L.
+- Panel c: puntos dispersos por años 2013–2019; WM4/triángulos verdes alcanzan valores cercanos a 0,2 mg/L en 2013 y 2014 y luego bajan hacia valores bajos; Pozo B1/círculos azules aparecen principalmente en 2013–2014 con valores ~0,05–0,08 mg/L y luego muy bajos; WM15/cuadrados naranjas y WM16/rombos marrones aparecen sobre todo desde 2016–2017 en adelante, mayormente por debajo de ~0,07 mg/L. No se pueden leer coordenadas exactas de cada punto.
+
+ANOMALÍAS:
+- El orden de las categorías en el panel a es Pozo B1, WM4, WM16, WM15, mientras que la tabla resumen lista Pozo B1, WM4, WM15, WM16: desorden de filas/columnas entre paneles.
+- WM4 y Pozo B1 comparten MIN 0,01 mg/L; WM15 y WM16 comparten MIN 0,00162 mg/L, lo que puede inducir confusión si no se distingue la fila.
+- No se observa norma, límite de referencia ni umbral de calidad en ningún panel; no hay línea de límite regulatorio.
+- La etiqueta vertical de la línea discontinua en 2015 no es completamente legible; no se debe transcribir como código exacto.
+- Las coordenadas exactas de los puntos temporales no son legibles; solo se aprecian rangos aproximados.
+- El texto menciona comportamiento de WM4 en 2013/2014, 2015, diciembre 2015 y 2018, y WM15/WM16 con aumentos/estabilización, pero los valores puntuales exactos no se pueden verificar individualmente desde la imagen.

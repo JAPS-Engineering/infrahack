@@ -1,0 +1,876 @@
+{
+ "entidad": "PAS 135",
+ "estadisticas": {
+  "observaciones": 149,
+  "proyectos_con_observaciones": 12,
+  "proyectos_analizados": 30,
+  "obs_por_proyecto": 12.4,
+  "por_ronda": {
+   "1": 123,
+   "2": 23,
+   "3": 3
+  },
+  "gravedad": {
+   "alta": 51,
+   "media": 82,
+   "baja": 16
+  },
+  "pct_reiteracion": 1,
+  "componentes": [
+   [
+    "geologia_geomorfologia",
+    93
+   ],
+   [
+    "hidrogeologia",
+    32
+   ],
+   [
+    "aguas_superficiales",
+    8
+   ],
+   [
+    "riesgos_naturales",
+    7
+   ],
+   [
+    "general",
+    7
+   ],
+   [
+    "otro",
+    1
+   ],
+   [
+    "medio_humano",
+    1
+   ]
+  ],
+  "capitulos": [
+   [
+    "pas",
+    148
+   ],
+   [
+    "descripcion_proyecto",
+    1
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    149
+   ]
+  ],
+  "normas": [
+   [
+    "Guía PAS 135",
+    7
+   ],
+   [
+    "PASM 135",
+    7
+   ],
+   [
+    "PAS art. 135",
+    5
+   ],
+   [
+    "DS 40/2013 art. 135",
+    4
+   ],
+   [
+    "D.S. N°40/2013",
+    3
+   ],
+   [
+    "Reglamento SEIA art. 135",
+    2
+   ],
+   [
+    "DS 248 art. 59",
+    1
+   ],
+   [
+    "DS 248",
+    1
+   ],
+   [
+    "D.S. 41/2012 art. 135",
+    1
+   ],
+   [
+    "Guía Metodológica para la Estabilidad Química de Faenas e Instalaciones Mineras, SERNAGEOMIN 2015",
+    1
+   ],
+   [
+    "Guía PASM 135 'Construcción y Operación de Depósitos de Relaves', SEA",
+    1
+   ],
+   [
+    "DS 248 (Minera) art. 6",
+    1
+   ]
+  ],
+  "obras": [
+   [
+    "depósito de relaves",
+    83
+   ],
+   [
+    "depósito de relaves Pampa Austral",
+    7
+   ],
+   [
+    "tranque de relaves",
+    6
+   ],
+   [
+    "PAS 135",
+    4
+   ],
+   [
+    "muros del depósito de relaves",
+    3
+   ],
+   [
+    "relaves",
+    3
+   ],
+   [
+    "anexo 5.135_PAS135",
+    3
+   ],
+   [
+    "depósito de lamas",
+    2
+   ],
+   [
+    "muro principal y muro de pie",
+    2
+   ],
+   [
+    "canales y piscinas",
+    2
+   ],
+   [
+    "Depósito de Estériles El Buitre",
+    1
+   ],
+   [
+    "Depósito de Relaves Candelaria",
+    1
+   ]
+  ],
+  "pas": [
+   [
+    "135",
+    149
+   ]
+  ]
+ },
+ "cobertura_pct": 94,
+ "checklist": [
+  {
+   "titulo": "Estabilidad y modelos numéricos del depósito",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿El análisis de estabilidad y los modelos de deformación consideran condiciones sísmicas conservadoras y todas las unidades geotécnicas?",
+   "que_revisar": "Informe geotécnico con estudio sísmico, parámetros de entrada, modelos numéricos de deformaciones, estabilidad para ambos sectores con F.S. >1 en sismo máximo creíble, y datos de entrada documentados.",
+   "senales_de_alerta": "Falta de PGA conservador, modelos sin propiedades dinámicas, estabilidad sin parámetros de entrada, cota autorizada no verificada, compactación de capas no considerada.",
+   "normas": "R.S. SEIA; guías de diseño de depósitos de relaves",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Depósitos de relaves y muros",
+   "observaciones": 23,
+   "proyectos": 8,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar PGA entre sismo máximo probable y máximo creíble en análisis de estabilidad",
+     "cita": "Se solicita considerar para los análisis de estabilidad lo recomendado en el estudio de riesgo sísmico... PGA del sismo máximo probable o máximo creíble..."
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Efectuar nuevo modelo numérico de deformaciones con propiedades dinámicas y todas las unidades geotécnicas",
+     "cita": "El modelo de numérico deformaciones del depósito de releves presentado no cumple con lo establecido en el DS248..."
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Adjuntar informe técnico para determinación del ángulo residual (13°) y distancias de desplazamiento (31m y 91m)",
+     "cita": "Se solicita adjuntar informe técnico para la determinación del ángulo residual (13º) post falla de depósito, y las distancias de desplazamiento..."
+    }
+   ]
+  },
+  {
+   "titulo": "Hidrogeología conceptual y modelo numérico",
+   "componente": "hidrogeologia",
+   "pregunta": "¿El PAS 135 presenta modelo hidrogeológico conceptual y numérico que sustente la mitigación de infiltraciones?",
+   "que_revisar": "Hidroquímica del entorno, modelo conceptual y numérico con proyección futura, rangos de permeabilidad coherentes, superficie equipotencial, piezómetros/pozos, gráficos de nivel subterráneo e isotópicos.",
+   "senales_de_alerta": "Modelo ausente o sin justificación, rangos de permeabilidad inconsistentes, falta de equipotenciales, ausencia de datos de niveles subterráneos.",
+   "normas": "R.S. SEIA; guías hidrogeológicas",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Depósitos de relaves y botaderos",
+   "observaciones": 18,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ampliar información hidroquímica del agua subterránea en entorno del depósito de relaves.",
+     "cita": "se solicita al titular ampliar la información hidroquimica del agua subterránea, toda vez que, de acuerdo con lo indicado, existen evidencias de aguas provenientes del depósito"
+    },
+    {
+     "proyecto": "Rajo Inca",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Entregar modelo hidrogeológico completo que combine infraestructura con distintos escenarios hidrogeológicos",
+     "cita": "Se solicita a le empresa entregar un modelo hidrogeológico completo que combine la infraestructura con distintos escenarios hidrogeológicos"
+    },
+    {
+     "proyecto": "Adecuación Operacional Faena Minera Caserones",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar por qué no se considera una unidad de roca fracturada.",
+     "cita": "se solicita indicar por qué no se considera una unidad de roca fracturada"
+    }
+   ]
+  },
+  {
+   "titulo": "Geometría, crecimiento y planos del depósito",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿El depósito se describe con dimensiones, crecimiento anual y planos legibles y concordantes con el diseño?",
+   "que_revisar": "Planos de disposición, perfiles transversales/longitudinales, crecimiento anual con tonelaje parcial y acumulado, dimensiones por periodo, monolitos de control topográfico y cronograma de obras.",
+   "senales_de_alerta": "Planos ilegibles, falta de coordenadas de vértices, crecimiento sin detalle, ausencia de secciones a escala, cronograma incompleto.",
+   "normas": "R.S. SEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Depósitos de relaves",
+   "observaciones": 15,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar secciones transversales a escala de P1 y P2 con ángulo de talud y altura de muro.",
+     "cita": "las figuras 5.1-2 y 5.1-3 corresponden a perfiles esquemáticos idénticos... Se solicita presentar las secciones transversales a escala"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar resultados de probabilidad de falla del cálculo de estabilidad del depósito.",
+     "cita": "Se solicita indicar los resultados obtenidos respecto de la probabilidad de falla arrojados por el cálculo de la estabilidad del depósito"
+    },
+    {
+     "proyecto": "Rajo Inca",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Realizar topo-batimetrías del depósito cada 6 meses",
+     "cita": "Realizar topo-batimetrías del depósito cada 6 meses para generar una estadística y trazabilidad de la evolución de la laguna y playas de relaves"
+    }
+   ]
+  },
+  {
+   "titulo": "Completitud y consistencia documental del PAS 135",
+   "componente": "general",
+   "pregunta": "¿El PAS 135 está completo y es consistente en sus datos, anexos y planos?",
+   "que_revisar": "El PAS 135 incluye todos los componentes requeridos, con datos administrativos, tonelajes, superficies, coordenadas y anexos consistentes entre sí y con la documentación presentada.",
+   "senales_de_alerta": "Figuras sin simbología, planos ilegibles, apéndices no referenciados, pies de página incorrectos, tablas administrativas o tonelajes inconsistentes.",
+   "normas": "Ley 19.300; R.S. SEIA",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Todos los proyectos con PAS 135",
+   "observaciones": 13,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar PAS 135, ausente de la información entregada.",
+     "cita": "Se solicita incorporar el PAS 135, ya que no se encuentra presente en la información entregada."
+    },
+    {
+     "proyecto": "Optimización y Continuidad Operacional Minera Candelaria",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar PAS 135 para depósito de relaves Candelaria considerando nueva configuración bajo botadero El Buitre.",
+     "cita": "Se solicita al titular presentar el PAS 135 para el depósito de relaves Candelaria, considerando la nueva configuración del depósito bajo el botadero proyectado El Buitre"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir simbología de todas las figuras y mapas.",
+     "cita": "Se solicita incluir simbología de todas las figuras y mapas para su correcta interpretación."
+    }
+   ]
+  },
+  {
+   "titulo": "Depósitos adosados, excedentes y obras anexas",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿Los depósitos adosados, excedentes y obras anexas se evalúan de forma conjunta y con resguardo?",
+   "que_revisar": "Estabilidad física y química de depósitos adosados, depósitos de excedentes con dimensiones y volumen, obras anexas con resguardo frente a caídas de rocas, canales de contorno, estructuras en estribos, fallas que atraviesan el depósito y desniveles del terreno.",
+   "senales_de_alerta": "Depósitos adosados sin análisis conjunto, obras anexas sin resguardo, estructuras en estribos sin caracterización, fallas no evaluadas.",
+   "normas": "R.S. SEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Depósitos de relaves y botaderos",
+   "observaciones": 12,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Operacional Faena Minera Caserones",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Detalle de estructuras en estribos (estribo derecho, lineamiento).",
+     "cita": "se requiere conocer el detalle de las estructuras presentes en los estribos del depósito de relaves"
+    },
+    {
+     "proyecto": "Adecuación Operacional Faena Minera Caserones",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Caracterizar estructuras mediante ventanas geotécnicas y ensayos; macizo rocoso laguna de aguas claras y sistema de drenaje.",
+     "cita": "Esta caracterización se debe realizar mediante ventanas geotécnicas y ensayos que permitan conocer el estado de estas estructuras"
+    },
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Evaluar estabilidad física y química del depósito de relaves filtrados y tranque de relaves 5 en conjunto",
+     "cita": "se solicita evaluar la estabilidad física y química de ambos depósitos en conjunto"
+    }
+   ]
+  },
+  {
+   "titulo": "Control geoquímico y generación de ácido del relave",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿El PAS 135 compromete un plan de control geoquímico y de generación de ácido durante toda la vida útil?",
+   "que_revisar": "Plan de control geoquímico con parámetros de calidad de relaves, umbrales de operación, medidas ante resultados anómalos, análisis geoquímico de empréstito y sales, y monitoreo durante operación y cierre.",
+   "senales_de_alerta": "Ausencia de plan de control, umbrales sin justificación, falta de análisis geoquímico de material de empréstito, sin cobertura de cierre.",
+   "normas": "R.S. SEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Depósitos de relaves",
+   "observaciones": 10,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Dejar compromiso de aprobación de RCA: plan de control y monitoreo de capacidad de generación de ácido del relave.",
+     "cita": "Se solicita a la empresa dejar como compromiso de aprobación de RCA un plan de control y monitoreo de capacidad de generación de ácido"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Efectuar plan de monitoreo geoquímico del depósito de relaves durante toda la vida útil.",
+     "cita": "Se solicita al titular efectuar y presentar un plan de un monitoreo geoquímico del depósito de relaves durante toda la vida útil del proyecto"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Indicar cómo se garantiza la estabilidad química de la instalación ante anomalías o potencial de drenaje ácido en la caracterización del relave.",
+     "cita": "se reitera al titular indicar como se garantizara la estabilidad química de la instalación, en el caso que los resultados de la caracterización del relave indiquen una anomalía o un potencial de generación de drenaje ácido."
+    }
+   ]
+  },
+  {
+   "titulo": "Riesgos naturales y manual de emergencia",
+   "componente": "riesgos_naturales",
+   "pregunta": "¿El PAS 135 presenta mapa de amenaza/riesgo actualizado, planes de acción y manual de emergencia con notificación a autoridades?",
+   "que_revisar": "Mapa de amenaza y riesgos actualizado, planes de acción inmediatos, manual de emergencia con zonas de seguridad, crecida máxima probable, sismo mayor y procedimiento de notificación.",
+   "senales_de_alerta": "Mapa de amenaza desactualizado, ausencia de planes de acción, emergencia sin notificación o sin zonas de seguridad.",
+   "normas": "R.S. SEIA; normativa de emergencias",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Todos los proyectos con PAS 135",
+   "observaciones": 7,
+   "proyectos": 5,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Entregar estudio de riesgo geológico de remoción en masa y recomendaciones de infraestructura de protección.",
+     "cita": "Se solicita a la empresa entregar un estudio de riesgo geológico respecto de remoción en masa desde las laderas"
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Aclarar/incluir/rectificar procedimiento de notificación a autoridades en Plan de Contingencias y Emergencias.",
+     "cita": "en caso de requerirse, en el Plan de Contingencias y Emergencias... se encuentra 'el procedimiento a seguir para el contacto a las autoridades competentes', documento que no existe en la Adenda"
+    },
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar versión resumida del manual de emergencia con riesgos de crecida máxima probable y sismo mayor; indicar zonas de seguridad.",
+     "cita": "Se solicita presentar una versión resumida del manual de emergencia, incorporando riesgos como el de la crecida máxima probable y un sismo mayor al asumido para el análisis de estabilidad, se deben indicar las zonas de seguridad."
+    }
+   ]
+  },
+  {
+   "titulo": "Infiltraciones, sales y barreras hidráulicas",
+   "componente": "hidrogeologia",
+   "pregunta": "¿El PAS 135 demuestra que la infraestructura no producirá infiltraciones con altos contenidos de sales?",
+   "que_revisar": "Diseño de drenaje y geomembrana, obras de control de infiltraciones, manejo operacional de filtraciones, impermeabilización del fondo, barreras hidráulicas y estudio SRK con respaldos técnicos.",
+   "senales_de_alerta": "Diseño de dren sin paso de aguas, falta de barrera hidráulica, filtraciones sin control, impermeabilización sin justificación.",
+   "normas": "R.S. SEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Depósitos de relaves",
+   "observaciones": 7,
+   "proyectos": 5,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Especificar características del Tranque N° 7 que determinan ausencia de infiltraciones o estabilidad química.",
+     "cita": "se solicita especificar cuáles son las características del Tranque N° 7 que determinan que esta obra no se producirá infiltraciones"
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Rectificar error de diseño: geomembrana sobre drenes impide paso de aguas; aclarar tratamiento de suelo de fundación.",
+     "cita": "existe un error de diseño al disponer la geomembrana sobre los drenes, dado que en lugar de proteger el contacto con el relave... ésta impedirá el paso de aguas drenadas a los drenes"
+    },
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar antecedentes que permitan concluir que no existirán infiltraciones hacia el suelo de fundación en contacto con sales.",
+     "cita": "El titular deberá presentar los antecedentes que permitan concluir que no existirán infiltraciones hacia el suelo de fundación que entren en contacto con las sales presentes, en cuyo caso podría verse comprometida la estabilidad del depósit"
+    }
+   ]
+  },
+  {
+   "titulo": "Monitoreo de calidad de aguas y estabilidad química",
+   "componente": "hidrogeologia",
+   "pregunta": "¿El PAS 135 incluye plan de monitoreo de calidad de aguas con piezómetros, parámetros y umbrales durante toda la vida útil?",
+   "que_revisar": "Plan de monitoreo con piezómetros, parámetros, frecuencia, umbrales, valores base y plazos de disminución de la pluma contaminante, cubriendo operación y cierre.",
+   "senales_de_alerta": "Monitoreo sin piezómetros ni parámetros, falta de umbrales, ausencia de plan de cierre químico, monitoreo solo operacional.",
+   "normas": "R.S. SEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Depósitos de relaves",
+   "observaciones": 6,
+   "proyectos": 5,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar plan de monitoreo de drenaje ácido del relave durante toda la vida útil del proyecto",
+     "cita": "se solicita presentar un plan de un monitoreo asociado al depósito de relaves durante toda la vida útil del proyecto"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar plan de monitoreo de calidad de aguas subterráneas y superficiales; piezómetros, diseño, acuífero y parámetros.",
+     "cita": "se solicita indicar si el titular cuenta con un plan enfocado a la calidad de las aguas subterráneas y superficiales... Incluir ubicación de piezómetros de monitoreo, diseño y características constructivas e identificar que acuífero y cuale"
+    },
+    {
+     "proyecto": "Rajo Inca",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Comprometer plazos y parámetros de calidad de agua para disminución de pluma contaminante",
+     "cita": "Se solicita a la empresa comprometer plazos y parámetros de calidad de agua para la disminución de la pluma contaminante"
+    }
+   ]
+  },
+  {
+   "titulo": "Manejo de aguas superficiales y obras hidrológicas",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El PAS 135 muestra trayectoria de aguas captadas, crecida máxima probable y diseño de obras hidrológicas?",
+   "que_revisar": "Trayectoria de aguas drenantes, crecida máxima probable, secciones y ubicación de obras de manejo hidrológico, piscinas con coordenadas UTM, canales dimensionados y sistemas de recubrimiento.",
+   "senales_de_alerta": "Obras sin coordenadas, canales/piscinas sin dimensionamiento, ausencia de crecida máxima probable.",
+   "normas": "R.S. SEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Depósitos de relaves y obras hidrológicas",
+   "observaciones": 8,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar cómo la obra del relave y muro de contención otorgan seguridad e impiden aluvión o desborde.",
+     "cita": "El área destinada al depósito de relaves pertenece a una pequeña cuenca cuyas aguas drenan hacia la quebrada Marquesa y por tanto al río Elqui..."
+    },
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar plano de trayectoria de escorrentías superficiales; analizar escenario de crecida máxima probable.",
+     "cita": "se solicita presentar un plano donde se indique la trayectoria de las escorrentías superficiales que pudiesen ocurrir. Además, se debe analizar el escenario de crecida máxima probable y presentar la información."
+    },
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Revisar diseños en relación con la crecida máxima probable; informar nuevos volúmenes o dimensiones si corresponde.",
+     "cita": "Se debe realizar una revisión de los diseños en relación con la crecida máxima probable. Se solicita informar, producto de la revisión y si corresponde, los nuevos volúmenes o dimensiones."
+    }
+   ]
+  },
+  {
+   "titulo": "PASM/PPCE y secuencia de observaciones",
+   "componente": "general",
+   "pregunta": "¿El PASM se pronuncia solo tras subsanar observaciones de geología e hidrogeología y el PPCE está completo?",
+   "que_revisar": "PASM con pronunciamiento condicionado a subsanación, PPCE con planos de afectación, monitoreo con umbrales, planes de acción, capacitación, evacuación y alerta temprana.",
+   "senales_de_alerta": "PASM sin condicionamiento, PPCE incompleto, ausencia de umbrales o capacitación.",
+   "normas": "R.S. SEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con PAS 135",
+   "observaciones": 2,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Actualización Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "SERNAGEOMIN no se pronuncia sobre PASM 135, 136, 137 hasta subsanar observaciones de geología e hidrogeología.",
+     "cita": "Se indica que este Servicio no se pronunciara sobre estos PASM, hasta que no sean subsanadas las observaciones referentes a la Geología e Hidrogeología"
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Robustecer Plan de Prevención de Contingencias y Emergencias según Guía PASM 135 (planos, monitoreo, planes de acción, capacitación, evacuación, alerta temprana).",
+     "cita": "Se solicita robustecer el Plan de Prevención de Contingencias y Emergencias presentado de acuerdo a los siguientes requerimientos..."
+    }
+   ]
+  },
+  {
+   "titulo": "Detección de fugas y revancha operacional",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿El PAS 135 explica y georreferencia los sistemas de detección de fugas y la revancha operacional?",
+   "que_revisar": "Coordenadas UTM de sistemas de detección de fugas a lo largo del trazado, revancha mínima operacional y final del depósito de forma consistente.",
+   "senales_de_alerta": "Sistemas de detección sin coordenadas, revancha inconsistente o ausente.",
+   "normas": "R.S. SEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Depósitos de relaves",
+   "observaciones": 4,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar diferencia en revancha mínima operacional (>1 vs 5 m) para el Depósito de Relaves Espesados.",
+     "cita": "Aclarar la diferencia en la información que se presenta en el valor de la revancha mínima operacional..."
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Explicar operación, ubicación y graficar con UTM los sistemas de detección de fugas del relaveducto y acueducto de recirculación.",
+     "cita": "se solicita para el sistema de detección de fugas del relaveducto y acueducto de recirculación a proceso... Explicar cómo operan ambos sistemas..."
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Especificar y aclarar revancha operacional y final (1 m y 5 m).",
+     "cita": "En relación a las dimensiones del depósito, se solicita especificar y aclarar la revancha operacional y final, dado que se menciona 1 m y 5 m..."
+    }
+   ]
+  },
+  {
+   "titulo": "Enrocado, botadero y suelos piroclásticos",
+   "componente": "hidrogeologia",
+   "pregunta": "¿Las propiedades hidrogeológicas y geotécnicas del enrocado y botadero están justificadas con sondajes y ensayos?",
+   "que_revisar": "Justificación granulométrica y geológica del enrocado, cantidad de sondajes que justifiquen el diseño, investigación de suelos piroclásticos con sondajes y ensayos hidrogeológicos y geotécnicos.",
+   "senales_de_alerta": "Enrocado sin justificación, sondajes insuficientes, suelos piroclásticos no investigados.",
+   "normas": "R.S. SEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Botaderos y enrocado",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aumentar cantidad de sondajes en la zona de emplazamiento del botadero norte",
+     "cita": "Se solicita a la empresa aumentar la cantidad de sondajes en la zona de emplazamiento del botadero norte..."
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aumentar investigaciones sobre suelos piroclásticos: sondajes y ensayos hidrogeológicos y geotécnicos",
+     "cita": "Se solicita a la empresa aumentar las investigaciones sobre los suelos de origen piroclásticos... efectuar ensayos hidrogeológicos y geotécnicos..."
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Precisar razones para usar propiedades hidrogeológicas consideradas en el enrocado",
+     "cita": "Se solicita a la empresa precisar las razones de usar las propiedades hidrogeológicas consideradas en el documento para el enrocado esperado..."
+    }
+   ]
+  },
+  {
+   "titulo": "Plan de cierre y vida útil",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿El PAS 135 incluye periodo de cierre, fecha estimada, equipos y balance de masas?",
+   "que_revisar": "Fecha estimada de cierre, equipos, periodo de cierre en la determinación de vida útil, balance de masas del relave e impermeabilización del fondo.",
+   "senales_de_alerta": "Cierre sin fecha o equipos, vida útil sin periodo de cierre, balance de masas ausente.",
+   "normas": "R.S. SEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Depósitos de relaves",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar fecha estimada de cierre del depósito, equipos y otros (inicio a término de cierre definitivo).",
+     "cita": "En relación al cronograma, se solicita indicar la fecha estimada de cierre del depósito, equipos y otros..."
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir periodo de cierre en la determinación de vida útil en años del depósito.",
+     "cita": "En relación a la capacidad del depósito, se solicita incluir periodo de cierre en la determinación de vida útil en años."
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar balance de masas del relave y aclarar sistema de impermeabilización del fondo de la cubeta.",
+     "cita": "En relación a las características especiales de diseño, se solicita presentar un balance de masas del relave, y aclarar cuál será el sistema de impermeabilización del fondo de la cubeta."
+    }
+   ]
+  },
+  {
+   "titulo": "Escurrimientos, contingencia y ley mineral/residual",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿El PAS 135 explica escurrimientos, situación de contingencia y ley mineral/residual estimada del relave?",
+   "que_revisar": "Fundamentación de que los escurrimientos no generan cauces superficiales, contingencia considerada en el diseño, ley de mineral y ley residual estimada del relave.",
+   "senales_de_alerta": "Escurrimientos sin fundamentación, contingencia no explicada, ley residual ausente.",
+   "normas": "R.S. SEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Depósitos de relaves",
+   "observaciones": 3,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Fundamentar afirmación de que escurrimientos de agua subterránea no generan cauces superficiales.",
+     "cita": "Fundamentar la afirmación '...el agua subterránea aflorada se presenta en superficie como pequeños escurrimientos... no generan cauces de agua superficial'..."
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Explicar qué situación de contingencia se consideró para el diseño del depósito (volumen adicional 1.879 m3, almacenamiento 19,11 m3).",
+     "cita": "Explicar qué situación de contingencia se consideró para el diseño del depósito de relaves, la descarga de un volumen adicional de 1.879 m3..."
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ampliar descripción de faena e incluir ley de mineral y ley residual estimada del relave.",
+     "cita": "se solicita al titular ampliar la información, incluyendo la descripción de la ley de mineral y la ley residual estimada que tendría el relave."
+    }
+   ]
+  },
+  {
+   "titulo": "Peligros geológicos y material de empréstito",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿El PAS 135 presenta estudios de peligros geológicos y origen/características del material de empréstito?",
+   "que_revisar": "Estudios de peligros geológicos, origen y características del material de empréstito con potencial de drenaje ácido, cobertura orgánica y vegetal.",
+   "senales_de_alerta": "Peligros geológicos ausentes, empréstito sin análisis geoquímico, cobertura vegetal sin antecedentes.",
+   "normas": "R.S. SEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Depósitos de relaves",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar estudios de peligros geológicos y origen/características geoquímicas/mineralógicas del material de empréstito con potencial de drenaje ácido.",
+     "cita": "En relación a los antecedentes geológicos, se solicita presentar: i) Estudios de peligros geológicos... ii) Dado que la construcción considera empréstito, se debe indicar el origen del material..."
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Ampliar antecedentes geotécnicos presentando cobertura orgánica, vegetal y tipos.",
+     "cita": "En relación a los antecedentes geotécnicos, se solicita ampliar la información, presentando antecedentes relacionados a cobertura orgánica, vegetal y tipos."
+    }
+   ]
+  },
+  {
+   "titulo": "Plano regulador, distancia y áreas protegidas",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿El PAS 135 presenta plano regulador, distancia depósito-planta, resolución y áreas protegidas?",
+   "que_revisar": "Plano regulador, distancia depósito-planta, resolución de figura y aclaración de áreas protegidas.",
+   "senales_de_alerta": "Plano regulador ausente, distancia no indicada, áreas protegidas sin aclaración.",
+   "normas": "R.S. SEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Depósitos de relaves",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar Plano Regulador Comunal, distancia depósito-Planta de Beneficio, mejorar resolución Figura 2.5.3.3 y aclarar parques nacionales/áreas protegidas.",
+     "cita": "En relación a la ubicación del depósito, se solicita: i) Aclarar y presentar, en caso que corresponda, el Plano Regulador Comunal..."
+    }
+   ]
+  },
+  {
+   "titulo": "Diagrama de flujo y vertedero de emergencia",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿El diagrama de flujo incluye el vertedero de emergencia y distingue etapa operacional y cierre?",
+   "que_revisar": "Diagrama de flujo con vertedero de emergencia, distinción de etapa operacional y cierre.",
+   "senales_de_alerta": "Diagrama sin vertedero de emergencia, etapa operacional y cierre no diferenciadas.",
+   "normas": "R.S. SEIA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Depósitos de relaves",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir vertedero de emergencia en diagrama de flujo; si es obra de cierre, adjuntar segundo diagrama.",
+     "cita": "Se solicita incluir en el diagrama de flujo el vertedero de emergencia. Si es sólo una obra de cierre, se solicita adjuntar un segundo diagrama de flujo..."
+    }
+   ]
+  },
+  {
+   "titulo": "Pluma contaminante y cortafugas",
+   "componente": "hidrogeologia",
+   "pregunta": "¿El PAS 135 evalúa la pluma contaminante y la efectividad de la cortina cortafugas?",
+   "que_revisar": "Evaluación de la pluma contaminante y efectividad de la cortina cortafugas con datos de monitoreo.",
+   "senales_de_alerta": "Pluma sin evaluación, cortafugas sin efectividad demostrada.",
+   "normas": "R.S. SEIA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Depósitos de relaves",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Operacional Faena Minera Caserones",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Análisis hidroquímicos aguas abajo; evaluar pluma contaminante, cortina cortafugas y necesidad de otra cortina.",
+     "cita": "Se solicita al titular incluir los análisis hidroquímicos de todos los puntos de monitoreo ubicados aguas abajo del depósito de relaves"
+    }
+   ]
+  },
+  {
+   "titulo": "Capacitaciones y formación",
+   "componente": "medio_humano",
+   "pregunta": "¿Las capacitaciones se describen con las materias que se tratarán?",
+   "que_revisar": "Descripción de capacitaciones con materias específicas a tratar.",
+   "senales_de_alerta": "Capacitaciones genéricas sin materias.",
+   "normas": "R.S. SEIA",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Todos los proyectos",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Ciclón Exploradora",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Señalar de forma general las materias que se tratarán en las capacitaciones.",
+     "cita": "Señalar de forma general las materias que se tratarán en las capacitaciones."
+    }
+   ]
+  }
+ ],
+ "reglamento": {
+  "art": 135,
+  "nombre": "Permiso para la construcción y operación de depósitos de relaves.",
+  "tipo": "mixto",
+  "organismo": "SERNAGEOMIN",
+  "norma_origen": "el artículo 9° del Decreto Supremo Nº 248, de 2006, del Ministerio de Minería, Reglamento para la aprobación de proyectos de diseño, construcción, operación y cierre de los depósitos de relaves",
+  "requisitos_otorgamiento": "velar por la estabilidad física y química del depósito y su entorno, con el fin de proteger el medio ambiente de manera que no se ponga en riesgo la vida y salud de las personas",
+  "contenidos_tecnicos_formales": "a) Localización y descripción general de la faena de explotación minera y proceso de la planta de beneficio de minerales que genera los relaves. b) Ubicación del depósito. c) Cronograma de la construcción. d) Capacidad del depósito. e) Presentación de antecedentes geológicos, geotécnicos, hidrológicos, hidrogeológicos, sísmicos, meteorológicos, topográficos y otros que corresponda. f) Presentación de un diagrama de flujo y plano general de las obras asociadas al depósito de relaves. g) Descripción de las dimensiones del depósito tanto en altura y largo de muro, como de área y volumen del depósito, como también su plan de crecimiento. h) Indicar si existen otros depósitos adyacentes y sus características principales. i) Descripción e ilustración de las características especiales de diseño. j) Determinación del área de riesgo potencialmente afectada en caso de colapso o remoción del muro del depósito de relaves. k) Manual de emergencias de control, mitigación, reparación y compensación de los efectos de accidentes, situaciones de emergencia y eventos naturales, según corresponda.",
+  "tramite_post_rca": "Aprobación del proyecto de depósito de relaves (D.S. 248/2006)",
+  "plazo_real_ref": null
+ }
+}

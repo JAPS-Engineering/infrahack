@@ -1,0 +1,27 @@
+[Figura descrita por modelo de visión: Anexo 4.5_seia.pdf, página 12]
+TIPO: mapa/esquema mixto — Figura 3-2: dos paneles cartográficos (malla numérica y batimetría); Figura 3-3: esquema de capas verticales.
+
+TÍTULO Y NÚMERO: Figura 3-2: “detalle de malla numérica (izquierda) y batimetría (derecha) modelo de dilución.” Figura 3-3: “esquema de capas verticales”. Pie de página visible: “MINERA CANDELARIA”, “Proyecto Ampliación Planta Desalinizadora”, “Estudio de dilución”, “C2196-1-RP-CE-001-R2”, “Pág. 8 / 24”, “Documento impreso no controlado”.
+
+EJES, ESCALAS Y UNIDADES:
+- Figura 3-2 izquierda: eje x “Este [m]”, con marcas visibles 317000, 317500, 318000; eje y “Norte [m]”, con marcas visibles 7006000, 7006500, 7007000. Fondo fotográfico aéreo en gris; malla triangular blanca/gris, más densa hacia “Descarga”.
+- Figura 3-2 derecha: mismo rango aproximado de ejes; eje x “Este [m]” con marcas 317000, 317500, 318000; eje y no lleva rótulo visible pero comparte marcas 7006000–7007000. Escala de color “Elevación [m NRS]” con clases: <= -450; -450 - -400; -400 - -350; -350 - -300; -300 - -250; -250 - -200; -200 - -150; -150 - -100; -100 - -50; -50 - -30; -30 - -20; -20 - -10; > -10.
+- Figura 3-3: eje x “[m]” con marcas visibles 2000, 4000, 6000, 8000, 10000, 12000, 14000, 16000, 18000; eje y “Elevación [m]” con marcas 0, -20, -40, -60, -80, -100, -120, -140, -160, -180, -200. Inset inferior izquierdo con mini-mapa azul y línea naranja; sus ejes/ticks son demasiado pequeños para leer.
+
+LEYENDA Y SÍMBOLOS:
+- Figura 3-2 derecha: leyenda de colores para batimetría en m NRS; contornos etiquetados en el mapa.
+- Figura 3-2 izquierda: etiquetas “Captación” y “Descarga” con puntos verdes.
+- Figura 3-3: texto “Sigma” sobre flecha roja vertical y “Z” bajo ella; línea horizontal roja discontinua aprox. -60 m; celdas azules/violetas; región gris a la izquierda/inferior; inset con polígono azul y línea naranja.
+
+VALORES LEGIBLES:
+- Figura 3-2: coordenadas aproximadas Este 317000–318000 m; Norte 7006000–7007000 m; etiquetas “Captación” y “Descarga”; etiquetas de contorno parcialmente legibles como -50, -20 y -10 (otras no son completamente legibles).
+- Figura 3-3: eje vertical de 0 a -200 m; eje horizontal con marcas cada 2000 m hasta 18000 m; texto “Sigma” y “Z”; línea discontinua roja cerca de -60 m.
+- Texto del cuerpo: discretización vertical de 8 capas tipo sigma alineadas a superficie libre hasta -60 m NRS, seguida de 3 capas Z de espesor constante ΔZ = 50 m; batimetría truncada a profundidad máxima de 210 m.
+
+ANOMALÍAS:
+- Figura 3-3 muestra eje vertical hasta -200 m, mientras el texto indica truncamiento a 210 m; no coincide exactamente.
+- El inset de Figura 3-3 no permite leer coordenadas, escala ni cotas.
+- En Figura 3-2 derecha el eje Norte no tiene rótulo visible aunque comparte marcas con el panel izquierdo.
+- No se observa barra de escala, norte/flecha de orientación, norma o límite de referencia en ninguna figura.
+- Etiquetas de contorno y ticks del inset no son completamente legibles; no se deben tomar como valores exactos.
+- La malla de Figura 3-2 izquierda no muestra leyenda de densidad ni unidades adicionales.

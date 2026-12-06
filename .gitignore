@@ -18,3 +18,9 @@ __pycache__/
 # Secretos y registros locales
 .env
 .japs-registro-pendiente.json
+
+# Material regenerable de las pruebas (prueba_revisor.py eia/armar) y registros de Codex
+prueba/*/logs_codex/
+prueba/Optimizaci_n_y_Continuidad_Operacional_M_DGA/eia/
+prueba/Continuidad_Operacional_Mina_Alcaparrosa_SERNAGEOMIN/eia/
+data/eia/2145805600/txt/

@@ -1,0 +1,27 @@
+[Figura descrita por modelo de visión: Anexo 3.7.A_0_seia.pdf, página 49]
+TIPO: gráfico de dispersión/ajuste de distribución en dos paneles (papel de probabilidad/logarítmico), no tabla ni mapa.
+
+TÍTULO Y NÚMERO:
+- Cabecera de página: “5158 EIA OPTIMIZACIÓN Y CONTINUIDAD OPERACIONAL MINERA CANDELARIA”
+- Figura 3.12.6: “Ajuste Distribución LogNormal III Análisis de Frecuencia Pp Mina El Bronce”
+- Figura 3.12.7: “Ajuste Distribución Gamma Análisis de Frecuencia Pp Mina El Bronce”
+- Fuente visible bajo ambas figuras: “Elaboración HIDROMAS 2019”. Página: 49.
+
+EJES, ESCALAS Y UNIDADES:
+- Panel superior (Fig. 3.12.6): título interno “ANÁLISIS DE FRECUENCIA - LOGNORMAL III”. Eje vertical: “Precipitación (mm)”, escala logarítmica con marcas visibles 0, 1, 10, 100 y 1000 (el 0 aparece en la base pese a escala logarítmica). Eje horizontal: “PROBABILIDAD DE EXCEDENCIA (%)”, escala de probabilidad con marcas visibles de izquierda a derecha: 99, 90, 80, 70, 60, 50, 40, 30, 20, 10 y, hacia la derecha, etiquetas ambiguas tipo “1,0 2,0 2,5”/“1,0 0,2 0,5” no plenamente legibles; decreciente hacia la derecha.
+- Panel inferior (Fig. 3.12.7): título interno “ANÁLISIS DE FRECUENCIA - GAMMA”. Mismos ejes y escalas: vertical “Precipitación (mm)” con marcas 0, 1, 10, 100, 1000; horizontal “PROBABILIDAD DE EXCEDENCIA (%)” con marcas 99 a 10 y etiquetas derechas ambiguas. Los dos paneles usan ejes comparables, pero no se puede verificar una escala idéntica exacta por falta de rótulos numéricos completos.
+
+LEYENDA Y SÍMBOLOS:
+- Sin leyenda formal. En ambos paneles: puntos negros pequeños (muestras/observaciones). En la Fig. 3.12.7 además hay una línea roja de ajuste; en la Fig. 3.12.6 no se aprecia línea de ajuste. Rejilla cian/azul y marco gris. No hay símbolos de límites, normas ni umbrales.
+
+VALORES LEGIBLES:
+- No hay datos numéricos impresos junto a los puntos; solo se pueden estimar por posición respecto a la rejilla.
+- Fig. 3.12.6: puntos aproximadamente desde ~0,4–0,5 mm en la zona de alta probabilidad de excedencia (~93–95 %) hasta ~0,6–0,7 mm cerca de 80–85 %, ~1,2 mm cerca de 80 %, ~2–3 mm cerca de 70 %, ~4,5–6 mm cerca de 60–55 %, ~10 mm cerca de 50 %, ~12–15 mm entre 45 % y 30 %, ~18–28 mm entre 25 % y 15 %, y un punto alto de ~65–75 mm cerca de ~6–8 %.
+- Fig. 3.12.7: puntos similares, con valores aproximados ~0,45–0,55 mm en el extremo izquierdo, ~0,7–1,3 mm hacia 75–80 %, ~1,9–3,9 mm hacia 65–70 %, ~5,5–7 mm hacia 55–60 %, ~10 mm cerca de 50 %, ~13–16 mm entre 45 % y 35 %, ~22–36 mm entre 30 % y 15 %, y un punto alto de ~60–70 mm cerca de ~6 %. La línea roja sube desde ~0,5 mm en el extremo izquierdo hasta ~40–45 mm hacia el extremo derecho.
+
+ANOMALÍAS:
+- Eje vertical muestra “0” dentro de una escala logarítmica, inconsistente.
+- Etiquetas derechas del eje horizontal no son plenamente legibles/consistentes (se ven “1,0 2,0 2,5” o similares; no se puede confirmar si son 1,0/0,2/0,5).
+- No hay unidades en el eje horizontal más allá de “(%)”; no hay norma, límite de referencia ni banda de confianza.
+- La Fig. 3.12.6 no muestra línea de ajuste, mientras que la Fig. 3.12.7 sí; no se indica criterio de ajuste ni parámetros de distribución.
+- No hay tabla de datos ni valores exactos; los puntos son solo estimables visualmente. No se observan coordenadas ni fechas que no calcen, pero tampoco fechas ni rango temporal de datos.

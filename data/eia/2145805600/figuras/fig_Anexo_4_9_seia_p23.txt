@@ -1,0 +1,38 @@
+[Figura descrita por modelo de visión: Anexo 4.9_seia.pdf, página 23]
+TIPO: mapa / emplazamiento cartográfico (imagen base satelital con símbolos y ejes de coordenadas UTM)
+
+TÍTULO Y NÚMERO: “Figura 5-5: Emplazamiento Puntos de Modelación (Fase de Construcción y Operación) Área Puerto”. Encabezado de página: “5158 EIA OPTIMIZACIÓN Y CONTINUIDAD OPERACIONAL MINERA CANDELARIA”. Fuente visible: “Arcadis, 2020.” Página 23.
+
+EJES, ESCALAS Y UNIDADES:
+- No es un gráfico de series; es un mapa con retícula de coordenadas.
+- Eje superior: ticks “317.000”, “318.000”, “319.000”, “320.000”.
+- Eje izquierdo (vertical, rotado): ticks “7.006.000”, “7.005.000”, “7.004.000”, “7.003.000”.
+- Texto bajo la escala: “Coordenadas UTM en metros”, “Datum: WGS84, Huso 19S”, “Imagen Base: Imagery Arcgis 10.5”.
+- Barra de escala: “0 — 0,5 — 1 km”.
+- Flecha de norte visible arriba a la izquierda.
+- No hay ejes de datos con unidades físicas de concentración ni escalas de color.
+
+LEYENDA Y SÍMBOLOS:
+- “SIMBOLOGÍA”
+  - “Puntos de Modelación”: círculo negro “6” = “Ruta C-314 con Ruta S/R (Camino a Bahía Inglesa)”; círculo negro “7” = “Ruta C-354 con Ruta S/R (Centinela Blanco)”.
+  - Línea marrón = “Rutas Construcción”.
+  - Contorno azul = “Obras Proyecto”.
+  - Puntos punteados = “Área de Intervención”.
+  - Mancha gris = “Caso Base”.
+  - “Cartografía Base”: línea trazo-punto = “Límite Comunal”; doble línea = “Red Vial”; línea gris fina = “Vialidad Secundaria”.
+
+VALORES LEGIBLES:
+- Marcadores negros visibles: “6” en el sector derecho/inferior sobre la ruta marrón, cerca del rótulo “C-314”; “7” en el centro sobre la ruta marrón, entre “CENTINELA BLANCO” y “C-354”.
+- Rótulos de vías: “C-314” (superior centro y derecha inferior), “CENTINELA BLANCO” (sobre la ruta marrón), “C-354” (inferior izquierda).
+- Números blancos/negros cercanos a obras azules o cuerpos de agua: “1” junto a flecha norte/zona superior, “2” y “4” junto a contornos azules, “9” junto a cuerpo de agua izquierdo; estos números no tienen entrada en la leyenda.
+- Metadata vertical a la derecha: “C.AT SIGARCADIS/Especialidad Cartografía - PY515803 PRODUCTO/31 MXDIEVARev B5158-20200127 Viabilidad - Intersecciones Modeladas Construcción Puerto.mxd” (lectura aproximada; puede haber caracteres ilegibles).
+- Texto inferior parcialmente visible: “Las intersecciones ruta C-397/ruta 30 (ex ruta5), ruta C-397 (Calle Ojanco)/Camino S/R, ruta C-391/ruta 3-CH (Av. Copayapu), ruta C-391/ruta C-397, ruta 33 (Margarita Rocco) /ruta C-397 (Calle Ojanco), ruta C-314/ruta S/R (Centinela Blanco) y ruta C-354/ruta S/R (Centinela Blanco) corresponden a cruces de prioridad, mientras que las intersecciones correspondientes a ruta 30 (ex ruta 5) / ruta 31- CH (Av. …” (texto cortado al final de la página).
+
+ANOMALÍAS:
+- La leyenda solo explica los puntos 6 y 7; los números 1, 2, 4 y 9 aparecen en el mapa sin entrada simbólica visible.
+- El texto inferior lista muchas intersecciones de prioridad, pero la figura solo marca dos puntos de modelación (6 y 7); no hay correspondencia numérica explícita entre todas las intersecciones citadas y los puntos del mapa.
+- El texto inferior queda truncado en la página; no se lee el final de la oración.
+- No hay unidades de concentración, cotas, límites de referencia ni norma asociada a los puntos.
+- Las coordenadas son UTM en metros, pero la barra de escala está en km; no hay escala numérica adicional ni sistema de coordenadas alternativo.
+- Los rótulos de vías y nombres (“C-314”, “C-354”, “Centinela Blanco”) no están completamente verificables contra la lista de intersecciones del texto, que incluye además rutas C-397, C-391, 30, 31-CH y 33 sin representar.
+- La metadata vertical derecha es marginal y parcialmente ilegible; no debe usarse como fuente de datos sin verificación.

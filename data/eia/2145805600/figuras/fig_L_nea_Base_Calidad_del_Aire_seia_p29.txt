@@ -1,0 +1,12 @@
+[Figura descrita por modelo de visión: Línea Base Calidad del Aire_seia.pdf, página 29]
+TIPO: mapa de calor / ciclo estacional (dos paneles heatmaps), no es un diagrama de Stiff, Piper, gráfico de dispersión ni tabla en imagen.
+
+TÍTULO Y NÚMERO: Figuras 3.20 y 3.21. Texto visible: “Figura 3.20: Ciclo estacional de MP2,5 (µg/m³), 2018, estación Nantoco” y “Figura 3.21: Ciclo estacional de MP2,5 (µg/m³), 2018, estación Tierra Amarilla (TAMA)”. Encabezado: GEOAIRE — Air Quality Modeling & Data Analysis. Pie de página: 28; La Concepción 191, Oficina 508 – Providencia – Santiago – CHILE; http://www.geoaire.cl · contacto@geoaire.cl · +56 2 22093838 · 09883-6590.
+
+EJES, ESCALAS Y UNIDADES: Ambos paneles tienen eje horizontal “Horas” con ticks 0,1,2,…,23 y eje vertical “Meses” con etiquetas Ene, Feb, Mar, Abr, May, Jun, Jul, Ago, Sep, Oct, Nov, Dic (Ene abajo, Dic arriba). Unidad: µg/m³ para MP2,5. Escalas de color distintas entre paneles: Figura 3.20 colorbar “MP2,5 (µg/m³)” con ticks legibles 5, 10, 15, 20, 25; Figura 3.21 colorbar “MP2,5 (µg/m³)” con ticks legibles 5, 10, 15, 20, 25, 30, 35, 40, 45. No hay ejes numéricos de concentración dentro de las áreas de color ni anotaciones de valores puntuales.
+
+LEYENDA Y SÍMBOLOS: Solo barras de color azul–cian–verde–amarillo–naranja–rojo, sin marcas de símbolos ni puntos. Sin leyenda de muestras, n, fechas ni estaciones adicionales.
+
+VALORES LEGIBLES: Ticks de horas 0–23; meses Ene–Dic; ticks de color Nantoco 5/10/15/20/25 µg/m³; ticks de color Tierra Amarilla 5/10/15/20/25/30/35/40/45 µg/m³. Patrones visibles: Nantoco concentra valores altos (rojo/naranja) aproximadamente en Abr–May y horas ~9–12, con bandas verdes en Oct–Nov alrededor de horas ~10–14 y una mancha pequeña cerca de Oct/hora ~18–19. Tierra Amarilla muestra zona roja/naranja en Abr–May alrededor de horas ~10–12, amarillo/verde en Ago cerca de hora ~11, y una mancha verde/amarilla en Jun hacia horas ~18–22; también manchas azules/oscuras en zonas de bajo valor. No se leen valores exactos de celdas.
+
+ANOMALÍAS: Escalas de color inconsistentes entre paneles (Nantoco hasta ~25; Tierra Amarilla hasta ~45 µg/m³) pese a misma unidad y misma variable; sin norma, límite de referencia o umbral superado; sin rótulo de concentración en el área de color; sin valores puntuales, coordenadas ni fechas adicionales; sin leyenda de metodología, n o incertidumbre; el título dice “ciclo estacional” pero los ejes son horas × meses, no una serie temporal continua; no hay tabla de datos ni valores de muestras legibles.

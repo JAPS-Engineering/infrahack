@@ -1,0 +1,93 @@
+{
+ "total": {
+  "observaciones": 185,
+  "citas": 464,
+  "citas_literales": 464,
+  "obs_cita_no_verificada": 0,
+  "omisiones": 23,
+  "omisiones_dudosas": 0,
+  "pct_literal": 100.0
+ },
+ "por_archivo": {
+  "G1_descripcion_modificacion.jsonl": {
+   "observaciones": 25,
+   "citas": 70,
+   "citas_literales": 70,
+   "pct_literal": 100.0,
+   "sin_cita_entre_comillas": 0,
+   "obs_cita_no_verificada": 0,
+   "omisiones": 2,
+   "omisiones_dudosas": 0
+  },
+  "G2_linea_base.jsonl": {
+   "observaciones": 20,
+   "citas": 50,
+   "citas_literales": 50,
+   "pct_literal": 100.0,
+   "sin_cita_entre_comillas": 1,
+   "obs_cita_no_verificada": 0,
+   "omisiones": 5,
+   "omisiones_dudosas": 0
+  },
+  "G3_pas136_pas137.jsonl": {
+   "observaciones": 25,
+   "citas": 77,
+   "citas_literales": 77,
+   "pct_literal": 100.0,
+   "sin_cita_entre_comillas": 0,
+   "obs_cita_no_verificada": 0,
+   "omisiones": 5,
+   "omisiones_dudosas": 0
+  },
+  "G4_normativa_pas.jsonl": {
+   "observaciones": 13,
+   "citas": 34,
+   "citas_literales": 34,
+   "pct_literal": 100.0,
+   "sin_cita_entre_comillas": 0,
+   "obs_cita_no_verificada": 0,
+   "omisiones": 1,
+   "omisiones_dudosas": 0
+  },
+  "G5_impactos.jsonl": {
+   "observaciones": 17,
+   "citas": 40,
+   "citas_literales": 40,
+   "pct_literal": 100.0,
+   "sin_cita_entre_comillas": 0,
+   "obs_cita_no_verificada": 0,
+   "omisiones": 2,
+   "omisiones_dudosas": 0
+  },
+  "G6_art11_medidas_contingencias_seguimiento.jsonl": {
+   "observaciones": 23,
+   "citas": 58,
+   "citas_literales": 58,
+   "pct_literal": 100.0,
+   "sin_cita_entre_comillas": 0,
+   "obs_cita_no_verificada": 0,
+   "omisiones": 1,
+   "omisiones_dudosas": 0
+  },
+  "G7_hidrogeologia_hidroquimica.jsonl": {
+   "observaciones": 38,
+   "citas": 70,
+   "citas_literales": 70,
+   "pct_literal": 100.0,
+   "sin_cita_entre_comillas": 3,
+   "obs_cita_no_verificada": 0,
+   "omisiones": 2,
+   "omisiones_dudosas": 0
+  },
+  "GPAS_SERNAGEOMIN.jsonl": {
+   "observaciones": 24,
+   "citas": 65,
+   "citas_literales": 65,
+   "pct_literal": 100.0,
+   "sin_cita_entre_comillas": 0,
+   "obs_cita_no_verificada": 0,
+   "omisiones": 5,
+   "omisiones_dudosas": 0
+  }
+ }
+}

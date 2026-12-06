@@ -1,0 +1,43 @@
+[Figura descrita por modelo de visión: Anexo 4.4.C_seia.pdf, página 28]
+TIPO: tabla en imagen (dos tablas; no hay figuras gráficas en la página)
+
+TÍTULO Y NÚMERO:
+- “Tabla 5-3 Infiltración simulada modelo infiltración 1D Escenario Caso Base (modificado de GSA, 2019)”
+- “Tabla 5-4 Infiltración simulada modelo infiltración 1D Escenario Proyecto Candelaria 2040 (modificado de GSA, 2019)”
+- Encabezado de página: “MODELO HIDROGEOLÓGICO NUMÉRICO – PROYECTO CANDELARIA 2040”; pie: “21” y “Febrero 2020”.
+
+EJES, ESCALAS Y UNIDADES:
+- Sin ejes ni escalas gráficas. Columnas de ambas tablas: “Tiempo (años)”, “Q (m3/yr)” y “Q (L/s)”.
+- Mismo formato de columnas en Tabla 5-3 y Tabla 5-4; no hay paneles con escalas distintas.
+
+LEYENDA Y SÍMBOLOS:
+- Ninguna leyenda ni símbolos gráficos; solo encabezados de tabla y fuente “GSA (2019)”.
+
+VALORES LEGIBLES:
+Tabla 5-3 (Caso Base), fuente GSA (2019):
+- 222 años | 607 m3/yr | 0.0 L/s
+- 444 | 1,214 | 0.0
+- 889 | 2,977 | 0.1
+- 1,333 | 4,740 | 0.2
+- 1,778 | 6,502 | 0.2
+- 2,222 | 7,416 | 0.2
+- 2,778 | 7,833 | 0.2
+- 3,333 | 8,111 | 0.3
+- 3,500 | 8,112 | 0.3
+
+Tabla 5-4 (Proyecto Candelaria 2040), fuente GSA (2019):
+- 222 años | 654 m3/yr | 0.0 L/s
+- 444 | 1,308 | 0.0
+- 889 | 4,337 | 0.1
+- 1,333 | 7,366 | 0.2
+- 1,778 | 10,395 | 0.3
+- 2,222 | 12,504 | 0.4
+- 2,778 | 12,805 | 0.4
+- 3,333 | 12,842 | 0.4
+- 3,500 | 12,842 | 0.4
+
+ANOMALÍAS:
+- Sin ejes, unidades gráficas ni límites de referencia/norma visibles.
+- El texto posterior menciona “Figura 5-6”, “Figura 5-7”, “Figura 5-8” y “Figura 5-9”, pero esas figuras no aparecen en esta página.
+- Las conversiones m3/yr → L/s son coherentes con redondeo a un decimal (p. ej., 607 m3/yr ≈ 0.019 L/s → 0.0; 12,842 m3/yr ≈ 0.407 L/s → 0.4); no se observan inconsistencias aritméticas claras.
+- No se identifican valores fuera de rango ni fechas que no calcen; el pie indica Febrero 2020 y la página 21.

@@ -1,0 +1,763 @@
+{
+ "entidad": "PAS 157",
+ "estadisticas": {
+  "observaciones": 504,
+  "proyectos_con_observaciones": 25,
+  "proyectos_analizados": 29,
+  "obs_por_proyecto": 20.2,
+  "por_ronda": {
+   "1": 227,
+   "2": 145,
+   "3": 98,
+   "4": 34
+  },
+  "gravedad": {
+   "media": 311,
+   "alta": 140,
+   "baja": 53
+  },
+  "pct_reiteracion": 9,
+  "componentes": [
+   [
+    "aguas_superficiales",
+    485
+   ],
+   [
+    "hidrogeologia",
+    7
+   ],
+   [
+    "general",
+    5
+   ],
+   [
+    "riesgos_naturales",
+    3
+   ],
+   [
+    "geologia_geomorfologia",
+    3
+   ],
+   [
+    "residuos_sustancias",
+    1
+   ]
+  ],
+  "capitulos": [
+   [
+    "pas",
+    443
+   ],
+   [
+    "normativa",
+    31
+   ],
+   [
+    "descripcion_proyecto",
+    10
+   ],
+   [
+    "contingencias",
+    4
+   ],
+   [
+    "art11",
+    4
+   ],
+   [
+    "linea_base",
+    4
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    504
+   ]
+  ],
+  "normas": [
+   [
+    "PAS 157",
+    54
+   ],
+   [
+    "Guía PAS 157",
+    42
+   ],
+   [
+    "RSEIA",
+    14
+   ],
+   [
+    "DS 40/2012 art. 157",
+    12
+   ],
+   [
+    "Guía PAS 157 del SEA",
+    11
+   ],
+   [
+    "Reglamento SEIA art. 157",
+    9
+   ],
+   [
+    "Guía PAS 157 literal e.2, numeral 6.1",
+    7
+   ],
+   [
+    "art. 157 reglamento SEIA",
+    7
+   ],
+   [
+    "Guía PAS 157 literal e.3, numeral 6.1",
+    6
+   ],
+   [
+    "PAS 156",
+    5
+   ],
+   [
+    "NCh 1.333 Of 78",
+    5
+   ],
+   [
+    "Guía PAS 157 literal b, numeral 6.1",
+    4
+   ]
+  ],
+  "obras": [
+   [
+    "canales de contorno",
+    56
+   ],
+   [
+    "modelación hidráulica",
+    26
+   ],
+   [
+    "PAS 157",
+    25
+   ],
+   [
+    "obras de regularización de cauces",
+    19
+   ],
+   [
+    "quebradas 1 y 2",
+    16
+   ],
+   [
+    "canales de desvío",
+    15
+   ],
+   [
+    "canal de contorno",
+    12
+   ],
+   [
+    "canalizaciones",
+    11
+   ],
+   [
+    "obras en cauce",
+    10
+   ],
+   [
+    "obras de desvío",
+    9
+   ],
+   [
+    "piscinas de captación de aguas superficiales",
+    9
+   ],
+   [
+    "pretil de seguridad de crecidas",
+    9
+   ]
+  ],
+  "pas": [
+   [
+    "157",
+    504
+   ],
+   [
+    "156",
+    43
+   ],
+   [
+    "155",
+    26
+   ]
+  ]
+ },
+ "cobertura_pct": 100,
+ "checklist": [
+  {
+   "titulo": "Obras en cauces naturales y PAS aplicables",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿Las intervenciones en cauces naturales cuentan con PAS 156/157 aprobado o justificación de no aplicabilidad, descripción de cauces y no afectación significativa del escurrimiento?",
+   "que_revisar": "Identificación de obras que intervienen cauces, declaración correcta de PAS 155/156/157 sin duplicar, descripción de cauces intervenidos, instalaciones fuera de áreas de inundación, aguas contactadas y precipitación nival, obras autónomas y cierre/reinyección.",
+   "senales_de_alerta": "PAS duplicado o mal declarado, cauces sin describir, instalaciones en áreas de inundación, sin justificación de no aplicabilidad.",
+   "normas": "Guía PAS 156/157",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Obras en cauces naturales, regularización, defensa y atraviesos",
+   "observaciones": 96,
+   "proyectos": 20,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir antecedentes del vertedero de emergencia en el Open-Pit y su descarga final en cauce natural con obras de protección",
+     "cita": "se acuerda la ejecución de un vertedero de emergencia en el Open-Pit, para la etapa de cierre del proyecto minero, sin embargo no se incluyen antecedentes al respecto"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Reevaluar proyecto: diseñar para Crecida Máxima Probable o 10000 años y obras autónomas de vida indefinida",
+     "cita": "las obras debiesen ser capaces de conducir los escurrimientos... por lo que se solicita evaluar como condición de diseño, la Crecida Máxima Probable (CMP) o la crecida con periodo de retorno de 10000 años"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "No es posible otorgar PAS 157; corregir deficiencias o actualizar análisis de impacto hidrología y medidas",
+     "cita": "no es posible otorgar el PAS 157... el Titular deberá actualizar el análisis del impacto ambiental generado a la componente hidrología"
+    }
+   ]
+  },
+  {
+   "titulo": "Hidrología e hidráulica de diseño",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El estudio hidrológico incorpora al menos 3 distribuciones, análisis de bondad de ajuste, Manning fundamentado y caudales de diseño justificados con curva IDF y comparación de metodologías?",
+   "que_revisar": "Distribuciones de frecuencia, bondad de ajuste, granulometrías y fotografías para Manning, áreas aportantes propias por cuenca, origen y comparación de caudales de diseño.",
+   "senales_de_alerta": "Un solo método, Manning sin respaldo, caudales sin origen claro, curva IDF ausente.",
+   "normas": "Guía PAS 157",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Diseño de canales, desvíos y obras hidráulicas en cauces",
+   "observaciones": 52,
+   "proyectos": 13,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Aclarar caudal de diseño del Pretil y usar al menos los caudales de la DIA 40/2018",
+     "cita": "se solicita aclarar la situación y utilizar, al menos, los caudales de la DIA señalada"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Corregir caudales de Q2N, Q11N y QS2 (Giandotti no aplicable)",
+     "cita": "el Consultor ha promediado los 3 métodos en todos los casos, sin hacer el análisis de aplicabilidad del Método de Giandotti"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "4",
+     "resumen": "Corregir el caudal utilizado en la modelación: 160 m3/s corresponde a 100 años de retorno, no a 500 años; explicar la variación de 181 a 122,6 m3/s.",
+     "cita": "el caudal utilizado en la modelación, de 160 [m3/s], corresponde a un caudal de aproximadamente 500 años de período de retorno. Se aclara que esto no es así"
+    }
+   ]
+  },
+  {
+   "titulo": "Documentación, cronograma y otros aspectos generales",
+   "componente": "general",
+   "pregunta": "¿La documentación del PAS es consistente y descargable, el cronograma indica meses y fases de construcción, y se registran maquinaria, permisos y fotografías fechadas?",
+   "que_revisar": "Consistencia y completitud de anexos, planos y tablas, nomenclatura, respuesta a observaciones previas, carta Gantt con mes del año e hitos, maquinaria e insumos, permisos municipales de extracción de áridos, fotografías fechadas de cauces.",
+   "senales_de_alerta": "Documentación inconsistente o incompleta, cronograma sin mes de ejecución, permisos y fotografías ausentes.",
+   "normas": "Guía PAS 157",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Todos los proyectos con PAS 157",
+   "observaciones": 29,
+   "proyectos": 9,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "4",
+     "resumen": "Presentar el PAS 156 y/o 157 según corresponda; la actualización de la modelación hidráulica no sustituye la solicitud.",
+     "cita": "Lo que se le solicitó al Titular, explícitamente, fue presentar el PAS 156 y/o 157 según corresponda"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "4",
+     "resumen": "No es posible validar la argumentación del titular para no dar respuesta a la observación 34.b; no otorgar PAS.",
+     "cita": "no es posible validar la argumentación que entregó el titular para no dar respuesta a lo solicitado en la Observación N° 34.b"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Incluir corrección solicitada en Anexo 11-11",
+     "cita": "Se reitera la Observación Nº 113.a., ya que en el Anexo 11-11 no se hace mención a la corrección solicitada"
+    }
+   ]
+  },
+  {
+   "titulo": "Contingencias, emergencias y minimización aguas abajo",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El plan de contingencias y emergencia cubre derrames, movimientos de tierra, lluvias, crecidas y sismos, con aviso a autoridades, inspecciones previas/posteriores a eventos y minimización aguas abajo?",
+   "que_revisar": "Acciones ante precipitaciones, sismos y crecidas, aviso a autoridades, monitoreo de calidad de agua, inspecciones previas/posteriores, destino y recorrido del agua conducida, impacto de aguas porteadas aguas abajo.",
+   "senales_de_alerta": "Plan inconsistente con el EIA, sin inspecciones post-evento, minimización aguas abajo sin justificar.",
+   "normas": "Guía PAS 157",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Obras hidráulicas en construcción y operación",
+   "observaciones": 23,
+   "proyectos": 9,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Corregir Plan de Contingencias y Emergencia del PAS 157 para que sean consistentes con el capítulo 8 del EIA.",
+     "cita": "Tanto para el Plan de Contingencias como para el Plan de Emergencia del PAS 157, se solicita que éstos sean consistentes con los incluidos en el capítulo 8 del EIA..."
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Analizar incorporación en punto 2.8 h) Plan de contingencias la disminución/paralización de la correa regenerativa ante precipitaciones ≥20 mm.",
+     "cita": "Se solicita, analizar la incorporación en el punto, 2.8 h) Plan de contingencias, del 'ANEXO 5-K. ACTUALIZACIÓN PAS 157' la disminución o paralización de las actividades de la correa regenerativa"
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Definir frecuencia de revisión periódica de canales ante sismos y precipitaciones (botadero sur).",
+     "cita": "Respecto al plan de contingencias, se debe considerar una revisión periódica de los canales ante eventos de sismos y precipitaciones, por lo que se solicita definir una frecuencia de inspección."
+    }
+   ]
+  },
+  {
+   "titulo": "Transporte de sedimentos y socavación",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El estudio de arrastre de sedimentos y socavación general/local cubre todos los canales interceptores y quebradas, con granulometrías propias, calicatas y cotas de fundación?",
+   "que_revisar": "Granulometrías representativas, prospecciones justificadas, método Wilcock y Crow (2003), ubicación de calicatas, resultados de laboratorio, cotas de fundación que consideren socavación, rellenos y captación de sedimentos.",
+   "senales_de_alerta": "Sin calicatas, granulometrías no representativas, fundaciones sin considerar socavación, rellenos sin justificar.",
+   "normas": "Guía PAS 157; Wilcock y Crow (2003)",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Canales interceptores, desarenadores y obras en cauces",
+   "observaciones": 63,
+   "proyectos": 8,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Extender análisis de transporte de sedimentos a todos los canales interceptores, no solo al desarenador",
+     "cita": "el estudio de transporte de sedimentos, no se debe limitar al diseño del desarenador... debe considerarse en el diseño de todos los canales interceptores"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar estudio específico de transporte de sedimentos para el proyecto, descartando granulometría de Mina Uva",
+     "cita": "se incluye una granulometría a partir de un informe del año 2016... de un Botadero de la Mina Uva, que no guarda relación con el presente proyecto"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Diseño lo más autónomo posible; medidas que eviten erosión de botaderos y transporte de sedimentos aguas abajo",
+     "cita": "debe considerar un diseño lo más autónomo posible... considerar, por ejemplo, medidas que eviten la erosión de los botaderos, no permitiendo el transporte de ellos hacia aguas abajo"
+    }
+   ]
+  },
+  {
+   "titulo": "Canales de contorno y descargas",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿Los canales de contorno y descargas especifican revestimiento, pretiles, plataforma de mantención, caudal líquido y detrítico, disipadores, rasante sobre terreno y defensa ante eventos extremos?",
+   "que_revisar": "Revestimiento, pretiles, plataforma de mantención, secciones transversales, áreas de aporte, inicio/fin del canal, excavación/corte, disipadores, período de retorno adecuado, monitoreo aguas abajo y muros de gaviones.",
+   "senales_de_alerta": "Rasante bajo terreno, sin disipadores, defensa insuficiente, monitoreo aguas abajo omitido.",
+   "normas": "Guía PAS 157",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos con canales de contorno y descargas (minería)",
+   "observaciones": 51,
+   "proyectos": 8,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Fenix Gold",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Apéndice 5 (Hidráulico) no justifica las dimensiones de los canales de contorno de la letra e) del Anexo 10.10.",
+     "cita": "El apéndice 5. Hidráulico no justifica las dimensiones de los canales de contorno planteados en la letra e). del Anexo 10.10."
+    },
+    {
+     "proyecto": "Fenix Gold",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar cómo se consideró el área aportante para la situación sin y con proyecto para cada canal de contorno con su cuenca/microcuenca y cauce.",
+     "cita": "Aclarar cómo se consideró el área aportante para la situación sin y con proyecto para cada canal de contorno con su respectiva cuenca/microcuenca y cauce."
+    },
+    {
+     "proyecto": "Fenix Gold",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar las dimensiones de canales, revancha y diseño geométrico con modelación hidráulica para situación sin y con proyecto.",
+     "cita": "Justificar las dimensiones de los canales, revancha y diseño geométrico con la respectiva modelación hidráulica para la situación sin y con proyecto."
+    }
+   ]
+  },
+  {
+   "titulo": "Monitoreo de calidad de aguas",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El plan de monitoreo define puntos aguas arriba y abajo de cada obra con coordenadas UTM, parámetros de NCh 1.333 Of 78, monitoreo basal y frecuencia coherente?",
+   "que_revisar": "Puntos de monitoreo arriba/abajo con UTM, parámetros, frecuencia mensual, monitoreo basal previo a construcción, catastro visual e informe a la SMA en Excel.",
+   "senales_de_alerta": "Puntos sin coordenadas, sin monitoreo basal, frecuencia incoherente, sin informe a la SMA.",
+   "normas": "Guía PAS 157; NCh 1.333 Of 78",
+   "gravedad_tipica": "media",
+   "aplica_a": "Obras en cauces y canales de contorno",
+   "observaciones": 38,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Completar plan de seguimiento: puntos, coordenadas, NCh 1.333, monitoreo inicial, frecuencia, fotografías, catastro, informe SMA xlsx.",
+     "cita": "se requiere que el Titular consigne expresamente y complete lo siguiente, según corresponda"
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Completar letra f) del PAS 157: puntos de muestreo, parámetros NCh 1.333, monitoreo inicial y mensual, catastro visual, informe mensual a SMA e inspecciones visuales en Fase de Operación.",
+     "cita": "Respecto la letra f) del artículo PAS 157, relacionado con el Plan de Monitoreo, se solicita completar los antecedentes propuestos por el Titular..."
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Proyectar plan de monitoreo al menos para todas las quebradas reconocidas en carta IGM 1:25.000; señalar coordenadas UTM y fase del proyecto.",
+     "cita": "Respecto al plan de monitoreo (literal f), el titular debe proyectarlo al menos para todas las quebradas reconocidas en carta IGM escala 1:25.000, y no solo aquellas en donde serán descargadas las aguas."
+    }
+   ]
+  },
+  {
+   "titulo": "Cartografía, topografía e inundación T=100",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿La cartografía muestra correctamente el trazado de canales, inicio/fin, obras, áreas de inundación (T=100 años) y archivos KMZ/shapefile, coincidentes con informe y planos?",
+   "que_revisar": "Trazado de canales, inicio/fin, obras, áreas de inundación T=100 años, archivos KMZ/shapefile, levantamiento topográfico conforme a lineamientos ETT-DOH.",
+   "senales_de_alerta": "Cartografía inconsistente con planos, sin archivos KMZ, inundación T=100 omitida, levantamiento no conforme.",
+   "normas": "Lineamientos ETT-DOH; Guía PAS 157",
+   "gravedad_tipica": "media",
+   "aplica_a": "Canales de contorno, descargas y regularización de cauces",
+   "observaciones": 12,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Declarar si existirá afectación de la Quebrada y presentar modelación del área de inundación TR 100 años mostrando la posición del acopio.",
+     "cita": "Declarar si existirá una eventual afectación de esta Quebrada... el Titular deberá presentar la modelación del área de inundación para la crecida de período de retorno 100 años, mostrando la posición del acopio respecto de dicha crecida."
+    },
+    {
+     "proyecto": "Extensión El Way Este",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar ubicación y diseño de obras y presentar KMZ/shapefile de cauces",
+     "cita": "se solicita aclarar la ubicación y diseño de las obras... presentar un archivo kmz o shapefile con los cauces identificados en el área de las obras asociadas al PAS 157"
+    },
+    {
+     "proyecto": "Extensión El Way Este",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar antecedentes de delimitación de cuencas de canales 1 y 2 y KMZ/shapefile",
+     "cita": "se solicita presentar mayores antecedentes sobre la delimitación de las cuencas asociadas a los canales 1 y 2, y presentar un archivo kmz o shapefile con la delimitación de estas"
+    }
+   ]
+  },
+  {
+   "titulo": "Modelación hidráulica y comparación sin/con proyecto",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿La modelación hidráulica (1D/2D) cubre todas las quebradas interceptadas, con condiciones de borde adecuadas, gasto sólido, archivos digitales y comparación sin/con proyecto?",
+   "que_revisar": "Condiciones de borde, caudales consistentes, archivos HEC-RAS adjuntos, niveles, velocidades, socavación general, eje hidráulico y gasto sólido sin y con proyecto, límites de velocidad del revestimiento.",
+   "senales_de_alerta": "Modelación parcial, archivos no adjuntos, resultados inconsistentes entre memoria, planos y tablas, gasto sólido omitido.",
+   "normas": "Guía PAS 157",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Obras de desvío, quebradas interceptadas y canales",
+   "observaciones": 74,
+   "proyectos": 5,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar modelaciones hidráulicas sin y con proyecto de todas las quebradas interceptadas.",
+     "cita": "Incorporar las modelaciones hidráulicas en su condición sin y con proyecto, de todas las quebradas interceptadas"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incorporar modelaciones sin y con proyecto de todas las quebradas interceptadas",
+     "cita": "Debe incorporar las modelaciones hidráulicas en su condición sin y con proyecto, de todas las quebradas interceptadas por los canales interceptores, no sólo de las quebradas identificadas como N°1 y N°2"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Presentar archivos de modelación hidráulica (sin y con proyecto) no entregados",
+     "cita": "se solicita presentar los archivos de modelación descritos"
+    }
+   ]
+  },
+  {
+   "titulo": "Diseño de obras y contenidos mínimos del PAS",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿Las obras de desvío y modificaciones de cauce están diseñadas para crecidas máximas probables, con trazado georeferenciado, contenidos mínimos de la guía y perfiles transversales justificados?",
+   "que_revisar": "Trazado en shape/kmz con UTM y datum, tabla de PAS por obra, literal d) numeral 6.1 de la Guía PAS 157, distanciamiento de perfiles transversales y área susceptible aguas arriba/abajo, anexo PAS completo y autocontenido.",
+   "senales_de_alerta": "Ausencia de georreferenciación, perfiles sin justificar, contenidos mínimos incompletos, anexo no autosuficiente.",
+   "normas": "Guía PAS 157, literal d) numeral 6.1",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros con obras de desvío y modificación de cauce",
+   "observaciones": 48,
+   "proyectos": 5,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Reevaluar proyecto: obras capaces de conducir escurrimientos; CMP o periodo 10.000 años (mayor caudal); diseño de estabilidad acorde y autónomo.",
+     "cita": "Se hace necesario que el Titular reevalúe el proyecto ya que las obras debiesen ser capaces de conducir los escurrimientos que por las quebradas intervenidas, en su condición natural, pudiesen escurrir"
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar diseño de obras particulares como disipadores de energía y obras de protección del lecho.",
+     "cita": "No se presenta el diseño de obras particulares como disipadores de energía y obras de protección del lecho, por cuanto no es posible evaluar el efecto sobre las obras del proyecto a las que le aplica el PAS 157."
+    },
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Modificar inicio del canal Interceptor 2 para que no capte ni interfiera con el escurrimiento de la Quebrada 1.",
+     "cita": "Se solicita Modificar el inicio del canal Interceptor 2, de manera tal, que no capte o interfiera con el escurrimiento de la Quebrada 1."
+    }
+   ]
+  },
+  {
+   "titulo": "Hidrogeología y materiales de empréstito",
+   "componente": "hidrogeologia",
+   "pregunta": "¿El estudio evalúa impactos hídricos en condición desfavorable, determina la aplicabilidad del PAS 156/157 para obras subterráneas y el material de empréstito descarta drenaje ácido?",
+   "que_revisar": "Impactos hídricos en condición desfavorable, aplicabilidad PAS 156/157 para obras subterráneas, material de empréstito en obras hidráulicas y caminos.",
+   "senales_de_alerta": "Sin evaluación de condición desfavorable, aplicabilidad PAS no determinada, empréstito con potencial de drenaje ácido.",
+   "normas": "Guía PAS 156/157",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos mineros con obras subterráneas y obras hidráulicas",
+   "observaciones": 4,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "4",
+     "resumen": "Resolver satisfactoriamente las observaciones de DGA y DOH asociadas a los PAS 155, 156 y 157 y evaluar impactos hídricos en la condición más desfavorable.",
+     "cita": "esta SEREMI del Medio Ambiente considera que deben ser resueltas satisfactoriamente las observaciones tanto de la Dirección General de Aguas como de la Dirección de Obras Hidráulicas (asociados a los PAS 155; 156 y 157)."
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "4",
+     "resumen": "Reiterar insuficiencia de información en PAS 155, 156 y 157 para resguardar el recurso hídrico.",
+     "cita": "Este Servicio se suma a las observaciones realizadas por la DGA y DOH, organismos pertenecientes al Ministerio de Obras Públicas, relativas a la insuficiencia de la información presentada en los PAS 155, 156 y 157, que permita resguardar el"
+    },
+    {
+     "proyecto": "Proyecto Los Bronces Integrado",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Informar relación entre obras subterráneas y roca madre para evaluar aplicabilidad del PAS 156 y/o 157.",
+     "cita": "Se solicita al titular informar la relación entre las obras subterráneas del proyecto y la roca madre, de tal manera de evaluar la aplicabilidad del PAS 156 y/o 157..."
+    }
+   ]
+  },
+  {
+   "titulo": "Riesgos naturales y salud",
+   "componente": "riesgos_naturales",
+   "pregunta": "¿Se demuestra que las escorrentías desde las laderas no generan inestabilidades que pongan en riesgo la obra y que el proyecto no implica riesgo para la salud o vida de las personas?",
+   "que_revisar": "Escorrentías desde laderas, inestabilidades, proximidad a cauces naturales y crecidas extremas, riesgo para salud y vida.",
+   "senales_de_alerta": "Laderas inestables sin evaluar, obras próximas a cauces sin acreditación de seguridad.",
+   "normas": "Guía PAS 157",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos en zonas de ladera y próximas a cauces",
+   "observaciones": 3,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Continuidad Operacional y Transición Hídrica Proyecto Minero División Gabriela M",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar aspectos del PAS 157 para acreditar que el proyecto no significará riesgo para la salud o vida de las personas.",
+     "cita": "No es posible acreditar en esta instancia que el proyecto no significará riesgo para la salud o vida de las personas producto de proximidad con cauces naturales, debido a que el titular debe aclarar aspectos relacionados con el PAS 157."
+    },
+    {
+     "proyecto": "Proyecto Minero Tovaku",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Aclarar aspectos de ECC art. 11 respecto del riesgo para la salud o vida de las personas por crecidas extremas en cauces naturales que interfieren con las obras.",
+     "cita": "La titular debe aclarar aspectos asociados a los ECC del artículo 11 de la Ley respecto del riesgo para la salud o vida de las personas producto de crecidas extremas en los cauces naturales que interfieren con las obras y partes del proyect"
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "4",
+     "resumen": "Indicar el cálculo utilizado para considerar que las escorrentías desde las laderas serán menores y no generarán inestabilidades.",
+     "cita": "Indicar el cálculo utilizado para considerar que las escorrentías desde las laderas serán menores y que no se generará inestabilidades del terreno"
+    }
+   ]
+  },
+  {
+   "titulo": "Estudio de inundación",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El estudio de inundación incluye levantamiento topográfico, secciones perpendiculares al eje, balance de energía y evaluación de aumento de caudales por las obras?",
+   "que_revisar": "Levantamiento topográfico, secciones perpendiculares al eje, balance de energía, aumento de caudales por obras y zonas de inundación.",
+   "senales_de_alerta": "Sin secciones perpendiculares, balance de energía omitido, aumento de caudales no evaluado.",
+   "normas": "Guía PAS 157",
+   "gravedad_tipica": "media",
+   "aplica_a": "Obras en cauces y zonas de inundación",
+   "observaciones": 6,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Justificar caudales de secciones y si aumentarán con obras hidráulicas",
+     "cita": "Se solicita al titular justificar técnicamente la adopción de los caudales utilizados para las distintas secciones... indicar si con la ejecución de las obras hidráulicas proyectadas, aumentarán los caudales de la Quebrada Pitipeumo"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Secciones transversales no perpendiculares al eje del cauce; modelación no válida",
+     "cita": "Las secciones transversales no se encuentran perpendicular al eje del cauce y se entrecruzan... por lo tanto, la modelación hidráulica se considera no válida."
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Justificar alturas de inundación donde el programa usó altura crítica por falla de ecuación de balance de energía",
+     "cita": "Justificar técnicamente la validez de las alturas de inundación y ancho superficial en aquellas secciones, que el programa arroje el mensaje que la ecuación de balance de energía no pudo concretarse"
+    }
+   ]
+  },
+  {
+   "titulo": "Bocatoma y antecedentes sectoriales",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿La bocatoma cuenta con antecedentes sectoriales del art. 151 del Código de Aguas y se coteja con estudios de vulnerabilidad y manejo de cauces?",
+   "que_revisar": "Antecedentes sectoriales del art. 151 del Código de Aguas, cotejo con estudios de vulnerabilidad y manejo de cauces.",
+   "senales_de_alerta": "Sin antecedentes sectoriales, sin cotejo con vulnerabilidad.",
+   "normas": "Código de Aguas, art. 151",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con bocatoma de aguas",
+   "observaciones": 4,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Cotejar análisis con estudio DOH de vulnerabilidad y Plan de Manejo de Cauces (Río Elqui, 2018-2019).",
+     "cita": "se reitera la solicitud de considerar y cotejar los resultados obtenidos del análisis presentado con el estudio desarrollado por la Dirección de Obras Hidráulicas denominado 'Estudio de vulnerabilidad y definición de un Plan de Manejo de Ca"
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Bocatoma en río Elqui exenta de PAS art 157; presentar antecedentes art. 151 DFL 1.122 Código de Aguas.",
+     "cita": "las obras de construcción, modificación, cambio y unificación de bocatomas se exceptúan del PAS, debiendo presentar de forma sectorial los antecedentes señalados en el artículo 151 del D.F.L Nº 1.122, Código de Aguas."
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Modificar geometría de la modelación de la bocatoma (misma para situación sin y con proyecto).",
+     "cita": "Para el análisis de la Bocatoma se solicita al titular modificar geometría de la modelación ya que se utiliza la misma para la situación sin y con proyecto."
+    }
+   ]
+  },
+  {
+   "titulo": "PAT y conductividad eléctrica",
+   "componente": "general",
+   "pregunta": "¿Los indicadores del PAT se miden diariamente y se rediseñan según conductividad eléctrica u otros parámetros relevantes?",
+   "que_revisar": "Indicadores del PAT, frecuencia de medición diaria, rediseño según conductividad eléctrica u otros parámetros.",
+   "senales_de_alerta": "Indicadores sin medición diaria, rediseño omitido.",
+   "normas": "Guía PAS 157",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con PAT y obras hidráulicas",
+   "observaciones": 1,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Modificación Fase de Cierre Pascua Lama",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Medición diaria de QNE3 y CENE3 y rediseñar indicadores PAT",
+     "cita": "la medición y evaluación de los parámetros QNE3 y CENE3 en todos los estados... debe ser realizada diariamente... este Servicio solicita al Titular que rediseñe los Indicadores para la Operación y los Estados del PAT..."
+    }
+   ]
+  }
+ ],
+ "reglamento": {
+  "art": 157,
+  "nombre": "Permiso para efectuar obras de regularización o defensa de cauces naturales.",
+  "tipo": "mixto",
+  "organismo": "DGA",
+  "norma_origen": "los incisos 1º y 2º del artículo 171 del Decreto con Fuerza de Ley Nº 1.122, de 1981, del Ministerio de Justicia, Código de Aguas",
+  "requisitos_otorgamiento": "no afectar la vida o salud de los habitantes, mediante la no alteración significativa del escurrimiento y de los procesos erosivos naturales del cauce y la no contaminación de las aguas",
+  "contenidos_tecnicos_formales": "a) Descripción del lugar de emplazamiento de la obra, incluyendo un croquis de ubicación general de ésta. b) Descripción de la obra y de sus fases. c) Estimación de los plazos y periodos de construcción de las obras. d) Plano topográfico de planta y perfiles, georreferenciado, de la obra y del área susceptible de ser afectada. e) Memoria del cálculo del estudio hidrológico, hidráulico, de arrastre de sedimentos y de socavaciones, para la situación con y sin proyecto, según corresponda. f) Plan de Monitoreo. g) Medidas tendientes a minimizar los efectos sobre la calidad de las aguas, aguas abajo del lugar de construcción de las obras. h) Plan de contingencias. i) Plan de emergencia, si aplica.",
+  "tramite_post_rca": "Aprobación de obras de regularización o defensa de cauces (Código de Aguas, art. 171)",
+  "plazo_real_ref": "referencia: modificación de cauce, 15 meses (cnep2025)"
+ }
+}

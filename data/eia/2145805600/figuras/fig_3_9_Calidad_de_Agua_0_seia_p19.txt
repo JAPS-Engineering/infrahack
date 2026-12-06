@@ -1,0 +1,21 @@
+[Figura descrita por modelo de visión: 3.9 Calidad de Agua_0_seia.pdf, página 19]
+TIPO: figura compuesta (diagrama de caja/boxplot + tabla resumen + serie temporal/dispersión), con tres paneles (a, b, c).
+
+TÍTULO Y NÚMERO: «Figura 3.9.5: Variación Espacial y Temporal del pH en Grupo Quebrada de Nantoco». Cabecera de página: «5158 EIA OPTIMIZACIÓN Y CONTINUIDAD OPERACIONAL MINERA CANDELARIA»; sección «a. pH». Fuente: «Elaboración HIDROMAS 2019». Página 19.
+
+EJES, ESCALAS Y UNIDADES:
+- Panel a) Variación Espacial: eje vertical «pH (UpH)», escala 0–14 con marcas cada 2 unidades (0,2,4,6,8,10,12,14); eje horizontal categórico con 4 categorías: Pozo B1, WM4, WM15, WM16.
+- Panel b) Tabla Resumen: sin ejes; columnas ID, MIN (UpH), P25 (UpH), P50 (UpH), P75 (UpH), MAX (UpH).
+- Panel c) Variación Temporal: eje vertical «pH (UpH)», escala 0–14 con marcas cada 2 unidades (mismo rango que el panel a); eje horizontal «Fecha de Muestreo», con marcas anuales 2013, 2014, 2015, 2016, 2017, 2018, 2019. Línea vertical discontinua azul alrededor de finales de 2015, con rótulo vertical «RCA 133/2015».
+
+LEYENDA Y SÍMBOLOS: «Simbología Temporal»: Pozo B1 = círculo azul; WM4 = triángulo verde claro; WM15 = cuadrado naranja; WM16 = rombo marrón. En el panel a, cajas con bigotes (boxplot) por punto de monitoreo.
+
+VALORES LEGIBLES:
+Tabla resumen (ID / MIN / P25 / P50 / P75 / MAX, UpH):
+- Pozo B1: 7,07 / 7,63 / 7,85 / 7,91 / 8,00
+- WM4: 6,30 / 7,46 / 7,70 / 7,95 / 8,50
+- WM15: 7,00 / 7,76 / 7,85 / 8,01 / 8,56
+- WM16: 7,35 / 7,80 / 7,98 / 8,06 / 8,70
+Texto: Pozo B1 menor variabilidad (7,07 a 8,0 UpH); WM4 mayor rango (6,3 a 8,5 UpH); general P25–P75 entre 7,63 y 8,06 UpH. En el panel c, los puntos se concentran aproximadamente entre 6 y 9 UpH (sin valores exactos legibles por punto): círculos azules en 2013 y un punto hacia 2014; triángulos verdes desde 2014 hasta 2019; cuadrados naranjas desde ~2016 hasta 2019; rombos marrones dispersos entre 2013 y 2018. En el panel a, las cajas se ubican en torno a 7–8,5 UpH, con bigotes algo más amplios en WM4.
+
+ANOMALÍAS: no se muestra norma, límite de referencia o umbral de calidad de agua para pH; los puntos temporales no tienen etiquetas de fecha/valor individuales (solo aproximación visual); la línea discontinua «RCA 133/2015» no está explicada en el texto visible; decimal con coma; el eje x del panel c abarca 2013–2019 aunque no todos los series cubren todo el rango (Pozo B1 solo inicio de serie); sin coordenadas de los puntos de monitoreo. Escalas verticales de los paneles a y c son idénticas (0–14 UpH), sin inconsistencia de rango.

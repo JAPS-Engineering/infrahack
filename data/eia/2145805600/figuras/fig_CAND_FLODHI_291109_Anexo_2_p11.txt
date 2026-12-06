@@ -1,0 +1,30 @@
+[Figura descrita por modelo de visión: CAND_FLODHI_291109_Anexo_2.pdf, página 11]
+TIPO: gráfico de histograma con curva normal superpuesta y diagrama de caja/bigotes (box-and-whisker) por debajo, con panel de estadísticos a la derecha; dos paneles tipográfico por figura (no es mapa ni perfil).
+
+TÍTULO Y NÚMERO:
+- Cabecera de página: «MODELO HIDROGEOLÓGICO CONCEPTUAL – DISTRITO CANDELARIA»; logo «flg solutions / fluid thinking + solid decisions».
+- Figura 3.7: «Análisis de la media armónica para la unidad 1.1-Kidlb Diorita (>50m)». Subtítulo: «Variación de la media armónica para las realizaciones simuladas en la unidad 1.1-Kidlb Diorita (>50m)».
+- Figura 3.8: «Análisis de la media aritmética para la unidad 1.1-Kidlb Diorita (<50m)». Subtítulo: «Variación de la media aritmética para las realizaciones simuladas en la unidad 1.1-Kidlb Diorita (<50m)».
+- Pie de página: «11» y «Septiembre 2019».
+
+EJES, ESCALAS Y UNIDADES:
+- Figura 3.7 histograma: eje x rotado, ticks visibles de 0.000128 a 0.000156 (aprox. cada 0.000002); eje y sin rótulo, escala 0–24 (conteo aparente). Curva roja en forma de campana. El diagrama de caja inferior usa el mismo eje x (0.000128–0.000156), con etiquetas verticales.
+- Figura 3.8 histograma: eje x de 0.12 a 0.22 (ticks cada 0.01); eje y sin rótulo, escala 0–45. Curva roja superpuesta. El diagrama de caja inferior usa el mismo eje x (0.12–0.22).
+- Los dos paneles usan escalas muy distintas entre sí (media armónica ~1.4e-4 vs media aritmética ~0.17), coherente con la unidad/media distinta, pero ninguna figura indica unidades físicas.
+
+LEYENDA Y SÍMBOLOS:
+- Histograma: barras azules con borde azul oscuro; curva roja (normal ajustada).
+- Diagrama de caja: tres filas horizontales con etiquetas «Median, Inter-quartile Range & Non-outlier Range», «Mean & 95% Confidence Interval» y «Mean & 95% Prediction Interval»; caja/mediana, bigotes, marcador de media (cuadrado) y círculos de valores atípicos (outliers).
+- Panel derecho: tabla de estadísticos con etiquetas en inglés (Shapiro-Wilk p, Mean, Std.Dev., Variance, Std.Err.Mean, Skewness, Valid N, Minimum, Lower/Upper Quartile, Median, Maximum, 95% Confidence/Prediction…).
+
+VALORES LEGIBLES:
+- Figura 3.7 (media armónica, >50m): Shapiro-Wilk p = 0.823; Mean = 0.00014; Std.Dev. = 4.31e-006; Variance = 1.86e-011; Std.Err.Mean = 4.31e-007; Skewness = 0.215; Valid N = 100; Minimum = 0.00013; Lower Quartile = 0.00014; Median = 0.00014; Upper Quartile = 0.00014; Maximum = 0.00015; 95% Confidence for Std Dev Lower = 3.78e-006 / Upper = 5.01e-006; 95% Confidence for Mean Lower = 0.00014 / Upper = 0.00014; 95% Prediction for Observation Lower = 0.00013 / Upper = 0.00015. Dos círculos outliers en el diagrama de caja hacia el extremo derecho (~0.000150–0.000152).
+- Figura 3.8 (media aritmética, <50m): Shapiro-Wilk p = 0.107; Mean = 0.169; Std.Dev. = 0.0137; Variance = 0.00019; Std.Err.Mean = 0.00137; Skewness = 0.105; Valid N = 100; Minimum = 0.133; Lower Quartile = 0.159; Median = 0.171; Upper Quartile = 0.177; Maximum = 0.209; 95% Confidence for Std Dev Lower = 0.0120 / Upper = 0.0159; 95% Confidence for Mean Lower = 0.166 / Upper = 0.172; 95% Prediction for Observation Lower = 0.142 / Upper = 0.196. Dos círculos outliers en el diagrama de caja hacia ~0.21.
+
+ANOMALÍAS:
+- Ninguna figura muestra unidades físicas para la media armónica/aritmética, ni rótulo del eje y (conteo) ni del eje x; los valores son adimensionales o unidades no indicadas.
+- Ejes x densos y rotados en Figura 3.7 (ticks cada 0.000002); lectura aproximada, no se puede verificar cada barra con precisión.
+- En Figura 3.7, los cuartiles y la mediana se leen todos como 0.00014 (Lower/Median/Upper Quartile idénticos), lo que sugiere resolución insuficiente del panel de texto, aunque la curva y el histograma muestran dispersión real.
+- No hay norma, límite de referencia ni umbral de calidad/contaminación representado en ninguna figura.
+- Las escalas de los dos gráficos son distintas (armónica vs aritmética); no deben compararse visualmente sin normalizar.
+- Sin coordenadas ni fechas de muestreo legibles en estas figuras; la única fecha es el pie «Septiembre 2019».

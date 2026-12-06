@@ -1,0 +1,17 @@
+[Figura descrita por modelo de visión: Línea Base Calidad del Aire_seia.pdf, página 14]
+TIPO: gráfico de dispersión / serie temporal por puntos (dos paneles, un año sobre el eje x mensual con puntos de 2014–2018 superpuestos).
+
+TÍTULO Y NÚMERO: página con dos figuras, no una sola:
+- “Figura 3.2: Concentraciones diarias de MP10 (μg/m³N), 2014-2018, estación Tierra Amarilla (TAMA)”
+- “Figura 3.3: Concentraciones diarias de MP10 (μg/m³N), 2014-2018, estación Nantoco”
+Encabezado: logo “GEOAIRE / AIR QUALITY MODELING & DATA ANALYSIS”; pie: página “13”, “La Concepción 191, Oficina 508 – Providencia – Santiago – CHILE”, “http://www.geoaire.cl - contacto@geoaire.cl - +56 2 22093838 - 09883-6590”.
+
+EJES, ESCALAS Y UNIDADES:
+- Panel superior (TAMA): eje y rotulado “MP10 (μg/m³N)”, marcas legibles 0, 100, 200, 300, 400, 500; eje x con marcas mensuales “01-Ene”, “01-Feb”, “01-Mar”, “01-Abr”, “01-May”, “01-Jun”, “01-Jul”, “01-Ago”, “01-Sep”, “01-Oct”, “01-Nov”, “01-Dic”. No hay rótulo de eje x ni separación anual visible; los puntos de 2014–2018 están superpuestos por mes.
+- Panel inferior (Nantoco): eje y rotulado “MP10 (μg/m³N)”, marcas legibles 0, 50, 100, 150, 200, 250, 300, 350; eje x con las mismas marcas mensuales “01-Ene” a “01-Dic”. Escalas distintas entre paneles: superior hasta 500, inferior hasta 350; marcas y densidad de rejilla distintas.
+
+LEYENDA Y SÍMBOLOS: en ambos paneles, leyenda de puntos con cinco años: “Año 2014” (azul), “Año 2015” (negro), “Año 2016” (verde), “Año 2017” (naranja), “Año 2018” (violeta/gris). Línea horizontal roja en cada panel con texto “Valor Norma Primaria”; no se lee el valor numérico de esa línea en el gráfico.
+
+VALORES LEGIBLES: no se pueden leer valores puntuales individuales de forma fiable por densidad de puntos. Se leen: en TAMA, la línea roja está aproximadamente entre 100 y 200, cerca de 150, y hay puntos negros (Año 2015) que llegan aprox. a 370–380 en primavera/verano, con otros puntos dispersos por encima de 200 y algunos hacia 250 en otoño; la mayoría de puntos queda entre ~30 y ~150. En Nantoco, la línea roja está a 150, con puntos negros que llegan aprox. a 295–300 cerca de septiembre, otros puntos negros/azules alrededor de 190–200 y ~170 en otoño, y un punto verde aislado cerca de 285 en junio; la mayoría queda entre ~20 y ~130. No se transcriben coordenadas geográficas ni fechas exactas de muestras.
+
+ANOMALÍAS: escalas y marcas del eje y no coinciden entre paneles (TAMA 0–500 con marcas cada 100; Nantoco 0–350 con marcas cada 50), lo que dificulta comparar alturas de puntos. La línea “Valor Norma Primaria” no tiene valor numérico impreso junto a ella; aunque visualmente coincide con ~150, no debe asumirse sin verificación. El eje x no distingue años ni muestra fechas completas; solo meses, por lo que no se puede verificar que cada punto corresponde a una fecha concreta. Las unidades “μg/m³N” aparecen en ambos ejes y títulos, pero no hay nota que confirme el significado de “N”. No se lee norma/límite numérico, ni umbrales de referencia adicionales, ni coordenadas de estación, ni datos de calidad de medición. Los colores de leyenda son difíciles de distinguir en la imagen y algunos puntos parecen solaparse, por lo que no se deben leer valores individuales con precisión.

@@ -72,6 +72,9 @@ def main():
             uso.append(r)
             print(json.dumps(r, ensure_ascii=False), flush=True)
     finally:
+        # no devolver real/ mientras quede algún agente de Codex revisando esta carpeta
+        while subprocess.run(["pgrep", "-f", f"codex exec.*-C {carpeta}"], capture_output=True).returncode == 0:
+            time.sleep(30)
         if oculto.exists() and not (carpeta / "real").exists():
             shutil.move(str(oculto), str(carpeta / "real"))
         previo = json.loads((carpeta / "codex_uso.json").read_text()) if (carpeta / "codex_uso.json").exists() else []

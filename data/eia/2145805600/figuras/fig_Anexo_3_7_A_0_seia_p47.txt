@@ -1,0 +1,31 @@
+[Figura descrita por modelo de visión: Anexo 3.7.A_0_seia.pdf, página 47]
+TIPO: gráfico de dispersión/ajuste en papel de probabilidad (análisis de frecuencia), dos paneles; no es diagrama de Stiff/Piper ni mapa.
+
+TÍTULO Y NÚMERO:
+- Encabezado de página: “5158 EIA OPTIMIZACIÓN Y CONTINUIDAD OPERACIONAL MINERA CANDELARIA”
+- Figura 3.12.2: “Ajuste Distribución Gumbel Análisis de Frecuencia Pp Mina El Bronce” (título interno: “ANÁLISIS DE FRECUENCIA - DISTRIBUCIÓN GUMBEL”; fuente: Elaboración HIDROMAS 2019)
+- Figura 3.12.3: “Ajuste Distribución Pearson III Análisis de Frecuencia Pp Mina El Bronce” (título interno: “ANÁLISIS DE FRECUENCIA - DISTRIBUCIÓN PEARSON III”; fuente: Elaboración HIDROMAS 2019)
+- Número de página visible: 47
+
+EJES, ESCALAS Y UNIDADES:
+- Ambos paneles: eje vertical “Precipitación (mm)”, escala lineal 0–70 mm, con marcas cada 10 mm (0,10,20,30,40,50,60,70).
+- Ambos paneles: eje horizontal “PROBABILIDAD DE EXCEDENCIA (%)”, escala de probabilidad decreciente de izquierda a derecha (valores altos a la izquierda, bajos a la derecha).
+- Figura 3.12.2 (Gumbel): marcas legibles aprox. 99, 90, 80, 70, 60, 50, 40, 30, 20, 10, luego 1,0 y 0,5.
+- Figura 3.12.3 (Pearson III): marcas legibles aprox. 99, 90, 80, 70, 60, 50, 40, 30, 20, 10, luego 1,0 y 0,2.
+- Las escalas verticales son iguales; las escalas horizontales no son idénticas entre paneles (Gumbel llega a 0,5; Pearson III a 0,2).
+
+LEYENDA Y SÍMBOLOS:
+- Puntos negros/grises: observaciones de precipitación.
+- Línea roja: ajuste de distribución.
+- No hay leyenda formal ni tabla de parámetros (escala/localización/forma) ni norma o límite de referencia.
+
+VALORES LEGIBLES:
+- Figura 3.12.2: puntos bajos cercanos a 0–3 mm en probabilidades altas (~70–99 %), luego suben aproximadamente a 5–7 mm (~60 %), 10 mm (~50 %), 13–16 mm (~30–45 %), ~22 mm (~25 %), ~30 mm (~20 %), ~33 mm (~15 %) y ~40–41 mm (~10 %); un punto aislado cerca del borde superior, ~69–70 mm, alrededor de ~10 % o menor. La línea roja sube desde ~0 mm hacia ~57 mm en el extremo derecho.
+- Figura 3.12.3: puntos bajos cercanos a 0–2 mm en probabilidades altas (~80–99 %), luego ~6–7 mm (~60–70 %), ~13–17 mm (~35–50 %), ~22 mm (~30 %), ~30 mm (~20 %), ~33–34 mm (~15 %) y ~40 mm (~10 %); un punto aislado cerca del borde superior, ~69 mm, alrededor de ~10 %. La línea roja sube desde ~0 mm hacia ~50 mm en el extremo derecho.
+
+ANOMALÍAS:
+- Un punto alto aislado (~69–70 mm) en ambos paneles, muy por encima de la línea de ajuste y de los demás puntos; no se identifica qué dato representa.
+- Escalas horizontales distintas entre paneles (Gumbel termina en 0,5 %; Pearson III en 0,2 %), pese a compartir título y fuente.
+- Eje horizontal sin unidad explícita más allá de “%”; valores de probabilidad decrecientes pueden confundirse si no se lee el eje.
+- No se leen parámetros de ajuste, coeficientes, fecha de datos, número de muestras ni límite/norma de referencia.
+- No se aprecian coordenadas geográficas ni fechas; la única fecha explícita es “2019” en la fuente, no en los datos.

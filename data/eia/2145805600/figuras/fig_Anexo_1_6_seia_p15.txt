@@ -1,0 +1,13 @@
+[Figura descrita por modelo de visión: Anexo 1.6_seia.pdf, página 15]
+TIPO: tabla en imagen (con texto y encabezado de sección; sin figura gráfica)
+TÍTULO Y NÚMERO: “Memorándum Técnico Verificación Acueducto CCMC”; página 14, “Rev. [0]”, “11 octubre 19”. Sección visible: “7. Análisis de Régimen Permanente” y “7.1 Tramo Estación de Bombeo Punta Padrones – Estación de Bombeo Bodega (3000-TK-0001)”.
+EJES, ESCALAS Y UNIDADES: no hay ejes ni escalas; es una tabla. Columnas: “Curva de demanda”, “Caudal”, “TDH”, “Rugosidad equivalente”, “Potencia estimada”, “Comentario”. No se indican unidades para Caudal, TDH, Rugosidad equivalente ni Potencia estimada; solo la nota al pie menciona “2200 HP”.
+LEYENDA Y SÍMBOLOS: sin leyenda gráfica. Símbolo/nota: “(*)” asociado a la potencia teórica estimada.
+VALORES LEGIBLES:
+- Fila 1: “Mínima adherencia (incrustación de origen orgánico) medida operacionalmente” | 570 | 667 | 0,43 | 2200 | “Uso referencial”
+- Fila 2: “Punto de operación de diseño (diseño de ingeniería de detalles) (referencial)” | 595 | 653 | 0,2 | 2080 | “Uso referencial”
+- Fila 3: “Punto de operación teórico (Tubería nueva revestida interiormente con HDPE)” | 630 | 628 | 0,02 | 2300 | “Se utilizará para el análisis transiente”
+- Nota al pie: “(*) Potencia teórica estimada, sin embargo, esta condición de operación está limitada por la potencia del motor de las bombas (2200 HP).”
+- Fuente: “Candelaria, 2019.”
+- Texto: “La Figura 10 resume el gradiente hidráulico para los puntos de operación obtenidos en la sección 6 ... para la condición de tubería con mayor y menor rugosidad.” La Figura 10 no aparece en esta página.
+ANOMALÍAS: unidades ausentes en todas las columnas numéricas; la nota al pie indica que la condición teórica está limitada por 2200 HP, mientras la fila teórica muestra 2300 en “Potencia estimada” y comentario de uso para análisis transiente; la Figura 10 citada no está incluida en la página; no hay norma, límite de referencia ni unidades explícitas; no se verifican coordenadas ni fechas adicionales más allá del pie de página.

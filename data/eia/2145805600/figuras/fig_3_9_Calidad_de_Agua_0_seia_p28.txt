@@ -1,0 +1,27 @@
+[Figura descrita por modelo de visión: 3.9 Calidad de Agua_0_seia.pdf, página 28]
+TIPO: figura compuesta con tres paneles (boxplot/variación espacial, tabla resumen con simbología, y gráfico de dispersión temporal)
+
+TÍTULO Y NÚMERO: "Figura 3.9.14: Variación Espacial y Temporal del Boro en Sector Quebrada de Nantoco" (sección "j. Boro", documento "5158 EIA OPTIMIZACIÓN Y CONTINUIDAD OPERACIONAL MINERA CANDELARIA", página 28; fuente: Elaboración HIDROMAS 2019)
+
+EJES, ESCALAS Y UNIDADES:
+- Panel a) Variación Espacial: eje Y "Boro Total (mg/L)", escala 0 a 4 con marcas en 0, 1, 2, 3, 4; eje X categórico con 4 categorías (Pozo B1, WM4, WM16, WM15), sin rótulo de eje X.
+- Panel b) Tabla Resumen: no tiene ejes; columnas ID, MIN (mg/L), P25 (mg/L), P50 (mg/L), P75 (mg/L), MAX (mg/L).
+- Panel c) Variación Temporal: eje Y "Boro Total (mg/L)", escala 0 a 4 con marcas en 0, 1, 2, 3, 4; eje X "Fecha de Muestreo", escala temporal 2013 a 2019 con marcas anuales. Ambos paneles gráficos usan la misma escala de boro (0–4 mg/L).
+
+LEYENDA Y SÍMBOLOS:
+- Panel a: boxplots grises con mediana negra y puntos azules (outliers/valores individuales) por categoría.
+- Simbología temporal (panel b): Pozo B1 = círculo azul; WM4 = triángulo verde claro; WM15 = cuadrado naranja; WM16 = rombo marrón.
+- Panel c: mismos símbolos por pozo; línea vertical discontinua azul con texto rotado "RCA 1332018".
+
+VALORES LEGIBLES:
+- Tabla resumen (mg/L): Pozo B1: MIN 0,44; P25 0,65; P50 0,76; P75 0,85; MAX 1,06. WM4: MIN 0,46; P25 1,87; P50 2,09; P75 2,33; MAX 3,42. WM15: MIN 0,39; P25 1,71; P50 2,98; P75 3,57; MAX 4,03. WM16: MIN 0,12; P25 0,74; P50 1,15; P75 1,26; MAX 1,46.
+- Panel a (aproximado): Pozo B1 ~0,3–1,1 con mediana ~0,8; WM4 ~0,3–3,3 con mediana ~2,1; WM16 ~0,0–1,6 con mediana ~1,1; WM15 ~0,2–4,0 con mediana ~2,9–3,0.
+- Panel c (aproximado): Pozo B1 (círculos azules) solo en 2013–2014, ~0,3–1,0 mg/L; WM4 (triángulos verdes) 2013–2019, ~0,4–3,4 mg/L; WM15 (cuadrados naranjas) 2015–2019, ~0,2–4,0 mg/L; WM16 (rombos marrones) 2013–2019, ~0,0–1,6 mg/L.
+
+ANOMALÍAS:
+- La línea vertical discontinua etiquetada "RCA 1332018" se ubica entre 2015 y 2016 (cerca de 2015,3), pero el texto de la figura/la fecha 2018 no calza con su posición en el eje temporal.
+- El texto narrativo afirma que WM15 se estabiliza en torno a 3,7 mg/L hacia 2018–2019 (consistente con cuadrados naranjas ~3,4–4,0), pero también indica tendencia de alza entre 2016 y 2018; los datos del panel c muestran valores naranjas de ~3,2 en 2016 y ~1,8–2,7 en 2017, lo que no es monótono.
+- El texto dice que WM4 tiene mediana elevada pero "valores menos dispersos", mientras que la tabla muestra P25 1,87 / P75 2,33 / MAX 3,42, rango intercuartílico y máximo mayores que los de WM16 y Pozo B1; además en el panel c los triángulos verdes alcanzan ~3,4 mg/L en 2013, por encima del MAX de la tabla (3,42 es coherente, pero el punto 2013 está en el borde superior).
+- No se observa norma, límite de referencia o umbral de alerta en ninguno de los paneles.
+- El eje X del panel a no tiene rótulo; el panel b no tiene ejes (es tabla).
+- La fuente y el número de página (28) aparecen fuera de la figura, sin inconsistencia aparente.

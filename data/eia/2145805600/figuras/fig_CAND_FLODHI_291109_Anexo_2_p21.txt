@@ -1,0 +1,12 @@
+[Figura descrita por modelo de visión: CAND_FLODHI_291109_Anexo_2.pdf, página 21]
+TIPO: gráfico de dispersión con líneas de tendencia/medias (scatter + líneas), con barra de color de densidad.
+
+TÍTULO Y NÚMERO: “Figura 3.22 Conductividad hidráulica en profundidad, 2.3-jKpc Metasedimentos”. Encabezado de página: “MODELO HIDROGEOLÓGICO CONCEPTUAL – DISTRITO CANDELARIA”. Título dentro del gráfico: “Log(K) vs Profundidad para todas las unidades2.3-Jkpc Metasediment”. Pie de página: “21” y “Septiembre 2019”.
+
+EJES, ESCALAS Y UNIDADES: eje x horizontal: “Log(K)”, ticks visibles −4.0, −3.5, −3.0, −2.5, −2.0, −1.5, −1.0, −0.5, 0.0; sin unidad explícita. Eje y vertical izquierdo: “Profundidad (m)”, ticks visibles 25, 50, 75, 100, 125, 150, 175; escala invertida (profundidad aumenta hacia abajo); sin unidad adicional más allá de “m”. Barra de color vertical derecha: rótulo “Estimación de densidad de Kernel”, con marcas “Alto” arriba, “Med” en el medio y “Bajo” abajo; sin unidad numérica de densidad. Un solo panel; no hay paneles múltiples con escalas distintas.
+
+LEYENDA Y SÍMBOLOS: puntos circulares coloreados según la barra de densidad de Kernel (púrpura/azul bajo, verde medio, amarillo alto). Línea gris discontinua: “Media Geométrica Móvil (20 datos)”. Línea negra gruesa escalonada: “Media Geométrica Truncada (10 metros)”.
+
+VALORES LEGIBLES: n = 306; ρ = -0.22; ρs = -0.35. Ticks de ejes como arriba. No se pueden leer coordenadas individuales de los puntos de forma fiable; los puntos se concentran aproximadamente entre Log(K) ≈ −4.0 y −0.5 y profundidades desde la parte superior hasta más allá de 175 m, con una concentración más densa de puntos amarillos/verdes en la zona central-superior. La línea negra es escalonada y la gris discontinua es más irregular, ambas atraviesan el rango de profundidades; no se leen valores exactos de sus segmentos.
+
+ANOMALÍAS: título interno dice “todas las unidades” pero la figura/caption se refiere a “2.3-jKpc Metasedimentos”, inconsistencia de alcance. “Log(K)” no muestra unidad ni referencia de norma/límite; tampoco aparece umbral de referencia para conductividad. Barra de color sin unidad ni escala numérica. Eje y no muestra tick 0 ni límites superiores/inferiores explícitos; hay al menos un punto por debajo de 175 m sin tick asociado. No hay rejilla. No se verifican fechas/coordenadas geográficas en el gráfico; solo pie de página “Septiembre 2019”. No hay valores fuera de rango que puedan cuantificarse; solo una posible extensión de puntos más allá del último tick de profundidad.

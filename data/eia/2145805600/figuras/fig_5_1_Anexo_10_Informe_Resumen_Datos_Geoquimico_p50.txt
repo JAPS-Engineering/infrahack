@@ -1,0 +1,24 @@
+[Figura descrita por modelo de visión: 5.1 Anexo_10_Informe_Resumen_Datos_Geoquimico.pdf, página 50]
+TIPO: gráfico de dispersión (dos paneles), con línea de referencia diagonal y leyenda lateral.
+
+TÍTULO Y NÚMERO: “Figura 5-4   Carbono Total de Estériles vs. NP Sobek”. Encabezado: “Freeport-McMoRan y Compañía Contractual Minera Candelaria | SECCIÓN 5”. Pie: “Informe Resumen de Datos Geoquímicos para Respaldar la Expansión de la Mina a Bajo Abierto Candelaria y el Estudio de Factibilidad del Depósito de Relaves Los Diques | INFORME PRELIMINAR”, “ABRIL DE 2014 | PAGINA43”.
+
+EJES, ESCALAS Y UNIDADES:
+- Panel superior: eje x “Total Carbon NP (T CaCO₃/kT)”; eje y “Modified Sobek NP (T CaCO₃/kT)”. Escala 0–80 en ambos ejes, marcas visibles en 0, 20, 40, 60, 80. Misma escala en x e y.
+- Panel inferior: eje x “Total Carbono NP (T CaCO₃/kT)”; eje y “Modificado Sobek NP (T CaCO₃/kT)”. Escala 0–80 en ambos ejes, marcas en 0, 20, 40, 60, 80. Misma escala en x e y.
+- Los rótulos difieren levemente entre paneles (“Carbon” vs “Carbono”; “Modified” vs “Modificado”), aunque unidades y rango son equivalentes.
+
+LEYENDA Y SÍMBOLOS:
+- Panel superior: rombo azul “Roca Falla (5)”; cuadrado rojo “Metasedimentos Indiferenciados (30)”; triángulo verde “Metavolcanoclásticos Indiferenciados (40)”; “x” gris “Brecha-Skarn (57)”; asterisco/cruz celeste “Rosa Granate Skarn (59)”; círculo naranja “Metandesita (61)”; “+” celeste “Brecha-Skarn Magnetita (67)”; guion rosado “Brecha K-Feldespato (68)”; guion verde claro “Skarn Magnetita Estéril (69)”; rombo blanco “Sill y Diques Indiferenciados (70)”.
+- Panel inferior: cuadrado negro “Roca estéril con fizz leve o moderada”.
+
+VALORES LEGIBLES:
+- Panel superior, texto interior: “Todos Datos:”; “y = 1.1278x R² = -0.082;”; “y = 0.7021x + 8.67 R² = 0.5756”. Línea diagonal rotulada “1:1 Línea Correlación”. Puntos densos en la zona baja (x≈0–25, y≈2–40), con varios puntos aislados: triángulo verde cerca de x≈50, y≈55; rombo blanco cerca de x≈36, y≈44; “+” celeste cerca de x≈36, y≈34; guion verde claro cerca de x≈68, y≈34. No se pueden leer valores individuales exactos por solapamiento.
+- Panel inferior, texto interior: “Subconjunto Data:”; “y = 1.0005x R² = 0.2799;”; “y = 0.6583x + 9.7778 R² = 0.5264”. Línea diagonal rotulada “1:1 Línea Correlación”. Cuadrados negros agrupados a x≈2–25, y≈2–40; puntos aproximados: x≈6, y≈38; x≈24, y≈39; x≈36, y≈44; x≈35, y≈34; x≈50, y≈55; x≈67, y≈34. Sin etiquetas numéricas por punto.
+
+ANOMALÍAS:
+- En el panel superior, una de las ecuaciones reportadas es “y = 1.1278x R² = -0.082”: R² negativo no es válido como coeficiente de determinación; probablemente sea un error de transcripción o de cálculo.
+- La línea diagonal se rotula “1:1”, pero la mejor regresión reportada en el panel superior es y = 0.7021x + 8.67 (pendiente <1) y en el inferior y = 0.6583x + 9.7778; no coinciden con pendiente 1.
+- En el panel superior hay dos ajustes contradictorios entre sí (pendiente 1.1278 con R² negativo vs pendiente 0.7021 con R² = 0.5756); en el inferior también hay dos ajustes con R² distinto (0.2799 vs 0.5264).
+- Rótulos de ejes y título de figura usan variantes en inglés/español (“Carbon”/“Carbono”, “Modified”/“Modificado”, “Subconjunto Data”), sin inconsistencia de unidades.
+- No se observa norma, límite de referencia ni umbral de aceptación; no hay unidades distintas ni ejes sin rótulo. Coordenadas/fechas: solo “ABRIL DE 2014” y “PAGINA43”; no hay fechas asociadas a datos.

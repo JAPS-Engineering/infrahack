@@ -1,0 +1,29 @@
+[Figura descrita por modelo de visión: 3.9 Calidad del Agua.pdf, página 27]
+TIPO: gráfico de dispersión pH vs TDS (dos paneles); no incluye diagrama de Stiff, Piper, mapa, perfil/corte ni serie de tiempo.
+
+TÍTULO Y NÚMERO:
+- Figura 3.9-22: “Gráfico pH v/s TDS muestras octubre 2015”
+- Figura 3.9-23: “Gráfico pH v/s TDS muestras agosto 2016”
+- Encabezado de página: “COMPAÑÍA CONTRACTUAL MINERA OJOS DEL SALADO” / “ARCADIS CHILE”; pie: “4840-0000-MA-EIA-001_1 / 3.9 - Línea de Base Calidad de Agua Subterránea”, “Marzo, 2017”, “Página 27 de 35”.
+
+EJES, ESCALAS Y UNIDADES:
+- Figura 3.9-22: eje x “TDS [mg/L]”, escala logarítmica, marcas 100, 1,000, 10,000, 100,000; eje y “pH”, escala lineal, marcas 4 a 10. Regiones sombreadas/etiquetados por texto: “Aguas dulces”, “Aguas salobres”, “Aguas saladas”. Fuente: “Xerrae, 2016.”
+- Figura 3.9-23: eje x “TDS (mg/l)”, escala logarítmica, marcas 100, 1000, 10000, 100000; eje y “pH (lab)”, escala lineal, marcas 4 a 10. Regiones: “Aguas Dulces”, “Aguas Salobres”, “Aguas Saladas”; líneas de rejilla discontinuas horizontales en pH 5–9 y verticales en torno a 1000 y 10000. Fuente: “ARCADIS, 2017.”
+- Ambos paneles usan ejes x logarítmicos y ejes y lineales; unidades de TDS no son idénticas en formato (“mg/L” vs “mg/l”). pH no tiene unidad.
+
+LEYENDA Y SÍMBOLOS:
+- Figura 3.9-22: A1 (rombo amarillo/oliva), A2 (cuadrado rojo/rosa), A3 (triángulo marrón), A4 (x púrpura), Pozo 14 (x púrpura; símbolo visualmente muy similar/idéntico a A4).
+- Figura 3.9-23: S34 (triángulo púrpura hacia abajo), S30 (círculo magenta), S29 (rombo oliva), S25 (cuadrado verde azulado oscuro), S24 (triángulo cian hacia arriba), N60 (rombo azul), N120 (triángulo rojo hacia arriba), N250 (triángulo naranja hacia abajo), N290 (círculo verde), N40 (cuadrado gris).
+
+VALORES LEGIBLES:
+- Figura 3.9-22: puntos visibles aproximados: A4/Pozo 14 como x púrpura cerca de TDS ~1,100 y pH ~7.8; A1 rombo amarillo cerca de TDS ~1,400 y pH ~7.4; A3 triángulo marrón cerca de TDS ~1,700 y pH ~7.75; otro x púrpura cerca de TDS ~6,000 y pH ~8.65; A2 cuadrado rosa cerca de TDS ~10,000 y pH ~7.3. No se puede distinguir con seguridad cuál x corresponde a A4 y cuál a Pozo 14.
+- Figura 3.9-23: cluster de puntos entre TDS ~1,100 y ~6,000, pH ~7.7–8.1: S34/S29/S30/N250/S24/S25/N60/N120 aproximadamente en esa zona; N40 cuadrado gris separado cerca de TDS ~6,000 y pH ~8.75. El círculo verde N290 no es claramente visible/legible. No se leen coordenadas exactas ni concentraciones numéricas de cada muestra.
+- Texto bajo figuras (no gráfico): menciona que la composición del agua del Pozo 14 (acuífero aluvial) es sulfatada cálcica, razón SO4/Cl de 4,2; muestras S34 y N290 presentan razones SO4/Cl cercanas, 4,25 y 5,04 respectivamente.
+
+ANOMALÍAS:
+- El texto menciona “diagramas de Piper y Scheller” y Figura 3.9-24 con razón SO4/Cl, pero esta página solo muestra dos gráficos pH vs TDS; no hay Piper, Scheller ni Figura 3.9-24 visible.
+- Unidades de TDS inconsistentes entre paneles: “mg/L” vs “mg/l”; marcas de eje x también difieren (“1,000” vs “1000”).
+- En Figura 3.9-22, A4 y Pozo 14 usan símbolo x púrpura casi idéntico, dificultando asignación; no hay línea de referencia de límite/norma ni umbral de calidad.
+- Límites de regiones “dulces/salobres/saladas” no están numerados en el eje; solo etiquetas de texto.
+- N290 aparece en leyenda pero no se distingue claramente en el panel; no se leen todos los puntos con certeza.
+- Fechas/fuentes: muestras octubre 2015 con fuente Xerrae 2016; muestras agosto 2016 con fuente ARCADIS 2017; pie indica Marzo 2017. No hay valores fuera de rango evidentes, pero tampoco hay norma/límite de referencia para comparar.

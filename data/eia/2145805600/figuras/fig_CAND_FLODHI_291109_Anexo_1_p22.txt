@@ -1,0 +1,39 @@
+[Figura descrita por modelo de visión: CAND_FLODHI_291109_Anexo_1.pdf, página 22]
+TIPO: tabla en imagen combinada con gráfico de barras horizontales (diagrama de resultados de ensayo / gráfico de patrón de resultados); dos subfiguras (4.10 y 4.11).
+
+TÍTULO Y NÚMERO: cabecera "MODELO HIDROGEOLÓGICO CONCEPTUAL - DISTRITO CANDELARIA" (fld solutions). Figuras: "Figura 4.10 Resultados ensayo tramo 115 m - 120 m" y "Figura 4.11 Resultados ensayo tramo 110 m - 115 m". Pie de página: "21" y "Noviembre 2019".
+
+EJES, ESCALAS Y UNIDADES:
+- Cada subfigura tiene una tabla de datos (sin ejes) con 5 columnas de ensayo, cada una bajo "Bars" y "P_w =" (5,00; 7,50; 10,00; 7,50; 5,00). Columnas de datos: "TIEMPO EN MINUTO" (0–10), "LECTURA CAUDAL" y "q (l)". Filas resumen: q t(l), G (l/min), Q (l/min/m), Δp (bars), P_w (bars), K (m/sec), U L.
+- Cada subfigura incluye un gráfico de barras horizontales "GRAFICO DE PATRON DE RESULTADOS PARA LA SELECCIÓN DE UNIDADES LUGEON", eje horizontal "U.L." y eje vertical "ETAPA" (1–5). En la Figura 4.10 el eje U.L. va de 0,00 a 1,00 (marcas 0,00; 0,20; 0,40; 0,60; 0,80; 1,00). En la Figura 4.11 el eje U.L. va de 0,00 a 0,10 (marcas 0,00; 0,02; 0,04; 0,06; 0,08; 0,10). Escalas distintas entre paneles.
+- Permeabilidad reportada en m/dia (k), mientras que la tabla reporta K en m/sec.
+
+LEYENDA Y SÍMBOLOS: P_w = presión de agua (bars); q = caudal (l); G = caudal (l/min); Q = caudal por metro (l/min/m); Δp = diferencia de presión (bars); K = permeabilidad (m/sec); U L = unidades lugeon; k = permeabilidad (m/dia). Las barras azules representan el patrón de resultados por etapa (1–5).
+
+VALORES LEGIBLES:
+Figura 4.10 (tramo 115–120 m):
+- Columna P_w=5,00: lecturas 180,0 (0 min), 180,0 (1), 180,0 (2), 180,0 (3), 180,0 (4), 181,0 (5), 187,0 (6), 197,0 (7), 200,0 (8), 205,0 (9–10); q: 0,00; 0,00; 0,00; 0,00; 0,00; 1,00; 6,00; 10,00; 3,00; 5,00.
+- Columna P_w=7,50: 211,0; 211,0; 212,0; 212,0; 212,0; 212,0; 213,0; 218,0; 223,0; 229,0; 233,0; q: 0,00; 0,00; 1,00; 0,00; 0,00; 0,00; 1,00; 5,00; 5,00; 6,00; 4,00.
+- Columna P_w=10,00: lecturas 237,0 en todas las filas; q = 0,00 en todas.
+- Columna P_w=7,50: 246,0; 251,0; 256,0; 260,0; 265,0; 267,0; 269,0; 271,0; 274,0; 280,0; 285,0; q: 0,00; 5,00; 5,00; 4,00; 5,00; 2,00; 2,00; 2,00; 3,00; 6,00; 5,00.
+- Columna P_w=5,00: 295,0; 300,0; 306,0; 312,0; 321,0; 327,0; 334,0; 340,0; 348,0; 354,0; 360,0; q: 5,00; 6,00; 6,00; 6,00; 9,00; 6,00; 7,00; 6,00; 8,00; 6,00; 6,00.
+- Resumen: q t(l): 25,00 | 22,00 | 0,00 | 39,00 | 65,00; G (l/min): 2,50 | 2,20 | 0,00 | 3,90 | 6,50; Q (l/min/m): 0,50 | 0,44 | 0,00 | 0,78 | 1,30; Δp (bars): 16,36 | 18,86 | 21,36 | 18,86 | 16,36; P_w (bars): 16,36 | 18,86 | 21,36 | 18,86 | 16,36; K (m/sec): 3,5E-08 | 2,7E-08 | 0,0E+00 | 4,8E-08 | 9,1E-08; U L: 0,31 | 0,23 | 0,00 | 0,41 | 0,79.
+- Gráfico: barras por etapa (1–5), la etapa 5 la más larga (~0,75), etapa 4 ~0,45, etapa 1 ~0,30, etapa 2 ~0,25, etapa 3 muy corta/nula (valores exactos no legibles). "UNIDAD LUGEON SELECCIONADA: 0,35 U L"; "k (PERMEABILIDAD): 3,9E-03 m/dia".
+Figura 4.11 (tramo 110–115 m):
+- Columna P_w=5,00: 20,0; 20,0; 21,0; 22,0; 23,0; 23,0; 24,0; 24,0; 25,0; 25,0; 26,0; q: 0,00; 1,00; 1,00; 1,00; 1,00; 0,00; 1,00; 0,00; 1,00; 0,00; 1,00.
+- Columna P_w=7,50: 28,0; 29,0; 30,0; 31,0; 32,0; 33,0; 34,0; 35,0; 36,0; 36,0; 36,0; q: 0,00; 1,00; 1,00; 1,00; 1,00; 1,00; 1,00; 1,00; 1,00; 0,00; 0,00.
+- Columna P_w=10,00: 39,0; 40,0; 40,0; 41,0; 42,0; 42,0; 43,0; 43,0; 44,0; 45,0; 46,0; q: 0,00; 1,00; 0,00; 1,00; 1,00; 0,00; 1,00; 0,00; 1,00; 1,00; 1,00.
+- Columna P_w=7,50: 47,0; 47,0; 48,0; 48,0; 49,0; 50,0; 51,0; 51,0; 52,0; 53,0; 54,0; q: 0,00; 0,00; 1,00; 0,00; 1,00; 1,00; 1,00; 0,00; 1,00; 1,00; 1,00.
+- Columna P_w=5,00: 57,0; 57,0; 57,0; 57,0; 57,0; 57,0; 57,0; 57,0; 57,0; 59,0; 59,0; q: 0,00; 0,00; 0,00; 0,00; 0,00; 0,00; 0,00; 0,00; 0,00; 2,00; 0,00.
+- Resumen: q t(l): 6,00 | 8,00 | 7,00 | 7,00 | 2,00; G (l/min): 0,60 | 0,80 | 0,70 | 0,70 | 0,20; Q (l/min/m): 0,12 | 0,16 | 0,14 | 0,14 | 0,04; Δp (bars): 16,36 | 18,86 | 21,36 | 18,86 | 16,36; P_w (bars): 16,36 | 18,86 | 21,36 | 18,86 | 16,36; K (m/sec): 8,4E-09 | 9,8E-09 | 7,5E-09 | 8,5E-09 | 2,8E-09; U L: 0,07 | 0,08 | 0,07 | 0,07 | 0,02.
+- Gráfico: barras por etapa (1–5), etapa 2 la más larga (~0,075), etapa 4 ~0,070, etapa 1 ~0,065, etapa 3 ~0,055, etapa 5 ~0,030 (valores exactos no legibles). "UNIDAD LUGEON SELECCIONADA: 0,06 U L"; "k (PERMEABILIDAD): 7,2E-04 m/dia".
+
+ANOMALÍAS:
+- Escalas del eje U.L. distintas entre paneles (0,00–1,00 en 4.10 vs 0,00–0,10 en 4.11), lo que dificulta comparar longitudes de barra visualmente.
+- Unidades inconsistentes: K en m/sec en la tabla frente a k en m/dia en la esquina; no se indica conversión ni norma/límite de referencia (p. ej., umbral de permeabilidad) en ninguna figura.
+- Figura 4.10: columna P_w=10,00 con q=0,00 y U L=0,00 (sin caudal), lo que contrasta con las demás columnas; la etapa 3 del gráfico aparece casi nula, coherente con U L=0,00 pero sin dato explícito.
+- Figura 4.11: columna P_w=5,00 (última) con q t(l)=2,00, G=0,20, Q=0,04, U L=0,02, claramente menor que el resto, y lecturas de caudal que permanecen en 57,0 durante la mayor parte del ensayo (sin variación).
+- La selección de unidad lugeon (0,35 y 0,06) no corresponde exactamente a ningún valor U L individual de la tabla (4.10: valores 0,31–0,79; 4.11: 0,02–0,08), sin explicación de cómo se eligió.
+- En la Figura 4.10 la fila "P_w (bars)" repite los mismos valores que "Δp (bars)" (16,36/18,86/21,36/18,86/16,36), aparentemente duplicados o inconsistentes.
+- Los valores de las barras del gráfico no tienen etiquetas numéricas; solo se pueden estimar de forma aproximada.
+- No se observan coordenadas, fechas de ensayo ni datos de campo que permitan verificar la coherencia con el texto (solo la fecha de la página, Noviembre 2019).

@@ -1,0 +1,12 @@
+[Figura descrita por modelo de visión: Anexo 4.4.B_seia.pdf, página 28]
+TIPO: mapa / esquema cartográfico de condiciones de borde
+
+TÍTULO Y NÚMERO: “Figura 5-7 Esquema de las condiciones de borde implementadas en el modelo numérico condición estacionaria”. Encabezado: “MODELO HIDROGEOLÓGICO NUMÉRICO – PROYECTO CANDELARIA 2040”. Pie: “Fuente: Elaboración Propia”. Página 26.
+
+EJES, ESCALAS Y UNIDADES: mapa con ejes coordenados en metros aproximados según tabla de proyección, sin rótulo explícito de unidades sobre los ejes. Eje x superior e inferior: ticks 365000, 367500, 370000, 372500, 375000, 377500, 380000. Eje y izquierdo y derecho: ticks 6945000, 6947500, 6950000, 6952500, 6955000, 6957500, 6960000, 6962500, 6965000. Barra de escala: 0 a 2 Km. No hay ejes temáticos de concentración/tiempo; la única escala cuantitativa es la de recarga en la leyenda.
+
+LEYENDA Y SÍMBOLOS: “Simbología”. “Condiciones de contorno”: Cauchy (Tipo III) = círculo verde; Dirichlet (Tipo I) = círculo gris/violeta; Neumann (Tipo II) = x/cruz roja. “Recarga (mm/a)”: 0 = blanco; 0.15 = azul muy claro; 0.47 = azul claro/mediano; 1.30 = azul intenso. Flecha de norte hacia arriba.
+
+VALORES LEGIBLES: recargas de clase 0, 0.15, 0.47 y 1.30 mm/a; escala gráfica 0–2 Km; coordenadas de ticks como arriba; tabla inferior derecha: “Condiciones de borde implementadas en el modelo numérico”, Fecha: Enero 2020, Proyecto: CANDELARIA, Elaborado por: LS, Revisado por: RD, Cliente: Lundin Mining, Proyección UTM: WGS 84 Zona 18S, Datum; anotaciones en mapa: “Descarga Lateral Norte (Dal)”, “Recarga Hidrológica por precipitación (Rrp)”, “Recarga Lateral Sur (Ral)”, “Recarga Lateral Sector Nantoco (RIsn)”. Símbolos verdes en borde norte, símbolos rojos en borde sur/este inferior y símbolos violeta/gris en sector Nantoco; no se leen valores numéricos individuales de cada símbolo.
+
+ANOMALÍAS: los ejes no muestran unidades explícitas ni nombre de sistema de referencia sobre el propio mapa, aunque la tabla indica UTM WGS 84 Zona 18S; no hay rótulos de valores sobre contornos ni etiquetas de cotas/concentraciones en las zonas; la clase 0 (blanco) ocupa una franja central amplia sin explicación adicional; la leyenda de condiciones de contorno usa símbolos pequeños difíciles de distinguir a esta resolución; no se aprecia norma, límite de referencia ni umbral de aceptación; las fechas/coordenadas no contrastan con texto externo dentro de la imagen, pero el mapa no muestra valores de datos puntuales ni una tabla de condiciones de borde por tramo.

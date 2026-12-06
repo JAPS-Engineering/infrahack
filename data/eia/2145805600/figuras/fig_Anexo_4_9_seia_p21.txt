@@ -1,0 +1,15 @@
+[Figura descrita por modelo de visión: Anexo 4.9_seia.pdf, página 21]
+TIPO: mapa cartográfico (dos paneles de esquemas de flujos viales) + tabla en imagen (Tabla 5-1).
+
+TÍTULO Y NÚMERO: Encabezado de página: "5158 EIA OPTIMIZACIÓN Y CONTINUIDAD OPERACIONAL MINERA CANDELARIA". Figura: "Figura 5-3: Esquema de Flujos aportados por el Proyecto en la Fase de Operación". Tabla: "Tabla 5-1: Intersecciones Modeladas Fase Construcción". Página 21.
+
+EJES, ESCALAS Y UNIDADES: Dos paneles cartográficos, con escalas y ejes distintos.
+- Panel izquierdo: ejes en metros UTM (caption: "Coordenadas UTM en metros; Datum: WGS84, Huso 189; Imagen Base: Imagery Arcgis 10.5"). Eje X (abajo/arriba): 350.000, 360.000, 370.000. Eje Y (izquierda): 6.980.000, 6.970.000, 6.960.000, 6.950.000. Barra de escala 0–5–10 km. Flecha de norte.
+- Panel derecho: eje X (arriba): 318.000, 320.000, 322.000. Eje Y (derecha): 7.006.000, 7.004.000, 7.002.000. Barra de escala 0–1–2 km. Flecha de norte. Sin caption de coordenadas visible.
+- Tabla 5-1: sin ejes; dos columnas ("Número de Intersección" e "Intersección").
+
+LEYENDA Y SÍMBOLOS: "Etapa de Operación (Veh/día)": línea magenta fina = 0 – 200; línea magenta media = 201 – 400; línea magenta gruesa = 401 – 700. "Símbología": área punteada = Área de Intervención; contorno azul = Obras Proyecto; relleno gris = Caso Base. "Cartografía Base": línea trazo-punto = Límite Comunal; línea gris = Red Vial. Logos: ARCADIS y Candelaria. Fuente de la figura: Arcadis, 2020.
+
+VALORES LEGIBLES: En el panel izquierdo se leen etiquetas de red vial: Ruta 5, Ruta 30, C-397, Ruta 31 CH, C-33, y comunas "Comuna de Copiapó" y "Comuna de Tierra Amarilla". En el panel derecho: C-354, C-314, Ruta 5, "Camino Centinela Blanco", "Comuna de Caldera". Tabla 5-1 (Fuente: Ingeniar, 2019): 1 = Ruta C-397 / ruta 30 (ex ruta 5); 2 = Ruta C-397 / Camino S/R (Camino a Pucobre); 4 = Ruta C-391 / ruta C-397; 5 = Ruta 33 (Margarita Rocco) / ruta C-397 (Calle Ojanco); 6 = Ruta C-314 / ruta S/R (Centinela Blanco); 7 = Ruta C-354 / ruta S/R (Centinela Blanco); 8 = Ruta 30 (ex ruta 5) / ruta 31-CH (Av. Copayapu); 9 = Ruta 30 (ex ruta 5)/ Chacabuco.
+
+ANOMALÍAS: La figura 5-3 se titula "Fase de Operación" pero la tabla 5-1 se titula "Fase Construcción" y el texto dice "en la Tabla 5-1 se exponen las intersecciones modeladas" (fase construcción), inconsistencia de fase/referencia. La tabla omite el número 3 (van 1, 2, 4, 5, 6, 7, 8, 9). Los dos paneles usan rangos de coordenadas muy distintos (izquierda ~350–370 mil / 6,95–6,98 M; derecha ~318–322 mil / 7,002–7,006 M) y escalas distintas (0–10 km vs 0–2 km), sin indicar si corresponden a zonas distintas; el caption de coordenadas UTM/WGS84/Huso 189 solo aparece bajo el panel izquierdo. No hay ejes con rótulos de unidades en la tabla ni límites/normas de referencia. No se leen valores de flujos en los trazados magenta (solo grosor). Hay texto vertical a lo largo del borde derecho ilegible/parcialmente cortado.

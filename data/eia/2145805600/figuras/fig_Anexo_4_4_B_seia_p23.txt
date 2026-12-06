@@ -1,0 +1,12 @@
+[Figura descrita por modelo de visión: Anexo 4.4.B_seia.pdf, página 23]
+TIPO: perfil/corte (sección vertical) con mapa inset en la esquina superior derecha (esquema de discretización espacial); no es un gráfico de datos convencional.
+
+TÍTULO Y NÚMERO: Cabecera: "MODELO HIDROGEOLÓGICO NUMÉRICO – PROYECTO CANDELARIA 2040" (logos "flo solutions" y "DHI"). Figura 5-5 "Vista en sección S03 de discretización espacial del modelo numérico"; Figura 5-6 "Vista en sección S04 de discretización espacial del modelo numérico". Fuente: Elaboración Propia (ambas). Página 21, Febrero 2020.
+
+EJES, ESCALAS Y UNIDADES: Cada figura combina un mapa inset (sin ejes ni escala legible) y un corte vertical. En el corte, eje horizontal con barra de escala marcada "0 500 1000 [m]"; eje vertical derecho con cotas en [m]. En S03: 1200 [m], 800 [m], 400 [m], 0 [m], -400 [m], -800 [m] (rango aproximado de -800 a 1200 m). En S04: 900 [m], 600 [m], 300 [m], 0 [m], -300 [m], -600 [m], -900 [m] (rango aproximado de -900 a 900 m). Los dos paneles usan escalas verticales distintas. Indicador de ejes "z" y "ξ" en la esquina inferior izquierda del corte; texto "FEFLOW (R)".
+
+LEYENDA Y SÍMBOLOS: No hay leyenda formal. En el mapa: área gris punteada, trazos negros gruesos (posiblemente vías/lineamientos), manchas verdes/azul-verdosas, contorno blanco, líneas rojas y una línea blanca de sección etiquetada "S3" (Fig. 5-5) y "S4" (Fig. 5-6). En el corte: malla vertical densa con capas curvas suaves.
+
+VALORES LEGIBLES: Cotas del eje vertical (listadas arriba), escala horizontal 0/500/1000 m, etiquetas S3 y S4, marca FEFLOW (R), fecha Febrero 2020 y página 21. No se leen valores de concentraciones, puntos de muestreo ni coordenadas geográficas.
+
+ANOMALÍAS: Escalas verticales distintas entre S03 y S04 (no comparables directamente); el mapa inset carece de ejes, escala y orientación legibles; no hay leyenda que identifique los colores/trazos ni una norma o límite de referencia; no se indican coordenadas ni fechas de muestreo; sin valores numéricos de datos (solo ticks de ejes); el eje horizontal del corte no muestra rótulo explícito de coordenada (solo barra de escala en m).

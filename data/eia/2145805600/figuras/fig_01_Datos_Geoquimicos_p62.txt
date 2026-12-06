@@ -1,0 +1,28 @@
+[Figura descrita por modelo de visión: 01 Datos Geoquimicos.pdf, página 62]
+TIPO: gráfico de dispersión/serie temporal por muestras (6 paneles), no es mapa ni perfil.
+
+TÍTULO Y NÚMERO: Figura 18 – Resultados de Ensayos de Celda Húmeda, Calcio Disuelto + Magnesio y Sulfato. Encabezado: INFORME TÉCNICO — Informe Resumen de Datos Geoquímicos; Depósito de Relaves Los Diques; No. de Documento: 5C13033-3600-R-C-002 – Rev E; Fecha: 30-Sep-14; Página: 56 de 72.
+
+EJES, ESCALAS Y UNIDADES:
+- Todos los paneles: eje x “Tiempo (semana)”, escala lineal. Columna izquierda: ticks visibles 0, 10, 20, 30. Columnas central y derecha: ticks visibles 0, 20, 40, 60.
+- Fila superior (Calcio+Magnesio): eje y “Ca+Mg (mg/L)”, escala logarítmica, ticks 0.1, 1, 10, 100.
+- Fila inferior (Sulfato): eje y “SO₄ (mg/L)”, escala logarítmica, ticks 0.1, 1, 10, 100, 1000.
+- Los tres paneles de una fila usan la misma escala y unidad; las dos filas usan unidades/parámetros distintos pero ambas en mg/L.
+
+LEYENDA Y SÍMBOLOS:
+- Panel superior izquierdo / inferior izquierdo (“PAG/Non-PAG Muestras”): HC-1 RU 30 (8 cic); HC-3 RU 30 (8 cic); HC-10 RU 30 (28 cic); HC-15 RU 30 (28 cic); HC-17 RU 40 (8 cic); HC-4 RU 61 (28 cic); HC-7 RU 61 (8 cic). Marcadores: rombo azul, cuadrado rojo, x azul claro, círculo naranja, signo/cruz oscuro, triángulo verde, triángulo verde claro.
+- Panel superior central / inferior central (“PAG Muestras”): HC-9 RU 30; HC-13 RU 30; HC-2 RU 69. Marcadores: rombo verde azulado, rombo azul claro, cuadrado amarillo.
+- Panel superior derecho / inferior derecho (“PAG Muestras”): HC-5 RU 40; HC-8 RU 40; HC-11 RU 40; HC-14 RU 40; HC-6 RU 61; HC-12 RU 61; HC-16 RU 61. Marcadores: círculos en tonos naranja/rosa/marrón/azul claro y triángulos negros/grises (abierto/lleno).
+
+VALORES LEGIBLES:
+- No hay etiquetas numéricas sobre los puntos; solo se leen ejes, ticks y muestras.
+- En la fila superior, los puntos se concentran aproximadamente entre ~0.7 y ~30 mg/L (orden de magnitud visual, no valores exactos).
+- En la fila inferior, los puntos se concentran visualmente aproximadamente entre ~1 y ~150 mg/L (orden de magnitud visual, no valores exactos).
+- No se leen coordenadas, cotas ni fechas de muestreo individual; el tiempo está en semanas según el eje x.
+
+ANOMALÍAS:
+- Columna izquierda usa x hasta 30 semanas; columnas central/derecha hasta 60 semanas: escalas x distintas entre columnas.
+- El panel izquierdo combina PAG/Non-PAG, mientras que central y derecho son solo PAG; no hay leyenda única global.
+- No se aprecian líneas de norma, límite de referencia, umbral o bandas de aceptación.
+- No hay rótulos de unidad adicionales ni valores de error; los puntos no están numerados ni anotados.
+- No se observan coordenadas ni fechas que contradigan el texto; la fecha 30-Sep-14 y página 56 de 72 son coherentes con el encabezado, pero no hay datos de muestreo individuales legibles.

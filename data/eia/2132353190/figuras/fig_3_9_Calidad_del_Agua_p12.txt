@@ -1,0 +1,30 @@
+[Figura descrita por modelo de visión: 3.9 Calidad del Agua.pdf, página 12]
+TIPO: serie de tiempo (dos gráficos de evolución temporal con líneas y marcadores), más texto de sección. No es tabla en imagen; los valores numéricos de SO₄ están en texto.
+
+TÍTULO Y NÚMERO: Figura 3.9-4: Gráfico de evolución de CE (µS/cm). Figura 3.9-5: Gráfico de evolución de TDS (mg/l). Encabezado: COMPAÑÍA CONTRACTUAL MINERA OJOS DEL SALADO / ARCADIS CHILE. Sección 3.9.5.3 Elementos Mayoritarios — SO₄. Pie: 4840-0000-MA-EIA-001_1; 3.9 - Línea de Base Calidad de Agua Subterránea; Marzo, 2017; Página 12 de 35.
+
+EJES, ESCALAS Y UNIDADES:
+- Figura 3.9-4: eje Y “Cond (µS/cm)”, escala logarítmica, marcas visibles 1000 y 10000; eje X “Time”, fechas desde 01/95 hasta 01/16 (etiquetas rotadas).
+- Figura 3.9-5: eje Y “TDS (mg/l)”, escala logarítmica, marcas visibles 100 y 10000; eje X “Time”, mismas fechas 01/95 a 01/16.
+- Las escalas de Y son distintas entre ambas figuras (CE: 1000–10000 µS/cm; TDS: 100–10000 mg/l). Los ejes X son comparables (mismo periodo).
+
+LEYENDA Y SÍMBOLOS:
+- WB1: línea roja con marcadores triangulares.
+- WB2: línea azul con marcadores circulares.
+- Líneas verticales amarillas con numerales romanos I, II, III, IV (eventos operativos).
+- En la Figura 3.9-5 hay una línea horizontal discontinua (referencia) cerca de la marca 1000–1200 mg/l, sin rótulo ni valor explícito.
+- Texto de eventos (ambas figuras): I) Inicio operación 2500 tpd (1996); II) Paralización operación (1998); III) Reinicio operación (2004); IV) Operación 4000 tpd (2005). Fuente: ARCADIS, 2017.
+
+VALORES LEGIBLES:
+- Figura 3.9-4: WB1 (rojo) se mantiene bajo (~1500–2500 µS/cm) hasta ~2003–2004, luego sube a ~4000–5000 µS/cm entre 2007 y 2013, con pico cercano a 2014 por encima de ~6000 µS/cm y caída posterior; WB2 (azul) fluctúa aproximadamente entre ~1800 y ~3000 µS/cm, con picos aislados (~4000 µS/cm hacia 1999 y ~4500 µS/cm hacia 2013). Valores aproximados, no etiquetados.
+- Figura 3.9-5: WB1 (rojo) oscila cerca de ~1100–1500 mg/l hasta ~2003, luego sube a ~2500–3500 mg/l entre 2008 y 2013, con pico cercano a 2014 y caída final; WB2 (azul) fluctúa aproximadamente entre ~1000 y ~2000 mg/l, con picos aislados (~2000 mg/l hacia 1999 y ~2500 mg/l hacia 2013). Valores aproximados, no etiquetados.
+- Texto SO₄ (Figura 3.9-6 referida, no mostrada en la página): WB1 — mínimo 337 mg/l; máximo 1.864,6 mg/l; promedio 963,2 mg/l; desviación estándar 432,4. WB2 — rango 262 a 1.463 mg/l; promedio 600 mg/l; desviación estándar 156,5. Texto indica que en WB1 las mayores concentraciones ocurren a partir de 2006; en WB2 no se observa tendencia clara.
+
+ANOMALÍAS:
+- La Figura 3.9-6 (SO₄) es citada en el texto pero no aparece en esta página.
+- La línea horizontal discontinua en la Figura 3.9-5 no tiene rótulo, unidad ni valor de referencia explícito.
+- No se indica norma, límite de calidad o umbral de referencia para CE, TDS ni SO₄ en las figuras ni en el texto.
+- Los ejes X tienen etiquetas de fechas rotadas y poco legibles; no se puede verificar con precisión cada marca.
+- Los valores de las series no están etiquetados punto a punto; solo son estimables visualmente.
+- En la Figura 3.9-4 el eje Y usa “Cond” (conductividad) en µS/cm, coherente con CE, pero el título dice CE y el eje dice Cond; no hay discrepancia de unidades, solo nomenclatura distinta.
+- No hay coordenadas ni ubicación geográfica asociadas a las muestras WB1/WB2 en esta página.

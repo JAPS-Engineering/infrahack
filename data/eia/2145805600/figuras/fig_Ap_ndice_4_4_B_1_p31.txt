@@ -1,0 +1,24 @@
+[Figura descrita por modelo de visión: Apéndice 4.4.B.1.pdf, página 31]
+TIPO: serie de tiempo / gráfico de líneas (dos paneles/figuras)
+
+TÍTULO Y NÚMERO: página con dos figuras: "Figura 4.4 Precipitación y evaporación real para modelo base" (título interno del gráfico: "Tasa Pp/Evap vs tiempo") y "Figura 4.5 Precipitación y evaporación acumulada por 200 años de simulación modelo base". Encabezado: "Modelación de balance de agua 1D para Depósitos de Estériles de Mina Candelaria", "Memo Técnico", logo "GSA GeoSystems Analysis, Inc." Pie de página: "133" y "Febrero 2020".
+
+EJES, ESCALAS Y UNIDADES:
+- Figura 4.4: eje X "Tiempo (años)", marcas de 0 a 110 cada 10; eje Y "Tasa flujo (cm3/d)", marcas de -5000 a 30000 cada 5000 (incluye valores negativos).
+- Figura 4.5: eje X "Tiempo (años)", marcas de 0 a 220 cada 20; eje Y "Flujo acumulado (cm3)", marcas de -400000 a 500000 cada 100000.
+- Los dos paneles usan escalas y unidades distintas (tasa cm3/d vs acumulado cm3); no son comparables directamente.
+
+LEYENDA Y SÍMBOLOS:
+- Figura 4.4: línea azul = "Precipitación"; línea gris = "Evaporación".
+- Figura 4.5: línea azul = "Precipitación"; línea naranja/roja = "Evaporación"; línea punteada azul = "Linear (Precipitación)"; línea punteada roja = "Linear (Evaporación)".
+
+VALORES LEGIBLES:
+- Figura 4.4: picos de precipitación visibles aproximados: ~21000 cm3/d cerca del año 1; ~16000-17000 hacia los años 12-15; ~21500 hacia el año 38; ~27000 hacia el año 63; ~23000 hacia el año 70; ~24500 hacia el año 83; ~18000 hacia el año 101. La evaporación (gris) se mantiene cerca de 0 y negativa, aproximadamente entre -1000 y -3000 cm3/d. No se leen valores numéricos exactos de cada punto.
+- Figura 4.5: línea de precipitación acumulada crece de ~100000 cm3 (inicio) a ~480000 cm3 (final, ~año 210); línea de evaporación acumulada decrece de ~0 a ~-230000 cm3 (final). Anotaciones de ajuste lineal: "y = 2287.2x, R² = 0.9974" (precipitación) y "y = -1133.6x, R² = 0.9999" (evaporación).
+
+ANOMALÍAS:
+- Figura 4.4 muestra datos reales solo hasta ~año 105-110, mientras que la Figura 4.5 describe "200 años de simulación" y su eje X llega a 220; el período real y el de simulación no coinciden en escala temporal.
+- Figura 4.4 no muestra norma, umbral ni límite de referencia; tampoco indica fuente de datos ni unidades de tiempo claras más allá de "años".
+- Las unidades de tasa (cm3/d) y de acumulado (cm3) son distintas entre figuras; no hay conversión explícita en la página.
+- No se leen valores exactos de puntos individuales; los picos de la Figura 4.4 son solo aproximados por lectura gráfica.
+- En la Figura 4.5, el eje X se extiende hasta 220 aunque el título menciona 200 años de simulación (la línea parece terminar ~210).

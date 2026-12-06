@@ -1,0 +1,42 @@
+[Figura descrita por modelo de visión: 3.9 Calidad del Agua.pdf, página 8]
+TIPO: mapa (con tabla de coordenadas y panel de altitud asociado)
+
+TÍTULO Y NÚMERO: "Figura 3.9-2: Ubicación muestras de monitoreo hidroquímico de aguas subterráneas con altitud asociada."
+
+EJES, ESCALAS Y UNIDADES:
+- Mapa principal: ejes UTM en metros; eje Este con marcas 372.000, 374.000 y 376.000; eje Norte con marcas 6.960.000, 6.962.000 y 6.964.000. Coordenadas UTM, Datum WGS84, Huso 19S. Escala gráfica aproximada con barra "1 0,5 0 1 km" (no se aprecia unidad clara en los extremos; rótulo "km").
+- Panel derecho ("Altitud (m.s.n.m)"): eje vertical con marcas 0, 100, 200, 300 y 400; muestras representadas como cuadrados naranjas a distintas alturas.
+- No hay unidades de concentración; solo altitud en m.s.n.m.
+
+LEYENDA Y SÍMBOLOS:
+- Cuadrado naranja: "Muestras"
+- Contorno azul: "Área de Influencia"
+- Flecha norte en la esquina superior izquierda del mapa.
+- Tabla inferior con columnas Muestra / Coordenadas UTM Este / Norte / Altitud (m.s.n.m), distribuida en tres columnas de tablas.
+
+VALORES LEGIBLES:
+Tabla (Muestra – Este – Norte – Altitud m.s.n.m):
+- Pozo 14: 374.633 – 6.960.813 – 362
+- A1: 374.243 – 6.961.890 – 207
+- A2: 374.055 – 6.962.265 – 121
+- A3: 373.816 – 6.962.167 – 63
+- A4: 373.751 – 6.962.079 – 37
+- N40: 373.960 – 6.962.429 – 42
+- N60: 374.019 – 6.962.506 – 65
+- N120: 374.265 – 6.962.566 – 123
+- S24: 374.390 – 6.962.095 – 200
+- S25: 374.399 – 6.962.120 – 200
+- S29: 374.438 – 6.962.220 – 200
+- S30: 374.449 – 6.962.245 – 200
+- S34: 374.483 – 6.962.345 – 200
+- N250: 374.550 – 6.962.295 – 263
+- N290: 374.273 – 6.962.727 – 290
+Panel de altitud: Pozo 14 (~362), N290 (~290), N250 (~263), A1 (~207), grupo S24/S25/S29/S30/S34 (~200), N120/A2 (~121–123), N60/A3 (~63–65), N40/A4 (~37–42).
+Texto inferior: menciona "Tabla 3.9-3", análisis de CI, SO4, Na, K, Ca, Mg (no HCO3), y "Fuente: ARCADIS, 2017". Pie: "4840-0000-MA-EIA-001_1 / 3.9 - Línea de Base Calidad de Agua Subterránea / Marzo, 2017 / Página 8 de 35".
+
+ANOMALÍAS:
+- La barra de escala muestra "1 0,5 0 1 km", disposición poco convencional (parece tener dos extremos de 1 km); no se verifica con claridad.
+- En el panel de altitud, el grupo de muestras ~200 m.s.n.m. aparece etiquetado de forma apretujada/parcialmente ilegible ("S2?/S25/S29 S30/S34"); no se distingue con certeza si S24 aparece allí.
+- El texto inferior referencia "Tabla 3.9-3", pero la figura no muestra esa tabla; no hay valores de concentración ni límites de referencia (norma o criterio) en la página.
+- El polígono azul "Área de Influencia" no tiene rótulo numérico ni escala asociada.
+- No se observan unidades inconsistentes adicionales ni valores fuera de rango respecto a la tabla.

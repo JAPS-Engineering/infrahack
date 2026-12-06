@@ -1,0 +1,829 @@
+{
+ "entidad": "PAS 156",
+ "estadisticas": {
+  "observaciones": 192,
+  "proyectos_con_observaciones": 21,
+  "proyectos_analizados": 29,
+  "obs_por_proyecto": 9.1,
+  "por_ronda": {
+   "1": 88,
+   "2": 70,
+   "3": 23,
+   "4": 11
+  },
+  "gravedad": {
+   "alta": 48,
+   "media": 113,
+   "baja": 31
+  },
+  "pct_reiteracion": 9,
+  "componentes": [
+   [
+    "aguas_superficiales",
+    174
+   ],
+   [
+    "hidrogeologia",
+    9
+   ],
+   [
+    "geologia_geomorfologia",
+    3
+   ],
+   [
+    "general",
+    2
+   ],
+   [
+    "riesgos_naturales",
+    2
+   ],
+   [
+    "fauna",
+    1
+   ],
+   [
+    "residuos_sustancias",
+    1
+   ]
+  ],
+  "capitulos": [
+   [
+    "pas",
+    173
+   ],
+   [
+    "descripcion_proyecto",
+    7
+   ],
+   [
+    "linea_base",
+    3
+   ],
+   [
+    "medidas",
+    3
+   ],
+   [
+    "contingencias",
+    2
+   ],
+   [
+    "seguimiento",
+    2
+   ]
+  ],
+  "sectores": [
+   [
+    "Mineria",
+    192
+   ]
+  ],
+  "normas": [
+   [
+    "PAS 156",
+    20
+   ],
+   [
+    "RSEIA",
+    12
+   ],
+   [
+    "PAS 157",
+    8
+   ],
+   [
+    "Código de Aguas art. 41",
+    4
+   ],
+   [
+    "RSEIA art. 156",
+    3
+   ],
+   [
+    "Guía PAS 156 modificaciones de cauces",
+    3
+   ],
+   [
+    "Reglamento SEIA art. 156",
+    3
+   ],
+   [
+    "NCh 1.333 Of 78",
+    3
+   ],
+   [
+    "Guía PAS 156",
+    2
+   ],
+   [
+    "Código de Aguas art. 41 inciso 2°",
+    2
+   ],
+   [
+    "Resolución DGA Exenta N°135/2020",
+    2
+   ],
+   [
+    "Guías Metodológicas DGA 2016",
+    2
+   ]
+  ],
+  "obras": [
+   [
+    "PAS 156",
+    11
+   ],
+   [
+    "piscinas de captación de aguas superficiales",
+    10
+   ],
+   [
+    "obras en cauce",
+    10
+   ],
+   [
+    "botaderos de estériles",
+    9
+   ],
+   [
+    "obras PAS 156",
+    7
+   ],
+   [
+    "cauces",
+    6
+   ],
+   [
+    "obras hidráulicas",
+    4
+   ],
+   [
+    "cruces de cauces",
+    4
+   ],
+   [
+    "tubería de aducción",
+    4
+   ],
+   [
+    "canal de contorno",
+    4
+   ],
+   [
+    "PAS 156/157",
+    3
+   ],
+   [
+    "acopio tierra vegetal",
+    3
+   ]
+  ],
+  "pas": [
+   [
+    "156",
+    192
+   ],
+   [
+    "157",
+    43
+   ],
+   [
+    "155",
+    14
+   ]
+  ]
+ },
+ "cobertura_pct": 100,
+ "checklist": [
+  {
+   "titulo": "Aplicabilidad y antecedentes PAS 156/157",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿Toda obra que interviene, modifica o regula un cauce natural o artificial cuenta con el PAS sectorial (156/157) correspondiente, con antecedentes técnicos y formales completos?",
+   "que_revisar": "El EIA/DIA debe identificar cada obra en cauce, declarar si aplica PAS 156/157 (o justificar su no aplicabilidad), e incluir en anexo los antecedentes técnicos y formales exigidos por la DGA/SMA, incluyendo archivo kmz/shapefile con cauces en WGS 1984.",
+   "senales_de_alerta": "Obras en cauces sin PAS; tablas de obras sin correspondencia con anexos; declaraciones de no aplicabilidad sin justificación técnica.",
+   "normas": "Código de Aguas (arts. 30, 41, 171); Guías Metodológicas DGA 2016; resoluciones SMA sobre PAS 156/157",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Minería y obras de infraestructura con intersección/modificación de cauces",
+   "observaciones": 51,
+   "proyectos": 16,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Canales de aguas de contacto son cauces artificiales: les aplica PAS 156, no 157",
+     "cita": "los canales de aguas de contacto no están emplazados en cauces naturales... según lo dispuesto en el art. 41 del Código de Aguas, les aplica el PAS 156. Corregir."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Complementar PAS 156 con modificaciones de cauces discontinuos no identificados.",
+     "cita": "incorporar modificaciones de cauces de corrientes discontinúas... que no han sido identificadas en el presente proyecto."
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar antecedentes técnicos y formales PAS 156 para tuberías de lodos recirculados y aguas neutralizadas que cruzan Estero Castro y Río Blanco.",
+     "cita": "las Tuberías de Lodos Recirculados, así como las Tuberías de Conducción de Aguas Neutralizada desde Reactores a Clarificador Planta HDS N°2 cruzan el Estero Castro y el Río Blanco... les aplica el PAS 156"
+    }
+   ]
+  },
+  {
+   "titulo": "Monitoreo de calidad de aguas superficiales",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El plan de monitoreo define puntos aguas arriba/abajo representativos y georreferenciados, parámetros (NCh 1.333), frecuencia inicial y mensual/semanal, condición basal, registro fotográfico e informe mensual a SMA?",
+   "que_revisar": "Puntos de muestreo con coordenadas UTM, parámetros y frecuencias coherentes con la duración de las obras, monitoreo inicial previo a construcción, comparación con condición basal y formato de informe (xlsx) conforme a resoluciones SMA.",
+   "senales_de_alerta": "Puntos sin coordenadas; frecuencias no representativas; falta de condición basal; informes sin formato o sin SMA.",
+   "normas": "NCh 1.333 Of 78; resoluciones SMA; Guías Metodológicas DGA 2016",
+   "gravedad_tipica": "media",
+   "aplica_a": "Obras en cauces y botaderos",
+   "observaciones": 24,
+   "proyectos": 8,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Precisar duración y periodo de inicio del monitoreo; actualizar plan (puntos, coordenadas, NCh 1.333, monitoreo inicial, frecuencia, fotografías, catastro, informe SMA xlsx).",
+     "cita": "se solicita precisar la duración del plan de seguimiento de la calidad de las aguas contemplado, e indicar el periodo en que se contempla el inicio del monitoreo"
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Completar letra e) del PAS 156: puntos de muestreo, parámetros NCh 1.333, monitoreo inicial y mensual, catastro visual e informe mensual a SMA.",
+     "cita": "Respecto la letra e) del artículo PAS 156, relacionado con el Plan de Seguimiento de la Calidad de las Aguas durante la Fase de Construcción, se solicita completar los antecedentes..."
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar plan de seguimiento de calidad de aguas superficiales con frecuencia y parámetros en caso de flujo superficial.",
+     "cita": "se solicita al titular presentar un plan de seguimiento de calidad de aguas, en caso que exista un flujo superficial por eventuales precipitaciones, definiendo la frecuencia y parámetros a monitorear"
+    }
+   ]
+  },
+  {
+   "titulo": "Cartografía y georreferenciación de cauces y obras",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿Los cauces intervenidos y las obras están cartografiados y georreferenciados (UTM, huso y datum WGS 1984), con red hídrica actualizada y archivos shapefile/kmz?",
+   "que_revisar": "Planos y archivos geográficos con cauces y obras, coordenadas UTM con huso y datum, actualización de la red hídrica considerando eventos recientes de precipitación, e identificación de cruces no considerados.",
+   "senales_de_alerta": "Falta de coordenadas o huso/datum; red hídrica desactualizada; archivos shapefile/kmz ausentes o inconsistentes.",
+   "normas": "Guías Metodológicas DGA 2016; resoluciones SMA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con obras en cauces o red hídrica",
+   "observaciones": 23,
+   "proyectos": 8,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Complementar PAS 156: archivo kmz/shapefile WGS 1984 con intercepciones obras-cauces IGM/SNIT y columna observaciones.",
+     "cita": "se solicita presentar un archivo kmz y/o shapefile datum WGS 1984, con las intercepciones de las obras de proyecto con los cauces identificados por el IGM y/o SNIT..."
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar archivo kmz y/o shapefile datum WGS 1984 con cauces identificados.",
+     "cita": "se solicita presentar un archivo kmz y/o shapefile datum WGS 1984, con los cauces identificados..."
+    },
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar plano detallado red hídrica superpuesto con obras; fotografías alta resolución.",
+     "cita": "se solicita presentar un plano que ilustre en detalle la red de hídrica presente en el área, superpuesto con las partes y obras del proyecto"
+    }
+   ]
+  },
+  {
+   "titulo": "Estudio de inundación y caudales de diseño",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El estudio de inundación y los caudales de diseño consideran las áreas aportantes propias de cada cuenca, TR100 (y verificación TR150), con secciones transversales perpendiculares al eje del cauce y levantamiento topográfico?",
+   "que_revisar": "Memoria y planos de levantamiento topográfico, secciones transversales perpendiculares y no entrecruzadas, caudales por cuenca, análisis de si las obras aumentan caudales, y justificación técnica de alturas/anchos de inundación.",
+   "senales_de_alerta": "Caudales genéricos; secciones entrecruzadas o oblicuas; ausencia de memoria/planos topográficos; TR100 no considerado.",
+   "normas": "Guías Metodológicas DGA 2016; normas de diseño hidráulico",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Obras en cauces, botaderos, captaciones y caminos",
+   "observaciones": 14,
+   "proyectos": 7,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Pronunciarse si cierre de canteras y botaderos genera cambios de trazado/sección/pendiente de cauces naturales; presentar estudios de inundación IGM 1:25:000 (100 años); si al interior del área de inundación, presentar contenidos PAS 156/157.",
+     "cita": "Se solicita al titular pronunciarse si por la ejecución del cierre de canteras de explotación y cierre de botaderos, se realizarán obras que generen cambios de trazado, de sección o pendiente de cauces naturales."
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Justificar caudales de secciones y si aumentarán con obras hidráulicas",
+     "cita": "Se solicita al titular justificar técnicamente la adopción de los caudales utilizados para las distintas secciones... indicar si con la ejecución de las obras hidráulicas proyectadas, aumentarán los caudales de la Quebrada Pitipeumo"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Secciones transversales no perpendiculares al eje del cauce; modelación no válida",
+     "cita": "Las secciones transversales no se encuentran perpendicular al eje del cauce y se entrecruzan... por lo tanto, la modelación hidráulica se considera no válida."
+    }
+   ]
+  },
+  {
+   "titulo": "Consistencia documental y anexos PAS",
+   "componente": "general",
+   "pregunta": "¿El EIA, la tabla de obras y los anexos PAS 156/157/155 son consistentes entre sí, autosuficientes y autocontenidos, con plan de cumplimiento incorporando la normativa sectorial?",
+   "que_revisar": "Correspondencia entre tablas de obras y anexos, anexo PAS completo y autocontenido, consistencia de nomenclatura, cuadro resumen de PAS aplicables sin duplicar, y plan de cumplimiento con normativa sectorial aplicable.",
+   "senales_de_alerta": "Nombres de obras inconsistentes; anexos incompletos; PAS duplicados; plan de cumplimiento sin normativa sectorial.",
+   "normas": "Guías Metodológicas DGA 2016; resoluciones SMA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Todos los proyectos con PAS",
+   "observaciones": 15,
+   "proyectos": 6,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar Anexo PAS completo, autosuficiente y autocontenido.",
+     "cita": "Presentar un Anexo PAS completo, autosuficiente y autocontenido (que incluya texto central, planos, entre otros)..."
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar Anexo PAS 156 completo, autosuficiente y autocontenido.",
+     "cita": "Presentar un Anexo PAS 156 completo, autosuficiente y autocontenido..."
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar versión actualizada del Anexo PAS 156 autosuficiente y autocontenido.",
+     "cita": "Presentar una versión actualizada del Anexo PAS 156 autosuficiente y autocontenido"
+    }
+   ]
+  },
+  {
+   "titulo": "Obras de arte, atraviesos y diseño constructivo",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿Las obras de arte y atraviesos (tuberías, canales, alcantarillas, soleras, barbacanas, pretil/zanja) presentan caudales, dimensiones, materialidad, funciones, velocidades máximas admisibles y planos a escala?",
+   "que_revisar": "Detalle constructivo y dimensional de cada obra, planos a escala adecuada, velocidades máximas admisibles justificadas, caudales de diseño en relación al área de cuenca, y verificación de disipación de energía en canales que descargan a cauces naturales.",
+   "senales_de_alerta": "Ausencia de planos a escala; dimensiones genéricas; velocidades no justificadas; caudales no relacionados a cuenca.",
+   "normas": "Guías Metodológicas DGA 2016; normas de diseño hidráulico",
+   "gravedad_tipica": "media",
+   "aplica_a": "Atraviesos de cauces, canales, alcantarillas y obras de arte",
+   "observaciones": 13,
+   "proyectos": 5,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Cierre Operacional Mina Cardenilla",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Pronunciarse si cierre de caminos de tránsito construye obras hidráulicas de arte en cauces naturales; si afirmativo, presentar contenidos PAS 156.",
+     "cita": "Se solicita al titular pronunciarse si para la actividad de “cierre de los caminos de tránsito”, se construirán obras hidráulicas de arte, sustitución, complemento o mejoramiento en cauces naturales."
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Detallar características constructivas y dimensiones básicas de la Trampa de Piedras en plano a escala adecuada.",
+     "cita": "se requiere detallar sus características constructivas y dimensiones básicas en un plano a escala adecuada."
+    },
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar detalle de ubicación de Tubería de Conducción de Aguas de Contacto respecto al cauce del Río Blanco y mapa con sus partes.",
+     "cita": "se requiere presentar el detalle de la ubicación de ésta respecto al cauce del Río Blanco, con el objeto de determinar si es una obra que modifica dicho cauce o no"
+    }
+   ]
+  },
+  {
+   "titulo": "Medidas de minimización y seguimiento PAS",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El PAS incluye medidas de minimización aguas abajo con efecto esperado, control de filtraciones/fugas, frecuencia de inspecciones en operación y alcance de las obras cubiertas?",
+   "que_revisar": "Medidas de minimización con efecto esperado, medidas de control por filtraciones/fugas, frecuencia de inspecciones en operación, alcance de obras cubiertas y distancias de puntos aguas arriba/abajo con criterios de afectación.",
+   "senales_de_alerta": "Medidas sin efecto esperado; inspecciones sin frecuencia; alcance de obras ambiguo.",
+   "normas": "Guías Metodológicas DGA 2016; resoluciones SMA",
+   "gravedad_tipica": "media",
+   "aplica_a": "Obras con PAS 156/157",
+   "observaciones": 6,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Explicitar periodo/frecuencia de inspecciones periódicas en operación de atraviesos.",
+     "cita": "En relación a la etapa de operación se solicita explicitar el periodo o frecuencia en que se realizarán las inspecciones señaladas como “periódicas”"
+    },
+    {
+     "proyecto": "Proyecto Minero Arqueros",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar si el PAS corresponde solo a atravieso camino acceso muro o también a camino acceso piscina de agua recuperada.",
+     "cita": "se solicita aclarar si el PAS solo corresponde a la obra de atravieso del camino de acceso a muro del depósito de relaves o también para el camino de acceso a piscina de agua recuperada"
+    },
+    {
+     "proyecto": "Proyecto de Adaptación Operacional",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar medidas de control por posibles filtraciones, fugas o desperfectos del STC/SRA II",
+     "cita": "Respecto al numeral 3.4 (d) indicar las medidas de control por posibles filtraciones, fugas o desperfectos del sistema."
+    }
+   ]
+  },
+  {
+   "titulo": "Descripción de cauces intervenidos",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿Cada cauce intervenido se describe con sus características generales (tipo, ancho, profundidad, régimen, cuenca aportante, cotas) 100 m antes y después de la modificación?",
+   "que_revisar": "Memoria descriptiva de cada cauce: tipo, ancho, profundidad, régimen, cuenca aportante, cotas, y comparación antes/después de la obra.",
+   "senales_de_alerta": "Descripción genérica o ausente; ausencia de datos 100 m antes/después; cauce no actualizado.",
+   "normas": "Guías Metodológicas DGA 2016",
+   "gravedad_tipica": "media",
+   "aplica_a": "Obras de modificación de cauces",
+   "observaciones": 5,
+   "proyectos": 4,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Describir características generales del cauce a 100 m antes y después de cada modificación.",
+     "cita": "Se solicita describir las características generales del cauce a 100 metros antes y después..."
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Indicar para cada cauce intervenido tipo, nombre, capacidad de porteo, ancho, profundidad, revestimiento, régimen, etc. (PAS 156)",
+     "cita": "falta indicar para cada cauce intervenido, el tipo de cauce (natural o artificial), nombre del cauce, capacidad de porteo, ancho, profundidad máxima, revestimiento, dispositivos existentes..."
+    },
+    {
+     "proyecto": "Desarrollo de Infraestructura y Mejoramiento de Capacidad Productiva de Collahua",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Describir características generales del cauce 100 m antes y después de cada modificación.",
+     "cita": "3) Descripción de las características generales del cauce 100 metros antes y después de la modificación"
+    }
+   ]
+  },
+  {
+   "titulo": "Plan de cierre y botaderos",
+   "componente": "geologia_geomorfologia",
+   "pregunta": "¿El plan de cierre contempla contención de aguas contactadas, control de drenaje ácido, tratamiento de lodos, reemplazo de aguas afectadas y destino de stocks temporales?",
+   "que_revisar": "Contención del volumen total de aguas contactadas ante precipitación extrema, ensayos de consolidación/permeabilidad y validación de modelación de drenaje, plantas de tratamiento con ubicación y caudal, destino de lodos, material neutro definido, y medidas permanentes de control de drenaje ácido.",
+   "senales_de_alerta": "Sin ensayos de permeabilidad; ausencia de plan de cierre; lodos sin destino; aguas afectadas sin reemplazo definido.",
+   "normas": "Guías Metodológicas DGA 2016; normativa de cierre de botaderos",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Botaderos, relaves y canteras",
+   "observaciones": 15,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Rajo Inca",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Incluir propuesta de medidas y obras concretas para contener volumen total de aguas contactadas ante evento hidrometeorológico extremo.",
+     "cita": "se solicita al Titular incluir una propuesta que contenga las medidas y obras concretas que aseguren la contención del volumen total de las aguas contactadas"
+    },
+    {
+     "proyecto": "Rajo Inca",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Presentar plan de acciones y obras concretas ante falla en sistema de conducción de relaves; prevención, contingencias y emergencias ante precipitación extrema, sismos u otros.",
+     "cita": "se requiere que el Titular presente, un plan de acciones y obras concretas ante un eventual falla en el sistema de conducción de releves..."
+    },
+    {
+     "proyecto": "Rajo Inca",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Presentar resultados de ensayos de consolidación y permeabilidad y validar/corregir modelación del Botadero de Ripios de Lixiviación.",
+     "cita": "Se solicita al Titular que en la más próxima adenda presente los resultados de dichos ensayos junto con la validación o corrección de la modelación."
+    }
+   ]
+  },
+  {
+   "titulo": "Hidrogeología y reinyección",
+   "componente": "hidrogeologia",
+   "pregunta": "¿La infraestructura de reinyección y obras subterráneas están descritas con hidrogeología, modelación, permisos asociados y relación con la roca madre?",
+   "que_revisar": "Descripción de tuberías y pozos de reinyección, modelación hidrogeológica, permisos asociados, relación con la roca madre y evaluación de aplicabilidad de PAS 156/157, y evaluación de impactos hídricos en la condición más desfavorable.",
+   "senales_de_alerta": "Infraestructura sin modelación; relación con roca madre no evaluada; impactos hídricos no evaluados en condición desfavorable.",
+   "normas": "Guías Metodológicas DGA 2016; normativa de recursos hídricos",
+   "gravedad_tipica": "media",
+   "aplica_a": "Minería con reinyección y obras subterráneas",
+   "observaciones": 5,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "4",
+     "resumen": "Resolver satisfactoriamente las observaciones de DGA y DOH asociadas a los PAS 155, 156 y 157 y evaluar impactos hídricos en la condición más desfavorable.",
+     "cita": "esta SEREMI del Medio Ambiente considera que deben ser resueltas satisfactoriamente las observaciones tanto de la Dirección General de Aguas como de la Dirección de Obras Hidráulicas (asociados a los PAS 155; 156 y 157)."
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "4",
+     "resumen": "Reiterar insuficiencia de información en PAS 155, 156 y 157 para resguardar el recurso hídrico.",
+     "cita": "Este Servicio se suma a las observaciones realizadas por la DGA y DOH, organismos pertenecientes al Ministerio de Obras Públicas, relativas a la insuficiencia de la información presentada en los PAS 155, 156 y 157, que permita resguardar el"
+    },
+    {
+     "proyecto": "Extensión de vida útil con transición hídrica - Compañía Minera Zaldívar",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Describir hidrogeología, perfiles, modelación, resguardos de trazado y PAS 155/156/157; comparar aguas Negrillar/TP-3/DGA-4 con Diagramas de Piper.",
+     "cita": "Se requiere que la titular describa de forma muy clara, completa y detallada, la hidrogeología de la zona... así como los resultados del ejercicio de modelación numérica... la titular debe referirse a la pertinencia de presentar los anteced"
+    }
+   ]
+  },
+  {
+   "titulo": "Respuesta del titular a observaciones",
+   "componente": "general",
+   "pregunta": "¿El titular presentó los permisos sectoriales exigidos y respondió adecuadamente las observaciones pendientes de seguimiento ambiental, sin limitarse a actualizar modelaciones?",
+   "que_revisar": "Presentación de permisos sectoriales en respuesta a observaciones, justificación válida de no responder, y condicionamiento del PAS a subsanación de observaciones pendientes.",
+   "senales_de_alerta": "Titular solo actualiza modelaciones sin permisos; argumentación inconsistente; PAS condicionado sin subsanación.",
+   "normas": "Código de Aguas; resoluciones SMA",
+   "gravedad_tipica": "alta",
+   "aplica_a": "Proyectos en trámite de PAS",
+   "observaciones": 4,
+   "proyectos": 3,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "4",
+     "resumen": "Presentar el PAS 156 y/o 157 según corresponda; la actualización de la modelación hidráulica no sustituye la solicitud.",
+     "cita": "Lo que se le solicitó al Titular, explícitamente, fue presentar el PAS 156 y/o 157 según corresponda"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "4",
+     "resumen": "No es posible validar la argumentación del titular para no dar respuesta a la observación 34.b; no otorgar PAS.",
+     "cita": "no es posible validar la argumentación que entregó el titular para no dar respuesta a lo solicitado en la Observación N° 34.b"
+    },
+    {
+     "proyecto": "Rajo Inca",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "PAS 156 queda condicionado a la respuesta del titular sobre la observación de Plan de Seguimiento Ambiental en el Sector Pedernales",
+     "cita": "Una vez que el Titular de respuesta a la observación de Plan de Seguimiento Ambiental en el Sector Pedernales, este Servicio se encontrará en condiciones de pronunciarse"
+    }
+   ]
+  },
+  {
+   "titulo": "Piscinas de captación y obras de captación",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿Las piscinas/obras de captación se emplazan fuera del cauce o cuentan con el PAS correspondiente, con plano de ubicación respecto al cauce y estudio de inundación corregido?",
+   "que_revisar": "Ubicación de piscinas respecto al cauce, plano específico, determinación de aplicabilidad de PAS 156/157, estudio de inundación corregido y acreditación técnica de no aplicabilidad si están fuera del cauce.",
+   "senales_de_alerta": "Piscinas dentro del cauce sin PAS; ubicación sin plano; estudio de inundación con errores no corregidos.",
+   "normas": "Código de Aguas; Guías Metodológicas DGA 2016",
+   "gravedad_tipica": "media",
+   "aplica_a": "Captaciones de aguas superficiales",
+   "observaciones": 6,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Incluir PAS 156 o 157 para Piscina de Captación N° 2 y analizar Piscina N° 1 aguas arriba",
+     "cita": "se solicita corregir incorporando el PAS 156 o 157 (según corresponda) para la Piscina en cuestión"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Aclarar y justificar con estudio de inundación corregido si piscinas N°1 y N°2 están dentro del cauce; si afirmativo presentar contenidos técnicos formales",
+     "cita": "se solicita al titular aclarar y justificar mediante estudio de inundación corregido, si dichas piscinas se encontrarán o no al interior del cauce de la quebrada Pitipeumo"
+    },
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Presentar PAS 156 o 157 para Piscinas de Captación N°2 y N°1",
+     "cita": "se reitera y se solicita, presentar el PAS 156 o 157, según corresponda, para las Piscinas de Captación de Aguas Superficiales N° 2 y N° 1"
+    }
+   ]
+  },
+  {
+   "titulo": "Diseño según guías DGA",
+   "componente": "aguas_superficiales",
+   "pregunta": "¿El diseño de las obras considera los contenidos y requerimientos exigidos en las Guías Metodológicas DGA 2016 y guía de trámite del PAS aplicable?",
+   "que_revisar": "Contenidos y requerimientos de diseño de las Guías Metodológicas DGA 2016, guía de trámite del PAS, y justificación técnica de velocidades máximas admisibles y caudales de diseño.",
+   "senales_de_alerta": "Diseño sin referencia a guías DGA; velocidades sin justificación.",
+   "normas": "Guías Metodológicas DGA 2016",
+   "gravedad_tipica": "media",
+   "aplica_a": "Obras de modificación de cauces",
+   "observaciones": 3,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Recomendar considerar Guías Metodológicas para Modificación de Cauces Naturales y Artificiales (DGA 2016).",
+     "cita": "se recomienda considerar los contenidos y requerimientos de diseño exigidos en las Guías Metodológicas para la Presentación y Revisión de Proyectos de Modificación de Cauces Naturales y Artificiales"
+    },
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Considerar contenidos de Guía Trámite PAS 156/157",
+     "cita": "una vez obtenida la RCA favorable del proyecto, la DGA podrá denegar el permiso en razón de requisitos sectoriales"
+    },
+    {
+     "proyecto": "Desarrollo Complejo Cerro Blanco",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Recomendar considerar contenidos y requerimientos de diseño de las Guías Metodológicas DGA 2016; DGA podrá denegar el permiso por requisitos sectoriales.",
+     "cita": "una vez obtenida la RCA favorable del proyecto, la DGA podrá denegar el permiso en razón de requisitos sectoriales asociados al comportamiento hidráulico de las obras. Por lo tanto, se recomienda considerar los contenidos y requerimientos d"
+    }
+   ]
+  },
+  {
+   "titulo": "Riesgos naturales y barreras de contención",
+   "componente": "riesgos_naturales",
+   "pregunta": "¿Se definen los lugares de barreras/muros de contención y si se construyen en cauces naturales o artificiales, y se detallan obras en quebradas secas que podrían generar aluviones?",
+   "que_revisar": "Ubicación de barreras/muros de contención, identificación de cauces naturales vs artificiales, y análisis de obras en quebradas secas con riesgo de aluviones.",
+   "senales_de_alerta": "Barreras sin ubicación; obras en quebradas secas sin análisis de aluviones.",
+   "normas": "Guías Metodológicas DGA 2016; normativa de riesgos naturales",
+   "gravedad_tipica": "media",
+   "aplica_a": "Obras de contención y quebradas secas",
+   "observaciones": 2,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Definir lugares de barreras/muros de contención y si se construirán en cauces naturales o artificiales; si es así, presentar antecedentes PAS 156.",
+     "cita": "se requiere definir los lugares donde se construirán dichas barreras y/o muros de contención, específicamente se solicitar indicar si dichas barreras serán construidas en cauces naturales y/o artificiales"
+    },
+    {
+     "proyecto": "Proyecto Blanco",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Detallar obras en quebradas secas que podrían generar aluviones; posible PAS 156.",
+     "cita": "obras que pasan por quebradas secas que podrían activarse y generar aluviones"
+    }
+   ]
+  },
+  {
+   "titulo": "Cronograma de obras y ejecución",
+   "componente": "general",
+   "pregunta": "¿El cronograma del PAS incluye desglose de todas las obras y es consistente con el periodo de ejecución declarado?",
+   "que_revisar": "Cronograma detallado de todas las obras (incluyendo descargas de canales de contorno) y coherencia con el periodo de ejecución declarado.",
+   "senales_de_alerta": "Cronograma sin desglose; inconsistencia con periodo de ejecución.",
+   "normas": "Guías Metodológicas DGA 2016",
+   "gravedad_tipica": "media",
+   "aplica_a": "Proyectos con obras en cauces",
+   "observaciones": 2,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Plan de Desarrollo de Largo Plazo - Compañia Minera Cerro Negro S.A.",
+     "sector": "Mineria",
+     "ronda": "4",
+     "resumen": "Cronograma (literal c) sin desglose de todas las obras de descargas de canales de contorno.",
+     "cita": "El cronograma (literal c) no cuenta con un desglose de todas las obras pertenecientes a “obras de descargas de canales de contorno”."
+    },
+    {
+     "proyecto": "Minera Florida 100",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Aclarar y corregir cronograma de obras (meses 1-10) vs periodo primavera-verano declarado.",
+     "cita": "Sin embargo, de acuerdo al cronograma de obras presentado en Tabla N°4, la mayor parte de la ejecución de obras durante la Fase de Construcción no se contempla en el periodo estival"
+    }
+   ]
+  },
+  {
+   "titulo": "Fauna y muestreo en cursos de agua",
+   "componente": "fauna",
+   "pregunta": "¿El esfuerzo de muestreo en cursos de agua es suficiente considerando especies en categoría y captación de agua?",
+   "que_revisar": "Esfuerzo de muestreo justificado por especies en categoría y por captación de agua, y evaluación de externalización de servicios para reducir superficie de intervención.",
+   "senales_de_alerta": "Muestreo insuficiente; externalización no evaluada.",
+   "normas": "Guías de muestreo de fauna acuática",
+   "gravedad_tipica": "baja",
+   "aplica_a": "Proyectos con cursos de agua",
+   "observaciones": 2,
+   "proyectos": 2,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Adecuación Obras Mineras de Andina para Continuidad Operacional Actual",
+     "sector": "Mineria",
+     "ronda": "1",
+     "resumen": "Justificar bajo esfuerzo de muestreo en curso de agua (DLN.005) considerando captación de 7 quebradas y anfibios en Peligro de Extinción.",
+     "cita": "Justificar el bajo esfuerzo de muestreo en el ambiente de finido por el proponente como curso de agua (punto de muestreo: DLN.005)"
+    },
+    {
+     "proyecto": "Estudio de Impacto Ambiental Proyecto Salares Norte",
+     "sector": "Mineria",
+     "ronda": "2",
+     "resumen": "Reiterar evaluar externalizar servicios para reducir áreas de intervención, especialmente obras temporales en Quebrada Anaranjada.",
+     "cita": "se reitera al Titular evaluar la factibilidad de extrenalizar servicios que permitan reducir las areas de intervención del Proyecto, sobre todo aquellas obras temporales que se emplazarán en el fondo de la denominada Quebrada Anaranjada"
+    }
+   ]
+  },
+  {
+   "titulo": "Autorización de entidad dueña de obra",
+   "componente": "general",
+   "pregunta": "¿El titular cuenta con autorización de la entidad dueña de la obra para modificar su trazado o características?",
+   "que_revisar": "Autorización formal de la entidad dueña de la obra antes de modificar trazado o características.",
+   "senales_de_alerta": "Modificación de trazado sin autorización de la entidad dueña.",
+   "normas": "Código de Aguas",
+   "gravedad_tipica": "media",
+   "aplica_a": "Obras existentes en cauces",
+   "observaciones": 2,
+   "proyectos": 1,
+   "sectores": [
+    "Mineria"
+   ],
+   "ejemplos": [
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Aclarar si el titular cuenta con autorización de CEMARC para modificar su obra de evacuación de aguas lluvias.",
+     "cita": "no se menciona si el titular cuenta con la autorización de CEMARC para realizar modificaciones en su obra de evacuación de aguas lluvias."
+    },
+    {
+     "proyecto": "Proyecto de Desarrollo Minero de Extracción de Arcillas para Producción de Conce",
+     "sector": "Mineria",
+     "ronda": "3",
+     "resumen": "Aclarar si el titular cuenta con autorización de CEMARC para modificar su obra de evacuación de aguas lluvias.",
+     "cita": "no se menciona si el titular cuenta con la autorización de CEMARC para realizar modificaciones en su obra de evacuación de aguas lluvias."
+    }
+   ]
+  }
+ ],
+ "reglamento": {
+  "art": 156,
+  "nombre": "Permiso para efectuar modificaciones de cauce.",
+  "tipo": "mixto",
+  "organismo": "DGA",
+  "norma_origen": "el artículo 41 e inciso 1º del artículo 171 del Decreto con Fuerza de Ley Nº 1.122, de 1981, del Ministerio de Justicia, Código de Aguas, siempre que no se trate de obras de regularización o defensa de cauces naturales",
+  "requisitos_otorgamiento": "no afectar la vida o salud de los habitantes, mediante la no contaminación de las aguas",
+  "contenidos_tecnicos_formales": "a) Descripción del lugar de emplazamiento de la obra. b) Descripción de la obra y sus fases. c) Estimación de los plazos y periodos de construcción de las obras. d) Medidas tendientes a minimizar los efectos sobre la calidad de las aguas, aguas abajo del lugar de construcción de las obras. e) Plan de seguimiento de la calidad de las aguas durante la fase de construcción.",
+  "tramite_post_rca": "Autorización de modificación de cauce (Código de Aguas, arts. 41 y 171)",
+  "plazo_real_ref": "15 meses, 43 % de rechazo (cnep2025)"
+ }
+}

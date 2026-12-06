@@ -1,0 +1,13 @@
+[Figura descrita por modelo de visión: 5158-0000-MA-EIA-312_1_seia.pdf, página 51]
+TIPO: gráfico combinado (histograma de barras + rosa de corrientes polar), esquema/gráfico de datos
+TÍTULO Y NÚMERO: "Figura 4.1-9. Histograma de frecuencia de dirección y velocidad de corrientes. Nivel superficial. Campaña invierno 2017." (cabecera: CEAMAR; "Línea Base Marina"; "Proyecto Optimización y Continuidad Operacional Minera Candelaria"; página 50)
+EJES, ESCALAS Y UNIDADES:
+- Panel superior (histograma): eje vertical en "%" con marcas 8, 10, 12, 14, 16, 18, 20 (rejilla horizontal); eje horizontal "Clases (cm/s)" con categorías: Calms, 0,0 - 2,0; 2,0 - 4,0; 4,0 - 6,0; 6,0 - 8,0; 8,0 - 10,0; 10,0 - 15,0; >= 15,0. Las barras se dibujan desde la base, aunque el eje visible empieza en 8 (truncamiento parcial de la escala).
+- Panel inferior (rosa polar): direcciones NORTH (arriba), EAST (derecha), SOUTH (abajo), WEST (izquierda); radio con marcas punteadas 8%, 12%, 16%, 20%; etiquetas radiales legibles 4%, 8%, 12% en el sector noreste. Distintos paneles usan escalas distintas (histograma en % por clase; rosa en % radiales por dirección/velocidad).
+LEYENDA Y SÍMBOLOS:
+- Histograma: sin leyenda; barras rojas/granate con valores impresos sobre cada barra.
+- Rosa polar: leyenda "Velocidad de la corriente (cm/s)": magenta >= 15,0; cian 10,0 - 15,0; verde 8,0 - 10,0; azul 6,0 - 8,0; rojo 4,0 - 6,0; amarillo 2,0 - 4,0; gris/verde claro 0,0 - 2,0; "Calmas:0,0%".
+VALORES LEGIBLES:
+- Histograma (sobre barras): 6,7; 16,6; 17,5; 15,8; 11,3; 17,7; 14,4 (suma ≈100%); la categoría "Calms" no muestra barra/valor (0,0% según leyenda del panel polar).
+- Rosa polar: marcas radiales 4%, 8%, 12% y anillos 8%, 12%, 16%, 20%; sectores por dirección con segmentos de colores según velocidad, pero sin valores numéricos por sector legibles.
+ANOMALÍAS: eje vertical del histograma truncado (marcas desde 8) aunque las barras parten de la base; ausencia de rótulo/unidad en el eje horizontal del histograma más allá de "Clases (cm/s)"; el título del panel superior dice "Distribución de frecuencias. Nivel superficie." sin unidad explícita en el eje y salvo "%"; la rosa polar no muestra valores numéricos por sector (solo etiquetas de radio); el pie de figura dice "dirección y velocidad" mientras el panel superior es solo frecuencia de velocidad; no se aprecia norma ni límite de referencia; no hay coordenadas ni fechas adicionales más allá de "invierno 2017".

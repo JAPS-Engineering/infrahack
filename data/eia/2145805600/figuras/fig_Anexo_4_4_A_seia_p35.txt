@@ -1,0 +1,16 @@
+[Figura descrita por modelo de visión: Anexo 4.4.A_seia.pdf, página 35]
+TIPO: dos paneles gráficos en una página: gráfico de líneas (Fig. 7.5) y gráfico de dispersión con línea de tendencia (Fig. 7.6). No es mapa, perfil/corte, serie de tiempo ni tabla en imagen.
+
+TÍTULO Y NÚMERO: cabecera “MODELO HIDROGEOLÓGICO CONCEPTUAL – PROYECTO CANDELARIA 2040”; “Figura 7.5 Distribución de la evaporación media mensual”; “Figura 7.6 Gradiente de evaporación media anual 1984-2016 (Arcadis, 2019a)”; fuentes impresas “Fuente: Arcadis (2019a)” bajo cada figura; pie de página “33” y “Enero 2020”. Logos “flo solutions” y “DHI”.
+
+EJES, ESCALAS Y UNIDADES:
+- Fig. 7.5: eje x = meses Ene–Dic, sin rótulo de unidad; eje y = “Evaporación [mm]”, ticks de 0 a 450 en pasos de 50 (0, 50, 100, 150, 200, 250, 300, 350, 400, 450). Una sola escala vertical para todos los puntos/líneas.
+- Fig. 7.6: eje x = “Altitud [msnm]”, ticks 0, 200, 400, 600, 800, 1.000, 1.200, 1.400, 1.600, 1.800; eje y = “Evaporación [mm]”, ticks 0, 500, 1.000, 1.500, 2.000, 2.500, 3.000, 3.500, 4.000, 4.500. Escalas distintas entre paneles: Fig. 7.5 mensual (hasta ~390 mm) vs Fig. 7.6 anual (hasta ~3.850 mm).
+
+LEYENDA Y SÍMBOLOS: Fig. 7.5 usa cinco líneas con marcadores: azul = Iglesia Colorada; naranja = Lautaro Embalse; gris = Los Loros; verde = Mina El Bronce; rojo = Copiapó. Fig. 7.6 usa puntos azules etiquetados y una línea de tendencia punteada gris/azul; caja con ecuación “y = 2,0315x + 693,62” y “R² = 0,9838”.
+
+VALORES LEGIBLES:
+- Fig. 7.5 (aprox., por lectura de grid): Iglesia Colorada: Ene ~390, Feb ~345, Mar ~345, Abr ~295, May ~270, Jun ~255, Jul ~245, Ago ~285, Sep ~300, Oct ~345, Nov ~365, Dic ~390 mm. Lautaro Embalse: Ene ~320, Feb ~280, Mar ~272, Abr ~212, May ~182, Jun ~162, Jul ~162, Ago ~203, Sep ~215, Oct ~255, Nov ~275, Dic ~308 mm. Los Loros: Ene ~345, Feb ~280, Mar ~260, Abr ~188, May ~155, Jun ~125, Jul ~145, Ago ~178, Sep ~225, Oct ~255, Nov ~275, Dic ~310 mm. Mina El Bronce: Ene ~260, Feb ~222, Mar ~205, Abr ~155, May ~120, Jun ~105, Jul ~110, Ago ~133, Sep ~165, Oct ~205, Nov ~220, Dic ~238 mm. Copiapó: Ene ~212, Feb ~188, Mar ~140, Abr ~106, May ~82, Jun ~75, Jul ~62, Ago ~95, Sep ~95, Oct ~103, Nov ~143, Dic ~135 mm.
+- Fig. 7.6: Copiapó ~ (380 msnm, 1.500 mm); Mina El Bronce ~ (760 msnm, 2.150 mm); Los Loros ~ (930 msnm, 2.800 mm); Lautaro Embalse ~ (1.120 msnm, 2.820 mm); Iglesia Colorada ~ (1.560 msnm, 3.850 mm). Ecuación de tendencia impresa: y = 2,0315x + 693,62; R² = 0,9838.
+
+ANOMALÍAS: separadores decimales/miles mezclados: ticks y etiquetas usan punto (p. ej. 1.800, 4.500) mientras la ecuación usa comas (2,0315; 693,62; 0,9838). La Fig. 7.6 no indica unidades para la pendiente ni para la ordenada; no hay línea de referencia, límite normativo o umbral de evaporación en ninguno de los paneles. Fig. 7.5 no muestra valores numéricos exactos, solo grid; los datos son aproximados. Fig. 7.6 tiene etiquetas de puntos muy cercanas (Los Loros/Lautaro Embalse) y sin barras de error; el rango anual (~3.850 mm) es distinto del mensual (~390 mm) y no se declara explícitamente la conversión mensual/anual. No se observan coordenadas geográficas ni fechas por punto más allá del título “1984-2016” y el pie “Enero 2020”.

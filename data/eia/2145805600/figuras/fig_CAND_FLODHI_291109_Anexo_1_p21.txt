@@ -1,0 +1,32 @@
+[Figura descrita por modelo de visión: CAND_FLODHI_291109_Anexo_1.pdf, página 21]
+TIPO: tabla en imagen con gráfico de barras asociado (dos paneles de resultados de ensayo)
+
+TÍTULO Y NÚMERO: “Figura 4.8 Resultados ensayo tramo 145 m - 150 m” y “Figura 4.9 Resultados ensayo tramo 135 m - 140 m”. Cabecera: “MODELO HIDROGEOLÓGICO CONCEPTUAL - DISTRITO CANDELARIA”; página 20, Noviembre 2019; logo “flq solutions”.
+
+EJES, ESCALAS Y UNIDADES:
+- Cada figura combina una tabla izquierda y un gráfico derecho titulado “GRAFICO DE PATRON DE RESULTADOS PARA LA SELECCIÓN DE UNIDADES LUGEON”.
+- Tabla: columnas de tiempo “EN MINUTO” 0 a 10; “LECTURA CAUDAL.”; “q (l)”; cabeceras rojas “P_w =” con valores 5,00 / 7,50 / 10,00 / 7,50 / 5,00 Bars. Filas inferiores: “q t (l)”, “G (l/min)”, “Q (l/min/m)”, “Δp (bars)”, “P_w (bars)”, “K (m/sec)”, “U L”.
+- Gráfico derecho: eje vertical “ETAPA” con etapas 1–5; eje horizontal “U.L.”. Fig. 4.8: escala aproximada de 0,00 a 0,03, con etiquetas que parecen repetirse al final (“0,03”/“0,03”). Fig. 4.9: escala horizontal más ancha, etiquetas visibles alrededor de 0,00–0,07, con una marca que parece “0,08” antes de “0,07”; no hay rótulos numéricos sobre las barras. Los dos gráficos no usan la misma escala horizontal.
+
+LEYENDA Y SÍMBOLOS:
+- P_w en rojo, en Bars; q en litros; G en l/min; Q en l/min/m; Δp en bars; K en m/sec en tabla y “m/día” en el texto derecho; “U L” en rojo; “UNIDAD LUGEON SELECCIONADA” y “k (PERMEABILIDAD)” en texto derecho.
+- Barras azules horizontales por etapa; sin leyenda de colores ni rótulos de datos.
+
+VALORES LEGIBLES:
+Fig. 4.8 (tramo 145 m–150 m):
+- Lecturas/caudales por columna: col. 1 P_w=5,00: 883,0 en t=0 y 884,0 de t=1 a t=10, q=1,00 en t=1 y 0,00 resto; col. 2 P_w=7,50: 885,0–887,0, q=1,00 en t=8 y t=10 (aprox. lectura 886,0/887,0); col. 3 P_w=10,00: 887,0, q=0,00; col. 4 P_w=7,50: 887,0–888,0, q=1,00 en t=4 y t=10; col. 5 P_w=5,00: 888,0–890,0, q=1,00 en t=1 y t=9.
+- Totales legibles: q t(l): 1,00 | 2,00 | 0,00 | 1,00 | 2,00; G(l/min): 0,10 | 0,20 | 0,00 | 0,10 | 0,20; Q(l/min/m): 0,02 | 0,04 | 0,00 | 0,02 | 0,04; P_w(bars): 16,36 | 18,86 | 21,36 | 18,86 | 16,36; K(m/sec): 1,4E-09 | 2,4E-09 | 0,0E+00 | 1,2E-09 | 2,8E-09; U L: 0,01 | 0,02 | 0,00 | 0,01 | 0,02.
+- Texto derecho: UNIDAD LUGEON SELECCIONADA: 0,01 U L; k (PERMEABILIDAD): 1,5E-04 m/día.
+
+Fig. 4.9 (tramo 135 m–140 m):
+- Lecturas/caudales: col. 1 P_w=5,00: 15,0, q=0,00; col. 2 P_w=7,50: 20,0, q=0,00; col. 3 P_w=10,00: 27,0 en t=0 y 33,0 desde t=1, q=6,00 en t=1 y 0,00 resto; col. 4 P_w=7,50: 34,0/35,0/36,0/37,0/38,0/39,0/40,0, con q=1,00 en varias etapas (t=2, t=4, t=6, t=7, t=8 y t=10 aproximadamente) y 0,00 en otras; col. 5 P_w=5,00: 41,0, q=0,00.
+- Totales legibles: q t(l): 0,00 | 0,00 | 6,00 | 6,00 | 0,00; G(l/min): 0,00 | 0,00 | 0,60 | 0,60 | 0,00; Q(l/min/m): 0,00 | 0,00 | 0,12 | 0,12 | 0,00; P_w(bars): 16,36 | 18,86 | 21,36 | 18,86 | 16,36; K(m/sec): 0,0E+00 | 0,0E+00 | 6,5E-09 | 7,3E-09 | 0,0E+00; U L: 0,00 | 0,00 | 0,06 | 0,06 | 0,00.
+- Texto derecho: UNIDAD LUGEON SELECCIONADA: 0,02 U L; k (PERMEABILIDAD): 2,7E-04 m/día.
+
+ANOMALÍAS:
+- Escalas horizontales de los gráficos distintos entre Fig. 4.8 y Fig. 4.9; etiquetas de ticks poco claras/inconsistentes (repetición aparente de 0,03 en Fig. 4.8; marca aparente “0,08” antes de “0,07” en Fig. 4.9).
+- Unidades de permeabilidad no calzan: tabla usa “K (m/sec)” mientras el texto derecho reporta “m/día”; no se muestra conversión.
+- Fila “Δp (bars)” no es plenamente legible/consistente en ambas tablas; no se deben asumir valores.
+- Barras sin etiquetas numéricas ni datos exactos; no se puede verificar longitud por etapa.
+- No hay norma, límite de referencia, coordenadas, fechas de ensayo ni unidades de campo adicionales; “LUGEON”/“U L” no están definidos en la página.
+- Título de cabecera habla de modelo hidrogeológico conceptual, pero contenido son resultados de ensayo; no se explican método, equipo ni ubicación.

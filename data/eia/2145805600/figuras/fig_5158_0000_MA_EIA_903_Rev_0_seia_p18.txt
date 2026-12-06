@@ -1,0 +1,34 @@
+[Figura descrita por modelo de visión: 5158-0000-MA-EIA-903_Rev. 0_seia.pdf, página 18]
+TIPO: mapa temático/cartográfico con tabla de distancias e inset de ubicación (no es gráfico de datos).
+
+TÍTULO Y NÚMERO: “Figura 2.2-4: Distancia del Depósito de Estéril Sur - Sur, respecto de las localidades y rutas más cercanas.” Encabezado de página: “5158 EIA OPTIMIZACIÓN Y CONTINUIDAD OPERACIONAL MINERA CANDELARIA”. Pie de figura: “Fuente: Arcadis, 2020.”
+
+EJES, ESCALAS Y UNIDADES:
+- Mapa principal: coordenadas UTM en metros; eje X superior con marcas visibles 367.500, 370.000, 372.500 y 375.000; eje Y derecho con marcas visibles 6.955.000 (arriba) y 6.952.500 (medio). Escala gráfica: 0, 1.250 y 2.500 m. Nota: “Datum: WGS84, Huso 19S”; “Imagen Base: Imagery Arcgis 10.5”. Flecha de norte visible.
+- Inset “UBICACIÓN”: sin ejes ni escala legibles.
+- Tabla “Distancias (km)”: sin ejes; unidades km.
+- No hay paneles con escalas distintas en el sentido de gráficos de series; la tabla y el mapa usan km, el mapa usa metros para coordenadas y barra de escala.
+
+LEYENDA Y SÍMBOLOS:
+- Azul rayado: “Depósito de Estériles Sur Sur”.
+- Gris: “Caso Base”.
+- Verde cuadrado: “Sector”.
+- Flecha naranja doble: “Distancias”.
+- Cian: “Hidrografía”.
+- Logos: ARCADIS y “minera Candelaria” / “a subsidiary of hundin mining” (texto parcialmente pequeño).
+
+VALORES LEGIBLES:
+- Tabla: “Depósito de Estériles Sur Sur-Nantoco” 6,9 km; “Depósito de Estériles Sur Sur-Quebrada de Nantoco” 1,9 km; “Depósito de Estériles Sur Sur-Modificación Ruta C-397” 3,0 km.
+- Mapa: líneas naranja etiquetadas “6,9 km” hacia Nantoco, “1,9 km” hacia Quebrada de Nantoco y “3 km” hacia Modificación Ruta C-397.
+- Etiquetas visibles: “Nantoco”, “Quebrada de Nantoco”, “Modificación Ruta C-397”, “Depósito de Estériles Sur Sur”; hidrografía con nombres parcialmente legibles (p. ej. Quebrada de Nantoco y otro nombre al pie derecho no totalmente legible).
+- Coordenadas/datum/huso: WGS84, Huso 19S; UTM en metros; escala 0–2.500 m.
+- Texto bajo la figura (fuera del mapa): “2.3 c) Cronograma de construcción…”, “2.3.1 c.1 Fecha estimada…”, y párrafo que menciona inicio de operación de ambos depósitos en 2022; página 17.
+
+ANOMALÍAS:
+- Inconsistencia terminológica: título dice “Depósito de Estéril Sur - Sur” (singular) mientras tabla/leyenda/mapa dicen “Depósito de Estériles Sur Sur” (plural).
+- El mapa muestra distancias de 6,9 km y 3 km, pero la barra de escala solo llega a 2.500 m; no es error per se, pero la escala gráfica no abarca la distancia mayor.
+- Eje Y derecho tiene solo dos marcas legibles; eje X superior tiene cuatro marcas; no se aprecia rótulo de eje por separado más allá de “Coordenadas UTM en metros”.
+- El texto vertical a la izquierda del mapa parece ruta de archivo/metadatos y es ilegible; no debe usarse como dato.
+- No se observan unidades de concentración, normas ni límites de referencia; no hay valores ambientales de calidad de aire/agua/suelo.
+- La tabla y las etiquetas del mapa coinciden en 6,9/1,9/3,0 km; sin embargo, el título y el encabezado de página no presentan un número de figura/norma de referencia coherente con el texto posterior (figura 2.2-4 frente a sección 2.3).
+- No se inventan valores no legibles; algunos nombres de hidrografía y texto de logos son parcialmente ilegibles.

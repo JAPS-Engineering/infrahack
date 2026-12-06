@@ -1,0 +1,19 @@
+[Figura descrita por modelo de visión: 3.9 Calidad de Agua_0_seia.pdf, página 27]
+TIPO: otro (figura multipanel: boxplots/variación espacial, tabla resumen y dispersión/serie temporal)
+TÍTULO Y NÚMERO: Figura 3.9.13: Variación Espacial y Temporal del Hierro en Sector Quebrada de Nantoco. Encabezado de página: “5158 EIA OPTIMIZACIÓN Y CONTINUIDAD OPERACIONAL MINERA CANDELARIA”; sección “i. Hierro”; fuente visible: “Elaboración HIDROMAS 2019”; página 27.
+EJES, ESCALAS Y UNIDADES:
+- Panel a) “Variación Espacial”: eje y “Hierro Total (mg/L)”, ticks visibles 0, 2 y 4; eje x categórico con 4 clases: Pozo B1, WM4, WM16, WM15. Escala lineal aparente; sin unidades de x.
+- Panel b) “Tabla Resumen”: tabla, no ejes; columnas ID, MIN (mg/L), P25 (mg/L), P50 (mg/L), P75 (mg/L), MAX (mg/L).
+- Panel c) “Variación Temporal”: eje y “Hierro Total (mg/L)”, ticks visibles 0, 1, 2, 3, 4 y 5; eje x “Fecha de Muestreo”, ticks visibles 2013, 2014, 2015, 2016, 2017, 2018 y 2019; escala temporal lineal. Hay una línea vertical discontinua azul con rótulo rotado “RCA 13/2015” alrededor de 2015.
+- Los paneles a y c usan la misma unidad (mg/L) pero no necesariamente la misma escala visual; el panel a muestra ticks 0/2/4 y el panel c ticks 0–5.
+LEYENDA Y SÍMBOLOS: “Simbología Temporal”: Pozo B1 = círculo azul; WM4 = triángulo verde claro; WM15 = cuadrado naranja; WM16 = rombo marrón. En panel a los boxplots usan cajas grises con marcadores azules/cuadrados y bigotes; en panel c los puntos siguen la simbología temporal.
+VALORES LEGIBLES:
+- Tabla resumen (ID; MIN; P25; P50; P75; MAX): Pozo B1: 0,03; 0,13; 0,28; 0,69; 0,89 mg/L. WM4: 0,07; 0,24; 0,42; 1,27; 5,49 mg/L. WM15: 0,02; 0,06; 0,12; 0,24; 1,80 mg/L. WM16: 0,03; 0,06; 0,11; 1,20; 2,04 mg/L.
+- Panel a: WM4 es el grupo con mayor dispersión y whisker superior por encima de 4 mg/L, coherente con MAX 5,49; WM16 tiene caja/whisker alrededor de ~1–2 mg/L; WM15 baja, con whisker cercano a ~1,8; Pozo B1 bajo, aproximadamente 0–0,9 mg/L.
+- Panel c: WM4 (triángulos verdes) incluye puntos altos, por encima de 5 mg/L hacia 2014 y cerca de 2015/2016, y otros puntos entre ~1 y ~2,2 mg/L; WM15 (cuadrados naranjas) mayormente bajos, con un punto cercano a ~1,8 mg/L hacia 2017; WM16 (rombos marrones) con puntos alrededor de ~1,2–1,3 mg/L en 2013/2014, ~2,0 mg/L hacia 2017 y ~1,1 mg/L hacia 2018; Pozo B1 (círculos azules) bajo, mayormente ~0,1–0,7 mg/L.
+ANOMALÍAS:
+- Orden inconsistente de categorías: panel a muestra Pozo B1, WM4, WM16, WM15; tabla muestra Pozo B1, WM4, WM15, WM16.
+- La línea vertical “RCA 13/2015” aparece en panel c pero no está explicada en la leyenda ni en el texto visible.
+- No se observa norma, límite de referencia o umbral de hierro en ninguno de los paneles.
+- No todos los puntos del panel c son legibles individualmente por solapamiento/densidad; valores exactos de cada muestra no deben inferirse.
+- El eje x del panel a no tiene rótulo propio más allá de las categorías; el panel c no muestra fechas exactas de muestreo, solo años.

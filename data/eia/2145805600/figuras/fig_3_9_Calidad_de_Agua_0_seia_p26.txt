@@ -1,0 +1,31 @@
+[Figura descrita por modelo de visión: 3.9 Calidad de Agua_0_seia.pdf, página 26]
+TIPO: otro — figura multipanel con diagramas de caja (variación espacial), tabla resumen y gráfico de dispersión temporal.
+
+TÍTULO Y NÚMERO: “Figura 3.9.12: Variación Espacial y Temporal del Nitrato en Sector Quebrada de Nantoco”. Encabezado de página: “5158 EIA OPTIMIZACIÓN Y CONTINUIDAD OPERACIONAL MINERA CANDELARIA”; sección “h. Nitrato”; fuente visible: “Elaboración HIDROMAS 2019”; página 26.
+
+EJES, ESCALAS Y UNIDADES:
+- Panel a) “Variación Espacial”: eje y “Nitrato (mg/L)”, marcas legibles 0, 50 y 100; eje x sin rótulo, categorías Pozo B1, WM4, WM16 y WM15. Escala común para las cuatro cajas.
+- Panel b) “Tabla Resumen”: tabla, no ejes; columnas ID, MIN (mg/L), P25 (mg/L), P50 (mg/L), P75 (mg/L), MAX (mg/L).
+- Panel c) “Variación Temporal”: eje y “Nitrato (mg/L)”, marcas legibles 0, 50 y 100; eje x “Fecha de Muestreo”, marcas 2013–2019. Misma unidad mg/L que panel a), pero es un panel distinto con dispersión temporal.
+- Línea vertical discontinua azul en panel c) con etiqueta rotada “RCA 133/2015”, aproximadamente entre 2015 y 2016.
+
+LEYENDA Y SÍMBOLOS:
+- Simbología Temporal: Pozo B1 = círculo azul; WM4 = triángulo verde claro; WM15 = cuadrado naranja; WM16 = rombo marrón.
+- Panel a): cajas grises con puntos/marcadores y bigotes; sin leyenda adicional para los estadísticos.
+- Panel b): tabla con estadísticos MIN, P25, P50, P75 y MAX.
+
+VALORES LEGIBLES:
+- Tabla resumen (mg/L):
+  - Pozo B1: MIN 0,5; P25 3,7; P50 13,6; P75 23,0; MAX 24,6
+  - WM4: MIN 0,203; P25 0,5; P50 9,6; P75 12,6; MAX 43,6
+  - WM15: MIN 15,841; P25 46,7; P50 72,4; P75 76,2; MAX 102,2
+  - WM16: MIN 0,046; P25 4,4; P50 23,7; P75 35,9; MAX 125,6
+- Panel c): puntos dispersos por año; no todos son legibles con precisión. Se aprecia Pozo B1 solo hacia 2013–2014, muy bajo (cerca de 0 a ~25 mg/L); WM4 mayormente bajo, con algunos puntos alrededor de ~40–45 mg/L en 2014 y valores bajos posteriores; WM15 principalmente desde 2016 en adelante, con varios puntos altos (~50–100 mg/L) y algunos bajos hacia 2019; WM16 con puntos dispersos, incluidos valores altos hacia 2013–2014 (uno cerca de ~130 mg/L) y valores bajos/intermedios posteriores.
+- Texto narrativo: menciona que WM15 y WM16 destacan por mayores amplitudes; WM15 presenta mediana más alta, 72,4 mg/L; WM16 muestra tendencia general de descenso; WM4 estable con alta variabilidad; WM15 estable en torno a la mediana.
+
+ANOMALÍAS:
+- Orden de categorías distinto: panel a) muestra Pozo B1, WM4, WM16, WM15; tabla b) lista Pozo B1, WM4, WM15, WM16. Los IDs coinciden, pero el orden visual no es el mismo.
+- No hay línea de norma ni límite de referencia de nitrato; la única marca vertical es “RCA 133/2015”, que no es una concentración de referencia.
+- Ejes y conteo: marcas y unidades parecen consistentes en mg/L, pero el eje y no muestra cota superior ni límite superior explícito; los puntos del panel c) no permiten leer valores exactos individuales.
+- Texto y tabla son compatibles en mediana de WM15 (72,4 mg/L), pero el panel a) no permite verificar con precisión todos los bigotes/puntos sin los datos tabulados.
+- No se observan fechas fuera de rango, pero la lectura exacta de cada punto temporal no es confiable a partir de la imagen.

@@ -1,0 +1,13 @@
+[Figura descrita por modelo de visión: Anexo 4.5_seia.pdf, página 16]
+TIPO: gráfico de probabilidad de no-excedencia (curva tipo CDF) y tabla en imagen; página mixta de texto, figura y tabla.
+TÍTULO Y NÚMERO: Figura 3-7: “curvas de probabilidad de no excedencia de H_m0 para todos los meses de invierno (azul) y mes seleccionado (rojo)”; Tabla 3-1: “resumen de casos modelados”. En la figura aparece también un nombre de archivo en gris claro: “DCA_SW_Dilution_Period_Selection.ipynb” (legible, aunque pequeño).
+EJES, ESCALAS Y UNIDADES:
+- Figura 3-7: eje x “Hm0 [m]”, ticks visibles 0, 1, 2, 3, 4, 5; eje y “Probabilidad de no-excedencia”, ticks 0.0, 0.2, 0.4, 0.6, 0.8, 1.0; sin unidades en y (probabilidad adimensional). Un solo panel, sin escalas distintas por panel.
+- Tabla 3-1: no tiene ejes; columnas de unidades: Temperatura [°C], Salinidad [PSU], Temperatura [°C], Salinidad [PSU].
+LEYENDA Y SÍMBOLOS: línea negra continua “Invierno promedio”; línea roja discontinua “Mejor ajuste: 7-1980”; curvas azul/lavanda claras “Resto de los años”. En la tabla, encabezados agrupados: “Efluente” (Temperatura [°C], Salinidad [PSU]) y “Ambiente” (Temperatura [°C], Salinidad [PSU]).
+VALORES LEGIBLES:
+- Figura: curvas monótonas crecientes de probabilidad de no-excedencia; el conjunto lavanda se dispersa alrededor de la curva negra/roja; la curva roja discontinua se solapa estrechamente con la negra; todas tienden a ~0.0 cerca del extremo izquierdo (alrededor de Hm0 ≈ 0.8–1.0 m) y a ~1.0 hacia Hm0 ≈ 3.5–4.0 m. No hay puntos de datos ni cotas numéricas adicionales legibles.
+- Tabla 3-1:
+  - Verano | Marzo 2010 | Efluente: 16.0 °C, 60.0 PSU | Ambiente: 16.0 °C, 34.5 PSU
+  - Invierno | Julio 1980 | Efluente: 13.5 °C, 60.0 PSU | Ambiente: 13.5 °C, 34.8 PSU
+ANOMALÍAS: el pie de figura dice “azul” para los meses de invierno y “rojo” para el mes seleccionado, pero la curva negra “Invierno promedio” también está presente y el mejor ajuste es rojo discontinuo, no una única curva roja; el nombre de archivo en la figura no corresponde claramente a un rótulo de eje. No se aprecian líneas de referencia, límites normativos ni umbrales de calidad. Las unidades de la tabla son consistentes entre columnas (°C y PSU), pero no se indica fuente de datos ni incertidumbre. El texto menciona “Figura 3-8” y “Tabla 2-1”/“Tabla 3-1” fuera de esta página, sin que esa información sea verificable aquí. No se observan coordenadas ni fechas inconsistentes dentro de la tabla; los periodos (Marzo 2010 y Julio 1980) coinciden con los escenarios Verano/Invierno.

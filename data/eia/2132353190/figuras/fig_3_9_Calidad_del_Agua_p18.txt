@@ -1,0 +1,27 @@
+[Figura descrita por modelo de visión: 3.9 Calidad del Agua.pdf, página 18]
+TIPO: serie de tiempo (gráfico de evolución temporal), con texto acompañante; la página incluye además texto de Mn sin figura propia.
+
+TÍTULO Y NÚMERO: «Figura 3.9-15: Gráfico de evolución de Fe.» (sección «Fe»; página 18 de 35, «3.9 - Línea de Base Calidad de Agua Subterránea», Marzo, 2017).
+
+EJES, ESCALAS Y UNIDADES:
+- Eje Y: «Fe (mg/l)», escala logarítmica, con marcas legibles 0,001; 0,010; 0,100; 1,000; 10,000; 100,000; 1000,000; 10000,000.
+- Eje X: «Time», fechas rotadas en diagonal, aproximadamente de 01-95 a 01-16 (etiquetas legibles: 01-95, 01-96, 01-97, 01-98, 01-99, 01-00, 01-01, 01-02, 01-03, 01-04, 01-05, 01-06, 01-07, 01-08, 01-09, 01-10, 01-11, 01-12, 01-13, 01-14, 01-15, 01-16).
+- Un solo panel gráfico; no hay paneles múltiples ni escalas distintas entre ellos.
+
+LEYENDA Y SÍMBOLOS:
+- WB1: línea roja con triángulos rellenos.
+- WB2: línea azul con rombos rellenos.
+- «Not Detected»: triángulo rojo sin relleno.
+- Líneas verticales amarillas con rótulos romanos: I) Inicio operación 2500 tpd (1996); II) Paralización operación (1998); III) Reinicio operación (2004); IV) Operación 4000 tpd (2005). Fuente: ARCADIS, 2017.
+
+VALORES LEGIBLES:
+- Del texto: Fe en WB1 varía entre <0,03 y 2.244 mg/l (promedio 67 mg/l); Fe en WB2 varía entre <0,01 y 280 mg/l (promedio 2,46 mg/l).
+- Del gráfico: se aprecian dos series temporales (WB1 en rojo y WB2 en azul) con picos altos hacia 1995–1997 (WB1 por encima de 1000,000 mg/l), descenso hacia 1998–2002, valores mayormente entre ~0,1 y ~10 mg/l desde ~2004, y un repunte hacia 2013–2014 (WB1 hasta el orden de 10.000 mg/l). Los puntos individuales no son legibles con precisión numérica.
+- Texto de Mn (sin figura en esta página): WB1 entre LD y 55 mg/l (promedio 1,6 mg/l); WB2 entre LD y 2,73 mg/l (promedio 0,07 mg/l); LD = 0,01 mg/l.
+
+ANOMALÍAS:
+- El eje Y del gráfico llega hasta 10000,000 mg/l, muy por encima del máximo citado en el texto para Fe (2.244 mg/l en WB1 y 280 mg/l en WB2), lo que indica una escala del eje no ajustada a los datos citados.
+- El promedio de WB1 citado (67 mg/l) es coherente con el rango pero no se verifica visualmente con los puntos del gráfico, que muestran valores muy dispersos.
+- No se aprecia norma, límite de referencia o LD explícito en el gráfico (solo «Not Detected» como símbolo).
+- La sección Mn aparece solo como texto; no hay Figura 3.9-16 en esta página, aunque el texto la cita.
+- No se observan coordenadas ni fechas que no calcen con el texto; las líneas verticales (I–IV) corresponden a 1996, 1998, 2004 y 2005, compatibles con el texto.

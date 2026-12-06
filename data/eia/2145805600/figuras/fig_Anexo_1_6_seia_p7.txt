@@ -1,0 +1,25 @@
+[Figura descrita por modelo de visión: Anexo 1.6_seia.pdf, página 7]
+TIPO: dos gráficos de líneas/curvas (perfil hidráulico y curvas de demanda del sistema); no es un mapa ni un diagrama de Piper/Stiff.
+
+TÍTULO Y NÚMERO: encabezado rojo “Memorándum Técnico Verificación Acueducto CCMC”; “Figura 2: Gradiente hidráulico 496 l/s, calibrado para datos operacionales” y “Figura 3: Curvas del sistema, obtenidas con datos operacionales”. Pie de página: “Rev. [0] / 11 octubre 19”, página “6”. Fuentes impresas: “Candelaria, 2019”.
+
+EJES, ESCALAS Y UNIDADES:
+- Figura 2: eje x “KP (km)”, marcas de 0.0 a 80.0 cada 5.0; eje y “Elevación (msnm)”, marcas de 0 a 700 cada 50. Una sola escala por panel, con rejilla densa.
+- Figura 3: eje x “Caudal (l/s)”, marcas de 0 a 700 cada 100; eje y “TDH [m]”, marcas de 0 a 1000 cada 100. Una sola escala por panel, con rejilla densa.
+- Los paneles usan magnitudes distintas (elevación msnm vs TDH m); no son ejes equivalentes.
+
+LEYENDA Y SÍMBOLOS:
+- Figura 2: línea marrón “Perfil”; línea morada “Presión (HGL)”; línea negra “Regresión lineal para mediciones (Q=496 l/s)”; línea verde “Carga Estática”; triángulos rojos “Cámaras”. También se ven puntos azules y puntos rojos pequeños no incluidos en la leyenda.
+- Figura 3: curva naranja “Curva de demanda medida (Rugosidad equivalente de 0,045 [mm])”; curva roja/marrón “Curva de demanda medida (Rugosidad equivalente de 0,01 [mm])”.
+
+VALORES LEGIBLES:
+- Figura 2: perfil marrón inicia bajo ~30–90 msnm en KP bajos, sube a ~120 msnm hacia KP 10–12, alcanza ~180 msnm cerca de KP 18–19, baja a ~130–140 msnm entre KP 25–40, y sube hasta ~340 msnm hacia KP 78. Línea verde “Carga Estática” aproximadamente horizontal en ~360 msnm. Línea morada/negra de presión/regresión desciende desde ~600 msnm en KP bajo hasta ~345–360 msnm en KP alto. Triángulos rojos (“Cámaras”) aprox.: (KP ~2–3, ~35–40 msnm), (KP ~18–19, ~180 msnm), (KP ~32–33, ~135 msnm), (KP ~69–70, ~290 msnm). Puntos rojos pequeños aprox.: (KP ~1–2, ~610 msnm), (KP ~18, ~535 msnm), (KP ~32, ~500 msnm), (KP ~69, ~380 msnm). Puntos azules aprox.: (KP ~1–2, ~370 msnm), (KP ~18, ~360 msnm), (KP ~33, ~340 msnm).
+- Figura 3: ambas curvas parten de TDH ~330 m a caudal 0 l/s y aumentan de forma convexa; la naranja llega a ~740 m cerca de 600 l/s y la roja/marrón a ~705–710 m cerca de 610 l/s.
+- Texto visible: “TDH de 588 mca” y “rugosidad equivalente de 0,01 mm”; mención de “flujo nominal de 570 l/s” desde Estación Punta Padrones.
+
+ANOMALÍAS:
+- En la Figura 2, los puntos azules y los puntos rojos pequeños no aparecen en la leyenda; solo se identifican triángulos rojos como “Cámaras”.
+- El texto menciona TDH de 588 mca, pero la Figura 3 muestra curvas que superan ese valor (hasta ~705–740 m) y no marca explícitamente 588 m; no se lee una línea de referencia para 588 m ni un límite normativo.
+- La rugosidad citada en texto (0,01 mm) coincide con una curva de la Figura 3, pero la otra curva usa 0,045 mm sin explicación adicional en la página.
+- Figura 2 usa “Elevación (msnm)” y Figura 3 usa “TDH [m]”; no deben compararse como la misma magnitud.
+- No se observa unidad de presión/HGL más allá de “msnm” ni una norma, límite de referencia o fuente numérica adicional; valores son aproximados por resolución de imagen.

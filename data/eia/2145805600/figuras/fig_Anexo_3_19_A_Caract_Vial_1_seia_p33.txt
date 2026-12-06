@@ -1,0 +1,18 @@
+[Figura descrita por modelo de visión: Anexo 3.19.A Caract Vial_1_seia.pdf, página 33]
+TIPO: gráfico de línea (figura titulada como “histograma”) más tablas en imagen
+
+TÍTULO Y NÚMERO: “Figura 5.2-13: Histograma de Flujos empalme de ruta C-397 con ruta SR (Veq/ hora)”; “Tabla 5.2-7: Periodización de flujo Empalme ruta C-397 con ruta SR (Veq/hora)”; “Tabla 5.2-8: Hora de mayor demanda Vehicular”. Encabezado de página: “5158 EIA OPTIMIZACIÓN Y CONTINUIDAD OPERACIONAL MINERA CANDELARIA”. Fuente en ambas figuras/tablas: “Ingeniar, 2019”.
+
+EJES, ESCALAS Y UNIDADES:
+- Figura 5.2-13: eje vertical “Flujo Vehicular (Veq/h)”, escala lineal de 0 a 450 en incrementos de 50 (0, 50, 100, 150, 200, 250, 300, 350, 400, 450). Eje horizontal “Hora”, marcas de 7:00 a 19:00 en pasos de 1 hora, rotadas; sin unidad explícita. La línea azul usa una sola escala vertical; no hay paneles múltiples ni escalas distintas.
+- Tabla 5.2-7: no tiene ejes; columnas “Hora” (dos columnas de hora, p. ej. 7:00 y 8:00) y “Vehículos Equivalentes”.
+- Tabla 5.2-8: no tiene ejes; columnas “Intersección” y “Hora Punta” con subcolumnas inicio/fin (“a”).
+
+LEYENDA Y SÍMBOLOS: no hay leyenda; una única línea azul en la figura, sin marcadores ni símbolos diferenciados. En tablas, el encabezado de “Hora”/“Hora Punta” está resaltado en naranja/marrón; no hay símbolos de referencia.
+
+VALORES LEGIBLES:
+- Figura 5.2-13 (aproximados, sin etiquetas de datos): inicia cerca de 400 Veq/h a las 7:00; baja a ~190 hacia 8:00; ~155–160 hacia 9:00; sube a ~240 hacia 10:00; ~205 hacia 11:00; pico local ~275–280 hacia 12:00; baja a ~190 hacia 13:00; ~175 hacia 14:00; ~195 hacia 15:00; ~220 hacia 16:00; pico local ~265–270 hacia 17:00; luego desciende a ~215 hacia 19:00.
+- Tabla 5.2-7: 7:00–8:00 = 399; 7:15–8:15 = 291; 7:30–8:30 = 227; 7:45–8:45 = 198; 8:00–9:00 = 191; 8:15–9:15 = 182; 8:30–9:30 = 170; 8:45–9:45 = 159.
+- Tabla 5.2-8: Ruta S/R (Centinela Blanco) con ruta C-364: 7:30 a 8:30; Ruta 5 con ruta C-358: 15:30 a 16:30; Ruta C-33 con ruta CH-31: 17:30 a 18:30; Ruta C-33 con ruta C-397: 7:30 a 8:30; Ruta 30 con ruta C-397: 16:15 a 17:15; Ruta C-397 con ruta SR: 07:00 a 8:00.
+
+ANOMALÍAS: el título dice “Histograma” pero el gráfico es una línea, no un histograma; unidades del título “Veq/ hora” vs eje “Veq/h” son equivalentes pero no idénticas en formato; el texto menciona “ruta RS” en una frase mientras que figura/tabla/tabla resumen usan “SR”; la figura muestra hasta 19:00 mientras la tabla 5.2-7 solo cubre 7:00–9:45; la tabla 5.2-8 usa formatos de hora mixtos (“07:00” vs “7:30”, “8:00” vs “8:30”); no hay norma, límite de referencia ni umbral de comparación; no hay etiquetas numéricas en los puntos de la línea; no hay coordenadas geográficas ni fechas de medición; página numerada “33”.
