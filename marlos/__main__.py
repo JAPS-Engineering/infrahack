@@ -2,11 +2,14 @@
 
   python -m marlos proyecto --seia 2149563100 [--no-ciego]       proyecto desde un expediente ya descargado
   python -m marlos proyecto --pdf a.pdf b.zip --nombre "Mina X" [--sector Mineria --region "Región de ..."]
+  python -m marlos revisar seia-2149563100 [--motor inkling|falso] [--organismos SAG DGA ...] [--tope-grupos N]
+  python -m marlos evaluar seia-2149563100 [CORRIDA]                   comparar con lo real (solo a ciegas)
 """
 import argparse
 import json
 
 from . import ingesta
+from .motores import MOTORES
 
 
 def main(argv=None):
@@ -21,7 +24,36 @@ def main(argv=None):
     p.add_argument("--no-ciego", action="store_true", help="con --seia: no ocultar oficios ni ICSARA reales")
     p.add_argument("--sector", default="")
     p.add_argument("--region", default="")
+    r = sub.add_parser("revisar", help="revisar un proyecto con agentes por organismo y generar el ICSARA")
+    r.add_argument("proyecto", help="id del proyecto (p. ej. seia-2149563100)")
+    r.add_argument("--motor", default="inkling", choices=MOTORES)
+    r.add_argument("--organismos", nargs="+", help="por defecto, los sugeridos")
+    r.add_argument("--tope-grupos", type=int, help="máximo de grupos por organismo (corridas de prueba)")
+    v = sub.add_parser("evaluar", help="comparar el oficio simulado de cada organismo con el real (a ciegas)")
+    v.add_argument("proyecto")
+    v.add_argument("corrida", nargs="?", help="por defecto, la última")
     a = ap.parse_args(argv)
+    if a.cmd == "evaluar":
+        from extraer_api import cargar_env
+
+        from . import SALIDA
+        from .evaluar import evaluar
+        cargar_env()
+        base = SALIDA / a.proyecto
+        info = json.loads((base / "proyecto.json").read_text(encoding="utf8"))
+        if not info.get("ciego"):
+            raise SystemExit("la evaluación solo aplica a proyectos creados a ciegas por id del SEIA")
+        carpeta = base / "corridas" / (a.corrida or sorted(p.name for p in (base / "corridas").iterdir())[-1])
+        print(json.dumps(evaluar(carpeta, info), ensure_ascii=False, indent=1))
+        return 0
+    if a.cmd == "revisar":
+        from extraer_api import cargar_env
+
+        from .corrida import ejecutar
+        cargar_env()
+        carpeta = ejecutar(a.proyecto, a.motor, a.organismos, a.tope_grupos)
+        print(json.dumps(json.loads((carpeta / "corrida.json").read_text(encoding="utf8")), ensure_ascii=False, indent=1))
+        return 0
     if a.cmd == "proyecto":
         meta = {k: v for k, v in (("sector", a.sector), ("region", a.region)) if v}
         base = ingesta.crear(seia_id=a.seia, archivos=a.pdf, nombre=a.nombre, ciego=not a.no_ciego, meta=meta)
