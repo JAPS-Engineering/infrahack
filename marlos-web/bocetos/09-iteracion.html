@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marlos, iteración de la evaluación</title>
+<link rel="stylesheet" href="marlos.css">
+<link rel="stylesheet" href="mapa.css">
+<script>if (location.search.includes('oscuro')) document.documentElement.dataset.tema = 'oscuro';</script>
+<style>
+  .app { grid-template-rows: 56px 1fr; }
+  .grafo-it { position: absolute; inset: 0; }
+  .grafo-it svg { width: 100%; height: 100%; display: block; }
+  .grafo-it text { font-family: var(--f-ui); }
+  .chip-m { background: var(--superficie); border: 1px solid var(--verificada); border-radius: var(--r-1); padding: 6px 10px; font-size: var(--t-s); color: var(--tinta-2); box-shadow: var(--sombra-1); }
+  .chip-m b { color: var(--verificada); font-family: var(--f-voz); font-size: 16px; margin-right: 4px; }
+  .leyenda-it { position: absolute; left: var(--e-4); bottom: var(--e-4); z-index: 2; display: flex; flex-wrap: wrap; gap: 6px 16px; max-width: calc(100% - 32px); background: color-mix(in srgb, var(--panel) 92%, transparent); border: 1px solid var(--linea); border-radius: var(--r-2); padding: 8px 12px; font-size: var(--t-xs); color: var(--tinta-2); }
+  .leyenda-it span { display: inline-flex; align-items: center; gap: 6px; }
+  .tira { display: none; }
+  @media (max-width: 720px) {
+    .app { grid-template-rows: 52px 1fr; }
+    .it-panel.mapa-p { position: absolute; left: 0; right: 0; top: 0; height: 318px; border-right: 0; border-bottom: 1px solid var(--linea); }
+    .tira { display: grid; position: absolute; left: 0; right: 0; top: 318px; height: 62px; grid-template-columns: 1fr auto; gap: 10px; align-items: center; padding: 0 16px; background: var(--superficie); border-bottom: 1px solid var(--linea); font-size: 13px; line-height: 1.3; }
+    .tira .quien { font-size: 11.5px; font-weight: 700; display: inline-flex; gap: 6px; align-items: center; }
+    .tira .quien i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+    .tira .btn { min-height: 44px; padding: 0 12px; }
+    .it-panel.grafo-p { position: absolute; left: 0; right: 0; top: 380px; bottom: 128px; }
+    .it-der { display: none; }
+    .linea-tiempo { position: fixed; left: 0; right: 0; bottom: 0; height: 128px; grid-template-columns: auto 1fr; grid-template-rows: auto auto; gap: 8px 12px; padding: 10px 16px 12px; align-content: center; }
+    .linea-tiempo .pista-t { grid-column: 1 / -1; grid-row: 1; }
+    .linea-tiempo .ctl { grid-row: 2; }
+    .linea-tiempo .lado { grid-row: 2; justify-self: end; }
+    .etapa .nom { font-size: 10.5px; }
+    .etapa .nom span { display: none; }
+    .etapa:not(.actual) .nom { visibility: hidden; }
+    .etapa.actual .nom { overflow: visible; }
+    .ayuda-t, .leyenda-it { display: none; }
+    .it-cab { top: 12px; left: 12px; right: 12px; }
+    .it-cab .titulo-p { padding: 4px 9px; font-size: 12px; }
+    .chip-m { padding: 4px 8px; font-size: 12px; }
+    .chip-m b { font-size: 14px; }
+  }
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="barra" id="barra">
+    <div class="acciones">
+      <span class="muestra ocultar-movil">Datos de Argos, mockup. Real: geometría y cifras. Simulado: ICSARA y respuestas</span>
+      <button class="btn ocultar-movil">Volver a la corrida</button>
+      <button class="btn fantasma solo-movil" aria-label="Más acciones" style="min-width:44px;padding:0">
+        <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="4" cy="10" r="1.8" fill="currentColor"/><circle cx="10" cy="10" r="1.8" fill="currentColor"/><circle cx="16" cy="10" r="1.8" fill="currentColor"/></svg></button>
+    </div>
+  </header>
+  <main class="it-cuerpo">
+    <section class="it-panel mapa-p" aria-label="Mapa de la iteración">
+      <div class="it-cab"><span class="titulo-p"><b>Mapa</b>Adenda 2, simulada</span><span class="chip-m" role="status"><b>31,1 m</b>de 30 exigidos</span></div>
+      <div class="mapa" id="mapa"></div>
+      <div class="escala solo-escritorio" aria-hidden="true" style="right:16px"><i id="barra-escala"></i>100 m</div>
+    </section>
+    <section class="it-panel grafo-p" aria-label="Grafo de la evaluación">
+      <div class="it-cab"><span class="titulo-p"><b>Grafo</b>24 nodos, 31 relaciones</span><span class="muestra solo-movil">Mockup de Argos</span></div>
+      <div class="grafo-it" id="grafo"></div>
+      <div class="leyenda-it" id="leyenda"></div>
+    </section>
+    <div class="tira" aria-live="polite"><div><span class="quien"><i style="background:var(--o-titular)"></i>Titular <span class="tenue" style="font-weight:400">simulado, 1:03</span></span><br>El tramo se mueve 17,4 m y queda a 31,1 m del bosque.</div><button class="btn">Bitácora</button></div>
+    <aside class="it-der" aria-label="Bitácora de la iteración">
+      <div class="bit-cab">
+        <div class="fila" style="display:flex;justify-content:space-between;align-items:baseline"><h2>Bitácora</h2><span class="tenue num" style="font-size:12px">23 de 30 eventos</span></div>
+        <div class="resumen-grav" style="display:flex;gap:14px;margin-top:8px;font-size:12px;color:var(--tinta-2)"><span><b style="color:var(--hallazgo)">4</b> observaciones abiertas</span><span><b style="color:var(--verificada)">6</b> resueltas</span><span>más reciente arriba</span></div>
+      </div>
+      <ul class="bit" id="bit"></ul>
+    </aside>
+    <div class="linea-tiempo" id="lt"></div>
+  </main>
+</div>
+<script src="grafo.js"></script><script src="datos-argos.js"></script><script src="mapa-argos.js"></script>
+<script>
+  const movil = matchMedia('(max-width: 720px)').matches;
+  document.getElementById('barra').insertAdjacentHTML('afterbegin',
+    `<a class="marca" href="#" aria-label="Marlos, inicio">${marcaSVG}<span class="palabra">Marlos</span></a>
+     <div class="proyecto" style="flex:1"><b>Iteración de la evaluación${movil ? '' : ', Tierras Raras Penco'}</b><span>Expediente 2161730166, del EIA a la RCA</span></div>`);
+
+  /* ---------- línea de tiempo: 6 etapas, 80 s (iteracion-mock.json de Argos) ---------- */
+  const ET = [['EIA', 0, 12], ['ICSARA 1', 12, 40], ['Adenda 1', 40, 52], ['ICSARA 2', 52, 60], ['Adenda 2', 60, 70], ['RCA', 70, 80]];
+  const T = 63.6, mmss = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+  document.getElementById('lt').innerHTML = `
+    <div class="ctl" style="display:flex;gap:12px;align-items:center">
+      <button class="reproducir" aria-label="Pausar (espacio)"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="2" width="3.6" height="12" fill="currentColor"/><rect x="9.4" y="2" width="3.6" height="12" fill="currentColor"/></svg></button>
+      <div class="velocidad" role="group" aria-label="Velocidad"><button aria-pressed="false">1x</button><button aria-pressed="true">2x</button><button aria-pressed="false">4x</button></div>
+    </div>
+    <div class="pista-t con-foco" role="slider" tabindex="0" aria-label="Etapa de la evaluación" aria-valuemin="0" aria-valuemax="80" aria-valuenow="${T}" aria-valuetext="Adenda 2, ${mmss(T)} de 1:20">
+      <div class="etapas">${ET.map(([n, a, b], i) => { const w = b - a, est = T >= b ? 'hecha' : T >= a ? 'actual' : '';
+        return `<button class="etapa ${est}" style="flex:${w} 1 0" tabindex="-1" aria-label="Ir a ${n}"><span class="tr">${est === 'actual' ? `<b style="width:${((T - a) / w * 100).toFixed(0)}%"></b>` : ''}</span><span class="nom">${n}</span></button>`; }).join('')}</div>
+      <span class="cabezal" style="left:${(T / 80 * 100).toFixed(2)}%"></span>
+    </div>
+    <div class="lado" style="display:flex;flex-direction:column;align-items:flex-end;gap:3px">
+      <span class="tiempo"><b>${mmss(T)}</b> de 1:20</span>
+      <span class="ayuda-t">Espacio pausa; flechas cambian de etapa</span>
+    </div>`;
+
+  /* ---------- bitácora ---------- */
+  const OC = { CONAF: 'var(--o-conaf)', DGA: 'var(--o-dga)', SEA: 'var(--o-sea)', Titular: 'var(--o-titular)', Verificador: 'var(--tinta-3)' };
+  const ok = t => `<span class="ok"><svg width="11" height="11" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5l2.6 2.5L10 3" fill="none" stroke="currentColor" stroke-width="2"/></svg>${t}</span>`;
+  const grav = g => `<span class="grav ${g}"><span class="barras"><b></b><b></b><b></b></span>${g[0].toUpperCase() + g.slice(1)}</span>`;
+  const B = [
+    ['g', 'Adenda 2', 'en curso'],
+    ['e', 66.5, 'Verificador', 'Vuelve a medir: cumple CONAF-01, 31,1 m sobre 30 m exigidos.', { sigue: 1 }],
+    ['e', 63, 'Titular', 'Adenda 2: el tramo de 247 m se mueve 17,4 m y queda a 31,1 m del bosque. No cruza cauces nuevos.', { actual: 1, sim: 1, res: ok('Resuelve N.º 9') }],
+    ['e', 60, 'Titular', 'Responde con la Adenda 2, que aplica la propuesta de Argos.', { sim: 1 }],
+    ['g', 'ICSARA 2', '3 eventos'],
+    ['e', 57.5, 'SEA', 'ICSARA 2 consolida 1 observación.', {}],
+    ['e', 56, 'DGA', 'No objeta los cauces de la Adenda 1.', { sim: 1 }],
+    ['e', 54, 'CONAF', 'Observa: el camino 10 queda a 14,1 m del rodal C159 del EIA; exige 30 m.', { obs: 'alta', n: 9, sim: 1, res: ok('Resuelta en Adenda 2') }],
+    ['g', 'Adenda 1', '6 eventos'],
+    ['e', 50.5, 'Titular', 'Adenda 1 ingresada.', {}],
+    ['e', 45, 'Titular', 'C159 se redibuja de 4,42 a 3,62 ha.', { sim: 1, res: ok('Resuelve N.º 7') + '<span style="color:var(--hallazgo);font-weight:700">Abre CONAF-02: sin parcelas nuevas</span>' }],
+    ['e', 43, 'Titular', 'Nuevo trazado: el camino 10 reemplaza a B, C y D.', { sim: 1, res: ok('Resuelve N.º 2') }],
+    ['p', 'ICSARA 1, 9 eventos; EIA, 23 eventos']
+  ];
+  document.getElementById('bit').innerHTML = B.map(r => {
+    if (r[0] === 'g') return `<li class="grupo"><span>${r[1]}</span><span style="font-weight:400;text-transform:none;letter-spacing:0">${r[2]}</span></li>`;
+    if (r[0] === 'p') return `<li class="plegado"><span>${r[1]}</span><button class="btn fantasma" style="min-height:28px;padding:0 6px;font-size:12px">Mostrar</button></li>`;
+    const [, t, org, tx, o] = r;
+    const cls = ['ev', o.obs ? 'obs' : '', o.actual ? 'actual' : '', o.sigue ? 'sigue' : ''].join(' ');
+    return `<li class="${cls}"${o.actual ? ' aria-current="true"' : ''}><span class="t">${mmss(t)}</span><div>
+      <span class="quien"><i style="background:${OC[org]}"></i>${org}${o.sim ? ' <small>simulado</small>' : ''}${o.obs ? ` ${grav(o.obs)} <span class="tenue" style="font-weight:400">N.º ${o.n}</span>` : ''}${o.sigue ? ' <small>sigue</small>' : ''}</span>
+      <p class="tx">${tx}</p>${o.res ? `<div class="res">${o.res}</div>` : ''}</div></li>`;
+  }).join('');
+
+  /* ---------- grafo de la evaluación (gramática de Marlos, posiciones fijas del boceto) ---------- */
+  const NS = 'http://www.w3.org/2000/svg';
+  const el = (t, a, p) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); if (p) p.appendChild(e); return e; };
+  const N = {
+    eia: [250, 250, 'doc', 'EIA', 16], cap1: [150, 165, 'anexo', 'Cap. 1 Descripción'], an52: [345, 160, 'anexo', 'An. 5-2 Flora'], carto: [250, 115, 'anexo', 'Cartografía An. 1-2'],
+    hidro: [400, 255, 'anexo', 'An. Hidrología'], pas149: [470, 560, 'anexo', 'PAS 149'],
+    ad1: [105, 330, 'doc', 'Adenda 1', 12], ad2: [185, 470, 'doc', 'Adenda 2', 12], ic1: [360, 335, 'doc', 'ICSARA 1', 10], ic2: [335, 430, 'doc', 'ICSARA 2', 10],
+    ley: [445, 105, 'norma', 'Ley 20.283'], aguas: [495, 190, 'norma', 'Código de Aguas'], ds82: [60, 235, 'norma', 'DS 82/2010'],
+    franja: [262, 560, 'comp', 'Franja de 30 m'], c10: [140, 600, 'obra', 'Camino 10'], cad: [55, 460, 'obra-r', 'Caminos A a D'],
+    c159: [318, 628, 'lb', 'Rodal C159'], c290: [45, 555, 'lb', 'Rodal C290'], cauces: [488, 300, 'agua', 'Cauces S1 y S2'],
+    CONAF: [300, 672, 'org', 'CONAF'], DGA: [495, 455, 'org', 'DGA'], SEA: [430, 395, 'org', 'SEA'], TIT: [60, 655, 'org', 'Tit.']
+  };
+  const A = [
+    ['eia', 'cap1', 'p'], ['eia', 'an52', 'p'], ['eia', 'carto', 'p'], ['eia', 'hidro', 'p'], ['eia', 'pas149', 'p'],
+    ['an52', 'ley', 'x'], ['cap1', 'ds82', 'x'], ['hidro', 'aguas', 'x'], ['cap1', 'franja', 'r'], ['carto', 'cad', 'r'], ['carto', 'c290', 'r'], ['carto', 'c159', 'r'],
+    ['ic1', 'eia', 'r'], ['ad1', 'ic1', 'r'], ['ic2', 'ad1', 'r'], ['ad2', 'ic2', 'r'], ['ad1', 'c10', 'r'], ['ad1', 'c159', 'r'], ['ad2', 'c10', 'r'],
+    ['franja', 'c159', 'x'], ['franja', 'c290', 'x'], ['hidro', 'cauces', 'r'],
+    ['SEA', 'ic1', 'a'], ['SEA', 'ic2', 'a'], ['TIT', 'ad1', 'a'], ['TIT', 'ad2', 'a'],
+    // observaciones: abiertas en bermellón, resueltas en verde verificada, la recién resuelta más gruesa
+    ['CONAF', 'franja', 'abierta', 'N.º 8'], ['CONAF', 'pas149', 'abierta', 'N.º 6'], ['DGA', 'hidro', 'abierta', 'N.º 5'],
+    ['CONAF', 'cad', 'resuelta'], ['DGA', 'cauces', 'resuelta'], ['CONAF', 'c10', 'ahora', 'N.º 9 resuelta']
+  ];
+  const ORGC = { CONAF: 'var(--o-conaf)', DGA: 'var(--o-dga)', SEA: 'var(--o-sea)', TIT: 'var(--o-titular)' };
+  const ESC = movil ? 1.3 : 1;
+  function grafo(cont, vb) {
+    cont.innerHTML = '';
+    const s = el('svg', { viewBox: vb, preserveAspectRatio: 'xMidYMid meet', role: 'img', 'aria-label': 'Grafo de la evaluación en la etapa Adenda 2' }, cont);
+    const defs = el('defs', {}, s);
+    const pb = el('pattern', { id: 'g-bosque', width: 4, height: 4, patternUnits: 'userSpaceOnUse' }, defs); el('rect', { width: 4, height: 4, fill: 'var(--m-bosque-fondo)' }, pb); el('circle', { cx: 2, cy: 2, r: .9, fill: 'var(--m-bosque)' }, pb);
+    const pr = el('pattern', { id: 'g-franja', width: 4, height: 4, patternUnits: 'userSpaceOnUse', patternTransform: 'rotate(45)' }, defs); el('rect', { width: 4, height: 4, fill: 'var(--superficie)' }, pr); el('line', { x1: 0, y1: 0, x2: 0, y2: 4, stroke: 'var(--tinta-2)', 'stroke-width': 1 }, pr);
+    const ga = el('g', {}, s), gn = el('g', {}, s), gl = el('g', {}, s);
+    const lab = (x, y, t, o) => { o = Object.assign({ tam: 11, peso: 600, color: 'var(--tinta)', ancla: 'start' }, o); o.tam *= ESC;
+      const e = el('text', { x, y, 'font-size': o.tam, 'font-weight': o.peso, fill: o.color, 'text-anchor': o.ancla, stroke: 'var(--lienzo)', 'stroke-width': 4, 'stroke-linejoin': 'round', 'paint-order': 'stroke' }, gl); e.textContent = t; };
+    A.forEach(([a, b, k, t]) => { const [x1, y1] = N[a], [x2, y2] = N[b];
+      if (k === 'p') el('line', { x1, y1, x2, y2, stroke: 'var(--tinta-3)', 'stroke-width': 1.1 }, ga);
+      if (k === 'r') { el('line', { x1, y1, x2, y2, stroke: 'var(--linea-fuerte)', 'stroke-width': 1, opacity: .7 }, ga); el('circle', { cx: x2 + (x1 - x2) * .0, cy: y2, r: 1.9, fill: 'var(--linea-fuerte)' }, ga); }
+      if (k === 'x') { const mx = (x1 + x2) / 2 + (y2 - y1) * .12, my = (y1 + y2) / 2 - (x2 - x1) * .12; el('path', { d: `M${x1} ${y1}Q${mx} ${my} ${x2} ${y2}`, fill: 'none', stroke: 'var(--linea-fuerte)', 'stroke-width': 1.3, 'stroke-dasharray': '1 4', 'stroke-linecap': 'round' }, ga); }
+      if (k === 'a') el('line', { x1, y1, x2, y2, stroke: ORGC[a], 'stroke-width': 1.2, opacity: .55 }, ga);
+      if (k === 'abierta' || k === 'resuelta' || k === 'ahora') {
+        const c = k === 'abierta' ? 'var(--hallazgo)' : 'var(--verificada)', w = k === 'ahora' ? 2.6 : 1.5;
+        el('line', { x1, y1, x2, y2, stroke: c, 'stroke-width': w, 'stroke-dasharray': k === 'resuelta' ? '5 3' : 'none' }, ga);
+        const mx = (x1 + x2) / 2, my = (y1 + y2) / 2;
+        if (k !== 'abierta') { el('circle', { cx: mx, cy: my, r: 6.5, fill: 'var(--superficie)', stroke: c, 'stroke-width': 1.4 }, gn); el('path', { d: `M${mx - 3} ${my}l2 2.2 4-4.4`, fill: 'none', stroke: c, 'stroke-width': 1.6 }, gn); }
+        else el('circle', { cx: mx, cy: my, r: 3.2, fill: c }, gn);
+        const fx = k === 'abierta' ? x1 + (x2 - x1) * .62 : mx, fy = k === 'abierta' ? y1 + (y2 - y1) * .62 : my;
+        if (t) lab(fx + 9, fy + 4, t, { color: c, peso: 700, tam: 10.5 });
+      } });
+    // nodo recién llegado: aros de entrada (estado estático del boceto)
+    [[22, .5], [30, .2]].forEach(([r, op]) => el('circle', { cx: N.ad2[0], cy: N.ad2[1], r, fill: 'none', stroke: 'var(--tinta)', 'stroke-width': 1, opacity: op }, gn));
+    Object.entries(N).forEach(([id, [x, y, tipo, t, r]]) => {
+      let lx = x + 13, an = 'start', ly = y + 4;
+      if (tipo === 'doc') { el('circle', { cx: x, cy: y, r, fill: 'var(--tinta)' }, gn); lx = x + r + 5; }
+      if (tipo === 'anexo') { el('rect', { x: x - 7, y: y - 7, width: 14, height: 14, rx: 2.5, fill: 'var(--superficie)', stroke: 'var(--tinta)', 'stroke-width': 1.5 }, gn); el('path', { d: `M${x - 3.5} ${y - 1.5}h7M${x - 3.5} ${y + 2}h4.5`, stroke: 'var(--tinta)', 'stroke-width': 1 }, gn); }
+      if (tipo === 'norma') { el('rect', { x: x - 5, y: y - 5, width: 10, height: 10, rx: 1, fill: 'var(--tinta-3)' }, gn); lx = x + 9; }
+      if (tipo === 'comp') { el('rect', { x: x - 14, y: y - 7, width: 28, height: 14, fill: 'url(#g-franja)', stroke: 'var(--tinta-2)', 'stroke-width': 1.2 }, gn); lx = x + 19; }
+      if (tipo === 'obra' || tipo === 'obra-r') { el('path', { d: `M${x} ${y - 9}l9 9-9 9-9-9z`, fill: tipo === 'obra' ? 'var(--tinta)' : 'var(--superficie)', stroke: tipo === 'obra' ? 'var(--tinta)' : 'var(--tinta-3)', 'stroke-width': 1.4, 'stroke-dasharray': tipo === 'obra-r' ? '3 2' : 'none' }, gn); if (tipo === 'obra-r') t += ' (reemplazados)'; }
+      if (tipo === 'lb') el('circle', { cx: x, cy: y, r: 9, fill: 'url(#g-bosque)', stroke: 'var(--m-bosque)', 'stroke-width': 1.4 }, gn);
+      if (tipo === 'agua') { el('circle', { cx: x, cy: y, r: 9, fill: 'var(--superficie)', stroke: 'var(--m-cauce)', 'stroke-width': 1.4 }, gn); el('path', { d: `M${x - 5} ${y + 2}c2-4 4 2 6-2s3-1 4-2`, fill: 'none', stroke: 'var(--m-cauce)', 'stroke-width': 1.4 }, gn); }
+      if (tipo === 'org') { el('circle', { cx: x, cy: y, r: 17, fill: ORGC[id], stroke: 'var(--anillo-burbuja)', 'stroke-width': 2 }, gn);
+        const e = el('text', { x, y: y + 4, 'text-anchor': 'middle', 'font-size': t.length > 4 ? 9.5 : 11, 'font-weight': 700, fill: '#fff' }, gn); e.textContent = t; return; }
+      if (x > 430) { an = 'end'; lx = x - (tipo === 'doc' ? r + 5 : 13); }
+      if (id === 'c10') { an = 'end'; lx = x - 13; ly = y + 4; }
+      if (id === 'cad') { an = 'start'; lx = x - 8; ly = y - 15; }
+      if (id === 'cauces') { an = 'end'; lx = x + 6; ly = y - 15; }
+      lab(lx, ly, t, { tam: tipo === 'doc' ? 12.5 : 11, peso: tipo === 'doc' ? 700 : 600, ancla: an, color: tipo === 'norma' ? 'var(--tinta-2)' : 'var(--tinta)' });
+    });
+    lab(N.ad2[0] + 18, N.ad2[1] + 20, 'recién ingresada', { tam: 10.5, peso: 500, color: 'var(--tinta-3)' });
+  }
+  const sw = (inner, w = 18) => `<svg width="${w}" height="14" viewBox="0 0 ${w} 14" aria-hidden="true">${inner}</svg>`;
+  document.getElementById('leyenda').innerHTML = [
+    [sw('<circle cx="9" cy="7" r="6" fill="var(--tinta)"/>'), 'Documento'], [sw('<rect x="3" y="1" width="12" height="12" rx="2" fill="var(--superficie)" stroke="var(--tinta)" stroke-width="1.4"/>'), 'Anexo u oficio'],
+    [sw('<path d="M9 1l6 6-6 6-6-6z" fill="var(--tinta)"/>'), 'Obra'], [sw('<circle cx="9" cy="7" r="6" fill="var(--m-bosque-fondo)" stroke="var(--m-bosque)" stroke-width="1.4"/>'), 'Línea de base'],
+    [sw('<rect x="3" y="3" width="12" height="8" fill="var(--tinta-3)"/>'), 'Norma'], [sw('<rect x="1" y="3" width="16" height="8" fill="none" stroke="var(--tinta-2)" stroke-width="1.2" stroke-dasharray="1.5 1.5"/>'), 'Compromiso'],
+    [sw('<line x1="1" y1="7" x2="25" y2="7" stroke="var(--hallazgo)" stroke-width="1.6"/>', 26), 'Observación abierta'], [sw('<line x1="1" y1="7" x2="25" y2="7" stroke="var(--verificada)" stroke-width="1.6" stroke-dasharray="5 3"/>', 26), 'Resuelta']
+  ].map(([s, t]) => `<span>${s}${t}</span>`).join('');
+
+  function pintar() {
+    const m = document.getElementById('mapa');
+    const r = dibujarMapa(m, { ver: 2, sel: 'c10', caja: 'tramo', compacto: true, minimo: movil, aria: 'Mapa con la propuesta aplicada: el camino 10 queda a 31,1 m del bosque', desplazar: movil ? [0, .08] : [0, .06] });
+    const e = document.getElementById('barra-escala'); if (e) e.style.width = (100 * r.k).toFixed(0) + 'px';
+    grafo(document.getElementById('grafo'), movil ? '0 400 520 300' : '0 60 530 650');
+  }
+  document.fonts.ready.then(pintar);
+</script>
+</body>
+</html>

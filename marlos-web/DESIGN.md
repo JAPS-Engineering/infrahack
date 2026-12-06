@@ -408,3 +408,202 @@ No hay kit; estas piezas se crean desde los tokens:
 
 Pruebas visuales mínimas al implementar: las nueve láminas en 1440 y 390 lado a lado con estas capturas, Tab completo
 con foco visible, modo oscuro, reduced motion y la revisión reproducida con `?ritmo=10` desde un `eventos.jsonl` real.
+
+## 12. Mapa e Iteración (Penco, mockup con datos de Argos)
+
+Anexo del 06-12-2026. Dos vistas nuevas dentro del sistema aprobado, solo para el caso Tierras Raras Penco (expediente
+2161730166), con la geometría y las cifras de Argos (demo de un compañero; repo `hack-infra-gato-andino`). No cambia
+ningún token: todo lo nuevo son alias de la sección 3.1 (`bocetos/mapa.css`). Láminas `bocetos/08-mapa.html` y
+`bocetos/09-iteracion.html`; geometría en `bocetos/datos-argos.js` (capas de `demo-modulo/data.js` simplificadas a 0,4 m)
+y dibujo en `bocetos/mapa-argos.js`, que fija la gramática del mapa igual que `grafo.js` fija la del grafo.
+
+**Rótulo de honestidad, siempre visible** (borde punteado `.muestra`, como el de los ejemplos ilustrativos): "Datos de
+Argos, mockup. Real: geometría y cifras. Simulado: ICSARA y respuestas del titular." Va en el pie del cajetín del mapa,
+en la cabeza de Hallazgos del mapa y en la barra superior de la Iteración; en 390, abreviado a "Datos de Argos, mockup"
+sobre el mapa. Cada evento simulado de la bitácora lleva "simulado" en itálica junto al organismo, y el hallazgo DGA
+reconstruido a mano por Argos lleva "Ilustrativo".
+
+### 12.1 Qué es real y qué no
+
+| Dato | Fuente | Estado |
+|---|---|---|
+| Bosque nativo de preservación EIA y Adenda, caminos EIA (33) y Adenda (KMZ 01-15), red hídrica, zonas de extracción | `demo-modulo/data.js` desde la cartografía pública del expediente | Real |
+| 0,1 m y 15,9 m (caminos A a D a C290); 8 de 33 caminos a menos de 30 m; 14,1 m al rodal C159; 41,5 m solo contra la Adenda; 4,42 a 3,62 ha; 67,8 m | `R` de `data.js` y `solucion2-grafo/salida/sesion.json` | Real |
+| Propuesta: tramo de 247 m, mueve 17,4 m (V3) y 16,3 m (V2), queda a 31,1 m, 0 cruces nuevos | Motor de Argos (cálculo propio) | Real como cálculo; no es diseño del titular |
+| Citas: "franja de seguridad desde el límite..." (EIA Cap. 1, pág. 91) y "para ciertos límites de los rodales CO41, C052, C156..." (CONAF, ORD. 18-EA/2025, pág. 3) | `sesion.json`, hechos con cita | Real |
+| Observaciones de la iteración, ICSARA 1 y 2, respuestas del titular, Adenda 2 y RCA de la animación | `demo-interactivo/iteracion-mock.json` (50 eventos en 80 s) | Simulado |
+| Hallazgos DGA (DGA-03 y siguientes) | Proyecto DGA reconstruido a mano por Argos | Ilustrativo |
+| La realidad tuvo 3 ICSARA y 3 Adendas; la animación tiene 2 rondas | `CASO.md` | Se dice en la ayuda de la vista |
+
+### 12.2 Gramática del mapa
+
+El mapa es un plano, no una imagen satelital: papel `hundido`, sin puntos de plotter (chocarían con el punteado del
+bosque), capas en metros reales (el camino mide su ancho de plataforma, 16,2 m) y textos en píxeles fijos. Cada capa
+reutiliza un significado que el sistema ya tiene; ninguna inventa color.
+
+| Capa | Trazo | Token (alias en `mapa.css`) | Por qué |
+|---|---|---|---|
+| Bosque nativo de preservación, versión vigente | Relleno de puntos (r 1,35 px cada 7 px) sobre fondo verde al 20 %, borde 1,3 px | `--m-bosque` = `--o-conaf` | Verde de biodiversidad; es lo que CONAF cuida |
+| Bosque del EIA que la Adenda ya no dibuja | Relleno verde al 8 %, borde punteado 4 y 3 | `--m-bosque-eia` | Sigue contando: Marlos mide contra la unión de ambas versiones (B*) |
+| Franja de 30 m | Rayado a 45 grados, 1,1 px cada 7 px | `--m-franja` = `linea-fuerte` | Neutra: es un compromiso, no una señal. Se dibuja como trazo de 60 m centrado en el borde del bosque, que tapa la mitad interior |
+| Caminos existentes (versión vista) | Sólido, ancho real | `--m-camino` = `tinta` | La obra es tinta, como el documento |
+| Caminos del EIA reemplazados | Contorno punteado 5 y 4, 1,2 px | `tinta-3` | Lo que ya no está, sin borrarlo |
+| Red hídrica | Línea 1,6 px, puntas redondas | `--m-cauce` = `--o-dga` | Azul de aguas |
+| Zonas de extracción | Relleno tinta al 6 %, borde punteado 5 y 3 | `--m-zona` | Contexto, nunca protagonista |
+| Distancia que no cumple | Cota de 2,2 px con dos puntos y cifra en 17 px peso 700 | `hallazgo` | Bermellón significa problema; en el EIA, los caminos que fallan se rellenan en bermellón |
+| Distancia que cumple, resuelto | La misma cota | `verificada` | Verde de verificada; se extiende de "cita verificada" a "medida verificada" (regla 3.4.1 ampliada solo en el mapa) |
+| Tramo propuesto | Contorno hueco: borde `tinta` del ancho real, interior `superficie`, eje punteado 2 y 4 | `--m-propuesta` | Convención de plano para obra proyectada. Es forma, no color: no compite con bermellón, verde ni azul |
+| Eje anterior del tramo | Punteado 6 y 4, 1,4 px | `tinta-3` | El antes queda visible bajo el después |
+| Vértices movidos (V2, V3) | Aro vacío en la posición antigua, punto lleno en la nueva, filete `tinta-2` entre ambos | `tinta-2` | Muestra cuánto se mueve sin flechas |
+
+**Selección.** Al elegir un hallazgo, sus objetos suben a una capa superior con un casco `superficie` de 7 px y todo lo
+demás baja a opacidad 0,55 (en el grafo es 0,28; el mapa necesita más contexto). El encuadre se ajusta a la caja de esos
+objetos con 95 m de margen y se corre para que el sujeto no quede bajo el cajetín. La selección nunca usa `foco`: el azul
+de foco es del teclado.
+
+**Rótulos sobre el mapa.** Source Sans 3 de 12 a 17 px, halo de 4 px del color del papel (`paint-order: stroke`), nunca
+sobre un trazo. Por versión:
+
+| Versión | Encuadre | Cifras sobre el mapa | Cajetín (abajo a la izquierda) |
+|---|---|---|---|
+| EIA, jun. 2024 | Caminos A a D y C290 | "0,1 m" en bermellón con aro, "caminos B, C y D a C290"; "Camino A" a "D"; "15,9 m a C290" | Caminos a menos de 30 m: 8 de 33; C290 9,64 ha |
+| Adenda 1, mar. 2025 | Camino 10 y C159 | "14,1 m" en bermellón, "al rodal C159 del EIA; exige 30 m"; "Camino 10, Adenda 1"; "C159: 4,42 ha en el EIA, redibujado a 3,62 ha (C156)" en verde | 14,1 m de 30 (bermellón); 41,5 m solo contra la Adenda; 4,42 a 3,62 ha; camino A frente a C290 67,8 m (verde) |
+| Propuesta (reparación de Argos) | Tramo de 247 m | "31,1 m" en verde, "cumple 30 m contra B*"; "mueve 17,4 m"; "tramo de 247 m" | 31,1 m de 30 (verde); mueve 17,4 m; 0 cruces nuevos con cauces; tramo 247 m |
+
+El cajetín es la carátula del plano: borde `tinta`, filetes, cifras en 16 px peso 600 con `tabular-nums`, y el rótulo
+de honestidad en el pie. Escala gráfica de 100 m y norte abajo a la derecha, junto a los controles de zoom.
+
+### 12.3 Pestaña Mapa (lámina 08, momento: Adenda 1 con el camino 10 seleccionado)
+
+1440, mismas tres columnas (296, mesa, 404):
+
+- **Izquierda:** la carátula se mantiene (EIA 2161730166, REE Uno SpA, Biobío, Penco, rondas 3, caminos EIA 33, caminos a
+  menos de 30 m 8 de 33 en bermellón). Debajo, **Capas del mapa**: la leyenda es la lista de capas, cada una con casilla
+  (enciende y apaga), muestra del trazo y una línea de qué es ("cuenta igual: se mide contra ambas", "compromiso del
+  titular, Cap. 1 pág. 91"). Las dos últimas filas (distancia que no cumple, tramo propuesto) no tienen casilla: son
+  señales, no capas. Al final, "De dónde sale" con la fuente de la cartografía.
+- **Centro:** pestañas Grafo, Mapa, ICSARA, Comparación arriba a la izquierda; selector de versión arriba a la derecha
+  (`fieldset` con tres radios: "EIA jun. 2024", "Adenda 1 mar. 2025", "Propuesta reparación de Argos"; la activa en
+  `tinta`, sin píldoras); el mapa ocupa toda la mesa; cajetín abajo a la izquierda; escala y zoom abajo a la derecha.
+- **Derecha: Hallazgos del mapa** con cuenta, "en la Adenda 1", resumen (4 abiertos en bermellón, 2 resueltos en verde,
+  gravedad por barras), filtros Todos, Abiertos, CONAF 5, DGA 1, y la lista de fichas. Cada ficha es la de la sección 5.1
+  más tres piezas: **estado** a la derecha de la meta (aro vacío y "Abierto", o visto y "Resuelto en la Adenda 1" en
+  verde), **medida** (cifra medida en bermellón o verde, "de 30 m exigidos", pista de 8 px con el tramo medido y una marca
+  `tinta` de 2 px en lo exigido) y **propuesta** (bloque `hundido` con filete `tinta`, rótulo "Propuesta de Argos", texto
+  y botón "Ver en Propuesta", que cambia la versión y encuadra el tramo). La ficha activa usa el borde `tinta` de 2 px.
+  Fichas sin geometría escriben "Sin objeto en el mapa: falta el dato" y no encuadran nada.
+- **Clic en un hallazgo:** la cámara del mapa va a la caja de sus objetos (`viewBox` interpolado 600 ms con la curva de
+  salida); si el hallazgo es de otra versión, primero cambia la versión (fundido de capas 280 ms) y luego encuadra.
+  Enter con foco en la ficha hace lo mismo; Esc vuelve al encuadre del proyecto.
+
+390: la pestaña **Mapa entra en la barra inferior solo si el proyecto trae datos de Argos**; queda Grafo, Mapa,
+Problemas, ICSARA (cuatro de 97,5 px, mismo alto de 60). Selector de versión a todo el ancho arriba (alto 44), rótulo
+"Datos de Argos, mockup" bajo él, mapa a pantalla completa con las cifras de la versión dibujadas (sin cajetín) y hoja
+inferior con el hallazgo seleccionado (gravedad, CONAF, regla, estado, una línea y la medida). Tocar la hoja abre la
+pestaña Problemas filtrada en los hallazgos del mapa.
+
+### 12.4 Vista Iteración (lámina 09, momento: Adenda 2 aplicando la propuesta, 1:03 de 1:20)
+
+Se entra desde "Ver iteración" en la barra superior de la pestaña Mapa; la barra cambia el riel de pasos por "Iteración
+de la evaluación, Tierras Raras Penco" y ofrece "Volver a la corrida".
+
+1440: rejilla de tres columnas (mapa 1fr, grafo 1fr, bitácora 404) y una fila inferior de 96 px con la línea de tiempo
+bajo mapa y grafo. Sin carátula: el espacio es para ver los dos dibujos lado a lado.
+
+- **Mapa:** el de la sección 12.2 en la versión que toca a la etapa, siempre encuadrado en el objeto del último evento.
+  Arriba, el título del panel ("Mapa, Adenda 2 simulada") y una ficha con la cifra viva ("31,1 m de 30 exigidos", borde
+  verde si cumple, bermellón si no).
+- **Grafo de la evaluación:** mismos trazos que la sección 4, con seis tipos de nodo. Documento principal (EIA, Adenda,
+  ICSARA, RCA): círculo `tinta` como el capítulo. Anexo u oficio: cuadrado con dos líneas. Obra: rombo `tinta`;
+  reemplazada, rombo vacío punteado. Línea de base: círculo con el mismo punteado verde del bosque, o con la onda azul si
+  es cauce (el nodo y la capa del mapa se reconocen por la misma muestra). Norma: cuadrado pequeño `tinta-3`. Compromiso:
+  rectángulo rayado como la franja. Organismo: la burbuja de la sección 4.3 (CONAF, DGA; SEA y titular en las pizarras
+  `#4B5D73` y `#62566E` de la familia). Aristas: `parte_de`, `remite_a` y la curva punteada de `trata_tema` para "exige";
+  la autoría (organismo a su documento) en el color del organismo al 55 %. Observación abierta: línea bermellón de 1,5 px
+  con punto y "N.º 8" a 62 % del recorrido; resuelta: verde punteada 5 y 3 con un sello de visto en el medio; la recién
+  resuelta, verde sólida de 2,6 px con "N.º 9 resuelta".
+- **Bitácora (derecha):** cabeza "Bitácora", "23 de 30 eventos", resumen (4 abiertas, 6 resueltas, más reciente arriba);
+  lista agrupada por etapa con su cuenta. Cada evento: minuto, punto y nombre del organismo, "simulado" en itálica cuando
+  corresponde, el texto (las observaciones en la voz del oficio, 15 px, con gravedad y N.º) y su efecto ("Resuelve N.º 9"
+  en verde, "Abre CONAF-02: sin parcelas nuevas" en bermellón). El evento actual lleva el borde `tinta` de 2 px y
+  `aria-current`; el siguiente aparece en `tinta-3` itálica con "sigue". Las etapas viejas se pliegan ("ICSARA 1, 9
+  eventos; EIA, 23 eventos", Mostrar).
+- **Línea de tiempo:** botón reproducir o pausar de 44 px en `tinta`; velocidad 1x, 2x, 4x como grupo de botones con
+  `aria-pressed`; pista de seis tramos proporcionales a su duración (EIA 0:00 a 0:12, ICSARA 1 a 0:40, Adenda 1 a 0:52,
+  ICSARA 2 a 1:00, Adenda 2 a 1:10, RCA a 1:20), hechos en `tinta`, el actual con su avance y nombre en negrita, cabezal
+  `tinta` con punto; a la derecha "1:03 de 1:20" y la ayuda "Espacio pausa; flechas cambian de etapa". Clic en un tramo
+  va al inicio de esa etapa.
+
+390: el mapa arriba (318 px), una tira de 62 px con el último evento (organismo, minuto, texto en dos líneas) y el botón
+Bitácora, el grafo debajo (encuadre en la mitad inferior, donde está el conflicto, etiquetas a 1,3 veces) y la línea de
+tiempo fija abajo (128 px): pista completa con solo el nombre de la etapa actual, y debajo reproducir, velocidad y tiempo.
+Bitácora abre como hoja a pantalla completa con "Volver a la iteración".
+
+### 12.5 Coreografía de la iteración por etapa
+
+Toda animación sale del evento de `iteracion-mock.json` que toca a ese segundo, nunca de un temporizador propio. A 2x
+cada duración de la tabla se divide por dos; a 4x, por cuatro, salvo los encuadres de cámara, que nunca bajan de 300 ms.
+
+| Etapa (tiempo) | Mapa | Grafo | Bitácora |
+|---|---|---|---|
+| EIA (0:00 a 0:12) | Versión EIA a encuadre del proyecto. Las capas entran en orden: zonas, bosque, franja, cauces, caminos (fundido 280 ms cada una, 120 ms entre ellas) | Entra el EIA; luego 8 anexos y 10 normas en ráfagas (sección 6: escala 0,6 a 1 y aros de entrada); a 0:10,8 las aristas "exige" | "Ingreso del EIA"; las fuentes se agrupan en una fila "8 fuentes, 10 normas" |
+| ICSARA 1 (0:12 a 0:40) | Entra CONAF: los caminos que fallan pasan de `tinta` a bermellón con el destello de la sección 6 (anillo y dos aros); cota "0,1 m" y "15,9 m"; con DGA los cauces suben de opacidad y la cámara va al cruce | Burbujas CONAF y DGA con su oficio; cada observación dibuja su arista bermellón al objeto, con destello en el objeto | Cada observación entra arriba con fondo bermellón suave (sección 6), gravedad y N.º; "ICSARA 1 consolida 8 observaciones" cierra el grupo |
+| Adenda 1 (0:40 a 0:52) | Cambio de versión: fundido cruzado EIA a Adenda 1 (520 ms); los caminos A a D quedan en contorno punteado; el bosque del EIA queda punteado bajo el de la Adenda; la cámara viaja al camino 10 | Entran la burbuja del titular y Adenda 1; las aristas de N.º 2, 3, 4 y 7 cambian de bermellón a verde punteado (300 ms) con su sello | "Resuelve N.º 2" en verde bajo cada respuesta |
+| ICSARA 2 (0:52 a 1:00) | Aparece la cota "14,1 m" en bermellón entre el camino 10 y C159 con destello; el cajetín pasa a esas cifras | Nueva arista CONAF a Camino 10 en bermellón, N.º 9 | Observación N.º 9 arriba, fondo bermellón suave; "ICSARA 2 consolida 1 observación" |
+| Adenda 2 (1:00 a 1:10) | El tramo de 247 m se interpola de su eje antiguo al propuesto (1.300 ms, curva de salida) y queda en contorno hueco; los vértices V2 y V3 dejan su aro; la cota pasa de 14,1 m bermellón a 31,1 m verde; la ficha de cifra cambia de borde | Entra Adenda 2 con aros; la arista N.º 9 pasa a verde sólido de 2,6 px con "N.º 9 resuelta" | "El tramo se mueve 17,4 m y queda a 31,1 m del bosque", "Resuelve N.º 9"; luego el verificador: "cumple CONAF-01" |
+| RCA (1:10 a 1:20) | La cámara vuelve al encuadre del proyecto; el cajetín escribe "RCA favorable con condiciones (simulada)" | Entra el nodo RCA (círculo `tinta` con aro doble fijo, sin halo); las aristas abiertas que la RCA condiciona pasan a verde | Cierre: "Evaluación completa: RCA favorable con condiciones". Nada de brillos, confeti ni pulsos: el cierre es un sello, como en un expediente |
+
+**Reduced motion:** cada evento salta a su estado final en el mismo cuadro: capas sin fundido, tramo sin interpolar,
+cámara sin vuelo, destello reemplazado por el anillo bermellón fijo 2 s. La reproducción sigue avanzando por eventos (el
+usuario puede igual reproducir), y el estado al terminar es idéntico.
+
+### 12.6 Estados
+
+| Estado | Aspecto | Foco después |
+|---|---|---|
+| Cargando geometría | Papel del mapa con el encuadre y el cajetín ya puestos; al centro "Cargando la cartografía del expediente" y la lista de capas con "Capas 3 de 7" y su pista; la columna de hallazgos muestra sus fichas sin medida ("midiendo") | Se mantiene |
+| Sin datos de Argos | La pestaña Mapa no existe (ni en escritorio ni en la barra inferior, que vuelve a tres pestañas) y "Ver iteración" no aparece; no se muestra deshabilitada porque no es un estado que el usuario pueda cambiar | |
+| Capa vacía en una versión | La fila de la capa escribe "sin datos en esta versión" en itálica `tinta-3` y su casilla queda deshabilitada | |
+| Hallazgo sin geometría | "Sin objeto en el mapa: falta el dato"; clic no mueve la cámara | La ficha |
+| Error de geometría | Franja `hundido` sobre el mapa: "No se pudo leer la cartografía (archivo). Los hallazgos siguen disponibles." y Reintentar | Reintentar |
+| Iteración en pausa | Botón con triángulo y "Reproducir (espacio)"; el cabezal queda quieto | |
+| Iteración terminada | El botón cambia a "Repetir"; la pista completa en `tinta`; la bitácora deja el último evento marcado | Repetir |
+| Pestaña oculta | La iteración se pausa sola (`visibilitychange`) y no salta eventos al volver | |
+
+### 12.7 Foco y teclado
+
+- Selector de versión: grupo de radios; flechas cambian de versión y el mapa responde al instante.
+- Mapa: elemento enfocable `role="application"`, nombre "Mapa del proyecto, versión Adenda 1". Con foco: + y - zoom, 0
+  encuadra todo, flechas desplazan 10 % del encuadre, Tab sale. Lo que el mapa dice también está escrito en el cajetín y
+  en las fichas: el mapa nunca es la única fuente de una cifra.
+- Fichas de hallazgo: las de la sección 7.1 (j y k, Enter encuadra, Esc vuelve al encuadre general).
+- Línea de tiempo: la pista es `role="slider"` con `aria-valuetext` ("Adenda 2, 1:03 de 1:20"). Con foco (contorno `foco`
+  de 2 px separado 6 px, visible en la lámina): espacio reproduce o pausa, flecha derecha va al inicio de la etapa
+  siguiente, flecha izquierda al inicio de la actual (o a la anterior si ya está al inicio), Inicio y Fin van a 0:00 y al
+  cierre, 1, 2 y 4 cambian la velocidad. Los tramos son botones con `tabindex="-1"` y nombre "Ir a ICSARA 2" para el
+  puntero y los lectores.
+- Anuncios: la tira y la bitácora son `aria-live="polite"`, pero mientras se reproduce solo se anuncia el cambio de etapa
+  y cada observación o resolución ("ICSARA 2. CONAF observa: camino 10 a 14,1 m de C159"), como máximo uno cada 4 s.
+
+### 12.8 Piezas para el implementador
+
+| Pieza | Nota |
+|---|---|
+| `MapaProyecto` | SVG con `viewBox` en metros (y invertida, como `data.js`); una capa `<g>` por fila de la tabla 12.2; patrones de puntos y rayado en `userSpaceOnUse` con tamaño en píxeles dividido por la escala; franja como trazo de 60 m; rótulos y cotas recalculados al cambiar la escala. Referencia: `bocetos/mapa-argos.js` |
+| `SelectorVersion` | `fieldset` con tres radios; deshabilita Propuesta si Argos no trae reparación |
+| `CajetinMapa` | Cifras por versión desde `R` y `sesion.json`; pie con el rótulo de honestidad |
+| `CapasMapa` | Leyenda con casillas; estado por versión |
+| `FichaHallazgoMapa` | `FichaProblema` más `Estado`, `Medida` (pista con marca de lo exigido) y `Propuesta`; datos de `sesion.json` (servicio, severidad, valor medido y requerido, propuesta, estado) |
+| `GrafoEvaluacion` | Mismo `force-graph` con `nodeCanvasObject` para los seis tipos nuevos; aristas de observación según estado |
+| `LineaDeTiempo` | Reloj propio que despacha los eventos de `iteracion-mock.json` según `t` y la velocidad; slider accesible |
+| `Bitacora` | Lista agrupada por etapa, evento actual, siguiente y plegado |
+| Datos | `datos-argos.js` es copia simplificada; la app lee las capas desde la salida de Argos y no debe editar cifras a mano |
+
+Capturas de este anexo en `bocetos/capturas/`:
+
+| Momento | 1440 | 390 |
+|---|---|---|
+| 8. Mapa, Adenda 1, camino 10 seleccionado | `08-mapa-1440.png` | `08-mapa-390.png` |
+| 9. Iteración, Adenda 2 aplicando la propuesta | `09-iteracion-1440.png` | `09-iteracion-390.png` |
+
+Medido en las dos láminas a 390: ancho de documento igual al de la ventana, sin scroll lateral.
