@@ -10,6 +10,9 @@ import type { EscenaGrafo } from '../grafo/EscenaGrafo'
 import { Grafo } from '../grafo/Grafo'
 import { LeyendaGrafo } from '../grafo/LeyendaGrafo'
 import { HojaIcsara } from '../icsara/HojaIcsara'
+import type { DatosArgos } from '../mapa/useArgos'
+import type { VistaMapaEstado } from '../mapa/useVistaMapa'
+import { VistaMapa } from '../mapa/VistaMapa'
 import { UltimoProblema } from './UltimoProblema'
 import type { ModoCorrida } from './useCorrida'
 import type { UsoLectura } from './useLectura'
@@ -19,6 +22,7 @@ interface Props {
   activo: Hallazgo | null; final: boolean; modo: ModoCorrida; proyecto: Proyecto; corrida: Corrida | null; lectura: UsoLectura
   alEscena: (e: EscenaGrafo | null) => void; alCerrarLector: () => void; alVerProblemas: () => void; alComparacion: (v: VistaCorrida) => void
   orgElegido: string | null; alElegirOrg: (e: string) => void
+  argos: DatosArgos; mapa: VistaMapaEstado
 }
 
 export function CentroCorrida(p: Props) {
@@ -28,6 +32,7 @@ export function CentroCorrida(p: Props) {
     for (const h of p.estado.hallazgos) for (const c of h.citas) if (c.verificada && c.doc) m.set(c.doc, (m.get(c.doc) ?? 0) + 1)
     return m
   }, [p.estado.hallazgos])
+  if (p.vista === 'mapa' && p.proyecto.argos) return <VistaMapa datos={p.argos} mapa={p.mapa} alVerProblemas={p.alVerProblemas} />
   if (p.vista === 'icsara') return <HojaIcsara p={p.p} c={p.c} proyecto={p.proyecto} estado={p.estado} final={p.final} alComparacion={() => p.alComparacion('comparacion')} />
   if (p.vista === 'comparacion') return <VistaComparacion p={p.p} c={p.c} proyecto={p.proyecto} corrida={p.corrida} elegido={p.orgElegido} alElegir={p.alElegirOrg} alIcsara={() => p.alComparacion('icsara')} />
   const ultimo = p.estado.hallazgos[p.estado.hallazgos.length - 1]

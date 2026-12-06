@@ -62,6 +62,8 @@ export interface ProyectoBase {
   titular?: string
   estado: 'ingesta' | 'lista'
   resumen?: ResumenProyecto
+  /** Trae datos de Argos (mapa e iteración): solo Penco por ahora. */
+  argos?: boolean
 }
 
 export interface Proyecto extends ProyectoBase { organismos: Organismo[]; corridas: Corrida[] }

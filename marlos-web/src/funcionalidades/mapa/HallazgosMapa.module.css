@@ -1,0 +1,4 @@
+.cuenta { color: var(--tinta) !important; }
+.mal { color: var(--hallazgo) !important; margin-left: 0 !important; }
+.bien { color: var(--verificada) !important; margin-left: 0 !important; }
+.muestra { margin-top: 10px; display: flex; }

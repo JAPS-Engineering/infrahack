@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState, type RefObject } from 'react'
 import type { EnlaceApi, NodoApi } from '../../api/tipos'
 import { useMovimientoReducido } from '../../movimiento/useMovimientoReducido'
+import { alCambiarTema } from '../../ui/tema'
 import { EscenaGrafo } from './EscenaGrafo'
 
 interface Opciones { proyecto: string; nodos: NodoApi[]; enlaces: EnlaceApi[]; animar: boolean; alElegirDoc: (doc: string) => void }
@@ -21,10 +22,9 @@ export function useEscenaGrafo(contenedor: RefObject<HTMLDivElement>, o: Opcione
     e.montar(el)
     agregados.current = { nodos: 0, enlaces: 0 }
     setEscena(e)
-    const tema = window.matchMedia('(prefers-color-scheme: dark)')
-    const alTema = () => e.refrescarPaleta()
-    tema.addEventListener('change', alTema)
-    return () => { tema.removeEventListener('change', alTema); e.destruir(); setEscena(null) }
+    // sistema o botón de tema: la paleta del canvas se relee y el próximo cuadro ya sale con los colores nuevos
+    const soltarTema = alCambiarTema(() => e.refrescarPaleta())
+    return () => { soltarTema(); e.destruir(); setEscena(null) }
   }, [contenedor, o.proyecto, reducido])
 
   useEffect(() => {

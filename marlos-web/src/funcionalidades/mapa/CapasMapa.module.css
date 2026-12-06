@@ -1,0 +1,12 @@
+.bloque { margin-top: var(--e-5); }
+.capas { list-style: none; padding: 0; }
+.capas li { display: grid; grid-template-columns: 20px 30px 1fr; gap: 8px; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--linea); font-size: var(--t-s); }
+.capas li:last-child { border-bottom: 0; }
+.capas input { width: 16px; height: 16px; margin: 0; accent-color: var(--tinta); cursor: pointer; }
+.capas input:disabled { cursor: not-allowed; }
+.capas label { cursor: pointer; }
+.capas small { display: block; color: var(--tinta-3); font-size: var(--t-xs); line-height: 1.2; }
+.capas svg { display: block; }
+.vacia { font-style: italic; }
+.nota { font-size: var(--t-s); line-height: 1.45; color: var(--tinta-3); }
+.nota + .nota { margin-top: var(--e-2); }

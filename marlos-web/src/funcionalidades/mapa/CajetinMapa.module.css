@@ -1,0 +1,12 @@
+.cajetin { position: absolute; left: var(--e-4); bottom: var(--e-4); z-index: 3; width: 290px; background: var(--superficie); border: 1px solid var(--tinta); box-shadow: var(--sombra-1); }
+.cab { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; padding: 8px 12px 7px; border-bottom: 1px solid var(--tinta); }
+.voz { font-family: var(--f-voz); font-size: 17px; font-weight: 500; }
+.rotulo { font-size: var(--t-2xs); font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--tinta-3); white-space: nowrap; }
+.cajetin dl > div { display: grid; grid-template-columns: 1fr auto; gap: 10px; padding: 6px 12px; border-bottom: 1px solid var(--linea); font-size: var(--t-s); align-items: baseline; }
+.cajetin dt { color: var(--tinta-2); }
+.cajetin dd { margin: 0; font-family: var(--f-voz); font-weight: 600; font-size: 16px; font-variant-numeric: tabular-nums lining-nums; white-space: nowrap; }
+.mal { color: var(--hallazgo); }
+.bien { color: var(--verificada); }
+.pie { padding: 7px 12px 8px; font-size: 11.5px; color: var(--tinta-2); background: var(--hundido); line-height: 1.35; }
+.pie b { color: var(--tinta); }
+@media (max-width: 720px) { .cajetin { display: none; } }

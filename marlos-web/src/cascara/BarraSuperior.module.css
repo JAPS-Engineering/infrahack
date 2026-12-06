@@ -4,13 +4,19 @@
 .proyecto { display: flex; flex-direction: column; line-height: 1.15; min-width: 0; flex: 0 1 auto; max-width: 300px; }
 .proyecto b { font-weight: 600; font-size: var(--t-m); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .proyecto span { font-size: var(--t-xs); color: var(--tinta-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ancho { max-width: none; flex: 1; }
 .acciones { display: flex; gap: var(--e-3); align-items: center; flex: none; }
-@media (max-width: 1360px) { .estado { display: none; } }
 .estado { display: inline-flex; align-items: center; gap: 6px; font-size: var(--t-s); color: var(--tinta-2); white-space: nowrap; }
+/* va después de .estado para ganarle (antes no aplicaba); con el botón de tema el riel necesita ese ancho hasta 1600.
+   El estado se repite en el aviso flotante del grafo. */
+@media (max-width: 1600px) { .estado { display: none; } }
 .menuMovil { display: none; }
+/* el botón de tema empuja a la derecha lo que lo sigue; en 390 queda junto al menú */
+.tema { margin-left: auto; }
 @media (max-width: 720px) {
   .barra { padding: 0 var(--e-4); gap: var(--e-3); }
   .acciones { display: none; }
   .proyecto { flex: 1; }
   .menuMovil { display: block; margin-left: auto; }
 }
+@media (max-width: 720px) { .tema ~ .menuMovil { margin-left: 0; } }

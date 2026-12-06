@@ -90,3 +90,23 @@
   --punto: rgba(236, 237, 239, .06);
   --velo: rgba(0, 0, 0, .4);
 }
+
+/* Alias del mapa y de la iteración (DESIGN.md 12, bocetos/mapa.css): ningún color nuevo, cada capa reutiliza un
+   significado del sistema. */
+:root {
+  --m-fondo: var(--hundido);
+  --m-bosque: var(--o-conaf);
+  --m-bosque-fondo: color-mix(in srgb, var(--o-conaf) 20%, var(--hundido));
+  --m-bosque-eia: color-mix(in srgb, var(--o-conaf) 8%, var(--hundido));
+  --m-franja: var(--linea-fuerte);
+  --m-franja-fondo: var(--hundido);
+  --m-cauce: var(--o-dga);
+  --m-camino: var(--tinta);
+  --m-zona: color-mix(in srgb, var(--tinta) 6%, var(--hundido));
+  --m-propuesta: var(--tinta);
+  --m-propuesta-interior: var(--superficie);
+  --o-sea: var(--o-subpesca);
+  --o-titular: var(--o-mds);
+}
+:root[data-tema="oscuro"] { --m-propuesta-interior: var(--lienzo); }
+@media (prefers-color-scheme: dark) { :root:not([data-tema="claro"]) { --m-propuesta-interior: var(--lienzo); } }

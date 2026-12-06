@@ -1,6 +1,7 @@
-/* Rutas por hash: #/, #/p/<proyecto>[/entrelazado|/organismos], #/p/<proyecto>/c/<corrida>[/grafo|/icsara|/comparacion]
-   con consulta ?h=<hallazgo>&ritmo=10. */
-export type VistaCorrida = 'grafo' | 'icsara' | 'comparacion'
+/* Rutas por hash: #/, #/p/<proyecto>[/entrelazado|/organismos],
+   #/p/<proyecto>/c/<corrida>[/grafo|/mapa|/icsara|/comparacion|/iteracion] con consulta ?h=<hallazgo>&ritmo=10.
+   Mapa e Iteración solo existen si el proyecto trae datos de Argos. */
+export type VistaCorrida = 'grafo' | 'mapa' | 'icsara' | 'comparacion' | 'iteracion'
 
 export type Ruta =
   | { pantalla: 'inicio' }
@@ -9,7 +10,7 @@ export type Ruta =
   | { pantalla: 'organismos'; p: string }
   | { pantalla: 'corrida'; p: string; c: string; vista: VistaCorrida; h: string | null; ritmo: number | null }
 
-const VISTAS: VistaCorrida[] = ['grafo', 'icsara', 'comparacion']
+const VISTAS: VistaCorrida[] = ['grafo', 'mapa', 'icsara', 'comparacion', 'iteracion']
 
 export function leerRuta(hash: string, busqueda = ''): Ruta {
   const [camino = '', consulta = ''] = hash.replace(/^#/, '').split('?')

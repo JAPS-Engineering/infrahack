@@ -9,5 +9,6 @@
 .actual { color: var(--tinta) !important; font-weight: 600; }
 .actual .n { border-color: var(--tinta); border-width: 2px; }
 @media (max-width: 1560px) { .riel li + li::before { width: 22px; margin: 0 8px; } }
-@media (max-width: 1360px) { .riel li + li::before { width: 12px; margin: 0 5px; } .riel li { gap: 5px; } }
-@media (max-width: 1180px) { .riel { display: none; } }
+@media (max-width: 1400px) { .riel li + li::before { width: 12px; margin: 0 5px; } .riel li { gap: 5px; } }
+/* umbrales con el botón de tema en la barra (64 px más) */
+@media (max-width: 1300px) { .riel { display: none; } }

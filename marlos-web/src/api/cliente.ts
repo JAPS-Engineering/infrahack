@@ -43,6 +43,7 @@ export const api = {
   reales: (p: string, c: string) => pedir<Record<string, number>>(`${rutaCorrida(p, c)}/evaluacion/reales`),
   detalleEvaluacion: (p: string, c: string, entidad: string) =>
     pedir<DetalleEvaluacion>(`${rutaCorrida(p, c)}/evaluacion/detalle/${encodeURIComponent(entidad)}`),
+  argos: <T>(p: string, archivo: 'geometria' | 'sesion' | 'iteracion') => pedir<T>(`${rutaProyecto(p)}/argos/${archivo}`),
 }
 
 export const urlIcsara = (p: string, c: string, formato: 'md' | 'json') => `${rutaCorrida(p, c)}/icsara?formato=${formato}`

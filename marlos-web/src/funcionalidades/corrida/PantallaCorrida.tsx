@@ -1,4 +1,4 @@
-import { useCallback, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { EventoCorrida, Hallazgo } from '../../api/tipos'
 import { BarraSuperior } from '../../cascara/BarraSuperior'
 import { Cascara } from '../../cascara/Cascara'
@@ -13,6 +13,12 @@ import { PantallaEspera } from '../proyecto/PantallaEspera'
 import { useProyecto } from '../proyecto/useProyecto'
 import { BarraProblemas } from '../revision/BarraProblemas'
 import { DetalleOrganismo } from '../comparacion/DetalleOrganismo'
+import { PantallaIteracion } from '../iteracion/PantallaIteracion'
+import { HallazgosMapa } from '../mapa/HallazgosMapa'
+import { IzqMapa } from '../mapa/IzqMapa'
+import { useArgos } from '../mapa/useArgos'
+import { useVistaMapa } from '../mapa/useVistaMapa'
+import { Boton } from '../../ui'
 import { AccionesCorrida } from './AccionesCorrida'
 import { CentroCorrida } from './CentroCorrida'
 import { IzquierdaCorrida } from './IzquierdaCorrida'
@@ -60,12 +66,19 @@ export function PantallaCorrida({ ruta, navegar }: { ruta: RutaCorrida; navegar:
 
   const activo = h ? estado.hallazgos.find((x) => x.id === h) ?? null : null
   const lectura = useLectura(activo)
-  const ir = useCallback((cambio: Partial<RutaCorrida>) => navegar({ ...ruta, ...cambio }), [navegar, ruta])
+  const ir = useCallback((cambio: Partial<RutaCorrida>, reemplazar = false) => navegar({ ...ruta, ...cambio }, { reemplazar }), [navegar, ruta])
+  const conArgos = !!proyecto?.argos
+  const argos = useArgos(p, conArgos && (vista === 'mapa' || vista === 'iteracion'), vista === 'iteracion')
+  const mapa = useVistaMapa(argos)
+  // Mapa e Iteración no existen sin datos de Argos: la ruta cae al Grafo
+  const sinArgos = !!proyecto && !conArgos && (vista === 'mapa' || vista === 'iteracion')
+  useEffect(() => { if (sinArgos) ir({ vista: 'grafo' }, true) }, [sinArgos, ir])
   const abrir = useCallback((x: Hallazgo, cita?: number) => {
     ir({ h: x.id }); lectura.abrirCita(x, cita ?? null); setMovilProblemas(false)
   }, [ir, lectura])
 
   if (!proyecto) return <PantallaEspera error={errorProyecto ?? datos.error} paso={4} />
+  if (vista === 'iteracion' && conArgos) return <PantallaIteracion argos={argos} seia={proyecto.seia_id} alVolver={() => ir({ vista: 'mapa' })} />
   const final = esFinal(estado.estado)
   const ciego = !!(corrida?.ciego ?? proyecto.ciego)
   const nombreMotor = (estado.motor ?? corrida?.motor ?? 'motor').replace('claude', 'Claude').replace('codex', 'Codex')
@@ -73,24 +86,27 @@ export function PantallaCorrida({ ruta, navegar }: { ruta: RutaCorrida; navegar:
   const nIcsara = Object.values(estado.icsara.porCapitulo).reduce((a, b) => a + b, 0)
   const pestanas = [
     { vista: 'grafo' as VistaCorrida, nombre: 'Grafo' },
+    ...(conArgos ? [{ vista: 'mapa' as VistaCorrida, nombre: 'Mapa' }] : []),
     { vista: 'icsara' as VistaCorrida, nombre: 'ICSARA', cuenta: nIcsara },
     { vista: 'comparacion' as VistaCorrida, nombre: 'Comparación',
       deshabilitada: !ciego ? 'Solo para proyectos a ciegas: no hay oficios reales con que comparar.'
         : estado.estado !== 'terminada' ? 'Se habilita al terminar una revisión a ciegas.' : undefined },
   ]
-  const pestanaMovil = movilProblemas ? 'problemas' : vista === 'grafo' ? 'grafo' : 'icsara'
+  const pestanaMovil = movilProblemas ? 'problemas' : vista === 'grafo' || vista === 'mapa' ? vista : 'icsara'
+  const enMapa = vista === 'mapa' && conArgos
 
   return (
     <ProveedorDocs nodos={grafo?.nodes ?? []}>
       <Cascara
-        barra={<BarraSuperior paso={paso} nombre={proyecto.nombre} subtitulo={`Expediente ${proyecto.seia_id ?? 'subido'}${ciego ? ', a ciegas' : ''}`}
+        barra={<BarraSuperior paso={paso} nombre={proyecto.nombre} subtitulo={`Expediente ${proyecto.seia_id ?? 'subido'}${ciego ? ', a ciegas' : ''}${enMapa ? ', con datos de Argos' : ''}`}
           estado={<EstadoCorrida estado={estado.estado} motor={nombreMotor} modo={modo} ritmo={ruta.ritmo} />}
-          acciones={<AccionesCorrida p={p} c={c} estado={estado.estado} modo={modo} alReproducir={() => ir({ ritmo: 10, h: null })} />} />}
+          acciones={enMapa ? <Boton onClick={() => ir({ vista: 'iteracion', h: null })}>Ver iteración</Boton>
+            : <AccionesCorrida p={p} c={c} estado={estado.estado} modo={modo} alReproducir={() => ir({ ritmo: 10, h: null })} />} />}
         franja={<FranjaCorrida conexion={datos.conexion} modo={modo} ritmo={ruta.ritmo} final={final} fugas={estado.fugas}
           alVerFinal={() => ir({ ritmo: null })} />}
         movil={h && lectura.actual ? 'centro' : movilProblemas ? 'der' : 'centro'}
-        etiquetaIzq="Proyecto y agentes" etiquetaDer="Problemas"
-        izquierda={<IzquierdaCorrida vista={vista} proyecto={proyecto} estado={estado} resumen={resumen} activo={activo}
+        etiquetaIzq={enMapa ? 'Proyecto y capas' : 'Proyecto y agentes'} etiquetaDer={enMapa ? 'Hallazgos del mapa' : 'Problemas'}
+        izquierda={enMapa ? <IzqMapa proyecto={proyecto} G={argos.geometria} mapa={mapa} /> : <IzquierdaCorrida vista={vista} proyecto={proyecto} estado={estado} resumen={resumen} activo={activo}
           conLetra={conLetraRef.current} nombreMotor={nombreMotor} p={p} c={c} corrida={corrida}
           enlaces={grafo?.links ?? []} alAbrirCita={(x, i) => lectura.abrirCita(x, i)} />}
         centro={
@@ -100,16 +116,19 @@ export function PantallaCorrida({ ruta, navegar }: { ruta: RutaCorrida; navegar:
               modo={modo} proyecto={proyecto} corrida={corrida} lectura={lectura} alEscena={alEscena}
               alCerrarLector={() => { lectura.cerrar(); setMovilProblemas(true); if (h) ir({ h: null }) }}
               alVerProblemas={() => setMovilProblemas(true)} alComparacion={(v) => ir({ vista: v })}
-              orgElegido={orgElegido ?? corrida?.organismos[0] ?? null} alElegirOrg={setOrgElegido} />
+              orgElegido={orgElegido ?? corrida?.organismos[0] ?? null} alElegirOrg={setOrgElegido} argos={argos} mapa={mapa} />
           </>
         }
-        derecha={vista === 'comparacion' ? <DetalleOrganismo p={p} c={c} entidad={orgElegido ?? corrida?.organismos[0] ?? null} motor={nombreMotor} /> : (
+        derecha={enMapa ? <HallazgosMapa mapa={mapa} cargando={!argos.sesion} midiendo={!argos.geometria} /> : vista === 'comparacion' ? <DetalleOrganismo p={p} c={c} entidad={orgElegido ?? corrida?.organismos[0] ?? null} motor={nombreMotor} /> : (
           <BarraProblemas hallazgos={estado.hallazgos} activo={h} llegadas={llegadas.current} animar={modo !== 'estatico'}
             sinCitas={vista === 'icsara'} alAbrir={abrir}
             vacio={<VacioRevision agentes={estado.ordenAgentes.map((id) => estado.agentes[id]!)} final={final} />} />
         )}
-        pestanasMovil={<PestanasMovil actual={pestanaMovil} problemas={estado.hallazgos.length}
-          alElegir={(t) => { setMovilProblemas(t === 'problemas'); if (t !== 'problemas') ir({ vista: t === 'grafo' ? 'grafo' : 'icsara', h: null }) }} />} />
+        pestanasMovil={<PestanasMovil actual={pestanaMovil} problemas={estado.hallazgos.length} conMapa={conArgos}
+          alElegir={(t) => {
+            setMovilProblemas(t === 'problemas')
+            if (t === 'problemas') { if (enMapa) ir({ vista: 'grafo', h: null }) } else ir({ vista: t, h: null })
+          }} />} />
     </ProveedorDocs>
   )
 }

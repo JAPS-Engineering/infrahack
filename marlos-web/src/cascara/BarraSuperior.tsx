@@ -1,22 +1,28 @@
 import type { ReactNode } from 'react'
-import { Marca } from '../ui'
+import { Marca, clases } from '../ui'
+import { BotonTema } from '../ui/BotonTema/BotonTema'
 import { RielDePasos } from './RielDePasos'
 import estilos from './BarraSuperior.module.css'
 
-interface Props { paso: number; nombre?: string; subtitulo?: string; estado?: ReactNode; acciones?: ReactNode; menuMovil?: ReactNode }
+interface Props {
+  paso: number; nombre?: string; subtitulo?: string; estado?: ReactNode; acciones?: ReactNode; menuMovil?: ReactNode
+  /** La Iteración cambia el riel de pasos por su título (DESIGN.md 12.4). */
+  sinRiel?: boolean
+}
 
-export function BarraSuperior({ paso, nombre, subtitulo, estado, acciones, menuMovil }: Props) {
+export function BarraSuperior({ paso, nombre, subtitulo, estado, acciones, menuMovil, sinRiel }: Props) {
   return (
     <header className={estilos.barra}>
       <a className={estilos.saltar} href="#contenido">Saltar al contenido</a>
       <Marca ocultarPalabraEnMovil={!!nombre} />
       {nombre && (
-        <div className={estilos.proyecto}>
+        <div className={clases(estilos.proyecto, sinRiel && estilos.ancho)}>
           <b title={nombre}>{nombre}</b>
           {subtitulo && <span>{subtitulo}</span>}
         </div>
       )}
-      <RielDePasos paso={paso} />
+      {!sinRiel && <RielDePasos paso={paso} />}
+      <BotonTema className={estilos.tema} />
       {(estado || acciones) && (
         <div className={estilos.acciones}>
           {estado && <span className={estilos.estado}>{estado}</span>}
