@@ -62,8 +62,15 @@
   .enlaces a:hover { border-color: var(--acento); }
   .vecinos { list-style: none; padding: 0; margin: 0 0 8px; }
   .vecinos li button { width: 100%; text-align: left; border: 0; background: none; padding: 4px 2px; display: flex; gap: 8px;
-                       align-items: baseline; font-size: 13px; border-radius: 6px; }
+                       align-items: baseline; font-size: 13px; border-radius: 6px; flex-wrap: wrap; }
+  .vecinos li button .texto-wrap { flex: 1; min-width: 0; }
   .vecinos li button:hover { background: var(--fondo); }
+  .motivo { display: block; color: var(--suave); font-size: 12px; line-height: 1.35; margin: 1px 0 4px 18px; }
+  .conexion { border: 1px solid var(--borde); border-radius: 10px; padding: 10px 12px; margin: 4px 0 14px; background: var(--fondo); }
+  .conexion .de-a { font-size: 13px; margin: 6px 0; }
+  .conexion p { margin: 6px 0 0; font-size: 13px; }
+  .tip { max-width: 360px; font: 12.5px/1.4 system-ui, sans-serif; }
+  .tip b { font-weight: 600; }
   .verbo { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px; color: var(--suave); }
   .estado { position: absolute; left: 14px; bottom: 12px; color: var(--suave); font-size: 12px; background: var(--panel);
             border: 1px solid var(--borde); border-radius: 8px; padding: 5px 9px; pointer-events: none; }
@@ -124,14 +131,19 @@ const grupo = n => n.tipo === "documento"
   ? ({ OBSERVACIONES: "observaciones", ICSARA: "icsara", CONFORME: "conforme" }[n.clase] || "documento") : n.tipo;
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
+let aristaSel = null;
 let todo, porId, vecinos, visibles = new Set(TIPOS.map(t => t.id)), foco = null, seleccion = null;
 const grafo = ForceGraph()(document.getElementById("lienzo"))
   .nodeId("id")
   .nodeLabel(n => `${esc(n.titulo)}`)
   .nodeVal(n => n.tipo === "proyecto" ? 14 : n.tipo === "organismo" ? 4 + Math.sqrt(n.grado) : 1.4)
   .nodeColor(n => color[grupo(n)])
-  .linkColor(() => css("--borde"))
-  .linkWidth(l => seleccion && (l.source.id === seleccion || l.target.id === seleccion) ? 1.6 : 0.4)
+  .linkColor(l => l === aristaSel ? css("--acento") : css("--borde"))
+  .linkLabel(l => `<div class="tip"><b>${esc(porId.get(l.source.id ?? l.source)?.titulo)}</b> <span class="verbo">${esc(LEGIBLE[l.verbo] || l.verbo)}</span>
+    <b>${esc(porId.get(l.target.id ?? l.target)?.titulo)}</b><br>${esc(l.motivo || "sin motivo registrado")}</div>`)
+  .linkHoverPrecision(6)
+  .onLinkClick(l => mostrarConexion(l))
+  .linkWidth(l => l === aristaSel ? 3 : seleccion && (l.source.id === seleccion || l.target.id === seleccion) ? 1.6 : 0.4)
   .linkDirectionalParticles(l => seleccion && (l.source.id === seleccion || l.target.id === seleccion) ? 2 : 0)
   .linkDirectionalParticleWidth(2)
   .backgroundColor(css("--lienzo"))
@@ -185,7 +197,7 @@ function datosVisibles() {
     nodos = nodos.filter(n => dentro.has(n.id));
   }
   const ids = new Set(nodos.map(n => n.id));
-  const links = todo.links.filter(l => ids.has(l.s) && ids.has(l.t)).map(l => ({ source: l.s, target: l.t, verbo: l.verbo }));
+  const links = todo.links.filter(l => ids.has(l.s) && ids.has(l.t)).map(l => ({ source: l.s, target: l.t, verbo: l.verbo, motivo: l.motivo }));
   return { nodes: nodos, links };
 }
 
@@ -196,9 +208,26 @@ function redibujar(centrar = true) {
   if (centrar) encuadrar = true;
 }
 
+function mostrarConexion(l) {
+  aristaSel = l; seleccion = null;
+  const a = porId.get(l.source.id ?? l.source), b = porId.get(l.target.id ?? l.target);
+  const punto = m => `<span class="punto" style="background:${color[grupo(m)]}"></span>`;
+  document.getElementById("ficha").innerHTML = `
+    <span class="chip">Conexión</span>
+    <div class="conexion">
+      <div class="de-a"><button type="button" data-id="${esc(a.id)}">${punto(a)} ${esc(a.titulo)}</button></div>
+      <div class="verbo">${esc(LEGIBLE[l.verbo] || l.verbo)}</div>
+      <div class="de-a"><button type="button" data-id="${esc(b.id)}">${punto(b)} ${esc(b.titulo)}</button></div>
+      <h2>Por qué se conectan</h2>
+      <p>${esc(l.motivo || "Sin motivo registrado en el Markdown de origen.")}</p>
+    </div>
+    <p class="vacio">El motivo sale de la sección «Por qué se conecta» de <a href="${esc(a.md)}" target="_blank" rel="noopener">${esc(a.id)}.md</a>, que gbrain también indexa.</p>`;
+  grafo.linkWidth(grafo.linkWidth());
+}
+
 function mostrar(id, desdeGrafo = false) {
   const n = porId.get(id); if (!n) return;
-  seleccion = id;
+  seleccion = id; aristaSel = null;
   const filas = [["Tipo", n.tipo], ["Expediente", n.expediente], ["Fecha", n.fecha], ["Organismo", n.organismo],
     ["Sede", n.sede], ["Clase", n.clase], ["Ronda", n.ronda], ["Folio", n.folio], ["Páginas", n.paginas],
     ["OCR", n.ocr], ["Archivo leído", n.archivo], ["Titular", n.titular], ["Región", n.region]]
@@ -206,10 +235,10 @@ function mostrar(id, desdeGrafo = false) {
   const grupos = {};
   for (const v of vecinos.get(id) || []) (grupos[v.verbo] ||= []).push(v);
   const lista = Object.entries(grupos).map(([verbo, vs]) => `
-    <h2>${esc(verbo.replaceAll("_", " "))} <span class="n">(${vs.length})</span></h2>
+    <h2>${esc((LEGIBLE[verbo] || verbo).replaceAll("_", " "))} <span class="n">(${vs.length})</span></h2>
     <ul class="vecinos">${vs.slice(0, 80).map(v => { const m = porId.get(v.id); return `
       <li><button type="button" data-id="${esc(v.id)}"><span class="punto" style="background:${color[grupo(m)]}"></span>
-      <span class="texto-wrap">${esc(m.titulo)}</span></button></li>`; }).join("")}</ul>
+      <span class="texto-wrap">${esc(m.titulo)}</span>${v.motivo ? `<span class="motivo">${esc(v.motivo)}</span>` : ""}</button></li>`; }).join("")}</ul>
     ${vs.length > 80 ? `<p class="vacio">y ${vs.length - 80} más</p>` : ""}`).join("");
   document.getElementById("ficha").innerHTML = `
     <span class="chip"><span class="punto" style="background:${color[grupo(n)]}"></span>${esc(TIPOS.find(t => t.id === grupo(n)).nombre)}</span>
@@ -261,6 +290,8 @@ document.getElementById("resultados").addEventListener("click", e => {
 matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { pintarColores(); grafo.backgroundColor(css("--lienzo")); });
 
 // ---- datos dinámicos: el servidor rehace el grafo desde el Markdown y la página revisa la versión cada 3 s
+const LEGIBLE = { pertenece_a: "pertenece a", emitido_por: "emitido por", anexo_de: "anexo de",
+  capitulo_de: "capítulo del EIA de", evaluado_por: "evaluado por" };
 const INVERSO = { pertenece_a: "documentos", emitido_por: "emitió", anexo_de: "anexos", capitulo_de: "capítulos del EIA", evaluado_por: "evaluó" };
 let version = null, nuevos = new Map(), primera = true;
 
@@ -283,8 +314,8 @@ function cargar(d) {
   porId = new Map(todo.nodes.map(n => [n.id, n])); vecinos = new Map();
   for (const l of d.links) {
     if (!vecinos.has(l.s)) vecinos.set(l.s, []); if (!vecinos.has(l.t)) vecinos.set(l.t, []);
-    vecinos.get(l.s).push({ id: l.t, verbo: l.verbo });
-    vecinos.get(l.t).push({ id: l.s, verbo: INVERSO[l.verbo] || l.verbo });
+    vecinos.get(l.s).push({ id: l.t, verbo: l.verbo, motivo: l.motivo });
+    vecinos.get(l.t).push({ id: l.s, verbo: INVERSO[l.verbo] || l.verbo, motivo: l.motivo });
   }
   for (const n of todo.nodes) {
     n.grado = (vecinos.get(n.id) || []).length;
@@ -308,6 +339,7 @@ function cargar(d) {
   document.getElementById("resumen").textContent =
     `${archivos.toLocaleString("es")} archivos leídos de ${cuenta.proyecto || 0} expedientes · actualizado ${d.generado}` +
     (llegados.length ? ` · +${llegados.length} nuevos` : "");
+  aristaSel = null;
   redibujar(primera);
   if (seleccion) porId.has(seleccion) ? mostrar(seleccion, true) : (seleccion = null);
   primera = false;

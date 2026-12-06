@@ -130,7 +130,8 @@ def gbrain_falso(tmp_path, monkeypatch):
 import json, os, sys
 open({str(log)!r}, "a").write(json.dumps({{"args": sys.argv[1:], "home": os.environ.get("GBRAIN_HOME"),
                                          "llama": os.environ.get("LLAMA_SERVER_BASE_URL"),
-                                         "litellm": [os.environ.get("LITELLM_BASE_URL"), os.environ.get("LITELLM_API_KEY")]}}) + "\\n")
+                                         "litellm": [os.environ.get("LITELLM_BASE_URL"), os.environ.get("LITELLM_API_KEY")],
+                                         "openai": os.environ.get("OPENAI_API_KEY"), "cwd": os.getcwd()}}) + "\\n")
 if sys.argv[1:3] == ["init", "--pglite"]:
     d = os.path.join(os.environ["GBRAIN_HOME"], ".gbrain"); os.makedirs(d, exist_ok=True)
     c = os.path.join(d, "config.json")
@@ -208,9 +209,10 @@ def test_preset_con_chat_local_sirve_embeddings_y_chat_sin_razonamiento(datos, m
 
 def test_modo_local_configura_embeddings_y_chat_de_llama_server(datos, gbrain_falso, monkeypatch):
     monkeypatch.setenv("CEREBRO_LOCAL", "1")
+    monkeypatch.setenv("CEREBRO_CHAT", "local")
     monkeypatch.setattr(cerebro, "servidor_arriba", lambda: True)
     assert cerebro.main(["111", "--gbrain", "--dream"]) == 0
-    monkeypatch.delenv("CEREBRO_LOCAL")  # la segunda vez el modo sale de la configuración del cerebro
+    monkeypatch.delenv("CEREBRO_LOCAL")  # la segunda vez el modo de embeddings sale de la configuración del cerebro
     assert cerebro.main(["111", "--gbrain"]) == 0
     llamadas = gbrain_falso()
     args = [c["args"] for c in llamadas]
@@ -268,6 +270,7 @@ def test_chat_con_inkling_y_embeddings_locales_sin_modelo_de_chat_en_la_gpu(dato
     monkeypatch.setenv("OPENAI_BASE_URL", "https://inkling.example/v1/")
     monkeypatch.setenv("OPENAI_API_KEY", "clave-de-prueba")
     monkeypatch.setenv("INKLING_MODEL", "inkling-2-mini")
+    monkeypatch.setenv("CEREBRO_CHAT", "inkling")
     monkeypatch.setenv("CEREBRO_LOCAL", "1")
     monkeypatch.setattr(cerebro, "servidor_arriba", lambda: True)
     assert cerebro.main(["111", "--gbrain"]) == 0
@@ -287,9 +290,17 @@ def test_embeddings_en_cpu_dejan_la_gpu_libre(datos, monkeypatch):
     assert "[qwen3-embedding]\nn-gpu-layers = 0\n" in cerebro.preset().read_text(encoding="utf8")
 
 
-def test_sin_clave_ni_modo_local_no_configura_chat(datos, gbrain_falso):
-    assert cerebro.main(["111", "--gbrain"]) == 0
-    assert not any(a[:2] == ["config", "set"] and a[2] in cerebro.TIERS for a in (c["args"] for c in gbrain_falso()))
+def test_por_defecto_solo_conexiones_sin_llm_ni_clave_hacia_gbrain(datos, gbrain_falso, monkeypatch, tmp_path):
+    monkeypatch.setenv("OPENAI_BASE_URL", "https://inkling.example/v1")
+    monkeypatch.setenv("OPENAI_API_KEY", "clave-de-prueba")  # la carga .env; gbrain no debe verla ni usarla
+    assert cerebro.main(["111", "--gbrain", "--dream"]) == 0
+    llamadas = gbrain_falso()
+    args = [c["args"] for c in llamadas]
+    assert not any(a[:2] == ["config", "set"] and a[2] in cerebro.TIERS for a in args)
+    assert {c["openai"] for c in llamadas} == {None}
+    assert {c["cwd"] for c in llamadas} == {str(tmp_path / "gbrain")}  # lejos del .env del repo
+    assert ["transcripts", "archive", "off"] in args and ["config", "set", "maintenance.auto", "false"] in args
+    assert "--no-embedding" in args[0]
 
 
 def test_datos_grafo_lee_nodos_y_relaciones_tipadas_del_markdown(datos):
@@ -337,3 +348,28 @@ def test_visor_sirve_html_version_datos_y_texto(datos):
     finally:
         servidor.shutdown()
         servidor.server_close()
+
+
+def test_organismo_con_regla_explica_la_normalizacion():
+    corto, sede, regla = cerebro.organismo_con_regla("Secretaría Regional Ministerial de Salud, Región de Atacama")
+    assert (corto, sede) == ("SEREMI Salud", "Región de Atacama")
+    assert regla.startswith("«Secretaría Regional Ministerial» se abrevia SEREMI;") and "tablas.py" in regla
+    assert "cerebro.py" in cerebro.organismo_con_regla("Servicio Evaluación Ambiental, III Región")[2]
+    assert "ninguna regla" in cerebro.organismo_con_regla("Subsecretaría de Agricultura")[2]
+    assert cerebro.organismo_con_regla("")[2] == "el SEIA no registra emisor para este documento"
+
+
+def test_cada_relacion_lleva_su_motivo_en_el_markdown_y_en_el_grafo(datos):
+    cerebro.generar(["111"], con_eia=True)
+    doc = (datos / "documentos" / "111" / "r1-obs-conaf.md").read_text(encoding="utf8")
+    assert "## Por qué se conecta" in doc
+    assert ("- emitido_por organismos/conaf: el SEIA registra como emisor «Corporación Nacional Forestal, Región de Atacama»"
+            in doc)
+    seccion = doc.split("## Por qué se conecta", 1)[1].split("## Página 1", 1)[0]
+    assert "[[" not in seccion  # los motivos no crean aristas nuevas
+    anexo = (datos / "documentos" / "111" / "r1-obs-conaf-anexo1.md").read_text(encoding="utf8")
+    assert "- anexo_de documentos/111/r1-obs-conaf: es un PDF enlazado dentro del documento principal" in anexo
+    proyecto = (datos / "proyectos" / "111.md").read_text(encoding="utf8")
+    assert "- evaluado_por organismos/conaf: 1 documento(s) de CONAF en este expediente (OBSERVACIONES ×1); folios 2020-1-10" in proyecto
+    d = cerebro.datos_grafo()
+    assert d["links"] and all(a.get("motivo") for a in d["links"])

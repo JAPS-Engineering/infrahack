@@ -16,9 +16,9 @@ consolidación, embed, huérfanos; las fases con LLM solo corren si hay clave co
 
 El cerebro vive en GBRAIN_HOME=salida/gbrain (PGLite, sin servidor), aparte de ~/.gbrain.
 
-Modelos:
-  chat (fases LLM de dream, think, expansión de consultas): inkling si .env trae OPENAI_BASE_URL y OPENAI_API_KEY
-    (gbrain lo usa como `litellm:<INKLING_MODEL>`); con CEREBRO_CHAT=local, Qwen3.5-9B en la GPU vía llama-server.
+Por defecto el cerebro es solo de conexiones: grafo tipado y búsqueda por palabras, sin GPU ni LLM. Opcional:
+  chat (fases LLM de dream, think, expansión de consultas): CEREBRO_CHAT=inkling usa inkling con la clave de .env
+    (gbrain lo ve como `litellm:<INKLING_MODEL>`); CEREBRO_CHAT=local, Qwen3.5-9B en la GPU vía llama-server.
   embeddings (búsqueda semántica; inkling no los ofrece): CEREBRO_LOCAL=1 la primera vez, luego se detecta solo.
     Qwen3-Embedding-0.6B con llama-server en modo router (http://127.0.0.1:8090); CEREBRO_EMBED_CPU=1 lo corre en
     CPU y deja la GPU libre. Si el servidor no está arriba, cerebro.py lo levanta y lo apaga al terminar;
@@ -55,7 +55,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 from extraer_api import cargar_env  # noqa: E402
-from tablas import organismo_corto  # noqa: E402
+from tablas import ORGANISMOS  # noqa: E402
 
 cargar_env()  # .env (no versionado): OPENAI_BASE_URL / OPENAI_API_KEY / INKLING_MODEL de inkling
 
@@ -79,18 +79,31 @@ def slug(s):
 
 def organismo(emisor):
     """(nombre corto, sede) del emisor de un oficio. «CONAF, Región de Antofagasta» -> («CONAF», «Región de Antofagasta»)."""
-    emisor = SEREMI_LARGO.sub("SEREMI", (emisor or "").strip())
+    corto, sede, _ = organismo_con_regla(emisor)
+    return corto, sede
+
+
+def organismo_con_regla(emisor):
+    """(nombre corto, sede, regla): la regla explica por qué el emisor quedó en ese organismo (se muestra en el grafo).
+    Mismo orden que tablas.organismo_corto, para usar los nombres cortos de los perfiles."""
+    original = (emisor or "").strip()
+    emisor = SEREMI_LARGO.sub("SEREMI", original)
     base, _, sede = emisor.partition(",")
     if not sede and (m := SUFIJO_REGION.search(base)):  # «SEREMI ... Región de Atacama» sin coma
         base, sede = base[: m.start()], m.group(0)
     sede = sede.strip(" ,")
+    previa = "«Secretaría Regional Ministerial» se abrevia SEREMI; " if emisor != original else ""
     for patron, corto in EXTRA:
         if re.search(patron, base, re.I):
-            return corto, sede
-    corto = (organismo_corto(base, "") or "").strip() or "Sin emisor"
-    if corto != base.strip() and not sede:  # «Ilustre Municipalidad de Copiapó» -> («Municipalidad», ese nombre)
-        sede = base.strip()
-    return corto, sede
+            return corto, sede, f"{previa}el patrón «{patron}» de cerebro.py lo lleva a {corto}"
+    for patron, corto in ORGANISMOS:
+        if re.search(patron, base, re.I):
+            if not sede:  # «Ilustre Municipalidad de Copiapó» -> («Municipalidad», ese nombre)
+                sede = base.strip()
+            return corto, sede, f"{previa}el patrón «{patron}» de tablas.py lo lleva a {corto}"
+    if not base.strip():
+        return "Sin emisor", sede, "el SEIA no registra emisor para este documento"
+    return base.strip(), sede, f"{previa}ninguna regla lo agrupa: se usa el nombre del emisor sin la región"
 
 
 def fecha_iso(f):
@@ -195,12 +208,27 @@ def titulo_documento(fila, archivo, principal):
     return titulo
 
 
+def por_que_seccion(razones):
+    """Sección «Por qué se conecta»: una línea por relación, `- verbo destino: motivo`, sin [[ ]] para no crear aristas."""
+    return "## Por qué se conecta\n\n" + "\n".join(f"- {verbo} {destino}: {motivo}" for verbo, destino, motivo in razones)
+
+
+def folios(filas, n=4):
+    fs = [f.get("folio") for f in filas if f.get("folio")]
+    return ", ".join(fs[:n]) + (f" y {len(fs) - n} más" if len(fs) > n else "")
+
+
+def resumen_clases(filas):
+    clases = [f.get("clase") or "?" for f in filas]
+    return ", ".join(f"{c} ×{clases.count(c)}" for c in sorted(set(clases)))
+
+
 def pagina_documento(id_exp, fila, archivo, principal, ocr):
     txt = DATA / "text" / str(id_exp) / (archivo + ".txt")
     if not txt.exists():
         return None
     cuerpo, n = paginas_md(txt.read_text(encoding="utf8", errors="replace"))
-    corto, sede = organismo(fila.get("emisor", ""))
+    corto, sede, regla = organismo_con_regla(fila.get("emisor", ""))
     titulo = titulo_documento(fila, archivo, principal)
     fm = frontmatter({
         "type": "documento", "title": titulo,
@@ -213,9 +241,17 @@ def pagina_documento(id_exp, fila, archivo, principal, ocr):
         "ocr": ocr.get(archivo), "paginas": n,
     })
     rel = [f"- pertenece_a [[proyectos/{id_exp}]]", f"- emitido_por [[organismos/{slug(corto)}]]"]
+    detalle = ", ".join(x for x in (fila.get("tipo"), f"folio {fila['folio']}" if fila.get("folio") else "",
+                                     f"ronda {fila['ronda']}" if fila.get("ronda") else "", fecha_iso(fila.get("fecha"))) if x)
+    razones = [("pertenece_a", f"proyectos/{id_exp}", f"el SEIA lista este documento en el expediente {id_exp} ({detalle})"),
+               ("emitido_por", f"organismos/{slug(corto)}",
+                f"el SEIA registra como emisor «{fila.get('emisor') or '(vacío)'}»; {regla}")]
     if archivo != principal:
         rel.append(f"- anexo_de [[documentos/{id_exp}/{slug(principal)}]]")
-    return f"{fm}\n\n# {titulo}\n\n{chr(10).join(rel)}\n\n{cuerpo}"
+        como = ("es un PDF enlazado dentro del documento principal (página de firma electrónica del SEIA)"
+                if "_anexo" in archivo.removeprefix(principal) else "es una URL adicional del mismo registro del SEIA")
+        razones.append(("anexo_de", f"documentos/{id_exp}/{slug(principal)}", f"{como}; se descargó como {archivo}"))
+    return f"{fm}\n\n# {titulo}\n\n{chr(10).join(rel)}\n\n{por_que_seccion(razones)}\n\n{cuerpo}"
 
 
 def titulo_archivo(stem):
@@ -231,10 +267,14 @@ def pagina_eia(id_exp, txt):
     fm = frontmatter({"type": "eia", "title": titulo, "date": fecha_expediente(id_exp),
                       "expediente": str(id_exp),
                       "archivo": f"data/eia/{id_exp}/txt/{txt.name}", "paginas": n})
-    return f"{fm}\n\n# {titulo}\n\n- capitulo_de [[proyectos/{id_exp}]]\n\n{cuerpo}"
+    razon = por_que_seccion([("capitulo_de", f"proyectos/{id_exp}",
+                              f"archivo del Estudio de Impacto Ambiental del expediente {id_exp}, descargado del SEIA "
+                              f"(data/eia/{id_exp}/txt/{txt.name})")])
+    return f"{fm}\n\n# {titulo}\n\n- capitulo_de [[proyectos/{id_exp}]]\n\n{razon}\n\n{cuerpo}"
 
 
 def pagina_proyecto(id_exp, m, orgs, docs, eia):
+    """orgs: {organismo: [filas de relevantes.csv]}: los pronunciamientos que sustentan cada evaluado_por."""
     fm = frontmatter({"type": "proyecto", "title": m.get("proyecto") or str(id_exp),
                       "date": fecha_expediente(id_exp), "expediente": str(id_exp),
                       **{k: m.get(k) for k in ("tipo_presentacion", "sector", "tipologia", "region", "comuna",
@@ -247,7 +287,12 @@ def pagina_proyecto(id_exp, m, orgs, docs, eia):
         f"{m.get('tipo_presentacion') or 'Presentación'} de {m['titular']}." if m.get("titular") else "",
         f"{m['region']} ({m.get('comuna') or 's/comuna'})." if m.get("region") else "") if x)
     lineas = [fm, "", f"# {m.get('proyecto') or id_exp}", "", resumen, "", "## Organismos que se pronunciaron", ""]
-    lineas += [f"- evaluado_por [[organismos/{slug(o)}]]" for o in sorted(set(orgs))] or ["_(sin pronunciamientos descargados)_"]
+    lineas += [f"- evaluado_por [[organismos/{slug(o)}]]" for o in sorted(orgs)] or ["_(sin pronunciamientos descargados)_"]
+    if orgs:
+        lineas += ["", por_que_seccion([
+            ("evaluado_por", f"organismos/{slug(o)}",
+             f"{len(fs)} documento(s) de {o} en este expediente ({resumen_clases(fs)}); folios {folios(fs)}")
+            for o, fs in sorted(orgs.items())])]
     lineas += ["", "## Documentos", ""]
     lineas += [f"- [[documentos/{id_exp}/{s}]] — {t}" for s, t in sorted(docs)] or ["_(no generados: cerebro.py {id_exp})_"]
     if eia:
@@ -255,8 +300,9 @@ def pagina_proyecto(id_exp, m, orgs, docs, eia):
     return "\n".join(lineas)
 
 
-def pagina_organismo(corto, apariciones):
-    """apariciones: lista de (id_exp, sede, clase, fecha ISO). date = su primer pronunciamiento con fecha."""
+def pagina_organismo(corto, apariciones, filas=None):
+    """apariciones: lista de (id_exp, sede, clase, fecha ISO). date = su primer pronunciamiento con fecha.
+    filas: {id_exp: [filas]} para explicar cada se_pronuncio_en."""
     sedes = sorted({s for _, s, _, _ in apariciones if s})
     fechas = sorted(f for _, _, _, f in apariciones if f)
     fm = frontmatter({"type": "organismo", "title": corto, "date": fechas[0] if fechas else None, "sedes": sedes})
@@ -267,6 +313,11 @@ def pagina_organismo(corto, apariciones):
         por_exp.setdefault(id_exp, []).append(clase)
     # La línea de relación termina en el enlace: si sigue texto, gbrain la lee como oración y no tipa la arista.
     lineas += [f"- se_pronuncio_en [[proyectos/{id_exp}]]" for id_exp in sorted(por_exp)]
+    if filas:
+        lineas += ["", por_que_seccion([
+            ("se_pronuncio_en", f"proyectos/{id_exp}",
+             f"{len(filas[id_exp])} documento(s) emitidos en el expediente {id_exp} ({resumen_clases(filas[id_exp])}); "
+             f"folios {folios(filas[id_exp])}") for id_exp in sorted(filas)])]
     lineas += ["", "## Documentos por expediente", "", "| Expediente | Documentos |", "|---|---|"]
     for id_exp in sorted(por_exp):
         clases = ", ".join(f"{c} ×{por_exp[id_exp].count(c)}" for c in sorted(set(por_exp[id_exp])))
@@ -294,23 +345,24 @@ def generar(ids, con_eia=False):
                 cambios += escribir(CEREBRO / "eia" / str(id_exp) / f"{slug(titulo_archivo(txt.stem))}.md", pagina_eia(id_exp, txt))
                 n_eia += 1
         print(f"cerebro {id_exp}: {n_docs} documentos, {n_eia} archivos del EIA", flush=True)
-    apariciones = {}
+    apariciones, filas_org = {}, {}
     locales = ids_locales()
     for id_exp in locales:
-        docs, orgs = [], []
+        docs, orgs = [], {}
         for fila in relevantes(id_exp):
             archivos = (fila.get("archivos") or "").split()
             if not archivos:
                 continue
             corto, sede = organismo(fila.get("emisor", ""))
             apariciones.setdefault(corto, []).append((id_exp, sede, fila.get("clase", ""), fecha_iso(fila.get("fecha"))))
-            orgs.append(corto)
+            orgs.setdefault(corto, []).append(fila)
+            filas_org.setdefault(corto, {}).setdefault(id_exp, []).append(fila)
             docs += [(slug(a), titulo_documento(fila, a, archivos[0])) for a in archivos
                      if (CEREBRO / "documentos" / id_exp / f"{slug(a)}.md").exists()]
         eia = sorted(p.stem for p in (CEREBRO / "eia" / id_exp).glob("*.md"))
         cambios += escribir(CEREBRO / "proyectos" / f"{id_exp}.md", pagina_proyecto(id_exp, meta(id_exp), orgs, docs, eia))
     for corto, ap in apariciones.items():
-        cambios += escribir(CEREBRO / "organismos" / f"{slug(corto)}.md", pagina_organismo(corto, ap))
+        cambios += escribir(CEREBRO / "organismos" / f"{slug(corto)}.md", pagina_organismo(corto, ap, filas_org.get(corto)))
     print(f"cerebro: {cambios} páginas nuevas o cambiadas en {CEREBRO} "
           f"({len(locales)} proyectos, {len(apariciones)} organismos)", flush=True)
     return cambios
@@ -333,16 +385,18 @@ def config_gbrain():
 
 
 def modo_local():
-    """Pedido con CEREBRO_LOCAL=1, o ya configurado: el cerebro embebe con llama-server."""
-    return os.environ.get("CEREBRO_LOCAL") == "1" or str(config_gbrain().get("embedding_model", "")).startswith("llama-server:")
+    """Pedido con CEREBRO_LOCAL=1, o ya configurado (embeddings de llama-server activos en el cerebro)."""
+    cfg = config_gbrain()
+    configurado = str(cfg.get("embedding_model", "")).startswith("llama-server:") and not cfg.get("embedding_disabled")
+    return os.environ.get("CEREBRO_LOCAL") == "1" or configurado
 
 
 def chat_inkling():
-    return os.environ.get("CEREBRO_CHAT") != "local" and bool(os.environ.get("OPENAI_API_KEY") and os.environ.get("OPENAI_BASE_URL"))
+    return os.environ.get("CEREBRO_CHAT") == "inkling" and bool(os.environ.get("OPENAI_API_KEY") and os.environ.get("OPENAI_BASE_URL"))
 
 
 def chat_local():
-    return not chat_inkling() and (os.environ.get("CEREBRO_CHAT") == "local" or modo_local())
+    return os.environ.get("CEREBRO_CHAT") == "local"
 
 
 def modelo_chat():
@@ -355,7 +409,10 @@ def modelo_chat():
 
 
 def entorno():
-    env = dict(os.environ, GBRAIN_HOME=str(GBRAIN_HOME.resolve()))
+    # gbrain toma OPENAI_API_KEY del entorno (y del .env del directorio): con la clave de inkling intentaría usar OpenAI.
+    # Se la quita siempre; si se pidió chat con inkling, va por LITELLM_* más abajo.
+    env = {k: v for k, v in os.environ.items() if k not in ("OPENAI_API_KEY", "OPENAI_BASE_URL")}
+    env["GBRAIN_HOME"] = str(GBRAIN_HOME.resolve())
     if modo_local() or chat_local():
         env["LLAMA_SERVER_BASE_URL"] = LLAMA_URL.rstrip("/") + "/v1"
     if chat_inkling():  # inkling es compatible con OpenAI: gbrain lo alcanza con su receta litellm
@@ -452,7 +509,9 @@ def gbrain(*args, check=True, capturar=False):
     exe = ejecutable()
     if not exe:
         raise FileNotFoundError("gbrain")
-    return subprocess.run([exe, *map(str, args)], env=entorno(), check=check, text=True,
+    GBRAIN_HOME.mkdir(parents=True, exist_ok=True)
+    # cwd = GBRAIN_HOME: gbrain lee el .env del directorio actual y el del repo trae la clave de inkling.
+    return subprocess.run([exe, *map(str, args)], env=entorno(), cwd=GBRAIN_HOME, check=check, text=True,
                           capture_output=capturar)
 
 
@@ -494,6 +553,10 @@ def iniciar():
         gbrain(*args_init(force=(GBRAIN_HOME / ".gbrain" / "config.json").exists()))
         # «- emitido_por [[organismos/x]]» como arista tipada (los verbos los declara esquema()).
         gbrain("config", "set", "line_grammar.enabled", "true")
+        # init activa el archivo de conversaciones (guardaría las sesiones de Claude Code en este cerebro) y la
+        # mantención automática: este cerebro solo indexa expedientes del SEIA.
+        gbrain("transcripts", "archive", "off")
+        gbrain("config", "set", "maintenance.auto", "false")
         marca.write_text(datetime.now().isoformat(timespec="seconds") + "\n", encoding="utf8")
     esquema()
     modelos()
@@ -583,6 +646,7 @@ def dream(dry_run=False):
 # ---------------------------------------------------------------- visor del grafo
 
 LINEA_RELACION = re.compile(r"^- ([a-z_]+) \[\[([^\]|]+)\]\]$", re.M)
+LINEA_MOTIVO = re.compile(r"^- ([a-z_]+) ([a-z0-9][a-z0-9/._-]*): (.+)$", re.M)
 CAMPOS_GRAFO = ("titulo", "tipo", "fecha", "expediente", "organismo", "sede", "clase", "ronda", "folio", "paginas", "ocr",
                 "archivo", "url", "titular", "region")
 
@@ -617,8 +681,10 @@ def datos_grafo():
             t = nodo["titulo"]
             nodo["corto"] = t if len(t) <= 44 else t[:43].rstrip() + "…"
         nodos.append({k: v for k, v in nodo.items() if v not in (None, "")})
-        aristas += [{"s": slug_md, "t": destino, "verbo": verbo} for verbo, destino in LINEA_RELACION.findall(texto)
-                    if verbo != "se_pronuncio_en"]
+        motivos = {(v, d): m for v, d, m in LINEA_MOTIVO.findall(texto)}
+        aristas += [{"s": slug_md, "t": destino, "verbo": verbo, **({"motivo": motivos[(verbo, destino)]}
+                                                                   if (verbo, destino) in motivos else {})}
+                    for verbo, destino in LINEA_RELACION.findall(texto) if verbo != "se_pronuncio_en"]
     ids = {n["id"] for n in nodos}
     return {"generado": datetime.now().strftime("%Y-%m-%d %H:%M"), "nodes": nodos,
             "links": [a for a in aristas if a["t"] in ids]}
