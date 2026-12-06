@@ -218,7 +218,8 @@ def resumen_md(ctx: dict[str, Any], regs: dict[str, Any], t: float) -> str:
          f"- Obras del EIA a menos de 30 m del bosque (polígonos): {len(candidatas(ctx))}.",
          f"- Supuestos: q = {Q_ESPECIFICO} m³/s/km² (documento del equipo), v_adm = {V_ADM} m/s (ilustrativo).",
          f"- Tiempo: {t:.0f} s.", "",
-         "| Obra | Fija | Iteraciones | Estado final | H (m) | Dist. final al bosque (m) | Camino de la Adenda real más cercano: dist. bosque (m) / cruza red |",
+         "| Obra | Fija | Iteraciones | Estado final | H (m) | Dist. final al bosque (m) "
+         "| Camino de la Adenda real más cercano: dist. bosque (m) / cruza red |",
          "|---|---|---|---|---|---|---|"]
     for oid, r in regs.items():
         dist = r["iteraciones"][-1]["resultados"][0]["valor"]
