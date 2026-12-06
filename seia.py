@@ -96,7 +96,25 @@ def buscar(nombre="", eia=True, aprobado=False, sector=None, desde="", hasta="",
 COLS = ["n", "numero", "folio", "tipo", "emisor", "destinatario", "fecha", "url", "urls_extra"]
 
 
-def documentos(id_exp):
+def documentos(id_exp, intentos=4):
+    """Lista de documentos del expediente. Si el SEIA responde vacío (desafío anti-bot), reintenta y nunca
+    sobrescribe una lista previa no vacía con una vacía."""
+    previo = DATA / "meta" / str(id_exp) / "documentos.csv"
+    for k in range(intentos):
+        filas = _documentos(id_exp)
+        if filas:
+            break
+        time.sleep(15 * (k + 1))
+    if not filas and previo.exists():
+        viejas = list(csv.DictReader(open(previo, encoding="utf8")))
+        if viejas:
+            print(f"  aviso: el SEIA devolvió 0 documentos para {id_exp}; se conserva la lista previa ({len(viejas)})",
+                  file=sys.stderr, flush=True)
+            return viejas
+    return _guardar_documentos(id_exp, filas)
+
+
+def _documentos(id_exp):
     raw, _, _ = http(f"{BASE}/expediente/xhr_expediente2.php?id_expediente={id_exp}")
     s = raw.decode("latin1")
     filas = []
@@ -115,6 +133,10 @@ def documentos(id_exp):
             "emisor": celdas[4], "destinatario": celdas[5], "fecha": celdas[6],
             "url": links[0] if links else "", "urls_extra": " ".join(links[1:]),
         })
+    return filas
+
+
+def _guardar_documentos(id_exp, filas):
     out = DATA / "meta" / str(id_exp)
     out.mkdir(parents=True, exist_ok=True)
     with open(out / "documentos.csv", "w", newline="", encoding="utf8") as f:
@@ -143,7 +165,17 @@ def clase(tipo):
         return "OBSERVACIONES"
     if "participaci" in t and ("anexo" in t or "observaciones" in t):
         return "PAC"
+    # documentos finales para la permisología (PAS): RCA, ICE y certificados PAS
+    if t.startswith("resolución de calificación ambiental") or t.startswith("resolucion de calificacion ambiental"):
+        return "RCA"
+    if t.startswith("informe consolidado de la evaluaci") and "icsara" not in t:
+        return "ICE"
+    if t.startswith("certificado pas"):
+        return "CERT_PAS"
     return None
+
+
+FINALES = ("RCA", "ICE", "CERT_PAS")
 
 
 def relevantes(filas):
@@ -163,6 +195,9 @@ def relevantes(filas):
         if not c:
             continue
         fd = fecha(f["fecha"])
+        if c in FINALES:  # no pertenecen a una ronda de ICSARA
+            sel.append({**f, "clase": c, "ronda": "final", "tardio": ""})
+            continue
         if c == "ICSARA":
             ronda = icsaras.index(fd) + 1
         elif c == "PAC":
