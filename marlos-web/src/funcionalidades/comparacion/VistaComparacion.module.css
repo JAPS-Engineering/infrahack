@@ -1,20 +1,42 @@
-.mesa { position: absolute; inset: 0; overflow: auto; padding: 72px var(--e-6) var(--e-7) var(--e-6); }
+/* La mesa empieza bajo las pestañas flotantes (16 de margen, 40 de pestañas, 8 de aire): al desplazarse, el titular no pasa por debajo. */
+.mesa { position: absolute; inset: calc(var(--e-4) + var(--control-compacto) + 8px + var(--e-2)) 0 0 0; overflow: auto; padding: var(--e-2) var(--e-6) var(--e-7) var(--e-6);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 var(--e-3)); mask-image: linear-gradient(to bottom, transparent 0, #000 var(--e-3)); }
 .hoja { max-width: 660px; margin: 0 0 0 var(--e-3); }
-.rotulo { font-size: var(--t-2xs); font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--tinta-3); }
+.rotulo { font-size: var(--t-2xs); font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--tinta-3); margin-top: var(--e-4); }
 .titular { font-family: var(--f-voz); font-weight: 500; font-size: var(--t-xxl); line-height: 1.1; letter-spacing: -.012em; margin-top: 8px; }
 .texto { color: var(--tinta-2); margin-top: 10px; line-height: 1.5; }
-.cifras { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 2px solid var(--tinta); border-bottom: 1px solid var(--linea); margin-top: var(--e-5); }
-.cifras div { padding: var(--e-3) var(--e-4) var(--e-4) 0; }
-.cifras div + div { border-left: 1px solid var(--linea); padding-left: var(--e-4); }
-.cifras dt { font-family: var(--f-voz); font-size: 38px; font-weight: 500; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.rotuloCifras { font-size: var(--t-2xs); font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--tinta-3); margin: var(--e-5) 0 6px; }
+.cifras, .metricas { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 2px solid var(--tinta); border-bottom: 1px solid var(--linea); }
+.metricas { grid-template-columns: repeat(4, 1fr); }
+.cifras div, .metricas div { padding: var(--e-3) var(--e-4) var(--e-4) 0; min-width: 0; }
+.cifras div + div, .metricas div + div { border-left: 1px solid var(--linea); padding-left: var(--e-4); }
+.cifras dt, .metricas dt { font-family: var(--f-voz); font-size: 38px; font-weight: 500; line-height: 1.1; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.metricas dt i { font-size: var(--t-l); font-style: italic; color: var(--tinta-3); }
 .cifras dt small { font-size: var(--t-l); color: var(--tinta-2); }
-.cifras dd { margin: 4px 0 0; font-size: var(--t-s); color: var(--tinta-2); line-height: 1.35; }
+.cifras dd, .metricas dd { margin: 4px 0 0; font-size: var(--t-s); color: var(--tinta-2); line-height: 1.35; }
+.metricas dd b { display: block; color: var(--tinta); font-weight: 600; margin-bottom: 2px; }
+.sinMetricas { border-top: 2px solid var(--tinta); border-bottom: 1px solid var(--linea); padding: var(--e-3) 0 var(--e-4); font-size: var(--t-s); color: var(--tinta-2); line-height: 1.5; }
 .subtitulo { font-family: var(--f-voz); font-weight: 500; font-size: var(--t-xl); margin: var(--e-6) 0 var(--e-3); }
 .volver { display: none; }
+/* Mesa angosta (ventana mediana con las tres columnas): las cuatro métricas pasan a dos por fila. */
+@container mesa (max-width: 620px) {
+  .mesa { padding-left: var(--e-4); padding-right: var(--e-4); }
+  .hoja { margin-left: 0; }
+  .metricas { grid-template-columns: repeat(2, 1fr); }
+  .metricas div:nth-child(odd) { border-left: 0; padding-left: 0; }
+  .metricas div:nth-child(n + 3) { border-top: 1px solid var(--linea); }
+}
 @media (max-width: 720px) {
-  .mesa { position: static; padding: var(--e-4); overflow: visible; }
+  .mesa { position: static; padding: var(--e-4); overflow: visible; -webkit-mask-image: none; mask-image: none; }
   .hoja { margin: 0; }
+  .rotulo { margin-top: 0; }
   .titular { font-size: 30px; }
+  .metricas { grid-template-columns: repeat(2, 1fr); }
+  .metricas div:nth-child(odd) { border-left: 0; padding-left: 0; }
+  .metricas div:nth-child(even) { padding-left: var(--e-3); }
+  .metricas div:nth-child(n + 3) { border-top: 1px solid var(--linea); }
+  .metricas div { padding-right: var(--e-3); }
+  .metricas dt { font-size: 32px; }
   .cifras { grid-template-columns: 1fr; }
   .cifras div + div { border-left: 0; border-top: 1px solid var(--linea); padding-left: 0; }
   .volver { display: block; border: 0; background: none; padding: 0; min-height: var(--tocable); font-weight: 600; color: var(--tinta); }
