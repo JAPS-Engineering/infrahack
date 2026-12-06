@@ -39,7 +39,7 @@ export interface Agrupacion {
 
 export const idCentro = (capitulo: number) => `capitulo:${capitulo}`
 
-/** Capítulo al que pertenece un documento; un faltante sin capítulo va con el capítulo que más lo cita. */
+/** Capítulo al que pertenece un documento; uno sin capítulo ni anexo (faltante, suelto) va con el capítulo que más lo cita. */
 function racimoDe(n: NodoApi, citas: Map<string, Map<number, number>>): number {
   if (n.capitulo != null) return n.capitulo
   const prefijo = n.anexo ? /^(\d+)/.exec(n.anexo)?.[1] : undefined
@@ -74,8 +74,17 @@ export function agrupar(nodos: NodoApi[], enlaces: EnlaceApi[]): Agrupacion {
     const leidas = lista.map((n) => ({ n, p: leerParte(n.titulo) }))
       .sort((a, b) => (a.p.letra ?? '').localeCompare(b.p.letra ?? '') || (a.p.parte ?? 0) - (b.p.parte ?? 0)
         || a.n.titulo.localeCompare(b.n.titulo, 'es', { numeric: true }))
-    leidas.forEach(({ n, p }, i) => {
-      const sigla = p.letra ? `${p.letra}${p.parte ?? ''}` : String(p.parte ?? i + 1)
+    // sin letra de sección, la sigla es el número de parte; los archivos sin «Parte N» toman el siguiente libre
+    const usadas = new Set(leidas.filter(({ p }) => !p.letra && p.parte != null).map(({ p }) => p.parte))
+    let libre = 1
+    leidas.forEach(({ n, p }) => {
+      let numero = p.parte
+      if (!p.letra && numero == null) {
+        while (usadas.has(libre)) libre++
+        numero = libre
+        usadas.add(libre)
+      }
+      const sigla = p.letra ? `${p.letra}${p.parte ?? ''}` : String(numero)
       const nombre = p.letra
         ? `${cap}${p.letra}${p.tema ? ` ${p.tema}` : ''}${p.parte ? `, parte ${p.parte}` : ''}`
         : `Cap. ${cap}, parte ${sigla}${p.tema ? ` ${p.tema}` : ''}`

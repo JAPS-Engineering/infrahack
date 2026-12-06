@@ -10,8 +10,8 @@ implementador y quien audite. Cada decisión se puede comprobar en las capturas 
 - Lo vigente que no se puede cambiar: los contratos del backend en `docs/marlos/diseno.md` (tipos de evento, forma del
   hallazgo, API en 127.0.0.1:8770), la regla de que una cita no verificada no dibuja arista, y la regla de que en modo
   a ciegas los oficios y el ICSARA real solo aparecen en la Comparación.
-- Restricciones técnicas: grafo en canvas con `force-graph` 1.43, nodos = archivos (nunca páginas), anexos colapsados en
-  su capítulo sobre 300 archivos, burbujas de agentes y partículas en el mismo canvas.
+- Restricciones técnicas: grafo en canvas con `force-graph` 1.43, nodos = archivos (nunca páginas), partes de un mismo
+  capítulo agrupadas bajo él (4.4), burbujas de agentes y partículas en el mismo canvas.
 
 ## 2. Dirección
 
@@ -197,16 +197,15 @@ Fuente de verdad del dibujo: `bocetos/grafo.js` (SVG estático que fija formas y
 | Portada de anexo | Cuadrado sin líneas | Igual que anexo | radio 7 | Nunca |
 | Apéndice | Cuadrado pequeño | Relleno `tinta-3` | radio 5 + 0,7 por raíz de páginas | Con zoom 2 o más |
 | Documento suelto | Círculo pequeño | `superficie` con borde `tinta` 1,4 | radio 4,5 | Solo al pasar el puntero o con foco |
-| Faltante | Círculo punteado (3 y 2,4) con "?" | `faltante-suave` con borde `faltante` 1,5 | radio 8 | "An. 10.6 falta", en `faltante` |
+| Faltante | Círculo punteado (2,4 y 2) con "?" | `faltante-suave` con borde `faltante` 1,5 | radio 6 | "An. 10.6 falta", en `faltante` |
 
 Etiquetas: Source Sans 3, 12,5 px seminegrita en capítulos y 11 px en el resto, con un trazo de 4 px del color del lienzo
 detrás (halo de legibilidad, no brillo). Si el nodo está en el 15 % derecho del encuadre, la etiqueta va a su izquierda.
 
 Disposición: fuerza de `force-graph` más una atracción suave de cada nodo al ancla de su capítulo, y de cada faltante a
 un arco alrededor de su capítulo (los 3.x rodean el Cap. 3, los 10.x el Cap. 10). Las aristas `remite_a` hacia faltantes
-no mueven al faltante; así el ocre queda agrupado y no ensucia el centro. Con más de 300 archivos, los anexos se
-colapsan en su capítulo: el capítulo dibuja un segundo anillo fino y un número "+42 anexos" al costado; doble clic los
-despliega.
+no mueven al faltante; así el ocre queda agrupado y no ensucia el centro. Desde el grafo limpio (4.4) la disposición
+usa anclas fijas en anillo sin fuerzas de aristas; 4.4 manda donde difiera de este párrafo.
 
 ### 4.2 Aristas (relaciones con motivo)
 
@@ -235,6 +234,85 @@ burbujas.
   quien lo lee.
 - Rótulo "pág. 21" junto a la burbuja, del lado de afuera.
 - Una cita no verificada no dibuja línea ni partículas (regla del backend).
+
+### 4.4 Grafos grandes: agrupación y nivel de detalle
+
+Código: `src/funcionalidades/grafo/agrupacion.ts` (agrupar, fundir y nivel de detalle), `etiquetas.ts` (ubicación de
+etiquetas), `disposicion.ts` (racimos y anclas) y `EscenaGrafo.ts` (prioridades). Pruebas: `agrupacion.test.ts` y
+`etiquetas.test.ts`, con una muestra recortada de Penco en `__fixtures__/grafo-penco.json`.
+
+**Cuándo cambia el comportamiento.** No hay un umbral por tamaño del EIA: las mismas reglas corren en todos. Lo que
+cambia con el tamaño es cuánto se ve. La agrupación se decide capítulo por capítulo: un capítulo que llega en dos o más
+archivos (sin contar faltantes) pasa a un nodo de capítulo con sus partes; uno de un solo archivo se dibuja como en 4.1.
+En Penco (105 documentos, 697 relaciones) solo el Cap. 3 se agrupa, con 5 archivos: secciones A, B parte 1, B parte 2, C
+y D. Un EIA con un archivo por capítulo, como Cardenilla, no tiene ningún nodo agrupado.
+
+**Un nodo por capítulo con sus partes.**
+
+- Centro: nodo virtual `capitulo:N` (no es un documento ni abre el lector). Círculo `tinta` con el número, como un
+  capítulo, más un segundo anillo fino `tinta-3` a 3,2 de su borde. Radio de capítulo según su parte más larga (9 + 1,5
+  por raíz de páginas) con tope 30; sus páginas son la suma de las partes. Nombre: "Cap. 3 Línea de base" si todas las
+  partes comparten rol; si no, "Cap. 3".
+- Partes: satélites circulares `tinta-2` de radio 6 + 0,4 por raíz de páginas, con su sigla en `lienzo` dentro ("A",
+  "B1"). Sigla y nombre salen del archivo ("Capitulo 03-Seccion B- Ecosistemas Terrestres Parte 1 Rev.0" da "B1" y "3B
+  Ecosistemas terrestres, parte 1"); sin sección, la sigla es el número de parte o la posición. Van ordenadas A, B1, B2,
+  C, D, en un arco pegado al centro y hacia afuera del anillo, a la suma de ambos radios más 3.
+- Cada parte se une a su centro con una arista `parte_de` agregada por la app. Las relaciones del backend siguen en cada
+  parte: no se trasladan al centro.
+- Clic o Enter sobre el centro acerca la vista a sus partes. Pasar el puntero, enfocarlo o resaltarlo activa también sus
+  partes, y su ficha dice "5 partes, 1284 páginas. Clic para acercar sus partes."
+
+**Racimos y faltantes.** Cada documento va al racimo de su capítulo. Si no tiene capítulo, al del número con que empieza
+su anexo (el faltante 3C.43 va al Cap. 3); si tampoco, al capítulo que más lo cita (empate: el de menor número); si nadie
+lo cita, al grupo sin capítulo que cierra el anillo. Los racimos forman un anillo algo más alto que ancho, ordenado por
+capítulo desde arriba y en el sentido del reloj. Dentro de cada racimo, los documentos se ordenan en un girasol y los
+faltantes en otro girasol más chico al costado, así el ocre queda junto y no se mezcla. El faltante baja a radio 6,
+opacidad 0,85 y punteado 2,4 y 2, siempre con su "?". Con zoom menor a 2,2 los faltantes de un racimo llevan un solo
+rótulo "Faltan 27" (o "Falta 1"), abajo o arriba del grupo; con zoom 2,2 o más cada uno lleva el suyo, "An. 10.6 falta".
+Con un documento resaltado, el rótulo del grupo solo se muestra si alguno de sus faltantes es vecino.
+
+**Aristas por defecto y a demanda.**
+
+- En reposo solo se ve la estructura: `parte_de`, a opacidad 0,42. En Penco son 77 de las 697 relaciones.
+- Las de un documento (`remite_a`, `trata_tema`, `pas`, desde y hacia él) aparecen al pasar el puntero, con foco o al
+  resaltarlo; las de un centro incluyen las de todas sus partes.
+- La leyenda tiene el grupo "Relaciones a la vista": cada trazo es un botón que enciende o apaga su capa para todo el
+  grafo (`aria-pressed`), con la nota "Las de un documento se ven al pasar sobre él o al elegirlo."
+- Durante la ingesta, una relación que llega en una capa apagada se dibuja con su entrada normal, queda un momento y se
+  desvanece en 1,4 s.
+
+**Fusión.** Las relaciones del mismo verbo entre los mismos dos documentos se dibujan como una sola arista. `remite_a` y
+`parte_de` respetan el sentido (A remite a B y B remite a A son dos aristas); `trata_tema` y `pas` no. La arista guarda
+la cuenta y los motivos distintos. El grosor se multiplica por 1 + 0,6 por log2 de la cuenta, con tope 3 (1,6 en `pas`;
+`parte_de` no cambia). La ficha agrega la cuenta al título, "(3 relaciones)", y muestra hasta tres motivos; si hay más,
+cierra con "y 2 motivos más". El total de relaciones de un nodo suma las cuentas sin las aristas agregadas por la app; el lector recibe
+las relaciones del backend sin fundir.
+
+**Etiquetas y prioridad.** Cada cuadro se arman las candidatas con su prioridad y se ubican de mayor a menor (empate: el
+nodo más grande y luego el id):
+
+| Prioridad | Etiqueta | Cuándo |
+|---|---|---|
+| 100 | Documento resaltado, con foco o bajo el puntero | Siempre, entera |
+| 90 | Documento que lee un agente | Siempre, entera |
+| 75 y 70 | Centro y documento vecino del resaltado o del puntero | Siempre |
+| 60 | Centro de capítulo | Siempre |
+| 40 | Rótulo "Faltan N" del racimo | Zoom menor a 2,2 |
+| 35 | Parte de capítulo | Zoom 1,3 o más |
+| 30 | Anexo (no portada) | Zoom 1,6 o más |
+| 20 | Apéndice | Zoom 2,4 o más |
+| 15 | Faltante | Zoom 2,2 o más |
+
+Documentos sueltos y portadas solo tienen etiqueta como activos o vecinos. Un nodo atenuado por un resaltado no lleva
+etiqueta, salvo el del foco. Cada etiqueta prueba sus lados en orden (derecha, izquierda, abajo, arriba; izquierda
+primero si el nodo está en la mitad izquierda del anillo o en el 15 % derecho de la pantalla; el rótulo de faltantes
+prueba abajo y arriba primero) y se queda en el primero que no choca con una etiqueta ya puesta, no tapa otro nodo y cabe
+en el lienzo, a 6 px de pantalla del borde del nodo. La de un centro se mide desde fuera de sus satélites y no la
+estorban sus propias partes. Si ningún lado sirve, la etiqueta no se dibuja. Las de prioridad 60 o más van igual al
+primer lado que cabe en el lienzo aunque rocen un nodo, pero no pisan otra etiqueta; solo las de 90 o más se dibujan
+aunque se encimen. En reposo el texto pierde el "Rev.0" final y se recorta a 34 caracteres con "…" (18 en un lienzo de
+menos de 560 px con zoom menor a 1). En un lienzo ancho, el encuadre general deja lugar a las etiquetas de los centros;
+en uno angosto no, y las que no caben se ocultan.
 
 ## 5. Composición por momento
 
