@@ -12,13 +12,13 @@ import time
 from datetime import datetime
 from pathlib import Path
 
-from fastapi import FastAPI, HTTPException, Request
+from fastapi import FastAPI, HTTPException, Request, Response
 from fastapi.responses import FileResponse, PlainTextResponse, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 from starlette.datastructures import UploadFile  # el formulario entrega el de Starlette
 
-from . import ROOT, SALIDA, corrida, evaluar, ingesta, seleccion
+from . import ROOT, SALIDA, argos, corrida, evaluar, ingesta, seleccion
 from .eventos import leer
 from .motores import MOTORES
 
@@ -104,7 +104,18 @@ def ver_proyecto(p: str):
     corridas = sorted((leer_json(c / "corrida.json") for c in (base / "corridas").glob("*") if (c / "corrida.json").exists()),
                       key=lambda x: x["id"], reverse=True) if (base / "corridas").exists() else []
     organismos = leer_json(base / "organismos.json") if (base / "organismos.json").exists() else []
-    return {**leer_json(base / "proyecto.json"), "organismos": organismos, "corridas": corridas}
+    info = leer_json(base / "proyecto.json")
+    return {**info, "organismos": organismos, "corridas": corridas, "argos": argos.carpeta(info.get("seia_id")) is not None}
+
+
+@app.get("/api/proyectos/{p}/argos/{archivo}")
+def datos_argos(p: str, archivo: str):
+    """geometria, sesion o iteracion de Argos (mapa e iteración); 404 si el proyecto no tiene esos datos."""
+    nombre = f"{archivo}.json"
+    d = argos.carpeta(leer_json(proyecto_dir(p) / "proyecto.json").get("seia_id"))
+    if d is None or nombre not in argos.FUENTES:
+        raise HTTPException(404, f"el proyecto {p} no tiene datos de Argos ({archivo})")
+    return FileResponse(d / nombre, media_type="application/json")
 
 
 @app.get("/api/proyectos/{p}/grafo")
@@ -143,7 +154,7 @@ def estimar(p: str, datos: NuevaCorrida):
     if datos.motor not in MOTORES:
         raise HTTPException(422, f"motor desconocido: {datos.motor}")
     try:
-        return corrida.estimar(p, datos.motor, datos.organismos)
+        return corrida.estimar(p, datos.motor, datos.organismos, datos.tope_grupos)
     except NotImplementedError as e:
         raise HTTPException(422, str(e)) from e
 
@@ -202,11 +213,19 @@ def ver_icsara(p: str, c: str, formato: str = "json"):
     return [json.loads(linea) for linea in f.read_text(encoding="utf8").splitlines()] if f.exists() else []
 
 
+def carpeta_evaluacion(d: Path) -> Path:
+    """La del juez Claude si existe: el juez inkling es indulgente (marca casi todo como útil)."""
+    claude = d / "evaluacion-claude"
+    return claude if (claude / "resumen.json").exists() else d / "evaluacion"
+
+
 @app.get("/api/proyectos/{p}/corridas/{c}/evaluacion")
-def ver_evaluacion(p: str, c: str):
-    f = corrida_dir(p, c) / "evaluacion" / "resumen.json"
+def ver_evaluacion(p: str, c: str, response: Response):
+    carpeta = carpeta_evaluacion(corrida_dir(p, c))
+    f = carpeta / "resumen.json"
     if not f.exists():
         raise HTTPException(404, "sin evaluación (solo a ciegas, al terminar: python -m marlos evaluar)")
+    response.headers["X-Marlos-Juez"] = "claude" if carpeta.name.endswith("claude") else "inkling"
     return leer_json(f)
 
 
@@ -229,7 +248,7 @@ def reales_por_organismo(p: str, c: str):
 @app.get("/api/proyectos/{p}/corridas/{c}/evaluacion/detalle/{entidad}")
 def detalle_evaluacion(p: str, c: str, entidad: str):
     """Juicio de un organismo, observación real por observación real, con su texto de ronda 1."""
-    f = corrida_dir(p, c) / "evaluacion" / f"{entidad.replace(' ', '_')}.json"
+    f = carpeta_evaluacion(corrida_dir(p, c)) / f"{entidad.replace(' ', '_')}.json"
     if ".." in entidad or "/" in entidad or not f.exists():
         raise HTTPException(404, f"sin evaluación de {entidad}")
     datos = leer_json(f)

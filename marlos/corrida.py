@@ -86,7 +86,7 @@ def nuevo_id(motor: str) -> str:
     return f"{datetime.now():%Y%m%d-%H%M%S}-{motor}"
 
 
-def estimar(proyecto: str, motor: str, organismos: list[str] | None = None) -> dict:
+def estimar(proyecto: str, motor: str, organismos: list[str] | None = None, tope_grupos: int | None = None) -> dict:
     """Agentes, tokens y minutos aproximados, sin llamar a ningún modelo ni reconstruir perfiles."""
     base = SALIDA / proyecto
     info = json.loads((base / "proyecto.json").read_text(encoding="utf8"))
@@ -100,7 +100,7 @@ def estimar(proyecto: str, motor: str, organismos: list[str] | None = None) -> d
     for e in entidades:
         stats = por_ent.get(e, {"componentes": {}, "pas": {}})
         lb = competencias.ficha(e, por_ent)["lb"]
-        for g, docs in grupos.armar(indice, textos, stats["componentes"], set(), lb=lb).items():
+        for g, docs in list(grupos.armar(indice, textos, stats["componentes"], set(), lb=lb).items())[:tope_grupos]:
             est = eng.estimar(Tarea(agente=f"{e}·{g}", entidad=e, grupo=g, docs=docs, perfil={}, contexto="",
                                     carpeta=base, eia=base / "eia"))
             total["agentes"] += 1

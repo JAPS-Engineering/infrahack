@@ -4,6 +4,7 @@
   python -m marlos proyecto --pdf a.pdf b.zip --nombre "Mina X" [--sector Mineria --region "Región de ..."]
   python -m marlos revisar seia-2149563100 [--motor inkling|falso] [--organismos SAG DGA ...] [--tope-grupos N]
   python -m marlos evaluar seia-2149563100 [CORRIDA]                   comparar con lo real (solo a ciegas)
+  python -m marlos argos importar <repo-argos> [--proyecto 2161730166]   datos del mapa y la iteración (Penco)
   python -m marlos servidor [--puerto 8770]                            API y SSE (y la app si está compilada)
 """
 import argparse
@@ -30,6 +31,10 @@ def main(argv=None):
     r.add_argument("--motor", default="inkling", choices=MOTORES)
     r.add_argument("--organismos", nargs="+", help="por defecto, los sugeridos")
     r.add_argument("--tope-grupos", type=int, help="máximo de grupos por organismo (corridas de prueba)")
+    g = sub.add_parser("argos", help="importar los datos de Argos (mapa e iteración) para un expediente")
+    g.add_argument("accion", choices=["importar"])
+    g.add_argument("repo", help="carpeta del repo de Argos (hack-infra-gato-andino)")
+    g.add_argument("--proyecto", default="2161730166", help="id del expediente del SEIA")
     s = sub.add_parser("servidor", help="API y SSE de Marlos en http://127.0.0.1:8770")
     s.add_argument("--puerto", type=int, default=8770)
     v = sub.add_parser("evaluar", help="comparar el oficio simulado de cada organismo con el real (a ciegas)")
@@ -38,6 +43,14 @@ def main(argv=None):
     v.add_argument("--juez", choices=("inkling", "claude"), default="inkling",
                    help="modelo que juzga; con claude el resultado va a evaluacion-claude/")
     a = ap.parse_args(argv)
+    if a.cmd == "argos":
+        from pathlib import Path
+
+        from .argos import importar
+        destino = importar(Path(a.repo), a.proyecto)
+        print(f"Argos importado en {destino}")
+        print((destino / "PROCEDENCIA.md").read_text(encoding="utf8"))
+        return 0
     if a.cmd == "servidor":
         import uvicorn
 

@@ -109,3 +109,17 @@ def test_comparacion_reales_y_detalle_por_organismo(cliente, proyecto, monkeypat
     assert [(r["id"], r["cobertura"], r["resumen"]) for r in d["reales"]] == [
         ("R2", "parcial", "Falta modelo de aire"), ("R1", "no", "Falta plan de residuos")]
     assert cliente.get(f"{base}/detalle/DGA").status_code == 404
+
+
+def test_evaluacion_prefiere_el_juez_claude(cliente, proyecto):  # noqa: F811
+    cid = cliente.post("/api/proyectos/mina-sintetica/corridas", json={"motor": "falso"}).json()["corrida"]
+    eventos_sse(cliente, f"/api/proyectos/mina-sintetica/corridas/{cid}/eventos")
+    d = proyecto / "corridas" / cid
+    (d / "evaluacion").mkdir()
+    (d / "evaluacion" / "resumen.json").write_text(json.dumps({"SAG": {"precision_util": 100.0}}))
+    r = cliente.get(f"/api/proyectos/mina-sintetica/corridas/{cid}/evaluacion")
+    assert r.json()["SAG"]["precision_util"] == 100.0 and r.headers["x-marlos-juez"] == "inkling"
+    (d / "evaluacion-claude").mkdir()
+    (d / "evaluacion-claude" / "resumen.json").write_text(json.dumps({"SAG": {"precision_util": 70.9}}))
+    r = cliente.get(f"/api/proyectos/mina-sintetica/corridas/{cid}/evaluacion")
+    assert r.json()["SAG"]["precision_util"] == 70.9 and r.headers["x-marlos-juez"] == "claude"
