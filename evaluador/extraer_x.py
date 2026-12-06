@@ -61,6 +61,7 @@ def paginas(docs: list[Path]) -> list[Pagina]:
     out: list[Pagina] = []
     for p in sorted(docs):
         t = p.read_text(encoding="utf8", errors="replace")
+        t = re.sub(r"[ \t]+", " ", t)  # pdftotext -layout infla los espacios; la cita se verifica normalizada
         partes = t.split("\f") if "\f" in t else [t[i:i + PAG_SIN_SALTOS] for i in range(0, len(t), PAG_SIN_SALTOS)]
         out += [Pagina(p.stem, n, s) for n, s in enumerate(partes, 1) if s.strip()]
     return out

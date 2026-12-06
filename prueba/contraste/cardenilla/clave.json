@@ -1,0 +1,14 @@
+{
+ "A": {
+  "metodo": "revisor_inkling",
+  "observaciones": 14
+ },
+ "B": {
+  "metodo": "revisor_claude",
+  "observaciones": 135
+ },
+ "C": {
+  "metodo": "reglas",
+  "observaciones": 30
+ }
+}

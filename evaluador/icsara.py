@@ -52,7 +52,8 @@ def tipo_obs(regla: Regla, res: Resultado) -> str:
 def evidencia(res: Resultado, docs: str) -> str:
     if res.fuentes:
         return " · ".join(f"«{f.cita[:200]}» ({f.doc}, p. {f.pagina})" for f in res.fuentes[:3])
-    return f"no se encontró {res.detalle.replace('no se encontró ', '')} en {docs}"
+    dato = res.detalle.replace("no se encontró ", "").replace("_", " ")
+    return f"no se encontró en el EIA: {dato} (revisados: {docs})"
 
 
 def seleccionar(reglas: list[Regla], resultados: list[Resultado], con_juicio: bool = False) -> list[Resultado]:
