@@ -42,6 +42,11 @@ ROLES = [
     ("descripcion_proyecto", r"descripci"),
 ]
 
+# Capítulos sin papel en el ICSARA: se muestran con su título y los agentes no los leen. Sin esto, el Resumen
+# Ejecutivo heredaba «art11» y el Listado de profesionales «prediccion_impactos» por palabras de su primera página.
+RX_SIN_PAPEL = re.compile(r"resumen\s+ejecutivo|profesionales|negociaci|bibliograf|glosario|referencias", re.I)
+
+
 # Componentes (claves de taxonomia.md) reconocibles en el texto de un EIA.
 TEMAS = {
     "calidad_aire": r"calidad\s+del\s+aire|\bMP\s?10\b|\bMP\s?2[,.]5\b|emisiones\s+atmosf",
@@ -191,15 +196,23 @@ def analizar(carpeta_txt: Path) -> tuple[list[Documento], dict[str, list[str]]]:
         docs.append(d)
         textos[d.doc] = limpiar(pags)
     # papel de cada número de capítulo: por el título del archivo del capítulo (o de su carpeta)
-    papel = {}
+    papel, sin_papel = {}, set()
     for d in docs:
-        if d.capitulo is not None and d.tipo in ("capitulo", "documento", "anexo", "seccion"):
-            rol = rol_de_titulo(d.titulo if d.tipo == "capitulo" else d.carpeta)
-            if rol is None and d.tipo == "capitulo":  # «Cap 5»: el título está en la primera página
+        if d.tipo == "capitulo" and d.capitulo is not None and RX_SIN_PAPEL.search(archivo_de(d)):
+            sin_papel.add(d.capitulo)
+    for d in docs:
+        if d.capitulo is not None and d.capitulo not in sin_papel and d.tipo in ("capitulo", "documento", "anexo", "seccion"):
+            rol = rol_de_titulo(archivo_de(d) if d.tipo == "capitulo" else d.carpeta)
+            if rol is None and d.tipo == "capitulo":  # «Cap 5» o «Sección A Medio Físico»: lo dice su 1.ª página
                 rol = rol_de_titulo(" ".join(" ".join(textos[d.doc][:2]).split())[:1500])
             if rol and (d.tipo == "capitulo" or d.capitulo not in papel):
                 papel[d.capitulo] = rol
     for d in docs:
-        if d.capitulo is not None and d.rol is None:
+        if d.capitulo is not None and d.rol is None and d.capitulo not in sin_papel:
             d.rol = papel.get(d.capitulo) or ROL_POR_NUMERO.get(d.capitulo)
     return docs, textos
+
+
+def archivo_de(d: Documento) -> str:
+    """Nombre del archivo sin la carpeta: «Carpeta — Archivo» -> «Archivo»."""
+    return d.titulo.split(" — ")[-1]

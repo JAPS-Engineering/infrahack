@@ -1,4 +1,4 @@
-"""Marlos, hito 1: clasificación de documentos, entrelazado del EIA, selección de organismos e ingesta a ciegas."""
+"""Argos, hito 1: clasificación de documentos, entrelazado del EIA, selección de organismos e ingesta a ciegas."""
 import csv
 import json
 
@@ -154,3 +154,18 @@ def test_registro_de_eventos_reanuda_por_id(tmp_path):
     r.emitir("b")
     assert [e["id"] for e in eventos.leer(tmp_path / "e.jsonl", desde=1)] == [2]
     assert eventos.Registro(tmp_path / "e.jsonl").emitir("c")["id"] == 3
+
+
+def test_capitulos_sin_papel_y_titulo_que_manda(tmp_path):
+    from marlos import documentos
+    casos = {
+        "Capitulo 00. Resumen Ejecutivo Rev.0. F": "Este resumen trata los efectos del art. 11 y la predicción de impactos.",
+        "Capitulo 17 Listado de profesionales Rev.0": "Profesionales a cargo de la predicción y evaluación de impactos.",
+        "Capitulo 05 Rev.0": "Capítulo 5. Análisis de los efectos, características o circunstancias del artículo 11.",
+        "Capitulo 04 Prediccion y Evaluacion de Impactos Rev.0": "texto",
+    }
+    for titulo, texto in casos.items():
+        (tmp_path / f"{titulo}.txt").write_text(texto)
+    roles = {d.capitulo: d.rol for d in documentos.analizar(tmp_path)[0]}
+    assert roles[0] is None and roles[17] is None
+    assert roles[5] == "art11" and roles[4] == "prediccion_impactos"
