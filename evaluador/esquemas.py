@@ -102,6 +102,7 @@ class Regla:
     unidad: str = ""
     tolerancia: float = 0.02  # consistencia: diferencia relativa aceptada
     aplica_si: str = ""  # atributo booleano de x; False con fuente -> no_aplica
+    linea_base: bool = False  # magnitud protegida: se mide contra la versión más conservadora (B*)
     pregunta: str = ""
     capitulo_icsara: str = "otro"
     componente: str = "general"
@@ -133,7 +134,8 @@ class Regla:
             id=str(d["id"]), servicio=str(d.get("servicio", "")), tipo=tipo,  # type: ignore[arg-type]
             atributo=slug(str(d["atributo"])), sujeto=str(d.get("sujeto", "")), comparador=comp, valor=valor,
             unidad=str(d.get("unidad", "")), tolerancia=float(d.get("tolerancia", 0.02) or 0.02),
-            aplica_si=slug(str(d.get("aplica_si", "") or "")), pregunta=str(d.get("pregunta", "")),
+            aplica_si=slug(str(d.get("aplica_si", "") or "")), linea_base=bool(d.get("linea_base", False)),
+            pregunta=str(d.get("pregunta", "")),
             capitulo_icsara=str(d.get("capitulo_icsara", "otro")), componente=str(d.get("componente", "general")),
             gravedad=grav if grav in GRAVEDADES else "media", consecuencia=str(d.get("consecuencia", "")),
             fuente=[str(x) for x in d.get("fuente", []) or []],
