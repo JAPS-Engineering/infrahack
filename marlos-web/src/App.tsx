@@ -7,6 +7,10 @@ import { useRuta } from './rutas/useRuta'
 
 export function App() {
   const [ruta, navegar] = useRuta()
+  const demo = import.meta.env.VITE_ARGOS_DEMO
+  if (demo && (ruta.pantalla !== 'corrida' || ruta.p !== demo)) {
+    return <ResolverProyecto p={demo} navegar={navegar} />
+  }
   switch (ruta.pantalla) {
     case 'inicio': return <PantallaInicio navegar={navegar} />
     case 'proyecto': return <ResolverProyecto p={ruta.p} navegar={navegar} />

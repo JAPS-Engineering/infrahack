@@ -1,0 +1,15 @@
+[Unit]
+Description=Argos demo de Penco
+After=network.target
+[Service]
+DynamicUser=yes
+WorkingDirectory=/opt/argos
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/opt/argos/.venv/bin/python -m uvicorn marlos.app:app --host 127.0.0.1 --port 8770
+Restart=on-failure
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+NoNewPrivileges=true
+[Install]
+WantedBy=multi-user.target
