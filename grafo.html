@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cerebro SEIA</title>
+<style>
+  :root {
+    --fondo: #f6f5f1; --panel: #ffffff; --texto: #1c1d21; --suave: #6b6e76; --borde: #e3e1da;
+    --acento: #1f5fbf; --lienzo: #fbfaf7;
+    --c-proyecto: #1f5fbf; --c-organismo: #c27803; --c-observaciones: #d1435b; --c-icsara: #7a4fd1;
+    --c-conforme: #2f9e5b; --c-documento: #8a8f98; --c-eia: #138a9e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --fondo: #121316; --panel: #1a1c20; --texto: #e8e8ea; --suave: #9a9ea8; --borde: #2a2d33;
+      --acento: #6ea4ff; --lienzo: #0f1013;
+      --c-proyecto: #6ea4ff; --c-organismo: #f0a73a; --c-observaciones: #f2687e; --c-icsara: #a98af0;
+      --c-conforme: #5cc98a; --c-documento: #7d828c; --c-eia: #3cc0d4;
+    }
+  }
+  :root[data-theme="dark"] {
+    --fondo: #121316; --panel: #1a1c20; --texto: #e8e8ea; --suave: #9a9ea8; --borde: #2a2d33;
+    --acento: #6ea4ff; --lienzo: #0f1013;
+    --c-proyecto: #6ea4ff; --c-organismo: #f0a73a; --c-observaciones: #f2687e; --c-icsara: #a98af0;
+    --c-conforme: #5cc98a; --c-documento: #7d828c; --c-eia: #3cc0d4;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body { background: var(--fondo); color: var(--texto); font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
+         display: grid; grid-template-columns: 300px 1fr 360px; grid-template-rows: 100%; overflow: hidden; }
+  aside { background: var(--panel); border-right: 1px solid var(--borde); padding: 18px 16px; overflow-y: auto; }
+  #ficha { border-right: 0; border-left: 1px solid var(--borde); }
+  main { position: relative; background: var(--lienzo); min-width: 0; }
+  #lienzo { position: absolute; inset: 0; }
+  h1 { font-size: 17px; margin: 0 0 2px; letter-spacing: -0.01em; }
+  .sub { color: var(--suave); font-size: 12.5px; margin: 0 0 16px; }
+  h2 { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--suave); margin: 18px 0 8px; font-weight: 600; }
+  input[type=search], select { width: 100%; padding: 8px 10px; border: 1px solid var(--borde); border-radius: 8px;
+         background: var(--fondo); color: var(--texto); font: inherit; }
+  input[type=search]:focus-visible, select:focus-visible, button:focus-visible, a:focus-visible { outline: 2px solid var(--acento); outline-offset: 1px; }
+  .tipos label { display: flex; align-items: center; gap: 8px; padding: 4px 2px; cursor: pointer; }
+  .tipos .n { margin-left: auto; color: var(--suave); font-variant-numeric: tabular-nums; font-size: 12.5px; }
+  .punto { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+  button { padding: 7px 10px; border: 1px solid var(--borde); border-radius: 8px; background: var(--fondo);
+           color: var(--texto); font: inherit; cursor: pointer; }
+  button:hover { border-color: var(--acento); }
+  .fila { display: flex; gap: 8px; margin-top: 10px; }
+  .fila button { flex: 1; }
+  #resultados { list-style: none; padding: 0; margin: 6px 0 0; max-height: 220px; overflow-y: auto; }
+  #resultados li button { width: 100%; text-align: left; border: 0; background: none; padding: 5px 4px; border-radius: 6px;
+                          display: flex; gap: 8px; align-items: baseline; }
+  #resultados li button:hover { background: var(--fondo); }
+  .vacio { color: var(--suave); font-size: 13px; }
+  .chip { display: inline-flex; align-items: center; gap: 6px; font-size: 11.5px; font-weight: 600; text-transform: uppercase;
+          letter-spacing: .05em; color: var(--suave); }
+  #ficha h3 { font-size: 16px; margin: 8px 0 12px; line-height: 1.3; }
+  dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 0 0 14px; font-size: 13px; }
+  dt { color: var(--suave); } dd { margin: 0; word-break: break-word; }
+  .enlaces { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; }
+  .enlaces a { color: var(--acento); text-decoration: none; border: 1px solid var(--borde); border-radius: 8px; padding: 6px 10px; font-size: 13px; }
+  .enlaces a:hover { border-color: var(--acento); }
+  .vecinos { list-style: none; padding: 0; margin: 0 0 8px; }
+  .vecinos li button { width: 100%; text-align: left; border: 0; background: none; padding: 4px 2px; display: flex; gap: 8px;
+                       align-items: baseline; font-size: 13px; border-radius: 6px; }
+  .vecinos li button:hover { background: var(--fondo); }
+  .verbo { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px; color: var(--suave); }
+  .estado { position: absolute; left: 14px; bottom: 12px; color: var(--suave); font-size: 12px; background: var(--panel);
+            border: 1px solid var(--borde); border-radius: 8px; padding: 5px 9px; pointer-events: none; }
+  .texto-wrap { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  @media (max-width: 900px) {
+    html, body { height: auto; }
+    body { grid-template-columns: 1fr; grid-template-rows: auto 60vh auto; overflow: visible; }
+    aside { overflow: visible; }
+    aside, #ficha { border: 0; border-bottom: 1px solid var(--borde); }
+    main { min-height: 60vh; }
+  }
+</style>
+</head>
+<body>
+<aside>
+  <h1>Cerebro SEIA</h1>
+  <p class="sub" id="resumen">Cargando…</p>
+
+  <label for="buscar"><h2 style="margin-top:0">Buscar</h2></label>
+  <input type="search" id="buscar" placeholder="Oficio, organismo, folio, proyecto…" autocomplete="off">
+  <ul id="resultados"></ul>
+
+  <h2>Tipos</h2>
+  <div class="tipos" id="tipos"></div>
+
+  <h2><label for="foco-proyecto">Proyecto</label></h2>
+  <select id="foco-proyecto"><option value="">Todos los proyectos</option></select>
+  <h2><label for="foco-organismo">Organismo</label></h2>
+  <select id="foco-organismo"><option value="">Todos los organismos</option></select>
+  <div class="fila"><button id="reiniciar" type="button">Ver todo</button><button id="centrar" type="button">Centrar</button></div>
+</aside>
+
+<main>
+  <div id="lienzo" role="img" aria-label="Grafo de proyectos, organismos y documentos leídos"></div>
+  <div class="estado" id="estado"></div>
+</main>
+
+<aside id="ficha" aria-live="polite">
+  <p class="vacio">Haz clic en un nodo para ver el archivo leído, sus datos y sus conexiones.</p>
+</aside>
+
+<script src="https://cdn.jsdelivr.net/npm/force-graph@1.43.5/dist/force-graph.min.js"></script>
+<script>
+const TIPOS = [
+  { id: "proyecto", nombre: "Proyectos", var: "--c-proyecto" },
+  { id: "organismo", nombre: "Organismos", var: "--c-organismo" },
+  { id: "observaciones", nombre: "Oficios con observaciones", var: "--c-observaciones" },
+  { id: "icsara", nombre: "ICSARA", var: "--c-icsara" },
+  { id: "conforme", nombre: "Oficios conformes", var: "--c-conforme" },
+  { id: "documento", nombre: "Otros documentos", var: "--c-documento" },
+  { id: "eia", nombre: "Capítulos y anexos del EIA", var: "--c-eia" },
+];
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const color = {};
+const pintarColores = () => TIPOS.forEach(t => color[t.id] = css(t.var));
+pintarColores();
+const grupo = n => n.tipo === "documento"
+  ? ({ OBSERVACIONES: "observaciones", ICSARA: "icsara", CONFORME: "conforme" }[n.clase] || "documento") : n.tipo;
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+let todo, porId, vecinos, visibles = new Set(TIPOS.map(t => t.id)), foco = null, seleccion = null;
+const grafo = ForceGraph()(document.getElementById("lienzo"))
+  .nodeId("id")
+  .nodeLabel(n => `${esc(n.titulo)}`)
+  .nodeVal(n => n.tipo === "proyecto" ? 14 : n.tipo === "organismo" ? 4 + Math.sqrt(n.grado) : 1.4)
+  .nodeColor(n => color[grupo(n)])
+  .linkColor(() => css("--borde"))
+  .linkWidth(l => seleccion && (l.source.id === seleccion || l.target.id === seleccion) ? 1.6 : 0.4)
+  .linkDirectionalParticles(l => seleccion && (l.source.id === seleccion || l.target.id === seleccion) ? 2 : 0)
+  .linkDirectionalParticleWidth(2)
+  .backgroundColor(css("--lienzo"))
+  .cooldownTicks(250)
+  .autoPauseRedraw(false)
+  .onNodeClick(n => mostrar(n.id, true))
+  .nodeCanvasObjectMode(() => "after")
+  .nodeCanvasObject((n, ctx, escala) => {
+    const t0 = nuevos.get(n.id);
+    if (t0) {
+      const f = ((Date.now() - t0) % 1500) / 1500;
+      ctx.beginPath(); ctx.arc(n.x, n.y, Math.sqrt(grafo.nodeVal()(n)) * 4 + 2 + f * 10, 0, 2 * Math.PI);
+      ctx.strokeStyle = color[grupo(n)]; ctx.globalAlpha = 1 - f; ctx.lineWidth = 2 / escala; ctx.stroke(); ctx.globalAlpha = 1;
+    }
+    if (n.id === seleccion) {
+      ctx.beginPath(); ctx.arc(n.x, n.y, Math.sqrt(grafo.nodeVal()(n)) * 4 + 3, 0, 2 * Math.PI);
+      ctx.strokeStyle = css("--texto"); ctx.lineWidth = 1.5 / escala; ctx.stroke();
+    }
+    const etiqueta = n.id === seleccion || n.id === foco || (n.tipo === "proyecto" && (escala > 1.1 || foco))
+      || (n.tipo === "organismo" && (escala > 1.6 || foco));
+    if (etiqueta) {
+      const t = n.tipo === "proyecto" ? n.corto : n.titulo;
+      ctx.font = `${(n.tipo === "proyecto" ? 12 : 11) / escala}px system-ui, sans-serif`;
+      ctx.textAlign = "center"; ctx.textBaseline = "top";
+      const y = n.y + Math.sqrt(grafo.nodeVal()(n)) * 4 + 2 / escala, w = ctx.measureText(t).width, h = 13 / escala;
+      ctx.fillStyle = css("--lienzo"); ctx.globalAlpha = 0.85; ctx.fillRect(n.x - w / 2 - 2 / escala, y - 1 / escala, w + 4 / escala, h);
+      ctx.globalAlpha = 1; ctx.fillStyle = css("--texto"); ctx.fillText(t, n.x, y);
+    }
+  });
+// Los oficios se agrupan alrededor de su proyecto; los organismos (conectados con casi todo) apenas tiran,
+// si no arrastran todo al centro y los proyectos no se distinguen.
+const FUERZA = { pertenece_a: 0.9, capitulo_de: 0.9, anexo_de: 0.9, emitido_por: 0.015, evaluado_por: 0.004 };
+// force-graph toma por defecto el ancho de la ventana y taparía la ficha: se ajusta a su contenedor.
+const contenedor = document.getElementById("lienzo");
+new ResizeObserver(() => grafo.width(contenedor.clientWidth).height(contenedor.clientHeight)).observe(contenedor);
+grafo.d3Force("charge").strength(n => n.tipo === "proyecto" ? -260 : n.tipo === "organismo" ? -120 : -14);
+grafo.d3Force("link").distance(l => FUERZA[l.verbo] > 0.5 ? 18 : 140).strength(l => FUERZA[l.verbo] ?? 0.1);
+let encuadrar = true;
+grafo.onEngineStop(() => { if (encuadrar) { grafo.zoomToFit(500, 30); encuadrar = false; } });
+
+function datosVisibles() {
+  let nodos = todo.nodes.filter(n => visibles.has(grupo(n)));
+  if (foco) {
+    const dentro = new Set([foco]);
+    for (const v of vecinos.get(foco) || []) dentro.add(v.id);
+    if (porId.get(foco).tipo === "organismo") {  // sus oficios y los proyectos de esos oficios
+      for (const id of [...dentro]) for (const v of vecinos.get(id) || []) if (v.verbo === "pertenece_a") dentro.add(v.id);
+    } else {  // proyecto: también los anexos de sus documentos
+      for (const id of [...dentro]) for (const v of vecinos.get(id) || []) if (v.verbo === "anexo_de") dentro.add(v.id);
+    }
+    nodos = nodos.filter(n => dentro.has(n.id));
+  }
+  const ids = new Set(nodos.map(n => n.id));
+  const links = todo.links.filter(l => ids.has(l.s) && ids.has(l.t)).map(l => ({ source: l.s, target: l.t, verbo: l.verbo }));
+  return { nodes: nodos, links };
+}
+
+function redibujar(centrar = true) {
+  const d = datosVisibles();
+  grafo.graphData(d);
+  document.getElementById("estado").textContent = `${d.nodes.length.toLocaleString("es")} nodos · ${d.links.length.toLocaleString("es")} relaciones`;
+  if (centrar) encuadrar = true;
+}
+
+function mostrar(id, desdeGrafo = false) {
+  const n = porId.get(id); if (!n) return;
+  seleccion = id;
+  const filas = [["Tipo", n.tipo], ["Expediente", n.expediente], ["Fecha", n.fecha], ["Organismo", n.organismo],
+    ["Sede", n.sede], ["Clase", n.clase], ["Ronda", n.ronda], ["Folio", n.folio], ["Páginas", n.paginas],
+    ["OCR", n.ocr], ["Archivo leído", n.archivo], ["Titular", n.titular], ["Región", n.region]]
+    .filter(([, v]) => v !== undefined && v !== null && v !== "");
+  const grupos = {};
+  for (const v of vecinos.get(id) || []) (grupos[v.verbo] ||= []).push(v);
+  const lista = Object.entries(grupos).map(([verbo, vs]) => `
+    <h2>${esc(verbo.replaceAll("_", " "))} <span class="n">(${vs.length})</span></h2>
+    <ul class="vecinos">${vs.slice(0, 80).map(v => { const m = porId.get(v.id); return `
+      <li><button type="button" data-id="${esc(v.id)}"><span class="punto" style="background:${color[grupo(m)]}"></span>
+      <span class="texto-wrap">${esc(m.titulo)}</span></button></li>`; }).join("")}</ul>
+    ${vs.length > 80 ? `<p class="vacio">y ${vs.length - 80} más</p>` : ""}`).join("");
+  document.getElementById("ficha").innerHTML = `
+    <span class="chip"><span class="punto" style="background:${color[grupo(n)]}"></span>${esc(TIPOS.find(t => t.id === grupo(n)).nombre)}</span>
+    <h3>${esc(n.titulo)}</h3>
+    <div class="enlaces">
+      <a href="${esc(n.md)}" target="_blank" rel="noopener">Texto leído</a>
+      ${n.url ? `<a href="${esc(n.url)}" target="_blank" rel="noopener noreferrer">Ver en el SEIA</a>` : ""}
+      ${n.tipo === "proyecto" || n.tipo === "organismo" ? `<a href="#" data-foco="${esc(n.id)}">Enfocar</a>` : ""}
+    </div>
+    <dl>${filas.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>
+    ${lista || '<p class="vacio">Sin conexiones.</p>'}`;
+  const nodo = grafo.graphData().nodes.find(x => x.id === id);
+  if (nodo && !desdeGrafo) { grafo.centerAt(nodo.x, nodo.y, 600); grafo.zoom(3, 600); }
+  grafo.linkWidth(grafo.linkWidth());  // refresca resaltado
+}
+
+function enfocar(id) {
+  foco = id || null;
+  document.getElementById("foco-proyecto").value = foco && porId.get(foco).tipo === "proyecto" ? foco : "";
+  document.getElementById("foco-organismo").value = foco && porId.get(foco).tipo === "organismo" ? foco : "";
+  redibujar();
+}
+
+document.getElementById("ficha").addEventListener("click", e => {
+  const b = e.target.closest("[data-id]"); if (b) { mostrar(b.dataset.id); return; }
+  const f = e.target.closest("[data-foco]"); if (f) { e.preventDefault(); enfocar(f.dataset.foco); }
+});
+document.getElementById("foco-proyecto").addEventListener("change", e => enfocar(e.target.value));
+document.getElementById("foco-organismo").addEventListener("change", e => enfocar(e.target.value));
+document.getElementById("reiniciar").addEventListener("click", () => { visibles = new Set(TIPOS.map(t => t.id));
+  document.querySelectorAll("#tipos input").forEach(i => i.checked = true); enfocar(null); });
+document.getElementById("centrar").addEventListener("click", () => grafo.zoomToFit(600, 40));
+document.getElementById("buscar").addEventListener("input", e => {
+  const q = e.target.value.trim().toLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
+  const ul = document.getElementById("resultados");
+  if (q.length < 2) { ul.innerHTML = ""; return; }
+  const r = todo.nodes.filter(n => n.busqueda.includes(q)).slice(0, 40);
+  ul.innerHTML = r.length ? r.map(n => `<li><button type="button" data-id="${esc(n.id)}"><span class="punto" style="background:${color[grupo(n)]}"></span><span class="texto-wrap">${esc(n.titulo)}</span></button></li>`).join("")
+    : '<li class="vacio">Sin resultados</li>';
+});
+document.getElementById("resultados").addEventListener("click", e => {
+  const b = e.target.closest("[data-id]"); if (!b) return;
+  const n = porId.get(b.dataset.id);
+  if (!visibles.has(grupo(n))) { visibles.add(grupo(n)); document.querySelector(`#tipos input[value="${grupo(n)}"]`).checked = true; }
+  if (foco && !datosVisibles().nodes.some(x => x.id === n.id)) { foco = null; redibujar(false); }
+  else if (!grafo.graphData().nodes.some(x => x.id === n.id)) redibujar(false);
+  setTimeout(() => mostrar(n.id), 300);
+});
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { pintarColores(); grafo.backgroundColor(css("--lienzo")); });
+
+// ---- datos dinámicos: el servidor rehace el grafo desde el Markdown y la página revisa la versión cada 3 s
+const INVERSO = { pertenece_a: "documentos", emitido_por: "emitió", anexo_de: "anexos", capitulo_de: "capítulos del EIA", evaluado_por: "evaluó" };
+let version = null, nuevos = new Map(), primera = true;
+
+function cargar(d) {
+  const antes = porId || new Map();
+  const llegados = [];
+  // Reusa los objetos ya dibujados (conservan x, y) y ubica los nuevos junto a un vecino ya presente.
+  const vecinoDe = new Map(d.links.map(l => [l.s, l.t]));
+  todo = { ...d, nodes: d.nodes.map(n => {
+    const viejo = antes.get(n.id);
+    if (viejo) { for (const k of Object.keys(viejo)) if (!["x", "y", "vx", "vy", "fx", "fy", "index", "__indexColor"].includes(k)) delete viejo[k];
+                 return Object.assign(viejo, n); }
+    if (!primera) {
+      llegados.push(n.id);
+      const ancla = antes.get(vecinoDe.get(n.id));
+      if (ancla && ancla.x !== undefined) { n.x = ancla.x + (Math.random() - 0.5) * 30; n.y = ancla.y + (Math.random() - 0.5) * 30; }
+    }
+    return n;
+  }) };
+  porId = new Map(todo.nodes.map(n => [n.id, n])); vecinos = new Map();
+  for (const l of d.links) {
+    if (!vecinos.has(l.s)) vecinos.set(l.s, []); if (!vecinos.has(l.t)) vecinos.set(l.t, []);
+    vecinos.get(l.s).push({ id: l.t, verbo: l.verbo });
+    vecinos.get(l.t).push({ id: l.s, verbo: INVERSO[l.verbo] || l.verbo });
+  }
+  for (const n of todo.nodes) {
+    n.grado = (vecinos.get(n.id) || []).length;
+    n.busqueda = [n.titulo, n.folio, n.organismo, n.expediente, n.archivo].join(" ").toLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
+  }
+  const ahora = Date.now();
+  for (const id of llegados) nuevos.set(id, ahora);
+  const cuenta = {}; for (const n of todo.nodes) cuenta[grupo(n)] = (cuenta[grupo(n)] || 0) + 1;
+  document.getElementById("tipos").innerHTML = TIPOS.filter(t => cuenta[t.id]).map(t => `
+    <label><input type="checkbox" value="${t.id}" ${visibles.has(t.id) ? "checked" : ""}><span class="punto" style="background:${color[t.id]}"></span>${t.nombre}<span class="n">${cuenta[t.id].toLocaleString("es")}</span></label>`).join("");
+  const opciones = (tipo, sel, vacio) => {
+    const el = document.getElementById(sel), valor = el.value;
+    el.innerHTML = `<option value="">${vacio}</option>` + todo.nodes.filter(n => n.tipo === tipo)
+      .sort((a, b) => a.titulo.localeCompare(b.titulo, "es"))
+      .map(n => `<option value="${esc(n.id)}">${esc(n.tipo === "proyecto" ? `${n.corto} · ${n.expediente}` : n.titulo)}</option>`).join("");
+    el.value = porId.has(valor) ? valor : "";
+  };
+  opciones("proyecto", "foco-proyecto", "Todos los proyectos"); opciones("organismo", "foco-organismo", "Todos los organismos");
+  if (foco && !porId.has(foco)) foco = null;
+  const archivos = todo.nodes.filter(n => n.tipo === "documento" || n.tipo === "eia").length;
+  document.getElementById("resumen").textContent =
+    `${archivos.toLocaleString("es")} archivos leídos de ${cuenta.proyecto || 0} expedientes · actualizado ${d.generado}` +
+    (llegados.length ? ` · +${llegados.length} nuevos` : "");
+  redibujar(primera);
+  if (seleccion) porId.has(seleccion) ? mostrar(seleccion, true) : (seleccion = null);
+  primera = false;
+}
+
+async function revisar() {
+  try {
+    const v = await (await fetch("version", { cache: "no-store" })).json();
+    if (v.version !== version) {
+      version = v.version;
+      cargar(await (await fetch("datos.json", { cache: "no-store" })).json());
+    }
+    document.getElementById("estado").dataset.enVivo = "1";
+  } catch (err) {
+    document.getElementById("estado").textContent = "Sin conexión con el servidor del visor; reintentando…";
+  } finally {
+    setTimeout(revisar, 3000);
+  }
+}
+document.getElementById("tipos").addEventListener("change", e => { e.target.checked ? visibles.add(e.target.value) : visibles.delete(e.target.value); redibujar(false); });
+// Pulso sobre lo que llegó en la última actualización (10 s).
+setInterval(() => { const t = Date.now(); for (const [id, t0] of nuevos) if (t - t0 > 10000) nuevos.delete(id); }, 1000);
+revisar();
+</script>
+</body>
+</html>

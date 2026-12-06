@@ -290,3 +290,50 @@ def test_embeddings_en_cpu_dejan_la_gpu_libre(datos, monkeypatch):
 def test_sin_clave_ni_modo_local_no_configura_chat(datos, gbrain_falso):
     assert cerebro.main(["111", "--gbrain"]) == 0
     assert not any(a[:2] == ["config", "set"] and a[2] in cerebro.TIERS for a in (c["args"] for c in gbrain_falso()))
+
+
+def test_datos_grafo_lee_nodos_y_relaciones_tipadas_del_markdown(datos):
+    cerebro.generar(["111"], con_eia=True)
+    d = cerebro.datos_grafo()
+    por_id = {n["id"]: n for n in d["nodes"]}
+    doc = por_id["documentos/111/r1-obs-conaf"]
+    assert doc["tipo"] == "documento" and doc["clase"] == "OBSERVACIONES" and doc["fecha"] == "2020-08-03"
+    assert doc["md"] == "../cerebro/documentos/111/r1-obs-conaf.md"
+    assert por_id["proyectos/111"]["corto"] == "Mina Prueba"
+    verbos = {(a["s"], a["verbo"], a["t"]) for a in d["links"]}
+    assert ("documentos/111/r1-obs-conaf", "emitido_por", "organismos/conaf") in verbos
+    assert ("proyectos/111", "evaluado_por", "organismos/conaf") in verbos
+    assert not any(a["verbo"] == "se_pronuncio_en" for a in d["links"])  # inversa de evaluado_por: no se duplica
+    assert all(a["t"] in por_id for a in d["links"])
+
+
+def test_version_del_cerebro_cambia_al_agregar_o_borrar_paginas(datos):
+    cerebro.generar(["111"])
+    v0 = cerebro.version_cerebro()
+    extra = datos / "documentos" / "111" / "zz.md"
+    extra.write_text('---\ntype: "documento"\ntitle: "x"\n---\n', encoding="utf8")
+    v1 = cerebro.version_cerebro()
+    extra.unlink()
+    assert v0 != v1 and cerebro.version_cerebro() == v0
+
+
+def test_visor_sirve_html_version_datos_y_texto(datos):
+    import threading
+    import urllib.request
+
+    cerebro.generar(["111"])
+    servidor = cerebro.http.server.ThreadingHTTPServer(
+        ("127.0.0.1", 0), cerebro.functools.partial(cerebro._Visor, directory=str(datos.parent)))
+    threading.Thread(target=servidor.serve_forever, daemon=True).start()
+    base = f"http://127.0.0.1:{servidor.server_address[1]}"
+    try:
+        assert b"Cerebro SEIA" in urllib.request.urlopen(base + "/grafo/").read()
+        version = json.loads(urllib.request.urlopen(base + "/grafo/version").read())["version"]
+        assert version == cerebro.version_cerebro()
+        d = json.loads(urllib.request.urlopen(base + "/grafo/datos.json").read())
+        assert any(n["id"] == "proyectos/111" for n in d["nodes"])
+        r = urllib.request.urlopen(base + "/cerebro/organismos/conaf.md")
+        assert r.headers["Content-Type"].startswith("text/plain") and b"# CONAF" in r.read()
+    finally:
+        servidor.shutdown()
+        servidor.server_close()

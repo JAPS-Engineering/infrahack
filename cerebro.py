@@ -31,10 +31,13 @@ Uso:
   python3 cerebro.py dream [--dry-run]            solo el ciclo dream (cron: 0 3 * * *)
   python3 cerebro.py gbrain search "franja 30 m"  cualquier comando de gbrain sobre este cerebro
   python3 cerebro.py servidor                     llama-server con los modelos locales, en primer plano
+  python3 cerebro.py grafo [--puerto 8765]        visor del grafo en vivo en http://127.0.0.1:8765/grafo/
 """
 import argparse
 import contextlib
 import csv
+import functools
+import http.server
 import json
 import os
 import re
@@ -577,9 +580,116 @@ def dream(dry_run=False):
     return r.returncode
 
 
+# ---------------------------------------------------------------- visor del grafo
+
+LINEA_RELACION = re.compile(r"^- ([a-z_]+) \[\[([^\]|]+)\]\]$", re.M)
+CAMPOS_GRAFO = ("titulo", "tipo", "fecha", "expediente", "organismo", "sede", "clase", "ronda", "folio", "paginas", "ocr",
+                "archivo", "url", "titular", "region")
+
+
+def leer_frontmatter(texto):
+    if not texto.startswith("---\n"):
+        return {}
+    cabeza = texto[4:texto.find("\n---", 4)]
+    out = {}
+    for linea in cabeza.splitlines():
+        k, _, v = linea.partition(": ")
+        try:
+            out[k] = json.loads(v)
+        except json.JSONDecodeError:
+            out[k] = v
+    return out
+
+
+def datos_grafo():
+    """Nodos y aristas tipadas desde el Markdown del cerebro (no toca la base de gbrain).
+    evaluado_por/se_pronuncio_en son inversas: basta una para dibujar."""
+    nodos, aristas = [], []
+    for md in sorted(CEREBRO.rglob("*.md")):
+        slug_md = str(md.relative_to(CEREBRO).with_suffix(""))
+        texto = md.read_text(encoding="utf8")
+        fm = leer_frontmatter(texto)
+        nodo = {"id": slug_md, "md": f"../cerebro/{slug_md}.md",
+                **{k: fm.get({"titulo": "title", "fecha": "date", "tipo": "type"}.get(k, k)) for k in CAMPOS_GRAFO}}
+        nodo["tipo"] = nodo["tipo"] or slug_md.split("/")[0]
+        nodo["titulo"] = nodo["titulo"] or slug_md
+        if nodo["tipo"] == "proyecto":
+            t = nodo["titulo"]
+            nodo["corto"] = t if len(t) <= 44 else t[:43].rstrip() + "…"
+        nodos.append({k: v for k, v in nodo.items() if v not in (None, "")})
+        aristas += [{"s": slug_md, "t": destino, "verbo": verbo} for verbo, destino in LINEA_RELACION.findall(texto)
+                    if verbo != "se_pronuncio_en"]
+    ids = {n["id"] for n in nodos}
+    return {"generado": datetime.now().strftime("%Y-%m-%d %H:%M"), "nodes": nodos,
+            "links": [a for a in aristas if a["t"] in ids]}
+
+
+def version_cerebro():
+    """Huella barata del Markdown (cantidad, último mtime y tamaño total): cambia cuando el pipeline escribe páginas."""
+    n = ultimo = total = 0
+    for md in CEREBRO.rglob("*.md"):
+        st = md.stat()
+        n, ultimo, total = n + 1, max(ultimo, st.st_mtime_ns), total + st.st_size
+    return f"{n}-{ultimo}-{total}"
+
+
+@functools.lru_cache(maxsize=2)
+def _datos_json(version):  # la versión es la clave de caché: se recalcula solo si el cerebro cambió
+    return json.dumps(datos_grafo(), ensure_ascii=False, separators=(",", ":")).encode()
+
+
+class _Visor(http.server.SimpleHTTPRequestHandler):
+    """Sirve salida/ (texto leído en /cerebro/) y, en /grafo/, el visor con datos calculados en cada versión."""
+    extensions_map = {**http.server.SimpleHTTPRequestHandler.extensions_map,
+                      ".md": "text/plain; charset=utf-8", ".json": "application/json; charset=utf-8"}
+
+    def _responder(self, cuerpo, tipo):
+        self.send_response(200)
+        self.send_header("Content-Type", tipo)
+        self.send_header("Cache-Control", "no-store")
+        self.send_header("Content-Length", str(len(cuerpo)))
+        self.end_headers()
+        self.wfile.write(cuerpo)
+
+    def do_GET(self):
+        ruta = urllib.parse.urlparse(self.path).path
+        if ruta in ("/", "/grafo"):
+            self.send_response(302)
+            self.send_header("Location", "/grafo/")
+            self.end_headers()
+        elif ruta == "/grafo/":  # el HTML se lee del repo en cada carga: los cambios al visor se ven al recargar
+            self._responder((ROOT / "grafo.html").read_bytes(), "text/html; charset=utf-8")
+        elif ruta == "/grafo/version":
+            self._responder(json.dumps({"version": version_cerebro()}).encode(), "application/json")
+        elif ruta == "/grafo/datos.json":
+            self._responder(_datos_json(version_cerebro()), "application/json; charset=utf-8")
+        else:
+            super().do_GET()
+
+    def log_message(self, format, *args):  # noqa: A002 (firma de BaseHTTPRequestHandler)
+        pass
+
+
+def servir_grafo(puerto=8765):
+    raiz = CEREBRO.parent  # salida/: el texto leído queda en /cerebro/, el visor en /grafo/
+    raiz.mkdir(parents=True, exist_ok=True)
+    servidor = http.server.ThreadingHTTPServer(("127.0.0.1", puerto), functools.partial(_Visor, directory=str(raiz)))
+    print(f"visor del grafo en http://127.0.0.1:{puerto}/grafo/ (se actualiza solo; Ctrl+C para detener)", flush=True)
+    try:
+        servidor.serve_forever()
+    except KeyboardInterrupt:
+        pass
+    finally:
+        servidor.server_close()
+
+
 # ---------------------------------------------------------------- CLI
 
 def main(argv):
+    if argv and argv[0] == "grafo":
+        puerto = int(argv[argv.index("--puerto") + 1]) if "--puerto" in argv else 8765
+        servir_grafo(puerto)
+        return 0
     if argv and argv[0] == "servidor":
         return subprocess.run(comando_servidor(), check=False).returncode
     if argv and argv[0] == "gbrain":
