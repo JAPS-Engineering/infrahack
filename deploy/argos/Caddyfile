@@ -1,0 +1,5 @@
+argos.japs.ing {
+    @escritura not method GET HEAD
+    respond @escritura 405
+    reverse_proxy 127.0.0.1:8770
+}
