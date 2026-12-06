@@ -26,7 +26,7 @@ interface Props {
 }
 
 export function CentroCorrida(p: Props) {
-  const docActivo = p.activo?.citas.find((x) => x.verificada && x.doc)?.doc ?? p.lectura.actual?.doc ?? null
+  const docActivo = p.lectura.actual?.doc ?? null
   const porDoc = useMemo(() => {
     const m = new Map<string, number>()
     for (const h of p.estado.hallazgos) for (const c of h.citas) if (c.verificada && c.doc) m.set(c.doc, (m.get(c.doc) ?? 0) + 1)

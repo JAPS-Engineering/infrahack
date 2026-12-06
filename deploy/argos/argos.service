@@ -4,6 +4,7 @@ After=network.target
 [Service]
 DynamicUser=yes
 WorkingDirectory=/opt/argos
+Environment=ARGOS_DEMO_PROYECTO=seia-2161730166
 Environment=PYTHONDONTWRITEBYTECODE=1
 ExecStart=/opt/argos/.venv/bin/python -m uvicorn marlos.app:app --host 127.0.0.1 --port 8770
 Restart=on-failure

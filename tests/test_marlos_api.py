@@ -123,3 +123,22 @@ def test_evaluacion_prefiere_el_juez_claude(cliente, proyecto):  # noqa: F811
     (d / "evaluacion-claude" / "resumen.json").write_text(json.dumps({"SAG": {"precision_util": 70.9}}))
     r = cliente.get(f"/api/proyectos/mina-sintetica/corridas/{cid}/evaluacion")
     assert r.json()["SAG"]["precision_util"] == 70.9 and r.headers["x-marlos-juez"] == "claude"
+
+
+def test_icsara_pendiente_y_generado_vacio(cliente):
+    corrida = api.SALIDA / "mina-sintetica" / "corridas" / "muestra"
+    corrida.mkdir(parents=True)
+    (corrida / "corrida.json").write_text("{}")
+    url = "/api/proyectos/mina-sintetica/corridas/muestra/icsara"
+    assert cliente.get(url).status_code == 404
+    (corrida / "icsara.jsonl").touch()
+    respuesta = cliente.get(url)
+    assert respuesta.status_code == 200 and respuesta.json() == []
+
+
+def test_demo_limita_proyectos_y_metodos(cliente, monkeypatch):
+    monkeypatch.setenv("ARGOS_DEMO_PROYECTO", "mina-sintetica")
+    assert cliente.get("/api/proyectos/mina-sintetica").status_code == 200
+    assert cliente.get("/api/proyectos").status_code == 404
+    assert cliente.get("/api/proyectos/otro").status_code == 404
+    assert cliente.post("/api/proyectos/mina-sintetica/corridas", json={}).status_code == 405

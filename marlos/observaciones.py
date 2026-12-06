@@ -34,10 +34,10 @@ class Paginas:
             for i in idx:
                 if c in pags[i]:
                     return d, i + 1
-        tramos = [c[k:k + 15] for k in range(0, max(1, len(c) - 14), 15)]
+        tramos = [c[k:k + 15] for k in range(0, len(c), 15)]
         for d in orden:
             for i, p in enumerate(self.paginas[d]):
-                if sum(t in p for t in tramos) / len(tramos) >= 0.8:
+                if sum(len(t) for t in tramos if t in p) >= 0.8 * len(c):
                     return d, i + 1
         return None
 

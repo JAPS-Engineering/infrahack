@@ -54,14 +54,14 @@ def main(argv=None):
     if a.cmd == "servidor":
         import uvicorn
 
-        from extraer_api import cargar_env
+        from infrahack.extraer_api import cargar_env
 
         from .app import app
         cargar_env()
         uvicorn.run(app, host="127.0.0.1", port=a.puerto)
         return 0
     if a.cmd == "evaluar":
-        from extraer_api import cargar_env
+        from infrahack.extraer_api import cargar_env
 
         from . import SALIDA
         from .evaluar import evaluar
@@ -77,7 +77,7 @@ def main(argv=None):
         print(json.dumps(evaluar(carpeta, info, nombre=nombre), ensure_ascii=False, indent=1))
         return 0
     if a.cmd == "revisar":
-        from extraer_api import cargar_env
+        from infrahack.extraer_api import cargar_env
 
         from .corrida import ejecutar
         cargar_env()

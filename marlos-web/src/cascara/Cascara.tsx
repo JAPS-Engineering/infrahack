@@ -26,7 +26,7 @@ export function Cascara(p: Props) {
       <div className={estilos.franja}>{p.franja}</div>
       <div className={clases(estilos.cuerpo, !p.derecha && estilos.sinDerecha)} data-movil={p.movil}>
         <aside className={estilos.izq} aria-label={p.etiquetaIzq ?? 'Proyecto'}>{p.izquierda}</aside>
-        <main className={clases(estilos.centro, p.centroCuadricula !== false && estilos.cuadricula)} id="contenido">{p.centro}</main>
+        <main className={clases(estilos.centro, p.centroCuadricula !== false && estilos.cuadricula)} id="contenido" tabIndex={-1}>{p.centro}</main>
         {p.derecha && <aside className={estilos.der} aria-label={p.etiquetaDer ?? 'Detalle'}>{p.derecha}</aside>}
       </div>
       {p.pestanasMovil}

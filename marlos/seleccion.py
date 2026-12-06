@@ -2,7 +2,7 @@
 
 Se calcula sobre las observaciones reales de otros proyectos (salida/consolidado/observaciones.csv), **excluyendo el
 proyecto evaluado** para no filtrar el resultado en una corrida a ciegas. Solo se sugieren organismos con perfil de
-revisor (perfiles/<ENT>.json).
+revisor (catalogos/perfiles/general/<ENT>.json).
 """
 import csv
 from collections import Counter, defaultdict
@@ -12,7 +12,7 @@ from pathlib import Path
 from . import ROOT
 
 OBSERVACIONES = ROOT / "salida" / "consolidado" / "observaciones.csv"
-PERFILES = ROOT / "perfiles"
+PERFILES = ROOT / "catalogos" / "perfiles" / "general"
 TOPE = 12
 UMBRAL = 0.30
 PESOS = {"sector": 0.45, "region": 0.15, "componentes": 0.30, "pas": 0.10}

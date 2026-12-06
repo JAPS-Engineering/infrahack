@@ -14,6 +14,8 @@ import uuid
 import zipfile
 from pathlib import Path
 
+from infrahack.expedientes import carpeta_eia as textos_del_expediente
+
 from . import DATA, ROOT, SALIDA
 from .documentos import RX_PAS, Documento, analizar, densidades
 from .entrelazar import entrelazar
@@ -31,10 +33,7 @@ def slug(s: str) -> str:
 
 
 def carpeta_eia(id_seia: str) -> Path | None:
-    for c in (DATA / "eia" / id_seia / "txt", DATA / "eia" / id_seia / "eia" / "txt"):
-        if c.is_dir() and any(c.glob("*.txt")):
-            return c
-    return None
+    return textos_del_expediente(DATA, id_seia)
 
 
 def meta_seia(id_seia: str) -> dict:
@@ -64,7 +63,7 @@ def ocr(pdfs: list[Path], destino: Path) -> bool:
     py = ROOT / ".venv-ocr" / "bin" / "python"
     if not pdfs or not py.exists():
         return False
-    r = subprocess.run([str(py), str(ROOT / "ocr_api.py"), str(destino), *map(str, pdfs)], check=False)
+    r = subprocess.run([str(py), "-m", "infrahack.ocr_api", str(destino), *map(str, pdfs)], check=False)
     return r.returncode == 0
 
 

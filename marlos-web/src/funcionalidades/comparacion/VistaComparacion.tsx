@@ -11,10 +11,11 @@ interface Props { p: string; c: string; proyecto: Proyecto; corrida: Corrida | n
 export function VistaComparacion({ p, c, proyecto, corrida, elegido, alElegir, alIcsara }: Props) {
   const d = useComparacion(p, c)
   if (d.estado !== 'listo') {
+    const titulo = { cargando: 'Abriendo los oficios reales…', 'sin-evaluacion': 'Sin evaluación todavía.', error: 'No se pudo cargar la comparación.' }[d.estado]
     return (
       <div className={estilos.mesa}><div className={estilos.hoja}>
         <p className={estilos.rotulo}>Comparación con el ICSARA real</p>
-        <h1 className={estilos.titular}>{d.estado === 'cargando' ? 'Abriendo los oficios reales…' : 'Sin evaluación todavía.'}</h1>
+        <h1 className={estilos.titular}>{titulo}</h1>
         {d.estado === 'sin-evaluacion' && <p className={estilos.texto}>La comparación se calcula al terminar una corrida a ciegas, con
           <code> python -m marlos evaluar</code>. Mientras tanto, el borrador del ICSARA está completo.</p>}
         <button type="button" className={estilos.volver} onClick={alIcsara}>Volver al ICSARA</button>

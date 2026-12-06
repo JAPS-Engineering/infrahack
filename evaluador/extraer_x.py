@@ -23,7 +23,7 @@ from .llm import USO, pedir_json
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-from validar import norm  # noqa: E402
+from infrahack.validar import norm  # noqa: E402
 
 TROZO = 60_000
 PAG_SIN_SALTOS = 3_500  # textos sin \f (HTML, OCR): páginas aproximadas por tamaño

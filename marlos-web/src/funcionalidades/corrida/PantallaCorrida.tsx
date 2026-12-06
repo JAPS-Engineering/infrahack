@@ -77,7 +77,7 @@ export function PantallaCorrida({ ruta, navegar }: { ruta: RutaCorrida; navegar:
   // al cambiar de vista con un botón que se va, el foco pasa a la vista nueva (no a body)
   const irEnfocando = useCallback((cambio: Partial<RutaCorrida>) => { ir(cambio); enfocarVistaNueva() }, [ir])
   const abrir = useCallback((x: Hallazgo, cita?: number) => {
-    ir({ h: x.id }); lectura.abrirCita(x, cita ?? null); setMovilProblemas(false)
+    ir({ vista: 'grafo', h: x.id }); lectura.abrirCita(x, cita ?? null); setMovilProblemas(false)
   }, [ir, lectura])
 
   if (!proyecto) return <PantallaEspera error={errorProyecto ?? datos.error} paso={4} />
@@ -98,12 +98,14 @@ export function PantallaCorrida({ ruta, navegar }: { ruta: RutaCorrida; navegar:
   const pestanaMovil = movilProblemas ? 'problemas' : vista === 'grafo' || vista === 'mapa' ? vista : 'icsara'
   const enMapa = vista === 'mapa' && conArgos
 
+  const verIteracion = enMapa && <Boton onClick={() => irEnfocando({ vista: 'iteracion', h: null })}>Ver iteración</Boton>
+
   return (
     <ProveedorDocs nodos={grafo?.nodes ?? []}>
       <Cascara
         barra={<BarraSuperior paso={paso} nombre={proyecto.nombre} subtitulo={`Expediente ${proyecto.seia_id ?? 'subido'}${ciego ? ', a ciegas' : ''}${enMapa ? ', con mapa de muestra' : ''}`}
           estado={<EstadoCorrida estado={estado.estado} motor={nombreMotor} modo={modo} ritmo={ruta.ritmo} />}
-          acciones={enMapa ? <Boton onClick={() => irEnfocando({ vista: 'iteracion', h: null })}>Ver iteración</Boton>
+          menuMovil={verIteracion} acciones={enMapa ? verIteracion
             : <AccionesCorrida p={p} c={c} estado={estado.estado} modo={modo} alReproducir={() => irEnfocando({ ritmo: 10, h: null })} />} />}
         franja={<FranjaCorrida conexion={datos.conexion} modo={modo} ritmo={ruta.ritmo} final={final} fugas={estado.fugas}
           alVerFinal={() => ir({ ritmo: null })} />}

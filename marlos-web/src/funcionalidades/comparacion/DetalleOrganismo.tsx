@@ -11,6 +11,7 @@ export function DetalleOrganismo({ p, c, entidad, motor }: { p: string; c: strin
   const d = useDetalleEvaluacion(p, c, entidad)
   if (!entidad) return <p className={estilos.vacio}>Elige un organismo revisado en la tabla para ver sus observaciones reales una por una.</p>
   if (d === null) return <p className={estilos.vacio}>Abriendo el oficio de {nombreEntidad(entidad)}…</p>
+  if (d === 'error') return <p role="alert" className={estilos.vacio}>No se pudo leer la evaluación de {nombreEntidad(entidad)}.</p>
   if (d === 'sin') return <p className={estilos.vacio}>{nombreEntidad(entidad)} no tiene juicio guardado para esta corrida.</p>
   const m = d.metricas
   return (

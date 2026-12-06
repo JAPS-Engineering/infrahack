@@ -17,7 +17,7 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-from validar import norm  # noqa: E402
+from infrahack.validar import norm  # noqa: E402
 
 DIR = ROOT / "prueba" / "contraste"
 UTILES = ("acierto_r1", "anticipa_r2", "valida_no_levantada")
@@ -49,7 +49,7 @@ def metricas_caso(nombre: str) -> dict[str, Any]:
     for letra, info in sorted(clave.items()):
         filas = [json.loads(l) for l in (d / "metodos" / f"{letra}.jsonl").read_text(encoding="utf8").splitlines() if l.strip()]
         cs = [c for f in filas for c in citas(f.get("evidencia", ""))]
-        lit = sum(1 for c in cs if norm(c)[:60] in eia)
+        lit = sum(1 for c in map(norm, cs) if c and c in eia)
         m: dict[str, Any] = {"letra": letra, "observaciones": len(filas), "citas": len(cs),
                              "citas_literales": lit, "pct_citas_literales": round(100 * lit / len(cs), 1) if cs else None}
         if ev:
@@ -71,7 +71,7 @@ def md(res: list[dict[str, Any]]) -> str:
          "Juicio a ciegas (el juez ve A/B/C); las métricas las calcula `contraste/resumen.py`. "
          "Cobertura ponderada = (completas + 0,5·parciales)/N reales de la ronda 1. "
          "Precisión útil = (acierto_r1 + anticipa_r2 + valida_no_levantada)/observaciones del método. "
-         "Citas literales = evidencias entre comillas que aparecen tal cual en el EIA.", ""]
+         "Citas literales = citas completas presentes en el EIA al normalizar acentos, puntuación y espacios.", ""]
     for r in res:
         L += [f"## {r['proyecto']} ({r['caso']}, N = {r['n_real_r1']} observaciones reales)", "",
               "| Método | Obs. | Completas | Parciales | No | Cobertura pond. | Precisión útil | Citas literales |",

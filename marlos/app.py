@@ -6,6 +6,7 @@ con Last-Event-ID y reproduce una corrida terminada a su ritmo original (`?ritmo
 import asyncio
 import csv
 import json
+import os
 import shutil
 import threading
 import time
@@ -25,6 +26,18 @@ from .motores import MOTORES
 app = FastAPI(title="Argos", version="0.1")
 CANCELAR: dict[str, threading.Event] = {}
 FINALES_CORRIDA = {"terminada", "cancelada", "error"}
+
+
+@app.middleware("http")
+async def limitar_demo(request: Request, call_next):
+    proyecto = os.environ.get("ARGOS_DEMO_PROYECTO")
+    if proyecto:
+        if request.method not in {"GET", "HEAD"}:
+            return Response(status_code=405, headers={"Allow": "GET, HEAD"})
+        partes = request.url.path.strip("/").split("/")
+        if partes[0] == "api" and partes[:3] != ["api", "proyectos", proyecto]:
+            return Response(status_code=404)
+    return await call_next(request)
 
 
 def proyecto_dir(p: str) -> Path:
@@ -210,7 +223,9 @@ def ver_icsara(p: str, c: str, formato: str = "json"):
             raise HTTPException(404, "el ICSARA todavía no se genera")
         return FileResponse(f, media_type="text/markdown; charset=utf-8", filename=f"ICSARA-{p}-{c}.md")
     f = d / "icsara.jsonl"
-    return [json.loads(linea) for linea in f.read_text(encoding="utf8").splitlines()] if f.exists() else []
+    if not f.is_file():
+        raise HTTPException(404, "el ICSARA todavía no se genera")
+    return [json.loads(linea) for linea in f.read_text(encoding="utf8").splitlines()]
 
 
 def carpeta_evaluacion(d: Path) -> Path:

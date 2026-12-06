@@ -8,13 +8,13 @@ Juez: un subagente de Claude **a ciegas** (ve los métodos como A/B/C). Las mét
 
 | Caso (N reales) | Método | Obs. | Cobertura ponderada | Precisión útil | Citas literales |
 |---|---|---|---|---|---|
-| Cardenilla / SAG (15) | **revisor Claude** | 135 | **0,80** | **0,98** | 73 % |
+| Cardenilla / SAG (15) | **revisor Claude** | 135 | **0,80** | **0,98** | 68 % |
 | | reglas v1 | 30 | 0,43 | 0,53 | 100 % |
 | | reglas v2 | 16 | 0,27 | 0,50 | 100 % |
-| | revisor inkling | 14 | 0,23 | 0,50 | 92 % |
+| | revisor inkling | 14 | 0,23 | 0,50 | 83 % |
 | Alcaparrosa / SERNAGEOMIN (46) | **revisor Claude** | 39 | **0,44** | **0,87** | 67 % |
 | | reglas v2 | 13 | 0,04 | 0,23 | 100 % |
-| Penco / CONAF + DGA (71) | **revisor Claude** | 58 | **0,64** | **0,91** | 72 % |
+| Penco / CONAF + DGA (71) | **revisor Claude** | 58 | **0,64** | **0,91** | 70 % |
 | | reglas v2 + geometría | 21 | 0,06 | 0,43 | 100 % |
 | | reglas v2 | 16 | 0,03 | 0,31 | 100 % |
 
@@ -47,7 +47,7 @@ y entre la mitad y tres cuartos de lo que observa es dudoso.
   del Anexo 3B-17), 17 obras del proyecto quedan dentro de la franja (más la ruta pública R152, que el juez marcó dudosa) (caminos a 0 m, zona de extracción Victoria Norte a 0,9 m).
   Con eso cubre 2 observaciones reales de CONAF completas y 1 parcial que **ningún método de lectura detectó**. Es
   exactamente lo que planteaba el documento del equipo.
-- **Trazabilidad.** El 100 % de sus citas aparece literal en el EIA, frente a 67–73 % del revisor LLM.
+- **Trazabilidad.** El 100 % de sus citas aparece literal en el EIA, frente a 67–70 % del revisor LLM.
 - **Reproducibilidad.** Con el mismo `x`, el veredicto es idéntico (la huella se repite). Con una extracción nueva,
   coincide en 36 de 39 reglas y las observaciones emitidas tienen Jaccard 0,81. La variación sale de la extracción, no
   del chequeo.

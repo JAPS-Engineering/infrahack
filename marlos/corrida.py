@@ -39,7 +39,7 @@ def perfiles(base: Path, info: dict, entidades: list[str], emitir) -> dict[str, 
     faltan = [e for e in entidades if not (carpeta / f"{slug(e)}.json").exists()]
     if faltan:
         emitir("corrida_estado", estado="preparando", detalle=f"perfiles sin el proyecto: {', '.join(faltan)}")
-        subprocess.run([sys.executable, str(ROOT / "perfiles.py"), "--excluir", info["seia_id"], "--salida", str(carpeta),
+        subprocess.run([sys.executable, "-m", "infrahack.perfiles", "--excluir", info["seia_id"], "--salida", str(carpeta),
                         *faltan], cwd=ROOT, check=True)
     return {e: json.loads((carpeta / f"{slug(e)}.json").read_text(encoding="utf8")) for e in entidades}
 

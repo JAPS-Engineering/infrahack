@@ -6,7 +6,7 @@ import stat
 
 import pytest
 
-import cerebro
+from infrahack import cerebro
 
 
 @pytest.fixture(autouse=True)
@@ -460,3 +460,14 @@ def test_esquema_declara_verbos_entre_documentos_sin_inferencia_y_corrige_los_vi
     nuevos = [c["args"] for c in gbrain_falso()][len(args):]
     assert ["schema", "remove-link-type", "anexo_de"] in nuevos and ["schema", "add-link-type", "anexo_de"] in nuevos
     assert not any(a[:3] == ["schema", "remove-link-type", "cita"] for a in nuevos)
+
+
+def test_eia_anidado_conserva_ruta_y_excluye_adenda(datos):
+    base = cerebro.DATA / "eia" / "111"
+    (base / "eia").mkdir()
+    (base / "txt").rename(base / "eia" / "txt")
+    (base / "adenda" / "txt").mkdir(parents=True)
+    (base / "adenda" / "txt" / "respuesta.txt").write_text("Respuesta al ICSARA")
+    cerebro.generar(["111"], con_eia=True)
+    pagina, = (datos / "eia" / "111").glob("*.md")
+    assert 'archivo: "data/eia/111/eia/txt/00_Cap_3_Li_769_nea_de_Base.txt"' in pagina.read_text()

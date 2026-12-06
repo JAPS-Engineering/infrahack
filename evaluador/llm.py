@@ -39,7 +39,7 @@ def _clave(prompt: str, max_tokens: int) -> str:
 
 
 def _inkling(prompt: str, max_tokens: int) -> tuple[str, dict[str, int]]:
-    from extraer_api import cargar_env, llamar
+    from infrahack.extraer_api import cargar_env, llamar
 
     cargar_env()
     if not os.environ.get("OPENAI_API_KEY"):

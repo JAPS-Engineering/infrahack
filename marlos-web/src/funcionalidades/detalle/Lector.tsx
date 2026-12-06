@@ -7,10 +7,10 @@ import estilos from './Lector.module.css'
 
 export interface Lectura { doc: string; pagina: number; cita: string | null; paginaCita: number | null }
 
-interface Props { p: string; lectura: Lectura; alCerrar: () => void; alPagina: (n: number) => void }
+interface Props { p: string; lectura: Lectura; alCerrar: () => void; alPagina: (n: number) => void; volver?: string }
 
 /** Lector flotante: página por página desde /docs/{doc}/paginas/{n}, con la cita marcada. */
-export function Lector({ p, lectura, alCerrar, alPagina }: Props) {
+export function Lector({ p, lectura, alCerrar, alPagina, volver = 'Volver a problemas' }: Props) {
   const { nodo, nombre } = useDocs()
   const total = Math.max(nodo(lectura.doc)?.paginas ?? 1, 1)
   const { texto, error, cargando } = usePagina(p, lectura.doc, lectura.pagina)
@@ -28,7 +28,7 @@ export function Lector({ p, lectura, alCerrar, alPagina }: Props) {
   return (
     <section className={estilos.lector} aria-label={`Lector: ${nombre(lectura.doc)}`} onKeyDown={teclas}>
       <header className={estilos.cabeza}>
-        <button ref={cerrar} type="button" className={estilos.volver} onClick={alCerrar}>Volver a problemas</button>
+        <button ref={cerrar} type="button" className={estilos.volver} onClick={alCerrar}>{volver}</button>
         <div className={estilos.titulo}>
           <p className={estilos.rotulo}>Documento</p>
           <h2>{nombre(lectura.doc)}</h2>
@@ -44,14 +44,14 @@ export function Lector({ p, lectura, alCerrar, alPagina }: Props) {
           <button type="button" disabled={lectura.pagina >= total} onClick={() => alPagina(lectura.pagina + 1)} aria-label="Página siguiente">
             <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M5 2l5 5-5 5" fill="none" stroke="currentColor" strokeWidth="1.8" /></svg>
           </button>
-          {enCita && !cargando && <Sello verificada={encontrada} texto={encontrada ? 'Cita encontrada en esta página' : 'La cita no aparece en esta página'} />}
+          {enCita && !cargando && !error && <Sello verificada={encontrada} texto={encontrada ? 'Cita encontrada en esta página' : 'La cita no aparece en esta página'} />}
           {!enCita && lectura.cita && lectura.paginaCita && (
             <button type="button" className={estilos.irCita} onClick={() => alPagina(lectura.paginaCita!)}>Ir a la cita, pág. {lectura.paginaCita}</button>
           )}
         </nav>
       </header>
       <div className={estilos.cuerpo}>
-        {error ? <p className={estilos.error}>No se pudo leer la página: {error}</p>
+        {error ? <p className={estilos.error} role="alert">No se pudo leer la página: {error}</p>
           : texto == null ? <p className={estilos.cargando}>Leyendo la página…</p>
           : <TextoPagina texto={texto} cita={enCita} alUbicar={alUbicar} />}
       </div>

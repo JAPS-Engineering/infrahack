@@ -1,0 +1,23 @@
+{
+ "total": {
+  "observaciones": 52,
+  "citas": 173,
+  "citas_literales": 161,
+  "obs_cita_no_verificada": 12,
+  "omisiones": 14,
+  "omisiones_dudosas": 7,
+  "pct_literal": 93.1
+ },
+ "por_archivo": {
+  "oficio_simulado_v2.jsonl": {
+   "observaciones": 52,
+   "citas": 173,
+   "citas_literales": 161,
+   "pct_literal": 93.1,
+   "sin_cita_entre_comillas": 0,
+   "obs_cita_no_verificada": 12,
+   "omisiones": 14,
+   "omisiones_dudosas": 7
+  }
+ }
+}

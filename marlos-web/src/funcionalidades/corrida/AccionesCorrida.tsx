@@ -20,7 +20,7 @@ export function AccionesCorrida({ p, c, estado, modo, alReproducir }: Props) {
       </>
     )
   }
-  if (modo !== 'vivo' || !estado) return null
+  if (import.meta.env.VITE_ARGOS_DEMO || modo !== 'vivo' || !estado) return null
   const cancelar = async () => {
     try { await api.cancelar(p, c); setAbierto(false) } catch (e) { setError((e as Error).message) }
   }

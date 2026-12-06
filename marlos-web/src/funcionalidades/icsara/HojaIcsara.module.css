@@ -6,7 +6,6 @@
 .rotulo { font-size: var(--t-2xs); font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--tinta-3); }
 .titulo { font-family: var(--f-voz); font-weight: 500; font-size: 30px; line-height: 1.1; margin-top: 8px; }
 .datos { font-size: var(--t-s); color: var(--tinta-2); margin-top: 8px; }
-.sello { flex: none; align-self: flex-start; border: 1.5px solid var(--hallazgo); color: var(--hallazgo); font-size: var(--t-2xs); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: 4px 8px; transform: rotate(-3deg); }
 .intro { font-size: var(--t-s); color: var(--tinta-2); margin: var(--e-4) 0 var(--e-5); line-height: 1.5; }
 .capitulo { margin-top: var(--e-5); }
 .capTitulo { display: flex; align-items: baseline; gap: 10px; font-size: var(--t-s); font-weight: 700; letter-spacing: .05em; text-transform: uppercase; padding-bottom: 8px; border-bottom: 1px solid var(--linea-fuerte); }

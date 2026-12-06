@@ -13,7 +13,10 @@ interface Props {
 export function BarraSuperior({ paso, nombre, subtitulo, estado, acciones, menuMovil, sinRiel }: Props) {
   return (
     <header className={estilos.barra}>
-      <a className={estilos.saltar} href="#contenido">Saltar al contenido</a>
+      <a className={estilos.saltar} href="#contenido" onClick={(e) => {
+        e.preventDefault()
+        document.getElementById('contenido')?.focus()
+      }}>Saltar al contenido</a>
       <Marca ocultarPalabraEnMovil={!!nombre} />
       {nombre && (
         <div className={clases(estilos.proyecto, sinRiel && estilos.ancho)}>

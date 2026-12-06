@@ -1,0 +1,83 @@
+{
+ "total": {
+  "observaciones": 145,
+  "citas": 266,
+  "citas_literales": 243,
+  "obs_cita_no_verificada": 22,
+  "omisiones": 64,
+  "omisiones_dudosas": 5,
+  "pct_literal": 91.4
+ },
+ "por_archivo": {
+  "G1_descripcion_modificacion.jsonl": {
+   "observaciones": 19,
+   "citas": 39,
+   "citas_literales": 36,
+   "pct_literal": 92.3,
+   "sin_cita_entre_comillas": 0,
+   "obs_cita_no_verificada": 3,
+   "omisiones": 9,
+   "omisiones_dudosas": 0
+  },
+  "G2_linea_base.jsonl": {
+   "observaciones": 20,
+   "citas": 47,
+   "citas_literales": 46,
+   "pct_literal": 97.9,
+   "sin_cita_entre_comillas": 0,
+   "obs_cita_no_verificada": 1,
+   "omisiones": 12,
+   "omisiones_dudosas": 1
+  },
+  "G3_pas136_pas137.jsonl": {
+   "observaciones": 18,
+   "citas": 26,
+   "citas_literales": 25,
+   "pct_literal": 96.2,
+   "sin_cita_entre_comillas": 2,
+   "obs_cita_no_verificada": 1,
+   "omisiones": 8,
+   "omisiones_dudosas": 0
+  },
+  "G4_normativa_pas.jsonl": {
+   "observaciones": 15,
+   "citas": 32,
+   "citas_literales": 27,
+   "pct_literal": 84.4,
+   "sin_cita_entre_comillas": 0,
+   "obs_cita_no_verificada": 5,
+   "omisiones": 9,
+   "omisiones_dudosas": 1
+  },
+  "G5_impactos.jsonl": {
+   "observaciones": 15,
+   "citas": 29,
+   "citas_literales": 23,
+   "pct_literal": 79.3,
+   "sin_cita_entre_comillas": 1,
+   "obs_cita_no_verificada": 5,
+   "omisiones": 7,
+   "omisiones_dudosas": 0
+  },
+  "G6_art11_medidas_contingencias_seguimiento.jsonl": {
+   "observaciones": 18,
+   "citas": 32,
+   "citas_literales": 29,
+   "pct_literal": 90.6,
+   "sin_cita_entre_comillas": 0,
+   "obs_cita_no_verificada": 3,
+   "omisiones": 7,
+   "omisiones_dudosas": 1
+  },
+  "G7_hidrogeologia_hidroquimica.jsonl": {
+   "observaciones": 40,
+   "citas": 61,
+   "citas_literales": 57,
+   "pct_literal": 93.4,
+   "sin_cita_entre_comillas": 1,
+   "obs_cita_no_verificada": 4,
+   "omisiones": 12,
+   "omisiones_dudosas": 2
+  }
+ }
+}

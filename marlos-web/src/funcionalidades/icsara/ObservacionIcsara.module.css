@@ -8,3 +8,6 @@
 .nueva::before { content: ""; position: absolute; inset: 0 -24px; background: var(--hallazgo-suave); z-index: -1; animation: apagar var(--d-nuevo) linear both; }
 @keyframes apagar { 70% { opacity: 1; } to { opacity: 0; } }
 @media (max-width: 720px) { .obs { grid-template-columns: 40px minmax(0, 1fr); } .nueva::before { inset: 0 -16px; } }
+
+.fuente { color: inherit; font: inherit; text-align: left; text-decoration: underline; padding: 0; border: 0; background: transparent; cursor: pointer; }
+@media (max-width: 720px) { .fuente { min-height: 44px; } }

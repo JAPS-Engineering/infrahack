@@ -61,7 +61,7 @@ function Iteracion({ it, argos, movil }: { it: IteracionArgos; argos: DatosArgos
   const ultimo = grupos.flatMap((g) => g.entradas).find((e) => e.actual) ?? null
   const etapa = it.etapas[s.etapa] ?? ''
   return (
-    <main className={estilos.cuerpo} id="contenido">
+    <main className={estilos.cuerpo} id="contenido" tabIndex={-1}>
       <section className={estilos.mapa} aria-label="Mapa de la iteración">
         {G && D ? <MapaIteracion G={G} D={D} s={{ ...s, t: reloj.t }} animar={animar} velocidad={reloj.velocidad} movil={movil} />
           : <p className={estilos.espera}>{argos.errorGeometria ? 'No se pudo leer la cartografía.' : 'Cargando la cartografía del expediente'}</p>}

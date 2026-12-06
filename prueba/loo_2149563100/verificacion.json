@@ -1,0 +1,63 @@
+{
+ "total": {
+  "observaciones": 135,
+  "citas": 201,
+  "citas_literales": 187,
+  "obs_cita_no_verificada": 14,
+  "omisiones": 55,
+  "omisiones_dudosas": 0,
+  "pct_literal": 93.0
+ },
+ "por_archivo": {
+  "G1_descripcion_area_influencia.jsonl": {
+   "observaciones": 29,
+   "citas": 41,
+   "citas_literales": 40,
+   "pct_literal": 97.6,
+   "sin_cita_entre_comillas": 1,
+   "obs_cita_no_verificada": 1,
+   "omisiones": 11,
+   "omisiones_dudosas": 0
+  },
+  "G2_suelo_pas160.jsonl": {
+   "observaciones": 19,
+   "citas": 20,
+   "citas_literales": 19,
+   "pct_literal": 95.0,
+   "sin_cita_entre_comillas": 2,
+   "obs_cita_no_verificada": 1,
+   "omisiones": 9,
+   "omisiones_dudosas": 0
+  },
+  "G3_flora_fauna.jsonl": {
+   "observaciones": 36,
+   "citas": 55,
+   "citas_literales": 51,
+   "pct_literal": 92.7,
+   "sin_cita_entre_comillas": 2,
+   "obs_cita_no_verificada": 4,
+   "omisiones": 12,
+   "omisiones_dudosas": 0
+  },
+  "G4_impactos.jsonl": {
+   "observaciones": 21,
+   "citas": 34,
+   "citas_literales": 34,
+   "pct_literal": 100.0,
+   "sin_cita_entre_comillas": 0,
+   "obs_cita_no_verificada": 0,
+   "omisiones": 9,
+   "omisiones_dudosas": 0
+  },
+  "G5_art11_medidas_seguimiento.jsonl": {
+   "observaciones": 30,
+   "citas": 51,
+   "citas_literales": 43,
+   "pct_literal": 84.3,
+   "sin_cita_entre_comillas": 3,
+   "obs_cita_no_verificada": 8,
+   "omisiones": 14,
+   "omisiones_dudosas": 0
+  }
+ }
+}

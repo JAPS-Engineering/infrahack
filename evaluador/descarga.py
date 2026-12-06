@@ -21,7 +21,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
-import seia  # noqa: E402
+from infrahack import seia  # noqa: E402
 
 EXT_ZIP = {".kmz", ".kml", ".shp", ".shx", ".dbf", ".prj", ".cpg", ".pdf"}
 MAX_ZIP_MB = 400

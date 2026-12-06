@@ -7,9 +7,10 @@ import { useDocs } from '../proyecto/contextoDocs'
 import estilos from './ObservacionIcsara.module.css'
 
 /** Observación numerada del borrador: texto, organismos que la formulan, componente y página citada. */
-export const ObservacionIcsara = memo(function ObservacionIcsara({ o, nueva }: { o: Obs; nueva: boolean }) {
+export const ObservacionIcsara = memo(function ObservacionIcsara({ o, nueva, alLeer }: { o: Obs; nueva: boolean; alLeer: (o: Obs, i: number) => void }) {
   const { nombre } = useDocs()
-  const cita = o.citas.find((c) => c.verificada && c.doc)
+  const indice = o.citas.findIndex((c) => c.verificada && c.doc && c.pagina != null)
+  const cita = o.citas[indice]
   return (
     <li className={clases(estilos.obs, nueva && estilos.nueva)}>
       <span className={estilos.numero}>{o.numero}</span>
@@ -20,7 +21,7 @@ export const ObservacionIcsara = memo(function ObservacionIcsara({ o, nueva }: {
           {o.organismos.map((e) => <PuntoOrganismo key={e} entidad={e} texto={fichaOrganismo(e).nombre} />)}
           {o.componente && <span>{nombreComponente(o.componente)}</span>}
           {o.pas && <span>PAS {o.pas}</span>}
-          {cita && <span>{nombre(cita.doc)}, pág. {cita.pagina}</span>}
+          {cita && <button type="button" className={estilos.fuente} onClick={() => alLeer(o, indice)}>{nombre(cita.doc)}, pág. {cita.pagina}</button>}
           <span>Gravedad {o.gravedad}</span>
         </p>
       </div>

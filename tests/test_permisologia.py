@@ -6,9 +6,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-import pas  # noqa: E402
-import verificar_obs as v  # noqa: E402
-from tablas import pas_lista  # noqa: E402
+from infrahack import pas  # noqa: E402
+from infrahack import verificar_obs as v  # noqa: E402
+from infrahack.tablas import pas_lista  # noqa: E402
 
 
 def test_pas_lista():
@@ -31,7 +31,8 @@ def test_fragmentos_comillas():
 
 
 def test_cita_literal_con_elipsis_y_saltos():
-    normados = {"a.txt": v.norm("El flujo evaluado y aprobado considera 50 viajes/día.\nEn la situación actual\npara 300 tpd se realizan en forma diaria.")}
+    texto = "El flujo evaluado y aprobado considera 50 viajes/día.\nEn la situación actual\npara 300 tpd se realizan en forma diaria."
+    normados = {"a.txt": v.norm(texto)}
     assert v.cita_literal("el flujo evaluado y aprobado ... en la situación actual para 300 tpd", normados)
     assert not v.cita_literal("una frase que el EIA nunca dice sobre los caserones", normados)
 
@@ -84,3 +85,16 @@ if __name__ == "__main__":
                 fallas += 1
                 print("FALLA", nombre, e)
     sys.exit(1 if fallas else 0)
+
+
+def test_citas_incompletas_no_cuentan_como_evidencia():
+    from infrahack.comparar import evaluar
+    from marlos.observaciones import Paginas
+
+    cita = "abcdefghijklmnopqrstuvwxy"
+    assert Paginas({"capitulo": cita[:15]}).ubicar(cita) is None
+    assert not v.cita_literal(cita, {"capitulo": cita[:15]})
+    fila = {"componente": "agua", "cita": ""}
+    referencia = dict(fila, cita="El balance de agua requiere aclaraciones")
+    tax = dict(componente=[], capitulo_icsara=[], tipo_solicitud=[])
+    assert evaluar("oficio", [fila], [referencia], "", tax)["cubre_ref"] == "0/1"
