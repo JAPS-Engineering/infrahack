@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marlos, nuevo proyecto</title>
+<link rel="stylesheet" href="marlos.css">
+<script>
+  if (location.search.includes('oscuro')) document.documentElement.dataset.tema = 'oscuro';
+  if (location.search.includes('subiendo')) document.documentElement.dataset.estado = 'subiendo';
+</script>
+<style>
+  .app { grid-template-rows: 56px 1fr; }
+  .mesa { position: absolute; inset: 0; display: grid; place-items: center; padding: 40px; }
+  .soltar { position: relative; width: min(640px, 100%); padding: 56px 48px 44px; text-align: left; }
+  /* marcas de corte de plano en las cuatro esquinas, en vez de borde punteado */
+  .soltar::before, .soltar::after, .soltar .esq::before, .soltar .esq::after { content: ""; position: absolute; width: 28px; height: 28px; border: 0 solid var(--tinta); }
+  .soltar::before { top: 0; left: 0; border-top-width: 2px; border-left-width: 2px; }
+  .soltar::after { top: 0; right: 0; border-top-width: 2px; border-right-width: 2px; }
+  .soltar .esq::before { bottom: 0; left: 0; border-bottom-width: 2px; border-left-width: 2px; }
+  .soltar .esq::after { bottom: 0; right: 0; border-bottom-width: 2px; border-right-width: 2px; }
+  .soltar h1 { font-size: 44px; line-height: 1.02; }
+  .pila { display: flex; gap: 0; margin: 28px 0 26px; align-items: flex-end; }
+  .pila span { width: 54px; height: 70px; background: var(--superficie); border: 1.5px solid var(--tinta); border-radius: 2px; margin-right: -14px; position: relative; box-shadow: var(--sombra-1); }
+  .pila span:nth-child(2) { height: 76px; transform: rotate(-3deg); }
+  .pila span:nth-child(3) { height: 66px; transform: rotate(4deg); }
+  .pila span::after { content: ""; position: absolute; left: 9px; right: 12px; top: 14px; height: 18px; background: repeating-linear-gradient(var(--linea-fuerte) 0 1px, transparent 1px 6px); }
+  .pila .pdf-falta { border-style: dashed; border-color: var(--faltante); background: var(--faltante-suave); }
+  .pila .pdf-falta::after { display: none; }
+  .campo label { display: block; font-weight: 600; font-size: 14px; margin-bottom: 6px; }
+  .campo input[type=text] { width: 100%; min-height: 44px; border: 1px solid var(--linea-fuerte); border-radius: var(--r-2); background: var(--superficie); padding: 0 12px; font-size: 16px; font-variant-numeric: tabular-nums; }
+  .campo .ayuda { font-size: 13px; color: var(--tinta-3); margin-top: 6px; }
+  .check { display: grid; grid-template-columns: 22px 1fr; gap: 10px; margin-top: 16px; font-size: 14px; }
+  .check input { width: 20px; height: 20px; margin: 1px 0 0; accent-color: var(--tinta); }
+  .check span { color: var(--tinta-3); display: block; font-size: 13px; margin-top: 2px; }
+  .vacio-lista { border: 1px solid var(--linea); padding: 18px 16px; background: var(--superficie); }
+  .archivos { list-style: none; margin: 18px 0 0; padding: 0; border-top: 1px solid var(--tinta); }
+  .archivos li { display: grid; grid-template-columns: 26px 1fr auto; gap: 12px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--linea); font-size: 14px; }
+  .archivos .nombre { min-width: 0; }
+  .archivos .nombre b { font-weight: 600; display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .archivos .nombre span { font-size: 12.5px; color: var(--tinta-3); }
+  .archivos .pista { margin-top: 5px; }
+  .archivos .hoja { width: 20px; height: 25px; border: 1.5px solid var(--tinta); border-radius: 2px; background: var(--superficie); }
+  .archivos li.error .nombre span { color: var(--hallazgo); font-weight: 600; }
+  .archivos li.error .hoja { border-color: var(--hallazgo); }
+  .archivos li.ocr .nombre span { color: var(--faltante); }
+  [data-estado="subiendo"] .solo-vacio { display: none !important; }
+  :root:not([data-estado="subiendo"]) .solo-subiendo { display: none !important; }
+  @media (max-width: 720px) {
+    .mesa { position: static; display: block; padding: 20px 16px 32px; }
+    .centro { overflow: auto; background-image: none; }
+    .soltar { padding: 0; }
+    .soltar::before, .soltar::after, .soltar .esq::before, .soltar .esq::after { display: none; }
+    .soltar h1 { font-size: 32px; }
+    .pila { margin: 18px 0 18px; }
+    .pila span { width: 40px; height: 52px; } .pila span:nth-child(2) { height: 56px; } .pila span:nth-child(3) { height: 50px; }
+    .archivos li { grid-template-columns: 22px 1fr auto; gap: 10px; }
+  }
+</style>
+</head>
+<body class="m-centro">
+<div class="app">
+  <header class="barra" id="barra"><div class="acciones"></div></header>
+  <main class="cuerpo">
+    <aside class="izq" aria-label="Proyectos">
+      <div class="rotulo" style="margin-bottom:10px">Proyectos</div>
+      <div class="vacio-lista">
+        <p class="voz" style="font-size:19px;line-height:1.2">Aún no hay proyectos.</p>
+        <p class="medio" style="font-size:13px;margin-top:6px">Cada EIA que subas queda aquí con su grafo, sus revisiones y su ICSARA.</p>
+      </div>
+    </aside>
+
+    <section class="centro cuadricula" aria-label="Material del EIA">
+      <div class="mesa">
+        <div class="soltar" id="soltar"><span class="esq"></span>
+          <span class="rotulo">Paso 1, material</span>
+          <h1 class="voz solo-vacio" style="margin-top:10px">Suelta aquí el EIA<br>completo.</h1>
+          <h1 class="voz solo-subiendo" style="margin-top:10px;font-size:34px">Cierre Operacional Mina Cardenilla</h1>
+          <div class="pila solo-vacio" aria-hidden="true"><span></span><span></span><span></span><span class="pdf-falta"></span></div>
+          <p class="medio solo-vacio" style="max-width:470px">PDF o ZIP, con capítulos, anexos y apéndices. Marlos convierte cada documento a texto, lo conecta con los demás y te avisa qué cita el EIA que no viene en el material.</p>
+          <div class="solo-vacio" style="display:flex;gap:10px;margin-top:22px;flex-wrap:wrap">
+            <button class="btn primario grande">Elegir archivos</button>
+            <span class="tenue" style="font-size:13px;align-self:center">o arrástralos a esta mesa</span>
+          </div>
+
+          <p class="medio solo-subiendo" style="margin-top:6px">7 archivos. Los que terminan de subir pasan a texto mientras llegan los demás.</p>
+          <ul class="archivos solo-subiendo" aria-live="polite">
+            <li><span class="hoja"></span><div class="nombre"><b>00 CAP 1 Descripción de Proyecto.pdf</b><span>Con texto, 78 páginas</span></div><span class="tenue accion" style="font-size:13px">Listo</span></li>
+            <li><span class="hoja"></span><div class="nombre"><b>CAP 2 Det y Just Area de Influencia.pdf</b><span>Con texto, 45 páginas</span></div><span class="tenue accion" style="font-size:13px">Listo</span></li>
+            <li><span class="hoja"></span><div class="nombre"><b>00 Cap 4 Predicción y Evaluación de Impactos.pdf</b><span>Convirtiendo a texto</span><div class="pista"><b style="width:40%"></b></div></div><span class="tenue accion" style="font-size:13px">97 págs.</span></li>
+            <li class="ocr"><span class="hoja"></span><div class="nombre"><b>Doc d.1 CI ERC.pdf</b><span>Sin capa de texto: en cola para OCR</span></div><span class="tenue accion" style="font-size:13px">1 pág.</span></li>
+            <li><span class="hoja" style="border-style:dashed"></span><div class="nombre"><b>Anexo 3 9 Fauna Terrestre Campaña Invierno.pdf</b><span>Subiendo</span><div class="pista"><b style="width:55%"></b></div></div><button class="btn fantasma accion" style="min-height:36px">Quitar</button></li>
+            <li class="error"><span class="hoja"></span><div class="nombre"><b>Anexo 3 3 Suelo.pdf</b><span>La subida se cortó. Lo que ya subió no se pierde.</span></div><button class="btn accion" style="min-height:36px">Reintentar</button></li>
+            <li><span class="hoja" style="border-style:dashed"></span><div class="nombre"><b>Anexo 3 8 Flora y Vegetación.pdf</b><span>En cola</span></div><button class="btn fantasma accion" style="min-height:36px">Quitar</button></li>
+          </ul>
+          <p class="muestra solo-subiendo" style="margin-top:12px">Estados de subida ilustrativos; nombres y páginas reales del EIA</p>
+        </div>
+      </div>
+    </section>
+
+    <aside class="der" aria-label="Desde el SEIA" style="padding:28px 24px;overflow:auto">
+      <div class="solo-vacio">
+        <span class="rotulo">O desde el SEIA</span>
+        <h2 class="voz" style="margin:8px 0 18px">Usa un expediente ya descargado</h2>
+        <div class="campo">
+          <label for="id">Id del expediente</label>
+          <input id="id" type="text" inputmode="numeric" autocomplete="off" placeholder="2149563100" aria-describedby="ayuda-id">
+          <p class="ayuda" id="ayuda-id">Es el número que sigue a id_expediente en la dirección del expediente en seia.sea.gob.cl.</p>
+        </div>
+        <label class="check"><input type="checkbox" checked><div><b>Correr a ciegas</b><span>Oculta los oficios y el ICSARA real del expediente para compararlos al final con lo que encuentre Marlos.</span></div></label>
+        <button class="btn primario grande ancho" style="margin-top:22px">Crear proyecto</button>
+      </div>
+      <div class="solo-subiendo">
+        <span class="rotulo">Proyecto</span>
+        <div class="campo" style="margin-top:12px">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" type="text" value="Cierre Operacional Mina Cardenilla">
+        </div>
+        <div style="margin-top:22px;border-top:1px solid var(--tinta)">
+          <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--linea);font-size:14px"><span>Listos</span><b class="num">2 de 7</b></div>
+          <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--linea);font-size:14px"><span>Con error</span><b class="num" style="color:var(--hallazgo)">1</b></div>
+        </div>
+        <button class="btn primario grande ancho" style="margin-top:22px" disabled aria-describedby="espera">Entrelazar</button>
+        <p class="tenue" id="espera" style="font-size:13px;margin-top:8px">Se habilita cuando los 7 archivos estén subidos. Puedes seguir agregando.</p>
+        <button class="btn fantasma ancho" style="margin-top:12px">Agregar más archivos</button>
+      </div>
+    </aside>
+  </main>
+</div>
+<script src="grafo.js"></script>
+<script>
+  document.getElementById('barra').insertAdjacentHTML('afterbegin', cascara(1, document.documentElement.dataset.estado === 'subiendo' ? 'Proyecto nuevo, desde archivos' : null));
+  if (matchMedia('(max-width: 720px)').matches) {
+    // en 390 el formulario del SEIA va bajo la zona de archivos, en la misma columna
+    const der = document.querySelector('.der'); der.style.display = 'block'; der.style.padding = '8px 16px 32px';
+    document.querySelector('.centro').appendChild(der);
+    document.querySelector('.cuerpo').style.overflow = 'auto';
+    document.querySelector('.centro').style.overflow = 'visible';
+  }
+</script>
+</body>
+</html>

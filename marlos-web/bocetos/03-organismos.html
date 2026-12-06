@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marlos, organismos y motor</title>
+<link rel="stylesheet" href="marlos.css">
+<script>if (location.search.includes('oscuro')) document.documentElement.dataset.tema = 'oscuro';</script>
+<style>
+  .hoja-org { position: absolute; inset: 16px 16px 16px 16px; background: var(--superficie); border: 1px solid var(--linea); border-radius: var(--r-3); box-shadow: var(--sombra-2); display: flex; flex-direction: column; z-index: 2; min-height: 0; }
+  .hoja-org header { padding: 22px 28px 14px; border-bottom: 1px solid var(--linea); display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; }
+  .orgs { list-style: none; margin: 0; padding: 0 12px; overflow: auto; flex: 1; }
+  .orgs li.sep { padding: 18px 16px 6px; border: 0; }
+  .org { display: grid; grid-template-columns: 28px 40px 1fr 150px; gap: 14px; align-items: start; padding: 12px 16px; border-bottom: 1px solid var(--linea); }
+  .org input { width: 20px; height: 20px; margin: 9px 0 0; accent-color: var(--tinta); }
+  .org .ficha-org { width: 38px; height: 38px; font-size: 11px; }
+  .org.no .ficha-org { background: transparent !important; border: 1.5px solid var(--linea-fuerte); color: var(--tinta-2); }
+  .org h3 { margin: 0; font-size: 15px; font-weight: 600; }
+  .org h3 span { font-weight: 400; color: var(--tinta-3); font-size: 13px; margin-left: 6px; }
+  .org ul { margin: 4px 0 0; padding: 0; list-style: none; font-size: 13px; color: var(--tinta-2); }
+  .org ul li { padding: 1px 0; }
+  .puntaje { padding-top: 6px; }
+  .puntaje .valor { font-family: var(--f-voz); font-size: 20px; font-variant-numeric: tabular-nums lining-nums; text-align: right; line-height: 1; }
+  .puntaje .barra-p { height: 6px; background: var(--hundido); margin-top: 7px; position: relative; }
+  .puntaje .barra-p b { position: absolute; inset: 0 auto 0 0; background: var(--tinta); }
+  .puntaje .umbral { position: absolute; top: -4px; bottom: -4px; width: 1.5px; background: var(--hallazgo); }
+  .motores { display: grid; gap: 8px; }
+  .motor { display: grid; grid-template-columns: 22px 1fr; gap: 10px; padding: 12px 14px; border: 1px solid var(--linea-fuerte); border-radius: var(--r-2); background: var(--superficie); cursor: pointer; }
+  .motor input { width: 18px; height: 18px; margin: 2px 0 0; accent-color: var(--tinta); }
+  .motor.sel { border: 2px solid var(--tinta); padding: 11px 13px; }
+  .motor b { font-weight: 600; }
+  .motor p { font-size: 13px; color: var(--tinta-2); margin-top: 2px; }
+  .estim { border: 1px solid var(--tinta); margin-top: 16px; }
+  .estim .fila-e { display: grid; grid-template-columns: 1fr auto; padding: 9px 14px; border-bottom: 1px solid var(--linea); font-size: 13px; }
+  .estim .fila-e:last-child { border-bottom: 0; }
+  .estim .fila-e b { font-family: var(--f-voz); font-size: 19px; font-weight: 500; }
+  .estim .fila-e .pc { font-size: 13px; color: var(--tinta-3); font-style: italic; }
+  .pie-movil { display: none; }
+  @media (max-width: 720px) {
+    .app { grid-template-rows: 52px 1fr; }
+    .hoja-org { position: static; inset: auto; border: 0; border-radius: 0; box-shadow: none; height: 100%; }
+    .hoja-org header { padding: 16px 16px 12px; flex-direction: column; align-items: flex-start; }
+    .orgs { padding: 0 0 150px; }
+    .org { grid-template-columns: 24px 34px 1fr; gap: 10px; padding: 12px 16px; }
+    .org .puntaje { grid-column: 3; padding-top: 2px; display: flex; align-items: center; gap: 10px; }
+    .org .puntaje .valor { font-size: 16px; }
+    .org .puntaje .barra-p { flex: 1; margin: 0; }
+    .org .ficha-org { width: 34px; height: 34px; }
+    .centro .grafo { display: none; }
+    .pie-movil { display: block; position: absolute; left: 0; right: 0; bottom: 0; background: var(--panel); border-top: 1px solid var(--linea); padding: 12px 16px 16px; z-index: 5; }
+  }
+</style>
+</head>
+<body class="m-centro">
+<div class="app">
+  <header class="barra" id="barra"><div class="acciones"></div></header>
+  <main class="cuerpo">
+    <aside class="izq" aria-label="Proyecto">
+      <section class="caratula" aria-label="Carátula del expediente">
+        <div class="titulo"><span class="rotulo">EIA, expediente 2149563100</span><span class="voz">Cierre Operacional Mina Cardenilla</span></div>
+        <dl>
+          <div><dt>Región</dt><dd>Valparaíso, Catemu</dd></div>
+          <div><dt>Sector</dt><dd>Minería, i1</dd></div>
+          <div><dt>Documentos</dt><dd class="cifra">30</dd></div>
+          <div><dt>Páginas</dt><dd class="cifra">669</dd></div>
+          <div><dt>Faltantes</dt><dd class="cifra" style="color:var(--faltante)">15</dd></div>
+          <div><dt>Relaciones</dt><dd class="cifra">93</dd></div>
+          <div class="ancho"><dt>PAS citados</dt><dd>136, 137, 140, 142, 150, 157, 160</dd></div>
+        </dl>
+      </section>
+      <section class="bloque">
+        <div class="rotulo"><span>Cómo se sugiere</span></div>
+        <p class="medio" style="font-size:13px">El puntaje suma cuatro señales: proyectos del mismo sector que el organismo observó (45 %), proyectos de la región (15 %), temas del EIA que suele observar (30 %) y PAS citados que ha observado (10 %). Se sugieren los 12 de mayor puntaje sobre 0,30; la línea bermellón marca ese mínimo.</p>
+      </section>
+    </aside>
+
+    <section class="centro cuadricula" aria-label="Organismos">
+      <div class="grafo" id="grafo" aria-hidden="true"></div>
+      <div class="hoja-org">
+        <header>
+          <div><span class="rotulo">Paso 3</span><h1 class="voz" style="font-size:30px;margin-top:4px">Quién revisa este EIA</h1>
+            <p class="medio" style="margin-top:6px;font-size:14px">Cada organismo marcado es un agente que lee el EIA con lo que ese organismo suele pedir.</p></div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn">Agregar organismo</button></div>
+        </header>
+        <ul class="orgs" id="orgs"></ul>
+      </div>
+      <div class="pie-movil">
+        <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:8px"><span><b>12 organismos</b>, motor inkling</span><a href="#" style="color:var(--tinta);font-weight:600">Cambiar motor</a></div>
+        <button class="btn primario grande ancho">Revisar con 12 organismos</button>
+      </div>
+    </section>
+
+    <aside class="der" aria-label="Motor y estimación" style="padding:24px">
+      <div class="rotulo" style="margin-bottom:10px">Motor</div>
+      <div class="motores" role="radiogroup" aria-label="Motor">
+        <label class="motor sel"><input type="radio" name="m" checked><div><b>inkling</b><p>Lee por trozos con página y documento. Hasta 6 agentes a la vez.</p></div></label>
+        <label class="motor"><input type="radio" name="m"><div><b>Claude</b><p>Abre, busca y lee archivos del EIA en una carpeta aislada por agente.</p></div></label>
+        <label class="motor"><input type="radio" name="m"><div><b>Codex</b><p>Recorre el EIA con comandos de lectura en su carpeta aislada.</p></div></label>
+      </div>
+      <div class="estim" role="status" aria-label="Estimación">
+        <div class="fila-e"><span>Agentes</span><b>12</b></div>
+        <div class="fila-e"><span>Tokens estimados</span><span class="pc">por confirmar</span></div>
+        <div class="fila-e"><span>Minutos estimados</span><span class="pc">por confirmar</span></div>
+      </div>
+      <p class="tenue" style="font-size:12px;margin-top:8px">La estimación se recalcula al cambiar organismos o motor.</p>
+      <div style="margin-top:auto;padding-top:24px">
+        <button class="btn primario grande ancho">Revisar con 12 organismos</button>
+        <p class="tenue" style="font-size:12px;margin-top:8px;text-align:center">A ciegas: los oficios reales siguen ocultos.</p>
+      </div>
+    </aside>
+  </main>
+</div>
+<script src="datos-grafo.js"></script><script src="datos-organismos.js"></script><script src="datos.js"></script><script src="grafo.js"></script>
+<script>
+  document.getElementById('barra').insertAdjacentHTML('afterbegin', cascara(3));
+  document.querySelector('.der').style.display = matchMedia('(max-width: 720px)').matches ? 'none' : 'flex';
+  document.querySelector('.der').style.flexDirection = 'column';
+  dibujarGrafo(document.getElementById('grafo'), { fantasma: true, etiquetas: 'ninguna' });
+  const ul = document.getElementById('orgs');
+  const fmt = (x) => x.toFixed(2).replace('.', ',');
+  const DIC = { 'mineria': 'minería', 'flora vegetacion': 'flora y vegetación', 'geologia geomorfologia': 'geología y geomorfología', 'residuos sustancias': 'residuos y sustancias', 'calidad aire': 'calidad del aire', 'ruido vibraciones': 'ruido y vibraciones', 'vialidad transporte': 'vialidad y transporte' };
+  const limpiar = (m) => Object.entries(DIC).reduce((t, [a, b]) => t.split(a).join(b), m).replace(/^el EIA trata temas que suele observar: /, 'El EIA trata temas que suele observar: ').replace(/^observó/, 'Observó').replace(/^1 de 1 proyectos/, '1 de 1 proyectos');
+  ORGANISMOS.forEach((o, i) => {
+    if (i === 12) { const s = document.createElement('li'); s.className = 'sep'; s.innerHTML = '<span class="rotulo">No sugeridos, 8</span>'; ul.appendChild(s); }
+    if (i === 0) { const s = document.createElement('li'); s.className = 'sep'; s.innerHTML = '<span class="rotulo">Sugeridos, 12</span>'; ul.appendChild(s); }
+    const org = ORG[o.entidad] || { c: '#555', b: o.entidad.slice(0, 4), n: o.entidad };
+    const li = document.createElement('li'); li.className = 'org' + (o.sugerido ? '' : ' no');
+    const mot = o.motivos.map(limpiar);
+    li.innerHTML = `<input type="checkbox" ${o.sugerido ? 'checked' : ''} aria-label="${o.entidad}">
+      <span class="ficha-org" style="background:${org.c};font-size:${org.b.length > 4 ? 9.5 : 11}px">${org.b}</span>
+      <div><h3>${o.entidad}<span>${org.n !== o.entidad ? org.n : ''}</span></h3><ul>${mot.slice(0, i < 2 ? 3 : 1).map(m => `<li>${m}</li>`).join('')}${i >= 2 ? `<li><a href="#" style="color:var(--tinta);font-size:12.5px">Ver ${mot.length - 1} motivos más</a></li>` : ''}</ul></div>
+      <div class="puntaje"><div class="valor">${fmt(o.puntaje)}</div><div class="barra-p"><b style="width:${o.puntaje * 100}%"></b><span class="umbral" style="left:30%"></span></div></div>`;
+    ul.appendChild(li);
+  });
+</script>
+</body>
+</html>

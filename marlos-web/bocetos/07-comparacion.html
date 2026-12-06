@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marlos, comparación a ciegas</title>
+<link rel="stylesheet" href="marlos.css">
+<script>if (location.search.includes('oscuro')) document.documentElement.dataset.tema = 'oscuro';</script>
+<style>
+  .centro.doc { overflow: auto; background: var(--panel); }
+  .comp { padding: 76px 40px 48px; max-width: 900px; }
+  .cifras { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 2px solid var(--tinta); border-bottom: 1px solid var(--linea); margin-top: 22px; }
+  .cifras div { padding: 14px 18px 16px 0; }
+  .cifras div + div { border-left: 1px solid var(--linea); padding-left: 18px; }
+  .cifras b { display: block; font-family: var(--f-voz); font-weight: 500; font-size: 38px; line-height: 1; font-variant-numeric: tabular-nums lining-nums; }
+  .cifras b small { font-size: 18px; color: var(--tinta-3); }
+  .cifras span { font-size: 13px; color: var(--tinta-2); display: block; margin-top: 6px; line-height: 1.35; }
+  table.org-comp { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 13.5px; }
+  .org-comp th { text-align: left; font-size: 11px; letter-spacing: .05em; text-transform: uppercase; color: var(--tinta-3); font-weight: 700; padding: 8px 8px 8px 0; border-bottom: 1px solid var(--tinta); }
+  .org-comp td { padding: 8px 8px 8px 0; border-bottom: 1px solid var(--linea); vertical-align: middle; }
+  .org-comp td.n { font-variant-numeric: tabular-nums; text-align: right; }
+  .org-comp th.n { text-align: right; }
+  .org-comp .nombre { display: flex; align-items: center; gap: 8px; font-weight: 600; }
+  .org-comp .nombre i { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+  .barra-real { height: 8px; background: var(--linea-fuerte); }
+  .estado-s { font-size: 12px; }
+  .estado-s.no { color: var(--hallazgo); font-weight: 700; }
+  .pc { color: var(--tinta-3); font-style: italic; font-size: 12.5px; }
+  tr.medido td { background: var(--superficie); }
+  .r-lista { list-style: none; margin: 0; padding: 0; overflow: auto; flex: 1; }
+  .r-lista li { display: grid; grid-template-columns: 34px 1fr 64px; gap: 10px; padding: 10px var(--e-5); border-bottom: 1px solid var(--linea); font-size: 13px; align-items: start; }
+  .r-lista .r { color: var(--tinta-3); font-variant-numeric: tabular-nums; font-weight: 700; }
+  .res { font-size: 11.5px; font-weight: 700; text-align: right; display: inline-flex; gap: 5px; align-items: center; justify-content: flex-end; }
+  .res i { width: 11px; height: 11px; border-radius: 50%; border: 1.5px solid currentColor; display: inline-block; }
+  .res.completa i { background: currentColor; }
+  .res.parcial i { background: linear-gradient(90deg, currentColor 50%, transparent 50%); }
+  .res.no { color: var(--tinta-3); }
+  @media (max-width: 720px) {
+    .comp { padding: 16px 16px 40px; }
+    .cifras { grid-template-columns: 1fr; }
+    .cifras div + div { border-left: 0; padding-left: 0; border-top: 1px solid var(--linea); }
+    .org-comp .ocultar-m { display: none; }
+  }
+</style>
+</head>
+<body class="m-centro">
+<div class="app">
+  <header class="barra" id="barra"><div class="acciones"><button class="btn ocultar-movil">Descargar ICSARA</button></div></header>
+  <main class="cuerpo">
+    <aside class="izq" aria-label="Corrida">
+      <section class="caratula">
+        <div class="titulo"><span class="rotulo">Corrida terminada, a ciegas</span><span class="voz">Cierre Operacional Mina Cardenilla</span></div>
+        <dl>
+          <div><dt>Motor</dt><dd>inkling</dd></div>
+          <div><dt>Agentes</dt><dd>12</dd></div>
+          <div><dt>Problemas</dt><dd class="pc">por confirmar</dd></div>
+          <div><dt>Tokens</dt><dd class="pc">por confirmar</dd></div>
+        </dl>
+      </section>
+      <div class="bloque">
+        <div class="rotulo"><span>Cómo se mide</span></div>
+        <p class="medio" style="font-size:13px"><b>Cobertura</b>: de las observaciones reales, cuántas encontró Marlos; una completa vale 1 y una parcial 0,5.</p>
+        <p class="medio" style="font-size:13px;margin-top:8px"><b>Precisión útil</b>: de lo que dijo Marlos, cuánto coincide con lo real, lo anticipa en una ronda posterior o es válido aunque nadie lo pidió.</p>
+      </div>
+    </aside>
+
+    <section class="centro doc" aria-label="Comparación con el ICSARA real">
+      <div class="pestanas" role="tablist" aria-label="Vista central"><button role="tab" aria-selected="false">Grafo</button><button role="tab" aria-selected="false">ICSARA</button><button role="tab" aria-selected="true">Comparación</button></div>
+      <div class="comp">
+        <span class="rotulo">Comparación con el ICSARA real, ronda 1</span>
+        <h1 class="voz" style="font-size:32px;margin-top:6px">Se eligió bien a quién preguntar: faltó la DOH.</h1>
+        <p class="medio" style="margin-top:8px;max-width:640px">Los oficios reales estuvieron ocultos durante la corrida. Al abrirlos, 11 de los 12 organismos sugeridos sí observaron este EIA; 3 que observaron no estaban en la lista.</p>
+        <div class="cifras">
+          <div><b class="num">226</b><span>observaciones reales en los oficios de la ronda 1, de 14 organismos</span></div>
+          <div><b class="num">11<small> de 12</small></b><span>organismos sugeridos que emitieron oficio; SEREMI MINVU no lo hizo</span></div>
+          <div><b class="num">180<small> de 226</small></b><span>observaciones reales que venían de organismos sugeridos</span></div>
+        </div>
+        <h2 class="voz" style="font-size:20px;margin-top:30px">Por organismo</h2>
+        <table class="org-comp" id="tabla">
+          <thead><tr><th>Organismo</th><th class="ocultar-m">En la corrida</th><th class="n">Reales</th><th class="ocultar-m" style="width:24%"></th><th class="n">Marlos</th><th class="n">Cobertura</th><th class="n">Precisión útil</th></tr></thead>
+          <tbody></tbody>
+        </table>
+        <p class="tenue" style="font-size:12.5px;margin-top:10px">La fila SAG trae las cifras medidas en el contraste a ciegas previo del repositorio (revisor inkling, prueba/loo_2149563100/evaluacion.md). Las demás quedan por confirmar hasta la primera corrida completa de Marlos.</p>
+      </div>
+    </section>
+
+    <aside class="der" aria-label="Detalle SAG">
+      <div class="der-cabeza">
+        <div class="fila"><h2>SAG, una por una</h2></div>
+        <p class="tenue" style="font-size:13px;margin-top:6px">15 observaciones del ORD. N° 1917 del SAG Valparaíso frente a lo que encontró el revisor inkling: 0 completas, 8 parciales, 7 sin encontrar.</p>
+      </div>
+      <ul class="r-lista" id="rlista"></ul>
+    </aside>
+  </main>
+  <div id="tab"></div>
+</div>
+<script src="datos-grafo.js"></script><script src="datos-organismos.js"></script><script src="datos.js"></script><script src="grafo.js"></script>
+<script>
+  document.getElementById('barra').insertAdjacentHTML('afterbegin', cascara(6));
+  document.getElementById('tab').outerHTML = tabbar('icsara', 0);
+  const reales = { 'DGA': 66, 'DOH': 41, 'SERNAGEOMIN': 29, 'SEREMI MMA': 19, 'CONAF': 17, 'SAG': 15, 'SEREMI MOP': 9, 'CMN': 8, 'SEREMI Agricultura': 7, 'Municipalidad': 5, 'SEREMI Salud': 4, 'CONADI': 3, 'SEREMI Transportes': 2, 'GORE': 1, 'SEREMI MINVU': 0 };
+  const sug = new Set(ORGANISMOS.filter(o => o.sugerido).map(o => o.entidad));
+  const tb = document.querySelector('#tabla tbody');
+  Object.entries(reales).forEach(([o, n]) => {
+    const tr = document.createElement('tr'); const s = sug.has(o); const sag = o === 'SAG';
+    if (sag) tr.className = 'medido';
+    tr.innerHTML = `<td><span class="nombre"><i style="background:${ORG[o].c}"></i>${o}</span>${s ? '' : '<span class="estado-s no solo-movil" style="margin-left:18px">No sugerido</span>'}</td>
+      <td class="estado-s ocultar-m ${s ? '' : 'no'}">${s ? 'Sugerido' : 'No sugerido'}</td>
+      <td class="n">${n}</td><td class="ocultar-m"><div class="barra-real" style="width:${n / 66 * 100}%"></div></td>
+      ${sag ? '<td class="n">14</td><td class="n">0,267</td><td class="n">0,714</td>' : s ? '<td class="n" colspan="3"><span class="pc">por confirmar</span></td>' : `<td class="n">0</td><td class="n">${n ? '0' : ''}</td><td></td>`}`;
+    tb.appendChild(tr);
+  });
+  const R = [
+    ['Descripción', 'EIA confuso e impreciso sobre obras y acciones; la tabla 1-2 modifica operación y construcción.', 'no'],
+    ['Descripción', 'Coherencia con el programa de cumplimiento de la SMA y reparación del bosque de preservación intervenido.', 'no'],
+    ['Descripción', 'Señalar cómo el proyecto modifica la fase de cierre aprobada por la RCA 242/2008.', 'no'],
+    ['Descripción', 'Aclarar que la fase de operación comprende las obras de cierre y el seguimiento.', 'no'],
+    ['Área de influencia', 'No define área de influencia para suelo; respaldo KMZ o Shape con metadata.', 'parcial'],
+    ['Área de influencia', 'No define área de influencia para flora y vegetación.', 'parcial'],
+    ['Área de influencia', 'No define área de influencia para fauna.', 'parcial'],
+    ['Línea de base', 'Falta mapa SIG de unidades homogéneas de suelo con capacidad de uso y metadata.', 'no'],
+    ['Línea de base', 'Puntos de monitoreo de flora sin formato digital ni metadata.', 'parcial'],
+    ['Línea de base', 'Puntos de monitoreo de fauna sin formato digital ni metadata.', 'parcial'],
+    ['Línea de base', 'Campañas de fauna en temporadas no representativas.', 'parcial'],
+    ['Art. 11', 'Evaluar cada componente frente a lo ya aprobado en la RCA 242/2008.', 'no'],
+    ['Art. 11', 'Nueva evaluación de impacto para fauna sobre una línea de base deficiente.', 'parcial'],
+    ['Art. 11', 'No evalúa la pérdida de bosque de preservación como impacto sobre el hábitat de fauna.', 'no'],
+    ['Seguimiento', 'Sin medidas ni seguimiento para suelo y fauna, ni para procesos erosivos.', 'parcial']];
+  const rl = document.getElementById('rlista');
+  R.forEach(([c, t, r], i) => { const li = document.createElement('li');
+    li.innerHTML = `<span class="r">R${i + 1}</span><div><span class="tenue" style="font-size:11.5px;display:block">${c}</span>${t}</div><span class="res ${r}"><i></i>${r === 'completa' ? 'Completa' : r === 'parcial' ? 'Parcial' : 'No'}</span>`; rl.appendChild(li); });
+</script>
+</body>
+</html>

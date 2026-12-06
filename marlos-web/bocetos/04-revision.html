@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marlos, revisión en vivo</title>
+<link rel="stylesheet" href="marlos.css">
+<script>if (location.search.includes('oscuro')) document.documentElement.dataset.tema = 'oscuro';</script>
+<style>
+  .hoja-movil { position: absolute; left: 0; right: 0; bottom: 0; background: var(--panel); border-top: 1px solid var(--linea); border-radius: 12px 12px 0 0; box-shadow: var(--sombra-2); padding: 8px 16px 14px; z-index: 4; }
+  .hoja-movil .asa { width: 36px; height: 4px; border-radius: 2px; background: var(--linea-fuerte); margin: 0 auto 10px; }
+  .hoja-movil .obs { font-family: var(--f-voz); font-size: 15.5px; line-height: 1.35; margin-top: 6px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .uso { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-top: 1px solid var(--linea); margin-top: 12px; }
+  .uso div { padding: 8px 0; font-size: var(--t-xs); color: var(--tinta-3); }
+  .uso b { display: block; font-size: var(--t-s); color: var(--tinta); font-weight: 600; }
+  @media (max-width: 720px) { .centro .grafo { top: 58px; bottom: 150px; } }
+</style>
+</head>
+<body class="m-grafo">
+<div class="app">
+  <header class="barra" id="barra">
+    <div class="acciones">
+      <span class="ocultar-movil tenue" style="font-size:13px" role="status"><span class="leyendo-punto" style="color:var(--hallazgo)"></span>Revisando con inkling</span>
+      <button class="btn peligro ocultar-movil">Cancelar revisión</button>
+      <button class="btn fantasma solo-movil" aria-label="Más acciones" style="min-width:44px;padding:0">
+        <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="4" cy="10" r="1.8" fill="currentColor"/><circle cx="10" cy="10" r="1.8" fill="currentColor"/><circle cx="16" cy="10" r="1.8" fill="currentColor"/></svg></button>
+    </div>
+  </header>
+  <main class="cuerpo">
+    <aside class="izq" aria-label="Proyecto y agentes">
+      <section class="caratula" aria-label="Carátula del expediente">
+        <div class="titulo"><span class="rotulo">EIA, expediente 2149563100</span><span class="voz">Cierre Operacional Mina Cardenilla</span></div>
+        <dl>
+          <div class="ancho"><dt>Titular</dt><dd>Sociedad de Exploración y Desarrollo Minero EXPLODESA</dd></div>
+          <div><dt>Región</dt><dd>Valparaíso, Catemu</dd></div>
+          <div><dt>Sector</dt><dd>Minería, i1</dd></div>
+          <div><dt>Documentos</dt><dd class="cifra">30</dd></div>
+          <div><dt>Páginas</dt><dd class="cifra">669</dd></div>
+          <div><dt>Faltantes</dt><dd class="cifra" style="color:var(--faltante)">15</dd></div>
+          <div><dt>Relaciones</dt><dd class="cifra">93</dd></div>
+        </dl>
+        <div class="ciego"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" style="flex:none;margin-top:1px"><path d="M1.5 8s2.4-4.5 6.5-4.5S14.5 8 14.5 8s-2.4 4.5-6.5 4.5S1.5 8 1.5 8z" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M2.5 13.5l11-11" stroke="currentColor" stroke-width="1.4"/></svg>
+          <span>A ciegas: los oficios y el ICSARA real están ocultos hasta la comparación.</span></div>
+      </section>
+      <section class="bloque" aria-label="Agentes">
+        <div class="rotulo"><span>Agentes</span><span class="num" style="letter-spacing:0">2 de 12 listos</span></div>
+        <ul class="agentes" id="agentes"></ul>
+        <div class="uso"><div><b>inkling</b>Motor, 6 a la vez</div><div><b>Por confirmar</b>Tokens usados</div></div>
+      </section>
+    </aside>
+
+    <section class="centro cuadricula" aria-label="Grafo del EIA">
+      <div class="pestanas" role="tablist" aria-label="Vista central">
+        <button role="tab" aria-selected="true">Grafo</button>
+        <button role="tab" aria-selected="false">ICSARA<span class="cuenta">10</span></button>
+        <button role="tab" aria-selected="false" disabled title="">Comparación</button>
+      </div>
+      <div class="estado-flotante solo-escritorio" role="status"><b style="color:var(--tinta)">6 leyendo</b><span>2 terminaron</span><span>4 en cola</span></div>
+      <div class="estado-flotante solo-movil" role="status"><b style="color:var(--tinta)">6 leyendo</b><span>2 terminaron</span><span>4 en cola</span></div>
+      <div class="grafo" id="grafo"></div>
+      <button class="leyenda-boton solo-escritorio" aria-expanded="false"><span class="muestras"><svg width="12" height="12" aria-hidden="true"><circle cx="6" cy="6" r="5" fill="var(--tinta)"/></svg><svg width="12" height="12" aria-hidden="true"><rect x="1" y="1" width="10" height="10" rx="2" fill="none" stroke="var(--tinta)" stroke-width="1.5"/></svg><svg width="12" height="12" aria-hidden="true"><circle cx="6" cy="6" r="5" fill="none" stroke="var(--faltante)" stroke-width="1.5" stroke-dasharray="2.5 2"/></svg></span>Leyenda</button>
+      <div class="controles-grafo solo-escritorio">
+        <button aria-label="Acercar"><svg width="16" height="16" aria-hidden="true"><path d="M3 8h10M8 3v10" stroke="currentColor" stroke-width="1.8"/></svg></button>
+        <button aria-label="Alejar"><svg width="16" height="16" aria-hidden="true"><path d="M3 8h10" stroke="currentColor" stroke-width="1.8"/></svg></button>
+        <button aria-label="Encuadrar todo"><svg width="16" height="16" aria-hidden="true"><path d="M2 6V2h4M10 2h4v4M14 10v4h-4M6 14H2v-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+      </div>
+      <div class="hoja-movil solo-movil" aria-label="Último problema">
+        <div class="asa"></div>
+        <div class="prob" style="padding:0;border:0;background:none" id="hoja"></div>
+      </div>
+    </section>
+
+    <aside class="der" aria-label="Problemas encontrados">
+      <div class="der-cabeza">
+        <div class="fila"><h2>Problemas <span class="num">10</span></h2><span class="tenue" style="font-size:12px">más reciente arriba</span></div>
+        <p class="muestra" style="margin-top:6px">Ejemplo ilustrativo tomado de oficios reales</p>
+        <div class="resumen-grav"><span class="grav alta"><span class="barras"><b></b><b></b><b></b></span>8 alta</span><span class="grav media"><span class="barras"><b></b><b></b><b></b></span>2 media</span><span class="grav baja"><span class="barras"><b></b><b></b><b></b></span>0 baja</span></div>
+        <div class="filtros" role="group" aria-label="Filtrar">
+          <button class="filtro" aria-pressed="true">Todos</button><button class="filtro" aria-pressed="false">Alta</button><button class="filtro" aria-pressed="false">Por organismo</button><button class="filtro" aria-pressed="false">Sin verificar 1</button>
+        </div>
+      </div>
+      <ul class="lista-prob" id="lista" aria-live="polite" aria-relevant="additions"></ul>
+    </aside>
+  </main>
+  <div id="tab"></div>
+</div>
+<script src="datos-grafo.js"></script><script src="datos-organismos.js"></script><script src="datos.js"></script><script src="grafo.js"></script>
+<script>
+  document.getElementById('barra').insertAdjacentHTML('afterbegin', cascara(4));
+  document.getElementById('tab').outerHTML = tabbar('grafo', 10);
+  const movil = matchMedia('(max-width: 720px)').matches;
+  dibujarGrafo(document.getElementById('grafo'), {
+    agentes: AGENTES.filter(a => a.estado === 'leyendo'), destello: 'cap2',
+    etiquetaDestello: { txt: 'N.º 10 encontrado', dx: -158, dy: 26, w: 120 },
+    etiquetas: 'capitulos', etiquetasExtra: ['an33', 'an38', 'f106'],
+    angulos: { [DOC.cap2.id]: -Math.PI / 2 }, aristasTenues: true,
+    vb: movil ? '60 25 660 600' : '0 30 830 800', par: movil ? 'xMidYMin meet' : null, flipX: movil ? 590 : 700
+  });
+    pintarProblemas(document.getElementById('lista'), { nuevo: true });
+  const ul = document.getElementById('agentes');
+  AGENTES.forEach(a => {
+    const o = ORG[a.org]; const li = document.createElement('li'); li.className = a.estado;
+    const que = a.estado === 'leyendo' ? `<span style="color:var(--tinta-2)"><span class="leyendo-punto" style="color:${o.c}"></span>${DOC[a.doc].t}, pág. ${a.pag}</span>`
+      : a.estado === 'listo' ? '<span>Terminó</span>' : '<span>En cola</span>';
+    li.innerHTML = `<span class="ficha-org" style="background:${o.c};font-size:${o.b.length > 4 ? 9 : 10.5}px">${o.b}</span><div class="que"><b>${a.org}</b>${que}</div><span class="n">${a.n != null ? a.n : ''}</span>`;
+    ul.appendChild(li);
+  });
+  const h = HALLAZGOS[0];
+  document.getElementById('hoja').innerHTML = `<div class="meta"><span class="grav alta"><span class="barras"><b></b><b></b><b></b></span>Alta</span><span class="sig"><i style="background:${ORG[h.org].c}"></i>${h.org}</span><span class="numero">N.º 10 de 10</span></div><p class="obs">${h.obs}</p>`;
+</script>
+</body>
+</html>

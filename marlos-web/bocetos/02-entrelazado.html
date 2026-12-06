@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marlos, entrelazado</title>
+<link rel="stylesheet" href="marlos.css">
+<script>if (location.search.includes('oscuro')) document.documentElement.dataset.tema = 'oscuro';</script>
+<style>
+  .faltas { list-style: none; margin: 0; padding: 0; overflow: auto; flex: 1; }
+  .faltas li { padding: 12px var(--e-5); border-bottom: 1px solid var(--linea); display: grid; grid-template-columns: 30px 1fr; gap: 12px; }
+  .faltas .ic { width: 28px; height: 28px; border-radius: 50%; border: 1.5px dashed var(--faltante); background: var(--faltante-suave); color: var(--faltante); display: grid; place-items: center; font-weight: 700; font-size: 13px; }
+  .faltas b { font-weight: 600; }
+  .faltas q { display: block; font-family: var(--f-voz); font-style: italic; font-size: 14px; color: var(--tinta-2); margin-top: 3px; line-height: 1.35; }
+  .faltas .donde { font-size: 12px; color: var(--tinta-3); margin-top: 4px; }
+  .franja-movil { position: absolute; top: 0; left: 0; right: 0; z-index: 3; padding: 10px 16px; background: var(--panel); border-bottom: 1px solid var(--linea); font-size: 13px; }
+  .franja-movil .pista { margin-top: 6px; }
+    .hoja-movil { position: absolute; left: 0; right: 0; bottom: 0; background: var(--panel); border-top: 1px solid var(--linea); border-radius: 12px 12px 0 0; box-shadow: var(--sombra-2); padding: 8px 16px 16px; z-index: 4; }
+  .hoja-movil .asa { width: 36px; height: 4px; border-radius: 2px; background: var(--linea-fuerte); margin: 0 auto 10px; }
+  @media (max-width: 720px) { .app { grid-template-rows: 52px 1fr; } .centro .grafo { top: 64px; bottom: 150px; } }
+</style>
+</head>
+<body class="m-grafo">
+<div class="app">
+  <header class="barra" id="barra"><div class="acciones"><button class="btn fantasma ocultar-movil">Cancelar</button></div></header>
+  <main class="cuerpo">
+    <aside class="izq" aria-label="Proyecto">
+      <section class="caratula" aria-label="Carátula del expediente">
+        <div class="titulo"><span class="rotulo">EIA, expediente 2149563100</span><span class="voz">Cierre Operacional Mina Cardenilla</span></div>
+        <dl>
+          <div class="ancho"><dt>Titular</dt><dd>Sociedad de Exploración y Desarrollo Minero EXPLODESA</dd></div>
+          <div><dt>Documentos</dt><dd class="cifra">30</dd></div>
+          <div><dt>Páginas</dt><dd class="cifra">669</dd></div>
+          <div><dt>Faltantes</dt><dd class="cifra" style="color:var(--faltante)">15</dd></div>
+          <div><dt>Relaciones</dt><dd class="cifra">61<span class="tenue" style="font-size:14px"> de 93</span></dd></div>
+        </dl>
+      </section>
+      <section class="bloque" aria-label="Fases">
+        <div class="rotulo"><span>Entrelazando</span></div>
+        <ul class="fases" role="status">
+          <li class="hecha"><span class="marca-fase"></span>Copia del material<span class="num">30 de 30</span></li>
+          <li class="hecha"><span class="marca-fase"></span>Texto por página<span class="num">669 págs.</span></li>
+          <li class="hecha"><span class="marca-fase"></span>Índice de documentos<span class="num">45 de 45</span></li>
+          <li class="en-curso"><span class="marca-fase"></span><b style="font-weight:600">Relaciones</b><span class="num">61 de 93</span><span class="pista"><b style="width:66%"></b></span></li>
+          <li class="pendiente"><span class="marca-fase"></span>Organismos sugeridos<span class="num">en espera</span></li>
+        </ul>
+      </section>
+      <section class="bloque" aria-label="Últimas relaciones">
+        <div class="rotulo"><span>Últimas relaciones</span></div>
+        <ul class="bitacora">
+          <li class="falta"><b>Cap. 4 remite a Anexo 3.2</b>, que no está en el material.</li>
+          <li><b>Cap. 4 remite a Cap. 5 Art. 11</b>.</li>
+          <li><b>Cap. 4 remite a Cap. 3 Línea de base</b>.</li>
+          <li class="falta"><b>Cap. 4 remite a Anexo 3.13</b>, faltante: "etrimento en el bienestar social (Anexo 3-13)". Pág. 20.</li>
+        </ul>
+      </section>
+    </aside>
+
+    <section class="centro cuadricula" aria-label="Grafo del EIA">
+      <div class="pestanas" role="tablist" aria-label="Vista central"><button role="tab" aria-selected="true">Grafo</button><button role="tab" aria-selected="false" disabled>ICSARA</button></div>
+      <div class="estado-flotante solo-escritorio" role="status"><span class="leyendo-punto" style="color:var(--tinta)"></span><b style="color:var(--tinta)">Relaciones 61 de 93</b><span>45 documentos en la mesa</span></div>
+      <div class="franja-movil solo-movil" role="status"><b>Entrelazando: relaciones 61 de 93</b><div class="pista"><b style="width:66%"></b></div></div>
+      <div class="grafo" id="grafo"></div>
+      <div class="leyenda solo-escritorio" id="leyenda"></div>
+      <div class="hoja-movil solo-movil" aria-label="Faltantes">
+        <div class="asa"></div>
+        <p style="font-size:14px"><b style="color:var(--faltante)">Faltan 15 anexos</b> que el EIA cita y no vienen en el material.</p>
+        <p class="tenue" style="font-size:13px;margin-top:4px">Más citados: Anexo 3.1, 3.2 y 10.6, 4 veces cada uno.</p>
+        <button class="btn ancho" style="margin-top:10px">Ver los 15</button>
+      </div>
+    </section>
+
+    <aside class="der" aria-label="Documentos faltantes">
+      <div class="der-cabeza">
+        <div class="fila"><h2>Faltan <span class="num" style="color:var(--faltante)">15</span></h2><span class="tenue" style="font-size:12px">citados por el EIA</span></div>
+        <p class="tenue" style="font-size:13px;margin-top:6px">El EIA los nombra, pero no vienen en el material. Los agentes los verán como faltantes y cualquier cita a ellos queda sin verificar.</p>
+      </div>
+      <ul class="faltas" id="faltas"></ul>
+    </aside>
+  </main>
+</div>
+<script src="datos-grafo.js"></script><script src="datos-organismos.js"></script><script src="datos.js"></script><script src="datos-faltantes.js"></script><script src="grafo.js"></script>
+<script>
+  document.getElementById('barra').insertAdjacentHTML('afterbegin', cascara(2));
+  const movil = matchMedia('(max-width: 720px)').matches;
+  dibujarGrafo(document.getElementById('grafo'), { enlaces: 61, nuevosEnlaces: [58, 59, 60], nuevosDocs: [], etiquetas: movil ? 'capitulos' : 'capitulos', etiquetasExtra: movil ? [] : ['an33', 'an38', 'an39i', 'an107', 'f106'],
+    vb: movil ? '70 90 680 720' : '0 30 830 860', par: movil ? 'xMidYMin meet' : null, flipX: movil ? 590 : 700 });
+  document.getElementById('leyenda').innerHTML = leyendaHTML(false);
+  const ul = document.getElementById('faltas');
+  FALTANTES.slice().sort((a, b) => b.veces - a.veces).forEach(f => {
+    const li = document.createElement('li');
+    const txt = f.txt.split(' Capítulo')[0];
+    li.innerHTML = `<span class="ic" aria-hidden="true">?</span><div><b>Anexo ${f.an}</b> <span class="tenue" style="font-size:12px">citado ${f.veces} ${f.veces === 1 ? 'vez' : 'veces'}</span><q>${txt}</q><div class="donde">${f.de}, pág. ${f.pag}</div></div>`;
+    ul.appendChild(li);
+  });
+</script>
+</body>
+</html>

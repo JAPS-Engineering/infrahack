@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marlos, ICSARA</title>
+<link rel="stylesheet" href="marlos.css">
+<script>if (location.search.includes('oscuro')) document.documentElement.dataset.tema = 'oscuro';</script>
+<style>
+  .centro.doc { overflow: auto; }
+  .hoja-icsara { width: min(720px, calc(100% - 64px)); margin: 72px auto 48px; background: var(--superficie); box-shadow: var(--sombra-2); padding: 52px 64px 56px; position: relative; }
+  .hoja-icsara .membrete { display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid var(--tinta); padding-bottom: 14px; gap: 16px; }
+  .hoja-icsara h1 { font-family: var(--f-voz); font-weight: 500; font-size: 30px; line-height: 1.1; margin: 6px 0 0; letter-spacing: -.01em; }
+  .hoja-icsara .sub { font-size: 13px; color: var(--tinta-2); margin-top: 6px; }
+  .borrador { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--hallazgo); border: 1.5px solid var(--hallazgo); padding: 4px 8px; transform: rotate(-2deg); white-space: nowrap; }
+  .capitulo { margin-top: 26px; }
+  .capitulo h2 { font-family: var(--f-ui); font-size: 13px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; display: flex; gap: 10px; align-items: baseline; border-bottom: 1px solid var(--linea); padding-bottom: 6px; margin: 0; }
+  .capitulo h2 .n { font-family: var(--f-voz); font-size: 18px; letter-spacing: 0; text-transform: none; color: var(--tinta-3); font-weight: 500; }
+  .capitulo h2 .c { margin-left: auto; font-weight: 500; letter-spacing: 0; text-transform: none; color: var(--tinta-3); font-size: 12px; }
+  .capitulo.vacio h2 { color: var(--tinta-3); }
+  .capitulo.vacio p { font-size: 13px; color: var(--tinta-3); padding: 8px 0 0; font-style: italic; font-family: var(--f-voz); }
+  .obs-ic { display: grid; grid-template-columns: 44px 1fr; gap: 6px; padding: 12px 0; border-bottom: 1px solid var(--linea); }
+  .obs-ic:last-child { border-bottom: 0; }
+  .obs-ic .num { font-family: var(--f-voz); font-size: 17px; color: var(--tinta-2); }
+  .obs-ic p { font-family: var(--f-voz); font-size: 16px; line-height: 1.5; }
+  .obs-ic .quien { font-family: var(--f-ui); font-size: 12px; color: var(--tinta-2); margin-top: 5px; display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+  .obs-ic .quien b { display: inline-flex; gap: 6px; align-items: center; color: var(--tinta); }
+  .obs-ic .quien b i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+  .obs-ic.reciente { background: linear-gradient(90deg, var(--hallazgo-suave), transparent 70%); margin: 0 -14px; padding-left: 14px; padding-right: 14px; }
+  .barra-doc { position: sticky; top: 0; z-index: 3; display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; gap: 12px; }
+  .indice { list-style: none; margin: 0; padding: 0; }
+  .indice li { display: grid; grid-template-columns: 26px 1fr auto; gap: 8px; padding: 7px 0; border-bottom: 1px solid var(--linea); font-size: 13.5px; }
+  .indice li .n { color: var(--tinta-3); font-variant-numeric: tabular-nums; }
+  .indice li .c { font-weight: 700; font-variant-numeric: tabular-nums; }
+  .indice li.cero { color: var(--tinta-3); }
+  .indice li.cero .c { font-weight: 400; }
+  @media (max-width: 720px) {
+    .hoja-icsara { width: auto; margin: 0; padding: 20px 16px 40px; box-shadow: none; }
+    .hoja-icsara h1 { font-size: 24px; }
+    .obs-ic { grid-template-columns: 36px 1fr; }
+    .obs-ic.reciente { margin: 0 -16px; padding-left: 16px; padding-right: 16px; }
+    .barra-doc { position: static; padding: 10px 16px; border-bottom: 1px solid var(--linea); background: var(--panel); }
+  }
+</style>
+</head>
+<body class="m-centro">
+<div class="app">
+  <header class="barra" id="barra"><div class="acciones"><span class="ocultar-movil tenue" style="font-size:13px" role="status"><span class="leyendo-punto" style="color:var(--hallazgo)"></span>Revisando con inkling</span><button class="btn peligro ocultar-movil">Cancelar revisión</button></div></header>
+  <main class="cuerpo">
+    <aside class="izq" aria-label="Índice del ICSARA">
+      <div class="rotulo" style="margin-bottom:8px">Índice, por capítulo</div>
+      <ul class="indice" id="indice"></ul>
+      <div class="bloque">
+        <div class="rotulo"><span>Por organismo</span></div>
+        <ul class="indice" id="porOrg"></ul>
+      </div>
+    </aside>
+
+    <section class="centro doc" aria-label="ICSARA en construcción">
+      <div class="barra-doc">
+        <div class="pestanas" role="tablist" aria-label="Vista central" style="position:static"><button role="tab" aria-selected="false">Grafo</button><button role="tab" aria-selected="true">ICSARA<span class="cuenta">10</span></button><button role="tab" aria-selected="false" disabled>Comparación</button></div>
+        <div style="display:flex;gap:8px"><button class="btn">Descargar .md</button><button class="btn">Descargar .json</button></div>
+      </div>
+      <article class="hoja-icsara" id="hoja">
+        <div class="membrete">
+          <div><span class="rotulo">Borrador de ICSARA, generado por Marlos</span>
+            <h1>Cierre Operacional Mina Cardenilla</h1>
+            <p class="sub">EIA, expediente 2149563100. Titular: Sociedad de Exploración y Desarrollo Minero EXPLODESA. Región de Valparaíso, Catemu.</p></div>
+          <span class="borrador">Se arma en vivo</span>
+        </div>
+        <p class="medio" style="font-size:13.5px;margin-top:14px">10 observaciones de 8 organismos. Las observaciones se ordenan por capítulo y se numeran dentro de cada uno; el número cambia si entra una anterior en el mismo capítulo.</p>
+        <p class="muestra" style="margin-top:10px">Ejemplo ilustrativo tomado de oficios reales</p>
+        <div id="caps"></div>
+      </article>
+    </section>
+
+    <aside class="der" aria-label="Problemas encontrados">
+      <div class="der-cabeza">
+        <div class="fila"><h2>Problemas <span class="num">10</span></h2><span class="tenue" style="font-size:12px">más reciente arriba</span></div>
+      </div>
+      <ul class="lista-prob" id="lista"></ul>
+    </aside>
+  </main>
+  <div id="tab"></div>
+</div>
+<script src="datos-grafo.js"></script><script src="datos-organismos.js"></script><script src="datos.js"></script><script src="grafo.js"></script>
+<script>
+  document.getElementById('barra').insertAdjacentHTML('afterbegin', cascara(5));
+  document.getElementById('tab').outerHTML = tabbar('icsara', 10);
+  const caps = document.getElementById('caps'), ind = document.getElementById('indice');
+  CAPITULOS_ICSARA.forEach((c, i) => {
+    const hs = HALLAZGOS.filter(h => h.capN === i + 1).sort((a, b) => a.n - b.n);
+    const li = document.createElement('li'); li.className = hs.length ? '' : 'cero';
+    li.innerHTML = `<span class="n">${i + 1}</span><span>${c}</span><span class="c">${hs.length}</span>`; ind.appendChild(li);
+    const s = document.createElement('section'); s.className = 'capitulo' + (hs.length ? '' : ' vacio');
+    s.innerHTML = `<h2><span class="n">${i + 1}</span>${c}<span class="c">${hs.length ? hs.length + (hs.length === 1 ? ' observación' : ' observaciones') : ''}</span></h2>` +
+      (hs.length ? hs.map((h, j) => `<div class="obs-ic${h.n === 10 ? ' reciente' : ''}"><span class="num">${i + 1}.${j + 1}</span><div><p>${h.obs}</p>
+        <div class="quien"><b><i style="background:${ORG[h.org].c}"></i>${ORG[h.org].n}</b><span>${h.comp}${h.pas ? ', PAS ' + h.pas : ''}</span><span>${h.citas.filter(c => c.ok).map(c => DOC[c.doc].t + ', pág. ' + c.pag).join('; ')}</span>${h.n === 10 ? '<span style="color:var(--hallazgo);font-weight:700">Recién incorporada</span>' : ''}</div></div></div>`).join('')
+      : '<p>Sin observaciones todavía.</p>');
+    caps.appendChild(s);
+  });
+  const po = {}; HALLAZGOS.forEach(h => po[h.org] = (po[h.org] || 0) + 1);
+  const ulo = document.getElementById('porOrg');
+  Object.entries(po).sort((a, b) => b[1] - a[1]).forEach(([o, n]) => { const li = document.createElement('li'); li.innerHTML = `<span><i class="ficha-org" style="display:inline-block;width:10px;height:10px;background:${ORG[o].c}"></i></span><span>${o}</span><span class="c">${n}</span>`; ulo.appendChild(li); });
+  pintarProblemas(document.getElementById('lista'), { sinCitas: true });
+</script>
+</body>
+</html>
